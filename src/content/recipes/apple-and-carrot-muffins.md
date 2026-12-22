@@ -1,0 +1,180 @@
+---
+title: Apple and Carrot Muffins
+description: No-added-sugar muffins of grated apple and carrot, banana, oats and ground almonds.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13014_1777239732661_carrot-apple-muffins_1d5d6577.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13014-almas-sargarepas-muffin-egeszseges-uzsonna-cukor-nelkuel
+author: Kifli Kukták
+servings: 12
+prepTime: PT15M
+cookTime: PT40M
+totalTime: PT55M
+cuisine: International
+course: Snack
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 130 g apple
+    quantity: 130
+    unit: g
+    item: apple
+    grams: 130
+    fdcId: 171688
+    matchConfidence: high
+    cooking: baked
+  - raw: 100 g carrot
+    quantity: 100
+    unit: g
+    item: carrot
+    grams: 100
+    fdcId: 170393
+    matchConfidence: high
+    cooking: baked
+  - raw: 90 g banana
+    quantity: 90
+    unit: g
+    item: banana
+    grams: 90
+    fdcId: 173944
+    matchConfidence: high
+    cooking: baked
+  - raw: 100 g gluten-free rolled oats
+    quantity: 100
+    unit: g
+    item: gluten-free rolled oats
+    grams: 100
+    fdcId: 84006136
+    matchConfidence: medium
+    cooking: baked
+  - raw: 50 g ground almonds
+    quantity: 50
+    unit: g
+    item: ground almonds
+    grams: 50
+    fdcId: 83140870
+    matchConfidence: high
+    cooking: baked
+  - raw: 50 g applesauce, unsweetened
+    quantity: 50
+    unit: g
+    item: applesauce
+    note: unsweetened
+    grams: 50
+    fdcId: 171695
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tbsp baking powder
+    quantity: 1
+    unit: tbsp
+    item: baking powder
+    grams: 12
+    milliliters: 14.7868
+    fdcId: 172804
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 75
+    energyKj: 314
+    protein_g: 2.1
+    fat_g: 3.2
+    satFat_g: 0.3
+    carbs_g: 10.4
+    fiber_g: 1.5
+    sugar_g: 3.1
+    sodium_mg: 86
+    availableCarb_g: 8.8
+  glycemic:
+    gi: 50
+    gl: 4
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 89
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 0.9
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 7
+    band: high
+    nrf: 52
+    nr: 59.5
+    lim: 7.6
+    penalties:
+      satFat: 2.3
+      freeSugar: 0.3
+      sodium: 5
+    coverage: 0.9
+    energySources:
+      - name: "gluten-free rolled oats"
+        pct: 42
+      - name: "ground almonds"
+        pct: 34
+      - name: "banana"
+        pct: 9
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 23
+    phosphorus: 12
+    copper: 12
+  processing:
+    minimallyProcessedPct: 97.7
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 4.036
+    ratios:
+      oligos: 0.58
+      fructose: 3.501
+      polyols: 0.246
+      lactose: 0
+    perServing:
+      fructan_g: 0.116
+      gos_g: 0.034
+      excessFructose_g: 0.525
+      lactose_g: 0
+      sorbitol_g: 0.033
+      mannitol_g: 0.017
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Preheat the oven to 180 °C. Prepare a 12-hole muffin tin and line it with paper cases or cut-to-size baking paper.
+2. Core the apple and grate it coarsely; grate the carrot finely. Put both in a medium bowl. Mash the banana with a fork and add it to the bowl.
+3. Add the remaining ingredients: the oats, ground almonds, applesauce and baking powder. Mix the batter thoroughly.
+4. Spoon the batter into the muffin cases and bake at 170–180 °C for about 35–40 minutes. Leave to cool for at least 30 minutes before taking them out of the tin.
+
+## Tips
+
+- Kept in an airtight box, the muffins stay moist for days. They make a great mid-morning snack for school or work.

@@ -1,0 +1,205 @@
+---
+title: Country Bread
+description: Three crusty oval loaves made with an overnight yeast starter, eggs and olive oil.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12405_1777212712230_rustic-country-bread-loaf_0e34863a.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12405-videki-kenyer-ropogos-hazi-cipo-recept
+author: Kifli Kukták
+servings: 30
+prepTime: PT15H
+cookTime: PT25M
+totalTime: PT15H25M
+cuisine: Hungarian
+course: Bread
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 950 g whole-wheat flour (350 g for the starter, 600 g for the dough)
+    quantity: 950
+    unit: g
+    item: whole-wheat flour
+    note: 350 g for the starter, 600 g for the dough
+    grams: 950
+    fdcId: 790085
+    matchConfidence: high
+    cooking: baked
+  - raw: 25 g fresh yeast (10 g for the starter, 15 g for the dough)
+    quantity: 25
+    unit: g
+    item: fresh yeast
+    note: 10 g for the starter, 15 g for the dough
+    grams: 25
+    fdcId: 83170379
+    matchConfidence: high
+    cooking: baked
+  - raw: 1½ tbsp extra virgin olive oil, for the bowl
+    quantity: 1.5
+    unit: tbsp
+    item: extra virgin olive oil
+    note: for the bowl
+    grams: 20.3
+    milliliters: 22.1802
+    fdcId: 171413
+    matchConfidence: high
+    eatenFraction: 0.5
+    cooking: baked
+  - raw: 5 tbsp extra virgin olive oil, for the dough and brushing
+    quantity: 5
+    unit: tbsp
+    item: extra virgin olive oil
+    note: for the dough and brushing
+    grams: 67.5
+    milliliters: 73.934
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 3½ tbsp extra virgin olive oil
+    quantity: 3.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 47.3
+    milliliters: 51.7538
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 50 g honey
+    quantity: 50
+    unit: g
+    item: honey
+    grams: 50
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 3 eggs
+    quantity: 3
+    item: eggs
+    grams: 150
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 3½ tsp salt
+    group: Pantry staples
+    quantity: 3.5
+    unit: tsp
+    item: salt
+    grams: 21
+    milliliters: 17.25122
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+  - raw: 380 ml lukewarm water
+    quantity: 380
+    unit: ml
+    item: lukewarm water
+    grams: 380.7
+    milliliters: 380
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 168
+    energyKj: 701
+    protein_g: 5.7
+    fat_g: 5.5
+    satFat_g: 0.9
+    carbs_g: 24
+    fiber_g: 3.4
+    sugar_g: 1.5
+    sodium_mg: 276
+    availableCarb_g: 20.6
+  glycemic:
+    gi: 69
+    gl: 14
+    giBand: medium
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 100
+  nutriScore:
+    grade: C
+    points: 9
+    category: general
+    version: "2023"
+    coverage: 0.98
+  inflammation:
+    score: 0.1
+    band: neutral
+    method: fii v5
+  balance:
+    score: 3
+    band: low
+    nrf: 20.6
+    nr: 32
+    lim: 11.4
+    penalties:
+      satFat: 2.6
+      freeSugar: 1.6
+      sodium: 7.2
+    coverage: 0.98
+    energySources:
+      - name: "whole-wheat flour"
+        pct: 70
+      - name: "extra virgin olive oil"
+        pct: 22
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 49
+    selenium: 16
+    copper: 16
+    thiamin: 11
+    magnesium: 11
+    niacin: 10
+    phosphorus: 10
+    zinc: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.788
+    ratios:
+      oligos: 1.5
+      fructose: 0.577
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.338
+      gos_g: 0.112
+      excessFructose_g: 0.086
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. For the starter, crumble 10 g yeast into 30 ml lukewarm water and stir until smooth.
+2. Sift 350 g flour into the bowl of a stand mixer, then, mixing on medium speed, gradually add the yeast mixture and another 150 ml lukewarm water. Knead for about 5 minutes until smooth and elastic.
+3. Grease a bowl with 1½ tbsp olive oil, put the dough in it and cover with cling film. Leave to ripen in a warm place for 12–15 hours, or overnight.
+4. Pour 200 ml lukewarm water into the mixer bowl and add the starter, the remaining 600 g flour, 15 g yeast, 5 tbsp olive oil (keep a little back for brushing), the 3½ tbsp olive oil, the honey and the eggs. Knead on high speed for about 7 minutes, until the dough is smooth and slightly sticky. Then add the salt and knead for another 3 minutes.
+5. Dust the work surface with flour, turn the dough out onto it, cover with a clean tea towel and leave to rise for 1 hour, until doubled in size.
+6. Shape the risen dough into a cylinder by hand, divide it into 3 equal parts and shape each into an oval loaf. Place them seam side up on a floured baking tray and leave to rise for another 45 minutes.
+7. Preheat the oven to 240 °C. Brush the risen loaves thinly with the reserved olive oil, put them in the hot oven and bake for 10 minutes. Then lower the temperature to 210 °C and bake for another 15 minutes, until the crust is deep brown and crisp.

@@ -1,0 +1,243 @@
+---
+title: Salmon with Quinoa and Avocado Dip
+description: Oven-baked salmon on fluffy quinoa with dressed rocket and cucumber, finished with a blended avocado, dill and yogurt dip.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_11769_1777027837957_salmon-with-quinoa-and-avocado-dip_6b8c1ecd.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/11769-lazac-quinoaval-es-avokado-martogatossal
+  kcalPerServing: 540
+author: Kifli Kukták
+servings: 2
+prepTime: PT25M
+cookTime: PT15M
+totalTime: PT40M
+cuisine: International
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 200 g salmon fillet
+    quantity: 200
+    unit: g
+    item: salmon fillet
+    grams: 200
+    fdcId: 169813
+    matchConfidence: high
+    cooking: baked
+  - raw: 160 g white quinoa, dry
+    quantity: 160
+    unit: g
+    item: white quinoa
+    note: dry
+    grams: 160
+    fdcId: 86001724
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1/2 avocado
+    quantity: 0.5
+    item: avocado
+    grams: 75
+    fdcId: 171705
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 g dill, fresh
+    quantity: 30
+    unit: g
+    item: dill
+    note: fresh
+    grams: 30
+    fdcId: 172233
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp Greek yogurt
+    quantity: 1
+    unit: tbsp
+    item: Greek yogurt
+    grams: 15
+    milliliters: 14.7868
+    fdcId: 171304
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tbsp extra virgin olive oil
+    quantity: 1
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp lemon juice
+    quantity: 1
+    unit: tbsp
+    item: lemon juice
+    grams: 15.3
+    milliliters: 14.7868
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 100 g rocket
+    quantity: 100
+    unit: g
+    item: rocket
+    grams: 100
+    fdcId: 169387
+    matchConfidence: high
+    cooking: raw
+  - raw: 1/2 cucumber
+    quantity: 0.5
+    item: cucumber
+    grams: 150
+    fdcId: 168409
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 pinches salt
+    quantity: 2
+    unit: pinches
+    item: salt
+    grams: 0.8
+    milliliters: 0.616115
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 pinches ground black pepper
+    quantity: 2
+    unit: pinches
+    item: ground black pepper
+    grams: 0.3
+    milliliters: 0.616115
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 793
+    energyKj: 3318
+    protein_g: 74.4
+    fat_g: 30
+    satFat_g: 5.3
+    carbs_g: 62.6
+    fiber_g: 9.6
+    sugar_g: 6.2
+    sodium_mg: 233
+    availableCarb_g: 53
+  glycemic:
+    gi: 36
+    gl: 19
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 90
+  nutriScore:
+    grade: A
+    points: -4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.2
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.02
+  balance:
+    score: 7
+    band: high
+    nrf: 48.9
+    nr: 53.5
+    lim: 4.6
+    penalties:
+      satFat: 3.3
+      freeSugar: 0
+      sodium: 1.3
+    coverage: 1
+    energySources:
+      - name: "salmon fillet"
+        pct: 44
+      - name: "white quinoa"
+        pct: 36
+      - name: "avocado"
+        pct: 8
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB12: 757
+    niacin: 154
+    selenium: 143
+    manganese: 140
+    pantothenicAcid: 89
+    phosphorus: 84
+    riboflavin: 77
+    copper: 75
+    vitB6: 69
+    thiamin: 67
+    vitK: 66
+    folate: 63
+    magnesium: 62
+    choline: 44
+    potassium: 44
+    zinc: 38
+    vitE: 35
+    iron: 33
+    vitC: 32
+    vitA: 17
+    calcium: 17
+  processing:
+    minimallyProcessedPct: 56.5
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.535
+    ratios:
+      oligos: 0.91
+      fructose: 0.606
+      polyols: 0.376
+      lactose: 0.196
+    perServing:
+      fructan_g: 0.163
+      gos_g: 0.086
+      excessFructose_g: 0.091
+      lactose_g: 0.196
+      sorbitol_g: 0
+      mannitol_g: 0.075
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Soak the quinoa in cold water for 10 minutes. Drain, add it to 300 ml lightly salted boiling water and simmer, covered, over low heat for 15 minutes. Turn off the heat and leave it to stand, covered, for another 15 minutes.
+2. Preheat the oven to 180 °C (top and bottom heat). Pat the salmon dry with kitchen paper and season with salt and ground pepper. Place on a baking tray lined with baking paper and bake for 15 minutes.
+3. For the dip, blend the stoned and peeled avocado half with the dill, yogurt, most of the olive oil and most of the lemon juice, plus a pinch each of salt and pepper.
+4. Wash and dry the rocket, then drizzle with the rest of the olive oil and lemon juice. Add a pinch of salt and toss.
+5. Divide the cooked quinoa between plates and top with the rocket, the baked salmon and the sliced cucumber. Drizzle with the avocado dip, or serve it on the side in a small bowl.
+
+## Tips
+
+- Do not overbake the salmon so it stays juicy: 15 minutes is usually enough for an average fillet.

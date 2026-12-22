@@ -1,0 +1,216 @@
+---
+title: Traditional Hungarian Potato Strudel
+description: A crisp home-style strudel filled with peppery mashed potato and slowly softened onion, brushed with egg and sour cream and baked until golden.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13521_1788466111753_hungarian-potato-strudel_f9d7eb28.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13521-hagyomanyos-krumplis-retes-ropogos-hazi-klasszikus
+author: Kifli Kukták
+servings: 4
+prepTime: PT25M
+cookTime: PT30M
+totalTime: PT55M
+cuisine: Hungarian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 1 kg potatoes
+    group: For the strudel
+    quantity: 1
+    unit: kg
+    item: potatoes
+    grams: 1000
+    fdcId: 170026
+    matchConfidence: high
+    cooking: boiled
+  - raw: 4 sheets whole-wheat filo pastry (about 160 g)
+    group: For the strudel
+    quantity: 4
+    item: sheets whole-wheat filo pastry
+    note: about 160 g
+    grams: 160
+    fdcId: 84006497
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 onions
+    group: For the strudel
+    quantity: 2
+    item: onions
+    grams: 220
+    fdcId: 170000
+    matchConfidence: high
+    cooking: fried
+  - raw: 4½ tbsp extra virgin olive oil
+    group: For the strudel
+    quantity: 4.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 60.7
+    milliliters: 66.5406
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tsp salt
+    group: For the strudel
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp ground black pepper
+    group: For the strudel
+    quantity: 1
+    unit: tsp
+    item: ground black pepper
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: baked
+  - raw: 100 g plant-based sour cream
+    group: For the strudel
+    quantity: 100
+    unit: g
+    item: plant-based sour cream
+    grams: 100
+    fdcId: 82019693
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 egg
+    group: For the strudel
+    quantity: 1
+    item: egg
+    grams: 50
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 500
+    energyKj: 2094
+    protein_g: 12.4
+    fat_g: 18.7
+    satFat_g: 2.8
+    carbs_g: 73.4
+    fiber_g: 7.5
+    sugar_g: 5.1
+    sodium_mg: 848
+    availableCarb_g: 65.8
+  glycemic:
+    gi: 66
+    gl: 43
+    giBand: medium
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 59
+  nutriScore:
+    grade: B
+    points: 2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.22
+  balance:
+    score: 3
+    band: low
+    nrf: 25.9
+    nr: 36.2
+    lim: 10.3
+    penalties:
+      satFat: 2.8
+      freeSugar: 0.1
+      sodium: 7.4
+    coverage: 1
+    energySources:
+      - name: "potatoes"
+        pct: 38
+      - name: "extra virgin olive oil"
+        pct: 27
+      - name: "sheets whole-wheat filo pastry"
+        pct: 24
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB6: 48
+    vitC: 47
+    copper: 44
+    manganese: 41
+    potassium: 24
+    thiamin: 21
+    niacin: 19
+    phosphorus: 19
+    magnesium: 18
+    vitE: 17
+    iron: 16
+    pantothenicAcid: 15
+    vitK: 14
+    selenium: 14
+    riboflavin: 12
+    folate: 11
+    choline: 11
+    zinc: 11
+  processing:
+    minimallyProcessedPct: 97.8
+    ultraProcessedPct: 2.2
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 10.332
+    ratios:
+      oligos: 10.309
+      fructose: 0
+      polyols: 0
+      lactose: 0.045
+    perServing:
+      fructan_g: 1.892
+      gos_g: 0.268
+      excessFructose_g: 0
+      lactose_g: 0.045
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Peel the potatoes, cut into even cubes and boil in lightly salted water for about 15–20 minutes until completely tender. Drain and mash while still warm.
+2. Chop the onions finely. Heat 3 tablespoons of the olive oil in a frying pan, add the onion and cook over medium heat until golden and sweet.
+3. Mix the softened onion with its oil into the mashed potato. Season with the salt and the freshly ground black pepper (traditionally it is generously peppered), stir until smooth and creamy and leave to cool until lukewarm.
+4. Preheat the oven to 190 °C (top and bottom heat) and line a large baking tray with baking paper. Keep the remaining 1½ tablespoons of olive oil ready for brushing.
+5. Spread a sheet of filo on a clean tea towel, brush it thinly with olive oil, then lay 2–3 more sheets on top, brushing each lightly with oil.
+6. Spread the lukewarm peppery potato filling in a strip along the bottom third of the pastry, fold the sides in slightly, then use the tea towel to roll the strudel up tightly.
+7. Place the strudel on the prepared tray. Whisk the egg with the sour cream, brush it generously over the top and sides of the strudel, then prick it in a few places with a fork to let the steam escape.
+8. Bake in the preheated oven for 25–30 minutes until the top is golden and crisp. Leave to rest for 10 minutes before slicing.
+
+## Tips
+
+- The soul of a Hungarian potato strudel is plenty of black pepper, which gives the creamy potato a pleasant warmth.
+- For a richer flavour, stir a little sweet paprika into the fried onion.

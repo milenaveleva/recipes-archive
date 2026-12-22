@@ -1,0 +1,244 @@
+---
+title: Fruit Salad with Gorgonzola
+description: Iceberg lettuce with cantaloupe, strawberries, avocado, Gorgonzola, black olives and walnuts in a creamy orange and honey dressing.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12455_1777214726578_fruit-salad-with-gorgonzola-cheese_28c9ca38.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12455-gyuemoelcssalata-gorgonzolaval
+  kcalPerServing: 485
+author: Kifli Kukták
+servings: 4
+cuisine: Italian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 1 cantaloupe melon (about 600 g flesh)
+    group: Salad
+    quantity: 1
+    item: cantaloupe melon
+    note: about 600 g flesh
+    grams: 600
+    fdcId: 169092
+    matchConfidence: high
+    cooking: raw
+  - raw: 80 g strawberries
+    group: Salad
+    quantity: 80
+    unit: g
+    item: strawberries
+    grams: 80
+    fdcId: 167762
+    matchConfidence: high
+    cooking: raw
+  - raw: 80 g avocado
+    group: Salad
+    quantity: 80
+    unit: g
+    item: avocado
+    grams: 80
+    fdcId: 171705
+    matchConfidence: high
+    cooking: raw
+  - raw: 200 g Gorgonzola
+    group: Salad
+    quantity: 200
+    unit: g
+    item: Gorgonzola
+    grams: 200
+    fdcId: 83120354
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+  - raw: 300 g iceberg lettuce
+    group: Salad
+    quantity: 300
+    unit: g
+    item: iceberg lettuce
+    grams: 300
+    fdcId: 169248
+    matchConfidence: high
+    cooking: raw
+  - raw: 40 g black olives
+    group: Salad
+    quantity: 40
+    unit: g
+    item: black olives
+    grams: 40
+    fdcId: 86000251
+    matchConfidence: high
+    cooking: raw
+  - raw: 40 g walnuts
+    group: Salad
+    quantity: 40
+    unit: g
+    item: walnuts
+    grams: 40
+    fdcId: 170187
+    matchConfidence: medium
+    cooking: raw
+  - raw: 100 ml orange juice
+    group: Orange dressing
+    quantity: 100
+    unit: ml
+    item: orange juice
+    grams: 104.8
+    milliliters: 100
+    fdcId: 169098
+    matchConfidence: high
+    cooking: raw
+  - raw: 35 g honey
+    group: Orange dressing
+    quantity: 35
+    unit: g
+    item: honey
+    grams: 35
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 2½ tbsp extra virgin olive oil
+    group: Orange dressing
+    quantity: 2.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 33.8
+    milliliters: 36.967
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 20 g avocado
+    group: Orange dressing
+    quantity: 20
+    unit: g
+    item: avocado
+    grams: 20
+    fdcId: 171705
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 480
+    energyKj: 2007
+    protein_g: 14.5
+    fat_g: 35.7
+    satFat_g: 12.4
+    carbs_g: 29.3
+    fiber_g: 5.1
+    sugar_g: 24
+    sodium_mg: 714
+    availableCarb_g: 24.3
+  glycemic:
+    gi: 52
+    gl: 13
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 45
+  nutriScore:
+    grade: C
+    points: 4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 5
+    band: moderate
+    nrf: 32.9
+    nr: 56.2
+    lim: 23.3
+    penalties:
+      satFat: 12.9
+      freeSugar: 3.9
+      sodium: 6.5
+    coverage: 0.97
+    energySources:
+      - name: "Gorgonzola"
+        pct: 36
+      - name: "extra virgin olive oil"
+        pct: 16
+      - name: "walnuts"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 94
+    vitA: 46
+    copper: 35
+    vitK: 29
+    folate: 29
+    vitB12: 27
+    manganese: 27
+    riboflavin: 25
+    calcium: 23
+    zinc: 22
+    phosphorus: 21
+    pantothenicAcid: 20
+    vitB6: 19
+    potassium: 17
+    vitE: 16
+    thiamin: 15
+    magnesium: 15
+    niacin: 14
+    iron: 12
+  processing:
+    minimallyProcessedPct: 60.8
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 9.007
+    ratios:
+      oligos: 1.862
+      fructose: 8.076
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.34
+      gos_g: 0.049
+      excessFructose_g: 1.211
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Wash and drain the lettuce, then tear it into smaller pieces into a large salad bowl.
+2. Peel the cantaloupe, strawberries and avocado and cut them into small, even cubes. Crumble or dice the Gorgonzola.
+3. Add the fruit, cheese, black olives and walnuts to the lettuce.
+4. For the dressing, put the orange juice, honey, olive oil and the avocado flesh in a bowl. Blend with a stick blender until creamy and emulsified.
+5. Drizzle the salad with the dressing, toss gently and serve straight away.
+
+## Tips
+
+- Toast the walnuts in a dry frying pan for a few minutes before serving to bring out their flavour.

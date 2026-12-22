@@ -1,0 +1,182 @@
+---
+title: Foolproof Quark Dumplings with Berry Compote
+description: Quick dumplings shaped from chocolate-coated quark bars, rolled in toasted cinnamon breadcrumbs and served with a warm berry compote.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_10266_1787928982073_hungarian-quark-dumplings-with-berry-sauce_c73e38ee.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/10266-elronthtatlan-turogomboc-gyuemoelcsraguval
+  kcalPerServing: 325
+author: Kifli Kukták
+servings: 5
+prepTime: PT15M
+cookTime: PT10M
+totalTime: PT25M
+cuisine: Hungarian
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 5 chocolate-coated quark bars (Magija, 38 g each)
+    group: Main ingredients
+    quantity: 5
+    item: chocolate-coated quark bars
+    note: Magija, 38 g each
+    grams: 190
+    fdcId: 85000070
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+  - raw: 70 g whole-wheat breadcrumbs
+    group: Main ingredients
+    quantity: 70
+    unit: g
+    item: whole-wheat breadcrumbs
+    grams: 70
+    fdcId: 172688
+    matchConfidence: high
+    cooking: fried
+  - raw: 2¾ tbsp extra virgin olive oil
+    group: Main ingredients
+    quantity: 2.75
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 37.5
+    milliliters: 40.6637
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 30 g honey
+    group: Main ingredients
+    quantity: 30
+    unit: g
+    item: honey
+    grams: 30
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 200 g mixed berries
+    group: Main ingredients
+    quantity: 200
+    unit: g
+    item: mixed berries
+    grams: 200
+    fdcId: 9000167
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tbsp honey, to taste
+    group: Main ingredients
+    quantity: 1
+    unit: tbsp
+    item: honey
+    note: to taste
+    grams: 21
+    milliliters: 14.7868
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 222
+    energyKj: 929
+    protein_g: 4.7
+    fat_g: 14.1
+    satFat_g: 4.7
+    carbs_g: 20.6
+    fiber_g: 2.3
+    sugar_g: 13.3
+    sodium_mg: 75
+    availableCarb_g: 18.3
+  glycemic:
+    gi: 60
+    gl: 11
+    giBand: medium
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 74
+  nutriScore:
+    grade: C
+    points: 8
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.4
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: 6.7
+    nr: 26.8
+    lim: 20.1
+    penalties:
+      satFat: 10.6
+      freeSugar: 8
+      sodium: 1.5
+    coverage: 1
+    energySources:
+      - name: "chocolate-coated quark bars"
+        pct: 31
+      - name: "extra virgin olive oil"
+        pct: 30
+      - name: "whole-wheat breadcrumbs"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 27
+    vitE: 14
+    riboflavin: 11
+  processing:
+    minimallyProcessedPct: 84.1
+    ultraProcessedPct: 15.9
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 6.127
+    ratios:
+      oligos: 0.25
+      fructose: 5.393
+      polyols: 0
+      lactose: 1.217
+    perServing:
+      fructan_g: 0.044
+      gos_g: 0.026
+      excessFructose_g: 0.809
+      lactose_g: 1.217
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Put your favourite quark bars in a mixing bowl.
+2. Leave them at room temperature for a few minutes so they soften and are easier to shape.
+3. Mash them with a fork, then shape small balls with wet hands.
+4. Roll them in the toasted breadcrumbs prepared earlier.
+5. Serve with the fruit compote, and with sweetened plant-based sour cream if you like.
+6. Toast the breadcrumbs in a dry pan over medium heat, stirring constantly, until fawn-brown.
+7. When they reach the colour you want, enrich them with the olive oil and season with a little ground cinnamon.
+8. Transfer to a mixing bowl and, once cool, mix in the honey to make them even crunchier.
+9. Bring the frozen or fresh fruit to the boil with a little honey (boil for 2-3 minutes), then leave to cool.
+10. Keep in the fridge until serving.

@@ -1,0 +1,252 @@
+---
+title: French Wild Mushroom Soup with Thyme
+description: Wild mushrooms browned with shallots, garlic and thyme, then simmered in vegetable stock into a fragrant clear soup finished with parsley.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13192_1787414565232_french-wild-mushroom-soup_001e1311.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13192-francia-erdei-gombaleves-kakukkfuvel-aromas-klasszikus
+author: Kifli Kukták
+servings: 4
+prepTime: PT10M
+cookTime: PT20M
+totalTime: PT30M
+cuisine: French
+course: Soup
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 400 g mixed wild mushrooms
+    group: Soup
+    quantity: 400
+    unit: g
+    item: mixed wild mushrooms
+    grams: 400
+    fdcId: 168434
+    matchConfidence: medium
+    cooking: fried
+    proxyOk: true
+  - raw: 3 shallots
+    group: Soup
+    quantity: 3
+    item: shallots
+    grams: 90
+    fdcId: 170499
+    matchConfidence: high
+    cooking: fried
+  - raw: 3 cloves garlic
+    group: Soup
+    quantity: 3
+    unit: cloves
+    item: garlic
+    grams: 9
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 100 ml vegetable broth
+    group: Soup
+    quantity: 100
+    unit: ml
+    item: vegetable broth
+    grams: 100
+    milliliters: 100
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tbsp lemon juice
+    group: Soup
+    quantity: 1
+    unit: tbsp
+    item: lemon juice
+    grams: 15.3
+    milliliters: 14.7868
+    fdcId: 167747
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1000 ml vegetable stock
+    group: Soup
+    quantity: 1000
+    unit: ml
+    item: vegetable stock
+    grams: 934.1
+    milliliters: 1000
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp dried thyme
+    group: Soup
+    quantity: 1
+    unit: tsp
+    item: dried thyme
+    grams: 1
+    milliliters: 4.92892
+    fdcId: 170938
+    matchConfidence: medium
+    cooking: fried
+  - raw: 4 tbsp extra virgin olive oil
+    group: Basics
+    quantity: 4
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 54
+    milliliters: 59.1472
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tsp salt
+    group: Basics
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp black pepper
+    group: Basics
+    quantity: 1
+    unit: tsp
+    item: black pepper
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 15 g parsley, fresh
+    group: To serve
+    quantity: 15
+    unit: g
+    item: parsley
+    note: fresh
+    grams: 15
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 178
+    energyKj: 743
+    protein_g: 4
+    fat_g: 13.9
+    satFat_g: 2
+    carbs_g: 12.1
+    fiber_g: 1.8
+    sugar_g: 5.1
+    sodium_mg: 1349
+    availableCarb_g: 10.3
+  glycemic:
+    gi: 35
+    gl: 3
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: C
+    points: 4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.6
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.33
+  balance:
+    score: 1
+    band: poor
+    nrf: 2
+    nr: 41.4
+    lim: 39.4
+    penalties:
+      satFat: 5.6
+      freeSugar: 0.8
+      sodium: 33
+    coverage: 1
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 67
+      - name: "mixed wild mushrooms"
+        pct: 12
+      - name: "shallots"
+        pct: 9
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 64
+    copper: 63
+    selenium: 48
+    riboflavin: 41
+    pantothenicAcid: 32
+    niacin: 24
+    manganese: 16
+    vitB6: 14
+    vitE: 13
+    thiamin: 13
+    potassium: 13
+    phosphorus: 12
+    zinc: 12
+    vitC: 10
+  processing:
+    minimallyProcessedPct: 92.7
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 17.174
+    ratios:
+      oligos: 14.703
+      fructose: 0.515
+      polyols: 4.428
+      lactose: 0
+    perServing:
+      fructan_g: 2.866
+      gos_g: 0.074
+      excessFructose_g: 0.077
+      lactose_g: 0
+      sorbitol_g: 0.092
+      mannitol_g: 1.679
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Clean the mushrooms with a soft brush or kitchen paper and cut into even, fairly large slices. Peel the shallots and garlic and chop finely.
+2. Get the vegetable stock ready and measure out the broth, olive oil, olive oil and seasonings.
+3. Heat the olive oil in a heavy-based saucepan over medium heat. Add the chopped shallots and cook for 3–4 minutes until translucent and lightly caramelised. Add the garlic and thyme and fry for another minute.
+4. Add the sliced mushrooms and season with salt and pepper to taste. Fry over higher heat for 6–8 minutes, until nicely golden and deeply aromatic.
+5. Pour the broth over the browned mushrooms and let it bubble for 2 minutes to cook off the alcohol and lift the browned bits from the pan. Then pour in the warm vegetable stock.
+6. Turn the heat down low, cover and simmer gently for 15–20 minutes, so the flavours of the mushrooms and herbs fully come together.
+7. Taste the soup and adjust the seasoning with a little salt and freshly ground black pepper if needed.
+8. Ladle the steaming soup with its mushrooms into deep plates. Sprinkle with freshly chopped parsley and serve with toasted sourdough bread or baguette.
+
+## Tips
+
+- For an even richer flavour, use a mix of wild mushrooms (porcini, chanterelle, chestnut mushrooms), or add a little fresh lemon zest at the end of cooking.
+- The soup keeps for 2–3 days in a closed container in the fridge, and the flavours become even more rounded when reheated.

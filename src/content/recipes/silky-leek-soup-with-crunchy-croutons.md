@@ -1,0 +1,194 @@
+---
+title: Silky Leek Soup with Crunchy Croutons
+description: A smooth puréed leek and shallot soup enriched with a little cream and topped with toasted whole-wheat croutons.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12763_1777228363725_creamy-leek-soup-with-croutons_0fb8a4e9.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12763-selymes-porehagyma-kremleves-ropogos-krutonnal
+  kcalPerServing: 210
+author: Kifli Kukták
+servings: 4
+prepTime: PT10M
+cookTime: PT20M
+totalTime: PT30M
+cuisine: French
+course: Soup
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 2 leeks
+    quantity: 2
+    item: leeks
+    grams: 360
+    fdcId: 94967865
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 l vegetable broth
+    quantity: 1
+    unit: l
+    item: vegetable broth
+    grams: 934.1
+    milliliters: 1000
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 shallot
+    quantity: 1
+    item: shallot
+    grams: 40
+    fdcId: 170499
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2¾ tbsp extra virgin olive oil
+    quantity: 2.75
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 37.1
+    milliliters: 40.6637
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 slices whole-wheat sandwich bread
+    quantity: 2
+    item: slices whole-wheat sandwich bread
+    grams: 56
+    fdcId: 172688
+    matchConfidence: medium
+    cooking: baked
+  - raw: 60 ml plant-based cooking cream
+    quantity: 60
+    unit: ml
+    item: plant-based cooking cream
+    grams: 60
+    milliliters: 60
+    fdcId: 82011214
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 pinch black pepper
+    quantity: 1
+    unit: pinch
+    item: black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 pinch salt
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 188
+    energyKj: 786
+    protein_g: 3.9
+    fat_g: 12.4
+    satFat_g: 1.7
+    carbs_g: 16.8
+    fiber_g: 3.3
+    sugar_g: 6.8
+    sodium_mg: 799
+    availableCarb_g: 13.4
+  glycemic:
+    gi: 41
+    gl: 6
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 38
+  nutriScore:
+    grade: B
+    points: 2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.1
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.04
+  balance:
+    score: 3
+    band: low
+    nrf: 22.3
+    nr: 46.5
+    lim: 24.2
+    penalties:
+      satFat: 4.6
+      freeSugar: 1.1
+      sodium: 18.5
+    coverage: 1
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 44
+      - name: "slices whole-wheat sandwich bread"
+        pct: 19
+      - name: "leeks"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitE: 19
+    manganese: 19
+    vitC: 15
+    vitK: 13
+    thiamin: 11
+    copper: 11
+    vitB6: 10
+  processing:
+    minimallyProcessedPct: 62.9
+    ultraProcessedPct: 30.9
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 21.652
+    ratios:
+      oligos: 19.82
+      fructose: 3.664
+      polyols: 0
+      lactose: 0.001
+    perServing:
+      fructan_g: 3.788
+      gos_g: 0.197
+      excessFructose_g: 0.55
+      lactose_g: 0.001
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Remove the outer leaves of the leeks, trim the root end and the dry top, then wash them thoroughly. Peel the shallot and slice it thinly together with the leeks.
+2. Heat the olive oil in a saucepan, add the sliced leek and shallot and soften over medium heat for about 5 minutes. Pour in the vegetable broth and bring to the boil. Lower the heat and simmer for 10–15 minutes, until the leek is completely soft.
+3. While the soup cooks, make the croutons: cut the bread into small cubes. Heat a dry frying pan, add the bread cubes and toast over medium heat until golden on all sides (about 5 minutes).
+4. Take the soup off the heat and blend it completely smooth with a stick blender. Stir in the cooking cream, then season with salt and pepper. Divide between 4 bowls, scatter with the freshly toasted croutons and serve hot.
+
+## Tips
+
+- For an even silkier result, pass the soup through a fine sieve after blending.

@@ -1,0 +1,227 @@
+---
+title: Blueberry Cream Cheese Cookies
+description: Soft, juicy whole-grain spelt cookies with cream cheese, lemon and blueberries, finished with a honey-lemon glaze.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_11635_1777020617702_blueberry-cream-cheese-cookies_f914347f.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/11635-afonyas-kremsajtos-keksz-puha-es-szaftos-desszert
+author: Kifli Kukták
+servings: 20
+prepTime: PT30M
+cookTime: PT15M
+totalTime: PT45M
+cuisine: American
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 100 g plain cream cheese
+    quantity: 100
+    unit: g
+    item: plain cream cheese
+    grams: 100
+    fdcId: 173418
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 egg (medium)
+    quantity: 1
+    item: egg
+    note: medium
+    grams: 50
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 3 tbsp extra virgin olive oil
+    quantity: 3
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 37.5
+    milliliters: 44.3604
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 80 g honey
+    quantity: 80
+    unit: g
+    item: honey
+    grams: 80
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 15 ml lemon juice
+    quantity: 15
+    unit: ml
+    item: lemon juice
+    grams: 15.5
+    milliliters: 15
+    fdcId: 167747
+    matchConfidence: high
+    cooking: baked
+  - raw: 290 g whole-grain spelt flour
+    quantity: 290
+    unit: g
+    item: whole-grain spelt flour
+    grams: 290
+    fdcId: 91003786
+    matchConfidence: medium
+    cooking: baked
+  - raw: 20 g cornstarch
+    quantity: 20
+    unit: g
+    item: cornstarch
+    grams: 20
+    fdcId: 169698
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp baking soda
+    quantity: 1
+    unit: tsp
+    item: baking soda
+    grams: 4.6
+    milliliters: 4.92892
+    fdcId: 175040
+    matchConfidence: medium
+    cooking: baked
+  - raw: 200 g frozen blueberries
+    quantity: 200
+    unit: g
+    item: frozen blueberries
+    grams: 200
+    fdcId: 171711
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 pinch salt
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 tbsp honey
+    group: Glaze
+    quantity: 2
+    unit: tbsp
+    item: honey
+    grams: 42.4
+    milliliters: 29.5736
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 10 ml lemon juice
+    group: Glaze
+    quantity: 10
+    unit: ml
+    item: lemon juice
+    grams: 10.3
+    milliliters: 10
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 117
+    energyKj: 490
+    protein_g: 2.5
+    fat_g: 4.3
+    satFat_g: 1.4
+    carbs_g: 18.3
+    fiber_g: 1.6
+    sugar_g: 6.3
+    sodium_mg: 90
+    availableCarb_g: 16.7
+  glycemic:
+    gi: 58
+    gl: 10
+    giBand: medium
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 37
+  nutriScore:
+    grade: D
+    points: 11
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.2
+    band: neutral
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: 6.1
+    nr: 24
+    lim: 17.9
+    penalties:
+      satFat: 5.9
+      freeSugar: 8.6
+      sodium: 3.3
+    coverage: 1
+    energySources:
+      - name: "whole-grain spelt flour"
+        pct: 44
+      - name: "honey"
+        pct: 16
+      - name: "plain cream cheese"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  processing:
+    minimallyProcessedPct: 85.2
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 2.622
+    ratios:
+      oligos: 0.678
+      fructose: 2.193
+      polyols: 0
+      lactose: 0.178
+    perServing:
+      fructan_g: 0.142
+      gos_g: 0.061
+      excessFructose_g: 0.329
+      lactose_g: 0.178
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Preheat the oven to 170 °C and line a baking tray with baking paper.
+2. In a large bowl, beat the cream cheese, egg, olive oil and honey thoroughly with an electric whisk. Add the lemon juice (and grated lemon zest, if you like) and keep mixing. Then add the spelt flour, cornstarch, baking soda and a pinch of salt and bring together into a dough. Finally, gently fold in the frozen blueberries.
+3. Shape the dough into 20 equal balls, place them on the tray and press the tops down slightly with your fingers. Bake at 170–175 °C for 10–15 minutes, until the edges are lightly golden.
+4. Take them out of the oven and let them cool for at least 20 minutes before serving.
+5. Make a lemon glaze: stir the honey and lemon juice until smooth and drizzle it over the completely cooled cookies.
+6. Store the cookies in an airtight box (ideally in the fridge) and eat them within 3–4 days.
+
+## Tips
+
+- The cookies are still soft when they come out of the oven; they firm up as they cool.

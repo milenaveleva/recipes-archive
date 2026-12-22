@@ -1,0 +1,236 @@
+---
+title: Mexican Frijoles Refritos with Tortilla Chips
+description: Silky, cumin-spiced refried black beans mashed in the pan with onion and garlic, finished with lime and crumbled feta and served with crisp tortilla chips.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_14391_1791424983838_mexican-refried-black-beans-with-tortilla-chips_319ddad5.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/14391-mexikoi-frijoles-refritos-kremes-babkrem-tortillachipsszel
+author: Kifli Kukták
+servings: 4
+prepTime: PT10M
+cookTime: PT15M
+totalTime: PT25M
+cuisine: Mexican
+course: Appetizer
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 66 g black beans, dry
+    group: Main ingredients
+    quantity: 66
+    unit: g
+    item: black beans
+    note: dry
+    grams: 66
+    fdcId: 175186
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 onion
+    group: Main ingredients
+    quantity: 1
+    item: onion
+    grams: 110
+    fdcId: 170000
+    matchConfidence: high
+    cooking: fried
+  - raw: 3 cloves garlic
+    group: Main ingredients
+    quantity: 3
+    unit: cloves
+    item: garlic
+    grams: 9
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 200 g tortilla chips
+    group: Main ingredients
+    quantity: 200
+    unit: g
+    item: tortilla chips
+    grams: 200
+    fdcId: 9000131
+    matchConfidence: medium
+    cooking: raw
+  - raw: 80 g feta
+    group: Main ingredients
+    quantity: 80
+    unit: g
+    item: feta
+    grams: 80
+    fdcId: 87000108
+    matchConfidence: medium
+    cooking: raw
+  - raw: 3½ tbsp extra virgin olive oil
+    group: Pantry and spices
+    quantity: 3.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 47.3
+    milliliters: 51.7538
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tsp ground cumin
+    group: Pantry and spices
+    quantity: 1
+    unit: tsp
+    item: ground cumin
+    grams: 2.1
+    milliliters: 4.92892
+    fdcId: 170923
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tsp salt
+    group: Pantry and spices
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 pinch ground black pepper
+    group: Pantry and spices
+    quantity: 1
+    unit: pinch
+    item: ground black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: fried
+  - raw: juice of 1 lime
+    group: Pantry and spices
+    quantity: 1
+    item: juice of lime
+    grams: 30
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 482
+    energyKj: 2019
+    protein_g: 11
+    fat_g: 29.1
+    satFat_g: 6
+    carbs_g: 45.8
+    fiber_g: 5
+    sugar_g: 1.7
+    sodium_mg: 1141
+    availableCarb_g: 40.8
+  glycemic:
+    gi: 40
+    gl: 16
+    giBand: low
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 72
+  nutriScore:
+    grade: D
+    points: 13
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.1
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.26
+  balance:
+    score: 2
+    band: poor
+    nrf: 8.8
+    nr: 25.3
+    lim: 16.5
+    penalties:
+      satFat: 6.2
+      freeSugar: 0.1
+      sodium: 10.3
+    coverage: 1
+    energySources:
+      - name: "tortilla chips"
+        pct: 52
+      - name: "extra virgin olive oil"
+        pct: 22
+      - name: "black beans"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitE: 27
+    riboflavin: 16
+    iron: 16
+    magnesium: 15
+    copper: 15
+    vitB12: 14
+    thiamin: 12
+    phosphorus: 12
+    manganese: 12
+    folate: 11
+    vitB6: 10
+    calcium: 10
+  processing:
+    minimallyProcessedPct: 37
+    ultraProcessedPct: 51.8
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 8.012
+    ratios:
+      oligos: 7.988
+      fructose: 0.041
+      polyols: 0
+      lactose: 0.006
+    perServing:
+      fructan_g: 1.479
+      gos_g: 0.247
+      excessFructose_g: 0.006
+      lactose_g: 0.006
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Soak the black beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
+2. Finely chop the onion and garlic cloves. Heat the olive oil in a deep frying pan or saucepan over medium heat.
+3. Add the chopped onion and cook for 4–5 minutes until translucent and soft. Stir in the crushed garlic and the ground cumin and fry for another minute until fragrant.
+4. Pour the black beans into the pan with their own liquid (or a little water). Season with salt and pepper to taste. Bring to the boil, then simmer gently over low heat for about 8–10 minutes so the flavours come together and the beans soften.
+5. Mash the beans thoroughly in the pan with a potato masher or fork until thick, creamy and rustic (add a little warm water if needed to get a perfectly creamy texture). Keep frying, stirring, for another 2–3 minutes until it comes away from the sides of the pan.
+6. Spoon the warm, silky bean purée into a bowl, drizzle with fresh lime juice, crumble the salty feta on top and serve straight away with crisp tortilla chips.
+
+## Tips
+
+- Avocado oil works just as well as olive oil for frying the beans.
+- For extra freshness, sprinkle the top with finely chopped red onion or fresh coriander when serving.

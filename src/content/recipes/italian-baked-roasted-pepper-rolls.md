@@ -1,0 +1,281 @@
+---
+title: Italian Baked Roasted Pepper Rolls
+description: Strips of roasted red pepper rolled around an olive, caper and Parmesan crumb filling with mozzarella, baked on a tomato sauce until bubbling.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_14344_1791299138238_italian-baked-stuffed-pepper-rolls-involtini_dd955ece.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/14344-olasz-tepsis-suelt-paprikatekercs-mediterran-vacsora
+author: Kifli Kukták
+servings: 4
+prepTime: PT25M
+cookTime: PT25M
+totalTime: PT50M
+cuisine: Italian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 4 red bell peppers
+    group: Rolls and sauce
+    quantity: 4
+    item: red bell peppers
+    grams: 800
+    fdcId: 2258590
+    matchConfidence: high
+    cooking: baked
+  - raw: 200 g mozzarella
+    group: Rolls and sauce
+    quantity: 200
+    unit: g
+    item: mozzarella
+    grams: 200
+    fdcId: 170845
+    matchConfidence: medium
+    cooking: baked
+  - raw: 60 g whole-wheat breadcrumbs
+    group: Rolls and sauce
+    quantity: 60
+    unit: g
+    item: whole-wheat breadcrumbs
+    grams: 60
+    fdcId: 172688
+    matchConfidence: high
+    cooking: baked
+  - raw: 40 g Parmesan, grated
+    group: Rolls and sauce
+    quantity: 40
+    unit: g
+    item: Parmesan
+    note: grated
+    grams: 40
+    fdcId: 170848
+    matchConfidence: medium
+    cooking: baked
+  - raw: 50 g olives
+    group: Rolls and sauce
+    quantity: 50
+    unit: g
+    item: olives
+    grams: 50
+    fdcId: 169094
+    matchConfidence: high
+    cooking: baked
+  - raw: 20 g capers
+    group: Rolls and sauce
+    quantity: 20
+    unit: g
+    item: capers
+    grams: 20
+    fdcId: 85014282
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 cloves garlic
+    group: Rolls and sauce
+    quantity: 2
+    unit: cloves
+    item: garlic
+    grams: 6
+    fdcId: 169230
+    matchConfidence: high
+    cooking: baked
+  - raw: 10 g basil, fresh
+    group: Rolls and sauce
+    quantity: 10
+    unit: g
+    item: basil
+    note: fresh
+    grams: 10
+    fdcId: 172232
+    matchConfidence: high
+    cooking: raw
+  - raw: 200 g canned chopped tomatoes
+    group: Rolls and sauce
+    quantity: 200
+    unit: g
+    item: canned chopped tomatoes
+    grams: 200
+    fdcId: 170501
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tbsp extra virgin olive oil
+    group: Pantry
+    quantity: 2
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp salt
+    group: Pantry
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 pinch ground black pepper
+    group: Pantry
+    quantity: 1
+    unit: pinch
+    item: ground black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp dried oregano
+    group: Pantry
+    quantity: 1
+    unit: tsp
+    item: dried oregano
+    grams: 1
+    milliliters: 4.92892
+    fdcId: 171328
+    matchConfidence: medium
+    cooking: baked
+  - raw: 4 slices whole-wheat bread, to serve
+    group: To serve
+    quantity: 4
+    item: slices whole-wheat bread
+    note: to serve
+    grams: 160
+    fdcId: 172688
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 476
+    energyKj: 1992
+    protein_g: 24.5
+    fat_g: 23.9
+    satFat_g: 10.1
+    carbs_g: 43.7
+    fiber_g: 7.1
+    sugar_g: 13.1
+    sodium_mg: 1451
+    availableCarb_g: 34.6
+  glycemic:
+    gi: 45
+    gl: 16
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 59
+  nutriScore:
+    grade: C
+    points: 4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.5
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.13
+  balance:
+    score: 9
+    band: excellent
+    nrf: 88.7
+    nr: 113.5
+    lim: 24.7
+    penalties:
+      satFat: 10.6
+      freeSugar: 0.9
+      sodium: 13.3
+    coverage: 1
+    energySources:
+      - name: "mozzarella"
+        pct: 31
+      - name: "slices whole-wheat bread"
+        pct: 21
+      - name: "extra virgin olive oil"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 274
+    manganese: 71
+    vitB6: 48
+    vitA: 47
+    selenium: 46
+    vitE: 44
+    riboflavin: 44
+    copper: 41
+    calcium: 39
+    phosphorus: 35
+    thiamin: 32
+    niacin: 32
+    vitK: 30
+    zinc: 30
+    folate: 29
+    vitB12: 29
+    pantothenicAcid: 23
+    iron: 22
+    magnesium: 22
+    potassium: 17
+  processing:
+    minimallyProcessedPct: 24.9
+    ultraProcessedPct: 29.1
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 6.836
+    ratios:
+      oligos: 2.208
+      fructose: 5.368
+      polyols: 0.356
+      lactose: 0.017
+    perServing:
+      fructan_g: 0.415
+      gos_g: 0.109
+      excessFructose_g: 0.805
+      lactose_g: 0.017
+      sorbitol_g: 0.071
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Preheat the oven to 200 °C. Wash the peppers, halve them lengthways and remove the seeds and ribs. Lay the halves cut side down on a baking tray lined with baking paper and roast for about 15–20 minutes, until the skins blister and char slightly.
+2. Take the peppers out of the oven, put them in a bowl and cover with film for 10 minutes so the steam loosens the skins, then carefully peel off the thin skin. Cut each pepper half lengthways into 2–3 wide strips.
+3. In a bowl, mix the breadcrumbs, the chopped olives, the rinsed and chopped capers, the crushed garlic, half the grated Parmesan, the dried oregano and half the chopped basil. Season with a little salt and black pepper and mix in 1 tablespoon of olive oil.
+4. Spoon some of the seasoned crumb filling onto the bottom third of each roasted pepper strip, add a small piece of mozzarella and roll up tightly.
+5. Spread the chopped tomatoes over the bottom of a medium ovenproof dish and season with salt, pepper, a pinch of oregano and 1 tablespoon of olive oil. Arrange the pepper rolls seam side down on the tomato sauce, snugly side by side.
+6. Tear the remaining mozzarella over the rolls, sprinkle with the remaining Parmesan, drizzle with the rest of the olive oil and bake at 190 °C for 20–25 minutes, until the cheese is golden and bubbling. Scatter with fresh basil leaves before serving and serve with whole-wheat bread.
+
+## Tips
+
+- To save time, you can leave the skins on if you choose thin-skinned kapia peppers; then simply soften the strips in a pan or on a grill for a few minutes.
+- Toasted pine nuts make the filling even more characterful.

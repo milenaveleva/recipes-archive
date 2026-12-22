@@ -1,0 +1,240 @@
+---
+title: Crispy Chickpea Bowl with Halloumi
+description: Smoky pan-crisped chickpeas and golden halloumi over a quick tzatziki with cherry tomatoes.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13099_1786017825941_crispy-chickpea-halloumi-bowl_5ae5cb3a.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13099-ropogos-csicseriborso-tal-halloumival-15-perces-vacsora
+author: Kifli Kukták
+servings: 2
+cuisine: Mediterranean
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 86 g chickpeas, dry
+    group: Main ingredients
+    quantity: 86
+    unit: g
+    item: chickpeas
+    note: dry
+    grams: 86
+    fdcId: 173756
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 225 g halloumi
+    group: Main ingredients
+    quantity: 225
+    unit: g
+    item: halloumi
+    grams: 225
+    fdcId: 84002466
+    matchConfidence: medium
+    cooking: fried
+  - raw: 200 g cherry tomatoes
+    group: Main ingredients
+    quantity: 200
+    unit: g
+    item: cherry tomatoes
+    grams: 200
+    fdcId: 84009190
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 cucumber
+    group: Main ingredients
+    quantity: 1
+    item: cucumber
+    grams: 300
+    fdcId: 168409
+    matchConfidence: high
+    cooking: raw
+  - raw: 200 g Greek yogurt
+    group: Main ingredients
+    quantity: 200
+    unit: g
+    item: Greek yogurt
+    grams: 200
+    fdcId: 171304
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tbsp extra virgin olive oil
+    group: Seasoning
+    quantity: 2
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 cloves garlic
+    group: Seasoning
+    quantity: 2
+    unit: cloves
+    item: garlic
+    grams: 6
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp smoked paprika
+    group: Seasoning
+    quantity: 1
+    unit: tsp
+    item: smoked paprika
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 9000108
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 pinch salt
+    group: Seasoning
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 pinch black pepper
+    group: Seasoning
+    quantity: 1
+    unit: pinch
+    item: black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: fried
+nutrition:
+  perServing:
+    energyKcal: 777
+    energyKj: 3252
+    protein_g: 43.1
+    fat_g: 49.1
+    satFat_g: 23.9
+    carbs_g: 44.3
+    fiber_g: 8.2
+    sugar_g: 15.9
+    sodium_mg: 1368
+    availableCarb_g: 36
+  glycemic:
+    gi: 25
+    gl: 9
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 61
+  nutriScore:
+    grade: B
+    points: 2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.21
+  balance:
+    score: 2
+    band: poor
+    nrf: 20
+    nr: 43.1
+    lim: 23
+    penalties:
+      satFat: 15.4
+      freeSugar: 0
+      sodium: 7.7
+    coverage: 1
+    energySources:
+      - name: "halloumi"
+        pct: 45
+      - name: "chickpeas"
+        pct: 21
+      - name: "extra virgin olive oil"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 93
+    calcium: 73
+    phosphorus: 73
+    selenium: 62
+    riboflavin: 52
+    vitB12: 52
+    zinc: 46
+    copper: 42
+    folate: 37
+    vitC: 35
+    vitK: 31
+    vitA: 30
+    pantothenicAcid: 29
+    magnesium: 25
+    vitB6: 24
+    thiamin: 21
+    potassium: 20
+    vitE: 19
+    iron: 17
+    choline: 12
+  processing:
+    minimallyProcessedPct: 55.5
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 9.979
+    ratios:
+      oligos: 6.148
+      fructose: 3.157
+      polyols: 0.772
+      lactose: 3.733
+    perServing:
+      fructan_g: 1.083
+      gos_g: 0.489
+      excessFructose_g: 0.474
+      lactose_g: 3.733
+      sorbitol_g: 0.004
+      mannitol_g: 0.15
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
+2. Grate the cucumber and squeeze out the excess liquid. Mix with the Greek yogurt, crushed garlic, a little olive oil, salt and pepper. Chill until serving.
+3. Halve the cherry tomatoes and slice the halloumi about 1 cm thick.
+4. Pat the chickpeas dry. Heat a little olive oil in a frying pan, add the chickpeas and sprinkle with the smoked paprika, salt and pepper. Fry for 5–7 minutes until golden and crisp, then tip into a bowl.
+5. In the same pan, fry the halloumi slices for 2 minutes per side until nicely browned.
+6. Divide the tzatziki between plates, top with the crispy chickpeas, the halloumi and the cherry tomatoes. Drizzle with a little olive oil and serve straight away.
+
+## Tips
+
+- For even crisper chickpeas, roast them in the oven or an air fryer at 200 °C for 15 minutes.

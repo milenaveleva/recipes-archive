@@ -1,0 +1,262 @@
+---
+title: Mediterranean Roasted Peppers with Feta and Olives
+description: Kápia and yellow peppers roasted in one tray with red onion, garlic, cherry tomatoes and olives under chunks of feta, finished with fresh basil.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13246_1787601834000_baked-mediterranean-peppers-with-feta-and-olives_be7a50e4.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13246-mediterran-tepsis-suelt-paprika-fetaval-nyari-izek
+author: Kifli Kukták
+servings: 4
+prepTime: PT15M
+cookTime: PT30M
+totalTime: PT45M
+cuisine: Mediterranean
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 3 red kápia peppers
+    group: Main ingredients
+    quantity: 3
+    item: red kápia peppers
+    grams: 450
+    fdcId: 2258590
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 yellow bell peppers
+    group: Main ingredients
+    quantity: 2
+    item: yellow bell peppers
+    grams: 360
+    fdcId: 2258589
+    matchConfidence: high
+    cooking: baked
+  - raw: 200 g feta
+    group: Main ingredients
+    quantity: 200
+    unit: g
+    item: feta
+    grams: 200
+    fdcId: 87000108
+    matchConfidence: medium
+    cooking: baked
+  - raw: 250 g cherry tomatoes
+    group: Main ingredients
+    quantity: 250
+    unit: g
+    item: cherry tomatoes
+    grams: 250
+    fdcId: 84009190
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 red onions
+    group: Main ingredients
+    quantity: 2
+    item: red onions
+    grams: 220
+    fdcId: 170000
+    matchConfidence: high
+    cooking: baked
+  - raw: 4 cloves garlic
+    group: Main ingredients
+    quantity: 4
+    unit: cloves
+    item: garlic
+    grams: 12
+    fdcId: 169230
+    matchConfidence: high
+    cooking: baked
+  - raw: 100 g pitted black olives
+    group: Main ingredients
+    quantity: 100
+    unit: g
+    item: pitted black olives
+    grams: 100
+    fdcId: 86000251
+    matchConfidence: high
+    cooking: baked
+  - raw: 4 tbsp extra virgin olive oil
+    group: Seasoning and oil
+    quantity: 4
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 54
+    milliliters: 59.1472
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tbsp dried oregano
+    group: Seasoning and oil
+    quantity: 1
+    unit: tbsp
+    item: dried oregano
+    grams: 3
+    milliliters: 14.7868
+    fdcId: 171328
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp fine salt
+    group: Seasoning and oil
+    quantity: 1
+    unit: tsp
+    item: fine salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp ground black pepper
+    group: Seasoning and oil
+    quantity: 1
+    unit: tsp
+    item: ground black pepper
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: baked
+  - raw: 10 g basil, fresh
+    group: To serve
+    quantity: 10
+    unit: g
+    item: basil
+    note: fresh
+    grams: 10
+    fdcId: 172232
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 395
+    energyKj: 1654
+    protein_g: 12
+    fat_g: 29.4
+    satFat_g: 9.8
+    carbs_g: 24.9
+    fiber_g: 6.5
+    sugar_g: 13.3
+    sodium_mg: 1677
+    availableCarb_g: 17.7
+  glycemic:
+    gi: 17
+    gl: 3
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.8
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.47
+  balance:
+    score: 9
+    band: excellent
+    nrf: 89.5
+    nr: 120.3
+    lim: 30.9
+    penalties:
+      satFat: 12.4
+      freeSugar: 0
+      sodium: 18.4
+    coverage: 0.94
+    energySources:
+      - name: "feta"
+        pct: 34
+      - name: "extra virgin olive oil"
+        pct: 30
+      - name: "pitted black olives"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 290
+    riboflavin: 53
+    vitB6: 51
+    vitE: 38
+    vitA: 29
+    vitK: 27
+    manganese: 27
+    folate: 25
+    iron: 23
+    calcium: 21
+    phosphorus: 21
+    copper: 21
+    pantothenicAcid: 20
+    vitB12: 19
+    zinc: 19
+    thiamin: 18
+    niacin: 17
+    potassium: 16
+    selenium: 15
+    magnesium: 12
+  processing:
+    minimallyProcessedPct: 55
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 12.982
+    ratios:
+      oligos: 12.081
+      fructose: 1.43
+      polyols: 0.357
+      lactose: 0.015
+    perServing:
+      fructan_g: 2.299
+      gos_g: 0.117
+      excessFructose_g: 0.214
+      lactose_g: 0.015
+      sorbitol_g: 0.071
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Preheat the oven to 200 °C (top and bottom heat). Wash and deseed the kápia and yellow peppers, then cut them into thick 2–3 cm strips or rustic chunks.
+2. Peel the red onions and cut into thick wedges. Peel the garlic cloves and flatten them with the blade of a knife. Wash the cherry tomatoes and leave them whole, halving any larger ones.
+3. Spread the pepper strips, onion wedges, garlic, cherry tomatoes and pitted olives evenly in a large baking tray or ovenproof dish.
+4. Drizzle the vegetables generously with the extra virgin olive oil, sprinkle with the dried oregano, fine salt and freshly ground black pepper, then toss well with your hands or a wooden spoon so the seasoned oil coats every piece.
+5. Cut the feta into thick slices or break it into large rustic chunks and arrange on top of the seasoned vegetables. Drizzle a little more olive oil over the feta too.
+6. Put the tray in the preheated oven and roast at 200 °C for about 25–30 minutes, until the peppers are soft and lightly caramelised at the edges and the feta is golden on top.
+7. Take the hot tray out of the oven and leave to rest for 2–3 minutes. Scatter over the fresh basil leaves and serve with fresh, crusty sourdough bread or ciabatta.
+
+## Tips
+
+- If you like it spicy, sprinkle a pinch of chilli flakes into the tray before roasting.
+- The seasoned tomato and olive oil juices in the tray are perfect for dipping, so serve it with fresh bread.

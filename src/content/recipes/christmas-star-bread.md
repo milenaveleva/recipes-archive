@@ -1,0 +1,144 @@
+---
+title: Christmas Star Bread
+description: "A puff pastry star filled with pizza sauce, twisted into spirals and brushed with egg: a quick festive appetiser."
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_10242_1775308129244_christmas-pizza-star-pastry_d803e3fa.png
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/10242-karacsonyi-csillag
+  kcalPerServing: 285
+author: ManóMenü
+servings: 4
+prepTime: PT15M
+cookTime: PT15M
+totalTime: PT30M
+cuisine: International
+course: Appetizer
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 275 g puff pastry
+    group: Main ingredients
+    quantity: 275
+    unit: g
+    item: puff pastry
+    grams: 275
+    fdcId: 172790
+    matchConfidence: medium
+    cooking: baked
+  - raw: 3 tbsp pizza sauce
+    group: Main ingredients
+    quantity: 3
+    unit: tbsp
+    item: pizza sauce
+    grams: 45
+    milliliters: 44.3604
+    fdcId: 172880
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 egg yolk
+    group: Main ingredients
+    quantity: 1
+    item: egg yolk
+    grams: 17
+    fdcId: 172184
+    matchConfidence: high
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 399
+    energyKj: 1668
+    protein_g: 5.9
+    fat_g: 27.5
+    satFat_g: 7.1
+    carbs_g: 32.1
+    fiber_g: 1.3
+    sugar_g: 1
+    sodium_mg: 212
+    availableCarb_g: 30.9
+  glycemic:
+    gi: 54
+    gl: 17
+    giBand: low
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: D
+    points: 16
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.9
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -1.2
+    nr: 10.1
+    lim: 11.3
+    penalties:
+      satFat: 8.9
+      freeSugar: 0.1
+      sodium: 2.3
+    coverage: 0.87
+    energySources:
+      - name: "puff pastry"
+        pct: 95
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 35
+    thiamin: 24
+    folate: 23
+    niacin: 19
+    riboflavin: 17
+    manganese: 16
+    iron: 11
+    copper: 11
+  processing:
+    minimallyProcessedPct: 3.4
+    ultraProcessedPct: 95
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.744
+    ratios:
+      oligos: 1.743
+      fructose: 0
+      polyols: 0
+      lactose: 0.003
+    perServing:
+      fructan_g: 0.306
+      gos_g: 0.197
+      excessFructose_g: 0
+      lactose_g: 0.003
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Fold the puff pastry in half and cut out 2 rounds using a small plate as a guide.
+2. Spread one round with the pizza sauce and lay the other on top. Stand a water glass in the centre and cut the pastry into 16 equal wedges, starting only from the edge of the glass.
+3. Twist the wedges in pairs facing each other into spirals and press the ends together.
+4. Brush with beaten egg yolk and bake at the temperature and for the time given on the pastry packet. It is worth shaping and twisting the star directly on the baking paper so it is easy to move onto the tray.

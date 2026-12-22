@@ -1,0 +1,152 @@
+---
+title: Quick Apricot Sorbet with Vanilla
+description: "A three-ingredient sorbet: frozen ripe apricots blended with vanilla and honey until smooth, served straight away with fresh mint."
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_11952_1777034893546_quick-apricot-sorbet-with-vanilla_b8158ebc.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/11952-gyors-sargabarack-sorbet-vaniliaval
+  kcalPerServing: 85
+author: Kifli Kukták
+servings: 4
+prepTime: PT10M
+totalTime: PT10M
+cuisine: International
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 500 g apricots (fresh or frozen)
+    group: Ingredients
+    quantity: 500
+    unit: g
+    item: apricots
+    note: fresh or frozen
+    grams: 500
+    fdcId: 171697
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 1 tsp vanilla extract (or 1 vanilla pod)
+    group: Ingredients
+    quantity: 1
+    unit: tsp
+    item: vanilla extract
+    note: or 1 vanilla pod
+    grams: 4.2
+    milliliters: 4.92892
+    fdcId: 173471
+    matchConfidence: high
+    cooking: raw
+  - raw: 80 g honey
+    group: Ingredients
+    quantity: 80
+    unit: g
+    item: honey
+    grams: 80
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 g mint, fresh, to garnish
+    group: Ingredients
+    quantity: 2
+    unit: g
+    item: mint
+    note: fresh, to garnish
+    grams: 2
+    fdcId: 173475
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 124
+    energyKj: 519
+    protein_g: 1.8
+    fat_g: 0.5
+    satFat_g: 0
+    carbs_g: 30.6
+    fiber_g: 2.6
+    sugar_g: 28.1
+    sodium_mg: 2
+    availableCarb_g: 28
+  glycemic:
+    gi: 53
+    gl: 15
+    giBand: low
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 100
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 19.5
+    nr: 50.9
+    lim: 31.4
+    penalties:
+      satFat: 0.1
+      freeSugar: 31.1
+      sodium: 0.1
+    coverage: 1
+    energySources:
+      - name: "honey"
+        pct: 49
+      - name: "apricots"
+        pct: 48
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 14
+    vitA: 13
+    copper: 12
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 7.73
+    ratios:
+      oligos: 1.619
+      fructose: 6.92
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.275
+      gos_g: 0.049
+      excessFructose_g: 1.038
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Use well-ripened fruit for the sorbet. Wash and stone the apricots. Cut each apricot into eight and put them in a freezer bag. Put them in the freezer and let them freeze completely.
+2. Apricots prepared this way can be turned into a quick sorbet at any time. Put the frozen apricots in a blender with the vanilla extract and the honey. If the mixture is too tart, add a little more honey to taste. Blend until smooth and serve immediately, garnished with fresh mint.

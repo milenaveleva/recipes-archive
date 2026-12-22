@@ -1,0 +1,217 @@
+---
+title: Blueberry Yogurt Cake
+description: A wholesome fitness-style cake of whole-grain spelt flour and oats, sweetened with honey and dotted with blueberries.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12041_1777040823564_blueberry-yogurt-cake-with-spelt-and-oats_94f3a91e.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12041-afonyas-joghurtos-suetemeny-egeszseges-fitnesz-recept
+  kcalPerServing: 315
+author: Kifli Kukták
+servings: 6
+prepTime: PT15M
+cookTime: PT45M
+totalTime: PT1H
+cuisine: International
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 130 g whole-grain spelt flour
+    group: Ingredients
+    quantity: 130
+    unit: g
+    item: whole-grain spelt flour
+    grams: 130
+    fdcId: 84004004
+    matchConfidence: medium
+    cooking: baked
+  - raw: 150 g rolled oats
+    group: Ingredients
+    quantity: 150
+    unit: g
+    item: rolled oats
+    grams: 150
+    fdcId: 89000153
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tsp baking powder
+    group: Ingredients
+    quantity: 2
+    unit: tsp
+    item: baking powder
+    grams: 9.2
+    milliliters: 9.85784
+    fdcId: 83170355
+    matchConfidence: high
+    cooking: baked
+  - raw: 60 ml oat milk, unsweetened
+    group: Ingredients
+    quantity: 60
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 61.8
+    milliliters: 60
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: baked
+  - raw: 200 g plain yogurt
+    group: Ingredients
+    quantity: 200
+    unit: g
+    item: plain yogurt
+    grams: 200
+    fdcId: 81013025
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 eggs
+    group: Ingredients
+    quantity: 2
+    item: eggs
+    grams: 100
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 70 g honey
+    group: Ingredients
+    quantity: 70
+    unit: g
+    item: honey
+    grams: 70
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tbsp sunflower oil
+    group: Ingredients
+    quantity: 2
+    unit: tbsp
+    item: sunflower oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 81014026
+    matchConfidence: high
+    cooking: baked
+  - raw: 100 g frozen blueberries
+    group: Ingredients
+    quantity: 100
+    unit: g
+    item: frozen blueberries
+    grams: 100
+    fdcId: 171711
+    matchConfidence: high
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 309
+    energyKj: 1292
+    protein_g: 10.2
+    fat_g: 9.9
+    satFat_g: 2.1
+    carbs_g: 47.9
+    fiber_g: 4.9
+    sugar_g: 13.6
+    sodium_mg: 226
+    availableCarb_g: 43
+  glycemic:
+    gi: 61
+    gl: 26
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 98
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0
+    band: neutral
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 19.6
+    nr: 32.3
+    lim: 12.7
+    penalties:
+      satFat: 3.4
+      freeSugar: 6.2
+      sodium: 3.2
+    coverage: 1
+    energySources:
+      - name: "rolled oats"
+        pct: 31
+      - name: "whole-grain spelt flour"
+        pct: 24
+      - name: "sunflower oil"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 39
+    phosphorus: 22
+    selenium: 21
+    copper: 19
+    vitE: 15
+    magnesium: 15
+    iron: 13
+    zinc: 11
+    riboflavin: 10
+  processing:
+    minimallyProcessedPct: 98.5
+    ultraProcessedPct: 1.5
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 5.431
+    ratios:
+      oligos: 1.584
+      fructose: 4.146
+      polyols: 0
+      lactose: 0.985
+    perServing:
+      fructan_g: 0.301
+      gos_g: 0.174
+      excessFructose_g: 0.622
+      lactose_g: 0.985
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Preheat the oven to 180 °C. Line a baking tin of about 10 x 15 cm with baking paper.
+2. In a large bowl, mix the spelt flour with the oats and the baking powder. Add the oat milk, yogurt, the 2 eggs, the honey and the 2 tbsp oil, then stir everything into a smooth batter. Finally, gently fold in the frozen blueberries and pour the batter into the prepared tin.
+3. Put the tin in the preheated oven and bake at 175-180 °C for about 40-45 minutes.
+4. Let the baked cake cool, then cut into squares and serve.

@@ -1,0 +1,176 @@
+---
+title: Chocolate-Dipped Raspberry Ice Lollies
+description: Smooth raspberry and honey ice lollies double-dipped in white and dark chocolate.
+imageUrl: https://cdn.kifli.hu/images/meals/large/13049-1783431039412.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13049-csokoladeba-martott-malnas-palcikas-jegkrem
+author: Kifli Kukták
+servings: 4
+cuisine: International
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 300 g frozen raspberries
+    quantity: 300
+    unit: g
+    item: frozen raspberries
+    grams: 300
+    fdcId: 167755
+    matchConfidence: high
+    cooking: boiled
+  - raw: 80 ml water
+    quantity: 80
+    unit: ml
+    item: water
+    grams: 80
+    milliliters: 80
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 60 g honey
+    quantity: 60
+    unit: g
+    item: honey
+    grams: 60
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: 200 g white chocolate (about 40 % stays on the lollies)
+    quantity: 200
+    unit: g
+    item: white chocolate
+    note: about 40 % stays on the lollies
+    grams: 200
+    fdcId: 167571
+    matchConfidence: medium
+    eatenFraction: 0.4
+    cooking: raw
+  - raw: 200 g dark chocolate (about 40 % stays on the lollies)
+    quantity: 200
+    unit: g
+    item: dark chocolate
+    note: about 40 % stays on the lollies
+    grams: 200
+    fdcId: 170272
+    matchConfidence: high
+    eatenFraction: 0.4
+    cooking: raw
+  - raw: 3 tbsp rapeseed oil
+    quantity: 3
+    unit: tbsp
+    item: rapeseed oil
+    grams: 40
+    milliliters: 44.3604
+    fdcId: 84006159
+    matchConfidence: medium
+    eatenFraction: 0.4
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 344
+    energyKj: 1440
+    protein_g: 3.3
+    fat_g: 18.6
+    satFat_g: 8.6
+    carbs_g: 43.6
+    fiber_g: 6.5
+    sugar_g: 34.8
+    sodium_mg: 21
+    availableCarb_g: 37
+  glycemic:
+    gi: 58
+    gl: 21
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 33
+  nutriScore:
+    grade: D
+    points: 14
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.5
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -4.3
+    nr: 26.7
+    lim: 31
+    penalties:
+      satFat: 12.5
+      freeSugar: 18.3
+      sodium: 0.3
+    coverage: 0.84
+    energySources:
+      - name: "dark chocolate"
+        pct: 34
+      - name: "white chocolate"
+        pct: 31
+      - name: "honey"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 37
+    manganese: 34
+    vitC: 15
+    magnesium: 13
+    vitE: 11
+    iron: 11
+    vitK: 10
+  processing:
+    minimallyProcessedPct: 35
+    ultraProcessedPct: 65
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 8.046
+    ratios:
+      oligos: 0
+      fructose: 7.64
+      polyols: 0.375
+      lactose: 0.062
+    perServing:
+      fructan_g: 0
+      gos_g: 0
+      excessFructose_g: 1.146
+      lactose_g: 0.062
+      sorbitol_g: 0
+      mannitol_g: 0.075
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Warm the raspberries gently until soft. Blend into a silky smooth sauce, then press it twice through a fine sieve to remove all the seeds.
+2. Make the honey syrup: pour the water into a pan, add the honey and heat until fully dissolved, then simmer gently for 2 minutes.
+3. Pour the warm syrup into the raspberry sauce, stirring constantly. Pour the mixture into ice-lolly moulds, insert the sticks and freeze for at least 8 hours, until completely frozen.
+4. Melt the dark chocolate with half of the rapeseed oil over a water bath, stirring now and then, until smooth, then pour into a tall, narrow glass. Repeat with the white chocolate and the remaining oil.
+5. Unmould the frozen lollies and dip them first in the white chocolate. Return them to the freezer for 5 minutes, then dip them in the dark chocolate. Leave to set in the freezer for another 10 minutes, then serve.

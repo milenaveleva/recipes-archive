@@ -1,0 +1,204 @@
+---
+title: Vegetable Sticks with a Chive Dip
+description: Crunchy cucumber, carrot and pepper sticks served with a creamy cream cheese and chive dip.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12910_1777235041783_vegetable-sticks-with-cream-cheese-dip_068d2d86.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12910-zoeldseghasabok-martogatossal
+author: Kifli Kukták
+servings: 2
+cuisine: International
+course: Snack
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 300 g cucumber
+    group: Vegetables
+    quantity: 300
+    unit: g
+    item: cucumber
+    grams: 300
+    fdcId: 168409
+    matchConfidence: high
+    cooking: raw
+  - raw: 200 g carrots
+    group: Vegetables
+    quantity: 200
+    unit: g
+    item: carrots
+    grams: 200
+    fdcId: 170393
+    matchConfidence: high
+    cooking: raw
+  - raw: 200 g bell pepper
+    group: Vegetables
+    quantity: 200
+    unit: g
+    item: bell pepper
+    grams: 200
+    fdcId: 2258589
+    matchConfidence: high
+    cooking: raw
+  - raw: 100 g plain cream cheese
+    group: Dip
+    quantity: 100
+    unit: g
+    item: plain cream cheese
+    grams: 100
+    fdcId: 173418
+    matchConfidence: high
+    cooking: raw
+  - raw: 10 g chives, fresh
+    group: Dip
+    quantity: 10
+    unit: g
+    item: chives
+    note: fresh
+    grams: 10
+    fdcId: 169994
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 pinch black pepper
+    group: Dip
+    quantity: 1
+    unit: pinch
+    item: black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 pinch salt
+    group: Pantry staples
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 265
+    energyKj: 1110
+    protein_g: 7
+    fat_g: 16.9
+    satFat_g: 10
+    carbs_g: 24.5
+    fiber_g: 4.8
+    sugar_g: 13.4
+    sodium_mg: 302
+    availableCarb_g: 19.7
+  glycemic:
+    gi: 23
+    gl: 5
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 35
+  nutriScore:
+    grade: A
+    points: -3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.3
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.01
+  balance:
+    score: 9
+    band: excellent
+    nrf: 117.4
+    nr: 141.2
+    lim: 23.8
+    penalties:
+      satFat: 18.9
+      freeSugar: 0
+      sodium: 5
+    coverage: 1
+    energySources:
+      - name: "plain cream cheese"
+        pct: 65
+      - name: "carrots"
+        pct: 15
+      - name: "bell pepper"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 168
+    vitA: 112
+    vitK: 42
+    vitB6: 31
+    riboflavin: 25
+    pantothenicAcid: 22
+    vitE: 20
+    copper: 20
+    manganese: 19
+    potassium: 17
+    folate: 16
+    thiamin: 15
+    niacin: 13
+    phosphorus: 12
+    magnesium: 11
+  processing:
+    minimallyProcessedPct: 34.5
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 4.658
+    ratios:
+      oligos: 2.644
+      fructose: 1.283
+      polyols: 0.962
+      lactose: 1.782
+    perServing:
+      fructan_g: 0.52
+      gos_g: 0.008
+      excessFructose_g: 0.192
+      lactose_g: 1.782
+      sorbitol_g: 0.035
+      mannitol_g: 0.35
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Wash and trim the vegetables well. Cut the cucumber, carrots and pepper into long sticks.
+2. For the dip, mix the cream cheese with the finely chopped chives in a bowl. Season with a little salt and freshly ground pepper.
+3. Serve the vegetable sticks with the creamy dip. Enjoy!
+
+## Tips
+
+- For an even fresher dip, add a little garlic or a few drops of lemon juice.

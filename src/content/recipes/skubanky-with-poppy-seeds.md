@@ -1,0 +1,201 @@
+---
+title: Škubánky with Poppy Seeds
+description: A traditional Czech sweet of steamed potato and flour dumplings, sprinkled with ground poppy seeds and drizzled with honey and olive oil.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_10980_1773331165075_makos-nudli-skubanky_148f178d.png
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/10980-skubanky-makkal-hagyomanyos-cseh-edesseg
+author: Kifli Kukták
+servings: 4
+prepTime: PT15M
+cookTime: PT30M
+totalTime: PT45M
+cuisine: Czech
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 1 kg floury potatoes
+    quantity: 1
+    unit: kg
+    item: floury potatoes
+    grams: 1000
+    fdcId: 170026
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 350 g whole-wheat flour
+    quantity: 350
+    unit: g
+    item: whole-wheat flour
+    grams: 350
+    fdcId: 790085
+    matchConfidence: high
+    cooking: boiled
+  - raw: 3 tbsp extra virgin olive oil
+    quantity: 3
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 40.5
+    milliliters: 44.3604
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 5 tbsp ground poppy seeds
+    quantity: 5
+    unit: tbsp
+    item: ground poppy seeds
+    grams: 45
+    milliliters: 73.934
+    fdcId: 171330
+    matchConfidence: medium
+    cooking: raw
+  - raw: 40 g honey
+    quantity: 40
+    unit: g
+    item: honey
+    grams: 40
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp salt
+    group: Pantry staples
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 500 ml water
+    quantity: 500
+    unit: ml
+    item: water
+    grams: 500.9
+    milliliters: 500
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 695
+    energyKj: 2909
+    protein_g: 20.4
+    fat_g: 17.4
+    satFat_g: 2.3
+    carbs_g: 117.4
+    fiber_g: 16.7
+    sugar_g: 11
+    sodium_mg: 593
+    availableCarb_g: 100.7
+  glycemic:
+    gi: 72
+    gl: 73
+    giBand: high
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 99
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0
+    band: neutral
+    method: fii v5
+  balance:
+    score: 5
+    band: moderate
+    nrf: 34
+    nr: 41.8
+    lim: 7.8
+    penalties:
+      satFat: 1.7
+      freeSugar: 2.4
+      sodium: 3.7
+    coverage: 1
+    energySources:
+      - name: "whole-wheat flour"
+        pct: 47
+      - name: "floury potatoes"
+        pct: 28
+      - name: "extra virgin olive oil"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 183
+    copper: 94
+    vitB6: 56
+    magnesium: 51
+    thiamin: 50
+    niacin: 44
+    phosphorus: 43
+    selenium: 42
+    vitC: 41
+    zinc: 41
+    iron: 36
+    potassium: 29
+    pantothenicAcid: 21
+    calcium: 17
+    folate: 16
+    vitE: 15
+    riboflavin: 15
+    vitK: 11
+    choline: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 6.335
+    ratios:
+      oligos: 4.592
+      fructose: 3.46
+      polyols: 0.026
+      lactose: 0
+    perServing:
+      fructan_g: 1.018
+      gos_g: 0.359
+      excessFructose_g: 0.519
+      lactose_g: 0
+      sorbitol_g: 0.005
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Peel and wash the potatoes, cut them into smaller pieces and put them in a pot. Cover with 500 ml cold water, add salt and bring to the boil. Cook, covered, over medium heat until soft.
+2. When the potatoes are almost soft, pour off about half of the water, leaving the rest in the pot with the potatoes. Quickly mash the hot potatoes with a potato masher.
+3. With the handle of a wooden spoon, poke holes in the potato mash all the way to the bottom of the pot. Sprinkle the flour over the top and cover. The flour steams better through the holes. Leave it in a warm place for at least 10–12 minutes. Then mash the steamed flour and potatoes together thoroughly once more and stir until smooth with a wooden spoon.
+4. With a spoon dipped in hot olive oil, scoop dumplings (škubánky) from the dough. On the plate, sprinkle them with the ground poppy seeds, drizzle with the honey and finally with the warm olive oil.
+
+## Tips
+
+- Use only as much water to cook the potatoes as just covers them.
+- For steaming, you can also cover the pot with a clean tea towel before putting on the lid, so less steam escapes.
+- Škubánky can also be served with quark.

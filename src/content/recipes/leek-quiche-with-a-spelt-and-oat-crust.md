@@ -1,0 +1,245 @@
+---
+title: Leek Quiche with a Spelt and Oat Crust
+description: "A lighter savoury pie: a spelt-and-oat crust made with cream cheese, filled with softened leeks, Edam, eggs and thyme."
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_11844_1777030772277_leek-quiche_6c6a3ccd.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/11844-pores-quiche-egeszseges-sos-pite-toenkoelyliszttel
+author: Kifli Kukták
+servings: 9
+prepTime: PT20M
+cookTime: PT40M
+totalTime: PT1H
+cuisine: French
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 170 g whole-grain spelt flour
+    group: Crust
+    quantity: 170
+    unit: g
+    item: whole-grain spelt flour
+    grams: 170
+    fdcId: 91003786
+    matchConfidence: medium
+    cooking: baked
+  - raw: 100 g quick-cooking rolled oats
+    group: Crust
+    quantity: 100
+    unit: g
+    item: quick-cooking rolled oats
+    grams: 100
+    fdcId: 89000153
+    matchConfidence: medium
+    cooking: baked
+  - raw: 100 g plain cream cheese
+    group: Crust
+    quantity: 100
+    unit: g
+    item: plain cream cheese
+    grams: 100
+    fdcId: 173418
+    matchConfidence: high
+    cooking: baked
+  - raw: 230 ml oat milk, unsweetened
+    group: Crust
+    quantity: 230
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 237
+    milliliters: 230
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: baked
+  - raw: 300 g leeks
+    group: Filling
+    quantity: 300
+    unit: g
+    item: leeks
+    grams: 300
+    fdcId: 94967865
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 clove garlic
+    group: Filling
+    quantity: 1
+    unit: clove
+    item: garlic
+    grams: 3
+    fdcId: 169230
+    matchConfidence: high
+    cooking: baked
+  - raw: 100 g Edam cheese
+    group: Filling
+    quantity: 100
+    unit: g
+    item: Edam cheese
+    grams: 100
+    fdcId: 84002448
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tbsp rapeseed oil
+    group: Filling
+    quantity: 2
+    unit: tbsp
+    item: rapeseed oil
+    grams: 28
+    milliliters: 29.5736
+    fdcId: 84006159
+    matchConfidence: medium
+    cooking: fried
+  - raw: 2 eggs
+    group: Filling
+    quantity: 2
+    item: eggs
+    grams: 100
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tbsp dried thyme
+    group: Filling
+    quantity: 1
+    unit: tbsp
+    item: dried thyme
+    grams: 3
+    milliliters: 14.7868
+    fdcId: 170938
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 pinch salt
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 pinch ground black pepper
+    quantity: 1
+    unit: pinch
+    item: ground black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 255
+    energyKj: 1068
+    protein_g: 9.7
+    fat_g: 12.6
+    satFat_g: 5
+    carbs_g: 27
+    fiber_g: 3.8
+    sugar_g: 3.1
+    sodium_mg: 177
+    availableCarb_g: 23.2
+  glycemic:
+    gi: 55
+    gl: 13
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 38
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.06
+  balance:
+    score: 3
+    band: low
+    nrf: 24.8
+    nr: 37.5
+    lim: 12.7
+    penalties:
+      satFat: 9.7
+      freeSugar: 0
+      sodium: 3
+    coverage: 1
+    energySources:
+      - name: "whole-grain spelt flour"
+        pct: 26
+      - name: "quick-cooking rolled oats"
+        pct: 17
+      - name: "Edam cheese"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    calcium: 11
+    iron: 11
+    magnesium: 11
+    selenium: 11
+    vitA: 10
+    riboflavin: 10
+  processing:
+    minimallyProcessedPct: 64.7
+    ultraProcessedPct: 4.5
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 6.825
+    ratios:
+      oligos: 6.175
+      fructose: 0.903
+      polyols: 0
+      lactose: 0.396
+    perServing:
+      fructan_g: 1.199
+      gos_g: 0.152
+      excessFructose_g: 0.135
+      lactose_g: 0.396
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Get ready a 27 cm pie dish, lined with baking paper if needed.
+2. In a large bowl, knead together the crust ingredients: the spelt flour, oats, cream cheese, 130 ml of the oat milk and a little salt and pepper. Roll out on a floured surface to about 0.5 cm thick and lay it in the dish, pressing it over the base and 1–2 cm up the sides.
+3. Preheat the oven to 180 °C.
+4. Slice the leeks into rings, crush the garlic and finely grate the Edam. Heat the rapeseed oil in a frying pan and soften the leeks in it for 5–6 minutes.
+5. Put the softened leeks into a bowl and add the grated cheese, garlic, eggs, the rest of the oat milk, the thyme, salt and pepper. Mix well, pour over the crust and bake at 180–185 °C for 33–35 minutes.
+6. Let the quiche cool for at least 30 minutes before slicing and serving.

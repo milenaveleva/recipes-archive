@@ -1,0 +1,172 @@
+---
+title: Orange Sour Cream Ice Cream
+description: A creamy homemade ice cream of plant-based sour cream with an orange zest and juice syrup sweetened with honey.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12454_1777214702074_creamy-orange-sour-cream-ice-cream_647824d9.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12454-narancsos-tejfoelfagylalt-kremes-hazi-desszert
+  kcalPerServing: 240
+author: Kifli Kukták
+servings: 4
+cuisine: Hungarian
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 160 ml orange juice (from 2 oranges)
+    quantity: 160
+    unit: ml
+    item: orange juice
+    note: from 2 oranges
+    grams: 167.7
+    milliliters: 160
+    fdcId: 169098
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 tbsp grated orange zest
+    quantity: 2
+    unit: tbsp
+    item: grated orange zest
+    grams: 12
+    milliliters: 29.5736
+    fdcId: 169103
+    matchConfidence: high
+    cooking: boiled
+  - raw: 650 g plant-based sour cream
+    quantity: 650
+    unit: g
+    item: plant-based sour cream
+    grams: 650
+    fdcId: 82019693
+    matchConfidence: medium
+    cooking: raw
+  - raw: 60 g honey
+    quantity: 60
+    unit: g
+    item: honey
+    grams: 60
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp vanilla extract
+    quantity: 1
+    unit: tsp
+    item: vanilla extract
+    grams: 4.2
+    milliliters: 4.92892
+    fdcId: 173471
+    matchConfidence: high
+    cooking: raw
+  - raw: 25 g honey
+    quantity: 25
+    unit: g
+    item: honey
+    grams: 25
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 162
+    energyKj: 678
+    protein_g: 6.5
+    fat_g: 3.2
+    satFat_g: 0.4
+    carbs_g: 27.4
+    fiber_g: 1.7
+    sugar_g: 22.7
+    sodium_mg: 57
+    availableCarb_g: 25.6
+  glycemic:
+    gi: 53
+    gl: 14
+    giBand: low
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 86
+  nutriScore:
+    grade: B
+    points: 2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.2
+    band: neutral
+    method: fii v5
+  balance:
+    score: 3
+    band: low
+    nrf: 23.3
+    nr: 51.9
+    lim: 28.5
+    penalties:
+      satFat: 1.1
+      freeSugar: 25.9
+      sodium: 1.5
+    coverage: 1
+    energySources:
+      - name: "plant-based sour cream"
+        pct: 45
+      - name: "honey"
+        pct: 40
+      - name: "orange juice"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 41
+    copper: 19
+    manganese: 17
+    folate: 10
+  processing:
+    minimallyProcessedPct: 55.2
+    ultraProcessedPct: 44.8
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 9.504
+    ratios:
+      oligos: 1.626
+      fructose: 8.544
+      polyols: 0
+      lactose: 0.293
+    perServing:
+      fructan_g: 0.048
+      gos_g: 0.427
+      excessFructose_g: 1.282
+      lactose_g: 0.293
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Wash the oranges well, then scald them three times with boiling water. This removes any residue and releases the oils in the peel.
+2. Finely grate the zest of both oranges, then squeeze out the juice. Put the juice, the zest and 25 g honey into a saucepan, bring to the boil, then reduce over a low heat, stirring constantly, to a light syrup. Take off the heat.
+3. Stir the remaining ingredients (sour cream, the rest of the honey, vanilla) into the still-warm syrup. Pour into a lidded container, leave to cool completely, then refrigerate overnight.
+4. The next day, pour the mixture into an ice-cream maker and churn according to the machine's instructions. Transfer the finished ice cream to a freezer container and keep it in the freezer.
+5. It also works without an ice-cream maker: put the chilled mixture into the freezer and blend it thoroughly with a stick blender or whisk every 30 minutes until it reaches the texture you want.
+
+## Tips
+
+- A richer sour cream gives a creamier result.

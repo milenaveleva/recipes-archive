@@ -1,0 +1,239 @@
+---
+title: Mixed Fruit Sponge Traybake
+description: A light lemon-scented sponge folded with whisked egg whites, scattered with sour cherries or berries and walnuts.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_10359_1775308086630_mixed-fruit-sponge-cake-with-walnuts_85444fd9.png
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/10359-kevert-gyuemoelcsoes
+author: ManóMenü
+servings: 12
+prepTime: PT20M
+cookTime: PT25M
+totalTime: PT45M
+cuisine: Hungarian
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 4 eggs
+    group: Main ingredients
+    quantity: 4
+    item: eggs
+    grams: 200
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tbsp extra virgin olive oil, for the tin
+    group: Main ingredients
+    quantity: 1
+    unit: tbsp
+    item: extra virgin olive oil
+    note: for the tin
+    grams: 15
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 50 g walnuts (or sunflower seeds)
+    group: Main ingredients
+    quantity: 50
+    unit: g
+    item: walnuts
+    note: or sunflower seeds
+    grams: 50
+    fdcId: 170187
+    matchConfidence: medium
+    cooking: baked
+  - raw: 8½ tbsp extra virgin olive oil
+    group: Main ingredients
+    quantity: 8.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 112
+    milliliters: 125.6878
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 10 g whole-wheat flour, for the tin
+    group: Main ingredients
+    quantity: 10
+    unit: g
+    item: whole-wheat flour
+    note: for the tin
+    grams: 10
+    fdcId: 790085
+    matchConfidence: high
+    cooking: baked
+  - raw: 80 g honey
+    group: Main ingredients
+    quantity: 80
+    unit: g
+    item: honey
+    grams: 80
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 5 g lemon zest
+    group: Main ingredients
+    quantity: 5
+    unit: g
+    item: lemon zest
+    grams: 5
+    fdcId: 169103
+    matchConfidence: medium
+    cooking: baked
+    prep: blended
+  - raw: 60 g whole-wheat flour
+    group: Main ingredients
+    quantity: 60
+    unit: g
+    item: whole-wheat flour
+    grams: 60
+    fdcId: 790085
+    matchConfidence: high
+    cooking: baked
+  - raw: 50 g whole-wheat flour
+    group: Main ingredients
+    quantity: 50
+    unit: g
+    item: whole-wheat flour
+    grams: 50
+    fdcId: 790085
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp phosphate-free baking powder
+    group: Main ingredients
+    quantity: 1
+    unit: tsp
+    item: phosphate-free baking powder
+    grams: 3
+    milliliters: 4.92892
+    fdcId: 172804
+    matchConfidence: medium
+    cooking: baked
+  - raw: 30 g sour cherries (or other berries)
+    group: Main ingredients
+    quantity: 30
+    unit: g
+    item: sour cherries
+    note: or other berries
+    grams: 30
+    fdcId: 173954
+    matchConfidence: high
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 206
+    energyKj: 861
+    protein_g: 4.3
+    fat_g: 15.3
+    satFat_g: 2.3
+    carbs_g: 13.8
+    fiber_g: 1.4
+    sugar_g: 6
+    sodium_mg: 44
+    availableCarb_g: 12.3
+  glycemic:
+    gi: 64
+    gl: 8
+    giBand: medium
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 94
+  nutriScore:
+    grade: D
+    points: 13
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0
+    band: neutral
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 9.9
+    nr: 21.7
+    lim: 11.8
+    penalties:
+      satFat: 5.5
+      freeSugar: 5.3
+      sodium: 0.9
+    coverage: 1
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 45
+      - name: "whole-wheat flour"
+        pct: 18
+      - name: "walnuts"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 22
+    selenium: 14
+    copper: 14
+    vitE: 12
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 2.766
+    ratios:
+      oligos: 0.58
+      fructose: 2.317
+      polyols: 0.16
+      lactose: 0
+    perServing:
+      fructan_g: 0.129
+      gos_g: 0.042
+      excessFructose_g: 0.348
+      lactose_g: 0
+      sorbitol_g: 0.032
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Separate the eggs and whisk the whites to stiff peaks.
+2. Beat the olive oil in a food processor, then add the honey, the lemon zest, a little salt and the egg yolks one at a time, mixing for 1 minute after each.
+3. Sift the flour with the baking powder and work it into the oil mixture in 2-3 batches.
+4. Finally, gently fold in the whisked egg whites.
+5. Toss the fruit with 1 tablespoon of flour so it does not sink into the batter.
+6. Brush a medium baking tin with olive oil and dust it with flour, then spread the batter in it.
+7. Scatter the fruit evenly over the top and sprinkle with the walnuts.
+8. Preheat the oven to 200 °C, slide in the tin, then lower the temperature to 180 °C and bake for 20-25 minutes. Check with a skewer that the cake is baked through.
+9. When done, take it out, let it cool a little, then slice and serve.
+
+## Tips
+
+- Suitable from 12 months of age.

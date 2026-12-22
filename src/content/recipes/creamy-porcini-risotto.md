@@ -1,0 +1,231 @@
+---
+title: Creamy Porcini Risotto
+description: A classic Italian risotto with diced porcini cooked into the rice, finished with Parmesan and olive oil and topped with golden pan-fried mushroom slices.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12301_1777208066827_creamy-porcini-mushroom-risotto_c2da4816.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12301-kremes-varganyas-rizotto-olasz-klasszikus
+author: Kifli Kukták
+servings: 4
+cuisine: Italian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 320 g brown risotto rice, dry
+    quantity: 320
+    unit: g
+    item: brown risotto rice
+    note: dry
+    grams: 320
+    fdcId: 169706
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 350 g fresh porcini mushrooms
+    quantity: 350
+    unit: g
+    item: fresh porcini mushrooms
+    grams: 350
+    fdcId: 82020160
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 80 ml vegetable broth
+    quantity: 80
+    unit: ml
+    item: vegetable broth
+    grams: 80
+    milliliters: 80
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tbsp lemon juice
+    quantity: 1
+    unit: tbsp
+    item: lemon juice
+    grams: 15.3
+    milliliters: 14.7868
+    fdcId: 167747
+    matchConfidence: high
+    cooking: boiled
+  - raw: 5½ tbsp extra virgin olive oil
+    quantity: 5.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 74.3
+    milliliters: 81.3274
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 g shallot
+    quantity: 30
+    unit: g
+    item: shallot
+    grams: 30
+    fdcId: 170499
+    matchConfidence: high
+    cooking: fried
+  - raw: 70 g grated Parmesan
+    quantity: 70
+    unit: g
+    item: grated Parmesan
+    grams: 70
+    fdcId: 170848
+    matchConfidence: medium
+    cooking: raw
+  - raw: 8 tbsp extra virgin olive oil
+    quantity: 8
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 108
+    milliliters: 118.2944
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 pinch freshly ground black pepper
+    quantity: 1
+    unit: pinch
+    item: freshly ground black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 pinch salt
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1.2 l water
+    quantity: 1.2
+    unit: l
+    item: water
+    grams: 1202.1
+    milliliters: 1200
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 794
+    energyKj: 3320
+    protein_g: 15.3
+    fat_g: 52.6
+    satFat_g: 9.4
+    carbs_g: 66.8
+    fiber_g: 4.8
+    sugar_g: 2.6
+    sodium_mg: 325
+    availableCarb_g: 61.6
+  glycemic:
+    gi: 68
+    gl: 42
+    giBand: medium
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 95
+  nutriScore:
+    grade: C
+    points: 4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.03
+  balance:
+    score: 2
+    band: poor
+    nrf: 15.6
+    nr: 23.3
+    lim: 7.8
+    penalties:
+      satFat: 5.9
+      freeSugar: 0
+      sodium: 1.8
+    coverage: 1
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 51
+      - name: "brown risotto rice"
+        pct: 36
+      - name: "grated Parmesan"
+        pct: 9
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 137
+    pantothenicAcid: 53
+    vitE: 50
+    copper: 47
+    niacin: 44
+    thiamin: 36
+    vitB6: 34
+    phosphorus: 34
+    magnesium: 32
+    riboflavin: 28
+    vitK: 25
+    zinc: 22
+    calcium: 20
+    iron: 15
+    vitD: 14
+    potassium: 11
+    folate: 10
+  processing:
+    minimallyProcessedPct: 91.2
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 4.293
+    ratios:
+      oligos: 3.887
+      fructose: 0.178
+      polyols: 0.614
+      lactose: 0.019
+    perServing:
+      fructan_g: 0.727
+      gos_g: 0.067
+      excessFructose_g: 0.027
+      lactose_g: 0.019
+      sorbitol_g: 0.032
+      mannitol_g: 0.213
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Bring about 1.2 litres of water (or vegetable stock for a richer flavour) to the boil.
+2. Finely chop the shallot. Cut part of the cleaned mushrooms (about 200 g) into 1 cm cubes for the risotto and slice the rest for the garnish.
+3. Heat 3 tablespoons of olive oil in a pan over a medium heat. Add the shallot and cook until translucent (do not let it brown). Add the rice and toast it for 2 minutes, stirring constantly, until the edges of the grains turn translucent.
+4. Pour in the broth and let it evaporate completely, stirring constantly.
+5. Add the diced mushrooms, season with salt and pour in enough hot water (or stock) to just cover the rice. Stir often and let the rice absorb the liquid.
+6. When the liquid has almost gone, add another ladleful, and repeat until the rice is al dente (soft outside, still slightly firm in the centre). Brown rice takes about 35–40 minutes.
+7. When half of the last addition of liquid has been absorbed, take the pan off the heat. Stir in the Parmesan, then add the 75 g olive oil a little at a time and stir until creamy. Finally add the remaining olive oil. If it is too thick, loosen it with a little hot water. Season with salt and pepper to taste. Leave to rest for 1 minute.
+8. Heat a little olive oil in a frying pan over a high heat and fry the reserved mushroom slices for 2 minutes, stirring constantly, until golden. Season with salt and pepper.
+9. Serve the creamy risotto in deep plates, with the fried mushroom slices piled on top. Garnish with fresh herbs if you like.

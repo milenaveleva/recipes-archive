@@ -1,0 +1,250 @@
+---
+title: Galician Hake with Potatoes (Merluza a la Gallega)
+description: Hake fillets poached over potatoes, onion and peas, then dressed with a sizzling garlic and smoked paprika olive oil in the Galician style.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13383_1788001458802_galician-hake-with-potatoes_3c7fba33.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13383-galiciai-hekk-burgonyaval-merluza-a-la-gallega
+author: Kifli Kukták
+servings: 4
+prepTime: PT15M
+cookTime: PT20M
+totalTime: PT35M
+cuisine: Spanish
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 600 g hake fillets
+    group: Main ingredients
+    quantity: 600
+    unit: g
+    item: hake fillets
+    grams: 600
+    fdcId: 91001238
+    matchConfidence: high
+    cooking: boiled
+  - raw: 500 g potatoes
+    group: Main ingredients
+    quantity: 500
+    unit: g
+    item: potatoes
+    grams: 500
+    fdcId: 170026
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 onion
+    group: Main ingredients
+    quantity: 1
+    item: onion
+    grams: 150
+    fdcId: 170000
+    matchConfidence: high
+    cooking: boiled
+  - raw: 150 g frozen peas
+    group: Main ingredients
+    quantity: 150
+    unit: g
+    item: frozen peas
+    grams: 150
+    fdcId: 170419
+    matchConfidence: high
+    cooking: boiled
+  - raw: 4 tbsp extra virgin olive oil
+    group: For the sauce and cooking
+    quantity: 4
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 54
+    milliliters: 59.1472
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 4 cloves garlic
+    group: For the sauce and cooking
+    quantity: 4
+    unit: cloves
+    item: garlic
+    grams: 12
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tsp smoked paprika
+    group: For the sauce and cooking
+    quantity: 1
+    unit: tsp
+    item: smoked paprika
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 9000108
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 bay leaves
+    group: For the sauce and cooking
+    quantity: 2
+    item: bay leaves
+    grams: 0.4
+    fdcId: 170917
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 1 tsp salt
+    group: For the sauce and cooking
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1.5 l water
+    group: For the sauce and cooking
+    quantity: 1.5
+    unit: l
+    item: water
+    grams: 1502.6
+    milliliters: 1500
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 15 g parsley, fresh
+    group: To serve
+    quantity: 15
+    unit: g
+    item: parsley
+    note: fresh
+    grams: 15
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 374
+    energyKj: 1566
+    protein_g: 30.1
+    fat_g: 14.5
+    satFat_g: 2.1
+    carbs_g: 32.1
+    fiber_g: 5.9
+    sugar_g: 4.9
+    sodium_mg: 685
+    availableCarb_g: 26.3
+  glycemic:
+    gi: 53
+    gl: 14
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 87
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.35
+  balance:
+    score: 6
+    band: moderate
+    nrf: 46.3
+    nr: 57.1
+    lim: 10.8
+    penalties:
+      satFat: 2.8
+      freeSugar: 0
+      sodium: 8
+    coverage: 1
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 32
+      - name: "hake fillets"
+        pct: 28
+      - name: "potatoes"
+        pct: 26
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 68
+    vitC: 42
+    vitB6: 30
+    copper: 25
+    potassium: 24
+    vitE: 19
+    magnesium: 19
+    manganese: 18
+    thiamin: 16
+    iron: 15
+    niacin: 13
+    folate: 11
+    phosphorus: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 10.829
+    ratios:
+      oligos: 10.459
+      fructose: 0.728
+      polyols: 0.011
+      lactose: 0
+    perServing:
+      fructan_g: 1.988
+      gos_g: 0.104
+      excessFructose_g: 0.109
+      lactose_g: 0
+      sorbitol_g: 0.002
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Peel the potatoes and cut them into thick slices, about 1–1.5 cm. Peel the onion and cut it into wedges.
+2. In a pan, bring plenty of water to the boil with the bay leaves and the salt. Add the potato slices and the onion and cook over medium heat for about 12–15 minutes, until the potatoes are almost tender.
+3. Add the frozen peas to the pan and cook everything together for another 3 minutes.
+4. Lay the rinsed and patted-dry hake fillets on top of the simmering vegetable water, then lower the heat to a gentle simmer. Cover and poach the fish for 5–7 minutes, until the flesh turns white and flakes easily.
+5. With a slotted spoon, carefully lift out the potatoes, onion, peas and hake fillets and arrange them neatly on a deep serving plate.
+6. In a small frying pan, warm the extra virgin olive oil over low heat. Add the thinly sliced garlic and fry until golden.
+7. Take the pan off the heat, wait 30 seconds so the oil cools slightly (so the paprika does not burn), then stir in the smoked paprika.
+8. Drizzle the hot, fragrant garlic and paprika oil evenly over the hake and vegetables on the plate.
+9. Sprinkle with finely chopped fresh parsley and serve hot straight away.
+
+## Tips
+
+- The key to the Spanish ajada dressing is stirring the paprika into oil that is off the heat: in hot oil paprika burns in seconds and turns bitter.
+- Serve with crusty bread for mopping up the paprika and garlic olive oil.

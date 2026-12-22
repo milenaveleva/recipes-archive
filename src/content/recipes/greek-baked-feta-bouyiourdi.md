@@ -1,0 +1,222 @@
+---
+title: Greek Baked Feta (Bouyiourdi)
+description: A whole block of feta baked on tomatoes and Hungarian wax pepper with garlic, oregano and chilli flakes, served bubbling with whole-wheat baguette for dipping.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13159_1787306620914_greek-baked-feta-bouyiourdi_b9a2e71e.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13159-goeroeg-suelt-feta-bouyiourdi-20-perces-pikans-vacsora
+author: Kifli Kukták
+servings: 2
+prepTime: PT5M
+cookTime: PT15M
+totalTime: PT20M
+cuisine: Greek
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 200 g feta
+    group: Main ingredients
+    quantity: 200
+    unit: g
+    item: feta
+    grams: 200
+    fdcId: 87000108
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 vine tomatoes
+    group: Main ingredients
+    quantity: 2
+    item: vine tomatoes
+    grams: 240
+    fdcId: 170457
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 Hungarian wax pepper
+    group: Main ingredients
+    quantity: 1
+    item: Hungarian wax pepper
+    grams: 100
+    fdcId: 168578
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 cloves garlic
+    group: Main ingredients
+    quantity: 2
+    unit: cloves
+    item: garlic
+    grams: 6
+    fdcId: 169230
+    matchConfidence: high
+    cooking: baked
+  - raw: 3 tbsp extra virgin olive oil
+    group: Seasoning and oil
+    quantity: 3
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 40.5
+    milliliters: 44.3604
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp dried oregano
+    group: Seasoning and oil
+    quantity: 1
+    unit: tsp
+    item: dried oregano
+    grams: 1
+    milliliters: 4.92892
+    fdcId: 171328
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 pinch chilli flakes
+    group: Seasoning and oil
+    quantity: 1
+    unit: pinch
+    item: chilli flakes
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170932
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 whole-wheat baguette
+    group: To serve
+    quantity: 1
+    item: whole-wheat baguette
+    grams: 250
+    fdcId: 172688
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 805
+    energyKj: 3370
+    protein_g: 34
+    fat_g: 47.6
+    satFat_g: 18.4
+    carbs_g: 62.9
+    fiber_g: 9.8
+    sugar_g: 10.6
+    sodium_mg: 2419
+    availableCarb_g: 53.1
+  glycemic:
+    gi: 62
+    gl: 33
+    giBand: medium
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 87
+  nutriScore:
+    grade: D
+    points: 13
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.26
+  balance:
+    score: 2
+    band: poor
+    nrf: 18.6
+    nr: 44.2
+    lim: 25.6
+    penalties:
+      satFat: 11.4
+      freeSugar: 1.2
+      sodium: 13.1
+    coverage: 1
+    energySources:
+      - name: "whole-wheat baguette"
+        pct: 39
+      - name: "feta"
+        pct: 34
+      - name: "extra virgin olive oil"
+        pct: 22
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 133
+    selenium: 87
+    riboflavin: 85
+    vitC: 62
+    thiamin: 57
+    vitB6: 57
+    phosphorus: 52
+    copper: 51
+    zinc: 50
+    vitE: 49
+    niacin: 49
+    calcium: 48
+    vitB12: 39
+    pantothenicAcid: 35
+    vitK: 34
+    magnesium: 30
+    folate: 29
+    iron: 25
+    vitA: 22
+    potassium: 17
+    choline: 10
+  processing:
+    minimallyProcessedPct: 27.4
+    ultraProcessedPct: 39.1
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 12.952
+    ratios:
+      oligos: 4.585
+      fructose: 10.543
+      polyols: 0.095
+      lactose: 0.042
+    perServing:
+      fructan_g: 0.858
+      gos_g: 0.246
+      excessFructose_g: 1.581
+      lactose_g: 0.042
+      sorbitol_g: 0.019
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Preheat the oven to 200 °C (180 °C fan). Drizzle the bottom of a small ceramic baking dish or ovenproof pan with 1 tablespoon of extra virgin olive oil.
+2. Wash the tomatoes and the wax pepper. Slice the tomatoes into medium rounds and the pepper into strips or rings, and thinly slice the garlic.
+3. Lay a layer of tomato slices and pepper in the bottom of the dish and scatter over half of the sliced garlic. Place the whole block of feta in the centre of the vegetable bed.
+4. Top the feta with the remaining tomato, pepper and garlic. Sprinkle generously with dried oregano and a pinch of chilli flakes to taste, then drizzle the top with the remaining 2 tablespoons of extra virgin olive oil.
+5. Bake in the preheated oven for 15–20 minutes, until the feta is soft and its edges and the tomatoes are lightly browned.
+6. Take the hot dish out of the oven. Slice the baguette (toast it lightly if you like) and serve it alongside the bubbling, spiced baked feta for dipping.
+
+## Tips
+
+- For an even creamier, richer dish, sprinkle a little grated cheese (such as gouda or kasseri) over the feta for the last 5 minutes of baking.
+- A few pitted kalamata olives make a lovely, authentic Greek addition.

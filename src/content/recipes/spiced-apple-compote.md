@@ -1,0 +1,187 @@
+---
+title: Spiced Apple Compote
+description: A traditional Hungarian apple compote gently poached with honey, lemon, cinnamon, cloves and star anise. Best served lukewarm.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12343_1777209962359_apple-compote-with-spices_11e56776.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12343-fuszeres-almakompot
+  kcalPerServing: 412
+author: Kifli Kukták
+servings: 2
+prepTime: PT10M
+cookTime: PT20M
+totalTime: PT30M
+cuisine: Hungarian
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 800 g apples
+    quantity: 800
+    unit: g
+    item: apples
+    grams: 800
+    fdcId: 171688
+    matchConfidence: high
+    cooking: boiled
+  - raw: 100 g honey
+    quantity: 100
+    unit: g
+    item: honey
+    grams: 100
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 lemon, juice
+    quantity: 1
+    item: lemon
+    note: juice
+    grams: 45
+    fdcId: 167747
+    matchConfidence: high
+    cooking: boiled
+  - raw: zest of 1 lemon (strips, removed)
+    item: zest of 1 lemon
+    note: strips, removed
+    grams: 3
+    fdcId: 83140130
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 5 whole cloves
+    quantity: 5
+    item: whole cloves
+    grams: 0.5
+    fdcId: 171321
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 2 cinnamon sticks
+    quantity: 2
+    item: cinnamon sticks
+    grams: 6
+    fdcId: 171320
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 2 whole star anise
+    quantity: 2
+    item: whole star anise
+    grams: 1
+    fdcId: 171316
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 700 ml water
+    quantity: 700
+    unit: ml
+    item: water
+    grams: 701.2
+    milliliters: 700
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 365
+    energyKj: 1527
+    protein_g: 1.3
+    fat_g: 0.7
+    satFat_g: 0.1
+    carbs_g: 98
+    fiber_g: 9.8
+    sugar_g: 83.2
+    sodium_mg: 6
+    availableCarb_g: 85.2
+  glycemic:
+    gi: 48
+    gl: 41
+    giBand: low
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 98
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.2
+    band: neutral
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: 1
+    nr: 24.1
+    lim: 23.1
+    penalties:
+      satFat: 0.2
+      freeSugar: 22.8
+      sodium: 0.1
+    coverage: 1
+    energySources:
+      - name: "apples"
+        pct: 57
+      - name: "honey"
+        pct: 42
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 24
+    copper: 15
+    riboflavin: 10
+    vitB6: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 116.018
+    ratios:
+      oligos: 0.039
+      fructose: 109.998
+      polyols: 6
+      lactose: 0
+    perServing:
+      fructan_g: 0.008
+      gos_g: 0
+      excessFructose_g: 16.5
+      lactose_g: 0
+      sorbitol_g: 1.2
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Peel the apples, cut them into eighths and remove the cores. Put them in a saucepan, drizzle with the lemon juice and pour over 700 ml water.
+2. Add the honey, cinnamon sticks, star anise, cloves and lemon zest.
+3. Simmer over a low heat for about 20 minutes, until the apples are tender but not falling apart. Remove the whole spices and zest. The compote is best served lukewarm.
+
+## Tips
+
+- Use only the yellow zest of the lemon; the white pith can be bitter.
+- The apples should be soft, but take care not to overcook them.
+- The lemon juice keeps the apples pale so they do not brown.

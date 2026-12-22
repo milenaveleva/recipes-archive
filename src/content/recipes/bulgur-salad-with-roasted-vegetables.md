@@ -1,0 +1,314 @@
+---
+title: Bulgur Salad with Roasted Vegetables
+description: Lemony bulgur cooked in broth with onion and garlic, tossed with parmesan and served with pan-browned cauliflower and broccoli, bell pepper, sun-dried tomatoes and fresh herbs.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_10337_1775302244409_bulgur-salad-with-roasted-vegetables-and-parmesan_94d977c5.png
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/10337-bulgur-salata-suelt-zoeldsegekkel
+  kcalPerServing: 485
+author: Pataky Péter
+servings: 4
+prepTime: PT15M
+cookTime: PT25M
+totalTime: PT40M
+cuisine: Mediterranean
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 320 g bulgur, dry
+    group: Main ingredients
+    quantity: 320
+    unit: g
+    item: bulgur
+    note: dry
+    grams: 320
+    fdcId: 84001929
+    matchConfidence: high
+    cooking: boiled
+  - raw: 400 g cauliflower
+    group: Main ingredients
+    quantity: 400
+    unit: g
+    item: cauliflower
+    grams: 400
+    fdcId: 169986
+    matchConfidence: high
+    cooking: fried
+  - raw: 200 g broccoli
+    group: Main ingredients
+    quantity: 200
+    unit: g
+    item: broccoli
+    grams: 200
+    fdcId: 170379
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 bell pepper
+    group: Main ingredients
+    quantity: 1
+    item: bell pepper
+    grams: 150
+    fdcId: 2258589
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 onion
+    group: Main ingredients
+    quantity: 1
+    item: onion
+    grams: 110
+    fdcId: 170000
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 cloves garlic
+    group: Main ingredients
+    quantity: 2
+    unit: cloves
+    item: garlic
+    grams: 6
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 40 g lettuce leaves
+    group: Main ingredients
+    quantity: 40
+    unit: g
+    item: lettuce leaves
+    grams: 40
+    fdcId: 169248
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 lemon, zest and juice (45 ml juice)
+    group: Main ingredients
+    quantity: 1
+    item: lemon, zest and juice
+    note: 45 ml juice
+    grams: 45
+    fdcId: 167747
+    matchConfidence: medium
+    cooking: raw
+  - raw: 100 g parmesan, grated
+    group: Main ingredients
+    quantity: 100
+    unit: g
+    item: parmesan
+    note: grated
+    grams: 100
+    fdcId: 170848
+    matchConfidence: medium
+    cooking: raw
+  - raw: 5½ tbsp extra virgin olive oil
+    group: Main ingredients
+    quantity: 5.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 75
+    milliliters: 81.3274
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 l vegetable broth (about 600 ml absorbed)
+    group: Main ingredients
+    quantity: 2
+    unit: l
+    item: vegetable broth
+    note: about 600 ml absorbed
+    grams: 600
+    milliliters: 2000
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 100 g sun-dried tomatoes
+    group: Main ingredients
+    quantity: 100
+    unit: g
+    item: sun-dried tomatoes
+    grams: 100
+    fdcId: 168567
+    matchConfidence: high
+    cooking: raw
+  - raw: 15 g parsley, fresh
+    group: Main ingredients
+    quantity: 15
+    unit: g
+    item: parsley
+    note: fresh
+    grams: 15
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+  - raw: 10 g chives, fresh
+    group: Main ingredients
+    quantity: 10
+    unit: g
+    item: chives
+    note: fresh
+    grams: 10
+    fdcId: 169994
+    matchConfidence: high
+    cooking: raw
+  - raw: 7 tbsp extra virgin olive oil
+    group: Main ingredients
+    quantity: 7
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 92
+    milliliters: 103.5076
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: salt, to taste
+    group: Pantry staples
+    item: salt
+    note: to taste
+    grams: 3
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: black pepper, to taste
+    group: Pantry staples
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 884
+    energyKj: 3699
+    protein_g: 26.8
+    fat_g: 50.9
+    satFat_g: 10
+    carbs_g: 90.5
+    fiber_g: 14
+    sugar_g: 17.3
+    sodium_mg: 1087
+    availableCarb_g: 74.8
+  glycemic:
+    gi: 54
+    gl: 40
+    giBand: low
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: B
+    points: 2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.7
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.22
+  balance:
+    score: 6
+    band: moderate
+    nrf: 43.2
+    nr: 54.3
+    lim: 11.1
+    penalties:
+      satFat: 5.7
+      freeSugar: 0.1
+      sodium: 5.3
+    coverage: 1
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 42
+      - name: "bulgur"
+        pct: 31
+      - name: "parmesan"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 171
+    vitK: 146
+    manganese: 92
+    copper: 84
+    niacin: 50
+    vitE: 49
+    phosphorus: 47
+    pantothenicAcid: 39
+    magnesium: 39
+    potassium: 39
+    zinc: 39
+    thiamin: 34
+    vitB6: 33
+    iron: 33
+    calcium: 32
+    riboflavin: 31
+    folate: 31
+    selenium: 23
+    choline: 19
+    vitA: 13
+    vitB12: 13
+  processing:
+    minimallyProcessedPct: 88.1
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 27.962
+    ratios:
+      oligos: 12.688
+      fructose: 13.977
+      polyols: 7.575
+      lactose: 0.133
+    perServing:
+      fructan_g: 2.471
+      gos_g: 0.444
+      excessFructose_g: 2.097
+      lactose_g: 0.133
+      sorbitol_g: 0.213
+      mannitol_g: 2.817
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Par-boil the cauliflower and broccoli in salted broth for a few minutes, until crisp-tender.
+2. Sauté the finely chopped onion and crushed garlic in a little olive oil, then add the rinsed bulgur and toss it in the oil as well.
+3. Pour in 1 litre of broth first, check the seasoning, cover and simmer until tender.
+4. Top up with more broth during cooking if needed.
+5. Brown the par-boiled broccoli and cauliflower in a little olive oil.
+6. Finely dice the bell pepper and chop the fresh herbs.
+7. Season the tender bulgur with a little lemon juice, lemon zest and parmesan, and serve with the vegetables.
+
+## Tips
+
+- Any vegetables work here.
+- Quinoa, buckwheat, couscous or millet can stand in for the bulgur.

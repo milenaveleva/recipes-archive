@@ -1,0 +1,213 @@
+---
+title: White Chocolate Ricotta and Raspberry Pots
+description: Light dessert glasses layered with crushed raspberries and an airy white chocolate ricotta cream, topped with pistachios and mint.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13072_1785305002468_white-chocolate-ricotta-dessert-with-raspberries_c920d0e4.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13072-fehercsokis-ricottas-pohardesszert-koennyu-nyari-kenyeztetes
+author: Kifli Kukták
+servings: 4
+cuisine: Italian
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 250 g ricotta
+    group: Ricotta cream
+    quantity: 250
+    unit: g
+    item: ricotta
+    grams: 250
+    fdcId: 170851
+    matchConfidence: medium
+    cooking: raw
+  - raw: 100 g white chocolate
+    group: Ricotta cream
+    quantity: 100
+    unit: g
+    item: white chocolate
+    grams: 100
+    fdcId: 167571
+    matchConfidence: medium
+    cooking: raw
+  - raw: 150 ml plant-based whipping cream
+    group: Ricotta cream
+    quantity: 150
+    unit: ml
+    item: plant-based whipping cream
+    grams: 150
+    milliliters: 150
+    fdcId: 82011214
+    matchConfidence: medium
+    cooking: raw
+  - raw: 30 g honey
+    group: Ricotta cream
+    quantity: 30
+    unit: g
+    item: honey
+    grams: 30
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 150 g raspberries
+    group: Raspberry layer
+    quantity: 150
+    unit: g
+    item: raspberries
+    grams: 150
+    fdcId: 167755
+    matchConfidence: high
+    cooking: raw
+  - raw: 15 ml lemon juice
+    group: Raspberry layer
+    quantity: 15
+    unit: ml
+    item: lemon juice
+    grams: 15.5
+    milliliters: 15
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 40 g pistachios
+    group: To decorate
+    quantity: 40
+    unit: g
+    item: pistachios
+    grams: 40
+    fdcId: 170184
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 sprig mint, fresh
+    group: To decorate
+    quantity: 1
+    unit: sprig
+    item: mint
+    note: fresh
+    grams: 1
+    fdcId: 173475
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 388
+    energyKj: 1623
+    protein_g: 10
+    fat_g: 25.2
+    satFat_g: 10.1
+    carbs_g: 32.9
+    fiber_g: 3.4
+    sugar_g: 24.2
+    sodium_mg: 101
+    availableCarb_g: 29.4
+  glycemic:
+    gi: 50
+    gl: 15
+    giBand: low
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 21
+  nutriScore:
+    grade: C
+    points: 8
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.1
+    band: neutral
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: 4.8
+    nr: 29.7
+    lim: 24.9
+    penalties:
+      satFat: 13
+      freeSugar: 10.8
+      sodium: 1.1
+    coverage: 1
+    energySources:
+      - name: "white chocolate"
+        pct: 35
+      - name: "ricotta"
+        pct: 24
+      - name: "plant-based whipping cream"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB12: 28
+    copper: 26
+    riboflavin: 23
+    manganese: 20
+    vitE: 19
+    phosphorus: 18
+    vitB6: 17
+    calcium: 16
+    pantothenicAcid: 14
+    vitC: 13
+    vitA: 11
+    thiamin: 11
+    magnesium: 10
+    zinc: 10
+    selenium: 10
+  processing:
+    minimallyProcessedPct: 26.4
+    ultraProcessedPct: 49.4
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 5.411
+    ratios:
+      oligos: 2.452
+      fructose: 3.902
+      polyols: 0.199
+      lactose: 0.169
+    perServing:
+      fructan_g: 0.092
+      gos_g: 0.564
+      excessFructose_g: 0.585
+      lactose_g: 0.169
+      sorbitol_g: 0.002
+      mannitol_g: 0.038
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Melt the white chocolate gently over a pan of simmering water or on low power in the microwave, then leave it to cool until lukewarm.
+2. In a bowl, beat the ricotta smooth with the honey, then add the lukewarm melted white chocolate while stirring constantly.
+3. Whip the cream to stiff peaks, then fold it gently into the white chocolate ricotta cream so it stays light and airy.
+4. Crush two-thirds of the raspberries quickly with the lemon juice using a fork to make a fresh raspberry sauce.
+5. Set out 4 glasses. Spoon some of the raspberry sauce into the bottom of each, then layer the silky ricotta cream on top.
+6. Sprinkle the tops with coarsely chopped pistachios and decorate with the reserved whole raspberries and fresh mint leaves. Chill for at least 30 minutes before serving.
+
+## Tips
+
+- For extra crunch, crumble a little wholemeal biscuit into the bottom of the glasses.
+- The dessert can be made the day before; the flavours meld even better in the fridge.

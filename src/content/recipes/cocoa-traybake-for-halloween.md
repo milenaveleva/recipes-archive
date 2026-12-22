@@ -1,0 +1,194 @@
+---
+title: Cocoa Traybake for Halloween
+description: A soft, lemon-scented cocoa sheet cake, simple enough to bake with children and decorate for Halloween.
+imageUrl: https://cdn.kifli.hu/images/meals/large/10369-1666858468336.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/10369-kakaos-sueti-halloweenra
+author: ManóMenü
+servings: 12
+cuisine: Hungarian
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 1 egg
+    group: Main ingredients
+    quantity: 1
+    item: egg
+    grams: 50
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 160 g honey
+    group: Main ingredients
+    quantity: 160
+    unit: g
+    item: honey
+    grams: 160
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 4 tbsp extra virgin olive oil
+    group: Main ingredients
+    quantity: 4
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 52
+    milliliters: 59.1472
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 300 ml oat milk, unsweetened
+    group: Main ingredients
+    quantity: 300
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 309
+    milliliters: 300
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: baked
+  - raw: ½ organic lemon, zest and juice (20 ml juice)
+    group: Main ingredients
+    quantity: 0.5
+    item: organic lemon, zest and juice
+    note: 20 ml juice
+    grams: 22
+    fdcId: 167747
+    matchConfidence: medium
+    cooking: baked
+  - raw: 8 g phosphate-free baking powder
+    group: Main ingredients
+    quantity: 8
+    unit: g
+    item: phosphate-free baking powder
+    grams: 8
+    fdcId: 83170355
+    matchConfidence: medium
+    cooking: baked
+  - raw: 30 g cocoa powder, unsweetened
+    group: Main ingredients
+    quantity: 30
+    unit: g
+    item: cocoa powder
+    note: unsweetened
+    grams: 30
+    fdcId: 169593
+    matchConfidence: medium
+    cooking: baked
+  - raw: 220 g whole-wheat flour
+    group: Main ingredients
+    quantity: 220
+    unit: g
+    item: whole-wheat flour
+    grams: 220
+    fdcId: 790085
+    matchConfidence: high
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 175
+    energyKj: 734
+    protein_g: 4.1
+    fat_g: 6.1
+    satFat_g: 1.2
+    carbs_g: 27.5
+    fiber_g: 2.6
+    sugar_g: 12
+    sodium_mg: 96
+    availableCarb_g: 24.9
+  glycemic:
+    gi: 65
+    gl: 16
+    giBand: medium
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 97
+  nutriScore:
+    grade: C
+    points: 7
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.4
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: 7.4
+    nr: 25.7
+    lim: 18.3
+    penalties:
+      satFat: 3.3
+      freeSugar: 12.5
+      sodium: 2.4
+    coverage: 1
+    energySources:
+      - name: "whole-wheat flour"
+        pct: 39
+      - name: "honey"
+        pct: 23
+      - name: "extra virgin olive oil"
+        pct: 22
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 35
+    copper: 22
+    phosphorus: 12
+    selenium: 11
+  processing:
+    minimallyProcessedPct: 93.5
+    ultraProcessedPct: 6.5
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 5.099
+    ratios:
+      oligos: 0.945
+      fructose: 4.627
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.208
+      gos_g: 0.075
+      excessFructose_g: 0.694
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Beat the egg with the honey until light, then add the olive oil. Gradually add the oat milk, the grated lemon zest and the juice, then the flour mixed with the baking powder and cocoa.
+2. Spread the cocoa batter in a baking tin of about 24 × 40 cm lined with baking paper, and put it into an oven preheated to 200 °C. After 10 minutes lower the temperature to 170 °C and bake for a further 15 minutes.
+3. Cut the cooled cake in half; it can be served plain or layered.

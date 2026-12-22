@@ -1,0 +1,260 @@
+---
+title: Rákóczi-Style Baked French Toast with Quark and Meringue
+description: "A sweet Hungarian brunch bake: golden pan-fried kalács slices layered with lemony quark cream and apricot fruit spread under a lattice of browned meringue."
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_14597_1792206244986_rakoczi-curd-cheese-baked-french-toast_8a6577ef.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/14597-rakoczi-turos-suelt-bundas-kalacs-habkoennyu-edes-brunch
+author: Kifli Kukták
+servings: 4
+prepTime: PT20M
+cookTime: PT15M
+totalTime: PT35M
+cuisine: Hungarian
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 400 g whole-wheat braided loaf (kalács)
+    group: Bread and quark cream
+    quantity: 400
+    unit: g
+    item: whole-wheat braided loaf
+    note: kalács
+    grams: 400
+    fdcId: 172688
+    matchConfidence: medium
+    cooking: fried
+    proxyOk: true
+  - raw: 400 g quark (cottage cheese)
+    group: Bread and quark cream
+    quantity: 400
+    unit: g
+    item: quark
+    note: cottage cheese
+    grams: 400
+    fdcId: 91000076
+    matchConfidence: high
+    cooking: baked
+    proxyOk: true
+  - raw: 4 eggs
+    group: Bread and quark cream
+    quantity: 4
+    item: eggs
+    grams: 200
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 200 ml oat milk, unsweetened
+    group: Bread and quark cream
+    quantity: 200
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 206
+    milliliters: 200
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: fried
+  - raw: 60 g honey
+    group: Bread and quark cream
+    quantity: 60
+    unit: g
+    item: honey
+    grams: 60
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 2½ tsp vanilla extract
+    group: Bread and quark cream
+    quantity: 2.5
+    unit: tsp
+    item: vanilla extract
+    grams: 10.5
+    milliliters: 12.322299999999998
+    fdcId: 173471
+    matchConfidence: high
+    cooking: baked
+  - raw: 5 ml lemon juice (plus the grated zest of 1 lemon)
+    group: Bread and quark cream
+    quantity: 5
+    unit: ml
+    item: lemon juice
+    note: plus the grated zest of 1 lemon
+    grams: 5.2
+    milliliters: 5
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp extra virgin olive oil
+    group: For frying and flavour
+    quantity: 2
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 pinch fine salt
+    group: For frying and flavour
+    quantity: 1
+    unit: pinch
+    item: fine salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+  - raw: 150 g apricot fruit spread, no added sugar
+    group: To decorate and serve
+    quantity: 150
+    unit: g
+    item: apricot fruit spread
+    note: no added sugar
+    grams: 150
+    fdcId: 9000169
+    matchConfidence: medium
+    cooking: baked
+  - raw: 15 g honey
+    group: To decorate and serve
+    quantity: 15
+    unit: g
+    item: honey
+    grams: 15
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 690
+    energyKj: 2886
+    protein_g: 31.9
+    fat_g: 25.6
+    satFat_g: 9.9
+    carbs_g: 83.1
+    fiber_g: 6
+    sugar_g: 40.4
+    sodium_mg: 621
+    availableCarb_g: 77.1
+  glycemic:
+    gi: 64
+    gl: 50
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 73
+  nutriScore:
+    grade: C
+    points: 6
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.4
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 4
+    band: low
+    nrf: 27.2
+    nr: 48.3
+    lim: 21.1
+    penalties:
+      satFat: 7.2
+      freeSugar: 10
+      sodium: 3.9
+    coverage: 0.9
+    energySources:
+      - name: "whole-wheat braided loaf"
+        pct: 37
+      - name: "quark"
+        pct: 22
+      - name: "eggs"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 132
+    manganese: 99
+    selenium: 75
+    thiamin: 36
+    copper: 32
+    riboflavin: 31
+    vitE: 29
+    niacin: 29
+    pantothenicAcid: 26
+    choline: 26
+    phosphorus: 26
+    calcium: 23
+    magnesium: 23
+    zinc: 23
+    iron: 20
+    vitB6: 18
+    folate: 15
+    vitB12: 15
+    potassium: 11
+    vitA: 10
+    vitK: 10
+  processing:
+    minimallyProcessedPct: 28.4
+    ultraProcessedPct: 39.8
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 16.408
+    ratios:
+      oligos: 1.61
+      fructose: 14.097
+      polyols: 0.001
+      lactose: 3.01
+    perServing:
+      fructan_g: 0.278
+      gos_g: 0.205
+      excessFructose_g: 2.115
+      lactose_g: 3.01
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Preheat the oven to 180 °C (top and bottom heat). Cut the braided loaf into slices about 2–2.5 cm thick.
+2. Separate the eggs: put 2 yolks in a deep dish for soaking the bread, 2 yolks in a mixing bowl for the quark cream, and the 4 whites in a clean, grease-free bowl for the meringue.
+3. For soaking the bread, whisk the 2 yolks with the oat milk and 10 g of vanilla honey.
+4. Make the quark cream: mash the quark with a fork and mix it with the other 2 yolks, 40 g of honey, 10 g of vanilla honey, the finely grated zest of the well-washed lemon and a teaspoon of lemon juice.
+5. Heat the olive oil in a large frying pan over medium heat. Dip the bread slices in the vanilla milk-and-egg mixture (don't soak them too long or they will fall apart), then fry both sides for 1–2 minutes until golden.
+6. Arrange the fried slices side by side in a greased baking dish. Spread the lemony quark cream evenly over them, then dot generously with apricot fruit spread.
+7. Start whisking the 4 egg whites with a pinch of salt, then gradually add the remaining 40 g of honey and whisk to a stiff, glossy meringue that holds peaks.
+8. Spread the meringue over the quark cream and fruit spread (or pipe a lattice on top from a piping bag), then bake at 180 °C for 12–15 minutes until the peaks of the meringue are beautifully golden.
+9. Leave to cool for 5 minutes, dust lightly with honey and serve lukewarm with a little extra apricot fruit spread.
+
+## Tips
+
+- To pipe the lattice, fill a piping bag with a plain nozzle with the stiff meringue and pipe diagonal lines over the bread; fill the gaps with a little more apricot fruit spread for the authentic Rákóczi look.
+- A 1–2 day old, slightly dry loaf works even better: it soaks up the vanilla mixture without falling apart.

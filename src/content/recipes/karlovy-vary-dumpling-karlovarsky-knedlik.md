@@ -1,0 +1,208 @@
+---
+title: Karlovy Vary Dumpling (Karlovarský Knedlík)
+description: "The classic Czech bread dumpling from Karlovy Vary: light, parsley-flecked and poached in a roll, ideal with saucy stews and braised vegetables."
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_10860_1773316481660_karlovarsky-knedlik_4fc54285.png
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/10860-karlovarsky-knedlik-karlovy-vary-i-knedli
+author: Kifli Kukták
+servings: 4
+prepTime: PT20M
+cookTime: PT25M
+totalTime: PT45M
+cuisine: Czech
+course: Side Dish
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 20 stale whole-wheat bread rolls
+    quantity: 20
+    item: stale whole-wheat bread rolls
+    grams: 800
+    fdcId: 82007262
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 500 ml oat milk, unsweetened
+    quantity: 500
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 515
+    milliliters: 500
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: boiled
+  - raw: 5.5 tbsp extra virgin olive oil
+    quantity: 5.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 75
+    milliliters: 81.3274
+    fdcId: 171413
+    matchConfidence: high
+    cooking: boiled
+  - raw: 5 eggs
+    quantity: 5
+    item: eggs
+    grams: 250
+    fdcId: 171287
+    matchConfidence: high
+    cooking: boiled
+  - raw: 4 tbsp chopped fresh parsley
+    quantity: 4
+    unit: tbsp
+    item: chopped fresh parsley
+    grams: 15
+    milliliters: 59.1472
+    fdcId: 170416
+    matchConfidence: high
+    cooking: boiled
+  - raw: ¼ tsp ground nutmeg
+    quantity: 0.25
+    unit: tsp
+    item: ground nutmeg
+    grams: 0.6
+    milliliters: 1.23223
+    fdcId: 171326
+    matchConfidence: medium
+    cooking: boiled
+  - raw: ground black pepper to taste
+    item: ground black pepper to taste
+    grams: 0.3
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp salt
+    group: Pantry staples
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 906
+    energyKj: 3792
+    protein_g: 26.1
+    fat_g: 38.5
+    satFat_g: 6.7
+    carbs_g: 117.6
+    fiber_g: 10.5
+    sugar_g: 18.3
+    sodium_mg: 1534
+    availableCarb_g: 107.1
+  glycemic:
+    gi: 62
+    gl: 67
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 9
+  nutriScore:
+    grade: C
+    points: 6
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.1
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.01
+  balance:
+    score: 3
+    band: low
+    nrf: 21.9
+    nr: 34.5
+    lim: 12.5
+    penalties:
+      satFat: 3.7
+      freeSugar: 1.5
+      sodium: 7.4
+    coverage: 1
+    energySources:
+      - name: "stale whole-wheat bread rolls"
+        pct: 65
+      - name: "extra virgin olive oil"
+        pct: 18
+      - name: "eggs"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitE: 88
+    vitK: 56
+    magnesium: 39
+    iron: 36
+    selenium: 35
+    calcium: 28
+    choline: 27
+    riboflavin: 22
+    vitB12: 20
+    pantothenicAcid: 17
+    potassium: 14
+    vitA: 13
+    phosphorus: 13
+    copper: 10
+  processing:
+    minimallyProcessedPct: 93.7
+    ultraProcessedPct: 6.3
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 3.462
+    ratios:
+      oligos: 3.462
+      fructose: 0
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.597
+      gos_g: 0.441
+      excessFructose_g: 0
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Cut the rolls into cubes of about 1 cm. Separate the eggs: whisk the whites to stiff peaks and mix the yolks with the oat milk.
+2. In a bowl, combine the bread cubes, the oat milk and yolk mixture, the olive oil and the chopped parsley. Season with salt, nutmeg and freshly ground black pepper. Toss thoroughly, then gently fold in the beaten egg whites in several additions, taking care not to knock the air out.
+3. Place the mixture on a sheet of cling film and shape it into a tight roll, twisting the ends like a sweet wrapper. To be safe, wrap it in a second layer of film.
+4. Lower it into boiling water and cook for 25 minutes. Take the dumpling out of the water, unwrap it and let it rest for 3 minutes. Then cut it into slices about 1.5 cm thick.
+
+## Tips
+
+- Fold in the egg whites gently with a spatula.
+- The double layer of film stops the mixture leaking out during cooking.
+- Leftover dumpling freezes very well and can be reheated over steam at any time.

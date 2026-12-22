@@ -1,0 +1,256 @@
+---
+title: Vietnamese Lemongrass Crispy Tofu Stir-Fry
+description: Crisp cornflour-coated tofu tossed in the wok with lemongrass, garlic, shallot, chilli and a sweet soy glaze (Đậu Hũ Xào Sả Ớt), served with jasmine rice in 20 minutes.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_14379_1791378277763_vietnamese-lemongrass-chili-crispy-tofu-wok_30257717.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/14379-vietnami-citromfueves-ropogos-tofu-wokban-20-perces-vacsora
+author: Kifli Kukták
+servings: 2
+prepTime: PT10M
+cookTime: PT10M
+totalTime: PT20M
+cuisine: Vietnamese
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 400 g firm tofu
+    group: For the wok
+    quantity: 400
+    unit: g
+    item: firm tofu
+    grams: 400
+    fdcId: 172475
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 stalks lemongrass
+    group: For the wok
+    quantity: 2
+    unit: stalks
+    item: lemongrass
+    grams: 40
+    fdcId: 168573
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 red chilli
+    group: For the wok
+    quantity: 1
+    item: red chilli
+    grams: 15
+    fdcId: 88143836
+    matchConfidence: high
+    cooking: fried
+  - raw: 3 cloves garlic
+    group: For the wok
+    quantity: 3
+    unit: cloves
+    item: garlic
+    grams: 9
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 shallots
+    group: For the wok
+    quantity: 2
+    item: shallots
+    grams: 50
+    fdcId: 170499
+    matchConfidence: high
+    cooking: fried
+  - raw: 3 spring onions
+    group: For the wok
+    quantity: 3
+    item: spring onions
+    grams: 45
+    fdcId: 170005
+    matchConfidence: high
+    cooking: fried
+  - raw: 15 g cornflour
+    group: For frying and the sauce
+    quantity: 15
+    unit: g
+    item: cornflour
+    grams: 15
+    fdcId: 89000027
+    matchConfidence: medium
+    cooking: fried
+  - raw: 30 ml low-sodium soy sauce
+    group: For frying and the sauce
+    quantity: 30
+    unit: ml
+    item: low-sodium soy sauce
+    grams: 27.4
+    milliliters: 30
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: fried
+  - raw: 7.5 g honey
+    group: For frying and the sauce
+    quantity: 7.5
+    unit: g
+    item: honey
+    grams: 7.5
+    fdcId: 169640
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 tbsp sunflower oil
+    group: For frying and the sauce
+    quantity: 2
+    unit: tbsp
+    item: sunflower oil
+    grams: 27.2
+    milliliters: 29.5736
+    fdcId: 81014026
+    matchConfidence: high
+    cooking: fried
+  - raw: 160 g brown jasmine rice
+    group: To serve
+    quantity: 160
+    unit: g
+    item: brown jasmine rice
+    grams: 160
+    fdcId: 169706
+    matchConfidence: high
+    cooking: boiled
+  - raw: 10 g coriander, fresh
+    group: Garnish
+    quantity: 10
+    unit: g
+    item: coriander
+    note: fresh
+    grams: 10
+    fdcId: 84003192
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 865
+    energyKj: 3617
+    protein_g: 43.7
+    fat_g: 41
+    satFat_g: 5.4
+    carbs_g: 89.2
+    fiber_g: 9.7
+    sugar_g: 9.3
+    sodium_mg: 535
+    availableCarb_g: 79.4
+  glycemic:
+    gi: 63
+    gl: 50
+    giBand: medium
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 77
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.7
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.3
+  balance:
+    score: 6
+    band: moderate
+    nrf: 43.2
+    nr: 49.8
+    lim: 6.5
+    penalties:
+      satFat: 3.1
+      freeSugar: 0.7
+      sodium: 2.7
+    coverage: 1
+    energySources:
+      - name: "firm tofu"
+        pct: 33
+      - name: "brown jasmine rice"
+        pct: 33
+      - name: "sunflower oil"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 293
+    copper: 122
+    calcium: 111
+    selenium: 66
+    magnesium: 63
+    vitK: 53
+    thiamin: 53
+    iron: 53
+    phosphorus: 53
+    zinc: 51
+    vitE: 48
+    vitB6: 45
+    niacin: 30
+    pantothenicAcid: 27
+    folate: 27
+    riboflavin: 25
+    potassium: 23
+  processing:
+    minimallyProcessedPct: 65.8
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 24.314
+    ratios:
+      oligos: 23.289
+      fructose: 1.886
+      polyols: 0.165
+      lactose: 0
+    perServing:
+      fructan_g: 4.34
+      gos_g: 0.495
+      excessFructose_g: 0.283
+      lactose_g: 0
+      sorbitol_g: 0.033
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Drain the tofu and press out the excess moisture firmly with kitchen paper, then cut it into even 2 cm cubes. Toss them in the cornflour so every side is thinly coated.
+2. Remove the woody outer leaves of the lemongrass, then split the tender inner stalk lengthwise and chop it very finely. Finely chop the garlic, the shallots and the deseeded red chilli too. Slice the spring onions, keeping the green tops for garnish.
+3. In a small bowl, stir the soy sauce with the cane honey and 1 tbsp water until the honey dissolves. Rinse the jasmine rice, then cook it in twice its volume of lightly salted water for about 12–14 minutes until tender, and leave it to rest covered.
+4. Heat a wok or deep frying pan over high heat and pour in two thirds of the sunflower oil (about 20 ml). Add the coated tofu cubes and fry for 4–5 minutes, shaking the pan, until golden and crisp on every side. Lift the tofu out onto a plate.
+5. Pour the rest of the oil into the hot wok, then add the chopped lemongrass, garlic, shallots, the white parts of the spring onions and the chilli. Fry for about 1 minute, stirring constantly, until it smells intensely fresh and citrusy.
+6. Return the crisp tofu to the wok with the aromatics, pour over the soy sauce mixture and toss over high heat for 1 minute so the lemongrass glaze coats the crisp pieces evenly.
+7. Turn off the heat, sprinkle with the spring onion greens and fresh coriander and serve straight away with the warm jasmine rice.
+
+## Tips
+
+- Use only the tender, pale lower part of the lemongrass and chop it as finely as you can, so it melts into the dish and doesn't stay stringy.
+- For extra-crisp tofu, press the cubes between kitchen towels under a weight for 15 minutes before coating them in cornflour.

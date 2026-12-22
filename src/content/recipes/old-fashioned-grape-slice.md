@@ -1,0 +1,255 @@
+---
+title: Old-Fashioned Grape Slice
+description: A tender sheet cake studded with juicy grapes and finished with cinnamon and honey, a classic Hungarian autumn bake.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13436_1788188663955_hungarian-grape-sheet-cake_5c7c4d32.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13436-bekebeli-szolos-lepeny-illatos-oszi-suetemeny
+author: Kifli Kukták
+servings: 8
+prepTime: PT20M
+cookTime: PT35M
+totalTime: PT55M
+cuisine: Hungarian
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 500 g grapes, picked
+    group: Batter
+    quantity: 500
+    unit: g
+    item: grapes
+    note: picked
+    grams: 500
+    fdcId: 86000054
+    matchConfidence: high
+    cooking: baked
+  - raw: 300 g whole-wheat flour
+    group: Batter
+    quantity: 300
+    unit: g
+    item: whole-wheat flour
+    grams: 300
+    fdcId: 790085
+    matchConfidence: high
+    cooking: baked
+  - raw: 150 g honey
+    group: Batter
+    quantity: 150
+    unit: g
+    item: honey
+    grams: 150
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 5½ tbsp extra virgin olive oil
+    group: Batter
+    quantity: 5.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 75
+    milliliters: 81.3274
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 3 eggs
+    group: Batter
+    quantity: 3
+    item: eggs
+    grams: 150
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 150 g plant-based sour cream
+    group: Batter
+    quantity: 150
+    unit: g
+    item: plant-based sour cream
+    grams: 150
+    fdcId: 82019693
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tbsp baking powder
+    group: Batter
+    quantity: 1
+    unit: tbsp
+    item: baking powder
+    grams: 12
+    milliliters: 14.7868
+    fdcId: 172804
+    matchConfidence: medium
+    cooking: baked
+  - raw: 20 g honey
+    group: Batter
+    quantity: 20
+    unit: g
+    item: honey
+    grams: 20
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp vanilla extract
+    group: Batter
+    quantity: 1
+    unit: tsp
+    item: vanilla extract
+    grams: 4.2
+    milliliters: 4.92892
+    fdcId: 173471
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 pinch salt
+    group: Batter
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp ground cinnamon
+    group: To serve and decorate
+    quantity: 1
+    unit: tsp
+    item: ground cinnamon
+    grams: 2.6
+    milliliters: 4.92892
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: raw
+  - raw: 20 g honey, for drizzling
+    group: To serve and decorate
+    quantity: 20
+    unit: g
+    item: honey
+    note: for drizzling
+    grams: 20
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 374
+    energyKj: 1565
+    protein_g: 9.2
+    fat_g: 12.5
+    satFat_g: 2.1
+    carbs_g: 58
+    fiber_g: 4.9
+    sugar_g: 29.5
+    sodium_mg: 174
+    availableCarb_g: 53.1
+  glycemic:
+    gi: 62
+    gl: 33
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 98
+  nutriScore:
+    grade: C
+    points: 7
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.3
+    band: neutral
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 12
+    nr: 27.2
+    lim: 15.2
+    penalties:
+      satFat: 2.8
+      freeSugar: 10.4
+      sodium: 2
+    coverage: 1
+    energySources:
+      - name: "whole-wheat flour"
+        pct: 37
+      - name: "extra virgin olive oil"
+        pct: 22
+      - name: "honey"
+        pct: 19
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 63
+    selenium: 27
+    phosphorus: 26
+    copper: 23
+    magnesium: 15
+    zinc: 14
+    vitE: 13
+    thiamin: 13
+    iron: 13
+    niacin: 12
+    calcium: 11
+    riboflavin: 10
+    choline: 10
+  processing:
+    minimallyProcessedPct: 97.8
+    ultraProcessedPct: 2.2
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 11.14
+    ratios:
+      oligos: 2.071
+      fructose: 10.087
+      polyols: 0
+      lactose: 0.034
+    perServing:
+      fructan_g: 0.427
+      gos_g: 0.186
+      excessFructose_g: 1.513
+      lactose_g: 0.034
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Preheat the oven to 180 °C (top and bottom heat) and line a medium baking tin (about 25 × 35 cm) with baking paper.
+2. Wash the grapes thoroughly, drain, then pick them off the stalks. If you use large or seeded grapes, halve them and remove the seeds.
+3. In a mixing bowl, beat the olive oil with the honey and vanilla until light.
+4. Add the eggs one at a time, mixing the batter smooth after each, then fold in the plant-based sour cream.
+5. Mix the whole-wheat flour with the baking powder and a pinch of salt, then gradually sift it into the wet ingredients and stir into a smooth, creamy batter.
+6. Spread the batter evenly in the prepared tin.
+7. Scatter the picked grapes generously and evenly over the batter, then press them gently into it.
+8. Put the tin into the preheated oven and bake at 180 °C for about 30–35 minutes, until the cake has risen nicely and turned golden (check with a skewer).
+9. Let the cake cool in the tin until lukewarm, then drizzle with honey mixed with the ground cinnamon, slice and serve.
+
+## Tips
+
+- Use a mix of white and black grapes for an even more striking cake with a richer flavour.
+- With very juicy grapes, sprinkle a little semolina or ground almonds over the batter before adding the grapes, to soak up the excess moisture.

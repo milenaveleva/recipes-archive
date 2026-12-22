@@ -1,0 +1,276 @@
+---
+title: Lecsó-Style Courgette Ragout with Tarhonya
+description: A saucy Hungarian summer ragout of courgette, wax peppers, tomatoes and paprika, served with toasted whole-wheat tarhonya.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13409_1788095019157_hungarian-zucchini-lecso-with-toasted-tarhonya_87cdd056.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13409-lecsos-cukkiniragu-tarhonyaval-szaftos-nyari-foetel
+author: Kifli Kukták
+servings: 4
+prepTime: PT15M
+cookTime: PT20M
+totalTime: PT35M
+cuisine: Hungarian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 600 g courgettes
+    group: For the courgette lecsó
+    quantity: 600
+    unit: g
+    item: courgettes
+    grams: 600
+    fdcId: 169291
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 300 g Hungarian wax peppers
+    group: For the courgette lecsó
+    quantity: 300
+    unit: g
+    item: Hungarian wax peppers
+    grams: 300
+    fdcId: 2747660
+    matchConfidence: high
+    cooking: fried
+  - raw: 300 g tomatoes
+    group: For the courgette lecsó
+    quantity: 300
+    unit: g
+    item: tomatoes
+    grams: 300
+    fdcId: 170457
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 onions
+    group: For the courgette lecsó
+    quantity: 2
+    item: onions
+    grams: 300
+    fdcId: 170000
+    matchConfidence: high
+    cooking: fried
+  - raw: 3 cloves garlic
+    group: For the courgette lecsó
+    quantity: 3
+    unit: cloves
+    item: garlic
+    grams: 9
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 320 g whole-wheat tarhonya (egg barley pasta), dry
+    group: For the side
+    quantity: 320
+    unit: g
+    item: whole-wheat tarhonya (egg barley pasta)
+    note: dry
+    grams: 320
+    fdcId: 169738
+    matchConfidence: high
+    cooking: boiled
+    proxyOk: true
+  - raw: 640 ml water, for the tarhonya
+    group: For the side
+    quantity: 640
+    unit: ml
+    item: water
+    note: for the tarhonya
+    grams: 641.1
+    milliliters: 640
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 4 tbsp sunflower oil
+    group: Spices and pantry
+    quantity: 4
+    unit: tbsp
+    item: sunflower oil
+    grams: 54.5
+    milliliters: 59.1472
+    fdcId: 81014026
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 tsp sweet paprika
+    group: Spices and pantry
+    quantity: 2
+    unit: tsp
+    item: sweet paprika
+    grams: 4.5
+    milliliters: 9.85784
+    fdcId: 171329
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp ground caraway
+    group: Spices and pantry
+    quantity: 1
+    unit: tsp
+    item: ground caraway
+    grams: 2.1
+    milliliters: 4.92892
+    fdcId: 170918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 tsp salt
+    group: Spices and pantry
+    quantity: 2
+    unit: tsp
+    item: salt
+    grams: 12
+    milliliters: 9.85784
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp ground black pepper
+    group: Spices and pantry
+    quantity: 1
+    unit: tsp
+    item: ground black pepper
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 15 g parsley, fresh
+    group: To serve
+    quantity: 15
+    unit: g
+    item: parsley
+    note: fresh
+    grams: 15
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 501
+    energyKj: 2095
+    protein_g: 15.5
+    fat_g: 17.1
+    satFat_g: 1.8
+    carbs_g: 79.1
+    fiber_g: 13.3
+    sugar_g: 13.3
+    sodium_mg: 1168
+    availableCarb_g: 65.7
+  glycemic:
+    gi: 43
+    gl: 28
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 78
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 0.9
+  inflammation:
+    score: -1.4
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.37
+  balance:
+    score: 7
+    band: high
+    nrf: 55.8
+    nr: 67.9
+    lim: 12.1
+    penalties:
+      satFat: 2
+      freeSugar: 0
+      sodium: 10.1
+    coverage: 0.9
+    energySources:
+      - name: "whole-wheat tarhonya (egg barley pasta)"
+        pct: 56
+      - name: "sunflower oil"
+        pct: 24
+      - name: "onions"
+        pct: 6
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 128
+    vitC: 125
+    selenium: 115
+    vitK: 63
+    copper: 60
+    vitE: 44
+    niacin: 36
+    vitB6: 35
+    magnesium: 34
+    thiamin: 29
+    zinc: 29
+    phosphorus: 27
+    riboflavin: 25
+    folate: 22
+    pantothenicAcid: 21
+    iron: 21
+    potassium: 20
+    vitA: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 18.563
+    ratios:
+      oligos: 16.32
+      fructose: 4.362
+      polyols: 0.125
+      lactose: 0
+    perServing:
+      fructan_g: 3.136
+      gos_g: 0.183
+      excessFructose_g: 0.654
+      lactose_g: 0
+      sorbitol_g: 0.025
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Finely chop the onions and crush the garlic cloves. Wash the wax peppers, remove the seeds and cut them into rings. Cut the tomatoes and the young courgettes into bite-sized cubes.
+2. Heat 2 tablespoons (about 30 ml) of the sunflower oil in a saucepan, add the dry tarhonya and toast it over medium heat, stirring constantly, until nicely golden.
+3. Pour in twice its volume of hot water (about 640 ml), season with 1 teaspoon of salt, then cover and cook over low heat for 12–15 minutes, until tender and all the liquid has been absorbed.
+4. Heat the remaining 2 tablespoons (30 ml) of oil in a deep frying pan or saucepan. Add the onions and cook for 4–5 minutes until translucent. Stir in the crushed garlic and the pepper rings and fry for another 3–4 minutes.
+5. Take the pan off the heat, sprinkle with the sweet paprika, ground caraway and freshly ground pepper. Stir well, then add the diced tomatoes and courgettes.
+6. Return to the heat, season with the rest of the salt, cover and cook over medium heat for 10–12 minutes, until the vegetables release their juices and the courgette is pleasantly tender but still has bite.
+7. Spoon the hot, fragrant courgette lecsó onto plates with the toasted tarhonya and sprinkle generously with chopped fresh parsley.
+
+## Tips
+
+- For extra creaminess, top each plate with a spoonful of cold plant-based sour cream.
+- Courgette softens very quickly: take care not to overcook it, so the vegetables keep a slight bite.

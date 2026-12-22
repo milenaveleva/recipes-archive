@@ -1,0 +1,215 @@
+---
+title: Rustic Apple Galette with Almonds
+description: Two free-form spelt galettes filled with apple wedges, scattered with sliced almonds and glazed with honey after baking.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_11721_1777023249148_rustic-apple-galette-with-cinnamon_3d033159.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/11721-rusztikus-almas-galette-mandulaval
+  kcalPerServing: 385
+author: Kifli Kukták
+servings: 4
+prepTime: PT45M
+cookTime: PT30M
+totalTime: PT1H15M
+cuisine: French
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 3 large ripe apples
+    quantity: 3
+    unit: large
+    item: ripe apples
+    grams: 600
+    fdcId: 171688
+    matchConfidence: high
+    cooking: baked
+  - raw: 200 g whole-grain spelt flour
+    quantity: 200
+    unit: g
+    item: whole-grain spelt flour
+    grams: 200
+    fdcId: 91003786
+    matchConfidence: medium
+    cooking: baked
+  - raw: 5½ tbsp extra virgin olive oil
+    quantity: 5.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 75
+    milliliters: 81.3274
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 50 g honey
+    quantity: 50
+    unit: g
+    item: honey
+    grams: 50
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 egg
+    quantity: 1
+    item: egg
+    grams: 50
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp vanilla extract
+    quantity: 1
+    unit: tsp
+    item: vanilla extract
+    grams: 4.2
+    milliliters: 4.92892
+    fdcId: 173471
+    matchConfidence: high
+    cooking: baked
+  - raw: zest of ½ lemon
+    item: zest of ½ lemon
+    grams: 1
+    fdcId: 83140130
+    matchConfidence: high
+    cooking: baked
+  - raw: 20 g sliced almonds
+    quantity: 20
+    unit: g
+    item: sliced almonds
+    grams: 20
+    fdcId: 88553650
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tsp honey
+    quantity: 2
+    unit: tsp
+    item: honey
+    grams: 14.1
+    milliliters: 9.85784
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 pinch salt
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+  - raw: 25 ml cold water
+    quantity: 25
+    unit: ml
+    item: cold water
+    grams: 25
+    milliliters: 25
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 517
+    energyKj: 2165
+    protein_g: 9.3
+    fat_g: 24.2
+    satFat_g: 3.4
+    carbs_g: 71.3
+    fiber_g: 8.5
+    sugar_g: 29.5
+    sodium_mg: 60
+    availableCarb_g: 61.6
+  glycemic:
+    gi: 53
+    gl: 33
+    giBand: low
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 47
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.1
+    band: neutral
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 16.8
+    nr: 25.7
+    lim: 8.9
+    penalties:
+      satFat: 3.3
+      freeSugar: 5.1
+      sodium: 0.5
+    coverage: 1
+    energySources:
+      - name: "whole-grain spelt flour"
+        pct: 34
+      - name: "extra virgin olive oil"
+        pct: 32
+      - name: "ripe apples"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitE: 30
+    magnesium: 19
+    iron: 14
+    vitK: 12
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 43.709
+    ratios:
+      oligos: 2.384
+      fructose: 40.267
+      polyols: 2.25
+      lactose: 0
+    perServing:
+      fructan_g: 0.503
+      gos_g: 0.212
+      excessFructose_g: 6.04
+      lactose_g: 0
+      sorbitol_g: 0.45
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Preheat the oven to 180 °C (top and bottom heat).
+2. Separate the egg. Put the yolk in a bowl with the flour, the olive oil, the honey, the vanilla extract, the finely grated lemon zest and the salt. Rub everything together with your fingertips into a crumbly dough, then add 25 ml cold water and quickly knead it together. Shape into a ball, wrap in cling film and rest in the fridge for at least 30 minutes.
+3. Wash the apples, halve them, remove the cores and cut them into thick wedges.
+4. Divide the dough in two and roll each half into a circle about 26 cm across. Place the circles on a baking tray lined with baking paper.
+5. Arrange the apple wedges on the dough, leaving a border of about 4 cm. Fold the edges of the dough over the filling, brush with the beaten egg white and scatter with the sliced almonds.
+6. Bake the galettes in the hot oven for about 30 minutes, until golden brown.
+7. Stir the 2 tsp honey with a little water and brush it over the fruit straight after baking so it looks glossy.

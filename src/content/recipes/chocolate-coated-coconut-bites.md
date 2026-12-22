@@ -1,0 +1,153 @@
+---
+title: Chocolate-Coated Coconut Bites
+description: Coconut, coconut oil and honey pressed into ice-cube moulds, frozen and dipped in dark chocolate. 16 bites, 2 per serving.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12078_1777041849274_homemade-coconut-chocolate-bites_6a549047.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12078-kokuszos-falatkak-csokoladeban
+author: Kifli Kukták
+servings: 8
+prepTime: PT35M
+cookTime: PT5M
+totalTime: PT40M
+cuisine: International
+course: Snack
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 100 g desiccated coconut
+    group: Ingredients
+    quantity: 100
+    unit: g
+    item: desiccated coconut
+    grams: 100
+    fdcId: 170170
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tbsp extra virgin olive oil
+    group: Ingredients
+    quantity: 2
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 40 g honey
+    group: Ingredients
+    quantity: 40
+    unit: g
+    item: honey
+    grams: 40
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 80 g dark chocolate (70%)
+    group: Ingredients
+    quantity: 80
+    unit: g
+    item: dark chocolate
+    note: 70%
+    grams: 80
+    fdcId: 170273
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 187
+    energyKj: 784
+    protein_g: 1.7
+    fat_g: 15.7
+    satFat_g: 10.1
+    carbs_g: 11.7
+    fiber_g: 3.1
+    sugar_g: 7.4
+    sodium_mg: 7
+    availableCarb_g: 8.5
+  glycemic:
+    gi: 54
+    gl: 5
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 89
+  nutriScore:
+    grade: E
+    points: 19
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.9
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -12.7
+    nr: 21.3
+    lim: 34
+    penalties:
+      satFat: 26.9
+      freeSugar: 6.9
+      sodium: 0.2
+    coverage: 1
+    energySources:
+      - name: "desiccated coconut"
+        pct: 44
+      - name: "dark chocolate"
+        pct: 32
+      - name: "extra virgin olive oil"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 31
+    manganese: 24
+  processing:
+    minimallyProcessedPct: 68.1
+    ultraProcessedPct: 31.9
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 6
+    band: moderate
+    lowFodmap: false
+    load: 2.305
+    ratios:
+      oligos: 0.307
+      fructose: 1.73
+      polyols: 0.422
+      lactose: 0
+    perServing:
+      fructan_g: 0.076
+      gos_g: 0.016
+      excessFructose_g: 0.259
+      lactose_g: 0
+      sorbitol_g: 0.084
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Get a food processor or blender ready. Put in the desiccated coconut, 20 g of the olive oil and the honey, and blend until the ingredients come together completely. Press the mixture firmly into the hollows of ice-cube trays. Put them in the freezer for at least 30 minutes to set.
+2. Once the coconut mixture has set, make the chocolate coating over a pan of simmering water. Bring a little water to the boil in a saucepan and set a heatproof bowl over it so that it does not touch the water. Break the dark chocolate into the bowl and add the remaining 5 g of olive oil. Melt the chocolate over a low heat, stirring constantly, until smooth and glossy (about 3-4 minutes).
+3. Take the coconut cubes out of the freezer, pop them out of the moulds and dip each one into the melted chocolate with a fork. Place them on baking parchment, leave to set for 1-2 minutes, then serve. They keep fresh for days in the fridge.
+
+## Tips
+
+- If you have no ice-cube tray, shape the mixture by hand into small balls or bars before freezing.

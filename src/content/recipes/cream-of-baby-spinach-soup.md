@@ -1,0 +1,228 @@
+---
+title: Cream of Baby Spinach Soup
+description: A silky soup of potato and onion simmered in broth, blended with fresh baby spinach and finished with cream and nutmeg.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12069_1777041655413_creamy-baby-spinach-soup-with-nutmeg_a2ce470a.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12069-bebispenot-kremleves
+  kcalPerServing: 145
+author: Kifli Kukták
+servings: 4
+prepTime: PT10M
+cookTime: PT20M
+totalTime: PT30M
+cuisine: Hungarian
+course: Soup
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 1 onion
+    group: Ingredients
+    quantity: 1
+    item: onion
+    grams: 110
+    fdcId: 170000
+    matchConfidence: high
+    cooking: fried
+  - raw: ¾ tsp extra virgin olive oil
+    group: Ingredients
+    quantity: 0.75
+    unit: tsp
+    item: extra virgin olive oil
+    grams: 3.8
+    milliliters: 3.69669
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 250 g baby spinach
+    group: Ingredients
+    quantity: 250
+    unit: g
+    item: baby spinach
+    grams: 250
+    fdcId: 168462
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 potatoes
+    group: Ingredients
+    quantity: 2
+    item: potatoes
+    grams: 300
+    fdcId: 170026
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 l vegetable broth
+    group: Ingredients
+    quantity: 1
+    unit: l
+    item: vegetable broth
+    grams: 934.1
+    milliliters: 1000
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 cloves garlic
+    group: Ingredients
+    quantity: 2
+    unit: cloves
+    item: garlic
+    grams: 6
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 100 ml plant-based cooking cream
+    group: Ingredients
+    quantity: 100
+    unit: ml
+    item: plant-based cooking cream
+    grams: 100
+    milliliters: 100
+    fdcId: 82011214
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 pinch ground nutmeg
+    group: Ingredients
+    quantity: 1
+    unit: pinch
+    item: ground nutmeg
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 171326
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 pinch salt
+    group: Pantry staples
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 pinch ground black pepper
+    group: Pantry staples
+    quantity: 1
+    unit: pinch
+    item: ground black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 143
+    energyKj: 599
+    protein_g: 5.1
+    fat_g: 5.1
+    satFat_g: 0.7
+    carbs_g: 21.1
+    fiber_g: 3.5
+    sugar_g: 3.7
+    sodium_mg: 791
+    availableCarb_g: 17.6
+  glycemic:
+    gi: 58
+    gl: 10
+    giBand: medium
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 66
+  nutriScore:
+    grade: B
+    points: 2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.4
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.21
+  balance:
+    score: 9
+    band: excellent
+    nrf: 90.5
+    nr: 117.6
+    lim: 27.1
+    penalties:
+      satFat: 2.4
+      freeSugar: 0.7
+      sodium: 24
+    coverage: 1
+    energySources:
+      - name: "potatoes"
+        pct: 40
+      - name: "plant-based cooking cream"
+        pct: 27
+      - name: "baby spinach"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 256
+    vitA: 37
+    vitC: 35
+    manganese: 35
+    folate: 34
+    vitB6: 25
+    copper: 25
+    vitE: 18
+    magnesium: 18
+    potassium: 16
+    riboflavin: 15
+    iron: 15
+    thiamin: 14
+  processing:
+    minimallyProcessedPct: 65.3
+    ultraProcessedPct: 26.5
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 8.682
+    ratios:
+      oligos: 8.586
+      fructose: 0.191
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 1.555
+      gos_g: 0.162
+      excessFructose_g: 0.029
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Peel the onion and garlic and chop them finely. Peel and dice the potatoes as well. Wash the baby spinach thoroughly and drain it.
+2. Heat the olive oil in a saucepan and soften the onion and garlic in it until translucent. Add the diced potatoes, pour in the vegetable broth, season with salt and cook over a medium heat until the potatoes are completely tender.
+3. Pour the soup into a blender (or use a stick blender), add the fresh baby spinach and blend until silky smooth. Finally stir in the plant-based cooking cream and season with freshly ground black pepper and a little nutmeg. Serve hot.

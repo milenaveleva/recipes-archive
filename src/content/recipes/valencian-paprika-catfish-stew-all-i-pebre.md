@@ -1,0 +1,231 @@
+---
+title: Valencian Paprika Catfish Stew (All i Pebre)
+description: A Valencian fish stew of catfish and cracked potatoes simmered in a garlicky sweet-and-hot paprika broth, finished with parsley.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_14789_1795003442803_spanish-catfish-stew-all-i-pebre_f18315b2.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/14789-spanyol-paprikas-harcsaragu-all-i-pebre
+author: Kifli Kukták
+servings: 4
+prepTime: PT15M
+cookTime: PT30M
+totalTime: PT45M
+cuisine: Spanish
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 800 g catfish fillet
+    quantity: 800
+    unit: g
+    item: catfish fillet
+    grams: 800
+    fdcId: 96122100
+    matchConfidence: high
+    cooking: boiled
+  - raw: 600 g potatoes
+    quantity: 600
+    unit: g
+    item: potatoes
+    grams: 600
+    fdcId: 170026
+    matchConfidence: high
+    cooking: boiled
+  - raw: 8 cloves garlic
+    quantity: 8
+    unit: cloves
+    item: garlic
+    grams: 24
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 tbsp sweet paprika
+    quantity: 2
+    unit: tbsp
+    item: sweet paprika
+    grams: 13.6
+    milliliters: 29.5736
+    fdcId: 171329
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp hot paprika
+    quantity: 1
+    unit: tsp
+    item: hot paprika
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 171329
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 4 tbsp extra virgin olive oil
+    quantity: 4
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 54
+    milliliters: 59.1472
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 600 ml water
+    quantity: 600
+    unit: ml
+    item: water
+    grams: 601
+    milliliters: 600
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 1½ tsp fine salt
+    quantity: 1.5
+    unit: tsp
+    item: fine salt
+    grams: 9
+    milliliters: 7.39338
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp ground black pepper
+    quantity: 1
+    unit: tsp
+    item: ground black pepper
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 20 g parsley, fresh
+    quantity: 20
+    unit: g
+    item: parsley
+    note: fresh
+    grams: 20
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 441
+    energyKj: 1844
+    protein_g: 35.2
+    fat_g: 20.8
+    satFat_g: 2
+    carbs_g: 31
+    fiber_g: 5.1
+    sugar_g: 2.2
+    sodium_mg: 987
+    availableCarb_g: 25.9
+  glycemic:
+    gi: 55
+    gl: 14
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 89
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 0.54
+  inflammation:
+    score: -1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.27
+  balance:
+    score: 6
+    band: moderate
+    nrf: 43.7
+    nr: 57.7
+    lim: 14
+    penalties:
+      satFat: 4.2
+      freeSugar: 0
+      sodium: 9.7
+    coverage: 0.54
+    energySources:
+      - name: "catfish fillet"
+        pct: 42
+      - name: "extra virgin olive oil"
+        pct: 27
+      - name: "potatoes"
+        pct: 26
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 81
+    iron: 55
+    vitB6: 35
+    vitC: 33
+    potassium: 29
+    copper: 24
+    vitE: 21
+    manganese: 20
+    vitA: 13
+    niacin: 13
+    magnesium: 11
+    thiamin: 10
+    pantothenicAcid: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 6.004
+    ratios:
+      oligos: 5.376
+      fructose: 1.178
+      polyols: 0.078
+      lactose: 0
+    perServing:
+      fructan_g: 1.054
+      gos_g: 0.021
+      excessFructose_g: 0.177
+      lactose_g: 0
+      sorbitol_g: 0.016
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Rinse the catfish fillet, pat it dry and cut it into large 4–5 cm chunks. Season the fish lightly with salt and pepper and set aside at room temperature.
+2. Peel the potatoes and, rather than slicing them, crack them into large bite-sized pieces with a knife: the starch released this way naturally thickens the sauce. Peel the garlic cloves and slice them thinly.
+3. Heat the extra virgin olive oil in a deep frying pan or cast-iron pot over medium heat. Add the sliced garlic and fry for 1–2 minutes until fragrant and pale golden (don't let it burn).
+4. Pull the pan off the heat, sprinkle in the sweet and hot paprika and quickly stir them into the oil so they don't turn bitter. Immediately pour in the water and return to the heat.
+5. Add the potatoes and a little salt. Bring to the boil, then lower the heat and simmer, covered, for about 15–18 minutes until the potatoes are almost tender.
+6. Gently place the seasoned catfish among the potatoes in the bubbling paprika stew. Don't stir hard with a spoon; just shake the pan gently so the fish doesn't break up. Cook for another 8–10 minutes over low heat.
+7. When the catfish is silky and tender, sprinkle with freshly chopped parsley and serve at once, with crusty bread for mopping up the rich garlic and paprika sauce.
+
+## Tips
+
+- The secret of a traditional Valencian all i pebre is cracking the potatoes (chascar): push the knife only halfway in, then twist to snap off the piece. The starch released from the rough surface gives the sauce its perfect silky thickness.
+- Catfish is juicy and has few bones, but don't overcook it: 8–10 minutes is just enough to keep it tender.

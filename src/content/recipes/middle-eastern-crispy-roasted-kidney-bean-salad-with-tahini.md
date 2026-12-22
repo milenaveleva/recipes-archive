@@ -1,0 +1,297 @@
+---
+title: Middle Eastern Crispy Roasted Kidney Bean Salad with Tahini
+description: A protein-rich salad of oven-crisped cumin kidney beans over cucumber, tomato and red onion, with lemony tahini dressing, toasted walnuts, pomegranate and feta.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_14596_1792202825256_crispy-roasted-red-bean-middle-eastern-salad_5fffef3c.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/14596-koezel-keleti-ropogos-suelt-voeroesbab-salata-tahinis-oszi-feherjetal
+author: Kifli Kukták
+servings: 2
+prepTime: PT15M
+cookTime: PT25M
+totalTime: PT40M
+cuisine: Middle Eastern
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 87 g red kidney beans, dry
+    group: Crispy roasted beans
+    quantity: 87
+    unit: g
+    item: red kidney beans
+    note: dry
+    grams: 87
+    fdcId: 173744
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tsp ground cumin
+    group: Crispy roasted beans
+    quantity: 1
+    unit: tsp
+    item: ground cumin
+    grams: 2.1
+    milliliters: 4.92892
+    fdcId: 170923
+    matchConfidence: medium
+    cooking: baked
+  - raw: 250 g cherry tomatoes
+    group: Fresh vegetables and toppings
+    quantity: 250
+    unit: g
+    item: cherry tomatoes
+    grams: 250
+    fdcId: 84009190
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 cucumber
+    group: Fresh vegetables and toppings
+    quantity: 1
+    item: cucumber
+    grams: 300
+    fdcId: 168409
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 red onion
+    group: Fresh vegetables and toppings
+    quantity: 1
+    item: red onion
+    grams: 100
+    fdcId: 170000
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 pomegranate (about 150 g seeds)
+    group: Fresh vegetables and toppings
+    quantity: 1
+    item: pomegranate
+    note: about 150 g seeds
+    grams: 150
+    fdcId: 169134
+    matchConfidence: high
+    cooking: raw
+  - raw: 50 g walnuts
+    group: Fresh vegetables and toppings
+    quantity: 50
+    unit: g
+    item: walnuts
+    grams: 50
+    fdcId: 170187
+    matchConfidence: medium
+    cooking: fried
+  - raw: 150 g feta cheese
+    group: Fresh vegetables and toppings
+    quantity: 150
+    unit: g
+    item: feta cheese
+    grams: 150
+    fdcId: 87000108
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 g parsley, fresh
+    group: Fresh vegetables and toppings
+    quantity: 30
+    unit: g
+    item: parsley
+    note: fresh
+    grams: 30
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+  - raw: 3 tbsp tahini
+    group: Tahini dressing and seasoning
+    quantity: 3
+    unit: tbsp
+    item: tahini
+    grams: 45
+    milliliters: 44.3604
+    fdcId: 169410
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 lemon (45 ml juice)
+    group: Tahini dressing and seasoning
+    quantity: 1
+    item: lemon
+    note: 45 ml juice
+    grams: 45
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 cloves garlic
+    group: Tahini dressing and seasoning
+    quantity: 2
+    unit: cloves
+    item: garlic
+    grams: 6
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: 4 tbsp extra virgin olive oil
+    group: Tahini dressing and seasoning
+    quantity: 4
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 54
+    milliliters: 59.1472
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp fine salt
+    group: Tahini dressing and seasoning
+    quantity: 1
+    unit: tsp
+    item: fine salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 pinch ground black pepper
+    group: Tahini dressing and seasoning
+    quantity: 1
+    unit: pinch
+    item: ground black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 1044
+    energyKj: 4367
+    protein_g: 34.8
+    fat_g: 73.4
+    satFat_g: 18
+    carbs_g: 70.7
+    fiber_g: 17.9
+    sugar_g: 21.8
+    sodium_mg: 2574
+    availableCarb_g: 52.7
+  glycemic:
+    gi: 34
+    gl: 18
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 38
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.36
+  balance:
+    score: 3
+    band: low
+    nrf: 22.3
+    nr: 41.8
+    lim: 19.5
+    penalties:
+      satFat: 8.6
+      freeSugar: 0.1
+      sodium: 10.7
+    coverage: 1
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 23
+      - name: "feta cheese"
+        pct: 19
+      - name: "walnuts"
+        pct: 17
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 253
+    copper: 144
+    manganese: 97
+    vitC: 87
+    riboflavin: 77
+    thiamin: 71
+    folate: 62
+    phosphorus: 62
+    zinc: 56
+    vitB6: 54
+    vitB12: 53
+    pantothenicAcid: 46
+    calcium: 42
+    magnesium: 42
+    iron: 41
+    vitE: 36
+    potassium: 34
+    selenium: 28
+    niacin: 26
+    vitA: 21
+    choline: 13
+  processing:
+    minimallyProcessedPct: 80.6
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 21.052
+    ratios:
+      oligos: 16.501
+      fructose: 8.328
+      polyols: 0.75
+      lactose: 0.023
+    perServing:
+      fructan_g: 2.96
+      gos_g: 0.85
+      excessFructose_g: 1.249
+      lactose_g: 0.023
+      sorbitol_g: 0
+      mannitol_g: 0.15
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Soak the red kidney beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
+2. Preheat the oven to 200 °C (190 °C fan). Rinse the kidney beans well with cold water in a sieve, then pat off the excess moisture with kitchen paper so they can roast really crisp.
+3. In a bowl, toss the dry beans with 2 tablespoons (about 30 ml) of olive oil, 1 teaspoon of ground cumin, half a teaspoon of fine salt and a pinch of ground black pepper.
+4. Spread the spiced beans in a single layer on a tray lined with baking paper. Roast for 20–25 minutes, shaking the tray halfway, until the outsides are crisp and golden. Take out and leave to cool for a few minutes.
+5. Make the tahini dressing: in a small bowl, whisk the tahini with the freshly squeezed lemon juice, the crushed garlic, 1 tablespoon of olive oil, a pinch of salt and pepper and 2–3 tablespoons of cold water until creamy and smooth.
+6. Halve the cherry tomatoes, dice the cucumber into bite-sized pieces, slice the red onion into thin half-moons and finely chop the parsley. Toast the walnuts in a dry frying pan for 2–3 minutes until fragrant, then chop roughly. Break open the pomegranate and take out the ruby seeds.
+7. In a large salad bowl, mix the cucumber, tomatoes, red onion and half of the chopped parsley with the remaining 1 tablespoon of olive oil.
+8. Arrange the vegetables in deep bowls, spoon the warm, crisp spiced beans on top and drizzle generously with the lemony tahini dressing.
+9. Top with the toasted walnuts and pomegranate seeds, crumble over the creamy feta and finish with the rest of the parsley. Serve at once as a main course.
+
+## Tips
+
+- For the crispest result, dry the beans as thoroughly as possible with kitchen paper before seasoning and roasting.
+- Tahini first thickens when mixed with cold water, but keep whisking and it turns into a beautiful, silky, pale cream.

@@ -1,0 +1,210 @@
+---
+title: Raspberry Vitamin Boost
+description: Raspberries, spinach, banana and cucumber blended with coconut milk, coconut oil and a little cinnamon.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_10261_1775301424984_raspberry-vitamin-bomb-smoothie_a0e938b3.png
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/10261-malnas-vitaminbomba
+  kcalPerServing: 385
+author: Kifli Kukták
+servings: 1
+prepTime: PT10M
+totalTime: PT10M
+cuisine: International
+course: Drink
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 30 g spinach
+    group: Main ingredients
+    quantity: 30
+    unit: g
+    item: spinach
+    grams: 30
+    fdcId: 168462
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 125 g raspberries
+    group: Main ingredients
+    quantity: 125
+    unit: g
+    item: raspberries
+    grams: 125
+    fdcId: 167755
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: ½ banana
+    group: Main ingredients
+    quantity: 0.5
+    item: banana
+    grams: 60
+    fdcId: 173944
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 3 snack cucumbers
+    group: Main ingredients
+    quantity: 3
+    item: snack cucumbers
+    grams: 300
+    fdcId: 168409
+    matchConfidence: medium
+    cooking: raw
+    prep: blended
+  - raw: 1 tbsp extra virgin olive oil
+    group: Main ingredients
+    quantity: 1
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: ½ tsp ground cinnamon
+    group: Main ingredients
+    quantity: 0.5
+    unit: tsp
+    item: ground cinnamon
+    grams: 1.3
+    milliliters: 2.46446
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: raw
+  - raw: 240 ml coconut milk drink
+    group: Main ingredients
+    quantity: 240
+    unit: ml
+    item: coconut milk drink
+    grams: 240
+    milliliters: 240
+    fdcId: 84009812
+    matchConfidence: medium
+    cooking: raw
+  - raw: 120 ml water
+    group: Main ingredients
+    quantity: 120
+    unit: ml
+    item: water
+    grams: 120
+    milliliters: 120
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 355
+    energyKj: 1484
+    protein_g: 5.5
+    fat_g: 19.1
+    satFat_g: 5.6
+    carbs_g: 47.4
+    fiber_g: 12.5
+    sugar_g: 20.4
+    sodium_mg: 147
+    availableCarb_g: 34.6
+  glycemic:
+    gi: 28
+    gl: 9
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 36
+  nutriScore:
+    grade: C
+    points: 3
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1
+    band: anti-inflammatory
+    method: fii v5
+  balance:
+    score: 7
+    band: high
+    nrf: 54.9
+    nr: 67.2
+    lim: 12.3
+    penalties:
+      satFat: 8
+      freeSugar: 2.5
+      sodium: 1.8
+    coverage: 1
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 34
+      - name: "raspberries"
+        pct: 18
+      - name: "coconut milk drink"
+        pct: 17
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 177
+    manganese: 80
+    vitC: 61
+    copper: 43
+    folate: 41
+    pantothenicAcid: 28
+    vitB6: 28
+    magnesium: 28
+    vitE: 25
+    potassium: 23
+    vitA: 18
+    riboflavin: 18
+    iron: 16
+    thiamin: 14
+    phosphorus: 13
+    zinc: 13
+    niacin: 11
+    calcium: 11
+  processing:
+    minimallyProcessedPct: 82.6
+    ultraProcessedPct: 17.4
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 8.165
+    ratios:
+      oligos: 1.273
+      fructose: 6.369
+      polyols: 1.159
+      lactose: 0
+    perServing:
+      fructan_g: 0.261
+      gos_g: 0.007
+      excessFructose_g: 0.955
+      lactose_g: 0
+      sorbitol_g: 0.039
+      mannitol_g: 0.425
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Slice the cucumber and the banana.
+2. Put everything into the blender with the water and blend thoroughly until creamy.

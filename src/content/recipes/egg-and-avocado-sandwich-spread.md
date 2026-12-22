@@ -1,0 +1,239 @@
+---
+title: Egg and Avocado Sandwich Spread
+description: A creamy egg salad with diced avocado, celery, mustard and chives, piled onto toast with a slice of tomato. A healthy breakfast.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12288_1777207423422_egg-and-avocado-spread-sandwich_3794774c.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12288-tojasos-es-avokados-szendvicskrem-egeszseges-reggeli
+  kcalPerServing: 340
+author: Kifli Kukták
+servings: 4
+prepTime: PT10M
+cookTime: PT10M
+totalTime: PT20M
+cuisine: American
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 8 slices whole-wheat bread
+    quantity: 8
+    item: slices whole-wheat bread
+    grams: 240
+    fdcId: 172688
+    matchConfidence: high
+    cooking: baked
+  - raw: 6 eggs
+    quantity: 6
+    item: eggs
+    grams: 300
+    fdcId: 171287
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 ripe avocados
+    quantity: 2
+    item: ripe avocados
+    grams: 300
+    fdcId: 171705
+    matchConfidence: high
+    cooking: raw
+  - raw: 80 g celery stalks
+    quantity: 80
+    unit: g
+    item: celery stalks
+    grams: 80
+    fdcId: 169988
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 g Dijon mustard
+    quantity: 30
+    unit: g
+    item: Dijon mustard
+    grams: 30
+    fdcId: 82011013
+    matchConfidence: high
+    cooking: raw
+  - raw: 15 ml lemon juice
+    quantity: 15
+    unit: ml
+    item: lemon juice
+    grams: 15.5
+    milliliters: 15
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 g Greek yogurt
+    quantity: 30
+    unit: g
+    item: Greek yogurt
+    grams: 30
+    fdcId: 171304
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tbsp chopped chives
+    quantity: 1
+    unit: tbsp
+    item: chopped chives
+    grams: 3
+    milliliters: 14.7868
+    fdcId: 169994
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tomatoes
+    quantity: 2
+    item: tomatoes
+    grams: 240
+    fdcId: 170457
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp freshly ground black pepper
+    quantity: 1
+    unit: tsp
+    item: freshly ground black pepper
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp salt
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 413
+    energyKj: 1729
+    protein_g: 20.2
+    fat_g: 22.1
+    satFat_g: 5.2
+    carbs_g: 35
+    fiber_g: 8.5
+    sugar_g: 5.7
+    sodium_mg: 1148
+    availableCarb_g: 26.3
+  glycemic:
+    gi: 58
+    gl: 15
+    giBand: medium
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 84
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.07
+  balance:
+    score: 4
+    band: low
+    nrf: 31.8
+    nr: 51.3
+    lim: 19.5
+    penalties:
+      satFat: 6.3
+      freeSugar: 1.1
+      sodium: 12.1
+    coverage: 1
+    energySources:
+      - name: "slices whole-wheat bread"
+        pct: 37
+      - name: "ripe avocados"
+        pct: 29
+      - name: "eggs"
+        pct: 26
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 73
+    manganese: 71
+    pantothenicAcid: 50
+    riboflavin: 45
+    copper: 44
+    choline: 38
+    folate: 33
+    vitB6: 31
+    vitE: 29
+    thiamin: 29
+    vitK: 28
+    niacin: 28
+    phosphorus: 28
+    vitB12: 26
+    zinc: 25
+    magnesium: 22
+    vitC: 20
+    iron: 20
+    potassium: 18
+    vitA: 17
+    calcium: 15
+  processing:
+    minimallyProcessedPct: 63.4
+    ultraProcessedPct: 36.6
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 6.759
+    ratios:
+      oligos: 1.141
+      fructose: 5.086
+      polyols: 1.001
+      lactose: 0.202
+    perServing:
+      fructan_g: 0.203
+      gos_g: 0.114
+      excessFructose_g: 0.763
+      lactose_g: 0.202
+      sorbitol_g: 0
+      mannitol_g: 0.2
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Hard-boil the eggs, cool them in cold water and peel them.
+2. Finely chop the celery. Halve the avocados, remove the stones and scoop out the flesh. Cut it into roughly 0.5 cm cubes.
+3. Halve the boiled eggs, put the yolks in a bowl and mash them with a fork together with the mustard and lemon juice. Add the yogurt and stir until smooth.
+4. Finely chop the egg whites and fold them into the yolk cream.
+5. Add the chopped celery, the avocado and the chives, season with salt and pepper, and stir gently. Chill in the fridge. Add more salt later if needed.
+6. Cut the tomatoes into 1 cm thick slices. Toast the bread, put a slice of tomato on each, then pile the egg and avocado spread on top.
+
+## Tips
+
+- Instead of dicing the avocado you can roughly mash it with a fork for a different texture, or mash half and dice the other half. A few drops of Tabasco make the spread spicier.

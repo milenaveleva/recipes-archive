@@ -1,0 +1,199 @@
+---
+title: Warm Brussels Sprout Salad with Toasted Hazelnuts
+description: Finely shredded Brussels sprouts flash-fried and glazed with apple juice and white wine vinegar, finished with toasted hazelnuts.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12506_1777216701325_warm-brussels-sprout-salad-with-hazelnuts_786bedb8.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12506-meleg-kelbimbosalata-piritott-mogyoroval
+  kcalPerServing: 245
+author: Kifli Kukták
+servings: 2
+prepTime: PT10M
+cookTime: PT10M
+totalTime: PT20M
+cuisine: European
+course: Side Dish
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 15 Brussels sprouts
+    quantity: 15
+    item: Brussels sprouts
+    grams: 180
+    fdcId: 170383
+    matchConfidence: high
+    cooking: fried
+  - raw: 100 ml apple juice
+    quantity: 100
+    unit: ml
+    item: apple juice
+    grams: 104.8
+    milliliters: 100
+    fdcId: 173933
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1½ tbsp extra virgin olive oil
+    quantity: 1.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 20.3
+    milliliters: 22.1802
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tsp white wine vinegar
+    quantity: 1
+    unit: tsp
+    item: white wine vinegar
+    grams: 5
+    milliliters: 4.92892
+    fdcId: 82011220
+    matchConfidence: high
+    cooking: fried
+  - raw: 30 g blanched hazelnuts
+    quantity: 30
+    unit: g
+    item: blanched hazelnuts
+    grams: 30
+    fdcId: 94969080
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 pinch freshly ground black pepper
+    quantity: 1
+    unit: pinch
+    item: freshly ground black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 pinch salt
+    group: Pantry staples
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 257
+    energyKj: 1075
+    protein_g: 6.3
+    fat_g: 20.1
+    satFat_g: 2.3
+    carbs_g: 15.9
+    fiber_g: 5.5
+    sugar_g: 8.6
+    sodium_mg: 84
+    availableCarb_g: 10.3
+  glycemic:
+    gi: 43
+    gl: 4
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: A
+    points: -3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.01
+  balance:
+    score: 8
+    band: high
+    nrf: 72.4
+    nr: 82.1
+    lim: 9.7
+    penalties:
+      satFat: 4.4
+      freeSugar: 3.9
+      sodium: 1.4
+    coverage: 1
+    energySources:
+      - name: "blanched hazelnuts"
+        pct: 39
+      - name: "extra virgin olive oil"
+        pct: 35
+      - name: "Brussels sprouts"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 139
+    vitC: 103
+    manganese: 60
+    vitE: 37
+    copper: 31
+    vitB6: 13
+    thiamin: 12
+    folate: 12
+    magnesium: 12
+    potassium: 12
+    riboflavin: 11
+  processing:
+    minimallyProcessedPct: 90.6
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 12.885
+    ratios:
+      oligos: 1.313
+      fructose: 10.829
+      polyols: 1.399
+      lactose: 0
+    perServing:
+      fructan_g: 0.287
+      gos_g: 0.019
+      excessFructose_g: 1.624
+      lactose_g: 0
+      sorbitol_g: 0.28
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Toast the hazelnuts in a dry frying pan until fragrant and golden. Tip onto a plate, leave to cool, then chop roughly with a knife. If your hazelnuts still have their skins, rub them off in a tea towel after toasting.
+2. Trim the Brussels sprouts, halve them lengthwise and slice into very thin strips. In the same pan heat 1 tbsp olive oil and add the sprouts. Fry over high heat for 1–2 minutes, until tender but still crunchy.
+3. Pour in the apple juice and vinegar and keep stirring until the liquid evaporates and leaves a thick glaze on the sprouts. Take off the heat and season with salt and pepper. Divide between plates, then put the hazelnuts back in the pan with the remaining olive oil, warm them briefly and scatter over the sprouts. Serve warm.
+
+## Tips
+
+- Do not overcook the sprouts: they are best when they keep their bright green colour and a slight crunch.

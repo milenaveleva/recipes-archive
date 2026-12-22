@@ -1,0 +1,170 @@
+---
+title: Baby Peppers Stuffed with Herbed Cream Cheese
+description: "Crisp, colourful baby peppers filled with herbed cream cheese and chives and sprinkled with pumpkin seeds: a quick snack or lunchbox treat."
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13289_1787737545252_herb-cream-cheese-stuffed-baby-peppers_1e9c9066.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13289-kremsajttal-toeltoett-babypaprika-gyors-tizorai
+author: Kifli Kukták
+servings: 2
+prepTime: PT10M
+totalTime: PT10M
+cuisine: International
+course: Snack
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 200 g baby sweet peppers (about 8)
+    group: Ingredients
+    quantity: 200
+    unit: g
+    item: baby sweet peppers
+    note: about 8
+    grams: 200
+    fdcId: 2258590
+    matchConfidence: medium
+    cooking: raw
+  - raw: 4 tbsp herbed cream cheese
+    group: Ingredients
+    quantity: 4
+    unit: tbsp
+    item: herbed cream cheese
+    grams: 60
+    milliliters: 59.1472
+    fdcId: 173418
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp chopped chives
+    group: Ingredients
+    quantity: 1
+    unit: tsp
+    item: chopped chives
+    grams: 1
+    milliliters: 4.92892
+    fdcId: 169994
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp pumpkin seeds
+    group: Ingredients
+    quantity: 1
+    unit: tsp
+    item: pumpkin seeds
+    grams: 3
+    milliliters: 4.92892
+    fdcId: 170556
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 140
+    energyKj: 585
+    protein_g: 3.8
+    fat_g: 10.7
+    satFat_g: 6.1
+    carbs_g: 8.4
+    fiber_g: 1.3
+    sugar_g: 5.3
+    sodium_mg: 92
+    availableCarb_g: 6.1
+  glycemic:
+    gi: 14
+    gl: 1
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.7
+    band: anti-inflammatory
+    method: fii v5
+  balance:
+    score: 9
+    band: excellent
+    nrf: 124.5
+    nr: 149.3
+    lim: 24.8
+    penalties:
+      satFat: 21.9
+      freeSugar: 0
+      sodium: 2.9
+    coverage: 1
+    energySources:
+      - name: "herbed cream cheese"
+        pct: 75
+      - name: "baby sweet peppers"
+        pct: 19
+      - name: "pumpkin seeds"
+        pct: 6
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 158
+    vitA: 27
+    vitB6: 19
+    riboflavin: 16
+    vitE: 13
+    folate: 13
+    pantothenicAcid: 10
+  processing:
+    minimallyProcessedPct: 25.4
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 4
+    band: moderate
+    lowFodmap: false
+    load: 1.311
+    ratios:
+      oligos: 0.226
+      fructose: 0.079
+      polyols: 0.177
+      lactose: 1.069
+    perServing:
+      fructan_g: 0.04
+      gos_g: 0.014
+      excessFructose_g: 0.012
+      lactose_g: 1.069
+      sorbitol_g: 0.036
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Halve the baby peppers lengthways and remove the seeds.
+2. Mix the cream cheese with the chopped chives.
+3. Spoon or pipe the mixture into the pepper halves.
+4. Sprinkle the tops with pumpkin seeds.
+
+## Tips
+
+- For a school snack, pack them in a lidded box; they keep in the fridge for 1–2 days.

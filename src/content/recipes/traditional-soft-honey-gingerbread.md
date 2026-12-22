@@ -1,0 +1,209 @@
+---
+title: Traditional Soft Honey Gingerbread
+description: Fragrant Hungarian honey gingerbread (mézeskalács) that stays soft, with cocoa and gingerbread spice, brushed with egg and glazed with honey and lemon.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_11462_1775653387375_classic-glazed-gingerbread-cookies_eb65e3bd.png
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/11462-hagyomanyos-puha-mezeskalacs
+  kcalPerServing: 115
+author: Kifli Kukták
+servings: 30
+prepTime: PT45M
+cookTime: PT8M
+totalTime: PT53M
+cuisine: Hungarian
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 500 g whole-wheat flour
+    group: Main ingredients
+    quantity: 500
+    unit: g
+    item: whole-wheat flour
+    grams: 500
+    fdcId: 89000111
+    matchConfidence: high
+    cooking: baked
+  - raw: 355 g honey
+    group: Main ingredients
+    quantity: 355
+    unit: g
+    item: honey
+    grams: 355
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tbsp extra virgin olive oil
+    group: Main ingredients
+    quantity: 2
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 eggs
+    group: Main ingredients
+    quantity: 2
+    item: eggs
+    grams: 100
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 15 g Dutch-process cocoa powder
+    group: Main ingredients
+    quantity: 15
+    unit: g
+    item: Dutch-process cocoa powder
+    grams: 15
+    fdcId: 169593
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 tsp vanilla extract
+    group: Main ingredients
+    quantity: 2
+    unit: tsp
+    item: vanilla extract
+    grams: 8.4
+    milliliters: 9.85784
+    fdcId: 173471
+    matchConfidence: high
+    cooking: baked
+  - raw: 6 g baking powder
+    group: Main ingredients
+    quantity: 6
+    unit: g
+    item: baking powder
+    grams: 6
+    fdcId: 83170355
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 heaped tsp gingerbread spice mix
+    group: Main ingredients
+    quantity: 1
+    item: heaped tsp gingerbread spice mix
+    grams: 3
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: baked
+    proxyOk: true
+  - raw: 1 tbsp lemon juice, for the glaze
+    group: Main ingredients
+    quantity: 1
+    unit: tbsp
+    item: lemon juice
+    note: for the glaze
+    grams: 15.3
+    milliliters: 14.7868
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 109
+    energyKj: 458
+    protein_g: 2.7
+    fat_g: 1.7
+    satFat_g: 0.3
+    carbs_g: 22.1
+    fiber_g: 1.8
+    sugar_g: 10
+    sodium_mg: 29
+    availableCarb_g: 20.3
+  glycemic:
+    gi: 65
+    gl: 13
+    giBand: medium
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 99
+  nutriScore:
+    grade: D
+    points: 11
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.6
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: 5.2
+    nr: 25.7
+    lim: 20.5
+    penalties:
+      satFat: 1.6
+      freeSugar: 17.8
+      sodium: 1.2
+    coverage: 1
+    energySources:
+      - name: "whole-wheat flour"
+        pct: 52
+      - name: "honey"
+        pct: 33
+      - name: "extra virgin olive oil"
+        pct: 7
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 4.498
+    ratios:
+      oligos: 0.799
+      fructose: 4.099
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.18
+      gos_g: 0.06
+      excessFructose_g: 0.615
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Knead most of the honey (keep about 2 tablespoons back for the glaze) with the flour, olive oil, one of the eggs, cocoa, vanilla, baking powder and gingerbread spice into a smooth dough. Shape it into a log, dust it lightly with flour and wrap it in cling film. Let it rest in the fridge overnight.
+2. Preheat the oven to 180 °C. Line a baking tray with baking parchment.
+3. Let the rested dough come to room temperature. Roll it out on a lightly floured surface to 3–4 mm thick. Cut out shapes and place them on the lined tray. Bake in the preheated oven for about 8 minutes.
+4. Straight after baking, brush the gingerbread with the remaining beaten egg so it turns nicely glossy. Place on a firm surface and let it rest for at least a day so it does not warp.
+5. For the glaze, stir the reserved honey with the lemon juice and brush it thinly over the cookies.
+
+## Tips
+
+- Use good-quality Dutch-process cocoa for a nice colour.
+- The dough keeps in the fridge for up to a week.

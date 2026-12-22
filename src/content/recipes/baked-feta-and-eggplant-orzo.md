@@ -1,0 +1,264 @@
+---
+title: Baked Feta and Eggplant Orzo
+description: Whole-wheat orzo baked in one tray with eggplant, cherry tomatoes and a whole block of feta, then stirred creamy and finished with lemon zest and basil.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13156_1787238228170_baked-feta-and-eggplant-orzo_75b34cb9.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13156-tepsis-fetas-padlizsanos-orzo-kremes-mediterran-vacsora
+author: Kifli Kukták
+servings: 4
+prepTime: PT10M
+cookTime: PT30M
+totalTime: PT40M
+cuisine: Mediterranean
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 320 g whole-wheat orzo, dry
+    group: Ingredients
+    quantity: 320
+    unit: g
+    item: whole-wheat orzo
+    note: dry
+    grams: 320
+    fdcId: 169738
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 eggplant
+    group: Ingredients
+    quantity: 1
+    item: eggplant
+    grams: 300
+    fdcId: 169228
+    matchConfidence: high
+    cooking: baked
+  - raw: 200 g feta cheese
+    group: Ingredients
+    quantity: 200
+    unit: g
+    item: feta cheese
+    grams: 200
+    fdcId: 87000108
+    matchConfidence: high
+    cooking: baked
+  - raw: 250 g cherry tomatoes
+    group: Ingredients
+    quantity: 250
+    unit: g
+    item: cherry tomatoes
+    grams: 250
+    fdcId: 84009190
+    matchConfidence: high
+    cooking: baked
+  - raw: 3 cloves garlic
+    group: Ingredients
+    quantity: 3
+    unit: cloves
+    item: garlic
+    grams: 9
+    fdcId: 169230
+    matchConfidence: high
+    cooking: baked
+  - raw: 600 ml vegetable broth
+    group: Ingredients
+    quantity: 600
+    unit: ml
+    item: vegetable broth
+    grams: 560.5
+    milliliters: 600
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: baked
+  - raw: 3 tbsp extra virgin olive oil
+    group: Spices and basics
+    quantity: 3
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 40.5
+    milliliters: 44.3604
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp dried oregano
+    group: Spices and basics
+    quantity: 1
+    unit: tsp
+    item: dried oregano
+    grams: 1
+    milliliters: 4.92892
+    fdcId: 171328
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp salt
+    group: Spices and basics
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 pinch ground black pepper
+    group: Spices and basics
+    quantity: 1
+    unit: pinch
+    item: ground black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: baked
+  - raw: 10 g basil, fresh
+    group: To serve
+    quantity: 10
+    unit: g
+    item: basil
+    note: fresh
+    grams: 10
+    fdcId: 172232
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 organic lemon (zest and about 15 ml juice)
+    group: To serve
+    quantity: 1
+    item: organic lemon
+    note: zest and about 15 ml juice
+    grams: 17
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 551
+    energyKj: 2305
+    protein_g: 21.4
+    fat_g: 24
+    satFat_g: 9.1
+    carbs_g: 69
+    fiber_g: 10.9
+    sugar_g: 8
+    sodium_mg: 1917
+    availableCarb_g: 58
+  glycemic:
+    gi: 47
+    gl: 27
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 89
+  nutriScore:
+    grade: C
+    points: 5
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.18
+  balance:
+    score: 2
+    band: poor
+    nrf: 14
+    nr: 37.6
+    lim: 23.5
+    penalties:
+      satFat: 8.3
+      freeSugar: 0.2
+      sodium: 15.1
+    coverage: 1
+    energySources:
+      - name: "whole-wheat orzo"
+        pct: 51
+      - name: "feta cheese"
+        pct: 25
+      - name: "extra virgin olive oil"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 128
+    manganese: 119
+    copper: 56
+    riboflavin: 48
+    zinc: 38
+    phosphorus: 36
+    niacin: 35
+    pantothenicAcid: 28
+    magnesium: 28
+    thiamin: 27
+    vitB6: 27
+    vitC: 22
+    vitK: 20
+    vitB12: 19
+    calcium: 19
+    iron: 19
+    folate: 17
+    vitE: 16
+    vitA: 11
+    potassium: 11
+  processing:
+    minimallyProcessedPct: 74.2
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 5.281
+    ratios:
+      oligos: 4.248
+      fructose: 1.638
+      polyols: 0.413
+      lactose: 0.015
+    perServing:
+      fructan_g: 0.888
+      gos_g: 0.073
+      excessFructose_g: 0.246
+      lactose_g: 0.015
+      sorbitol_g: 0.083
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Preheat the oven to 200 °C (180 °C fan). Wash the vegetables. Cut the eggplant into roughly 1.5 cm cubes, finely chop the garlic and leave the cherry tomatoes whole or halve them.
+2. Tip the dry orzo, the eggplant cubes, the cherry tomatoes and the garlic into a large ovenproof dish or tray. Season with the oregano, salt and freshly ground black pepper, drizzle with 2 tbsp of the olive oil and toss well.
+3. Pour the warm vegetable broth into the tray and level the orzo mixture. Make a space in the middle and set the whole block of feta in it. Drizzle the feta with the remaining 1 tbsp olive oil and add a pinch of pepper.
+4. Bake in the oven at 200 °C for 25–30 minutes, until the orzo has absorbed the liquid and is tender and the feta is soft and lightly browned on top.
+5. Take the tray out of the oven. Break up the hot baked feta with a wooden spoon or fork and stir it through the orzo and the juicy vegetables so it coats every grain.
+6. Grate over the zest of the washed lemon, add a few drops of fresh lemon juice and scatter with torn fresh basil leaves. Serve hot straight away.
+
+## Tips
+
+- For a richer flavour, scatter a handful of black Kalamata olives into the tray before baking.
+- Leftovers are excellent the next day: reheat in a pan with a few drops of water or olive oil to bring back the creaminess.

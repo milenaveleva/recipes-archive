@@ -1,0 +1,306 @@
+---
+title: Green Pea and Red Lentil Dhal
+description: A creamy Indian red lentil dhal with tomatoes, coconut milk and warm spices, with sweet green peas stirred in at the end, served with basmati rice, coriander and lime.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13669_1788934128704_green-pea-and-red-lentil-dal_1dbe6644.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13669-zoeldborsos-voeroeslencse-dhal-kremes-indiai-egytal
+author: Kifli Kukták
+servings: 4
+prepTime: PT10M
+cookTime: PT20M
+totalTime: PT30M
+cuisine: Indian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 250 g red lentils, dry
+    group: Ingredients
+    quantity: 250
+    unit: g
+    item: red lentils
+    note: dry
+    grams: 250
+    fdcId: 174284
+    matchConfidence: high
+    cooking: boiled
+  - raw: 200 g frozen green peas
+    group: Ingredients
+    quantity: 200
+    unit: g
+    item: frozen green peas
+    grams: 200
+    fdcId: 170419
+    matchConfidence: high
+    cooking: boiled
+  - raw: 400 g canned chopped tomatoes
+    group: Ingredients
+    quantity: 400
+    unit: g
+    item: canned chopped tomatoes
+    grams: 400
+    fdcId: 170501
+    matchConfidence: high
+    cooking: boiled
+  - raw: 250 ml reduced-fat coconut milk
+    group: Ingredients
+    quantity: 250
+    unit: ml
+    item: reduced-fat coconut milk
+    grams: 253.6
+    milliliters: 250
+    fdcId: 9000104
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 onion
+    group: Ingredients
+    quantity: 1
+    item: onion
+    grams: 110
+    fdcId: 170000
+    matchConfidence: high
+    cooking: fried
+  - raw: 3 cloves garlic
+    group: Ingredients
+    quantity: 3
+    unit: cloves
+    item: garlic
+    grams: 9
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 20 g fresh ginger
+    group: Ingredients
+    quantity: 20
+    unit: g
+    item: fresh ginger
+    grams: 20
+    fdcId: 169231
+    matchConfidence: high
+    cooking: fried
+  - raw: 250 ml water
+    group: Ingredients
+    quantity: 250
+    unit: ml
+    item: water
+    grams: 250.4
+    milliliters: 250
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 2 tbsp extra virgin olive oil
+    group: Spices and pantry
+    quantity: 2
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 tsp garam masala
+    group: Spices and pantry
+    quantity: 2
+    unit: tsp
+    item: garam masala
+    grams: 5
+    milliliters: 9.85784
+    fdcId: 9000110
+    matchConfidence: medium
+    cooking: fried
+  - raw: 2 tsp ground cumin
+    group: Spices and pantry
+    quantity: 2
+    unit: tsp
+    item: ground cumin
+    grams: 5
+    milliliters: 9.85784
+    fdcId: 170923
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1½ tsp ground turmeric
+    group: Spices and pantry
+    quantity: 1.5
+    unit: tsp
+    item: ground turmeric
+    grams: 5
+    milliliters: 7.39338
+    fdcId: 172231
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tsp salt
+    group: Spices and pantry
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 320 g brown basmati rice, dry
+    group: Side
+    quantity: 320
+    unit: g
+    item: brown basmati rice
+    note: dry
+    grams: 320
+    fdcId: 83110866
+    matchConfidence: high
+    cooking: boiled
+  - raw: 20 g coriander, fresh
+    group: To serve
+    quantity: 20
+    unit: g
+    item: coriander
+    note: fresh
+    grams: 20
+    fdcId: 84003192
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 ml lime juice (from 1 lime)
+    group: To serve
+    quantity: 30
+    unit: ml
+    item: lime juice
+    note: from 1 lime
+    grams: 30.7
+    milliliters: 30
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 723
+    energyKj: 3023
+    protein_g: 28.1
+    fat_g: 17
+    satFat_g: 6.6
+    carbs_g: 120.9
+    fiber_g: 15.8
+    sugar_g: 10.8
+    sodium_mg: 777
+    availableCarb_g: 105.1
+  glycemic:
+    gi: 52
+    gl: 55
+    giBand: low
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 89
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.5
+  balance:
+    score: 5
+    band: moderate
+    nrf: 34.2
+    nr: 43.5
+    lim: 9.3
+    penalties:
+      satFat: 4.6
+      freeSugar: 0
+      sodium: 4.7
+    coverage: 1
+    energySources:
+      - name: "brown basmati rice"
+        pct: 39
+      - name: "red lentils"
+        pct: 31
+      - name: "extra virgin olive oil"
+        pct: 8
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 150
+    copper: 136
+    iron: 62
+    thiamin: 56
+    niacin: 54
+    magnesium: 45
+    zinc: 43
+    phosphorus: 42
+    vitC: 36
+    vitK: 36
+    vitB6: 34
+    folate: 31
+    selenium: 29
+    pantothenicAcid: 25
+    potassium: 23
+    vitE: 21
+    riboflavin: 15
+  processing:
+    minimallyProcessedPct: 88.7
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 13.673
+    ratios:
+      oligos: 11.863
+      fructose: 3.379
+      polyols: 0.241
+      lactose: 0
+    perServing:
+      fructan_g: 1.99
+      gos_g: 0.702
+      excessFructose_g: 0.507
+      lactose_g: 0
+      sorbitol_g: 0.048
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Finely chop the onion and grate the garlic and fresh ginger. Rinse the red lentils thoroughly in a sieve under cold water until the water runs clear.
+2. Heat the olive oil in a deep frying pan or pot over medium heat. Add the chopped onion and cook for 3–4 minutes until translucent. Stir in the grated garlic and ginger and fry for another minute until fragrant.
+3. Sprinkle the garam masala, ground cumin and turmeric over the onion and stir constantly for half a minute so the spices release their aroma into the oil without burning.
+4. Add the rinsed lentils, the chopped tomatoes with their juice, the coconut milk and about 250 ml of water. Season with the salt. Bring to the boil, then turn the heat down low and simmer, covered, for 15 minutes until the lentils are soft and thickened, stirring two or three times.
+5. Meanwhile, cook the brown basmati rice in a separate pan in twice its volume of lightly salted water until tender, then let it rest covered.
+6. When the lentils are almost completely creamy, stir in the frozen peas. Cook for another 3–4 minutes, just until the peas are heated through but keep their bright green colour and bite. If it gets too thick, add a little more water.
+7. Take off the heat and stir in the lime juice. Spoon the creamy dhal into bowls alongside the steaming rice and scatter generously with freshly chopped coriander.
+
+## Tips
+
+- Add the peas right at the end so they stay pleasantly firm and keep their emerald colour.
+- Covered in the fridge it keeps for 3–4 days; loosen it with a little water when reheating.

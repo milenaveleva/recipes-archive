@@ -1,0 +1,210 @@
+---
+title: Chocolate Oat Banana Cookies
+description: Soft banana and oat cookies with chunks of 90 % dark chocolate, cinnamon, vanilla and honey.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_11650_1777020952105_banana-chocolate-oat-cookies_ecc536c6.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/11650-csokis-zabpelyhes-bananos-keksz
+author: Kifli Kukták
+servings: 12
+prepTime: PT15M
+cookTime: PT22M
+totalTime: PT37M
+cuisine: American
+course: Snack
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 160 g banana
+    quantity: 160
+    unit: g
+    item: banana
+    grams: 160
+    fdcId: 173944
+    matchConfidence: high
+    cooking: baked
+  - raw: 50 g dark chocolate (min. 90 %)
+    quantity: 50
+    unit: g
+    item: dark chocolate
+    note: min. 90 %
+    grams: 50
+    fdcId: 170273
+    matchConfidence: high
+    cooking: baked
+  - raw: 80 g quick oats
+    quantity: 80
+    unit: g
+    item: quick oats
+    grams: 80
+    fdcId: 84006136
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 egg (medium)
+    quantity: 1
+    item: egg
+    note: medium
+    grams: 50
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 45 g honey
+    quantity: 45
+    unit: g
+    item: honey
+    grams: 45
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tsp ground cinnamon
+    quantity: 2
+    unit: tsp
+    item: ground cinnamon
+    grams: 5.2
+    milliliters: 9.85784
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1/4 tsp baking soda
+    quantity: 0.25
+    unit: tsp
+    item: baking soda
+    grams: 1
+    milliliters: 1.23223
+    fdcId: 175040
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp vanilla extract
+    quantity: 1
+    unit: tsp
+    item: vanilla extract
+    grams: 4.2
+    milliliters: 4.92892
+    fdcId: 173471
+    matchConfidence: high
+    cooking: baked
+  - raw: 5 g cornstarch
+    quantity: 5
+    unit: g
+    item: cornstarch
+    grams: 5
+    fdcId: 169698
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 pinch salt
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 83
+    energyKj: 347
+    protein_g: 1.9
+    fat_g: 2.9
+    satFat_g: 1.3
+    carbs_g: 13.2
+    fiber_g: 1.6
+    sugar_g: 5.9
+    sodium_mg: 43
+    availableCarb_g: 11.5
+  glycemic:
+    gi: 54
+    gl: 6
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 95
+  nutriScore:
+    grade: C
+    points: 10
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.5
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 11
+    nr: 30.8
+    lim: 19.8
+    penalties:
+      satFat: 7.7
+      freeSugar: 9.8
+      sodium: 2.3
+    coverage: 1
+    energySources:
+      - name: "dark chocolate"
+        pct: 30
+      - name: "quick oats"
+        pct: 30
+      - name: "banana"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 23
+    copper: 14
+  processing:
+    minimallyProcessedPct: 70
+    ultraProcessedPct: 30
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.507
+    ratios:
+      oligos: 0.414
+      fructose: 1.3
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.08
+      gos_g: 0.021
+      excessFructose_g: 0.195
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Preheat the oven to 175–180 °C and line a baking tray with baking paper.
+2. In a large bowl, mash the peeled banana with a fork. Chop the dark chocolate into small pieces and add it to the banana. Add the oats, egg, honey, cinnamon, baking soda, vanilla extract, cornstarch and a pinch of salt and mix everything well.
+3. With a spoon, shape the mixture into discs about 5 cm across on the tray; it makes about 12 cookies. Bake in the preheated oven for 20–22 minutes.
+4. Take the tray out of the oven and let the cookies cool on it for at least 30 minutes before serving.
+
+## Tips
+
+- The cookies are still soft when they come out of the oven; they firm up as they cool.

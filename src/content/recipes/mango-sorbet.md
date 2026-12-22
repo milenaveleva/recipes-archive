@@ -1,0 +1,158 @@
+---
+title: Mango Sorbet
+description: A smooth sorbet of fresh and frozen mango sweetened with honey and sharpened with lemon juice.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12891_1777234224929_mango-sorbet-with-honey-and-lemon_6cf86fc0.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12891-frissito-mango-sorbet-kremes-hazi-desszert
+  kcalPerServing: 115
+author: Kifli Kukták
+servings: 4
+prepTime: PT20M
+cookTime: PT15M
+totalTime: PT35M
+cuisine: International
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 500 g ripe mango flesh (about 1 large mango)
+    quantity: 500
+    unit: g
+    item: ripe mango flesh
+    note: about 1 large mango
+    grams: 500
+    fdcId: 169910
+    matchConfidence: high
+    cooking: boiled
+  - raw: 250 g frozen mango
+    quantity: 250
+    unit: g
+    item: frozen mango
+    grams: 250
+    fdcId: 169910
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tbsp lemon juice
+    quantity: 1
+    unit: tbsp
+    item: lemon juice
+    grams: 15.3
+    milliliters: 14.7868
+    fdcId: 167747
+    matchConfidence: high
+    cooking: boiled
+    prep: blended
+  - raw: 50 g honey
+    quantity: 50
+    unit: g
+    item: honey
+    grams: 50
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 151
+    energyKj: 633
+    protein_g: 1.6
+    fat_g: 0.7
+    satFat_g: 0.2
+    carbs_g: 38.7
+    fiber_g: 3
+    sugar_g: 36
+    sodium_mg: 2
+    availableCarb_g: 35.6
+  glycemic:
+    gi: 52
+    gl: 18
+    giBand: low
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 99
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.2
+    band: neutral
+    method: fii v5
+  balance:
+    score: 7
+    band: high
+    nrf: 53.6
+    nr: 68
+    lim: 14.3
+    penalties:
+      satFat: 0.6
+      freeSugar: 13.7
+      sodium: 0.1
+    coverage: 1
+    energySources:
+      - name: "ripe mango flesh"
+        pct: 50
+      - name: "frozen mango"
+        pct: 25
+      - name: "honey"
+        pct: 25
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 55
+    copper: 21
+    vitB6: 12
+    vitE: 11
+    folate: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 14.151
+    ratios:
+      oligos: 0.007
+      fructose: 14.148
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.001
+      gos_g: 0
+      excessFructose_g: 5.659
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Peel the fresh mango and cut it into smaller pieces. Let the frozen mango thaw a little until it softens.
+2. Put all the mango in a bowl and purée with a stick blender until completely smooth. For a perfectly silky texture, press the purée through a fine sieve to remove the fibres.
+3. Pour the purée into a saucepan and add the honey and lemon juice. Warm over a low heat just enough for the honey to dissolve completely into the fruit.
+4. Leave the mixture to cool completely. If you have an ice-cream maker, pour it in and churn according to the maker's instructions. Without one, put it in a lidded container in the freezer and stir it thoroughly 2–3 times while it freezes to prevent ice crystals.
+5. Take it out of the freezer about 20 minutes before serving so it is easier to scoop and creamier.
+
+## Tips
+
+- Garnish with fresh mint or lime slices when serving for an even fresher touch.

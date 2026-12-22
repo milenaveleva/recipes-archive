@@ -1,0 +1,268 @@
+---
+title: Greek Orzo Salad
+description: A filling Mediterranean salad of orzo, chickpeas, cucumber, feta and fresh herbs in a lemon, garlic and honey dressing.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_10611_1775304831104_greek-orzo-salad-with-chickpeas-and-feta_cfcf3c23.png
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/10611-goeroeg-orzo-salata
+  kcalPerServing: 645
+author: Kifli Kukták
+servings: 2
+prepTime: PT15M
+cookTime: PT15M
+totalTime: PT30M
+cuisine: Greek
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 86 g chickpeas, dry
+    group: Salad
+    quantity: 86
+    unit: g
+    item: chickpeas
+    note: dry
+    grams: 86
+    fdcId: 173756
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 160 g whole-wheat orzo
+    group: Salad
+    quantity: 160
+    unit: g
+    item: whole-wheat orzo
+    grams: 160
+    fdcId: 169738
+    matchConfidence: medium
+    cooking: boiled
+  - raw: ½ cucumber
+    group: Salad
+    quantity: 0.5
+    item: cucumber
+    grams: 150
+    fdcId: 168409
+    matchConfidence: high
+    cooking: raw
+  - raw: 50 g feta
+    group: Salad
+    quantity: 50
+    unit: g
+    item: feta
+    grams: 50
+    fdcId: 87000108
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 red onion
+    group: Salad
+    quantity: 1
+    item: red onion
+    grams: 110
+    fdcId: 170000
+    matchConfidence: high
+    cooking: raw
+  - raw: 10 g mint, fresh
+    group: Salad
+    quantity: 10
+    unit: g
+    item: mint
+    note: fresh
+    grams: 10
+    fdcId: 173475
+    matchConfidence: medium
+    cooking: raw
+  - raw: 10 g dill, fresh
+    group: Salad
+    quantity: 10
+    unit: g
+    item: dill
+    note: fresh
+    grams: 10
+    fdcId: 172233
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp extra virgin olive oil
+    group: Dressing
+    quantity: 2
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 30
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 ml lemon juice
+    group: Dressing
+    quantity: 30
+    unit: ml
+    item: lemon juice
+    grams: 30.9
+    milliliters: 30
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 clove garlic
+    group: Dressing
+    quantity: 1
+    unit: clove
+    item: garlic
+    grams: 3
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp honey
+    group: Dressing
+    quantity: 1
+    unit: tbsp
+    item: honey
+    grams: 21.2
+    milliliters: 14.7868
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: pinch of salt
+    group: Pantry staples
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: raw
+  - raw: pinch of black pepper
+    group: Pantry staples
+    quantity: 1
+    unit: pinch
+    item: black pepper
+    grams: 0.2
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 720
+    energyKj: 3011
+    protein_g: 25.7
+    fat_g: 25.8
+    satFat_g: 6.4
+    carbs_g: 104.7
+    fiber_g: 14.5
+    sugar_g: 19.8
+    sodium_mg: 558
+    availableCarb_g: 90.2
+  glycemic:
+    gi: 45
+    gl: 41
+    giBand: low
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 91
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.27
+  balance:
+    score: 3
+    band: low
+    nrf: 23.1
+    nr: 33.5
+    lim: 10.3
+    penalties:
+      satFat: 4.4
+      freeSugar: 2.5
+      sodium: 3.4
+    coverage: 1
+    energySources:
+      - name: "whole-wheat orzo"
+        pct: 39
+      - name: "chickpeas"
+        pct: 23
+      - name: "extra virgin olive oil"
+        pct: 18
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 195
+    selenium: 121
+    copper: 71
+    folate: 47
+    zinc: 41
+    riboflavin: 37
+    thiamin: 36
+    phosphorus: 36
+    niacin: 34
+    vitB6: 34
+    magnesium: 33
+    pantothenicAcid: 32
+    iron: 29
+    vitK: 22
+    vitC: 20
+    vitE: 20
+    vitB12: 18
+    calcium: 15
+    potassium: 13
+    choline: 10
+  processing:
+    minimallyProcessedPct: 90.6
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 17.198
+    ratios:
+      oligos: 14.669
+      fructose: 4.675
+      polyols: 0.376
+      lactose: 0.008
+    perServing:
+      fructan_g: 2.714
+      gos_g: 0.617
+      excessFructose_g: 0.701
+      lactose_g: 0.008
+      sorbitol_g: 0
+      mannitol_g: 0.075
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
+2. Put the orzo into a small pot, cover with about 500 ml water and cook for 10 minutes, or until tender (or follow the packet instructions).
+3. Drain the cooked orzo and transfer it to a salad bowl. Add the chickpeas, the diced cucumber, the chopped herbs, the thinly sliced red onion and the crumbled feta.
+4. Make the dressing by whisking the olive oil with the lemon juice, the crushed garlic, the honey, salt and pepper. Pour it over the salad and toss thoroughly so the flavours come together.

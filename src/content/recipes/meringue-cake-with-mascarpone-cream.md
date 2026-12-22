@@ -1,0 +1,214 @@
+---
+title: Meringue Cake with Mascarpone Cream
+description: Four crisp hazelnut meringue layers coated in dark chocolate and stacked with a chocolate-flecked mascarpone cream.
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12067-beze-torta-mascarpone-kremmel
+author: Kifli Kukták
+servings: 8
+cuisine: Hungarian
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 6 egg whites
+    group: Meringue layers and cream
+    quantity: 6
+    item: egg whites
+    grams: 198
+    fdcId: 172183
+    matchConfidence: high
+    cooking: baked
+  - raw: 200 g honey
+    group: Meringue layers and cream
+    quantity: 200
+    unit: g
+    item: honey
+    grams: 200
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 100 g hazelnuts
+    group: Meringue layers and cream
+    quantity: 100
+    unit: g
+    item: hazelnuts
+    grams: 100
+    fdcId: 94969080
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp potato starch
+    group: Meringue layers and cream
+    quantity: 1
+    unit: tsp
+    item: potato starch
+    grams: 3
+    milliliters: 4.92892
+    fdcId: 92005020
+    matchConfidence: high
+    cooking: baked
+  - raw: 180 g dark chocolate, divided
+    group: Meringue layers and cream
+    quantity: 180
+    unit: g
+    item: dark chocolate
+    note: divided
+    grams: 180
+    fdcId: 170273
+    matchConfidence: high
+    cooking: raw
+  - raw: 250 g mascarpone
+    group: Mascarpone cream
+    quantity: 250
+    unit: g
+    item: mascarpone
+    grams: 250
+    fdcId: 82019584
+    matchConfidence: high
+    cooking: raw
+  - raw: 300 ml plant-based whipping cream
+    group: Mascarpone cream
+    quantity: 300
+    unit: ml
+    item: plant-based whipping cream
+    grams: 300
+    milliliters: 300
+    fdcId: 82011214
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tbsp honey
+    group: Mascarpone cream
+    quantity: 2
+    unit: tbsp
+    item: honey
+    grams: 42
+    milliliters: 29.5736
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 pinch salt
+    group: Pantry staples
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 496
+    energyKj: 2077
+    protein_g: 9.7
+    fat_g: 34.6
+    satFat_g: 14.9
+    carbs_g: 39
+    fiber_g: 3.5
+    sugar_g: 32.4
+    sodium_mg: 85
+    availableCarb_g: 35.5
+  glycemic:
+    gi: 54
+    gl: 19
+    giBand: low
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 92
+  nutriScore:
+    grade: D
+    points: 18
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.6
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -0.4
+    nr: 27.5
+    lim: 27.9
+    penalties:
+      satFat: 15
+      freeSugar: 12.2
+      sodium: 0.7
+    coverage: 1
+    energySources:
+      - name: "dark chocolate"
+        pct: 27
+      - name: "mascarpone"
+        pct: 23
+      - name: "honey"
+        pct: 19
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 70
+    manganese: 61
+    vitE: 35
+    magnesium: 21
+    iron: 19
+    riboflavin: 17
+    vitA: 15
+    phosphorus: 13
+    zinc: 12
+    selenium: 12
+    vitB12: 10
+  processing:
+    minimallyProcessedPct: 38.2
+    ultraProcessedPct: 38.6
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 11.518
+    ratios:
+      oligos: 1.15
+      fructose: 10.466
+      polyols: 0
+      lactose: 0.952
+    perServing:
+      fructan_g: 0.123
+      gos_g: 0.143
+      excessFructose_g: 1.57
+      lactose_g: 0.952
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Toast the hazelnuts lightly in a dry frying pan, then rub off their brown skins (for example with a tea towel). Once cool, grind them finely.
+2. Whisk the egg whites with the pinch of salt to stiff peaks, gradually adding the honey. Gently fold the potato starch and the ground hazelnuts into the meringue with a spatula.
+3. Line two large baking trays with baking parchment. Draw two circles of about 20 cm diameter on each (four in all). Divide the meringue into four and spread it over the circles. It does not matter if they are not perfect; that makes the result rustic and interesting. Important: do not let the meringue stand, bake it straight away!
+4. Bake/dry the layers in an oven preheated to 140°C (no fan) for about 50 minutes.
+5. Melt 130 g of the dark chocolate over a pan of simmering water and spread it over all four baked layers. Chill until the chocolate sets. Meanwhile make the cream.
+6. Mix the mascarpone with the honey, then gently fold in the stiffly whipped plant-based cream. Grate or finely chop the remaining 50 g of dark chocolate and stir it into the cream.
+7. Stack the cooled, chocolate-coated layers with the mascarpone cream between them. Decorate the top with leftover hazelnuts or chocolate shavings. It is worth letting it rest in the fridge for a few hours before serving.
+
+## Tips
+
+- The meringue layers are best when they are crisp outside and still slightly soft inside. Make sure the oven is not too hot!

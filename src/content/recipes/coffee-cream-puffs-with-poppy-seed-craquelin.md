@@ -1,0 +1,370 @@
+---
+title: Coffee Cream Puffs with Poppy Seed Craquelin
+description: Choux buns with a crunchy poppy seed craquelin, filled with a coffee chocolate ganache and a coffee diplomat cream.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12568_1777219443775_coffee-profiteroles-with-poppy-seed-craquelin_761cff7f.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12568-kaves-kepviselofank-makos-craquelin-reteggel
+author: Kifli Kukták
+servings: 12
+cuisine: French
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 120 ml oat milk, unsweetened
+    group: Choux pastry
+    quantity: 120
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 124
+    milliliters: 120
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: boiled
+  - raw: 135 ml water
+    group: Choux pastry
+    quantity: 135
+    unit: ml
+    item: water
+    grams: 135.2
+    milliliters: 135
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 5½ tbsp extra virgin olive oil
+    group: Choux pastry
+    quantity: 5.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 74.3
+    milliliters: 81.3274
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 14 g honey
+    group: Choux pastry
+    quantity: 14
+    unit: g
+    item: honey
+    grams: 14
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 215 g whole-wheat flour
+    group: Choux pastry
+    quantity: 215
+    unit: g
+    item: whole-wheat flour
+    grams: 215
+    fdcId: 89000111
+    matchConfidence: high
+    cooking: baked
+  - raw: 5 eggs
+    group: Choux pastry
+    quantity: 5
+    item: eggs
+    grams: 250
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 50 g whole-wheat flour
+    group: Craquelin
+    quantity: 50
+    unit: g
+    item: whole-wheat flour
+    grams: 50
+    fdcId: 89000111
+    matchConfidence: high
+    cooking: baked
+  - raw: 12 g poppy seeds
+    group: Craquelin
+    quantity: 12
+    unit: g
+    item: poppy seeds
+    grams: 12
+    fdcId: 171330
+    matchConfidence: medium
+    cooking: baked
+  - raw: 65 g honey
+    group: Craquelin
+    quantity: 65
+    unit: g
+    item: honey
+    grams: 65
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 2¾ tbsp extra virgin olive oil
+    group: Craquelin
+    quantity: 2.75
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 37.1
+    milliliters: 40.6637
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 110 g dark chocolate, chopped
+    group: Chocolate cream
+    quantity: 110
+    unit: g
+    item: dark chocolate
+    note: chopped
+    grams: 110
+    fdcId: 170273
+    matchConfidence: high
+    cooking: raw
+  - raw: 75 ml plant-based cooking cream
+    group: Chocolate cream
+    quantity: 75
+    unit: ml
+    item: plant-based cooking cream
+    grams: 75
+    milliliters: 75
+    fdcId: 82011214
+    matchConfidence: high
+    cooking: boiled
+  - raw: 15 ml brewed espresso
+    group: Chocolate cream
+    quantity: 15
+    unit: ml
+    item: brewed espresso
+    grams: 15
+    milliliters: 15
+    fdcId: 82018071
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 500 ml oat milk, unsweetened
+    group: Diplomat cream
+    quantity: 500
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 515
+    milliliters: 500
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: boiled
+  - raw: 60 g cornstarch
+    group: Diplomat cream
+    quantity: 60
+    unit: g
+    item: cornstarch
+    grams: 60
+    fdcId: 169698
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tsp vanilla extract
+    group: Diplomat cream
+    quantity: 1
+    unit: tsp
+    item: vanilla extract
+    grams: 4.2
+    milliliters: 4.92892
+    fdcId: 173471
+    matchConfidence: high
+    cooking: boiled
+  - raw: 92 g honey
+    group: Diplomat cream
+    quantity: 92
+    unit: g
+    item: honey
+    grams: 92
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 egg
+    group: Diplomat cream
+    quantity: 1
+    item: egg
+    grams: 50
+    fdcId: 171287
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 egg yolk
+    group: Diplomat cream
+    quantity: 1
+    item: egg yolk
+    grams: 17
+    fdcId: 172184
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2¾ tbsp extra virgin olive oil, for the filling
+    group: Diplomat cream
+    quantity: 2.75
+    unit: tbsp
+    item: extra virgin olive oil
+    note: for the filling
+    grams: 37.1
+    milliliters: 40.6637
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 40 ml brewed espresso
+    group: Diplomat cream
+    quantity: 40
+    unit: ml
+    item: brewed espresso
+    grams: 40
+    milliliters: 40
+    fdcId: 82018071
+    matchConfidence: medium
+    cooking: raw
+  - raw: 15 g instant coffee (optional)
+    group: Diplomat cream
+    quantity: 15
+    unit: g
+    item: instant coffee
+    note: optional
+    grams: 15
+    fdcId: 171893
+    matchConfidence: medium
+    cooking: raw
+  - raw: 300 ml plant-based whipping cream
+    group: Diplomat cream
+    quantity: 300
+    unit: ml
+    item: plant-based whipping cream
+    grams: 300
+    milliliters: 300
+    fdcId: 82011214
+    matchConfidence: medium
+    cooking: raw
+  - raw: 15 g honey
+    group: Diplomat cream
+    quantity: 15
+    unit: g
+    item: honey
+    grams: 15
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: ¾ tsp salt
+    group: Pantry staples
+    quantity: 0.75
+    unit: tsp
+    item: salt
+    grams: 4.5
+    milliliters: 3.69669
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 429
+    energyKj: 1793
+    protein_g: 8.8
+    fat_g: 25.2
+    satFat_g: 5.6
+    carbs_g: 43.7
+    fiber_g: 3.5
+    sugar_g: 17.8
+    sodium_mg: 210
+    availableCarb_g: 40.2
+  glycemic:
+    gi: 62
+    gl: 25
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 84
+  nutriScore:
+    grade: C
+    points: 6
+    category: general
+    version: "2023"
+    coverage: 0.98
+  inflammation:
+    score: 0.3
+    band: neutral
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 9.6
+    nr: 25.2
+    lim: 15.6
+    penalties:
+      satFat: 6.5
+      freeSugar: 7
+      sodium: 2.1
+    coverage: 0.98
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 26
+      - name: "whole-wheat flour"
+        pct: 18
+      - name: "dark chocolate"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 29
+    vitE: 28
+    selenium: 18
+    manganese: 18
+    iron: 16
+    magnesium: 16
+    choline: 13
+    riboflavin: 10
+    vitB12: 10
+    phosphorus: 10
+  processing:
+    minimallyProcessedPct: 69.5
+    ultraProcessedPct: 30.5
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 6.354
+    ratios:
+      oligos: 1.977
+      fructose: 5.363
+      polyols: 0.002
+      lactose: 0.001
+    perServing:
+      fructan_g: 0.313
+      gos_g: 0.211
+      excessFructose_g: 0.804
+      lactose_g: 0.001
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. In a saucepan combine 135 ml water, 120 ml oat milk, 5½ tbsp olive oil, 14 g honey and the salt and bring to the boil. Take off the heat and stir in the 215 g flour.
+2. Return to the hob and stir vigorously over low to medium heat for about 2–3 minutes, until the dough is smooth and holds together. Transfer to the bowl of a stand mixer and beat until it cools slightly, then beat in the 5 eggs one at a time. Cover with cling film and leave to cool.
+3. For the poppy seed craquelin, knead together 50 g flour, the poppy seeds, 65 g honey and 2¾ tbsp olive oil. Chill for 10 minutes, then roll out 2–3 mm thick between two sheets of baking paper and cut out 4 cm rounds.
+4. Spoon the choux dough into a piping bag and pipe 4 cm mounds onto a lined baking tray, then top each with a craquelin round. Bake at 230 °C, immediately turning the oven down to 190 °C, for 15 minutes, then at 170 °C until golden brown. Do not open the oven while they bake.
+5. For the chocolate cream, bring the 75 ml plant-based cooking cream to the boil with 15 ml espresso and pour it over the chopped chocolate. Stir until smooth and leave to cool.
+6. For the diplomat cream, whisk the cornstarch, 92 g honey, the vanilla extract, the egg and the egg yolk until smooth. Bring the 500 ml oat milk to the boil, whisk it into the cornstarch mixture, then cook until thick. Blend in 2¾ tbsp olive oil with a stick blender and leave to cool. Stir in the instant coffee dissolved in 40 ml espresso, then fold in the plant-based whipping cream whipped with 15 g honey.
+7. Slice the tops off the buns, fill the bases with the chocolate cream and then the diplomat cream, and put the tops back on.

@@ -1,0 +1,165 @@
+---
+title: Creamy Banana Smoothie with Almond Milk
+description: Ripe bananas blended with almond milk, plain yogurt and vanilla.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12636_1777222996548_creamy-banana-and-almond-smoothie_e9365876.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12636-kremes-bananos-smoothie-mandulatejjel
+  kcalPerServing: 285
+author: Kifli Kukták
+servings: 2
+prepTime: PT5M
+totalTime: PT5M
+cuisine: International
+course: Drink
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 120 ml almond milk, unsweetened
+    group: Main ingredients
+    quantity: 120
+    unit: ml
+    item: almond milk
+    note: unsweetened
+    grams: 132.9
+    milliliters: 120
+    fdcId: 9000101
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 ripe bananas
+    group: Main ingredients
+    quantity: 2
+    item: ripe bananas
+    grams: 240
+    fdcId: 173944
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 100 g plain yogurt
+    group: Main ingredients
+    quantity: 100
+    unit: g
+    item: plain yogurt
+    grams: 100
+    fdcId: 81013025
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp vanilla extract
+    group: Main ingredients
+    quantity: 1
+    unit: tsp
+    item: vanilla extract
+    grams: 4.2
+    milliliters: 4.92892
+    fdcId: 173471
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 158
+    energyKj: 661
+    protein_g: 3.5
+    fat_g: 2.9
+    satFat_g: 1.3
+    carbs_g: 31.1
+    fiber_g: 3.3
+    sugar_g: 17.6
+    sodium_mg: 74
+    availableCarb_g: 27.9
+  glycemic:
+    gi: 48
+    gl: 13
+    giBand: low
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 96
+  nutriScore:
+    grade: D
+    points: 9
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.1
+    band: neutral
+    method: fii v5
+  balance:
+    score: 4
+    band: low
+    nrf: 30.9
+    nr: 41.7
+    lim: 10.8
+    penalties:
+      satFat: 4.2
+      freeSugar: 4.6
+      sodium: 2
+    coverage: 1
+    energySources:
+      - name: "ripe bananas"
+        pct: 68
+      - name: "plain yogurt"
+        pct: 22
+      - name: "almond milk"
+        pct: 6
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB6: 27
+    manganese: 15
+    riboflavin: 13
+    copper: 13
+    vitC: 12
+    pantothenicAcid: 12
+    potassium: 11
+    magnesium: 10
+  processing:
+    minimallyProcessedPct: 93.7
+    ultraProcessedPct: 6.3
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 2.855
+    ratios:
+      oligos: 2.116
+      fructose: 0
+      polyols: 0.001
+      lactose: 1.478
+    perServing:
+      fructan_g: 0.421
+      gos_g: 0.01
+      excessFructose_g: 0
+      lactose_g: 1.478
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Peel the bananas and break them into smaller pieces.
+2. Put the banana pieces, almond milk, yogurt and vanilla extract in a blender.
+3. Blend until completely smooth and creamy.
+4. Pour into glasses and serve straight away. For a colder drink, use frozen banana pieces.
+
+## Tips
+
+- For extra protein, add a tablespoon of almond butter.

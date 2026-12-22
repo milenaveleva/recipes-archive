@@ -1,0 +1,246 @@
+---
+title: French Leek and Potato Country Soup (Potage Bonne Femme)
+description: A rustic French soup of leeks, potatoes and carrots gently sweated in olive oil, simmered with thyme and bay in vegetable stock and enriched with a little plant-based cream.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13753_1789229119967_french-leek-and-potato-soup-potage-bonne-femme_2db8a51d.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13753-francia-porehagymas-parasztleves-potage-bonne-femme
+author: Kifli Kukták
+servings: 4
+prepTime: PT15M
+cookTime: PT25M
+totalTime: PT40M
+cuisine: French
+course: Soup
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 400 g leeks
+    group: Soup base
+    quantity: 400
+    unit: g
+    item: leeks
+    grams: 400
+    fdcId: 94967865
+    matchConfidence: high
+    cooking: boiled
+  - raw: 400 g potatoes
+    group: Soup base
+    quantity: 400
+    unit: g
+    item: potatoes
+    grams: 400
+    fdcId: 170026
+    matchConfidence: high
+    cooking: boiled
+  - raw: 200 g carrots
+    group: Soup base
+    quantity: 200
+    unit: g
+    item: carrots
+    grams: 200
+    fdcId: 170393
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1000 ml vegetable stock
+    group: Soup base
+    quantity: 1000
+    unit: ml
+    item: vegetable stock
+    grams: 934.1
+    milliliters: 1000
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 100 ml plant-based cooking cream
+    group: Soup base
+    quantity: 100
+    unit: ml
+    item: plant-based cooking cream
+    grams: 100
+    milliliters: 100
+    fdcId: 82011214
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 tbsp extra virgin olive oil
+    group: Cooking and seasoning
+    quantity: 2
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 bay leaves
+    group: Cooking and seasoning
+    quantity: 2
+    item: bay leaves
+    fdcId: 170917
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 4 sprigs thyme, fresh
+    group: Cooking and seasoning
+    quantity: 4
+    unit: sprigs
+    item: thyme
+    note: fresh
+    grams: 16
+    fdcId: 173470
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 1 tsp salt
+    group: Cooking and seasoning
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 pinch black pepper
+    group: Cooking and seasoning
+    quantity: 1
+    unit: pinch
+    item: black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 20 g parsley, fresh
+    group: To serve
+    quantity: 20
+    unit: g
+    item: parsley
+    note: fresh
+    grams: 20
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 241
+    energyKj: 1007
+    protein_g: 4.9
+    fat_g: 11.1
+    satFat_g: 1.5
+    carbs_g: 32.7
+    fiber_g: 6.1
+    sugar_g: 9.2
+    sodium_mg: 1312
+    availableCarb_g: 26.6
+  glycemic:
+    gi: 55
+    gl: 14
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 71
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.6
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 7
+    band: high
+    nrf: 53.6
+    nr: 80.9
+    lim: 27.3
+    penalties:
+      satFat: 3.1
+      freeSugar: 0.4
+      sodium: 23.7
+    coverage: 1
+    energySources:
+      - name: "potatoes"
+        pct: 32
+      - name: "extra virgin olive oil"
+        pct: 25
+      - name: "plant-based cooking cream"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 88
+    vitA: 54
+    vitC: 42
+    vitB6: 28
+    copper: 23
+    vitE: 20
+    potassium: 19
+    manganese: 15
+    thiamin: 14
+    riboflavin: 11
+    niacin: 11
+    iron: 11
+    magnesium: 11
+    pantothenicAcid: 10
+    folate: 10
+  processing:
+    minimallyProcessedPct: 79.4
+    ultraProcessedPct: 15.8
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 18.682
+    ratios:
+      oligos: 17.099
+      fructose: 2.667
+      polyols: 0.5
+      lactose: 0
+    perServing:
+      fructan_g: 3.222
+      gos_g: 0.198
+      excessFructose_g: 0.4
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0.1
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Wash the leeks thoroughly to remove the soil between the layers, then cut the white and light green parts into rings about 1 cm thick. Peel the potatoes and carrots and cut them into even 1.5 cm dice.
+2. Finely chop the parsley, and have the thyme sprigs and bay leaves ready for seasoning.
+3. Heat the olive oil in a large pot over medium heat. Add the leek rings and diced carrots, then sweat them, covered, over low heat for 8–10 minutes until the leeks collapse and turn sweet, taking care that they do not brown.
+4. Add the diced potatoes, thyme sprigs and bay leaves to the pot. Pour in the warm vegetable stock and add 1 teaspoon of salt and freshly ground black pepper.
+5. Bring the soup to the boil, then lower the heat and simmer, covered, for 20–25 minutes until the potatoes and carrots are pleasantly soft and tender.
+6. Remove the bay leaves and thyme sprigs. Press a ladleful of potatoes against the side of the pot with a wooden spoon to give the broth natural body, while keeping the soup chunky and rustic.
+7. Pour in the plant-based cooking cream, simmer together for a minute, then taste and season with more salt and pepper if needed.
+8. Ladle the hot French country soup into deep bowls and scatter generously with freshly chopped parsley. Serve with warm, crusty whole-grain baguette.
+
+## Tips
+
+- Potage Bonne Femme is a rustic French classic: unlike smooth blended cream soups, the vegetables stay chunky, held together by the mellow olive oil and cream.

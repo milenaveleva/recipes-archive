@@ -1,0 +1,245 @@
+---
+title: Pla Rad Prik (Thai Crispy Fish with Three-Flavour Chilli Sauce)
+description: Crisp-fried cod fillets coated in cornstarch and topped with a hot, sweet, sour and salty sauce of garlic, chilli, fish sauce and lime, served with jasmine rice and coriander.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13537_1788516251407_thai-crispy-cod-with-three-flavor-chili-sauce-pla-rad-prik_f9b200d3.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13537-thai-ropogos-hal-haromizu-martassal-pla-rad-prik
+author: Kifli Kukták
+servings: 2
+prepTime: PT10M
+cookTime: PT15M
+totalTime: PT25M
+cuisine: Thai
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 400 g cod fillet
+    group: Main ingredients
+    quantity: 400
+    unit: g
+    item: cod fillet
+    grams: 400
+    fdcId: 95401253
+    matchConfidence: high
+    cooking: fried
+  - raw: 30 g cornstarch
+    group: Main ingredients
+    quantity: 30
+    unit: g
+    item: cornstarch
+    grams: 30
+    fdcId: 169698
+    matchConfidence: high
+    cooking: fried
+  - raw: 80 ml sunflower oil, for frying
+    group: Main ingredients
+    quantity: 80
+    unit: ml
+    item: sunflower oil
+    note: for frying
+    grams: 73.7
+    milliliters: 80
+    fdcId: 81014026
+    matchConfidence: high
+    eatenFraction: 0.3
+    cooking: fried
+  - raw: 4 cloves garlic
+    group: Three-flavour chilli sauce
+    quantity: 4
+    unit: cloves
+    item: garlic
+    grams: 12
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 red chillies
+    group: Three-flavour chilli sauce
+    quantity: 2
+    item: red chillies
+    grams: 30
+    fdcId: 170106
+    matchConfidence: high
+    cooking: fried
+  - raw: 30 ml fish sauce
+    group: Three-flavour chilli sauce
+    quantity: 30
+    unit: ml
+    item: fish sauce
+    grams: 36.5
+    milliliters: 30
+    fdcId: 174531
+    matchConfidence: high
+    cooking: boiled
+  - raw: 23 g honey
+    group: Three-flavour chilli sauce
+    quantity: 23
+    unit: g
+    item: honey
+    grams: 23
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: 60 ml lime juice (from 2 limes)
+    group: Three-flavour chilli sauce
+    quantity: 60
+    unit: ml
+    item: lime juice
+    note: from 2 limes
+    grams: 61.4
+    milliliters: 60
+    fdcId: 168156
+    matchConfidence: high
+    cooking: boiled
+  - raw: 160 g brown jasmine rice, dry
+    group: Side and garnish
+    quantity: 160
+    unit: g
+    item: brown jasmine rice
+    note: dry
+    grams: 160
+    fdcId: 169703
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 10 g coriander leaves, fresh
+    group: Side and garnish
+    quantity: 10
+    unit: g
+    item: coriander leaves
+    note: fresh
+    grams: 10
+    fdcId: 84003192
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 666
+    energyKj: 2785
+    protein_g: 43.6
+    fat_g: 14.8
+    satFat_g: 1.7
+    carbs_g: 90.6
+    fiber_g: 3.8
+    sugar_g: 12.1
+    sodium_mg: 1573
+    availableCarb_g: 86.7
+  glycemic:
+    gi: 62
+    gl: 54
+    giBand: medium
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 78
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.21
+  balance:
+    score: 3
+    band: low
+    nrf: 25.1
+    nr: 39.6
+    lim: 14.5
+    penalties:
+      satFat: 1.3
+      freeSugar: 3
+      sodium: 10.3
+    coverage: 1
+    energySources:
+      - name: "brown jasmine rice"
+        pct: 44
+      - name: "cod fillet"
+        pct: 23
+      - name: "sunflower oil"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 109
+    magnesium: 44
+    vitE: 42
+    niacin: 37
+    vitB6: 35
+    copper: 33
+    vitC: 32
+    thiamin: 32
+    selenium: 31
+    potassium: 24
+    phosphorus: 21
+    zinc: 18
+    pantothenicAcid: 16
+    vitK: 15
+    iron: 13
+  processing:
+    minimallyProcessedPct: 99
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 7.938
+    ratios:
+      oligos: 5.863
+      fructose: 4.111
+      polyols: 0.04
+      lactose: 0
+    perServing:
+      fructan_g: 1.125
+      gos_g: 0.085
+      excessFructose_g: 0.617
+      lactose_g: 0
+      sorbitol_g: 0.008
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Rinse the rice thoroughly in cold water, then cook it covered in twice its volume of lightly salted water until tender, and keep warm.
+2. Pat the cod fillet completely dry with kitchen paper, cut into larger pieces, then dust both sides thinly with the cornstarch.
+3. Chop the garlic and red chillies very finely. Squeeze the juice from the limes.
+4. Heat the sunflower oil in a frying pan over medium-high heat. Add the cornstarch-coated cod and fry for 3–4 minutes on each side until golden and crisp. Lift out onto kitchen paper.
+5. Pour most of the oil out of the pan, leaving only about 1 tablespoon. Add the chopped garlic and chilli and fry for half a minute until fragrant.
+6. Add the cane honey, fish sauce, lime juice and 2 tablespoons of water. Simmer over low heat for 1–2 minutes until the honey dissolves and the sauce thickens slightly.
+7. Arrange the crisp cod on plates, pour over the hot three-flavour chilli sauce and scatter with fresh coriander. Serve straight away with the steaming jasmine rice.
+
+## Tips
+
+- The secret of perfect crispness is drying the fish completely with kitchen paper before frying, so the cornstarch forms a thin, crisp crust.
+- The sauce rests on three pillars: sour (lime), sweet and salty (fish sauce). Taste as it simmers and adjust to your liking.

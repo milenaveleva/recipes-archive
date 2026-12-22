@@ -1,0 +1,181 @@
+---
+title: Ginger Cucumber Lemonade with Pear and Basil
+description: A sparkling jug of soda water with muddled cucumber and ginger, honey, pears and basil, served over ice.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12189_1777045365038_ginger-cucumber-lemonade-with-pear-and-basil_c73863ee.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12189-gyoemberes-uborkas-limonade-koertevel-es-bazsalikommal
+author: Kifli Kukták
+servings: 4
+cuisine: International
+course: Drink
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 50 g fresh ginger, grated
+    group: Main ingredients
+    quantity: 50
+    unit: g
+    item: fresh ginger
+    note: grated
+    grams: 50
+    fdcId: 169231
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 1 cucumber (about 350 g)
+    group: Main ingredients
+    quantity: 1
+    item: cucumber
+    note: about 350 g
+    grams: 350
+    fdcId: 168409
+    matchConfidence: high
+    cooking: raw
+  - raw: 100 g honey
+    group: Main ingredients
+    quantity: 100
+    unit: g
+    item: honey
+    grams: 100
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 200 g canned pears in juice
+    group: Main ingredients
+    quantity: 200
+    unit: g
+    item: canned pears in juice
+    grams: 200
+    fdcId: 92006608
+    matchConfidence: medium
+    cooking: raw
+  - raw: 10 g basil, fresh
+    group: Main ingredients
+    quantity: 10
+    unit: g
+    item: basil
+    note: fresh
+    grams: 10
+    fdcId: 172232
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 1 l soda water
+    group: Main ingredients
+    quantity: 1
+    unit: l
+    item: soda water
+    grams: 1000
+    milliliters: 1000
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+  - raw: 200 g ice cubes
+    group: Main ingredients
+    quantity: 200
+    unit: g
+    item: ice cubes
+    grams: 200
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 108
+    energyKj: 452
+    protein_g: 0.8
+    fat_g: 0.1
+    satFat_g: 0
+    carbs_g: 28.5
+    fiber_g: 1
+    sugar_g: 26.2
+    sodium_mg: 10
+    availableCarb_g: 27.5
+  glycemic:
+    gi: 52
+    gl: 14
+    giBand: low
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 90
+  nutriScore:
+    grade: C
+    points: 6
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.4
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -23
+    nr: 23.4
+    lim: 46.4
+    penalties:
+      satFat: 0.1
+      freeSugar: 45.8
+      sodium: 0.4
+    coverage: 1
+    energySources:
+      - name: "honey"
+        pct: 70
+      - name: "canned pears in juice"
+        pct: 18
+      - name: "cucumber"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 12
+  processing:
+    minimallyProcessedPct: 82.4
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 20.445
+    ratios:
+      oligos: 0
+      fructose: 18.218
+      polyols: 2.227
+      lactose: 0
+    perServing:
+      fructan_g: 0
+      gos_g: 0
+      excessFructose_g: 2.733
+      lactose_g: 0
+      sorbitol_g: 0.803
+      mannitol_g: 0.088
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Peel the ginger and grate it or chop it very finely. Wash the cucumber, cut part of it into thin rounds for garnish and dice the rest.
+2. Put the diced cucumber, the grated ginger and the honey into a jug. Crush them well with a wooden spoon or muddler to release the flavours and juices.
+3. Add the pears (a little of their juice can go in too for a stronger flavour) and the fresh basil leaves. Crush the basil lightly too to release its aroma.
+4. Fill the jug with ice, then top up with the soda water. Stir well.
+5. Garnish the glasses with the reserved cucumber rounds and fresh basil. Drink fresh and cold.

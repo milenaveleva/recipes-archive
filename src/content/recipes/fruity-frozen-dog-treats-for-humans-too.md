@@ -1,9 +1,7 @@
 ---
-title: Fruity Frozen Dog Treats (for Humans Too)
-description: Refreshing frozen fruit bites made from banana, apple and berries, a healthy cool-down treat for your dog that people can enjoy as well.
-image: ./images/fruity-frozen-dog-treats-for-humans-too.jpg
+title: Frozen Fruit Dog Treats
+description: "Cooling frozen banana, apple and berry bites for dogs, blended and frozen in small moulds: a treat for dogs, not food for people. The nutrition scores on this page are human-diet estimates and do not describe a dog's needs."
 imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_10458_1775303411691_homemade-fruit-dog-treats_e041d787.png
-imageAlt: Fruity Frozen Dog Treats (for Humans Too)
 source:
   name: kifli.hu
   url: https://www.kifli.hu/sef/10458-kutyafagyi-akar-a-gazdiknak-is
@@ -15,53 +13,61 @@ cuisine: International
 course: Snack
 lists:
   - Kifli favourites
+  - For Dogs
 ingredients:
-  - raw: ½ apple
+  - raw: ½ apple, cored
+    group: Ingredients
     quantity: 0.5
     item: apple
+    note: cored
     grams: 90
     fdcId: 171688
     matchConfidence: high
     cooking: raw
   - raw: 1 large banana
+    group: Ingredients
     quantity: 1
     unit: large
     item: banana
-    grams: 120
+    grams: 136
     fdcId: 173944
     matchConfidence: high
     cooking: raw
-  - raw: 70 g blueberries, raspberries or strawberries
-    quantity: 70
+  - raw: 60 g blueberries, raspberries or strawberries
+    group: Ingredients
+    quantity: 60
     unit: g
     item: blueberries
     note: raspberries or strawberries
-    grams: 70
+    grams: 60
     fdcId: 171711
-    matchConfidence: medium
-    cooking: raw
-  - raw: plain yogurt, optional
-    group: If you want to make it differently
-    item: plain yogurt
-    note: optional
-    grams: 50
-    fdcId: 81013025
     matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp water
+    group: Ingredients
+    quantity: 2
+    unit: tbsp
+    item: water
+    grams: 29.6
+    milliliters: 29.5736
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 15
-    energyKj: 64
-    protein_g: 0.3
-    fat_g: 0.2
-    satFat_g: 0.1
+    energyKcal: 13
+    energyKj: 56
+    protein_g: 0.1
+    fat_g: 0.1
+    satFat_g: 0
     carbs_g: 3.5
     fiber_g: 0.5
-    sugar_g: 2.2
-    sodium_mg: 2
+    sugar_g: 2.1
+    sodium_mg: 0
     availableCarb_g: 3
   glycemic:
-    gi: 47
+    gi: 48
     gl: 1
     giBand: low
     glBand: low
@@ -75,25 +81,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 6
     band: moderate
-    nrf: 40.1
-    nr: 43.5
-    lim: 3.4
+    nrf: 43
+    nr: 43.6
+    lim: 0.5
     penalties:
-      satFat: 2.9
+      satFat: 0.5
       freeSugar: 0
-      sodium: 0.5
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "banana"
-        pct: 47
+        pct: 60
       - name: "apple"
-        pct: 20
+        pct: 23
       - name: "blueberries"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -107,29 +113,25 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.623
+    load: 1.579
     ratios:
-      oligos: 0.136
-      fructose: 1.416
+      oligos: 0.154
+      fructose: 1.412
       polyols: 0.09
-      lactose: 0.099
+      lactose: 0
     perServing:
-      fructan_g: 0.027
+      fructan_g: 0.031
       gos_g: 0
       excessFructose_g: 0.212
-      lactose_g: 0.099
+      lactose_g: 0
       sorbitol_g: 0.018
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
-  computedAt: "2026-11-14"
+  computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
@@ -137,8 +139,15 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-11-14"
+updatedAt: "2026-12-22"
 ---
 
 ## Method
 
-1. Blend the fruit with 2 tablespoons of water, then pour into small moulds. An ice cube tray works perfectly too, so you can give your pet smaller cooling bites. It can also be spread into a LickiMat; the main thing is that you can easily get it out. Then place in the freezer. For dogs that are not lactose intolerant, the water can be replaced with plain yogurt.
+1. Blend the fruit with 2 tbsp water, then pour into small moulds. An ice-cube tray works perfectly, so you can give your dog smaller cooling bites.
+2. You can also spread it into a LickiMat; what matters is that it comes out easily.
+3. Then put it in the freezer.
+
+## Tips
+
+- For dogs that are not lactose intolerant, the water can be replaced with plain yogurt.

@@ -1,0 +1,268 @@
+---
+title: Asturian Hake with Apples and Potatoes
+description: Spanish hake fillets seared and then braised with sliced potatoes, apple wedges and onion in a light apple and broth sauce, finished with parsley.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_14148_1790597099613_asturian-hake-in-cider-sauce_1dac940f.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/14148-aszturiai-almaboros-hekk-szaftos-spanyol-halvacsora
+author: Kifli Kukták
+servings: 4
+prepTime: PT15M
+cookTime: PT20M
+totalTime: PT35M
+cuisine: Spanish
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 600 g hake fillets
+    group: Main ingredients
+    quantity: 600
+    unit: g
+    item: hake fillets
+    grams: 600
+    fdcId: 91001238
+    matchConfidence: high
+    cooking: fried
+  - raw: 500 g potatoes
+    group: Main ingredients
+    quantity: 500
+    unit: g
+    item: potatoes
+    grams: 500
+    fdcId: 170026
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 apples
+    group: Main ingredients
+    quantity: 2
+    item: apples
+    grams: 360
+    fdcId: 171688
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 onion
+    group: Main ingredients
+    quantity: 1
+    item: onion
+    grams: 110
+    fdcId: 170000
+    matchConfidence: high
+    cooking: fried
+  - raw: 3 cloves garlic
+    group: Main ingredients
+    quantity: 3
+    unit: cloves
+    item: garlic
+    grams: 9
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 300 ml apple juice, unsweetened
+    group: For the sauce
+    quantity: 300
+    unit: ml
+    item: apple juice
+    note: unsweetened
+    grams: 314.5
+    milliliters: 300
+    fdcId: 173933
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 tbsp cider vinegar
+    group: For the sauce
+    quantity: 2
+    unit: tbsp
+    item: cider vinegar
+    grams: 30
+    milliliters: 29.5736
+    fdcId: 173469
+    matchConfidence: high
+    cooking: boiled
+  - raw: 200 ml vegetable broth
+    group: For the sauce
+    quantity: 200
+    unit: ml
+    item: vegetable broth
+    grams: 186.8
+    milliliters: 200
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 4 tbsp extra virgin olive oil
+    group: For the sauce
+    quantity: 4
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 54
+    milliliters: 59.1472
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 30 g whole-wheat flour
+    group: For the sauce
+    quantity: 30
+    unit: g
+    item: whole-wheat flour
+    grams: 30
+    fdcId: 790085
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tsp salt
+    group: For the sauce
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp ground black pepper
+    group: For the sauce
+    quantity: 1
+    unit: tsp
+    item: ground black pepper
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 15 g parsley, fresh
+    group: To serve
+    quantity: 15
+    unit: g
+    item: parsley
+    note: fresh
+    grams: 15
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 453
+    energyKj: 1897
+    protein_g: 29.5
+    fat_g: 14.8
+    satFat_g: 2.2
+    carbs_g: 52.8
+    fiber_g: 6.6
+    sugar_g: 19.5
+    sodium_mg: 837
+    availableCarb_g: 45.5
+  glycemic:
+    gi: 57
+    gl: 26
+    giBand: medium
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 74
+  nutriScore:
+    grade: B
+    points: 2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.32
+  balance:
+    score: 5
+    band: moderate
+    nrf: 32.5
+    nr: 46.3
+    lim: 13.8
+    penalties:
+      satFat: 2.4
+      freeSugar: 3.4
+      sodium: 8
+    coverage: 1
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 26
+      - name: "hake fillets"
+        pct: 23
+      - name: "potatoes"
+        pct: 21
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 63
+    vitC: 32
+    manganese: 31
+    vitB6: 29
+    potassium: 28
+    copper: 26
+    magnesium: 21
+    vitE: 19
+    iron: 15
+    thiamin: 14
+    niacin: 12
+    pantothenicAcid: 10
+    phosphorus: 10
+  processing:
+    minimallyProcessedPct: 91.5
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 43.278
+    ratios:
+      oligos: 7.394
+      fructose: 37.206
+      polyols: 2.375
+      lactose: 0
+    perServing:
+      fructan_g: 1.423
+      gos_g: 0.092
+      excessFructose_g: 5.581
+      lactose_g: 0
+      sorbitol_g: 0.475
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Peel the potatoes and cut them into 5 mm slices. Thinly slice the onion, chop the garlic, and peel, core and cut the apples into thin wedges.
+2. Par-boil the potato slices in lightly salted water for 8–10 minutes until half tender, then drain carefully and set aside.
+3. In a large, deep frying pan, heat 2 tbsp olive oil. Add the onion and cook over medium heat for about 5 minutes until translucent. Stir in the garlic and the apple wedges and fry together for another 2 minutes.
+4. Sprinkle the vegetables with 1 tbsp flour, stir well, then pour in the apple juice, the cider vinegar and the warm vegetable broth. Bring to the boil, lower the heat and simmer for 5–6 minutes until the sauce thickens slightly. Season with salt and pepper.
+5. Season the rinsed and dried hake fillets with salt and pepper, then dust them in the remaining flour. Heat the remaining 2 tbsp olive oil in another pan and sear the fish quickly for 1 minute on each side to form a nice crust.
+6. Place the seared hake and the par-boiled potato slices in the simmering apple sauce. Cover and cook over low heat for 6–8 minutes, until the fish is cooked through, flaky and has taken on the flavour of the sauce.
+7. To serve, arrange the hake on plates with the apple wedges and potatoes, spoon over plenty of the sauce and sprinkle with finely chopped fresh parsley.
+
+## Tips
+
+- A tart apple variety balances the natural sweetness of the fish and the sauce best.
+- Don't braise the hake for too long: as soon as the flesh turns white and flakes easily with a fork, take it off the heat so it stays moist.

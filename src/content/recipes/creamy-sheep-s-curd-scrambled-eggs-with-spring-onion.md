@@ -1,0 +1,247 @@
+---
+title: Creamy Sheep's Curd Scrambled Eggs with Spring Onion
+description: Soft, slowly stirred scrambled eggs marbled with tangy sheep's curd cheese and spring onion, served with toasted sourdough and fresh Hungarian wax peppers.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13700_1789045487756_creamy-hungarian-scrambled-eggs-with-sheep-cheese_563da830.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13700-kremes-juhturos-rantotta-ujhagymaval
+author: Kifli Kukták
+servings: 2
+prepTime: PT10M
+cookTime: PT10M
+totalTime: PT20M
+cuisine: Hungarian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 6 eggs
+    group: Scrambled eggs
+    quantity: 6
+    item: eggs
+    grams: 300
+    fdcId: 171287
+    matchConfidence: high
+    cooking: fried
+  - raw: 150 g sheep's curd cheese (juhtúró)
+    group: Scrambled eggs
+    quantity: 150
+    unit: g
+    item: sheep's curd cheese
+    note: juhtúró
+    grams: 150
+    fdcId: 87000108
+    matchConfidence: medium
+    cooking: fried
+    proxyOk: true
+  - raw: 2 tbsp plant-based sour cream
+    group: Scrambled eggs
+    quantity: 2
+    unit: tbsp
+    item: plant-based sour cream
+    grams: 30
+    milliliters: 29.5736
+    fdcId: 82019693
+    matchConfidence: medium
+    cooking: fried
+  - raw: 3 spring onions
+    group: Scrambled eggs
+    quantity: 3
+    item: spring onions
+    grams: 45
+    fdcId: 170005
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tsp sweet paprika
+    group: Scrambled eggs
+    quantity: 1
+    unit: tsp
+    item: sweet paprika
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 171329
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 pinch ground caraway
+    group: Scrambled eggs
+    quantity: 1
+    unit: pinch
+    item: ground caraway
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170918
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1⅔ tbsp extra virgin olive oil
+    group: Pantry and cooking
+    quantity: 1.667
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 22.5
+    milliliters: 24.6495956
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 pinch salt
+    group: Pantry and cooking
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 pinch black pepper
+    group: Pantry and cooking
+    quantity: 1
+    unit: pinch
+    item: black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: fried
+  - raw: 2 Hungarian wax peppers
+    group: To serve
+    quantity: 2
+    item: Hungarian wax peppers
+    grams: 120
+    fdcId: 2747660
+    matchConfidence: high
+    cooking: raw
+  - raw: 4 slices whole-grain sourdough bread
+    group: To serve
+    quantity: 4
+    item: slices whole-grain sourdough bread
+    grams: 160
+    fdcId: 172688
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 750
+    energyKj: 3137
+    protein_g: 43
+    fat_g: 45.7
+    satFat_g: 17.8
+    carbs_g: 41.3
+    fiber_g: 7
+    sugar_g: 6.5
+    sodium_mg: 2045
+    availableCarb_g: 34.2
+  glycemic:
+    gi: 50
+    gl: 17
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 86
+  nutriScore:
+    grade: D
+    points: 12
+    category: general
+    version: "2023"
+    coverage: 0.85
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.01
+  balance:
+    score: 3
+    band: low
+    nrf: 24.3
+    nr: 51
+    lim: 26.7
+    penalties:
+      satFat: 14
+      freeSugar: 0.8
+      sodium: 11.9
+    coverage: 0.85
+    energySources:
+      - name: "eggs"
+        pct: 29
+      - name: "sheep's curd cheese"
+        pct: 27
+      - name: "slices whole-grain sourdough bread"
+        pct: 27
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 142
+    riboflavin: 112
+    manganese: 83
+    vitC: 80
+    vitB12: 76
+    choline: 74
+    pantothenicAcid: 59
+    phosphorus: 59
+    vitK: 53
+    zinc: 52
+    vitA: 41
+    vitB6: 41
+    calcium: 41
+    vitE: 39
+    thiamin: 39
+    copper: 39
+    iron: 33
+    folate: 30
+    niacin: 29
+    magnesium: 24
+    vitD: 16
+    potassium: 14
+  processing:
+    minimallyProcessedPct: 45.2
+    ultraProcessedPct: 27.8
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 10.233
+    ratios:
+      oligos: 6.948
+      fructose: 6.408
+      polyols: 0.104
+      lactose: 0.058
+    perServing:
+      fructan_g: 1.31
+      gos_g: 0.213
+      excessFructose_g: 0.961
+      lactose_g: 0.058
+      sorbitol_g: 0.021
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Slice the spring onions into thin rings, keeping the white and green parts separate. In a small bowl, lightly mash the sheep's curd cheese with the sour cream using a fork to make it creamier.
+2. Crack the eggs into a bowl, add the sweet paprika, a pinch of ground caraway, a little freshly ground black pepper and, very carefully, a pinch of salt, keeping in mind that the sheep's curd is naturally salty. Beat loosely with a fork.
+3. Warm the olive oil in a medium frying pan over low heat. Add the white spring onion rings and soften them gently for 1 minute, without letting them colour.
+4. Pour in the seasoned eggs and, keeping the heat low, slowly and continuously draw a spatula across the bottom of the pan. When the eggs are half set but still soft and juicy, crumble in the creamy sheep's curd and half of the spring onion greens.
+5. Toss gently for another half minute, until the curd melts slightly and forms creamy marbled ribbons through the soft eggs. Take the pan off the heat straight away: the eggs reach their perfect juicy texture in the residual heat.
+6. Pile the creamy scrambled eggs onto warm plates, sprinkle with the reserved fresh spring onion rings and serve with the crisp toasted sourdough and the sliced fresh wax peppers.
+
+## Tips
+
+- Sheep's curd cheese is distinctly salty and sharp, so season the eggs with only a token amount of salt so the balance is not lost.
+- The secret of silky scrambled eggs is low heat: do not cook them dry, take them off the heat while they are still a little wobbly and creamy.

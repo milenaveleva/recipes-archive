@@ -1,0 +1,206 @@
+---
+title: Blueberry Buttermilk Cake with Cinnamon Crumble
+description: A moist whole-wheat buttermilk sheet cake covered with blueberries and a cinnamon crumble.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_11915_1777033913626_blueberry-buttermilk-cake-with-cinnamon-crumble_e84c9432.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/11915-afonyas-suetemeny-iroval-es-fahejas-morzsaval
+  kcalPerServing: 385
+author: Kifli Kukták
+servings: 6
+prepTime: PT15M
+cookTime: PT45M
+totalTime: PT1H
+cuisine: International
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 260 g whole-wheat flour (170 g for the batter, 90 g for the crumble)
+    quantity: 260
+    unit: g
+    item: whole-wheat flour
+    note: 170 g for the batter, 90 g for the crumble
+    grams: 260
+    fdcId: 89000111
+    matchConfidence: high
+    cooking: baked
+  - raw: 130 g honey (80 g for the batter, 50 g for the crumble)
+    quantity: 130
+    unit: g
+    item: honey
+    note: 80 g for the batter, 50 g for the crumble
+    grams: 130
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 3 tsp baking powder
+    quantity: 3
+    unit: tsp
+    item: baking powder
+    grams: 12
+    milliliters: 14.78676
+    fdcId: 172804
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 egg
+    quantity: 1
+    item: egg
+    grams: 50
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 150 ml buttermilk
+    quantity: 150
+    unit: ml
+    item: buttermilk
+    grams: 155
+    milliliters: 150
+    fdcId: 170874
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 tbsp rapeseed oil
+    quantity: 2
+    unit: tbsp
+    item: rapeseed oil
+    grams: 28
+    milliliters: 29.5736
+    fdcId: 84006159
+    matchConfidence: medium
+    cooking: baked
+  - raw: 400 g blueberries
+    quantity: 400
+    unit: g
+    item: blueberries
+    grams: 400
+    fdcId: 171711
+    matchConfidence: high
+    cooking: baked
+  - raw: 2.75 tbsp extra virgin olive oil
+    quantity: 2.75
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 37.1
+    milliliters: 40.6637
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tsp ground cinnamon
+    quantity: 2
+    unit: tsp
+    item: ground cinnamon
+    grams: 5.2
+    milliliters: 9.85784
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 375
+    energyKj: 1569
+    protein_g: 8.1
+    fat_g: 13.2
+    satFat_g: 1.8
+    carbs_g: 61
+    fiber_g: 6.4
+    sugar_g: 26.5
+    sodium_mg: 210
+    availableCarb_g: 54.6
+  glycemic:
+    gi: 64
+    gl: 35
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 96
+  nutriScore:
+    grade: C
+    points: 6
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.1
+    band: neutral
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 16.6
+    nr: 30.9
+    lim: 14.3
+    penalties:
+      satFat: 2.4
+      freeSugar: 9.5
+      sodium: 2.4
+    coverage: 1
+    energySources:
+      - name: "whole-wheat flour"
+        pct: 40
+      - name: "honey"
+        pct: 18
+      - name: "extra virgin olive oil"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    phosphorus: 20
+    vitE: 18
+    vitK: 17
+    manganese: 17
+    calcium: 16
+    magnesium: 15
+    iron: 14
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 9.648
+    ratios:
+      oligos: 2.109
+      fructose: 7.901
+      polyols: 0
+      lactose: 1.385
+    perServing:
+      fructan_g: 0.474
+      gos_g: 0.159
+      excessFructose_g: 1.185
+      lactose_g: 1.385
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Preheat the oven to 180 °C. Line a baking tin of about 25 × 15 cm with baking paper.
+2. Make the crumble in a small bowl: rub together 90 g of the flour, 50 g of the honey, the olive oil and the cinnamon. Set aside.
+3. In a larger bowl, mix the dry batter ingredients: the remaining 170 g flour and the baking powder. Add the remaining 80 g honey, the egg, the buttermilk and the rapeseed oil. Mix until smooth, then pour the batter into the prepared tin.
+4. Spread the blueberries evenly over the batter, then scatter over the cinnamon crumble.
+5. Put the tin in the preheated oven and bake at 175–180 °C for 40–45 minutes.
+6. Let the cake cool completely, then slice and serve.

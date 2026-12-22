@@ -1,0 +1,203 @@
+---
+title: Tropical Smoothie Bowl
+description: A refreshing ten-minute breakfast bowl of frozen mango, pineapple, banana and yogurt, topped with kiwi, coconut chips and almonds.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_11847_1777030817793_tropical-smoothie-bowl_a62b3fa0.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/11847-tropusi-smoothie-bowl-frissito-reggeli-reggeli-10-perc-alatt
+  kcalPerServing: 385
+author: Kifli Kukták
+servings: 2
+prepTime: PT10M
+totalTime: PT10M
+cuisine: International
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 300 g frozen mango cubes
+    group: Smoothie base
+    quantity: 300
+    unit: g
+    item: frozen mango cubes
+    grams: 300
+    fdcId: 169910
+    matchConfidence: medium
+    cooking: raw
+  - raw: 300 g frozen pineapple cubes
+    group: Smoothie base
+    quantity: 300
+    unit: g
+    item: frozen pineapple cubes
+    grams: 300
+    fdcId: 169124
+    matchConfidence: high
+    cooking: raw
+  - raw: 200 g plain yogurt (3.5 % fat)
+    group: Smoothie base
+    quantity: 200
+    unit: g
+    item: plain yogurt
+    note: 3.5 % fat
+    grams: 200
+    fdcId: 81013025
+    matchConfidence: medium
+    cooking: raw
+  - raw: 160 g banana (about 1 medium)
+    group: Smoothie base
+    quantity: 160
+    unit: g
+    item: banana
+    note: about 1 medium
+    grams: 160
+    fdcId: 173944
+    matchConfidence: high
+    cooking: raw
+  - raw: 70 g kiwi (about 1 small)
+    group: Toppings
+    quantity: 70
+    unit: g
+    item: kiwi
+    note: about 1 small
+    grams: 70
+    fdcId: 168153
+    matchConfidence: medium
+    cooking: raw
+  - raw: 10 g coconut chips, unsweetened
+    group: Toppings
+    quantity: 10
+    unit: g
+    item: coconut chips
+    note: unsweetened
+    grams: 10
+    fdcId: 170170
+    matchConfidence: medium
+    cooking: raw
+  - raw: 10 g almonds
+    group: Toppings
+    quantity: 10
+    unit: g
+    item: almonds
+    grams: 10
+    fdcId: 88553650
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 388
+    energyKj: 1625
+    protein_g: 8.8
+    fat_g: 10.6
+    satFat_g: 5.6
+    carbs_g: 72.8
+    fiber_g: 8.8
+    sugar_g: 53
+    sodium_mg: 57
+    availableCarb_g: 64
+  glycemic:
+    gi: 51
+    gl: 32
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 92
+  nutriScore:
+    grade: B
+    points: 2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.7
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 8
+    band: high
+    nrf: 78.3
+    nr: 86.1
+    lim: 7.8
+    penalties:
+      satFat: 7.1
+      freeSugar: 0
+      sodium: 0.6
+    coverage: 1
+    energySources:
+      - name: "frozen mango cubes"
+        pct: 23
+      - name: "frozen pineapple cubes"
+        pct: 19
+      - name: "plain yogurt"
+        pct: 18
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 185
+    manganese: 81
+    copper: 54
+    vitB6: 42
+    folate: 31
+    pantothenicAcid: 27
+    riboflavin: 24
+    magnesium: 22
+    potassium: 22
+    vitE: 20
+    thiamin: 19
+    vitK: 18
+    niacin: 16
+    vitB12: 15
+    calcium: 15
+    vitA: 13
+    phosphorus: 13
+    zinc: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 33.605
+    ratios:
+      oligos: 1.598
+      fructose: 31.16
+      polyols: 0.169
+      lactose: 2.955
+    perServing:
+      fructan_g: 0.331
+      gos_g: 0.012
+      excessFructose_g: 4.674
+      lactose_g: 2.955
+      sorbitol_g: 0.034
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Roughly chop the almonds. Peel the banana and kiwi and slice both into rounds.
+2. Put the banana slices into a blender with the frozen mango, frozen pineapple and yogurt. Blend until completely smooth and creamy.
+3. Divide the smoothie between two bowls. Top with the kiwi slices, coconut chips and chopped almonds and serve straight away, while fresh and cold.
+
+## Tips
+
+- If you cannot find frozen mango or pineapple, peel and dice fresh fruit and freeze it for at least 4 hours.

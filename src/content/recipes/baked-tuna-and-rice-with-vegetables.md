@@ -1,0 +1,271 @@
+---
+title: Baked Tuna and Rice with Vegetables
+description: A filling one-dish bake of brown jasmine rice, tuna, diced vegetables, lemon zest, thyme and Parmesan.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_11843_1777030714928_baked-tuna-with-rice-and-vegetables_f4b2404a.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/11843-suelt-tonhal-rizzsel-es-zoeldsegekkel-egeszseges-egytaletel
+  kcalPerServing: 415
+author: Kifli Kukták
+servings: 4
+prepTime: PT15M
+cookTime: PT55M
+totalTime: PT1H10M
+cuisine: European
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 100 g carrot
+    quantity: 100
+    unit: g
+    item: carrot
+    grams: 100
+    fdcId: 170393
+    matchConfidence: high
+    cooking: baked
+  - raw: 80 g onion
+    quantity: 80
+    unit: g
+    item: onion
+    grams: 80
+    fdcId: 170000
+    matchConfidence: high
+    cooking: baked
+  - raw: 150 g zucchini
+    quantity: 150
+    unit: g
+    item: zucchini
+    grams: 150
+    fdcId: 169291
+    matchConfidence: medium
+    cooking: baked
+  - raw: 150 g celery stalks
+    quantity: 150
+    unit: g
+    item: celery stalks
+    grams: 150
+    fdcId: 169988
+    matchConfidence: high
+    cooking: baked
+  - raw: 320 g brown jasmine rice, dry
+    quantity: 320
+    unit: g
+    item: brown jasmine rice
+    note: dry
+    grams: 320
+    fdcId: 169703
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 tbsp grated lemon zest
+    quantity: 2
+    unit: tbsp
+    item: grated lemon zest
+    grams: 12
+    milliliters: 29.5736
+    fdcId: 167746
+    matchConfidence: high
+    cooking: baked
+  - raw: 20 g grated Parmesan
+    quantity: 20
+    unit: g
+    item: grated Parmesan
+    grams: 20
+    fdcId: 173431
+    matchConfidence: medium
+    cooking: baked
+  - raw: 400 ml oat milk, unsweetened
+    quantity: 400
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 412
+    milliliters: 400
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: baked
+  - raw: 40 g whole-grain spelt flour
+    quantity: 40
+    unit: g
+    item: whole-grain spelt flour
+    grams: 40
+    fdcId: 91003786
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tbsp thyme, fresh
+    quantity: 1
+    unit: tbsp
+    item: thyme
+    note: fresh
+    grams: 2.4
+    milliliters: 14.7868
+    fdcId: 173470
+    matchConfidence: high
+    cooking: baked
+  - raw: 300 g canned tuna in water, drained
+    quantity: 300
+    unit: g
+    item: canned tuna in water
+    note: drained
+    grams: 300
+    fdcId: 86000825
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tbsp extra virgin olive oil
+    quantity: 2
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 pinch ground black pepper
+    quantity: 1
+    unit: pinch
+    item: ground black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 pinch salt
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 566
+    energyKj: 2369
+    protein_g: 29.1
+    fat_g: 13.3
+    satFat_g: 2.7
+    carbs_g: 83.4
+    fiber_g: 6
+    sugar_g: 7.9
+    sodium_mg: 420
+    availableCarb_g: 77.1
+  glycemic:
+    gi: 66
+    gl: 51
+    giBand: medium
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 88
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.1
+  balance:
+    score: 4
+    band: low
+    nrf: 31.6
+    nr: 37.2
+    lim: 5.6
+    penalties:
+      satFat: 2.4
+      freeSugar: 0
+      sodium: 3.2
+    coverage: 1
+    energySources:
+      - name: "brown jasmine rice"
+        pct: 52
+      - name: "canned tuna in water"
+        pct: 14
+      - name: "extra virgin olive oil"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 140
+    manganese: 113
+    vitB12: 108
+    niacin: 92
+    vitB6: 42
+    copper: 39
+    thiamin: 37
+    phosphorus: 37
+    magnesium: 35
+    vitA: 25
+    zinc: 24
+    pantothenicAcid: 20
+    vitE: 18
+    vitK: 18
+    riboflavin: 17
+    potassium: 16
+    iron: 15
+    vitC: 13
+    folate: 13
+    vitD: 11
+  processing:
+    minimallyProcessedPct: 74.2
+    ultraProcessedPct: 8
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 6.274
+    ratios:
+      oligos: 4.818
+      fructose: 0.779
+      polyols: 2.125
+      lactose: 0.008
+    perServing:
+      fructan_g: 0.881
+      gos_g: 0.169
+      excessFructose_g: 0.117
+      lactose_g: 0.008
+      sorbitol_g: 0
+      mannitol_g: 0.425
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Rinse the rice, cook it in plenty of boiling water for about 25 minutes until just tender, then drain well.
+2. Preheat the oven to 185–190 °C and get ready a baking dish of about 30 cm × 40 cm.
+3. Peel the carrot and onion, then dice them finely together with the zucchini and celery. In a large bowl, mix the chopped vegetables with the cooked rice, lemon zest, grated Parmesan, oat milk, flour, thyme, drained tuna and olive oil. Season with salt and pepper and mix thoroughly.
+4. Spread the mixture in the prepared dish and bake at 185–190 °C for 50–55 minutes, until the top is golden brown.
+5. Take it out of the oven, let it rest for a few minutes, then divide into portions and serve warm.
+
+## Tips
+
+- Sprinkle with fresh parsley or extra Parmesan when serving for an even richer flavour.

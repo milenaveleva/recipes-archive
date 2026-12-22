@@ -1,0 +1,272 @@
+---
+title: Creamy Leek Soup with Coconut Milk and Parmesan Crisps
+description: A blended leek and potato soup enriched with coconut milk and gently spiced with cumin and ginger, served with crisp baked parmesan and coriander wafers.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12727_1777226866973_creamy-leek-soup-with-coconut-milk-and-parmesan-crisps_d61a25a0.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12727-kremes-porehagyma-kremleves-kokusztejjel-es-parmezan-chipsszel
+  kcalPerServing: 290
+author: Kifli Kukták
+servings: 6
+prepTime: PT15M
+cookTime: PT25M
+totalTime: PT40M
+cuisine: International
+course: Soup
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 2 large leeks
+    group: Ingredients
+    quantity: 2
+    unit: large
+    item: leeks
+    grams: 400
+    fdcId: 169246
+    matchConfidence: high
+    cooking: boiled
+  - raw: 400 ml reduced-fat coconut milk
+    group: Ingredients
+    quantity: 400
+    unit: ml
+    item: reduced-fat coconut milk
+    grams: 405.8
+    milliliters: 400
+    fdcId: 9000104
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1200 ml vegetable stock
+    group: Ingredients
+    quantity: 1200
+    unit: ml
+    item: vegetable stock
+    grams: 1200
+    milliliters: 1200
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 medium onion
+    group: Ingredients
+    quantity: 1
+    unit: medium
+    item: onion
+    grams: 110
+    fdcId: 170000
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 medium potatoes
+    group: Ingredients
+    quantity: 2
+    unit: medium
+    item: potatoes
+    grams: 340
+    fdcId: 170026
+    matchConfidence: high
+    cooking: boiled
+  - raw: 5 cloves garlic
+    group: Ingredients
+    quantity: 5
+    unit: cloves
+    item: garlic
+    grams: 15
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 1½ tbsp extra virgin olive oil
+    group: Ingredients
+    quantity: 1.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 21
+    milliliters: 22.1802
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tbsp extra virgin olive oil
+    group: Ingredients
+    quantity: 1
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 12 tsp grated Parmesan
+    group: Parmesan crisps
+    quantity: 12
+    unit: tsp
+    item: grated Parmesan
+    grams: 24
+    milliliters: 59.14704
+    fdcId: 170848
+    matchConfidence: medium
+    cooking: baked
+  - raw: ½ tsp ground ginger
+    group: Ingredients
+    quantity: 0.5
+    unit: tsp
+    item: ground ginger
+    grams: 0.9
+    milliliters: 2.46446
+    fdcId: 170926
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 20 g coriander, fresh
+    group: Ingredients
+    quantity: 20
+    unit: g
+    item: coriander
+    note: fresh
+    grams: 20
+    fdcId: 84003192
+    matchConfidence: high
+    cooking: raw
+  - raw: pink peppercorns, to taste
+    group: Ingredients
+    item: pink peppercorns
+    note: to taste
+    grams: 0
+    matchConfidence: none
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: ½ tsp ground cumin
+    group: Pantry staples
+    quantity: 0.5
+    unit: tsp
+    item: ground cumin
+    grams: 1.1
+    milliliters: 2.46446
+    fdcId: 170923
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 pinch salt
+    group: Pantry staples
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 227
+    energyKj: 949
+    protein_g: 5.1
+    fat_g: 13
+    satFat_g: 6.6
+    carbs_g: 24.8
+    fiber_g: 3
+    sugar_g: 5.7
+    sodium_mg: 687
+    availableCarb_g: 21.8
+  glycemic:
+    gi: 63
+    gl: 14
+    giBand: medium
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 40
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.7
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.27
+  balance:
+    score: 2
+    band: poor
+    nrf: 20.2
+    nr: 48.3
+    lim: 28.1
+    penalties:
+      satFat: 14.6
+      freeSugar: 0.4
+      sodium: 13.2
+    coverage: 1
+    energySources:
+      - name: "reduced-fat coconut milk"
+        pct: 23
+      - name: "extra virgin olive oil"
+        pct: 22
+      - name: "potatoes"
+        pct: 19
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 40
+    manganese: 32
+    copper: 26
+    vitB6: 23
+    vitC: 19
+    iron: 18
+    folate: 12
+    magnesium: 12
+    vitE: 11
+    thiamin: 11
+    vitA: 10
+    phosphorus: 10
+    potassium: 10
+  processing:
+    minimallyProcessedPct: 65.2
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 25.954
+    ratios:
+      oligos: 24.912
+      fructose: 1.824
+      polyols: 0.255
+      lactose: 0.004
+    perServing:
+      fructan_g: 4.817
+      gos_g: 0.184
+      excessFructose_g: 0.274
+      lactose_g: 0.004
+      sorbitol_g: 0.051
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Peel the onion and the garlic; chop the onion finely and slice the garlic. Heat both measures of olive oil in a pot and sweat the onion until golden. Add the garlic and let it colour slightly. Add the cleaned, sliced leeks and the potatoes cut into small pieces. Sprinkle with the spices (cumin, ginger), and season with salt and pepper to taste. Pour in the stock and simmer over low heat for 15–20 minutes, until the potatoes are soft.
+2. Preheat the oven to 200 °C. On a tray lined with baking parchment, make 12 small mounds of grated parmesan and flatten them into discs. Sprinkle each disc with a little chopped coriander (keep the rest for the soup). Bake the cheese for a few minutes, until melted and golden. Leave to cool, then carefully peel off the paper.
+3. When the potatoes are cooked, purée the soup with a stick blender. Stir in the coconut milk but do not let it boil again. Season with salt and pink peppercorns. Finally add the rest of the chopped coriander. Serve with the crisp parmesan wafers.

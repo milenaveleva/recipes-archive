@@ -1,0 +1,190 @@
+---
+title: Energising Coffee Oat Smoothie
+description: A blended breakfast drink of coffee, oats, banana, peanut butter and oat milk over ice. Long-lasting energy for the morning or before a workout.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_10581_1775309393127_energizing-coffee-oat-smoothie_8b8bb51a.png
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/10581-energizalo-kaves-zabital
+  kcalPerServing: 365
+author: Kifli Kukták
+servings: 1
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Drink
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 250 ml coffee, brewed
+    group: Drink
+    quantity: 250
+    unit: ml
+    item: coffee
+    note: brewed
+    grams: 250
+    milliliters: 250
+    fdcId: 171890
+    matchConfidence: medium
+    cooking: raw
+  - raw: 50 g rolled oats
+    group: Drink
+    quantity: 50
+    unit: g
+    item: rolled oats
+    grams: 50
+    fdcId: 84006136
+    matchConfidence: medium
+    cooking: raw
+  - raw: 15 g peanut butter
+    group: Drink
+    quantity: 15
+    unit: g
+    item: peanut butter
+    grams: 15
+    fdcId: 174294
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 banana
+    group: Drink
+    quantity: 1
+    item: banana
+    grams: 120
+    fdcId: 173944
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 120 ml oat milk, unsweetened
+    group: Drink
+    quantity: 120
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 124
+    milliliters: 120
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: raw
+  - raw: 50 g ice
+    group: Drink
+    quantity: 50
+    unit: g
+    item: ice
+    grams: 50
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 441
+    energyKj: 1847
+    protein_g: 12.1
+    fat_g: 14.1
+    satFat_g: 2.7
+    carbs_g: 73
+    fiber_g: 8.3
+    sugar_g: 20.7
+    sodium_mg: 123
+    availableCarb_g: 64.7
+  glycemic:
+    gi: 55
+    gl: 36
+    giBand: low
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 96
+  nutriScore:
+    grade: C
+    points: 6
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0
+    band: neutral
+    method: fii v5
+  balance:
+    score: 4
+    band: low
+    nrf: 26.9
+    nr: 32.8
+    lim: 5.9
+    penalties:
+      satFat: 3
+      freeSugar: 1.7
+      sodium: 1.2
+    coverage: 1
+    energySources:
+      - name: "rolled oats"
+        pct: 43
+      - name: "banana"
+        pct: 24
+      - name: "peanut butter"
+        pct: 20
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 139
+    copper: 60
+    pantothenicAcid: 38
+    vitB6: 38
+    magnesium: 31
+    selenium: 29
+    niacin: 25
+    thiamin: 24
+    riboflavin: 24
+    phosphorus: 21
+    potassium: 18
+    zinc: 17
+    folate: 16
+    iron: 15
+    vitC: 12
+    vitE: 11
+  processing:
+    minimallyProcessedPct: 67.6
+    ultraProcessedPct: 12.4
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 4.065
+    ratios:
+      oligos: 4.065
+      fructose: 0
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.801
+      gos_g: 0.211
+      excessFructose_g: 0
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Taiwan FDA Food Nutrition Database
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Put all the ingredients in a blender.
+2. Blend everything until smooth.
+3. Serve cold as a refreshing, energising breakfast or pre-workout drink.

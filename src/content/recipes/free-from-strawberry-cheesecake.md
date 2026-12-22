@@ -1,0 +1,235 @@
+---
+title: Free-From Strawberry Cheesecake
+description: "A no-bake vegan cheesecake: a crunchy biscuit base under a creamy plant-based mascarpone and sour-cream filling with lemon and vanilla, topped with strawberry spread and fresh strawberries."
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_10586_1775304625233_vegan-strawberry-cheesecake_2d5e9504.png
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/10586-mentes-epres-sajttorta
+author: Kifli Kukták
+servings: 12
+prepTime: PT30M
+totalTime: PT30M
+cuisine: International
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 200 g whole-wheat crackers
+    group: For the base
+    quantity: 200
+    unit: g
+    item: whole-wheat crackers
+    grams: 200
+    fdcId: 172749
+    matchConfidence: high
+    cooking: raw
+    proxyOk: true
+  - raw: 5½ tbsp extra virgin olive oil
+    group: For the base
+    quantity: 5.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 75
+    milliliters: 81.3274
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 500 g plant-based mascarpone alternative
+    group: For the filling
+    quantity: 500
+    unit: g
+    item: plant-based mascarpone alternative
+    grams: 500
+    fdcId: 82019584
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+  - raw: 200 ml plant-based sour cream
+    group: For the filling
+    quantity: 200
+    unit: ml
+    item: plant-based sour cream
+    grams: 200
+    milliliters: 200
+    fdcId: 82019693
+    matchConfidence: medium
+    cooking: raw
+  - raw: 150 ml plant-based whipping cream
+    group: For the filling
+    quantity: 150
+    unit: ml
+    item: plant-based whipping cream
+    grams: 150
+    milliliters: 150
+    fdcId: 82011214
+    matchConfidence: medium
+    cooking: raw
+  - raw: 100 g honey
+    group: For the filling
+    quantity: 100
+    unit: g
+    item: honey
+    grams: 100
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp vanilla extract
+    group: For the filling
+    quantity: 1
+    unit: tsp
+    item: vanilla extract
+    grams: 4.2
+    milliliters: 4.92892
+    fdcId: 173471
+    matchConfidence: high
+    cooking: raw
+  - raw: finely grated zest of 1 lemon
+    group: For the filling
+    quantity: 1
+    item: finely grated zest of lemon
+    grams: 2
+    fdcId: 167746
+    matchConfidence: high
+    cooking: raw
+  - raw: 45 ml lemon juice
+    group: For the filling
+    quantity: 45
+    unit: ml
+    item: lemon juice
+    grams: 46.4
+    milliliters: 45
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 packet agar powder (about 2 g)
+    group: For the filling
+    quantity: 1
+    item: packet agar powder
+    note: about 2 g
+    grams: 2
+    fdcId: 170090
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 150 g strawberry fruit spread, no added sugar
+    group: For the topping
+    quantity: 150
+    unit: g
+    item: strawberry fruit spread
+    note: no added sugar
+    grams: 150
+    fdcId: 9000169
+    matchConfidence: medium
+    cooking: raw
+  - raw: 150 g fresh strawberries
+    group: For the topping
+    quantity: 150
+    unit: g
+    item: fresh strawberries
+    grams: 150
+    fdcId: 167762
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 361
+    energyKj: 1509
+    protein_g: 5.4
+    fat_g: 26.2
+    satFat_g: 12.2
+    carbs_g: 27.7
+    fiber_g: 2.1
+    sugar_g: 14.5
+    sodium_mg: 156
+    availableCarb_g: 25.5
+  glycemic:
+    gi: 56
+    gl: 14
+    giBand: medium
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 68
+  nutriScore:
+    grade: D
+    points: 16
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0
+    band: neutral
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 10
+    nr: 35.6
+    lim: 25.5
+    penalties:
+      satFat: 17
+      freeSugar: 6.7
+      sodium: 1.9
+    coverage: 0.91
+    energySources:
+      - name: "plant-based mascarpone alternative"
+        pct: 43
+      - name: "whole-wheat crackers"
+        pct: 20
+      - name: "extra virgin olive oil"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 55
+    manganese: 21
+    vitA: 18
+    vitE: 15
+    copper: 12
+    phosphorus: 10
+  processing:
+    minimallyProcessedPct: 24.1
+    ultraProcessedPct: 50
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 4.334
+    ratios:
+      oligos: 0.819
+      fructose: 3.287
+      polyols: 0
+      lactose: 1.276
+    perServing:
+      fructan_g: 0.083
+      gos_g: 0.136
+      excessFructose_g: 0.493
+      lactose_g: 1.276
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Crush the crackers into fine crumbs in a food processor, or in a bag with a rolling pin. Mix them with the olive oil until evenly combined. Press the mixture into the base of a 22 cm springform tin and chill while you make the filling.
+2. In a large bowl, beat together the plant-based mascarpone, plant-based sour cream, plant-based whipping cream, honey, vanilla extract, lemon zest and juice until smooth. Prepare the agar according to the packet instructions, then add it to the cream and mix thoroughly.
+3. Pour the cream over the biscuit base and smooth the top. Chill for at least 4 hours, ideally overnight, so the cream sets completely.
+4. When the cake has set, spread the strawberry fruit spread over the top. Decorate with fresh strawberries if you like.

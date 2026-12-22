@@ -1,0 +1,244 @@
+---
+title: Eggs Benedict with Smoked Salmon
+description: Toasted whole-wheat bread topped with smoked salmon, soft poached eggs and a lemony olive oil hollandaise, finished with chives and capers.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12903_1777234754923_eggs-benedict-with-smoked-salmon-and-capers_4cd3cc23.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12903-benedikt-tojas-fuestoelt-lazaccal
+  kcalPerServing: 485
+author: Kifli Kukták
+servings: 2
+prepTime: PT10M
+cookTime: PT10M
+totalTime: PT20M
+cuisine: International
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 2 slices whole-wheat sandwich bread
+    quantity: 2
+    item: slices whole-wheat sandwich bread
+    grams: 60
+    fdcId: 172688
+    matchConfidence: medium
+    cooking: grilled
+  - raw: ¾ tbsp extra virgin olive oil
+    quantity: 0.75
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 10.1
+    milliliters: 11.0901
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 100 g smoked salmon
+    quantity: 100
+    unit: g
+    item: smoked salmon
+    grams: 100
+    fdcId: 169813
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 eggs
+    quantity: 2
+    item: eggs
+    grams: 100
+    fdcId: 171287
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tbsp vinegar, for the poaching water
+    quantity: 1
+    unit: tbsp
+    item: vinegar
+    note: for the poaching water
+    grams: 15
+    milliliters: 14.7868
+    fdcId: 173469
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 1 egg yolk
+    group: Olive oil hollandaise
+    quantity: 1
+    item: egg yolk
+    grams: 17
+    fdcId: 172184
+    matchConfidence: high
+    cooking: boiled
+  - raw: 4 tbsp extra virgin olive oil
+    group: Olive oil hollandaise
+    quantity: 4
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 54
+    milliliters: 59.1472
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp lemon juice
+    group: Olive oil hollandaise
+    quantity: 1
+    unit: tbsp
+    item: lemon juice
+    grams: 15.3
+    milliliters: 14.7868
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 pinch salt
+    group: Olive oil hollandaise
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: raw
+  - raw: 10 g chives, fresh
+    quantity: 10
+    unit: g
+    item: chives
+    note: fresh
+    grams: 10
+    fdcId: 169994
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 g capers
+    quantity: 30
+    unit: g
+    item: capers
+    grams: 30
+    fdcId: 85014282
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 639
+    energyKj: 2674
+    protein_g: 42.2
+    fat_g: 46
+    satFat_g: 8.4
+    carbs_g: 15.3
+    fiber_g: 2.5
+    sugar_g: 1.9
+    sodium_mg: 557
+    availableCarb_g: 12.8
+  glycemic:
+    gi: 43
+    gl: 5
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 87
+  nutriScore:
+    grade: D
+    points: 11
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 3
+    band: low
+    nrf: 23
+    nr: 33.7
+    lim: 10.7
+    penalties:
+      satFat: 6.5
+      freeSugar: 0.4
+      sodium: 3.8
+    coverage: 1
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 44
+      - name: "smoked salmon"
+        pct: 27
+      - name: "slices whole-wheat sandwich bread"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB12: 399
+    selenium: 120
+    niacin: 81
+    choline: 54
+    pantothenicAcid: 48
+    riboflavin: 47
+    vitE: 46
+    phosphorus: 42
+    vitB6: 35
+    thiamin: 34
+    manganese: 32
+    vitK: 30
+    copper: 28
+    zinc: 18
+    vitA: 15
+    iron: 15
+    magnesium: 15
+    folate: 14
+    potassium: 14
+    calcium: 10
+  processing:
+    minimallyProcessedPct: 61.2
+    ultraProcessedPct: 11.8
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 3.409
+    ratios:
+      oligos: 1.896
+      fructose: 2.455
+      polyols: 0.001
+      lactose: 0.009
+    perServing:
+      fructan_g: 0.368
+      gos_g: 0.056
+      excessFructose_g: 0.368
+      lactose_g: 0.009
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. For the hollandaise, whisk the egg yolk with the lemon juice and the salt in a heatproof bowl over a pan of barely simmering water until it thickens slightly. Take it off the heat and whisk in the olive oil in a thin stream until thick and glossy. Keep warm.
+2. Drizzle the bread slices with a little olive oil and toast both sides golden in a frying pan.
+3. Lay the smoked salmon slices on the toasted bread.
+4. Poach the eggs: bring a pan of water to a simmer with a little vinegar (optional). When the water is just bubbling, stir it to make a whirlpool and carefully crack an egg into the centre. Cook over medium heat for exactly 2 minutes so the yolk stays soft.
+5. Lift the poached eggs onto the salmon and spoon the hollandaise generously over them.
+6. Finish with freshly chopped chives and capers. Serve warm.
+
+## Tips
+
+- For the best poached eggs use the freshest eggs you can, as their whites hold together better in the water.

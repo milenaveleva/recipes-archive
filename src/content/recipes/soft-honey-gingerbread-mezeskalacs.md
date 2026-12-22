@@ -1,0 +1,189 @@
+---
+title: Soft Honey Gingerbread (Mézeskalács)
+description: Traditional soft honey gingerbread biscuits with cocoa and gingerbread spice, glazed with egg for a festive shine.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_10984_1773331779490_pernicky-lebkuchenplatzchen_e49a8860.png
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/10984-mezeskalacs
+author: Kifli Kukták
+servings: 30
+prepTime: PT30M
+cookTime: PT8M
+totalTime: PT38M
+cuisine: Czech
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 500 g whole-wheat flour
+    quantity: 500
+    unit: g
+    item: whole-wheat flour
+    grams: 500
+    fdcId: 790085
+    matchConfidence: high
+    cooking: baked
+  - raw: 250 g honey
+    quantity: 250
+    unit: g
+    item: honey
+    grams: 250
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 180 g honey
+    quantity: 180
+    unit: g
+    item: honey
+    grams: 180
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 eggs, beaten, for brushing
+    quantity: 2
+    item: eggs
+    note: beaten, for brushing
+    grams: 100
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tbsp extra virgin olive oil
+    quantity: 2
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 15 g cocoa powder
+    quantity: 15
+    unit: g
+    item: cocoa powder
+    grams: 15
+    fdcId: 169593
+    matchConfidence: medium
+    cooking: baked
+  - raw: 6 g baking powder
+    quantity: 6
+    unit: g
+    item: baking powder
+    grams: 6
+    fdcId: 83170355
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 heaped tsp gingerbread spice mix
+    quantity: 1
+    item: heaped tsp gingerbread spice mix
+    grams: 3
+    fdcId: 171332
+    matchConfidence: high
+    cooking: baked
+    proxyOk: true
+nutrition:
+  perServing:
+    energyKcal: 121
+    energyKj: 505
+    protein_g: 3.1
+    fat_g: 1.8
+    satFat_g: 0.4
+    carbs_g: 24
+    fiber_g: 1.9
+    sugar_g: 11.9
+    sodium_mg: 30
+    availableCarb_g: 22.1
+  glycemic:
+    gi: 65
+    gl: 14
+    giBand: medium
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 99
+  nutriScore:
+    grade: D
+    points: 12
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.5
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: 2.1
+    nr: 24.3
+    lim: 22.1
+    penalties:
+      satFat: 1.5
+      freeSugar: 19.5
+      sodium: 1.1
+    coverage: 1
+    energySources:
+      - name: "whole-wheat flour"
+        pct: 51
+      - name: "honey"
+        pct: 36
+      - name: "extra virgin olive oil"
+        pct: 7
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 28
+    copper: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 5.356
+    ratios:
+      oligos: 0.794
+      fructose: 4.959
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.179
+      gos_g: 0.059
+      excessFructose_g: 0.744
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Knead all the dough ingredients (everything except the eggs for brushing) into a smooth dough. Shape it into a log, dust it lightly with flour and wrap it in cling film. Leave it to rest in the fridge overnight.
+2. Preheat the oven to 180 °C. Line a baking tray with baking paper.
+3. Let the rested dough come to room temperature. Then roll it out on a lightly floured surface to 3–4 mm thick. Cut out the shapes you like and place them on the lined tray. Bake in the preheated oven for 8 minutes.
+4. Brush the gingerbread with beaten egg straight after baking so it turns glossy. Lay the brushed biscuits on a hard surface and leave them for at least a day so they do not warp.
+
+## Tips
+
+- Use a dark, Dutch-process cocoa powder.
+- You can mix the dough with a wooden spoon or in a stand mixer.
+- The dough keeps in the fridge for up to a week.

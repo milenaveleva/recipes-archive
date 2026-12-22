@@ -1,0 +1,200 @@
+---
+title: Strawberries with Crème Fraîche and Chocolate
+description: Fresh strawberries dipped in mint-and-vanilla-scented dark chocolate, filled with vanilla crème fraîche and sprinkled with crushed spiced biscuits.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12094_1777042480853_fresh-strawberries-with-creme-fraiche-and-chocolate_a50cb14e.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12094-friss-eper-creme-fraiche-sel-es-csokoladeval
+  kcalPerServing: 320
+author: Kifli Kukták
+servings: 4
+cuisine: French
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 500 g fresh strawberries
+    group: Ingredients
+    quantity: 500
+    unit: g
+    item: fresh strawberries
+    grams: 500
+    fdcId: 167762
+    matchConfidence: high
+    cooking: raw
+  - raw: 200 g plant-based crème fraîche
+    group: Ingredients
+    quantity: 200
+    unit: g
+    item: plant-based crème fraîche
+    grams: 200
+    fdcId: 82011214
+    matchConfidence: medium
+    cooking: raw
+  - raw: seeds of 1 vanilla bean
+    group: Ingredients
+    item: seeds of 1 vanilla bean
+    grams: 1
+    fdcId: 173471
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+  - raw: 2 tbsp honey
+    group: Ingredients
+    quantity: 2
+    unit: tbsp
+    item: honey
+    grams: 42
+    milliliters: 29.5736
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 100 g dark baking chocolate
+    group: Ingredients
+    quantity: 100
+    unit: g
+    item: dark baking chocolate
+    grams: 100
+    fdcId: 170273
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp oat milk, unsweetened
+    group: Ingredients
+    quantity: 1
+    unit: tbsp
+    item: oat milk
+    note: unsweetened
+    grams: 15
+    milliliters: 14.7868
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: raw
+  - raw: 5 spiced caramelised biscuits (Lotus Biscoff)
+    group: Ingredients
+    quantity: 5
+    item: spiced caramelised biscuits
+    note: Lotus Biscoff
+    grams: 31
+    fdcId: 82024009
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+  - raw: 8 mint leaves, fresh
+    group: Ingredients
+    quantity: 8
+    item: mint leaves
+    note: fresh
+    grams: 1
+    fdcId: 173475
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 337
+    energyKj: 1409
+    protein_g: 4.9
+    fat_g: 19.8
+    satFat_g: 7.6
+    carbs_g: 36.8
+    fiber_g: 5.5
+    sugar_g: 24.2
+    sodium_mg: 49
+    availableCarb_g: 31.3
+  glycemic:
+    gi: 52
+    gl: 16
+    giBand: low
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 97
+  nutriScore:
+    grade: C
+    points: 6
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0
+    band: neutral
+    method: fii v5
+  balance:
+    score: 5
+    band: moderate
+    nrf: 35.1
+    nr: 57.1
+    lim: 22
+    penalties:
+      satFat: 11.3
+      freeSugar: 10.1
+      sodium: 0.6
+    coverage: 0.97
+    energySources:
+      - name: "dark baking chocolate"
+        pct: 44
+      - name: "plant-based crème fraîche"
+        pct: 23
+      - name: "fresh strawberries"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 82
+    copper: 63
+    manganese: 47
+    vitE: 22
+    iron: 21
+    magnesium: 20
+    phosphorus: 11
+    zinc: 11
+    folate: 10
+    potassium: 10
+  processing:
+    minimallyProcessedPct: 32.6
+    ultraProcessedPct: 67.4
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 8.008
+    ratios:
+      oligos: 1.249
+      fructose: 7.383
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.075
+      gos_g: 0.195
+      excessFructose_g: 1.107
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Taiwan FDA Food Nutrition Database
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Split the vanilla bean lengthways, scrape out the seeds and stir them into the crème fraîche. Add the honey and whip until fluffy.
+2. Melt the dark chocolate with the oat milk over a pan of simmering water. Add the empty vanilla pod and the finely chopped mint, then leave to stand for 10 minutes so the flavours infuse. Then remove the vanilla pod.
+3. Cut a cross into the top of each strawberry and slice the bottoms flat so they stand up on the plate. Dip the bottom half of each strawberry into the melted chocolate, then fill the centres with the vanilla cream. Finally sprinkle with crushed Lotus biscuits and serve fresh.

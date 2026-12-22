@@ -1,0 +1,178 @@
+---
+title: Baked Potato Slices with Garlic Olive Oil
+description: Thin potato slices baked until tender and golden, salted well and served with a fresh garlic olive oil for spooning over at the table.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12325_1777209157954_roasted-potatoes-with-garlic-butter_05e0d807.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12325-suelt-burgonya-fokhagymas-vajjal-kremes-es-ropogos
+  kcalPerServing: 460
+author: Kifli Kukták
+servings: 4
+prepTime: PT15M
+cookTime: PT20M
+totalTime: PT35M
+cuisine: French
+course: Side Dish
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 1 kg all-purpose potatoes
+    group: Potatoes
+    quantity: 1
+    unit: kg
+    item: all-purpose potatoes
+    grams: 1000
+    fdcId: 170026
+    matchConfidence: medium
+    cooking: baked
+  - raw: 8.5 tbsp extra virgin olive oil
+    group: Garlic oil
+    quantity: 8.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 114.7
+    milliliters: 125.6878
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 cloves garlic
+    group: Garlic oil
+    quantity: 2
+    unit: cloves
+    item: garlic
+    grams: 6
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 pinch salt
+    group: Pantry staples
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 448
+    energyKj: 1874
+    protein_g: 5.2
+    fat_g: 28.9
+    satFat_g: 4
+    carbs_g: 44.1
+    fiber_g: 5.3
+    sugar_g: 2.1
+    sodium_mg: 54
+    availableCarb_g: 38.8
+  glycemic:
+    gi: 78
+    gl: 30
+    giBand: high
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 99
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.1
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.1
+  balance:
+    score: 4
+    band: low
+    nrf: 28.9
+    nr: 34
+    lim: 5
+    penalties:
+      satFat: 4.5
+      freeSugar: 0
+      sodium: 0.5
+    coverage: 1
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 57
+      - name: "all-purpose potatoes"
+        pct: 43
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 44
+    vitB6: 43
+    copper: 31
+    vitE: 28
+    potassium: 23
+    vitK: 19
+    manganese: 17
+    niacin: 16
+    thiamin: 14
+    pantothenicAcid: 14
+    magnesium: 14
+    iron: 12
+    phosphorus: 12
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 4
+    band: moderate
+    lowFodmap: false
+    load: 1.356
+    ratios:
+      oligos: 1.344
+      fructose: 0.024
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.264
+      gos_g: 0.005
+      excessFructose_g: 0.004
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Preheat the oven to 180 °C.
+2. Cut the potatoes into slices about 4 mm thick. Lay them side by side on a baking tray lined with baking paper and bake in the preheated oven for about 18 minutes, until tender. Turn the slices halfway through.
+3. Tip the baked potatoes into a bowl, salt them well and serve with the freshly made garlic oil.
+4. Pour the olive oil into a small bowl.
+5. Halve the garlic lengthways and remove the green germ (this makes it easier to digest). Crush or grate the garlic, then add it to the oil. Season with salt and mix well.
+
+## Tips
+
+- The baking time depends on the season and the potato variety; check for tenderness with a fork.
+- This dish is traditionally eaten with the hands: guests spoon the garlic oil onto the hot potato slices to taste.
+- Removing the garlic germ helps prevent heartburn and makes the dish lighter.

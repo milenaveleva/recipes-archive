@@ -1,0 +1,252 @@
+---
+title: White Bean Soup with Ciabatta
+description: A creamy, Mediterranean-style white bean soup with rosemary and Parmesan, served with garlic-and-tomato-rubbed toasted ciabatta, based on Roman Vaněk's recipe.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_10891_1773319917631_feherbableves-ciabattaval_c3404092.png
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/10891-feherbableves-ciabattaval
+author: Kifli Kukták
+servings: 4
+prepTime: PT10M
+cookTime: PT15M
+totalTime: PT25M
+cuisine: Mediterranean
+course: Soup
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 170 g white beans, dry
+    quantity: 170
+    unit: g
+    item: white beans
+    note: dry
+    grams: 170
+    fdcId: 175202
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tomato
+    quantity: 1
+    item: tomato
+    grams: 120
+    fdcId: 170457
+    matchConfidence: medium
+    cooking: raw
+  - raw: 300 g onions
+    quantity: 300
+    unit: g
+    item: onions
+    grams: 300
+    fdcId: 170000
+    matchConfidence: high
+    cooking: fried
+  - raw: 5 cloves garlic
+    quantity: 5
+    unit: cloves
+    item: garlic
+    grams: 20
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 8 tbsp extra virgin olive oil
+    quantity: 8
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 101
+    milliliters: 118.2944
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 sprig rosemary, fresh
+    quantity: 1
+    unit: sprig
+    item: rosemary
+    note: fresh
+    grams: 2
+    fdcId: 173473
+    matchConfidence: high
+    cooking: boiled
+  - raw: 4 slices whole-wheat ciabatta
+    quantity: 4
+    item: slices whole-wheat ciabatta
+    grams: 120
+    fdcId: 172688
+    matchConfidence: medium
+    cooking: baked
+    proxyOk: true
+  - raw: 2.5 tbsp white wine vinegar
+    quantity: 2.5
+    unit: tbsp
+    item: white wine vinegar
+    grams: 37
+    milliliters: 36.967
+    fdcId: 94741502
+    matchConfidence: medium
+    cooking: fried
+  - raw: 3 tbsp grated Parmesan
+    quantity: 3
+    unit: tbsp
+    item: grated Parmesan
+    grams: 15
+    milliliters: 44.3604
+    fdcId: 173431
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 tsp salt
+    quantity: 2
+    unit: tsp
+    item: salt
+    grams: 12
+    milliliters: 9.85784
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1.5 tsp ground black pepper
+    group: Pantry staples
+    quantity: 1.5
+    unit: tsp
+    item: ground black pepper
+    grams: 3.4
+    milliliters: 7.39338
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: fried
+  - raw: 650 ml boiling water
+    group: Pantry staples
+    quantity: 650
+    unit: ml
+    item: boiling water
+    grams: 651.1
+    milliliters: 650
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 491
+    energyKj: 2053
+    protein_g: 15.7
+    fat_g: 27.9
+    satFat_g: 4.5
+    carbs_g: 48.7
+    fiber_g: 10.4
+    sugar_g: 6.7
+    sodium_mg: 1387
+    availableCarb_g: 38.3
+  glycemic:
+    gi: 41
+    gl: 16
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 79
+  nutriScore:
+    grade: C
+    points: 4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.2
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.42
+  balance:
+    score: 2
+    band: poor
+    nrf: 19.8
+    nr: 37.1
+    lim: 17.3
+    penalties:
+      satFat: 4.6
+      freeSugar: 0.5
+      sodium: 12.3
+    coverage: 1
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 45
+      - name: "white beans"
+        pct: 26
+      - name: "slices whole-wheat ciabatta"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 77
+    copper: 47
+    vitE: 31
+    selenium: 28
+    folate: 26
+    thiamin: 24
+    magnesium: 21
+    vitK: 20
+    zinc: 20
+    vitB6: 19
+    phosphorus: 19
+    iron: 18
+    potassium: 16
+    calcium: 14
+    riboflavin: 11
+    niacin: 11
+    pantothenicAcid: 11
+    vitC: 10
+  processing:
+    minimallyProcessedPct: 81.4
+    ultraProcessedPct: 15.4
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 22.224
+    ratios:
+      oligos: 20.918
+      fructose: 2.603
+      polyols: 0
+      lactose: 0.009
+    perServing:
+      fructan_g: 3.869
+      gos_g: 0.687
+      excessFructose_g: 0.39
+      lactose_g: 0.009
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Soak the white beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
+2. Peel the onions and garlic and chop them finely, keeping one garlic clove whole for the bread. Drain and rinse the beans.
+3. Heat 3 tbsp of the olive oil in a saucepan over medium heat and sweat the onion and garlic until translucent, stirring often. Pour in the vinegar and let it cook off completely. Add the pepper and rosemary and stir.
+4. Pour in 650 ml of boiling water, add the beans, season with salt and cook for 8 minutes, stirring occasionally.
+5. Take off the heat, stir in the grated cheese, then blend until creamy with a stick blender. Finally stir in the rest of the olive oil, keeping a little back for drizzling.
+6. Halve the tomato. Toast the ciabatta slices on both sides in a dry frying pan, rub them with the whole garlic clove, then rub the cut side of the tomato into them. Serve with the soup, drizzled with a little olive oil in the bowl.

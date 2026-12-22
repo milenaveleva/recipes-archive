@@ -1,0 +1,249 @@
+---
+title: Kaiserschmarrn with Cinnamon Pan-Roasted Plums
+description: A classic fluffy Hungarian császármorzsa made with semolina soaked in milk, torn into golden pieces and served with cinnamon plums caramelised in the pan.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_14121_1790500043003_hungarian-kaiserschmarrn-with-cinnamon-plums_248fa767.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/14121-bekebeli-szilvas-csaszarmorzsa-fahejas-piritott-szilvaval
+author: Kifli Kukták
+servings: 4
+prepTime: PT30M
+cookTime: PT15M
+totalTime: PT45M
+cuisine: Hungarian
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 150 g whole-wheat semolina
+    group: Kaiserschmarrn base
+    quantity: 150
+    unit: g
+    item: whole-wheat semolina
+    grams: 150
+    fdcId: 94720223
+    matchConfidence: medium
+    cooking: fried
+    proxyOk: true
+  - raw: 50 g whole-wheat flour
+    group: Kaiserschmarrn base
+    quantity: 50
+    unit: g
+    item: whole-wheat flour
+    grams: 50
+    fdcId: 790085
+    matchConfidence: high
+    cooking: fried
+  - raw: 300 ml oat milk, unsweetened
+    group: Kaiserschmarrn base
+    quantity: 300
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 309
+    milliliters: 300
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: fried
+  - raw: 3 eggs
+    group: Kaiserschmarrn base
+    quantity: 3
+    item: eggs
+    grams: 150
+    fdcId: 171287
+    matchConfidence: high
+    cooking: fried
+  - raw: 38 g honey
+    group: Kaiserschmarrn base
+    quantity: 38
+    unit: g
+    item: honey
+    grams: 38
+    fdcId: 169640
+    matchConfidence: high
+    cooking: fried
+  - raw: 3½ tbsp extra virgin olive oil
+    group: Kaiserschmarrn base
+    quantity: 3.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 47.3
+    milliliters: 51.7538
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: zest of 1 lemon
+    group: Kaiserschmarrn base
+    quantity: 1
+    item: zest of lemon
+    grams: 2
+    fdcId: 167746
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 pinch salt
+    group: Kaiserschmarrn base
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: fried
+  - raw: 500 g plums
+    group: Cinnamon plums and serving
+    quantity: 500
+    unit: g
+    item: plums
+    grams: 500
+    fdcId: 169949
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tsp ground cinnamon
+    group: Cinnamon plums and serving
+    quantity: 1
+    unit: tsp
+    item: ground cinnamon
+    grams: 2.6
+    milliliters: 4.92892
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: fried
+  - raw: 15 g honey
+    group: Cinnamon plums and serving
+    quantity: 15
+    unit: g
+    item: honey
+    grams: 15
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 470
+    energyKj: 1967
+    protein_g: 13.2
+    fat_g: 17.5
+    satFat_g: 3.1
+    carbs_g: 68.6
+    fiber_g: 5.3
+    sugar_g: 26.7
+    sodium_mg: 120
+    availableCarb_g: 61.7
+  glycemic:
+    gi: 63
+    gl: 39
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 40
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.1
+    band: neutral
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 16
+    nr: 25
+    lim: 9
+    penalties:
+      satFat: 3.3
+      freeSugar: 4.6
+      sodium: 1.1
+    coverage: 1
+    energySources:
+      - name: "whole-wheat semolina"
+        pct: 28
+      - name: "extra virgin olive oil"
+        pct: 22
+      - name: "plums"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 70
+    copper: 33
+    selenium: 27
+    vitK: 23
+    vitE: 19
+    riboflavin: 19
+    pantothenicAcid: 18
+    choline: 18
+    zinc: 18
+    thiamin: 16
+    phosphorus: 16
+    niacin: 12
+    vitB12: 12
+    magnesium: 12
+    iron: 11
+    vitC: 10
+    vitB6: 10
+  processing:
+    minimallyProcessedPct: 92.8
+    ultraProcessedPct: 7.2
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 13.947
+    ratios:
+      oligos: 2.468
+      fructose: 4.588
+      polyols: 8.125
+      lactose: 0
+    perServing:
+      fructan_g: 0.545
+      gos_g: 0.195
+      excessFructose_g: 0.688
+      lactose_g: 0
+      sorbitol_g: 1.625
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. In a bowl, mix the semolina, the flour and a pinch of salt, then pour in the milk. Stir well and leave at room temperature for 20–30 minutes so the semolina swells and softens.
+2. Separate the eggs. Beat the yolks with half of the honey (about 30 g) and the finely grated zest of the washed lemon, then fold into the swollen semolina mixture. Whisk the egg whites to stiff peaks and gently fold them in with a wooden spoon or spatula to lighten the batter.
+3. Wash, halve and stone the plums. In a wide pan, melt 20 g of the olive oil, then sprinkle over the remaining 20 g honey and the ground cinnamon.
+4. Add the plum halves to the spiced olive oil and cook over medium heat, shaking the pan, for 4–5 minutes until lightly caramelised and juicy but still holding their shape. Take off the heat and keep warm.
+5. In a large heavy-based pan, melt the remaining 40 g olive oil. Pour in the fluffy batter and cook over medium heat for 3–4 minutes until the underside is nicely golden brown.
+6. Once the bottom layer has set, cut it into quarters with a spatula, turn them over, then start breaking it into small bite-sized pieces. Keep turning and cook for another 5–6 minutes until every piece is golden and crisp outside and soft inside.
+7. Pile the hot Kaiserschmarrn onto plates, spoon the warm cinnamon plums and their sweet juices on top, and finish with a generous dusting of honey.
+
+## Tips
+
+- Soaking the semolina first and folding in the egg whites gently are the secrets of a really soft, moist Kaiserschmarrn.
+- Serve the plums with a spoonful of thick Greek yogurt for contrast.

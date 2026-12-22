@@ -1,0 +1,200 @@
+---
+title: Classic Bircher Muesli
+description: Overnight-soaked oats mixed with grated apple, lemon, honey and Greek yogurt, topped with almonds and raisins.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12413_1777213158247_classic-bircher-muesli_47b90318.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12413-klasszikus-bircher-muezli-egeszseges-reggeli-almaval
+  kcalPerServing: 285
+author: Kifli Kukták
+servings: 4
+prepTime: PT10M
+totalTime: PT10M
+cuisine: Swiss
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 100 g rolled oats
+    quantity: 100
+    unit: g
+    item: rolled oats
+    grams: 100
+    fdcId: 89000153
+    matchConfidence: high
+    cooking: raw
+  - raw: 300 ml oat milk, unsweetened
+    quantity: 300
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 300
+    milliliters: 300
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: raw
+  - raw: 360 g apples
+    quantity: 360
+    unit: g
+    item: apples
+    grams: 360
+    fdcId: 171688
+    matchConfidence: high
+    cooking: raw
+  - raw: 50 ml lemon juice (from about 150 g lemons)
+    quantity: 50
+    unit: ml
+    item: lemon juice
+    note: from about 150 g lemons
+    grams: 51.6
+    milliliters: 50
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 75 g honey
+    quantity: 75
+    unit: g
+    item: honey
+    grams: 75
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 300 g Greek yogurt
+    quantity: 300
+    unit: g
+    item: Greek yogurt
+    grams: 300
+    fdcId: 171304
+    matchConfidence: medium
+    cooking: raw
+  - raw: 30 g sliced almonds
+    quantity: 30
+    unit: g
+    item: sliced almonds
+    grams: 30
+    fdcId: 88553650
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 g raisins
+    quantity: 30
+    unit: g
+    item: raisins
+    grams: 30
+    fdcId: 168165
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 372
+    energyKj: 1555
+    protein_g: 13.4
+    fat_g: 10.2
+    satFat_g: 2.5
+    carbs_g: 62.3
+    fiber_g: 5.6
+    sugar_g: 36.2
+    sodium_mg: 58
+    availableCarb_g: 56.1
+  glycemic:
+    gi: 53
+    gl: 30
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 92
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0
+    band: neutral
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 19.5
+    nr: 32.1
+    lim: 12.6
+    penalties:
+      satFat: 3.4
+      freeSugar: 8.5
+      sodium: 0.7
+    coverage: 1
+    energySources:
+      - name: "rolled oats"
+        pct: 26
+      - name: "Greek yogurt"
+        pct: 20
+      - name: "honey"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB12: 23
+    riboflavin: 20
+    magnesium: 18
+    vitE: 14
+    selenium: 14
+    phosphorus: 11
+    copper: 11
+    vitC: 10
+    iron: 10
+    potassium: 10
+  processing:
+    minimallyProcessedPct: 91.1
+    ultraProcessedPct: 8.9
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 32.305
+    ratios:
+      oligos: 0.991
+      fructose: 29.482
+      polyols: 1.35
+      lactose: 1.956
+    perServing:
+      fructan_g: 0.173
+      gos_g: 0.115
+      excessFructose_g: 4.422
+      lactose_g: 1.956
+      sorbitol_g: 0.27
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Taiwan FDA Food Nutrition Database
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. The evening before, mix the oats with the oat milk in a bowl, cover and refrigerate overnight. By morning the oats will have swollen, turned silky soft and soaked up most of the liquid.
+2. In the morning, quarter and core the apples and coarsely grate them, skin on. Drizzle straight away with the freshly squeezed lemon juice so they do not brown. Sweeten with honey according to the natural sweetness of the apples.
+3. Stir the soaked oats (with any remaining oat milk) and the Greek yogurt into the apple. Divide among bowls and sprinkle with the sliced almonds and raisins. Eat straight away.
+
+## Tips
+
+- You can swap the Greek yogurt for a plant-based yogurt, and the oat milk for apple or orange juice for a fresher flavour. Walnuts or hazelnuts also work well alongside the almonds.

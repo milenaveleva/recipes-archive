@@ -1,0 +1,274 @@
+---
+title: Courgette Crust Pizza
+description: A pizza with a crisp base of grated courgette, egg and parmesan, topped with a basil tomato sauce, mozzarella, cherry tomatoes and yellow pepper.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12575_1777219876118_zucchini-crust-pizza-with-mozzarella-and-fresh-basil_8b720758.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12575-cukkinis-pizza
+author: Kifli Kukták
+servings: 1
+prepTime: PT15M
+cookTime: PT35M
+totalTime: PT50M
+cuisine: Italian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 800 g courgettes
+    group: Base
+    quantity: 800
+    unit: g
+    item: courgettes
+    grams: 800
+    fdcId: 169291
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 eggs
+    group: Base
+    quantity: 2
+    item: eggs
+    grams: 100
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 70 g parmesan, grated
+    group: Base
+    quantity: 70
+    unit: g
+    item: parmesan
+    note: grated
+    grams: 70
+    fdcId: 173431
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 clove garlic
+    group: Base
+    quantity: 1
+    unit: clove
+    item: garlic
+    grams: 3
+    fdcId: 169230
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp dried oregano
+    group: Base
+    quantity: 1
+    unit: tsp
+    item: dried oregano
+    grams: 1
+    milliliters: 4.92892
+    fdcId: 171328
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 pinches black pepper
+    group: Base
+    quantity: 2
+    unit: pinches
+    item: black pepper
+    grams: 0.3
+    milliliters: 0.616115
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: baked
+  - raw: 200 g canned chopped tomatoes
+    group: Sauce and topping
+    quantity: 200
+    unit: g
+    item: canned chopped tomatoes
+    grams: 200
+    fdcId: 170501
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 onion
+    group: Sauce and topping
+    quantity: 1
+    item: onion
+    grams: 110
+    fdcId: 170000
+    matchConfidence: high
+    cooking: fried
+  - raw: 20 g basil, fresh
+    group: Sauce and topping
+    quantity: 20
+    unit: g
+    item: basil
+    note: fresh
+    grams: 20
+    fdcId: 172232
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp extra virgin olive oil
+    group: Sauce and topping
+    quantity: 1
+    unit: tsp
+    item: extra virgin olive oil
+    grams: 4.5
+    milliliters: 4.92892
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 125 g mozzarella
+    group: Sauce and topping
+    quantity: 125
+    unit: g
+    item: mozzarella
+    grams: 125
+    fdcId: 170845
+    matchConfidence: medium
+    cooking: baked
+  - raw: 115 g yellow bell pepper
+    group: Sauce and topping
+    quantity: 115
+    unit: g
+    item: yellow bell pepper
+    grams: 115
+    fdcId: 2258589
+    matchConfidence: high
+    cooking: baked
+  - raw: 150 g cherry tomatoes
+    group: Sauce and topping
+    quantity: 150
+    unit: g
+    item: cherry tomatoes
+    grams: 150
+    fdcId: 84009190
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 pinches salt
+    group: Pantry staples
+    quantity: 2
+    unit: pinches
+    item: salt
+    grams: 0.8
+    milliliters: 0.616115
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 1167
+    energyKj: 4883
+    protein_g: 84.2
+    fat_g: 64.4
+    satFat_g: 34.1
+    carbs_g: 73.4
+    fiber_g: 18.4
+    sugar_g: 44.8
+    sodium_mg: 2693
+    availableCarb_g: 55
+  glycemic:
+    gi: 11
+    gl: 6
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: A
+    points: -3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.7
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.45
+  balance:
+    score: 8
+    band: high
+    nrf: 68.9
+    nr: 93.6
+    lim: 24.7
+    penalties:
+      satFat: 14.6
+      freeSugar: 0
+      sodium: 10
+    coverage: 1
+    energySources:
+      - name: "mozzarella"
+        pct: 32
+      - name: "parmesan"
+        pct: 25
+      - name: "courgettes"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 359
+    riboflavin: 155
+    calcium: 144
+    vitB6: 140
+    phosphorus: 132
+    selenium: 132
+    copper: 127
+    vitK: 120
+    manganese: 119
+    vitB12: 117
+    zinc: 102
+    pantothenicAcid: 85
+    vitA: 82
+    potassium: 82
+    folate: 79
+    magnesium: 76
+    choline: 67
+    thiamin: 65
+    iron: 62
+    vitE: 54
+    niacin: 51
+    vitD: 13
+  processing:
+    minimallyProcessedPct: 37.6
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 38.903
+    ratios:
+      oligos: 26.855
+      fructose: 23.789
+      polyols: 0.202
+      lactose: 0.105
+    perServing:
+      fructan_g: 5.147
+      gos_g: 0.224
+      excessFructose_g: 3.568
+      lactose_g: 0.105
+      sorbitol_g: 0.04
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Heat the oven to 200 °C (top and bottom heat). Wash the courgettes, trim the ends and grate them finely. Salt them with half the salt and squeeze out as much water as possible (a clean tea towel helps). Add the eggs, the crushed garlic, the oregano and the parmesan, season with half the pepper and mix well. Line a baking tray with baking paper and shape the mixture into a round about 25 cm across. Bake for 20 minutes.
+2. Meanwhile make the tomato sauce. Finely chop the onion and soften it in the olive oil until golden. Add the chopped tomatoes and the remaining salt and pepper and simmer for about 10 minutes until thickened. Blend until smooth and stir in half the basil, torn.
+3. After 20 minutes the base will be golden and firm. Spread the tomato sauce over it, then add the mozzarella slices, the halved cherry tomatoes and the pepper strips. Bake for another 15 minutes. Serve scattered with the remaining fresh basil.

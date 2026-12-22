@@ -1,0 +1,260 @@
+---
+title: Scaccia Ragusana (Sicilian Layered Cheese Bread)
+description: A paper-thin whole-wheat yeast dough spread with oregano tomato, basil ricotta, mozzarella and Parmesan, folded into many layers and baked crisp and golden.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13595_1788710706639_sicilian-scaccia-ragusana_e51c0182.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13595-scaccia-ragusana-sziciliai-reteges-sajtos-lepeny
+author: Kifli Kukták
+servings: 4
+prepTime: PT25M
+cookTime: PT30M
+totalTime: PT55M
+cuisine: Italian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 350 g whole-wheat flour
+    group: For the dough
+    quantity: 350
+    unit: g
+    item: whole-wheat flour
+    grams: 350
+    fdcId: 790085
+    matchConfidence: high
+    cooking: baked
+  - raw: 5 g dried yeast
+    group: For the dough
+    quantity: 5
+    unit: g
+    item: dried yeast
+    grams: 5
+    fdcId: 83170379
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp honey
+    group: For the dough
+    quantity: 1
+    unit: tsp
+    item: honey
+    grams: 7.1
+    milliliters: 4.92892
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp salt
+    group: For the dough
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+  - raw: 3 tbsp extra virgin olive oil
+    group: For the dough
+    quantity: 3
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 40.5
+    milliliters: 44.3604
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 250 g ricotta
+    group: For the cheese and tomato filling
+    quantity: 250
+    unit: g
+    item: ricotta
+    grams: 250
+    fdcId: 170851
+    matchConfidence: medium
+    cooking: baked
+  - raw: 200 g mozzarella
+    group: For the cheese and tomato filling
+    quantity: 200
+    unit: g
+    item: mozzarella
+    grams: 200
+    fdcId: 170845
+    matchConfidence: medium
+    cooking: baked
+  - raw: 50 g Parmesan, grated
+    group: For the cheese and tomato filling
+    quantity: 50
+    unit: g
+    item: Parmesan
+    note: grated
+    grams: 50
+    fdcId: 170848
+    matchConfidence: medium
+    cooking: baked
+  - raw: 150 g tomato passata
+    group: For the cheese and tomato filling
+    quantity: 150
+    unit: g
+    item: tomato passata
+    grams: 150
+    fdcId: 170460
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp dried oregano
+    group: For the cheese and tomato filling
+    quantity: 1
+    unit: tsp
+    item: dried oregano
+    grams: 1
+    milliliters: 4.92892
+    fdcId: 171328
+    matchConfidence: medium
+    cooking: baked
+  - raw: 10 g basil, fresh
+    group: For the cheese and tomato filling
+    quantity: 10
+    unit: g
+    item: basil
+    note: fresh
+    grams: 10
+    fdcId: 172232
+    matchConfidence: high
+    cooking: baked
+  - raw: 180 ml lukewarm water
+    group: For the dough
+    quantity: 180
+    unit: ml
+    item: lukewarm water
+    grams: 180.3
+    milliliters: 180
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 728
+    energyKj: 3048
+    protein_g: 34.6
+    fat_g: 33.2
+    satFat_g: 14.6
+    carbs_g: 73.6
+    fiber_g: 10.1
+    sugar_g: 3.8
+    sodium_mg: 1045
+    availableCarb_g: 63.4
+  glycemic:
+    gi: 61
+    gl: 38
+    giBand: medium
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 86
+  nutriScore:
+    grade: D
+    points: 11
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.03
+  balance:
+    score: 3
+    band: low
+    nrf: 21.5
+    nr: 38.4
+    lim: 16.8
+    penalties:
+      satFat: 10.1
+      freeSugar: 0.5
+      sodium: 6.2
+    coverage: 1
+    energySources:
+      - name: "whole-wheat flour"
+        pct: 44
+      - name: "mozzarella"
+        pct: 21
+      - name: "ricotta"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 141
+    selenium: 65
+    copper: 60
+    phosphorus: 55
+    zinc: 47
+    calcium: 45
+    vitB12: 42
+    riboflavin: 39
+    magnesium: 38
+    thiamin: 32
+    niacin: 32
+    iron: 27
+    vitA: 23
+    vitE: 20
+    vitB6: 20
+    vitK: 19
+    pantothenicAcid: 18
+    potassium: 15
+    folate: 10
+  processing:
+    minimallyProcessedPct: 57.9
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 4.565
+    ratios:
+      oligos: 4.167
+      fructose: 0.614
+      polyols: 0.001
+      lactose: 0.183
+    perServing:
+      fructan_g: 0.94
+      gos_g: 0.308
+      excessFructose_g: 0.092
+      lactose_g: 0.183
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. In a bowl mix the whole-wheat flour, the dried yeast, the salt and the honey. Pour in 180 ml lukewarm water and 2 tablespoons of the olive oil.
+2. Knead for about 8 minutes into a smooth, elastic dough. Shape into a ball, cover and leave to rest at room temperature for 30–40 minutes.
+3. In one bowl mix the passata with the oregano, a pinch of salt and half of the remaining olive oil. In another bowl mix the ricotta with the finely chopped fresh basil and half of the Parmesan. Grate the mozzarella or cut it into small cubes.
+4. On a floured surface roll the dough out very thin, into a rectangle of about 30 × 40 cm (almost translucent).
+5. Spread the dough with the tomato sauce, spread the ricotta cream over it and scatter with the mozzarella and the rest of the Parmesan. Fold the two long sides into the middle so they overlap, spread a little more sauce and cheese on top, then fold lengthways again to close it into a flat, layered loaf.
+6. Preheat the oven to 220 °C. Place the filled dough on a lined baking tray, brush the top thinly with the last of the olive oil and prick it in several places with a fork so the steam can escape.
+7. Bake for 25–30 minutes until golden and crisp outside, with the cheese richly melted between the layers.
+8. Leave to cool for 10 minutes, then cut into thick slices to show off the beautiful layers and melting cheese.
+
+## Tips
+
+- The essence of scaccia is a very thinly rolled dough: the thinner it is, the crisper and more distinct the cheesy layers become.
+- It can be served lukewarm or at room temperature for a picnic or snack; the cheesy layers are irresistible even when cooled.

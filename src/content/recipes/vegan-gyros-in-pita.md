@@ -1,0 +1,283 @@
+---
+title: Vegan Gyros in Pita
+description: Crispy seasoned seitan strips with tomato, cucumber, red onion and lettuce in warm whole-wheat pitas with a garlicky dill plant-based yogurt dip.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_11609_1777019030526_plant-based-gyros-in-pita-bread_0855ec09.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/11609-noevenyi-gyros-pitaban-gyors-vegan-vacsora
+  kcalPerServing: 420
+author: Kifli Kukták
+servings: 2
+prepTime: PT10M
+cookTime: PT10M
+totalTime: PT20M
+cuisine: Greek
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 200 g seitan strips
+    group: Gyros
+    quantity: 200
+    unit: g
+    item: seitan strips
+    grams: 200
+    fdcId: 82025598
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tbsp extra virgin olive oil
+    group: Gyros
+    quantity: 1
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: ½ red onion
+    group: Gyros
+    quantity: 0.5
+    item: red onion
+    grams: 55
+    fdcId: 170000
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tomato
+    group: Gyros
+    quantity: 1
+    item: tomato
+    grams: 120
+    fdcId: 170457
+    matchConfidence: medium
+    cooking: raw
+  - raw: ¼ cucumber
+    group: Gyros
+    quantity: 0.25
+    item: cucumber
+    grams: 75
+    fdcId: 168409
+    matchConfidence: high
+    cooking: raw
+  - raw: ½ head iceberg lettuce
+    group: Gyros
+    quantity: 0.5
+    unit: head
+    item: iceberg lettuce
+    grams: 200
+    fdcId: 169248
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp dried oregano
+    group: Gyros
+    quantity: 1
+    unit: tsp
+    item: dried oregano
+    grams: 1
+    milliliters: 4.92892
+    fdcId: 171328
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tsp smoked paprika
+    group: Gyros
+    quantity: 1
+    unit: tsp
+    item: smoked paprika
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 9000108
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 pinch black pepper
+    group: Gyros
+    quantity: 1
+    unit: pinch
+    item: black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: fried
+  - raw: 2 whole-wheat pitas
+    group: Gyros
+    quantity: 2
+    item: whole-wheat pitas
+    grams: 128
+    fdcId: 87003709
+    matchConfidence: medium
+    cooking: baked
+  - raw: 100 g plain plant-based yogurt
+    group: Yogurt dip
+    quantity: 100
+    unit: g
+    item: plain plant-based yogurt
+    grams: 100
+    fdcId: 87006987
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 clove garlic, crushed
+    group: Yogurt dip
+    quantity: 1
+    unit: clove
+    item: garlic
+    note: crushed
+    grams: 3
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: ½ tbsp lemon juice
+    group: Yogurt dip
+    quantity: 0.5
+    unit: tbsp
+    item: lemon juice
+    grams: 7.6
+    milliliters: 7.3934
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: ½ tbsp dill, fresh, chopped
+    group: Yogurt dip
+    quantity: 0.5
+    unit: tbsp
+    item: dill
+    note: fresh, chopped
+    grams: 1
+    milliliters: 7.3934
+    fdcId: 172233
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 pinch salt
+    group: Pantry staples
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 458
+    energyKj: 1916
+    protein_g: 34.7
+    fat_g: 12
+    satFat_g: 1.9
+    carbs_g: 58.7
+    fiber_g: 8.8
+    sugar_g: 10.3
+    sodium_mg: 838
+    availableCarb_g: 49.9
+  glycemic:
+    gi: 42
+    gl: 21
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 63
+  nutriScore:
+    grade: A
+    points: -1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.6
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.26
+  balance:
+    score: 5
+    band: moderate
+    nrf: 39.3
+    nr: 50.1
+    lim: 10.9
+    penalties:
+      satFat: 2
+      freeSugar: 0.9
+      sodium: 8
+    coverage: 1
+    energySources:
+      - name: "whole-wheat pitas"
+        pct: 37
+      - name: "seitan strips"
+        pct: 32
+      - name: "extra virgin olive oil"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 107
+    manganese: 90
+    niacin: 59
+    copper: 57
+    vitK: 38
+    thiamin: 29
+    iron: 27
+    vitE: 24
+    zinc: 24
+    magnesium: 23
+    vitB6: 22
+    pantothenicAcid: 20
+    folate: 20
+    phosphorus: 19
+    vitC: 18
+    potassium: 15
+    riboflavin: 12
+    calcium: 11
+  processing:
+    minimallyProcessedPct: 55.5
+    ultraProcessedPct: 7.4
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 10.74
+    ratios:
+      oligos: 8.995
+      fructose: 3.271
+      polyols: 0.21
+      lactose: 0.008
+    perServing:
+      fructan_g: 1.728
+      gos_g: 0.344
+      excessFructose_g: 0.491
+      lactose_g: 0.008
+      sorbitol_g: 0.005
+      mannitol_g: 0.038
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Warm the pitas briefly in a frying pan or the oven, for about 2–3 minutes.
+2. Meanwhile, slice the red onion thinly, dice the tomato and cucumber, and tear the lettuce into smaller pieces. Heat the olive oil in a frying pan, add the seitan strips, season with oregano and smoked paprika, salt them, and fry for about 5–6 minutes until nicely browned and crispy.
+3. In a separate bowl, mix all the dip ingredients (plant-based yogurt, garlic, lemon juice, dill and a pinch of salt). Spread a layer of dip in the warm pitas, add lettuce, tomato, cucumber and finally the crispy gyros strips. Roll up and serve while still warm.

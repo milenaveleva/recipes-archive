@@ -1,0 +1,263 @@
+---
+title: Goong Pad Med Mamuang (Thai Cashew Shrimp Stir-Fry)
+description: Shrimp stir-fried with toasted cashews, red pepper, spring onion, garlic and chilli in a glossy oyster and soy sauce glaze, served with brown jasmine rice.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13817_1789434313696_thai-cashew-stir-fried-shrimp_96cde60d.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13817-goong-pad-med-mamuang-thai-kesudios-piritott-garnela
+author: Kifli Kukták
+servings: 2
+prepTime: PT10M
+cookTime: PT10M
+totalTime: PT20M
+cuisine: Thai
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 400 g peeled raw shrimp
+    group: Main ingredients
+    quantity: 400
+    unit: g
+    item: peeled raw shrimp
+    grams: 400
+    fdcId: 96128100
+    matchConfidence: high
+    cooking: fried
+  - raw: 100 g raw cashews
+    group: Main ingredients
+    quantity: 100
+    unit: g
+    item: raw cashews
+    grams: 100
+    fdcId: 170162
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 red bell pepper
+    group: Main ingredients
+    quantity: 1
+    item: red bell pepper
+    grams: 150
+    fdcId: 2258590
+    matchConfidence: high
+    cooking: fried
+  - raw: 4 spring onions
+    group: Main ingredients
+    quantity: 4
+    item: spring onions
+    grams: 60
+    fdcId: 170005
+    matchConfidence: high
+    cooking: fried
+  - raw: 4 cloves garlic
+    group: Main ingredients
+    quantity: 4
+    unit: cloves
+    item: garlic
+    grams: 12
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 red chilli
+    group: Main ingredients
+    quantity: 1
+    item: red chilli
+    grams: 15
+    fdcId: 88143836
+    matchConfidence: high
+    cooking: fried
+  - raw: 160 g brown jasmine rice, dry
+    group: Side
+    quantity: 160
+    unit: g
+    item: brown jasmine rice
+    note: dry
+    grams: 160
+    fdcId: 169703
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 400 ml water
+    group: Side
+    quantity: 400
+    unit: ml
+    item: water
+    grams: 400.7
+    milliliters: 400
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 2 tbsp oyster sauce
+    group: Sauce and frying
+    quantity: 2
+    unit: tbsp
+    item: oyster sauce
+    grams: 36
+    milliliters: 29.5736
+    fdcId: 174529
+    matchConfidence: high
+    cooking: fried
+  - raw: 4 tsp low-sodium soy sauce
+    group: Sauce and frying
+    quantity: 4
+    unit: tsp
+    item: low-sodium soy sauce
+    grams: 18
+    milliliters: 19.71568
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1½ tsp honey
+    group: Sauce and frying
+    quantity: 1.5
+    unit: tsp
+    item: honey
+    grams: 10.6
+    milliliters: 7.39338
+    fdcId: 169640
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 tbsp sunflower oil
+    group: Sauce and frying
+    quantity: 2
+    unit: tbsp
+    item: sunflower oil
+    grams: 27.2
+    milliliters: 29.5736
+    fdcId: 81014026
+    matchConfidence: high
+    cooking: fried
+nutrition:
+  perServing:
+    energyKcal: 969
+    energyKj: 4053
+    protein_g: 45
+    fat_g: 47
+    satFat_g: 7.5
+    carbs_g: 97.5
+    fiber_g: 6.6
+    sugar_g: 17.6
+    sodium_mg: 1123
+    availableCarb_g: 90.2
+  glycemic:
+    gi: 54
+    gl: 49
+    giBand: low
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 84
+  nutriScore:
+    grade: B
+    points: 2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.21
+  balance:
+    score: 6
+    band: moderate
+    nrf: 39.8
+    nr: 50.8
+    lim: 11
+    penalties:
+      satFat: 3.9
+      freeSugar: 2.1
+      sodium: 5
+    coverage: 1
+    energySources:
+      - name: "brown jasmine rice"
+        pct: 30
+      - name: "raw cashews"
+        pct: 29
+      - name: "peeled raw shrimp"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 159
+    manganese: 150
+    vitC: 109
+    magnesium: 81
+    vitE: 75
+    vitK: 70
+    vitB6: 51
+    thiamin: 49
+    iron: 49
+    zinc: 46
+    selenium: 46
+    niacin: 43
+    phosphorus: 43
+    potassium: 29
+    pantothenicAcid: 28
+    calcium: 22
+    riboflavin: 21
+    folate: 17
+    vitA: 13
+  processing:
+    minimallyProcessedPct: 98.5
+    ultraProcessedPct: 0.9
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 20.014
+    ratios:
+      oligos: 18.865
+      fructose: 2
+      polyols: 0.298
+      lactose: 0
+    perServing:
+      fructan_g: 2.848
+      gos_g: 1.522
+      excessFructose_g: 0.3
+      lactose_g: 0
+      sorbitol_g: 0.06
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Rinse the brown jasmine rice in cold water, then cook it covered in twice its volume of lightly salted water over low heat until tender (about 35–40 minutes for brown rice). Take it off the heat and leave it to rest, covered.
+2. Clean and rinse the shrimp, then pat them thoroughly dry with kitchen paper. Cut the red pepper into bite-sized pieces and the spring onions into 3–4 cm lengths; finely chop the garlic and chilli.
+3. Stir the sauce smooth in a small bowl: mix the oyster sauce, soy sauce and honey until combined.
+4. Heat a wok or deep frying pan over high heat. Pour in a third of the sunflower oil, add the raw cashews and toast them, stirring constantly, for 1–2 minutes until light golden, then lift them out into a small bowl.
+5. Pour the remaining oil into the pan, stir in the chopped garlic and chilli, and after 30 seconds add the shrimp. Fry over high heat, shaking briskly, for 2 minutes until the shrimp turn a nice pink.
+6. Add the red pepper and spring onion and stir-fry for another 1–2 minutes, so the vegetables stay crunchy.
+7. Finally pour the sauce into the wok and return the toasted cashews. Bring everything to the boil for 1 minute, until the thick, glossy glaze coats the ingredients evenly. Serve immediately with the hot rice.
+
+## Tips
+
+- Watch the cashews closely: as soon as they turn pale gold, take them out of the pan, because they keep darkening from their own heat and burn easily.
+- The secret of wok dishes is maximum heat and dry ingredients. Always pat the shrimp completely dry before frying so they sear in moments instead of releasing liquid.

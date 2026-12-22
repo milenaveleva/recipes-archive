@@ -1,0 +1,224 @@
+---
+title: Baked Savoy Cabbage Patties with Cheese
+description: Light baked patties of boiled savoy cabbage, edam, breadcrumbs and nutmeg, lifted with whisked egg whites.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12112_1777043147813_savory-savoy-cabbage-and-cheese-pancakes_3aef63de.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12112-suelt-kelkaposztas-lepenykek-sajttal
+author: Kifli Kukták
+servings: 3
+prepTime: PT25M
+cookTime: PT25M
+totalTime: PT50M
+cuisine: Hungarian
+course: Side Dish
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 400 g savoy cabbage
+    group: Main ingredients
+    quantity: 400
+    unit: g
+    item: savoy cabbage
+    grams: 400
+    fdcId: 170388
+    matchConfidence: high
+    cooking: boiled
+  - raw: 50 g edam (30% fat)
+    group: Main ingredients
+    quantity: 50
+    unit: g
+    item: edam
+    note: 30% fat
+    grams: 50
+    fdcId: 84002448
+    matchConfidence: medium
+    cooking: baked
+  - raw: 3 eggs
+    group: Main ingredients
+    quantity: 3
+    item: eggs
+    grams: 150
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 30 g whole-wheat breadcrumbs
+    group: Main ingredients
+    quantity: 30
+    unit: g
+    item: whole-wheat breadcrumbs
+    grams: 30
+    fdcId: 9000124
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tbsp extra virgin olive oil
+    group: Main ingredients
+    quantity: 1
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 15
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 l water
+    group: Main ingredients
+    quantity: 1
+    unit: l
+    item: water
+    grams: 1001.7
+    milliliters: 1000
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 1 pinch ground nutmeg
+    group: Main ingredients
+    quantity: 1
+    unit: pinch
+    item: ground nutmeg
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 171326
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 pinch salt
+    group: Pantry staples
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 pinch ground black pepper
+    group: Pantry staples
+    quantity: 1
+    unit: pinch
+    item: ground black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 251
+    energyKj: 1048
+    protein_g: 15.4
+    fat_g: 15
+    satFat_g: 5.3
+    carbs_g: 15.1
+    fiber_g: 5.1
+    sugar_g: 3.9
+    sodium_mg: 377
+    availableCarb_g: 9.8
+  glycemic:
+    gi: 35
+    gl: 3
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 57
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 6
+    band: moderate
+    nrf: 46.2
+    nr: 63.7
+    lim: 17.5
+    penalties:
+      satFat: 10.5
+      freeSugar: 0.5
+      sodium: 6.5
+    coverage: 1
+    energySources:
+      - name: "eggs"
+        pct: 29
+      - name: "edam"
+        pct: 24
+      - name: "extra virgin olive oil"
+        pct: 18
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 80
+    selenium: 41
+    vitC: 28
+    riboflavin: 27
+    choline: 25
+    manganese: 25
+    folate: 24
+    phosphorus: 22
+    vitB6: 21
+    vitB12: 21
+    vitA: 20
+    pantothenicAcid: 18
+    calcium: 18
+    zinc: 17
+    copper: 17
+    magnesium: 14
+    vitE: 13
+    thiamin: 13
+    iron: 10
+  processing:
+    minimallyProcessedPct: 60.7
+    ultraProcessedPct: 15.4
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.981
+    ratios:
+      oligos: 0.229
+      fructose: 0
+      polyols: 0.867
+      lactose: 0
+    perServing:
+      fructan_g: 0.04
+      gos_g: 0.029
+      excessFructose_g: 0
+      lactose_g: 0
+      sorbitol_g: 0.173
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Bring 1 litre of water to the boil in a large pan. While it heats, cut the cabbage into strips or smaller pieces. As soon as the water boils, salt it, add the cabbage and cook over a high heat for 10 minutes.
+2. Meanwhile, finely grate the edam.
+3. When the cabbage is cooked, drain it, rinse it with cold water and squeeze out the excess moisture thoroughly.
+4. Preheat the oven to 180-185°C. Line a baking tray with baking paper. Separate the eggs: put the whites in a tall mixing bowl and the yolks in a larger bowl. Add the cooked cabbage, the breadcrumbs, the grated cheese, the nutmeg, the olive oil, salt and pepper to the yolks and mix well. Add a pinch of salt to the whites and whisk to stiff peaks (about 2-3 minutes). Gently fold the whites into the cabbage mixture. Shape the mixture into patties about 7-8 cm across and 0.5-1 cm thick on the tray.
+5. Bake the patties in the preheated oven for 23-25 minutes, until golden brown.
+
+## Tips
+
+- Serve with plant-based sour cream or a garlic dip for an even fuller flavour.

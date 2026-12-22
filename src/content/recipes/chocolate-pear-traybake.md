@@ -1,0 +1,251 @@
+---
+title: Chocolate Pear Traybake
+description: A moist cocoa sponge studded with diced pear and topped with cinnamon pear slices, baked in a tin and cut into squares.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_14472_1791709593925_cocoa-pear-cake_744284cd.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/14472-kakaos-koertes-kevert-suetemeny-szaftos-oszi-lepeny
+author: Kifli Kukták
+servings: 8
+prepTime: PT20M
+cookTime: PT35M
+totalTime: PT55M
+cuisine: Hungarian
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 4 pears
+    group: Cocoa pear batter
+    quantity: 4
+    item: pears
+    grams: 640
+    fdcId: 169118
+    matchConfidence: high
+    cooking: baked
+  - raw: 250 g whole-wheat flour
+    group: Cocoa pear batter
+    quantity: 250
+    unit: g
+    item: whole-wheat flour
+    grams: 250
+    fdcId: 89000111
+    matchConfidence: high
+    cooking: baked
+  - raw: 35 g Dutch-process cocoa powder
+    group: Cocoa pear batter
+    quantity: 35
+    unit: g
+    item: Dutch-process cocoa powder
+    grams: 35
+    fdcId: 169593
+    matchConfidence: medium
+    cooking: baked
+  - raw: 135 g honey
+    group: Cocoa pear batter
+    quantity: 135
+    unit: g
+    item: honey
+    grams: 135
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 3 eggs
+    group: Cocoa pear batter
+    quantity: 3
+    item: eggs
+    grams: 150
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 6½ tbsp extra virgin olive oil
+    group: Cocoa pear batter
+    quantity: 6.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 87.8
+    milliliters: 96.1142
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 180 ml oat milk, unsweetened
+    group: Cocoa pear batter
+    quantity: 180
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 185
+    milliliters: 180
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: baked
+  - raw: 12 g baking powder
+    group: Cocoa pear batter
+    quantity: 12
+    unit: g
+    item: baking powder
+    grams: 12
+    fdcId: 83170355
+    matchConfidence: high
+    cooking: baked
+  - raw: 1½ tsp vanilla extract
+    group: Cocoa pear batter
+    quantity: 1.5
+    unit: tsp
+    item: vanilla extract
+    grams: 6.3
+    milliliters: 7.39338
+    fdcId: 173471
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp ground cinnamon
+    group: Seasoning
+    quantity: 1
+    unit: tsp
+    item: ground cinnamon
+    grams: 2.6
+    milliliters: 4.92892
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 pinch salt
+    group: Seasoning
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+  - raw: 15 g honey
+    group: To serve
+    quantity: 15
+    unit: g
+    item: honey
+    grams: 15
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 367
+    energyKj: 1535
+    protein_g: 7.9
+    fat_g: 14.9
+    satFat_g: 2.8
+    carbs_g: 54.7
+    fiber_g: 6.8
+    sugar_g: 24.7
+    sodium_mg: 234
+    availableCarb_g: 46.2
+  glycemic:
+    gi: 61
+    gl: 28
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 96
+  nutriScore:
+    grade: C
+    points: 4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.3
+    band: neutral
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 12.9
+    nr: 28
+    lim: 15
+    penalties:
+      satFat: 3.8
+      freeSugar: 8.4
+      sodium: 2.8
+    coverage: 1
+    energySources:
+      - name: "whole-wheat flour"
+        pct: 29
+      - name: "extra virgin olive oil"
+        pct: 26
+      - name: "honey"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 28
+    phosphorus: 17
+    magnesium: 16
+    vitE: 15
+    manganese: 14
+    iron: 13
+    selenium: 12
+    riboflavin: 10
+  processing:
+    minimallyProcessedPct: 97.2
+    ultraProcessedPct: 2.8
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 36.85
+    ratios:
+      oligos: 1.574
+      fructose: 26.862
+      polyols: 9.2
+      lactose: 0
+    perServing:
+      fructan_g: 0.35
+      gos_g: 0.122
+      excessFructose_g: 4.029
+      lactose_g: 0
+      sorbitol_g: 1.84
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Preheat the oven to 180 °C (top and bottom heat). Line a medium baking tin (about 20 × 30 cm) with baking paper.
+2. Wash, peel and quarter the pears and remove the cores. Cut half of them into small dice (these go into the batter) and slice the other half into neat wedges for the top. Sprinkle the pear wedges with the cinnamon.
+3. In a mixing bowl, beat the softened olive oil with the honey and vanilla honey until fluffy. Add the eggs one at a time, mixing each in until smooth.
+4. In another bowl, toss together the flour, cocoa powder, baking powder and a pinch of salt.
+5. Add the dry mixture and the milk alternately, in several portions, to the egg mixture, stirring to a smooth, lump-free batter.
+6. Gently fold the diced pear into the batter, then spread it in the tin. Cover the top closely with the cinnamon pear wedges.
+7. Bake in the preheated oven for 30–35 minutes (check with a skewer). Leave to cool until lukewarm, then dust lightly with the honey before slicing.
+
+## Tips
+
+- Choose ripe but still firm pears (such as Williams), so they do not make the cake soggy but keep it beautifully moist.
+- For a more intense chocolate flavour, fold 50 g chopped dark chocolate into the batter.
+- Kept in an airtight box, the cake becomes even softer and moister by the next day.

@@ -1,0 +1,252 @@
+---
+title: Tuscan Savoy Cabbage Rigatoni with Crispy Garlic Crumbs
+description: Whole-wheat rigatoni tossed with golden-fried savoy cabbage, garlic, chilli, lemon and Parmesan, topped with crunchy lemony garlic breadcrumbs.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13698_1789038311195_tuscan-savoy-cabbage-rigatoni-with-crispy-breadcrumbs_913544c4.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13698-toszkan-kelkaposztas-rigatoni-ropogos-fokhagymas-morzsaval
+author: Kifli Kukták
+servings: 4
+prepTime: PT10M
+cookTime: PT15M
+totalTime: PT25M
+cuisine: Italian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 320 g whole-wheat rigatoni, dry
+    group: Ingredients
+    quantity: 320
+    unit: g
+    item: whole-wheat rigatoni
+    note: dry
+    grams: 320
+    fdcId: 169738
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 400 g savoy cabbage
+    group: Ingredients
+    quantity: 400
+    unit: g
+    item: savoy cabbage
+    grams: 400
+    fdcId: 170388
+    matchConfidence: high
+    cooking: fried
+  - raw: 4 cloves garlic
+    group: Ingredients
+    quantity: 4
+    unit: cloves
+    item: garlic
+    grams: 12
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 3 tbsp extra virgin olive oil
+    group: Ingredients
+    quantity: 3
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 40.5
+    milliliters: 44.3604
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 1⅔ tbsp extra virgin olive oil
+    group: Ingredients
+    quantity: 1.667
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 22.5
+    milliliters: 24.6495956
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 60 g Parmesan cheese
+    group: Ingredients
+    quantity: 60
+    unit: g
+    item: Parmesan cheese
+    grams: 60
+    fdcId: 173431
+    matchConfidence: high
+    cooking: boiled
+  - raw: 50 g whole-wheat breadcrumbs
+    group: Ingredients
+    quantity: 50
+    unit: g
+    item: whole-wheat breadcrumbs
+    grams: 50
+    fdcId: 9000124
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 pinch chilli flakes
+    group: Ingredients
+    quantity: 1
+    unit: pinch
+    item: chilli flakes
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170932
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 organic lemon (zest and juice)
+    group: Ingredients
+    quantity: 1
+    item: organic lemon
+    note: zest and juice
+    grams: 30
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 pinch fine salt
+    group: Ingredients
+    quantity: 1
+    unit: pinch
+    item: fine salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 pinch ground black pepper
+    group: Ingredients
+    quantity: 1
+    unit: pinch
+    item: ground black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: fried
+nutrition:
+  perServing:
+    energyKcal: 564
+    energyKj: 2359
+    protein_g: 21.4
+    fat_g: 23
+    satFat_g: 5.3
+    carbs_g: 74.8
+    fiber_g: 11.8
+    sugar_g: 5.7
+    sodium_mg: 411
+    availableCarb_g: 62.9
+  glycemic:
+    gi: 50
+    gl: 32
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 93
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.21
+  balance:
+    score: 5
+    band: moderate
+    nrf: 32.7
+    nr: 40.9
+    lim: 8.2
+    penalties:
+      satFat: 4.7
+      freeSugar: 0.3
+      sodium: 3.2
+    coverage: 1
+    energySources:
+      - name: "whole-wheat rigatoni"
+        pct: 50
+      - name: "extra virgin olive oil"
+        pct: 25
+      - name: "Parmesan cheese"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 132
+    selenium: 131
+    vitK: 68
+    copper: 53
+    niacin: 36
+    phosphorus: 35
+    vitC: 33
+    magnesium: 33
+    zinc: 32
+    thiamin: 30
+    folate: 29
+    vitB6: 27
+    vitE: 22
+    calcium: 21
+    pantothenicAcid: 20
+    riboflavin: 19
+    iron: 18
+  processing:
+    minimallyProcessedPct: 80.4
+    ultraProcessedPct: 8.6
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 4.092
+    ratios:
+      oligos: 3.543
+      fructose: 0.424
+      polyols: 0.651
+      lactose: 0.023
+    perServing:
+      fructan_g: 0.719
+      gos_g: 0.074
+      excessFructose_g: 0.064
+      lactose_g: 0.023
+      sorbitol_g: 0.13
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Put a large pot of generously salted water on to boil for the pasta. Remove the damaged outer leaves of the savoy cabbage, quarter the head, cut out the thick core, then slice the leaves into thin, bite-sized strips.
+2. Peel the garlic and slice it finely. Wash the lemon well, finely grate the yellow zest, then squeeze out the juice. Finely grate the Parmesan.
+3. Heat 1 tablespoon of the olive oil in a large frying pan over medium heat. Add the breadcrumbs and a little of the sliced garlic. Stirring constantly, toast for 3–4 minutes until golden brown and fragrant. Take off the heat, stir in half of the lemon zest and a pinch of salt, then tip into a small bowl to cool.
+4. Drop the rigatoni into the boiling salted water and cook for 1 minute less than the packet says, so it stays firmly al dente. Before draining, scoop out 150–200 ml of the starchy cooking water.
+5. While the pasta cooks, heat the rest of the olive oil in the emptied frying pan. Add the remaining garlic and the chilli flakes and fry for half a minute until fragrant (take care not to burn them). Add the shredded cabbage, season with salt and pepper and fry over high heat for 4–5 minutes, until it wilts a little and the edges turn golden.
+6. Tip the hot drained rigatoni straight onto the fried cabbage in the pan. Add about 100 ml of the pasta water, squeeze in a little fresh lemon juice, sprinkle with three quarters of the grated Parmesan and keep stirring and shaking for 1–2 minutes over the heat until a silky, creamy sauce coats the pasta tubes. Add a little more cooking water if needed.
+7. Spoon the hot, silky cabbage rigatoni into deep plates. Scatter generously with the crisp garlic and lemon crumbs, sprinkle with the remaining Parmesan and drizzle with a few drops of good extra virgin olive oil. Serve immediately.
+
+## Tips
+
+- Do not cook the cabbage until soft: it is best when the stems stay crunchy and the leaf tips catch a little colour in the hot pan.
+- The crispy crumbs (pangrattato, Italy's 'poor man's Parmesan') are an essential part of the dish, so scatter them over just before serving to keep them perfectly crunchy.

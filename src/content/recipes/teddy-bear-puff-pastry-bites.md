@@ -1,0 +1,224 @@
+---
+title: Teddy Bear Puff Pastry Bites
+description: Playful bear-shaped puff pastry parcels for children, filled with a sweet lemon curd-cheese and berry filling or a savoury paprika and sweetcorn one.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12576_1777219981105_bear-shaped-puff-pastry-pockets_e371845a.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12576-maci-formaju-leveles-teszta-falatkak
+author: Kifli Kukták
+servings: 10
+prepTime: PT30M
+cookTime: PT15M
+totalTime: PT45M
+cuisine: Hungarian
+course: Snack
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 750 g whole-wheat puff pastry
+    quantity: 750
+    unit: g
+    item: whole-wheat puff pastry
+    grams: 750
+    fdcId: 172790
+    matchConfidence: medium
+    cooking: baked
+    proxyOk: true
+  - raw: 3 eggs (for the fillings and for brushing)
+    quantity: 3
+    item: eggs
+    note: for the fillings and for brushing
+    grams: 150
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 3½ tbsp extra virgin olive oil
+    quantity: 3.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 47.3
+    milliliters: 51.7538
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 120 g quark
+    quantity: 120
+    unit: g
+    item: quark
+    grams: 120
+    fdcId: 83120174
+    matchConfidence: medium
+    cooking: baked
+  - raw: 40 g honey
+    quantity: 40
+    unit: g
+    item: honey
+    grams: 40
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: ½ tsp grated lemon zest
+    quantity: 0.5
+    unit: tsp
+    item: grated lemon zest
+    grams: 2.2
+    milliliters: 2.46446
+    fdcId: 167746
+    matchConfidence: high
+    cooking: baked
+  - raw: 50 g blueberries or strawberries
+    quantity: 50
+    unit: g
+    item: blueberries or strawberries
+    grams: 50
+    fdcId: 171711
+    matchConfidence: high
+    cooking: baked
+  - raw: 50 g frozen sweetcorn kernels
+    quantity: 50
+    unit: g
+    item: frozen sweetcorn kernels
+    grams: 50
+    fdcId: 168398
+    matchConfidence: medium
+    cooking: baked
+  - raw: ½ tsp sweet paprika
+    quantity: 0.5
+    unit: tsp
+    item: sweet paprika
+    grams: 1.2
+    milliliters: 2.46446
+    fdcId: 171329
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 pinch black pepper
+    group: Pantry staples
+    quantity: 1
+    unit: pinch
+    item: black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 pinch salt
+    group: Pantry staples
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 505
+    energyKj: 2114
+    protein_g: 9.3
+    fat_g: 34.8
+    satFat_g: 8.4
+    carbs_g: 39.5
+    fiber_g: 1.4
+    sugar_g: 5
+    sodium_mg: 229
+    availableCarb_g: 38.1
+  glycemic:
+    gi: 55
+    gl: 21
+    giBand: low
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 13
+  nutriScore:
+    grade: D
+    points: 15
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.6
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -0.1
+    nr: 11.4
+    lim: 11.6
+    penalties:
+      satFat: 8.3
+      freeSugar: 1.3
+      sodium: 2
+    coverage: 1
+    energySources:
+      - name: "whole-wheat puff pastry"
+        pct: 82
+      - name: "extra virgin olive oil"
+        pct: 8
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 42
+    thiamin: 26
+    folate: 26
+    riboflavin: 25
+    niacin: 21
+    manganese: 17
+    vitK: 13
+    iron: 13
+    copper: 12
+  processing:
+    minimallyProcessedPct: 16.4
+    ultraProcessedPct: 81.8
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 2.699
+    ratios:
+      oligos: 1.686
+      fructose: 1.447
+      polyols: 0.123
+      lactose: 0.457
+    perServing:
+      fructan_g: 0.292
+      gos_g: 0.213
+      excessFructose_g: 0.217
+      lactose_g: 0.457
+      sorbitol_g: 0.025
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Roll the puff pastry out to about 3 mm thick. With a large cutter (a teddy bear shape, for example) cut out 20 identical shapes. If they are not for children, simply cut squares so no pastry goes to waste.
+2. Lay half of the shapes on a baking tray lined with baking paper and set the other half aside.
+3. For the sweet filling, whisk half the olive oil with the honey. Add one egg yolk and the lemon zest, then work in 60 g quark. Whisk that egg white to stiff peaks and fold it gently into the mixture. Finally stir in the blueberries or chopped strawberries.
+4. For the savoury filling, mix the remaining olive oil with the paprika, salt and pepper. Add the second egg yolk and the remaining 60 g quark. Fold in the second egg white, whisked to stiff peaks, then finally add the sweetcorn.
+5. Beat the third egg. Brush the edges of the shapes on the tray (about 1 cm wide) with beaten egg. Put a teaspoon of filling in the middle of each, then cover with the reserved shapes. Press the edges down firmly with a fork.
+6. Heat the oven to 180 °C.
+7. Brush the bears with the rest of the beaten egg and bake for about 15 minutes, until golden brown (the time depends on the size of the shapes).
+
+## Tips
+
+- If you cut complicated shapes, do not knead the leftover pastry back together, as it loses its flaky layers. Instead cut it into small pieces, sprinkle with spices or seeds and bake until crisp for a great snack.

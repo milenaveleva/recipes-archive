@@ -1,0 +1,197 @@
+---
+title: Panna Cotta with Strawberries
+description: A silky vanilla panna cotta made with plant-based cream and set with agar, served with a fresh strawberry sauce and mint.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_11566_1776979909752_panna-cotta-with-strawberries_921553fe.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/11566-panna-cotta-eperrel
+  kcalPerServing: 485
+author: Kifli Kukták
+servings: 4
+prepTime: PT20M
+cookTime: PT15M
+totalTime: PT35M
+cuisine: Italian
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 2 g agar powder
+    group: Panna cotta
+    quantity: 2
+    unit: g
+    item: agar powder
+    grams: 2
+    fdcId: 170090
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 400 ml plant-based cooking cream
+    group: Panna cotta
+    quantity: 400
+    unit: ml
+    item: plant-based cooking cream
+    grams: 400
+    milliliters: 400
+    fdcId: 82011214
+    matchConfidence: high
+    cooking: boiled
+  - raw: 130 g honey
+    group: Panna cotta
+    quantity: 130
+    unit: g
+    item: honey
+    grams: 130
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 vanilla pod
+    group: Panna cotta
+    quantity: 1
+    item: vanilla pod
+    matchConfidence: none
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 270 g strawberries
+    group: Strawberry sauce
+    quantity: 270
+    unit: g
+    item: strawberries
+    grams: 270
+    fdcId: 167762
+    matchConfidence: high
+    cooking: raw
+  - raw: 40 g honey
+    group: Strawberry sauce
+    quantity: 40
+    unit: g
+    item: honey
+    grams: 40
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: 10 g cornstarch
+    group: Strawberry sauce
+    quantity: 10
+    unit: g
+    item: cornstarch
+    grams: 10
+    fdcId: 169698
+    matchConfidence: high
+    cooking: boiled
+  - raw: mint, fresh, to garnish
+    group: Strawberry sauce
+    item: mint
+    note: fresh, to garnish
+    grams: 2
+    fdcId: 173475
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 314
+    energyKj: 1314
+    protein_g: 3.9
+    fat_g: 14.9
+    satFat_g: 1.7
+    carbs_g: 45
+    fiber_g: 1.5
+    sugar_g: 39.8
+    sodium_mg: 28
+    availableCarb_g: 43.4
+  glycemic:
+    gi: 57
+    gl: 25
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 89
+  nutriScore:
+    grade: C
+    points: 6
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0
+    band: neutral
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 14
+    nr: 39.2
+    lim: 25.3
+    penalties:
+      satFat: 2.6
+      freeSugar: 22.2
+      sodium: 0.4
+    coverage: 1
+    energySources:
+      - name: "plant-based cooking cream"
+        pct: 48
+      - name: "honey"
+        pct: 41
+      - name: "strawberries"
+        pct: 7
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 44
+    vitE: 37
+    manganese: 22
+    copper: 18
+  processing:
+    minimallyProcessedPct: 51.6
+    ultraProcessedPct: 48.4
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 17.8
+    ratios:
+      oligos: 2.14
+      fructose: 16.73
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.09
+      gos_g: 0.341
+      excessFructose_g: 2.509
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Split the vanilla pod lengthwise and scrape out the seeds with the tip of a knife.
+2. Pour the plant-based cream into a pan, whisk in the agar powder and add the honey, the vanilla seeds and the pod. Bring to the boil, stirring, and simmer gently for 2 minutes so the agar dissolves completely.
+3. Take the pan off the heat, remove the vanilla pod, then strain the mixture through a fine sieve into the prepared ramekins. Let it set in the fridge for at least 4 hours.
+4. Hull the strawberries and cut them into quarters.
+5. Mix a little water with the honey and the cornstarch and bring it to the boil over low heat in a small pan, stirring. Add the cut strawberries, toss, then let the sauce cool.
+6. To serve, turn the panna cotta out onto a plate, spoon the strawberry sauce beside it and garnish with fresh mint leaves.
+
+## Tips
+
+- You will need 4 ramekins about 9 cm across.
+- Before serving, dip the bottoms of the ramekins briefly in hot water so the panna cotta comes out more easily.
+- For a softer set that you serve in glasses instead of turning out, use only 1 g of agar.

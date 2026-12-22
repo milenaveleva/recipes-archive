@@ -1,0 +1,154 @@
+---
+title: Coconut Water Mojito Mocktail
+description: A refreshing alcohol-free mojito of muddled mint and lime topped up with coconut water over crushed ice.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13028_1778456871057_coconut-water-mojito-hazy-zoomed-out_3074c482.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13028-kokuszvizes-mojito-frissito-nyari-koktel
+author: Kifli Kukták
+servings: 2
+cuisine: Cuban
+course: Drink
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 200 ml coconut water
+    quantity: 200
+    unit: ml
+    item: coconut water
+    grams: 205
+    milliliters: 200
+    fdcId: 170174
+    matchConfidence: medium
+    cooking: raw
+  - raw: 60 ml lime juice (from 2 limes)
+    quantity: 60
+    unit: ml
+    item: lime juice
+    note: from 2 limes
+    grams: 61.4
+    milliliters: 60
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 lime, sliced, to garnish
+    quantity: 1
+    item: lime
+    note: sliced, to garnish
+    grams: 65
+    fdcId: 168155
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 15 g mint, fresh, muddled
+    quantity: 15
+    unit: g
+    item: mint
+    note: fresh, muddled
+    grams: 15
+    fdcId: 173475
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 300 g crushed ice
+    quantity: 300
+    unit: g
+    item: crushed ice
+    grams: 300
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 27
+    energyKj: 114
+    protein_g: 0.9
+    fat_g: 0.2
+    satFat_g: 0.2
+    carbs_g: 6.4
+    fiber_g: 1.3
+    sugar_g: 3.2
+    sodium_mg: 111
+    availableCarb_g: 4.4
+  glycemic:
+    gi: 15
+    gl: 1
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: B
+    points: 2
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 9
+    band: excellent
+    nrf: 97
+    nr: 141.7
+    lim: 44.7
+    penalties:
+      satFat: 3.4
+      freeSugar: 23.5
+      sodium: 17.8
+    coverage: 1
+    energySources:
+      - name: "coconut water"
+        pct: 72
+      - name: "lime juice"
+        pct: 28
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 13
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.799
+    ratios:
+      oligos: 0.194
+      fructose: 1.524
+      polyols: 0.178
+      lactose: 0
+    perServing:
+      fructan_g: 0.045
+      gos_g: 0.007
+      excessFructose_g: 0.229
+      lactose_g: 0
+      sorbitol_g: 0.036
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Put the mint and the juice of 2 limes in the bottom of each glass and gently press them together with a muddler or wooden spoon.
+2. Fill the glasses with crushed ice.
+3. Top up with coconut water.
+4. Stir gently, garnish with the remaining lime slices and fresh mint, and serve straight away.

@@ -1,0 +1,360 @@
+---
+title: Edible Advent Wreath
+description: A festive enriched yeast-dough wreath filled with figs, dates, raisins, prunes, walnuts, pistachios and dark chocolate, decorated with dough leaves, white-chocolate cannoli shells and honey-caramel flames.
+imageUrl: https://cdn.kifli.hu/images/meals/large/10542-1729496310933.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/10542-eheto-adventi-koszoru
+author: Kifli Kukták
+servings: 30
+cuisine: Hungarian
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 1 kg whole-wheat flour
+    group: Dough
+    quantity: 1
+    unit: kg
+    item: whole-wheat flour
+    grams: 1000
+    fdcId: 790085
+    matchConfidence: high
+    cooking: baked
+  - raw: 50 g fresh yeast
+    group: Dough
+    quantity: 50
+    unit: g
+    item: fresh yeast
+    grams: 50
+    fdcId: 81017082
+    matchConfidence: medium
+    cooking: baked
+  - raw: 100 g honey
+    group: Dough
+    quantity: 100
+    unit: g
+    item: honey
+    grams: 100
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 4 egg yolks
+    group: Dough
+    quantity: 4
+    item: egg yolks
+    grams: 68
+    fdcId: 172184
+    matchConfidence: high
+    cooking: baked
+  - raw: 25 tbsp extra virgin olive oil
+    group: Dough
+    quantity: 25
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 338
+    milliliters: 369.66999999999996
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 250 ml oat milk, unsweetened
+    group: Dough
+    quantity: 250
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 258
+    milliliters: 250
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tsp salt
+    group: Dough
+    quantity: 2
+    unit: tsp
+    item: salt
+    grams: 12
+    milliliters: 9.85784
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+  - raw: 200 g dried figs
+    group: Filling
+    quantity: 200
+    unit: g
+    item: dried figs
+    grams: 200
+    fdcId: 174665
+    matchConfidence: high
+    cooking: baked
+  - raw: 100 g dates
+    group: Filling
+    quantity: 100
+    unit: g
+    item: dates
+    grams: 100
+    fdcId: 168191
+    matchConfidence: high
+    cooking: baked
+  - raw: 50 g golden raisins
+    group: Filling
+    quantity: 50
+    unit: g
+    item: golden raisins
+    grams: 50
+    fdcId: 81007117
+    matchConfidence: medium
+    cooking: baked
+  - raw: 100 ml vegetable broth
+    group: Filling
+    quantity: 100
+    unit: ml
+    item: vegetable broth
+    grams: 100
+    milliliters: 100
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tbsp lemon juice
+    group: Filling
+    quantity: 1
+    unit: tbsp
+    item: lemon juice
+    grams: 15
+    milliliters: 14.7868
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 50 g prunes
+    group: Filling
+    quantity: 50
+    unit: g
+    item: prunes
+    grams: 50
+    fdcId: 168162
+    matchConfidence: medium
+    cooking: baked
+  - raw: 10 g pine nuts
+    group: Filling
+    quantity: 10
+    unit: g
+    item: pine nuts
+    grams: 10
+    fdcId: 170591
+    matchConfidence: high
+    cooking: baked
+  - raw: 50 g walnuts
+    group: Filling
+    quantity: 50
+    unit: g
+    item: walnuts
+    grams: 50
+    fdcId: 170187
+    matchConfidence: medium
+    cooking: baked
+  - raw: 20 g pistachios
+    group: Filling
+    quantity: 20
+    unit: g
+    item: pistachios
+    grams: 20
+    fdcId: 170184
+    matchConfidence: medium
+    cooking: baked
+  - raw: 30 g dark chocolate
+    group: Filling
+    quantity: 30
+    unit: g
+    item: dark chocolate
+    grams: 30
+    fdcId: 170273
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 pinch ground vanilla
+    group: Filling
+    quantity: 1
+    unit: pinch
+    item: ground vanilla
+    grams: 0.5
+    milliliters: 0.3080575
+    fdcId: 173471
+    matchConfidence: high
+    cooking: baked
+  - raw: 100 g honey
+    group: Flames
+    quantity: 100
+    unit: g
+    item: honey
+    grams: 100
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: 4 cannoli shells
+    group: Decoration
+    quantity: 4
+    item: cannoli shells
+    grams: 60
+    fdcId: 175000
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+  - raw: a few whole cloves
+    group: Decoration
+    item: a few whole cloves
+    grams: 0.5
+    matchConfidence: none
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 200 g white chocolate
+    group: Decoration
+    quantity: 200
+    unit: g
+    item: white chocolate
+    grams: 200
+    fdcId: 167571
+    matchConfidence: medium
+    cooking: raw
+  - raw: 100 g desiccated coconut
+    group: Decoration
+    quantity: 100
+    unit: g
+    item: desiccated coconut
+    grams: 100
+    fdcId: 170170
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 eggs, for brushing
+    group: Decoration
+    quantity: 2
+    item: eggs
+    note: for brushing
+    grams: 100
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 387
+    energyKj: 1620
+    protein_g: 7.8
+    fat_g: 19.9
+    satFat_g: 5.7
+    carbs_g: 46.6
+    fiber_g: 5.7
+    sugar_g: 18
+    sodium_mg: 192
+    availableCarb_g: 40.7
+  glycemic:
+    gi: 64
+    gl: 26
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 83
+  nutriScore:
+    grade: D
+    points: 13
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.2
+    band: neutral
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 8.9
+    nr: 23.4
+    lim: 14.5
+    penalties:
+      satFat: 7.3
+      freeSugar: 5
+      sodium: 2.2
+    coverage: 1
+    energySources:
+      - name: "whole-wheat flour"
+        pct: 32
+      - name: "extra virgin olive oil"
+        pct: 26
+      - name: "white chocolate"
+        pct: 9
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 64
+    copper: 33
+    selenium: 21
+    thiamin: 17
+    magnesium: 16
+    vitE: 15
+    niacin: 15
+    phosphorus: 15
+    zinc: 15
+    folate: 14
+    iron: 12
+    riboflavin: 11
+  processing:
+    minimallyProcessedPct: 86
+    ultraProcessedPct: 14
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 4.127
+    ratios:
+      oligos: 2.091
+      fructose: 2.314
+      polyols: 0.767
+      lactose: 0.002
+    perServing:
+      fructan_g: 0.437
+      gos_g: 0.168
+      excessFructose_g: 0.347
+      lactose_g: 0.002
+      sorbitol_g: 0.153
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Pour the oat milk into a mixing bowl and add the egg yolks. Crumble in the yeast and mix with a stand mixer.
+2. Sift the flour and salt into the milk mixture and add the honey. Knead on low speed for a few minutes, adding the olive oil gradually. Then raise the speed and knead until smooth.
+3. Turn the dough onto a floured board and weigh out 500 g for the wreath. Set the rest aside for decorating. Chill the dough for 1–2 hours.
+4. Toast the nuts separately. Set aside half the pistachios.
+5. Purée the figs, then add the chopped dates, the golden raisins soaked in the broth and lemon juice, the rest of the soaking liquid, the roughly chopped prunes, the dark chocolate and the vanilla, plus candied lemon and orange peel if you like. Mix with the toasted nuts into an even, putty-like filling.
+6. Roll the chilled dough into a 2–3 mm thick rectangle and spread the fig filling evenly over it. Roll it up and shape into a wreath. Place on a lined baking tray, brush thoroughly with beaten egg and leave to rise in a warm place for 30 minutes.
+7. While it rises, make the caramel: heat the honey in a pan until it turns a light caramel. Carefully shape flames from it on 4 toothpicks and let them set.
+8. Melt the white chocolate over a water bath and temper it: heat a third to 45°C, add the rest and stir constantly until it cools to 32°C. Roll the cannoli shells in white chocolate, then in desiccated coconut.
+9. Shape leaves from the reserved dough and decorate the wreath with them. Prick the dough gently and brush again with egg. Bake at 180°C for 30–35 minutes.
+10. While it bakes, roll small marzipan balls for rosehips and stick a clove into each.
+11. When the wreath has cooled, decorate it: brush the leaves lightly with the remaining white chocolate and sprinkle with the reserved pistachios. Fix the cannoli shells at the four quarters of the wreath with white chocolate and fill them with white chocolate. When set, push the honey-caramel flames into them and arrange the rosehips on the wreath.

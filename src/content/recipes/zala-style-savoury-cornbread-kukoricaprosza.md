@@ -1,0 +1,252 @@
+---
+title: Zala-Style Savoury Cornbread (Kukoricaprósza)
+description: A traditional warm Hungarian breakfast bake of cornmeal, yogurt and eggs, topped with sour cream and salty sheep cheese and finished with spring onion.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13793_1789358714621_hungarian-savory-cornmeal-prosza_a4e9d5c9.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13793-zalai-sos-kukoricaprosza-hagyomanyos-meleg-reggeli
+author: Kifli Kukták
+servings: 4
+prepTime: PT15M
+cookTime: PT30M
+totalTime: PT45M
+cuisine: Hungarian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 200 g cornmeal
+    group: Batter
+    quantity: 200
+    unit: g
+    item: cornmeal
+    grams: 200
+    fdcId: 169697
+    matchConfidence: high
+    cooking: baked
+  - raw: 100 g whole-wheat flour
+    group: Batter
+    quantity: 100
+    unit: g
+    item: whole-wheat flour
+    grams: 100
+    fdcId: 89000111
+    matchConfidence: high
+    cooking: baked
+  - raw: 300 g plain yogurt
+    group: Batter
+    quantity: 300
+    unit: g
+    item: plain yogurt
+    grams: 300
+    fdcId: 81013025
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 eggs
+    group: Batter
+    quantity: 2
+    item: eggs
+    grams: 100
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tbsp extra virgin olive oil, for greasing the tin
+    group: Batter
+    quantity: 1
+    unit: tbsp
+    item: extra virgin olive oil
+    note: for greasing the tin
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    eatenFraction: 0.8
+    cooking: baked
+  - raw: 1 tbsp extra virgin olive oil
+    group: Batter
+    quantity: 1
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp salt
+    group: Batter
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 pinch ground black pepper
+    group: Batter
+    quantity: 1
+    unit: pinch
+    item: ground black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: baked
+  - raw: 200 g plant-based sour cream
+    group: Topping and serving
+    quantity: 200
+    unit: g
+    item: plant-based sour cream
+    grams: 200
+    fdcId: 82019693
+    matchConfidence: medium
+    cooking: baked
+  - raw: 150 g bryndza (salty sheep cheese)
+    group: Topping and serving
+    quantity: 150
+    unit: g
+    item: bryndza
+    note: salty sheep cheese
+    grams: 150
+    fdcId: 87000108
+    matchConfidence: medium
+    cooking: baked
+    proxyOk: true
+  - raw: 2 spring onions
+    group: Topping and serving
+    quantity: 2
+    item: spring onions
+    grams: 30
+    fdcId: 170005
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 526
+    energyKj: 2201
+    protein_g: 21.7
+    fat_g: 23.3
+    satFat_g: 9.4
+    carbs_g: 60.4
+    fiber_g: 7.1
+    sugar_g: 5.1
+    sodium_mg: 1356
+    availableCarb_g: 53.3
+  glycemic:
+    gi: 58
+    gl: 31
+    giBand: medium
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 36
+  nutriScore:
+    grade: D
+    points: 11
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.2
+    band: neutral
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 13.9
+    nr: 34
+    lim: 20.1
+    penalties:
+      satFat: 8.9
+      freeSugar: 0
+      sodium: 11.2
+    coverage: 1
+    energySources:
+      - name: "cornmeal"
+        pct: 33
+      - name: "bryndza"
+        pct: 19
+      - name: "whole-wheat flour"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    riboflavin: 48
+    selenium: 42
+    phosphorus: 32
+    vitB12: 31
+    zinc: 27
+    magnesium: 26
+    calcium: 22
+    pantothenicAcid: 20
+    iron: 20
+    copper: 20
+    vitK: 19
+    thiamin: 19
+    vitB6: 19
+    manganese: 17
+    choline: 15
+    vitA: 13
+    niacin: 13
+    vitE: 12
+    folate: 11
+    potassium: 11
+  processing:
+    minimallyProcessedPct: 76.5
+    ultraProcessedPct: 4.2
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 4.688
+    ratios:
+      oligos: 3.527
+      fructose: 0.005
+      polyols: 0
+      lactose: 2.318
+    perServing:
+      fructan_g: 0.642
+      gos_g: 0.229
+      excessFructose_g: 0.001
+      lactose_g: 2.318
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Preheat the oven to 190 °C (top and bottom heat). Grease a roughly 20 × 30 cm baking tin with half of the olive oil, or line it with baking paper.
+2. In a bowl, mix the dry ingredients: the cornmeal, whole-wheat flour, salt and a pinch of ground black pepper.
+3. In another bowl, lightly beat the eggs, then stir in the plain yogurt and the rest of the olive oil.
+4. Pour the wet mixture into the dry ingredients and stir with a wooden spoon until even. Leave the batter to rest for 10 minutes so the cornmeal absorbs the moisture and swells a little.
+5. Spread the rested batter evenly in the prepared tin.
+6. Spoon the sour cream over the batter in dollops, then crumble the salty sheep cheese evenly over the top. As it bakes, the sour cream and cheese melt silkily onto the prósza and turn golden.
+7. Put the tin into the preheated oven and bake for 25–30 minutes, until the edges are golden and crisp and the middle is firm and cooked through.
+8. Take it out of the oven and rest for 5–10 minutes. Sprinkle with the sliced fresh spring onions, then cut into squares. Serve warm or lukewarm as a hearty, warming breakfast or brunch dish.
+
+## Tips
+
+- The secret of Zala corn prósza is the 10-minute rest after mixing: the cornmeal softens enough that the inside stays soft and creamy while the edges bake wonderfully crisp.
+- A little smoky flavour suits it well: scatter a few pieces of crisp-fried smoked tofu over the cheese if you like.

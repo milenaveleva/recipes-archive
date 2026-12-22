@@ -1,0 +1,222 @@
+---
+title: Pan-Fried Gnocchi with Gorgonzola and Peaches
+description: Gnocchi crisped with sage, tossed with honey-caramelised peaches and melting gorgonzola, served on rocket with toasted almonds.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13112_1786363417574_pan-seared-gnocchi-with-gorgonzola-and-peaches_73b9019c.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13112-serpenyos-gorgonzolas-barackos-gnocchi-15-perces-vacsora
+author: Kifli Kukták
+servings: 2
+prepTime: PT5M
+cookTime: PT10M
+totalTime: PT15M
+cuisine: Italian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 500 g potato gnocchi
+    quantity: 500
+    unit: g
+    item: potato gnocchi
+    grams: 500
+    fdcId: 82026264
+    matchConfidence: high
+    cooking: fried
+  - raw: 150 g gorgonzola
+    quantity: 150
+    unit: g
+    item: gorgonzola
+    grams: 150
+    fdcId: 82012524
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 peaches
+    quantity: 2
+    item: peaches
+    grams: 300
+    fdcId: 169928
+    matchConfidence: high
+    cooking: fried
+  - raw: 1½ tbsp extra virgin olive oil
+    quantity: 1.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 20.3
+    milliliters: 22.1802
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 30 g flaked almonds
+    quantity: 30
+    unit: g
+    item: flaked almonds
+    grams: 30
+    fdcId: 83140870
+    matchConfidence: high
+    cooking: fried
+  - raw: 10 g sage, fresh
+    quantity: 10
+    unit: g
+    item: sage
+    note: fresh
+    grams: 10
+    fdcId: 82011069
+    matchConfidence: high
+    cooking: fried
+  - raw: 15 g honey
+    quantity: 15
+    unit: g
+    item: honey
+    grams: 15
+    fdcId: 169640
+    matchConfidence: high
+    cooking: fried
+  - raw: 50 g rocket
+    quantity: 50
+    unit: g
+    item: rocket
+    grams: 50
+    fdcId: 169387
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 pinch salt
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 pinch ground black pepper
+    quantity: 1
+    unit: pinch
+    item: ground black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: fried
+nutrition:
+  perServing:
+    energyKcal: 950
+    energyKj: 3973
+    protein_g: 31.7
+    fat_g: 42.9
+    satFat_g: 15.2
+    carbs_g: 115.8
+    fiber_g: 8.5
+    sugar_g: 27.8
+    sodium_mg: 1204
+    availableCarb_g: 106.8
+  glycemic:
+    gi: 59
+    gl: 63
+    giBand: medium
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 6
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 0.98
+  inflammation:
+    score: -0.2
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.01
+  balance:
+    score: 2
+    band: poor
+    nrf: 14
+    nr: 28.9
+    lim: 14.8
+    penalties:
+      satFat: 8
+      freeSugar: 1.3
+      sodium: 5.5
+    coverage: 0.91
+    energySources:
+      - name: "potato gnocchi"
+        pct: 46
+      - name: "gorgonzola"
+        pct: 25
+      - name: "flaked almonds"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitE: 43
+    vitK: 34
+    riboflavin: 32
+    copper: 32
+    vitA: 31
+    calcium: 31
+    magnesium: 28
+    phosphorus: 28
+    niacin: 24
+    manganese: 23
+    zinc: 22
+    pantothenicAcid: 18
+    potassium: 18
+    vitC: 17
+    folate: 15
+    vitB12: 13
+    iron: 12
+  processing:
+    minimallyProcessedPct: 28.5
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 12.813
+    ratios:
+      oligos: 10.721
+      fructose: 2.595
+      polyols: 1.589
+      lactose: 0
+    perServing:
+      fructan_g: 2.14
+      gos_g: 0.041
+      excessFructose_g: 0.389
+      lactose_g: 0
+      sorbitol_g: 0.45
+      mannitol_g: 0.186
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Toast the flaked almonds in a dry frying pan over a medium heat for 1–2 minutes until golden, then set aside.
+2. Heat the olive oil in the same pan. Add the gnocchi and the sage leaves and fry over a medium-high heat for 6–8 minutes until golden and crisp.
+3. Cut the peaches into wedges. When the gnocchi are browned, stir in the peach wedges, drizzle with the honey and fry together for 1–2 minutes so the peaches caramelise slightly.
+4. Crumble over the gorgonzola and toss gently so the cheese starts to soften and turn creamy. Season with salt and freshly ground black pepper.
+5. Serve on a bed of fresh rocket, sprinkled with the toasted almonds, hot and straight away.
+
+## Tips
+
+- For an extra layer of flavour, finish with a few drops of balsamic glaze.

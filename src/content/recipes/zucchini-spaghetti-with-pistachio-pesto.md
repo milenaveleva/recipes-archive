@@ -1,0 +1,226 @@
+---
+title: Zucchini Spaghetti with Pistachio Pesto
+description: Lightly sautéed zucchini noodles with garlic, tossed in a pistachio, sprout and Parmesan pesto with sun-dried tomatoes.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12841_1777232028549_zucchini-spaghetti-with-pistachio-pesto_d9dff0f5.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12841-cukkinispagetti-pisztacias-pestoval
+  kcalPerServing: 520
+author: Kifli Kukták
+servings: 4
+prepTime: PT15M
+cookTime: PT10M
+totalTime: PT25M
+cuisine: Italian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 4 medium zucchini
+    quantity: 4
+    unit: medium
+    item: zucchini
+    grams: 800
+    fdcId: 169291
+    matchConfidence: medium
+    cooking: fried
+  - raw: 100 g shelled unsalted pistachios
+    quantity: 100
+    unit: g
+    item: shelled unsalted pistachios
+    grams: 100
+    fdcId: 170184
+    matchConfidence: medium
+    cooking: raw
+  - raw: 7 tbsp extra virgin olive oil
+    quantity: 7
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 94.5
+    milliliters: 103.5076
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 100 g sun-dried tomatoes in oil
+    quantity: 100
+    unit: g
+    item: sun-dried tomatoes in oil
+    grams: 100
+    fdcId: 169384
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 g fresh sprouts (such as mustard or radish)
+    quantity: 30
+    unit: g
+    item: fresh sprouts
+    note: such as mustard or radish
+    grams: 30
+    fdcId: 88077227
+    matchConfidence: high
+    cooking: raw
+  - raw: 100 g Parmesan, in one piece
+    quantity: 100
+    unit: g
+    item: Parmesan
+    note: in one piece
+    grams: 100
+    fdcId: 170848
+    matchConfidence: medium
+    cooking: raw
+  - raw: 4 cloves garlic
+    quantity: 4
+    unit: cloves
+    item: garlic
+    grams: 12
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 pinch ground black pepper
+    quantity: 1
+    unit: pinch
+    item: ground black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 pinch salt
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 572
+    energyKj: 2393
+    protein_g: 18.6
+    fat_g: 46.8
+    satFat_g: 9.1
+    carbs_g: 23.8
+    fiber_g: 6
+    sugar_g: 12
+    sodium_mg: 415
+    availableCarb_g: 17.8
+  glycemic:
+    gi: 39
+    gl: 7
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: C
+    points: 4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.21
+  balance:
+    score: 5
+    band: moderate
+    nrf: 33.7
+    nr: 44.8
+    lim: 11.1
+    penalties:
+      satFat: 8
+      freeSugar: 0
+      sodium: 3.2
+    coverage: 1
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 37
+      - name: "shelled unsalted pistachios"
+        pct: 26
+      - name: "Parmesan"
+        pct: 17
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 63
+    copper: 62
+    vitB6: 50
+    manganese: 36
+    phosphorus: 33
+    vitE: 31
+    thiamin: 30
+    riboflavin: 30
+    calcium: 28
+    potassium: 26
+    vitK: 25
+    magnesium: 25
+    zinc: 19
+    selenium: 16
+    pantothenicAcid: 15
+    iron: 15
+    niacin: 13
+    folate: 13
+    vitB12: 13
+    vitA: 10
+  processing:
+    minimallyProcessedPct: 82.9
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 12.126
+    ratios:
+      oligos: 8.24
+      fructose: 7.717
+      polyols: 0.027
+      lactose: 0.028
+    perServing:
+      fructan_g: 0.957
+      gos_g: 1.106
+      excessFructose_g: 1.158
+      lactose_g: 0.028
+      sorbitol_g: 0.006
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Wash the zucchini, then cut them into spaghetti strands with a julienne peeler or a spiralizer. Salt lightly, leave for a few minutes, then pour off the liquid and gently pat dry.
+2. Meanwhile make the pesto. In a food processor blend the pistachios, half the sprouts, half the grated Parmesan and most of the olive oil (about 6 tbsp). If it is too thick, add a little more oil. Season with salt.
+3. Heat the remaining olive oil in a frying pan, add the sliced garlic and fry until golden. Add the zucchini spaghetti and cook for a few minutes until tender but still crisp.
+4. Gently toss in the pesto and the chopped sun-dried tomatoes, then season with pepper. Serve sprinkled with the remaining grated Parmesan and the fresh sprouts.
+
+## Tips
+
+- For an even creamier pesto, add a little fresh basil.

@@ -1,0 +1,258 @@
+---
+title: Creamy Oyster Mushroom Pappardelle
+description: Whole-wheat pappardelle in a creamy garlic sauce with deeply browned oyster mushrooms, finished with Parmesan and parsley.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_14100_1790424600827_oyster-mushroom-pappardelle_cbf76409.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/14100-laskagombas-pappardelle-kremes-feherboros-olasz-teszta
+author: Kifli Kukták
+servings: 4
+prepTime: PT10M
+cookTime: PT15M
+totalTime: PT25M
+cuisine: Italian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 320 g whole-wheat pappardelle, dry
+    group: Main ingredients
+    quantity: 320
+    unit: g
+    item: whole-wheat pappardelle
+    note: dry
+    grams: 320
+    fdcId: 169738
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 400 g oyster mushrooms
+    group: Main ingredients
+    quantity: 400
+    unit: g
+    item: oyster mushrooms
+    grams: 400
+    fdcId: 88658850
+    matchConfidence: high
+    cooking: fried
+  - raw: 4 cloves garlic
+    group: Main ingredients
+    quantity: 4
+    unit: cloves
+    item: garlic
+    grams: 12
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 100 ml vegetable broth
+    group: Main ingredients
+    quantity: 100
+    unit: ml
+    item: vegetable broth
+    grams: 100
+    milliliters: 100
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tbsp lemon juice
+    group: Main ingredients
+    quantity: 1
+    unit: tbsp
+    item: lemon juice
+    grams: 15.3
+    milliliters: 14.7868
+    fdcId: 167747
+    matchConfidence: high
+    cooking: boiled
+  - raw: 150 ml plant-based cooking cream
+    group: Main ingredients
+    quantity: 150
+    unit: ml
+    item: plant-based cooking cream
+    grams: 150
+    milliliters: 150
+    fdcId: 82011214
+    matchConfidence: high
+    cooking: boiled
+  - raw: 3½ tbsp extra virgin olive oil
+    group: Basics
+    quantity: 3.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 47.3
+    milliliters: 51.7538
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tsp salt
+    group: Basics
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: ½ tsp ground black pepper
+    group: Basics
+    quantity: 0.5
+    unit: tsp
+    item: ground black pepper
+    grams: 1.1
+    milliliters: 2.46446
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: fried
+  - raw: 50 g Parmesan, grated
+    group: To serve
+    quantity: 50
+    unit: g
+    item: Parmesan
+    note: grated
+    grams: 50
+    fdcId: 173431
+    matchConfidence: medium
+    cooking: raw
+  - raw: 30 g parsley, fresh
+    group: To serve
+    quantity: 30
+    unit: g
+    item: parsley
+    note: fresh
+    grams: 30
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 526
+    energyKj: 2202
+    protein_g: 22.1
+    fat_g: 23.7
+    satFat_g: 4.9
+    carbs_g: 64.3
+    fiber_g: 10
+    sugar_g: 5.5
+    sodium_mg: 876
+    availableCarb_g: 54.3
+  glycemic:
+    gi: 49
+    gl: 26
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 95
+  nutriScore:
+    grade: B
+    points: 2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.6
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.24
+  balance:
+    score: 4
+    band: low
+    nrf: 27.9
+    nr: 39.9
+    lim: 12
+    penalties:
+      satFat: 4.7
+      freeSugar: 0.1
+      sodium: 7.2
+    coverage: 1
+    energySources:
+      - name: "whole-wheat pappardelle"
+        pct: 54
+      - name: "extra virgin olive oil"
+        pct: 20
+      - name: "plant-based cooking cream"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 119
+    vitK: 112
+    manganese: 111
+    copper: 48
+    magnesium: 30
+    niacin: 29
+    phosphorus: 29
+    vitE: 28
+    zinc: 28
+    iron: 23
+    thiamin: 20
+    pantothenicAcid: 16
+    riboflavin: 15
+    vitB6: 15
+    calcium: 15
+    folate: 14
+    vitC: 13
+    potassium: 11
+  processing:
+    minimallyProcessedPct: 79.1
+    ultraProcessedPct: 10.8
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 9.831
+    ratios:
+      oligos: 4.236
+      fructose: 6.397
+      polyols: 0.607
+      lactose: 1.419
+    perServing:
+      fructan_g: 0.736
+      gos_g: 0.167
+      excessFructose_g: 0.959
+      lactose_g: 1.419
+      sorbitol_g: 0.032
+      mannitol_g: 0.211
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Clean the oyster mushrooms with kitchen paper, then tear or cut them into rustic bite-sized pieces. Finely chop the garlic and the fresh parsley.
+2. Bring plenty of water to the boil in a large pot and add a teaspoon of salt. When it is at a rolling boil, cook the pappardelle al dente, 1 minute less than the packet says. Before draining, set aside a small mug (about 100 ml) of the starchy cooking water.
+3. Heat the olive oil and half of the olive oil in a deep pan over medium-high heat. Add the mushrooms in a single layer and fry over high heat for 4–5 minutes without stirring, until a beautiful golden-brown crust forms.
+4. Lower the heat, add the chopped garlic and the remaining olive oil, and season with salt and pepper to taste. Cook for another minute, stirring constantly, until the garlic releases its aroma.
+5. Pour in the broth and boil briskly for 2 minutes, until the alcohol evaporates and the browned bits on the bottom of the pan dissolve.
+6. Pour the cooking cream into the pan and simmer for 2–3 minutes, until the sauce thickens slightly and turns velvety.
+7. Toss the drained hot pappardelle straight into the sauce. If the sauce is too thick, add 2–3 tablespoons of the reserved pasta water and shake the pan for 1 minute so the silky emulsion coats the ribbons.
+8. Stir in half of the grated Parmesan and the chopped parsley. Take off the heat and serve at once in deep plates, topped generously with the remaining Parmesan and freshly ground black pepper.
+
+## Tips
+
+- Never wash oyster mushrooms under the tap: they soak up water like a sponge. Wiping the caps with clean kitchen paper is enough, so they fry crisp rather than steam.
+- The starchy pasta water stabilises the creamy sauce so it turns glossy and silky.

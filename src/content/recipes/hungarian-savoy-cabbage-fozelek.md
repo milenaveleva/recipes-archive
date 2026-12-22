@@ -1,0 +1,243 @@
+---
+title: Hungarian Savoy Cabbage Főzelék
+description: A homely Hungarian vegetable stew of savoy cabbage and potato, thickened with a garlicky paprika roux and topped with sour cream.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13850_1789549502349_hungarian-savoy-cabbage-stew_73048e47.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13850-hazias-kelkaposztafozelek-melengeto-oszi-zoeldsegetel
+author: Kifli Kukták
+servings: 4
+prepTime: PT15M
+cookTime: PT25M
+totalTime: PT40M
+cuisine: Hungarian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 800 g savoy cabbage
+    quantity: 800
+    unit: g
+    item: savoy cabbage
+    grams: 800
+    fdcId: 170388
+    matchConfidence: high
+    cooking: boiled
+  - raw: 400 g potatoes
+    quantity: 400
+    unit: g
+    item: potatoes
+    grams: 400
+    fdcId: 170026
+    matchConfidence: high
+    cooking: boiled
+  - raw: 4 cloves garlic
+    quantity: 4
+    unit: cloves
+    item: garlic
+    grams: 12
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 950 ml water
+    quantity: 950
+    unit: ml
+    item: water
+    grams: 951.7
+    milliliters: 950
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 3 tbsp sunflower oil
+    quantity: 3
+    unit: tbsp
+    item: sunflower oil
+    grams: 40.9
+    milliliters: 44.3604
+    fdcId: 81014026
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 tbsp whole-wheat flour
+    quantity: 2
+    unit: tbsp
+    item: whole-wheat flour
+    grams: 16
+    milliliters: 29.5736
+    fdcId: 790085
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tbsp sweet paprika
+    quantity: 1
+    unit: tbsp
+    item: sweet paprika
+    grams: 6.8
+    milliliters: 14.7868
+    fdcId: 171329
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tsp ground caraway
+    quantity: 1
+    unit: tsp
+    item: ground caraway
+    grams: 2.1
+    milliliters: 4.92892
+    fdcId: 170918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp salt
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 pinch ground black pepper
+    quantity: 1
+    unit: pinch
+    item: ground black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 100 g plant-based sour cream
+    quantity: 100
+    unit: g
+    item: plant-based sour cream
+    grams: 100
+    fdcId: 82019693
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 259
+    energyKj: 1082
+    protein_g: 8.1
+    fat_g: 11.4
+    satFat_g: 1.1
+    carbs_g: 35.2
+    fiber_g: 9.9
+    sugar_g: 5.8
+    sodium_mg: 641
+    availableCarb_g: 25.1
+  glycemic:
+    gi: 61
+    gl: 15
+    giBand: medium
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 71
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.5
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.21
+  balance:
+    score: 8
+    band: high
+    nrf: 72.3
+    nr: 85.1
+    lim: 12.9
+    penalties:
+      satFat: 2.1
+      freeSugar: 0
+      sodium: 10.8
+    coverage: 1
+    energySources:
+      - name: "sunflower oil"
+        pct: 35
+      - name: "potatoes"
+        pct: 30
+      - name: "savoy cabbage"
+        pct: 21
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 119
+    vitC: 60
+    vitB6: 42
+    vitE: 33
+    copper: 32
+    manganese: 32
+    folate: 30
+    magnesium: 21
+    potassium: 19
+    thiamin: 18
+    vitA: 15
+    iron: 13
+    phosphorus: 13
+    niacin: 12
+    pantothenicAcid: 11
+    zinc: 10
+  processing:
+    minimallyProcessedPct: 95.7
+    ultraProcessedPct: 4.3
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 4.063
+    ratios:
+      oligos: 3.119
+      fructose: 0.511
+      polyols: 1.333
+      lactose: 0.045
+    perServing:
+      fructan_g: 0.573
+      gos_g: 0.092
+      excessFructose_g: 0.077
+      lactose_g: 0.045
+      sorbitol_g: 0.267
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Remove the damaged outer leaves of the savoy cabbage, wash it, quarter it and cut out the thick core. Cut the leaves into finger-wide strips.
+2. Peel, wash and cut the potatoes into medium cubes. Peel the garlic and crush or finely chop it.
+3. Put the cabbage strips and the potato cubes into a large pot and add just enough water to cover (about 700–800 ml).
+4. Season with the salt, caraway and a pinch of black pepper. Cover and cook over medium heat for 15–20 minutes until the cabbage and potatoes are tender.
+5. Make the garlicky roux: heat the sunflower oil in a small frying pan, add the flour and cook until light golden.
+6. Take it off the heat, add the crushed garlic, stir for half a minute, then stir in the paprika. Mix until smooth, then whisk in about 100–150 ml cold water until free of lumps.
+7. Pour the smooth roux into the cooked cabbage, stirring constantly. Bring back to the boil and simmer gently for 4–5 minutes until the főzelék thickens nicely. Add more salt if needed.
+8. Serve hot in deep plates, each topped with a generous spoonful of cold plant-based sour cream, with fresh bread on the side.
+
+## Tips
+
+- For an even richer stew, add a bay leaf to the vegetables at the start of cooking.
+- Always loosen the roux with cold liquid and whisk it quickly until smooth before adding it to the cabbage; this guarantees a silky sauce.

@@ -1,0 +1,183 @@
+---
+title: Mango Lassi
+description: A refreshing Indian-style blended drink of mango, Greek yogurt and oat milk with a pinch of cardamom and a little honey.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12548_1777218550566_mango-lassi-with-cardamom-and-honey_c048e463.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12548-mango-lassi-frissito-indiai-joghurtital
+author: Kifli Kukták
+servings: 1
+prepTime: PT5M
+totalTime: PT5M
+cuisine: Indian
+course: Drink
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 250 g mango (fresh or frozen)
+    quantity: 250
+    unit: g
+    item: mango
+    note: fresh or frozen
+    grams: 250
+    fdcId: 169910
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 150 g Greek yogurt
+    quantity: 150
+    unit: g
+    item: Greek yogurt
+    grams: 150
+    fdcId: 171304
+    matchConfidence: medium
+    cooking: raw
+  - raw: 100 ml oat milk, unsweetened
+    quantity: 100
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 103
+    milliliters: 100
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 pinch ground cardamom
+    quantity: 1
+    unit: pinch
+    item: ground cardamom
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170919
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tbsp honey
+    quantity: 1
+    unit: tbsp
+    item: honey
+    grams: 21.2
+    milliliters: 14.7868
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 406
+    energyKj: 1697
+    protein_g: 16.5
+    fat_g: 9.6
+    satFat_g: 4
+    carbs_g: 69
+    fiber_g: 4.1
+    sugar_g: 61.2
+    sodium_mg: 91
+    availableCarb_g: 64.9
+  glycemic:
+    gi: 51
+    gl: 33
+    giBand: low
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 91
+  nutriScore:
+    grade: D
+    points: 8
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.1
+    band: neutral
+    method: fii v5
+  balance:
+    score: 5
+    band: moderate
+    nrf: 36.6
+    nr: 55.3
+    lim: 18.7
+    penalties:
+      satFat: 4.9
+      freeSugar: 12.8
+      sodium: 1
+    coverage: 1
+    energySources:
+      - name: "mango"
+        pct: 37
+      - name: "Greek yogurt"
+        pct: 36
+      - name: "honey"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 101
+    vitB12: 47
+    riboflavin: 41
+    copper: 38
+    folate: 29
+    selenium: 29
+    vitB6: 24
+    pantothenicAcid: 21
+    phosphorus: 21
+    vitE: 18
+    vitA: 15
+    manganese: 15
+    calcium: 14
+    potassium: 14
+    niacin: 13
+    thiamin: 12
+    magnesium: 11
+    zinc: 10
+  processing:
+    minimallyProcessedPct: 88.8
+    ultraProcessedPct: 11.2
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 53.908
+    ratios:
+      oligos: 0.233
+      fructose: 51.835
+      polyols: 0
+      lactose: 3.912
+    perServing:
+      fructan_g: 0.037
+      gos_g: 0.033
+      excessFructose_g: 7.775
+      lactose_g: 3.912
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Taiwan FDA Food Nutrition Database
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Cut the mango into cubes and put it in a tall container. If you use frozen mango there is no need to wait for it to thaw; you can blend it straight away.
+2. Pour in the oat milk and blend with a stick blender until completely smooth and creamy.
+3. Add the Greek yogurt, the honey and a pinch of ground cardamom, then blend again thoroughly. Pour into a glass and serve at once.
+
+## Tips
+
+- If you use fresh mango, add a few ice cubes to the blender so the drink is properly ice-cold.

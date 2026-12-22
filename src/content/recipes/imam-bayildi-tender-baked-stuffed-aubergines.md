@@ -1,0 +1,261 @@
+---
+title: Imam Bayildi (Tender Baked Stuffed Aubergines)
+description: Whole aubergines pan-fried in olive oil, slit open and filled with a slow-cooked onion, garlic and tomato ragout, then baked until meltingly soft.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13462_1788275042433_mediterranean-imam-bayildi-eggplants_4aaf8af0.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13462-imam-bayildi-omlos-mediterran-suelt-padlizsan
+author: Kifli Kukták
+servings: 4
+prepTime: PT20M
+cookTime: PT45M
+totalTime: PT1H5M
+cuisine: Turkish
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 4 aubergines
+    group: Main ingredients
+    quantity: 4
+    item: aubergines
+    grams: 1200
+    fdcId: 169228
+    matchConfidence: high
+    cooking: baked
+  - raw: 3 onions
+    group: Main ingredients
+    quantity: 3
+    item: onions
+    grams: 330
+    fdcId: 170000
+    matchConfidence: high
+    cooking: fried
+  - raw: 6 cloves garlic
+    group: Main ingredients
+    quantity: 6
+    unit: cloves
+    item: garlic
+    grams: 18
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 4 tomatoes
+    group: Main ingredients
+    quantity: 4
+    item: tomatoes
+    grams: 480
+    fdcId: 170457
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 tbsp tomato paste
+    group: Main ingredients
+    quantity: 2
+    unit: tbsp
+    item: tomato paste
+    grams: 32
+    milliliters: 29.5736
+    fdcId: 170459
+    matchConfidence: medium
+    cooking: fried
+  - raw: 6 tbsp extra virgin olive oil
+    group: Pantry and spices
+    quantity: 6
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 81
+    milliliters: 88.7208
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: ½ tsp honey
+    group: Pantry and spices
+    quantity: 0.5
+    unit: tsp
+    item: honey
+    grams: 3.1
+    milliliters: 2.46446
+    fdcId: 169640
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tsp salt
+    group: Pantry and spices
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 pinch ground black pepper
+    group: Pantry and spices
+    quantity: 1
+    unit: pinch
+    item: ground black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 pinch ground cumin
+    group: Pantry and spices
+    quantity: 1
+    unit: pinch
+    item: ground cumin
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170923
+    matchConfidence: medium
+    cooking: fried
+  - raw: 100 ml warm water
+    group: Pantry and spices
+    quantity: 100
+    unit: ml
+    item: warm water
+    grams: 100.2
+    milliliters: 100
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: baked
+  - raw: 20 g parsley, fresh
+    group: To serve
+    quantity: 20
+    unit: g
+    item: parsley
+    note: fresh
+    grams: 20
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 325
+    energyKj: 1360
+    protein_g: 5.7
+    fat_g: 21.2
+    satFat_g: 3
+    carbs_g: 33.7
+    fiber_g: 12.6
+    sugar_g: 19
+    sodium_mg: 596
+    availableCarb_g: 20.8
+  glycemic:
+    gi: 22
+    gl: 5
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 3
+  nutriScore:
+    grade: A
+    points: -3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.5
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.36
+  balance:
+    score: 7
+    band: high
+    nrf: 46.7
+    nr: 59.8
+    lim: 13.1
+    penalties:
+      satFat: 4.6
+      freeSugar: 0.5
+      sodium: 8
+    coverage: 1
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 55
+      - name: "aubergines"
+        pct: 23
+      - name: "onions"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 95
+    manganese: 45
+    copper: 44
+    vitC: 38
+    vitE: 32
+    vitB6: 29
+    potassium: 26
+    folate: 22
+    pantothenicAcid: 20
+    niacin: 19
+    thiamin: 17
+    magnesium: 17
+    riboflavin: 14
+    iron: 11
+    phosphorus: 11
+  processing:
+    minimallyProcessedPct: 98
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 19.558
+    ratios:
+      oligos: 18.056
+      fructose: 1.354
+      polyols: 1.65
+      lactose: 0
+    perServing:
+      fructan_g: 3.435
+      gos_g: 0.176
+      excessFructose_g: 0.203
+      lactose_g: 0
+      sorbitol_g: 0.33
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Wash the aubergines, then peel them lengthways in stripes (one strip with skin left on, one peeled). Cut a deep slit lengthways into the top of each aubergine, taking care not to cut through the ends or the bottom. Lightly salt the insides and leave for 15 minutes, then blot off the excess moisture with kitchen paper.
+2. Heat 3 tablespoons of the olive oil in a frying pan and fry the aubergines, turning them, for 6–8 minutes until nicely softened and golden all over. Lift them out and place them in a baking tray or ovenproof dish, slit side up.
+3. Add the remaining 3 tablespoons of olive oil to the oil left in the pan. Add the onions sliced into thin half-moons and cook over medium heat for 10 minutes until translucent, soft and sweet. Add the thinly sliced garlic, the tomato paste, honey, salt, pepper and ground cumin, and fry for another 2 minutes.
+4. Stir in the finely diced fresh tomatoes and half of the finely chopped parsley. Simmer for 5 minutes until you have a thick, fragrant ragout.
+5. Gently widen the slits in the aubergines with a spoon and fill them generously with the warm onion and tomato ragout. Pour about 100 ml warm water into the dish around the aubergines.
+6. Bake in an oven preheated to 180 °C for 40–45 minutes, until the aubergines are meltingly soft and the ragout on top is lightly caramelised. Sprinkle with the remaining fresh parsley before serving. It is best lukewarm or at room temperature.
+
+## Tips
+
+- Imam bayildi is traditionally eaten cold or at room temperature, and the flavours meld even more by the next day.
+- A cooling garlic yogurt and warm whole-wheat pita or sourdough bread go perfectly alongside.

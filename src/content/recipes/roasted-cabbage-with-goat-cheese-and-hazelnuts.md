@@ -1,0 +1,241 @@
+---
+title: Roasted Cabbage with Goat Cheese and Hazelnuts
+description: Seared and roasted cabbage wedges topped with hard goat cheese, toasted hazelnuts, crisp fried sage and a warm chilli honey.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13143_1787086987295_roasted-white-cabbage-wedges-with-goat-cheese-and-hazelnuts_8bcd0dcc.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13143-suelt-kaposzta-kecskesajttal-es-mogyoroval
+author: Kifli Kukták
+servings: 4
+prepTime: PT15M
+cookTime: PT20M
+totalTime: PT35M
+cuisine: International
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 1 head white cabbage (about 1 kg)
+    group: Main ingredients
+    quantity: 1
+    unit: head
+    item: white cabbage
+    note: about 1 kg
+    grams: 1000
+    fdcId: 169975
+    matchConfidence: medium
+    cooking: baked
+  - raw: 200 g hard goat cheese
+    group: Main ingredients
+    quantity: 200
+    unit: g
+    item: hard goat cheese
+    grams: 200
+    fdcId: 172197
+    matchConfidence: high
+    cooking: raw
+  - raw: 60 g hazelnuts
+    group: Main ingredients
+    quantity: 60
+    unit: g
+    item: hazelnuts
+    grams: 60
+    fdcId: 170581
+    matchConfidence: medium
+    cooking: baked
+  - raw: 3 tbsp honey
+    group: Main ingredients
+    quantity: 3
+    unit: tbsp
+    item: honey
+    grams: 63.6
+    milliliters: 44.3604
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: 10 sage leaves, fresh
+    group: Main ingredients
+    quantity: 10
+    item: sage leaves
+    note: fresh
+    grams: 7
+    fdcId: 82011069
+    matchConfidence: high
+    cooking: fried
+  - raw: 4 tbsp extra virgin olive oil
+    group: Pantry
+    quantity: 4
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 54
+    milliliters: 59.1472
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tbsp sunflower oil, for frying the sage
+    group: Pantry
+    quantity: 2
+    unit: tbsp
+    item: sunflower oil
+    note: for frying the sage
+    grams: 27.2
+    milliliters: 29.5736
+    fdcId: 81014026
+    matchConfidence: high
+    eatenFraction: 0.1
+    cooking: fried
+  - raw: 1 tsp chilli flakes
+    group: Pantry
+    quantity: 1
+    unit: tsp
+    item: chilli flakes
+    grams: 1.8
+    milliliters: 4.92892
+    fdcId: 170932
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 pinch salt
+    group: Pantry
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 pinch ground black pepper
+    group: Pantry
+    quantity: 1
+    unit: pinch
+    item: ground black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 559
+    energyKj: 2337
+    protein_g: 20.9
+    fat_g: 41.5
+    satFat_g: 15
+    carbs_g: 31.6
+    fiber_g: 8
+    sugar_g: 22.8
+    sodium_mg: 296
+    availableCarb_g: 23.6
+  glycemic:
+    gi: 36
+    gl: 8
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 55
+  nutriScore:
+    grade: C
+    points: 5
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 5
+    band: moderate
+    nrf: 33.3
+    nr: 53.7
+    lim: 20.4
+    penalties:
+      satFat: 13.4
+      freeSugar: 4.7
+      sodium: 2.3
+    coverage: 1
+    energySources:
+      - name: "hard goat cheese"
+        pct: 40
+      - name: "extra virgin olive oil"
+        pct: 21
+      - name: "hazelnuts"
+        pct: 17
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 169
+    vitC: 73
+    copper: 70
+    manganese: 66
+    riboflavin: 55
+    calcium: 44
+    phosphorus: 37
+    vitE: 34
+    vitA: 29
+    vitB6: 25
+    folate: 25
+    thiamin: 24
+    magnesium: 20
+    pantothenicAcid: 17
+    iron: 17
+    zinc: 15
+    niacin: 13
+    potassium: 12
+  processing:
+    minimallyProcessedPct: 59.5
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 7.016
+    ratios:
+      oligos: 0.552
+      fructose: 5.505
+      polyols: 0.693
+      lactose: 1.085
+    perServing:
+      fructan_g: 0.11
+      gos_g: 0.044
+      excessFructose_g: 0.826
+      lactose_g: 1.085
+      sorbitol_g: 0.139
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Preheat the oven to 200 °C. Cut the cabbage through the core into 8 wedges, keeping the leaves together.
+2. Rub the cabbage wedges well with 2 tablespoons of olive oil, salt and freshly ground black pepper.
+3. Heat a large ovenproof frying pan with the remaining 2 tablespoons of olive oil, then sear the cabbage wedges cut side down for 4–5 minutes, until they have a deep brown crust.
+4. Put the pan with the cabbage into the oven at 200 °C and roast for 15–20 minutes, until the inside is tender and the core can easily be pierced with a knife.
+5. While the cabbage roasts, toast the roughly chopped hazelnuts in a dry frying pan for 2–3 minutes until fragrant and golden, then set aside.
+6. Heat the sunflower oil in the pan and fry the sage leaves for 20–30 seconds until crisp, then lift them onto kitchen paper to drain.
+7. In a small pan, gently warm the honey with the chilli flakes so the heat infuses the honey.
+8. Arrange the caramelised cabbage wedges on a platter, scatter generously with the roughly broken goat cheese, the toasted hazelnuts and the crisp sage leaves, and finally drizzle with the warm chilli honey.
+
+## Tips
+
+- For a bolder flavour, add or swap in toasted walnuts or pecans for the hazelnuts.
+- Excellent as a vegetarian main with a slice of fresh sourdough bread, or as a special autumn side.

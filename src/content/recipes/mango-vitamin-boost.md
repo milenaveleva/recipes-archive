@@ -1,0 +1,172 @@
+---
+title: Mango Vitamin Boost
+description: Carrot, mango and banana blended with fresh orange juice into a thick breakfast smoothie.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_10260_1775301397250_mango-vitamin-bomb-smoothie_afca73d2.png
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/10260-mangos-vitaminbomba
+  kcalPerServing: 215
+author: Kifli Kukták
+servings: 1
+prepTime: PT10M
+totalTime: PT10M
+cuisine: International
+course: Drink
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 1 carrot
+    group: Main ingredients
+    quantity: 1
+    item: carrot
+    grams: 61
+    fdcId: 170393
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: ¼ mango
+    group: Main ingredients
+    quantity: 0.25
+    item: mango
+    grams: 50
+    fdcId: 169910
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 1 banana
+    group: Main ingredients
+    quantity: 1
+    item: banana
+    grams: 81
+    fdcId: 173944
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 80 ml orange juice (from 1 orange)
+    group: Main ingredients
+    quantity: 80
+    unit: ml
+    item: orange juice
+    note: from 1 orange
+    grams: 80
+    milliliters: 80
+    fdcId: 169098
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 60 ml water
+    group: Main ingredients
+    quantity: 60
+    unit: ml
+    item: water
+    grams: 60
+    milliliters: 60
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 163
+    energyKj: 682
+    protein_g: 2.4
+    fat_g: 0.8
+    satFat_g: 0.2
+    carbs_g: 40.2
+    fiber_g: 4.8
+    sugar_g: 26.3
+    sodium_mg: 45
+    availableCarb_g: 35.4
+  glycemic:
+    gi: 48
+    gl: 17
+    giBand: low
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 100
+  nutriScore:
+    grade: C
+    points: 3
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 9
+    band: excellent
+    nrf: 105.7
+    nr: 121.7
+    lim: 16
+    penalties:
+      satFat: 0.5
+      freeSugar: 14.3
+      sodium: 1.2
+    coverage: 1
+    energySources:
+      - name: "banana"
+        pct: 44
+      - name: "orange juice"
+        pct: 22
+      - name: "mango"
+        pct: 18
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 76
+    vitA: 61
+    vitB6: 28
+    copper: 21
+    folate: 18
+    potassium: 16
+    manganese: 15
+    pantothenicAcid: 14
+    thiamin: 13
+    riboflavin: 11
+    niacin: 11
+    magnesium: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 12.805
+    ratios:
+      oligos: 2.324
+      fructose: 11.033
+      polyols: 0.61
+      lactose: 0
+    perServing:
+      fructan_g: 0.46
+      gos_g: 0.005
+      excessFructose_g: 1.655
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0.122
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Wash, peel and slice the carrot.
+2. Cut the mango and the banana into 1-2 cm pieces.
+3. Put everything into the blender with the water and blend thoroughly until creamy.

@@ -1,0 +1,140 @@
+---
+title: Banana Ghosts
+description: Halved bananas standing upright with spooky faces painted in melted dark chocolate; a two-ingredient Halloween snack.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12497_1777216369023_banana-ghosts-halloween-snack_e4a02df5.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12497-banan-szellemek-gyors-halloweeni-uzsonna
+author: Kifli Kukták
+servings: 6
+prepTime: PT5M
+totalTime: PT5M
+cuisine: International
+course: Snack
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 3 bananas
+    quantity: 3
+    item: bananas
+    grams: 360
+    fdcId: 173944
+    matchConfidence: high
+    cooking: raw
+  - raw: 100 g dark chocolate (only a little is used for the faces)
+    quantity: 100
+    unit: g
+    item: dark chocolate
+    note: only a little is used for the faces
+    grams: 100
+    fdcId: 170273
+    matchConfidence: high
+    eatenFraction: 0.2
+    cooking: raw
+  - raw: 1 tbsp lemon juice
+    group: Extras
+    quantity: 1
+    unit: tbsp
+    item: lemon juice
+    grams: 15.3
+    milliliters: 14.7868
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 74
+    energyKj: 309
+    protein_g: 0.9
+    fat_g: 1.6
+    satFat_g: 0.9
+    carbs_g: 15.4
+    fiber_g: 1.9
+    sugar_g: 8.2
+    sodium_mg: 1
+    availableCarb_g: 13.5
+  glycemic:
+    gi: 50
+    gl: 7
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 99
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0
+    band: neutral
+    method: fii v5
+  balance:
+    score: 5
+    band: moderate
+    nrf: 33.2
+    nr: 41.6
+    lim: 8.4
+    penalties:
+      satFat: 6
+      freeSugar: 2.3
+      sodium: 0.1
+    coverage: 1
+    energySources:
+      - name: "bananas"
+        pct: 72
+      - name: "dark chocolate"
+        pct: 27
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB6: 13
+    copper: 12
+    manganese: 10
+  processing:
+    minimallyProcessedPct: 73
+    ultraProcessedPct: 27
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 4
+    band: moderate
+    lowFodmap: false
+    load: 1.031
+    ratios:
+      oligos: 1.021
+      fructose: 0.019
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.204
+      gos_g: 0
+      excessFructose_g: 0.003
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Banana ghosts could not be simpler. Cut the peeled bananas in half with a knife so they can stand on their cut ends.
+2. To keep the bananas from browning, drizzle them with a little lemon juice.
+3. Melt the dark chocolate over steam. Use a toothpick as a brush: dip it into the melted chocolate and draw scary faces on the bananas.
+
+## Tips
+
+- The lemon juice keeps the bananas pale, so the ghosts stay white for longer.

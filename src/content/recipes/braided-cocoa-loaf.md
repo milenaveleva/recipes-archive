@@ -1,0 +1,220 @@
+---
+title: Braided Cocoa Loaf
+description: A soft braided sweet loaf with a cocoa and honey swirl, the way grandma made it. Lovely for breakfast or an afternoon snack.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_10468_1775308156644_braided-cocoa-brioche-bread_558796c2.png
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/10468-kakaos-fonott-kalacs
+author: Tímea Ďurovičová - @receptekamultbol
+servings: 15
+prepTime: PT1H
+cookTime: PT50M
+totalTime: PT1H50M
+cuisine: Hungarian
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 100 ml oat milk, unsweetened
+    group: Ingredients
+    quantity: 100
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 103
+    milliliters: 100
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: baked
+  - raw: 5½ tbsp extra virgin olive oil
+    group: Ingredients
+    quantity: 5.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 75
+    milliliters: 81.3274
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 egg yolk
+    group: Ingredients
+    quantity: 1
+    item: egg yolk
+    grams: 17
+    fdcId: 172184
+    matchConfidence: high
+    cooking: baked
+  - raw: 50 g cocoa powder
+    group: Ingredients
+    quantity: 50
+    unit: g
+    item: cocoa powder
+    grams: 50
+    fdcId: 169593
+    matchConfidence: medium
+    cooking: baked
+  - raw: 100 g honey
+    group: Ingredients
+    quantity: 100
+    unit: g
+    item: honey
+    grams: 100
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 200 g whole spelt flour
+    group: Ingredients
+    quantity: 200
+    unit: g
+    item: whole spelt flour
+    grams: 200
+    fdcId: 89031226
+    matchConfidence: medium
+    cooking: baked
+  - raw: 300 g whole-wheat flour
+    group: Ingredients
+    quantity: 300
+    unit: g
+    item: whole-wheat flour
+    grams: 300
+    fdcId: 89000111
+    matchConfidence: high
+    cooking: baked
+  - raw: 20 g fresh yeast
+    group: Ingredients
+    quantity: 20
+    unit: g
+    item: fresh yeast
+    grams: 20
+    fdcId: 83170379
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp vanilla extract
+    group: Ingredients
+    quantity: 1
+    unit: tsp
+    item: vanilla extract
+    grams: 4.2
+    milliliters: 4.92892
+    fdcId: 173471
+    matchConfidence: high
+    cooking: baked
+  - raw: ¾ tsp salt
+    group: Pantry staples
+    quantity: 0.75
+    unit: tsp
+    item: salt
+    grams: 5
+    milliliters: 3.69669
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 203
+    energyKj: 848
+    protein_g: 5.7
+    fat_g: 6.9
+    satFat_g: 1.3
+    carbs_g: 31.4
+    fiber_g: 3.9
+    sugar_g: 6.3
+    sodium_mg: 133
+    availableCarb_g: 27.5
+  glycemic:
+    gi: 64
+    gl: 18
+    giBand: medium
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 67
+  nutriScore:
+    grade: C
+    points: 7
+    category: general
+    version: "2023"
+    coverage: 0.98
+  inflammation:
+    score: 0.2
+    band: neutral
+    method: fii v5
+  balance:
+    score: 3
+    band: low
+    nrf: 21.1
+    nr: 32.8
+    lim: 11.6
+    penalties:
+      satFat: 3.4
+      freeSugar: 5.4
+      sodium: 2.8
+    coverage: 0.98
+    energySources:
+      - name: "whole-wheat flour"
+        pct: 34
+      - name: "whole spelt flour"
+        pct: 23
+      - name: "extra virgin olive oil"
+        pct: 22
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    magnesium: 15
+    copper: 15
+    iron: 12
+  processing:
+    minimallyProcessedPct: 98.5
+    ultraProcessedPct: 1.5
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 3.092
+    ratios:
+      oligos: 1.569
+      fructose: 2.307
+      polyols: 0.001
+      lactose: 0.001
+    perServing:
+      fructan_g: 0.343
+      gos_g: 0.128
+      excessFructose_g: 0.346
+      lactose_g: 0.001
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Stir 1 teaspoon of the honey into the lukewarm oat milk, crumble in the yeast and set aside to activate (about 5-10 minutes).
+2. Sift the flours into a large bowl or the bowl of a stand mixer. Add half of the remaining honey, the salt, a third of the olive oil, the egg yolk, 200-250 ml water, the vanilla extract, some grated lemon zest and finally the activated yeast. Knead by hand or machine. If the dough is too sticky add a little flour; if too dry, loosen it with a little oat milk.
+3. Cover the kneaded dough with a clean tea towel and leave in a warm, draught-free place until doubled (30-45 minutes).
+4. Knead the risen dough lightly on a floured surface and divide into 3 pieces. Knead each piece, shape into a ball, cover with a clean tea towel and rest for 10 minutes.
+5. Roll out each ball, brush with olive oil and spread with the cocoa powder mixed with the rest of the honey. Roll each up from the long side, lightly wetting the edge so the dough sticks.
+6. Twist each roll, then braid the 3 strands together. Place the braid in a loaf tin lined with baking paper, cover with a clean tea towel and rest for 20 minutes.
+7. Brush the loaf with a little oat milk before baking, then bake in an oven preheated to 165°C for 45-50 minutes.
+8. Once golden brown, leave it in the switched-off oven with the door open for 5 minutes. Then lift it carefully out of the tin and cool on a rack.

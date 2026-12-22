@@ -1,0 +1,306 @@
+---
+title: Beetroot and Red Lentil Dahl
+description: A vivid, creamy red lentil and beetroot dahl simmered in coconut milk and spices, served with brown basmati rice and fresh coriander.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13387_1788015985825_beetroot-red-lentil-dal_49cc794b.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13387-ceklas-voeroeslencse-dahl-szines-indiai-egytaletel
+author: Kifli Kukták
+servings: 4
+prepTime: PT10M
+cookTime: PT25M
+totalTime: PT35M
+cuisine: Indian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 250 g red lentils, dry
+    group: Base
+    quantity: 250
+    unit: g
+    item: red lentils
+    note: dry
+    grams: 250
+    fdcId: 174284
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 300 g beetroot
+    group: Base
+    quantity: 300
+    unit: g
+    item: beetroot
+    grams: 300
+    fdcId: 169145
+    matchConfidence: high
+    cooking: boiled
+  - raw: 400 ml reduced-fat coconut milk
+    group: Base
+    quantity: 400
+    unit: ml
+    item: reduced-fat coconut milk
+    grams: 405.8
+    milliliters: 400
+    fdcId: 9000104
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 onion
+    group: Base
+    quantity: 1
+    item: onion
+    grams: 150
+    fdcId: 170000
+    matchConfidence: high
+    cooking: fried
+  - raw: 4 cloves garlic
+    group: Base
+    quantity: 4
+    unit: cloves
+    item: garlic
+    grams: 12
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 20 g fresh ginger
+    group: Base
+    quantity: 20
+    unit: g
+    item: fresh ginger
+    grams: 20
+    fdcId: 169231
+    matchConfidence: high
+    cooking: fried
+  - raw: 500 ml vegetable broth
+    group: Base
+    quantity: 500
+    unit: ml
+    item: vegetable broth
+    grams: 467.1
+    milliliters: 500
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 tbsp extra virgin olive oil
+    group: Spices and fat
+    quantity: 2
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tbsp curry powder
+    group: Spices and fat
+    quantity: 1
+    unit: tbsp
+    item: curry powder
+    grams: 6
+    milliliters: 14.7868
+    fdcId: 170924
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tsp ground turmeric
+    group: Spices and fat
+    quantity: 1
+    unit: tsp
+    item: ground turmeric
+    grams: 3
+    milliliters: 4.92892
+    fdcId: 172231
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tsp ground cumin
+    group: Spices and fat
+    quantity: 1
+    unit: tsp
+    item: ground cumin
+    grams: 2.1
+    milliliters: 4.92892
+    fdcId: 170923
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tsp salt
+    group: Spices and fat
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 10 g coriander, fresh
+    group: To serve
+    quantity: 10
+    unit: g
+    item: coriander
+    note: fresh
+    grams: 10
+    fdcId: 84003192
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp lemon juice
+    group: To serve
+    quantity: 1
+    unit: tbsp
+    item: lemon juice
+    grams: 15.3
+    milliliters: 14.7868
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 320 g brown basmati rice, dry
+    group: Side
+    quantity: 320
+    unit: g
+    item: brown basmati rice
+    note: dry
+    grams: 320
+    fdcId: 83110866
+    matchConfidence: high
+    cooking: boiled
+  - raw: 800 ml water
+    group: Side
+    quantity: 800
+    unit: ml
+    item: water
+    grams: 801.4
+    milliliters: 800
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 717
+    energyKj: 3001
+    protein_g: 25.5
+    fat_g: 19.9
+    satFat_g: 9.4
+    carbs_g: 115.1
+    fiber_g: 13.5
+    sugar_g: 10
+    sodium_mg: 989
+    availableCarb_g: 101.6
+  glycemic:
+    gi: 55
+    gl: 55
+    giBand: low
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 88
+  nutriScore:
+    grade: B
+    points: 2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.5
+  balance:
+    score: 3
+    band: low
+    nrf: 21.6
+    nr: 34.3
+    lim: 12.7
+    penalties:
+      satFat: 6.6
+      freeSugar: 0.1
+      sodium: 6
+    coverage: 1
+    energySources:
+      - name: "brown basmati rice"
+        pct: 39
+      - name: "red lentils"
+        pct: 31
+      - name: "reduced-fat coconut milk"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 142
+    copper: 117
+    iron: 52
+    thiamin: 43
+    niacin: 43
+    magnesium: 41
+    phosphorus: 39
+    zinc: 38
+    folate: 37
+    selenium: 28
+    vitB6: 25
+    pantothenicAcid: 22
+    potassium: 20
+    vitK: 17
+    vitE: 15
+    vitC: 10
+    riboflavin: 10
+  processing:
+    minimallyProcessedPct: 88
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 16.367
+    ratios:
+      oligos: 15.448
+      fructose: 1.455
+      polyols: 0.384
+      lactose: 0
+    perServing:
+      fructan_g: 2.658
+      gos_g: 0.762
+      excessFructose_g: 0.218
+      lactose_g: 0
+      sorbitol_g: 0.077
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Finely chop the onion, garlic and fresh ginger. Peel the beetroot and cut it into small cubes of about 1 cm (or coarsely grate it to cook faster). Rinse the red lentils in cold water.
+2. Put the brown basmati rice on to cook in twice its volume of lightly salted water, cover and simmer until tender (brown rice needs about 30–35 minutes), then set aside, covered.
+3. Heat the olive oil in a deep frying pan or saucepan over medium heat. Add the chopped onion and cook for 4–5 minutes until translucent.
+4. Stir in the grated garlic and ginger, then add the curry powder, turmeric and ground cumin. Fry for 1 minute, stirring constantly, until the spices release their aroma.
+5. Add the diced beetroot and the rinsed lentils. Pour in the vegetable broth and the coconut milk and add the salt.
+6. Bring to the boil, then lower the heat, cover and simmer for about 20–25 minutes, until the beetroot is tender and the lentils have cooked down to a creamy texture. If it gets too thick, loosen it with a little water or broth.
+7. Off the heat, stir in the lemon juice and season with more salt to taste. Serve with the warm brown basmati rice and scatter generously with chopped fresh coriander.
+
+## Tips
+
+- Grated beetroot shortens the cooking time to 15 minutes and makes the dahl even silkier.
+- It keeps for 3 days covered in the fridge, and the flavours are even better the next day.

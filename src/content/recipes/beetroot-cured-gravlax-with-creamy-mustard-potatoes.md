@@ -1,0 +1,276 @@
+---
+title: Beetroot-Cured Gravlax with Creamy Mustard Potatoes
+description: Salmon cured for two days with salt, honey, orange, beetroot juice and dill, sliced paper-thin and served with roast baby potatoes in a creamy mustard sauce.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12103_1777042817619_beetroot-cured-gravlax-with-mustard-cream-potatoes_a59af791.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12103-gravad-lax-ceklaval-pacolt-lazac-kremes-burgonyaval
+  kcalPerServing: 520
+author: Kifli Kukták
+servings: 1
+prepTime: PT15M
+cookTime: PT20M
+totalTime: PT35M
+cuisine: Scandinavian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 200 g salmon fillet
+    group: Main ingredients
+    quantity: 200
+    unit: g
+    item: salmon fillet
+    grams: 200
+    fdcId: 169813
+    matchConfidence: high
+    cooking: raw
+  - raw: 10 ml beetroot juice
+    group: Main ingredients
+    quantity: 10
+    unit: ml
+    item: beetroot juice
+    grams: 10.4
+    milliliters: 10
+    fdcId: 9000138
+    matchConfidence: high
+    eatenFraction: 0.2
+    cooking: raw
+  - raw: 200 g baby potatoes
+    group: Main ingredients
+    quantity: 200
+    unit: g
+    item: baby potatoes
+    grams: 200
+    fdcId: 170026
+    matchConfidence: medium
+    cooking: baked
+  - raw: 50 ml plant-based cooking cream
+    group: Main ingredients
+    quantity: 50
+    unit: ml
+    item: plant-based cooking cream
+    grams: 50
+    milliliters: 50
+    fdcId: 82011214
+    matchConfidence: high
+    cooking: boiled
+  - raw: ¾ tbsp extra virgin olive oil
+    group: Main ingredients
+    quantity: 0.75
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 11
+    milliliters: 11.0901
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tsp Dijon mustard
+    group: Main ingredients
+    quantity: 1
+    unit: tsp
+    item: Dijon mustard
+    grams: 5
+    milliliters: 4.92892
+    fdcId: 172234
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp wholegrain mustard
+    group: Main ingredients
+    quantity: 1
+    unit: tsp
+    item: wholegrain mustard
+    grams: 5
+    milliliters: 4.92892
+    fdcId: 83170365
+    matchConfidence: high
+    cooking: boiled
+  - raw: ½ tsp honey
+    group: Main ingredients
+    quantity: 0.5
+    unit: tsp
+    item: honey
+    grams: 3
+    milliliters: 2.46446
+    fdcId: 169640
+    matchConfidence: high
+    eatenFraction: 0.2
+    cooking: raw
+  - raw: 13 g dill, fresh
+    group: Main ingredients
+    quantity: 13
+    unit: g
+    item: dill
+    note: fresh
+    grams: 13
+    fdcId: 172233
+    matchConfidence: high
+    cooking: raw
+  - raw: ¾ tbsp extra virgin olive oil
+    group: Main ingredients
+    quantity: 0.75
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 9
+    milliliters: 11.0901
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 80 ml orange juice
+    group: Main ingredients
+    quantity: 80
+    unit: ml
+    item: orange juice
+    grams: 83.9
+    milliliters: 80
+    fdcId: 169098
+    matchConfidence: high
+    eatenFraction: 0.2
+    cooking: raw
+  - raw: 1 pinch ground black pepper
+    group: Main ingredients
+    quantity: 1
+    unit: pinch
+    item: ground black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tbsp coarse sea salt
+    group: Pantry staples
+    quantity: 1
+    unit: tbsp
+    item: coarse sea salt
+    grams: 18
+    milliliters: 14.7868
+    fdcId: 94402918
+    matchConfidence: medium
+    eatenFraction: 0.3
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 1123
+    energyKj: 4698
+    protein_g: 128.2
+    fat_g: 51.2
+    satFat_g: 8.9
+    carbs_g: 39.9
+    fiber_g: 4.7
+    sugar_g: 5.4
+    sodium_mg: 2332
+    availableCarb_g: 35.1
+  glycemic:
+    gi: 51
+    gl: 17
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 95
+  nutriScore:
+    grade: B
+    points: 2
+    category: general
+    version: "2023"
+    coverage: 0.99
+  inflammation:
+    score: -0.7
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.01
+  balance:
+    score: 5
+    band: moderate
+    nrf: 35.9
+    nr: 49.2
+    lim: 13.4
+    penalties:
+      satFat: 4
+      freeSugar: 0.4
+      sodium: 9
+    coverage: 0.99
+    energySources:
+      - name: "salmon fillet"
+        pct: 61
+      - name: "extra virgin olive oil"
+        pct: 16
+      - name: "baby potatoes"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB12: 1508
+    niacin: 299
+    selenium: 282
+    vitB6: 133
+    pantothenicAcid: 124
+    phosphorus: 118
+    thiamin: 97
+    riboflavin: 92
+    choline: 86
+    copper: 68
+    potassium: 64
+    vitC: 57
+    vitE: 55
+    magnesium: 45
+    manganese: 32
+    zinc: 30
+    iron: 29
+    folate: 20
+    vitA: 16
+    vitK: 16
+    calcium: 15
+  processing:
+    minimallyProcessedPct: 31.5
+    ultraProcessedPct: 6.8
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.478
+    ratios:
+      oligos: 1.149
+      fructose: 0.656
+      polyols: 0.002
+      lactose: 0
+    perServing:
+      fructan_g: 0.059
+      gos_g: 0.171
+      excessFructose_g: 0.098
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Rub the salmon with the coarse sea salt and the honey. Pour over the orange juice and the beetroot juice. Scatter generously with chopped fresh dill, then wrap tightly in cling film. Put it in the fridge and leave to cure for at least 2 days.
+2. Wash the potatoes, halve them and toss with the olive oil, salt and pepper. Roast in an oven at 200°C for about 20 minutes, until golden and tender.
+3. Heat the olive oil in a frying pan, add the Dijon and wholegrain mustard, then pour in the plant-based cooking cream. Simmer briefly until you have a creamy sauce. Toss in the roast potatoes and a little fresh dill, then warm through gently.
+4. Take the cured salmon out of the film, wipe off the excess cure and slice it paper-thin. Serve beside the warm mustard potatoes.
+
+## Tips
+
+- Weigh the salmon down in the fridge (for example with a heavier dish) so the cure penetrates the flesh even better.

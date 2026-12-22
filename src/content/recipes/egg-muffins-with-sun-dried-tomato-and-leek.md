@@ -1,0 +1,214 @@
+---
+title: Egg Muffins with Sun-Dried Tomato and Leek
+description: Baked egg cups with sautéed and fresh leek, sun-dried tomatoes, paprika and parsley.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12522_1777217233095_egg-muffins-with-sun-dried-tomatoes-and-leeks_645300e4.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12522-tojasos-muffin-aszalt-paradicsommal-es-porehagymaval-egeszseges-reggeli
+author: Kifli Kukták
+servings: 6
+prepTime: PT15M
+cookTime: PT30M
+totalTime: PT45M
+cuisine: European
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 10 eggs
+    quantity: 10
+    item: eggs
+    grams: 500
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 medium leek
+    quantity: 1
+    unit: medium
+    item: leek
+    grams: 150
+    fdcId: 169246
+    matchConfidence: high
+    cooking: baked
+  - raw: 210 g sun-dried tomatoes in oil, drained
+    quantity: 210
+    unit: g
+    item: sun-dried tomatoes in oil
+    note: drained
+    grams: 210
+    fdcId: 169384
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp sweet paprika
+    quantity: 1
+    unit: tsp
+    item: sweet paprika
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 171329
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 pinch ground nutmeg
+    quantity: 1
+    unit: pinch
+    item: ground nutmeg
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 171326
+    matchConfidence: medium
+    cooking: baked
+  - raw: 15 g parsley, fresh
+    quantity: 15
+    unit: g
+    item: parsley
+    note: fresh
+    grams: 15
+    fdcId: 170416
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tbsp extra virgin olive oil
+    quantity: 1
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 pinch salt
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 pinch ground black pepper
+    quantity: 1
+    unit: pinch
+    item: ground black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 231
+    energyKj: 966
+    protein_g: 12.7
+    fat_g: 15.3
+    satFat_g: 3.6
+    carbs_g: 12.7
+    fiber_g: 2.7
+    sugar_g: 8.5
+    sodium_mg: 244
+    availableCarb_g: 10
+  glycemic:
+    gi: 49
+    gl: 5
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.6
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 7
+    band: high
+    nrf: 59.2
+    nr: 71.5
+    lim: 12.4
+    penalties:
+      satFat: 7.8
+      freeSugar: 0
+      sodium: 4.6
+    coverage: 1
+    energySources:
+      - name: "eggs"
+        pct: 52
+      - name: "sun-dried tomatoes in oil"
+        pct: 32
+      - name: "extra virgin olive oil"
+        pct: 9
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 49
+    vitK: 46
+    vitC: 43
+    riboflavin: 39
+    choline: 36
+    copper: 29
+    vitB12: 25
+    pantothenicAcid: 24
+    vitA: 22
+    vitB6: 18
+    iron: 18
+    phosphorus: 18
+    potassium: 16
+    vitE: 15
+    manganese: 14
+    folate: 13
+    zinc: 13
+    magnesium: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 9.536
+    ratios:
+      oligos: 6.765
+      fructose: 5.534
+      polyols: 0.007
+      lactose: 0
+    perServing:
+      fructan_g: 1.311
+      gos_g: 0.042
+      excessFructose_g: 0.83
+      lactose_g: 0
+      sorbitol_g: 0.001
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Heat the oven to 180 °C (top and bottom heat). Trim the leek and slice it into rings. Fry two-thirds of it in 1 tbsp olive oil until golden; set the rest aside. Drain the sun-dried tomatoes well (blot off the excess oil with kitchen paper) and cut them into strips.
+2. Crack all the eggs into a bowl and add the fried and raw leek, paprika, nutmeg and sun-dried tomatoes. Season with salt and pepper, going easy on the salt as the tomatoes can be salty. Finally stir in the chopped parsley.
+3. Line a muffin tin with 12 paper cases (or brush it with oil), divide the mixture among them and bake for 25–30 minutes. Serve warm or cold.
+
+## Tips
+
+- To make them more filling, stir a little grated cheese into the mixture.

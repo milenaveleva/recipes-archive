@@ -1,0 +1,312 @@
+---
+title: Körözött-Stuffed Lángos
+description: Crisp Hungarian fried dough half-moons stuffed with a creamy körözött filling of sheep's curd, quark, cheese, paprika, caraway and red onion.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_14532_1791979696973_korozott-stuffed-fried-langos_4576cf72.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/14532-koeroezoettes-toeltoett-langos-ropogos-hazi-langos-kremes-juhturos-sajttoeltelekkel
+author: Kifli Kukták
+servings: 4
+prepTime: PT40M
+cookTime: PT20M
+totalTime: PT1H
+cuisine: Hungarian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 500 g whole-wheat flour
+    group: Dough
+    quantity: 500
+    unit: g
+    item: whole-wheat flour
+    grams: 500
+    fdcId: 89000111
+    matchConfidence: high
+    cooking: fried
+  - raw: 25 g fresh yeast
+    group: Dough
+    quantity: 25
+    unit: g
+    item: fresh yeast
+    grams: 25
+    fdcId: 83170379
+    matchConfidence: high
+    cooking: fried
+  - raw: 7.5 g honey
+    group: Dough
+    quantity: 7.5
+    unit: g
+    item: honey
+    grams: 7.5
+    fdcId: 169640
+    matchConfidence: high
+    cooking: fried
+  - raw: 250 ml oat milk, unsweetened
+    group: Dough
+    quantity: 250
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 257
+    milliliters: 250
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 tsp salt
+    group: Dough
+    quantity: 2
+    unit: tsp
+    item: salt
+    grams: 12
+    milliliters: 9.85784
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: fried
+  - raw: 125 ml lukewarm water
+    group: Dough
+    quantity: 125
+    unit: ml
+    item: lukewarm water
+    grams: 125.2
+    milliliters: 125
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: fried
+  - raw: 200 g sheep's curd cheese (juhtúró)
+    group: Körözött cheese filling
+    quantity: 200
+    unit: g
+    item: sheep's curd cheese
+    note: juhtúró
+    grams: 200
+    fdcId: 87000108
+    matchConfidence: medium
+    cooking: fried
+    proxyOk: true
+  - raw: 150 g quark (túró)
+    group: Körözött cheese filling
+    quantity: 150
+    unit: g
+    item: quark
+    note: túró
+    grams: 150
+    fdcId: 91000076
+    matchConfidence: high
+    cooking: fried
+  - raw: 150 g Trappista cheese, grated
+    group: Körözött cheese filling
+    quantity: 150
+    unit: g
+    item: Trappista cheese
+    note: grated
+    grams: 150
+    fdcId: 87000109
+    matchConfidence: medium
+    cooking: fried
+    proxyOk: true
+  - raw: 3 tbsp extra virgin olive oil
+    group: Körözött cheese filling
+    quantity: 3
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 40.5
+    milliliters: 44.3604
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 60 g plant-based sour cream
+    group: Körözött cheese filling
+    quantity: 60
+    unit: g
+    item: plant-based sour cream
+    grams: 60
+    fdcId: 82019693
+    matchConfidence: medium
+    cooking: fried
+  - raw: 2 tsp sweet paprika
+    group: Körözött cheese filling
+    quantity: 2
+    unit: tsp
+    item: sweet paprika
+    grams: 4.5
+    milliliters: 9.85784
+    fdcId: 171329
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tsp ground caraway
+    group: Körözött cheese filling
+    quantity: 1
+    unit: tsp
+    item: ground caraway
+    grams: 2.1
+    milliliters: 4.92892
+    fdcId: 170918
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 red onion
+    group: Körözött cheese filling
+    quantity: 1
+    item: red onion
+    grams: 100
+    fdcId: 89034234
+    matchConfidence: high
+    cooking: fried
+  - raw: 500 ml sunflower oil, for deep-frying
+    group: For frying and serving
+    quantity: 500
+    unit: ml
+    item: sunflower oil
+    note: for deep-frying
+    grams: 460.7
+    milliliters: 500
+    fdcId: 81014026
+    matchConfidence: high
+    eatenFraction: 0.1
+    cooking: fried
+  - raw: 2 cloves garlic
+    group: For frying and serving
+    quantity: 2
+    unit: cloves
+    item: garlic
+    grams: 6
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 1028
+    energyKj: 4301
+    protein_g: 42.1
+    fat_g: 53.5
+    satFat_g: 20.9
+    carbs_g: 101.2
+    fiber_g: 13.7
+    sugar_g: 8.1
+    sodium_mg: 2404
+    availableCarb_g: 87.6
+  glycemic:
+    gi: 68
+    gl: 59
+    giBand: medium
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 96
+  nutriScore:
+    grade: D
+    points: 14
+    category: general
+    version: "2023"
+    coverage: 0.98
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.2
+  balance:
+    score: 2
+    band: poor
+    nrf: 14.1
+    nr: 34.9
+    lim: 20.8
+    penalties:
+      satFat: 10.3
+      freeSugar: 0.3
+      sodium: 10.2
+    coverage: 0.98
+    energySources:
+      - name: "whole-wheat flour"
+        pct: 42
+      - name: "Trappista cheese"
+        pct: 14
+      - name: "sheep's curd cheese"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitE: 53
+    magnesium: 47
+    calcium: 45
+    riboflavin: 44
+    iron: 42
+    vitB12: 33
+    phosphorus: 33
+    zinc: 29
+    selenium: 25
+    potassium: 19
+    vitA: 17
+    vitB6: 14
+    pantothenicAcid: 11
+    copper: 11
+    manganese: 10
+  processing:
+    minimallyProcessedPct: 69.1
+    ultraProcessedPct: 3.4
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 13.761
+    ratios:
+      oligos: 12.675
+      fructose: 0.979
+      polyols: 0.025
+      lactose: 1.167
+    perServing:
+      fructan_g: 2.59
+      gos_g: 0.568
+      excessFructose_g: 0.147
+      lactose_g: 1.167
+      sorbitol_g: 0.005
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Warm the oat milk, add the honey and crumble in the fresh yeast, then leave it to activate for 5–10 minutes.
+2. Weigh the flour and salt into a large bowl. Pour in the yeasted milk and, as needed, about 100–150 ml lukewarm water, and knead into a soft, elastic, bubbly lángos dough.
+3. Brush the top of the dough thinly with a little oil, cover with a clean tea towel and leave in a warm place for about 45–50 minutes until doubled in size.
+4. In a mixing bowl, mash the sheep's curd cheese and the quark with a fork together with the softened olive oil and the sour cream until creamy and smooth.
+5. Stir in the paprika, the ground caraway, the very finely chopped red onion and the grated Trappista cheese. Mix well, then chill until filling so the flavours come together.
+6. Turn the risen dough onto an oiled surface and divide it into 4–6 equal balls. Leave them to rest for another 10 minutes.
+7. With oiled hands, stretch the balls into rounds, taking care not to tear the middle. Pile a generous amount of the körözött filling onto one half of each round, then fold the other half over into a half-moon. Press the edges firmly together so the filling cannot leak during frying.
+8. In a deep frying pan or saucepan, heat the sunflower oil to about 175–180 °C. Carefully slide in the stuffed lángos and fry for about 2–3 minutes per side until golden brown and crisp.
+9. Lift them onto kitchen paper to drain the excess oil and serve hot, rubbed with a halved garlic clove if you like.
+
+## Tips
+
+- Shape the lángos with oiled hands rather than flour, because excess flour burns in the hot oil.
+- Seal the edges firmly with your fingertips or the tines of a fork so the creamy filling stays inside during frying.
+- Sheep's curd cheese is salty, so the filling needs no extra salt; the sweetness of the red onion and the caraway balance it well.

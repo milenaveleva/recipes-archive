@@ -1,0 +1,248 @@
+---
+title: Creamy Pointed Cabbage Penne with Ricotta and Lemon
+description: Whole-wheat penne tossed with pan-fried, lightly caramelised pointed cabbage, garlic and chilli, brought together into a silky sauce with ricotta, lemon, Parmesan and starchy pasta water.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_14438_1791594447934_creamy-pointed-cabbage-penne-with-ricotta-and-lemon_22cf5ea8.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/14438-kremes-hegyes-kaposztas-penne-ricottaval-es-citrommal
+author: Kifli Kukták
+servings: 2
+prepTime: PT10M
+cookTime: PT10M
+totalTime: PT20M
+cuisine: Italian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 1 pointed cabbage (about 600 g)
+    group: Main ingredients
+    quantity: 1
+    item: pointed cabbage
+    note: about 600 g
+    grams: 600
+    fdcId: 86001751
+    matchConfidence: high
+    cooking: fried
+  - raw: 160 g whole-wheat penne, dry
+    group: Main ingredients
+    quantity: 160
+    unit: g
+    item: whole-wheat penne
+    note: dry
+    grams: 160
+    fdcId: 169738
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 150 g ricotta
+    group: Main ingredients
+    quantity: 150
+    unit: g
+    item: ricotta
+    grams: 150
+    fdcId: 170851
+    matchConfidence: medium
+    cooking: raw
+  - raw: 3 cloves garlic
+    group: Main ingredients
+    quantity: 3
+    unit: cloves
+    item: garlic
+    grams: 9
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 organic lemon, zest and 2 tbsp juice
+    group: Main ingredients
+    quantity: 1
+    item: organic lemon
+    note: zest and 2 tbsp juice
+    grams: 32
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 3 tbsp extra virgin olive oil
+    group: Pantry basics
+    quantity: 3
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 40.5
+    milliliters: 44.3604
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 pinch salt
+    group: Pantry basics
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 pinch ground black pepper
+    group: Pantry basics
+    quantity: 1
+    unit: pinch
+    item: ground black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 pinch chilli flakes
+    group: Pantry basics
+    quantity: 1
+    unit: pinch
+    item: chilli flakes
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170932
+    matchConfidence: high
+    cooking: fried
+  - raw: 40 g Parmesan, grated
+    group: To serve
+    quantity: 40
+    unit: g
+    item: Parmesan
+    note: grated
+    grams: 40
+    fdcId: 173431
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 728
+    energyKj: 3046
+    protein_g: 29.3
+    fat_g: 35.8
+    satFat_g: 11.4
+    carbs_g: 80.7
+    fiber_g: 12.7
+    sugar_g: 11.6
+    sodium_mg: 527
+    availableCarb_g: 67.6
+  glycemic:
+    gi: 42
+    gl: 29
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 76
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.21
+  balance:
+    score: 5
+    band: moderate
+    nrf: 36.6
+    nr: 47.7
+    lim: 11.1
+    penalties:
+      satFat: 7.9
+      freeSugar: 0.1
+      sodium: 3.1
+    coverage: 1
+    energySources:
+      - name: "whole-wheat penne"
+        pct: 39
+      - name: "extra virgin olive oil"
+        pct: 25
+      - name: "ricotta"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 134
+    manganese: 124
+    vitC: 85
+    vitK: 52
+    copper: 50
+    phosphorus: 49
+    calcium: 43
+    riboflavin: 42
+    vitB6: 40
+    folate: 38
+    vitB12: 38
+    zinc: 36
+    magnesium: 35
+    niacin: 34
+    pantothenicAcid: 30
+    thiamin: 26
+    vitE: 24
+    potassium: 22
+    iron: 19
+    vitA: 16
+  processing:
+    minimallyProcessedPct: 73.1
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 6.163
+    ratios:
+      oligos: 4.741
+      fructose: 0.511
+      polyols: 2.101
+      lactose: 0.233
+    perServing:
+      fructan_g: 0.936
+      gos_g: 0.068
+      excessFructose_g: 0.077
+      lactose_g: 0.233
+      sorbitol_g: 0.42
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Put a large pan of generously salted water on to boil for the pasta.
+2. Halve the pointed cabbage, remove the core, then cut it into thin, fine strips. Peel the garlic and slice thinly. Wash the lemon well, finely grate its zest and squeeze the juice.
+3. When the water boils, add the penne and cook 1–2 minutes less than the packet time so it stays pleasantly al dente.
+4. Meanwhile heat the olive oil in a large, deep frying pan over medium heat. Add the sliced garlic and the chilli flakes and fry for 30–60 seconds until fragrant (take care it does not burn).
+5. Add the shredded cabbage, sprinkle with a pinch of salt and freshly ground black pepper. Fry over higher heat for 4–5 minutes, stirring often, until the cabbage softens and is nicely browned and caramelised in places.
+6. Before draining the pasta, scoop out 150–200 ml of the starchy cooking water. Drain the penne and tip it straight into the pan with the fried cabbage.
+7. Take the pan off the heat, spoon in the 150 g ricotta, and add the grated lemon zest, 1–2 tablespoons fresh lemon juice, half of the grated Parmesan and about 100 ml pasta water. Toss well until the ricotta emulsifies with the water and Parmesan into a silky, creamy sauce that coats the pasta.
+8. If needed, add a few more spoonfuls of cooking water to get a perfectly silky texture. Serve warm in deep plates, sprinkled with the remaining Parmesan, extra lemon zest and freshly ground black pepper to taste.
+
+## Tips
+
+- Pointed cabbage is naturally sweeter and has much softer leaves than white cabbage, so it cooks through in the pan in moments without blanching.
+- The secret of the sauce is the starchy pasta water: stir the ricotta and Parmesan in with the warm water off the heat so it does not split, and you get an irresistibly silky sauce.

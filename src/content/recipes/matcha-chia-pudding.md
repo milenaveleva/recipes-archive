@@ -1,0 +1,201 @@
+---
+title: Matcha Chia Pudding
+description: An overnight chia pudding made with matcha, coconut milk and honey, topped with fresh raspberries.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12079_1777041890541_matcha-chia-pudding-with-fresh-raspberries_60572b02.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12079-matcha-chia-puding-egeszseges-reggeli
+  kcalPerServing: 245
+author: Kifli Kukták
+servings: 4
+cuisine: Japanese
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 2 tbsp matcha powder
+    group: Ingredients
+    quantity: 2
+    unit: tbsp
+    item: matcha powder
+    grams: 12
+    milliliters: 29.5736
+    fdcId: 81016035
+    matchConfidence: high
+    cooking: raw
+  - raw: 350 ml water
+    group: Ingredients
+    quantity: 350
+    unit: ml
+    item: water
+    grams: 350.6
+    milliliters: 350
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 100 g chia seeds
+    group: Ingredients
+    quantity: 100
+    unit: g
+    item: chia seeds
+    grams: 100
+    fdcId: 84008209
+    matchConfidence: high
+    cooking: raw
+  - raw: 250 ml reduced-fat coconut milk
+    group: Ingredients
+    quantity: 250
+    unit: ml
+    item: reduced-fat coconut milk
+    grams: 253.6
+    milliliters: 250
+    fdcId: 9000104
+    matchConfidence: high
+    cooking: raw
+  - raw: 3 tbsp honey
+    group: Ingredients
+    quantity: 3
+    unit: tbsp
+    item: honey
+    grams: 63
+    milliliters: 44.3604
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp vanilla extract
+    group: Ingredients
+    quantity: 1
+    unit: tsp
+    item: vanilla extract
+    grams: 4.2
+    milliliters: 4.92892
+    fdcId: 173471
+    matchConfidence: high
+    cooking: raw
+  - raw: 100 g fresh raspberries
+    group: Ingredients
+    quantity: 100
+    unit: g
+    item: fresh raspberries
+    grams: 100
+    fdcId: 167755
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 236
+    energyKj: 986
+    protein_g: 6.6
+    fat_g: 14.2
+    satFat_g: 5.6
+    carbs_g: 27.3
+    fiber_g: 11.9
+    sugar_g: 15
+    sodium_mg: 4
+    availableCarb_g: 15.4
+  glycemic:
+    gi: 52
+    gl: 8
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 84
+  nutriScore:
+    grade: B
+    points: 2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.7
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 5
+    band: moderate
+    nrf: 39.2
+    nr: 62.1
+    lim: 23
+    penalties:
+      satFat: 11.9
+      freeSugar: 11
+      sodium: 0.1
+    coverage: 1
+    energySources:
+      - name: "chia seeds"
+        pct: 49
+      - name: "reduced-fat coconut milk"
+        pct: 21
+      - name: "honey"
+        pct: 20
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 74
+    manganese: 63
+    copper: 59
+    magnesium: 25
+    phosphorus: 20
+    iron: 19
+    zinc: 17
+    folate: 16
+    niacin: 15
+    calcium: 13
+    vitC: 10
+  processing:
+    minimallyProcessedPct: 78.8
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 7.258
+    ratios:
+      oligos: 1.62
+      fructose: 6.266
+      polyols: 0.182
+      lactose: 0
+    perServing:
+      fructan_g: 0.241
+      gos_g: 0.236
+      excessFructose_g: 0.94
+      lactose_g: 0
+      sorbitol_g: 0.048
+      mannitol_g: 0.025
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Pour 350 ml water into a bowl, add the matcha powder and whisk thoroughly with a hand whisk until free of lumps.
+2. Stir in the coconut milk, honey, vanilla extract and chia seeds. Mix well, then leave in the fridge for at least 6 hours, ideally overnight.
+3. Before serving, stir the thickened pudding again, divide it between glasses and top with fresh raspberries.
+
+## Tips
+
+- For an even creamier texture, replace part of the coconut milk with thicker coconut cream.

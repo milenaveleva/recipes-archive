@@ -1,0 +1,244 @@
+---
+title: Hazelnut Cream Cheese Rolls
+description: Soft whole-wheat yeast rolls swirled with a hazelnut, cocoa and cream cheese filling.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_11913_1777033888289_chocolate-hazelnut-swirl-rolls_5d951348.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/11913-csokolades-mogyorokremes-csigak-puha-es-kremes-desszert
+author: Kifli Kukták
+servings: 12
+prepTime: PT20M
+cookTime: PT32M
+totalTime: PT52M
+cuisine: International
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 150 ml oat milk, unsweetened
+    group: Dough
+    quantity: 150
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 155
+    milliliters: 150
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: baked
+  - raw: 1.5 tbsp extra virgin olive oil
+    group: Dough
+    quantity: 1.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 20.3
+    milliliters: 22.1802
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 42 g fresh yeast
+    group: Dough
+    quantity: 42
+    unit: g
+    item: fresh yeast
+    grams: 42
+    fdcId: 81017082
+    matchConfidence: medium
+    cooking: baked
+  - raw: 300 g whole-wheat flour
+    group: Dough
+    quantity: 300
+    unit: g
+    item: whole-wheat flour
+    grams: 300
+    fdcId: 89000111
+    matchConfidence: high
+    cooking: baked
+  - raw: 80 g honey
+    group: Dough
+    quantity: 80
+    unit: g
+    item: honey
+    grams: 80
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 pinch salt
+    group: Dough
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+  - raw: 250 g plain hazelnut butter
+    group: Filling
+    quantity: 250
+    unit: g
+    item: plain hazelnut butter
+    grams: 250
+    fdcId: 170581
+    matchConfidence: medium
+    cooking: baked
+    proxyOk: true
+  - raw: 2 tbsp cocoa powder, unsweetened
+    group: Filling
+    quantity: 2
+    unit: tbsp
+    item: cocoa powder
+    note: unsweetened
+    grams: 10
+    milliliters: 29.5736
+    fdcId: 169593
+    matchConfidence: medium
+    cooking: baked
+  - raw: 250 g cream cheese
+    group: Filling
+    quantity: 250
+    unit: g
+    item: cream cheese
+    grams: 250
+    fdcId: 173418
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 egg
+    group: Glaze
+    quantity: 1
+    item: egg
+    grams: 50
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tbsp water
+    group: Glaze
+    quantity: 1
+    unit: tbsp
+    item: water
+    grams: 14.8
+    milliliters: 14.7868
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 343
+    energyKj: 1435
+    protein_g: 9.4
+    fat_g: 22.5
+    satFat_g: 5.6
+    carbs_g: 29.8
+    fiber_g: 5.1
+    sugar_g: 8.1
+    sodium_mg: 89
+    availableCarb_g: 24.7
+  glycemic:
+    gi: 63
+    gl: 16
+    giBand: medium
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 89
+  nutriScore:
+    grade: C
+    points: 9
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0
+    band: neutral
+    method: fii v5
+  balance:
+    score: 3
+    band: low
+    nrf: 20.4
+    nr: 32.9
+    lim: 12.5
+    penalties:
+      satFat: 8.2
+      freeSugar: 3.2
+      sodium: 1.1
+    coverage: 1
+    energySources:
+      - name: "plain hazelnut butter"
+        pct: 38
+      - name: "whole-wheat flour"
+        pct: 25
+      - name: "cream cheese"
+        pct: 21
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 59
+    copper: 46
+    vitE: 26
+    folate: 22
+    thiamin: 17
+    magnesium: 17
+    iron: 13
+    riboflavin: 12
+  processing:
+    minimallyProcessedPct: 77.2
+    ultraProcessedPct: 1.7
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 3.59
+    ratios:
+      oligos: 1.824
+      fructose: 2.307
+      polyols: 0
+      lactose: 0.743
+    perServing:
+      fructan_g: 0.427
+      gos_g: 0.119
+      excessFructose_g: 0.346
+      lactose_g: 0.743
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Preheat the oven to 175 °C. Line a baking dish of about 30 × 25 cm with baking paper.
+2. In a large bowl, mix the flour with the oat milk, the olive oil, the honey, the yeast and a pinch of salt. Knead into a smooth dough by hand or in a stand mixer (medium speed) for about 5–10 minutes.
+3. On a floured surface, roll the dough out into a rectangle of about 30 × 40 cm.
+4. In a small bowl, mix the hazelnut butter, the cocoa powder and the cream cheese. Spread the filling over the dough, leaving a 1–2 cm strip clear along one long side.
+5. Roll the dough up from the long side, then cut it into 12 equal pieces. Arrange the rolls in the prepared dish.
+6. Beat the egg with the water in a glass and brush the tops of the rolls with it.
+7. Bake at 170–175 °C for about 30–32 minutes until golden brown. Serve warm or cold.
+
+## Tips
+
+- Drizzle with a little honey before serving for an even sweeter treat.

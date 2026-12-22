@@ -1,0 +1,240 @@
+---
+title: Hungarian Bread Pudding with Apple and Quark (Máglyarakás)
+description: Layers of whole-wheat rolls soaked in sweet oat-milk custard with grated cinnamon apple and a vanilla quark and raisin filling, crowned with a honey meringue.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_11159_1775652095277_hungarian-bread-pudding-with-apples-and-curd-cheese_7d769371.png
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/11159-maglyarakas-almaval-es-turoval
+  kcalPerServing: 1185
+author: Kifli Kukták
+servings: 4
+prepTime: PT20M
+cookTime: PT40M
+totalTime: PT1H
+cuisine: Hungarian
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 250 g quark (túró)
+    quantity: 250
+    unit: g
+    item: quark
+    note: túró
+    grams: 250
+    fdcId: 83120174
+    matchConfidence: medium
+    cooking: baked
+  - raw: 10 whole-wheat bread rolls
+    quantity: 10
+    item: whole-wheat bread rolls
+    grams: 450
+    fdcId: 82007262
+    matchConfidence: medium
+    cooking: baked
+  - raw: 6½ tbsp extra virgin olive oil
+    quantity: 6.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 87.8
+    milliliters: 96.1142
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 500 g apples
+    quantity: 500
+    unit: g
+    item: apples
+    grams: 500
+    fdcId: 171688
+    matchConfidence: high
+    cooking: baked
+  - raw: 4 egg yolks
+    quantity: 4
+    item: egg yolks
+    grams: 68
+    fdcId: 172184
+    matchConfidence: high
+    cooking: baked
+  - raw: 3 egg whites
+    quantity: 3
+    item: egg whites
+    grams: 99
+    fdcId: 172183
+    matchConfidence: high
+    cooking: baked
+  - raw: 30 g honey
+    quantity: 30
+    unit: g
+    item: honey
+    grams: 30
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp vanilla extract
+    quantity: 1
+    unit: tsp
+    item: vanilla extract
+    grams: 4.2
+    milliliters: 4.92892
+    fdcId: 173471
+    matchConfidence: high
+    cooking: baked
+  - raw: 750 ml oat milk, unsweetened
+    quantity: 750
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 773
+    milliliters: 750
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: baked
+  - raw: 50 g raisins
+    quantity: 50
+    unit: g
+    item: raisins
+    grams: 50
+    fdcId: 168165
+    matchConfidence: high
+    cooking: baked
+  - raw: 300 g honey
+    quantity: 300
+    unit: g
+    item: honey
+    grams: 300
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp ground cinnamon
+    quantity: 1
+    unit: tsp
+    item: ground cinnamon
+    grams: 2.6
+    milliliters: 4.92892
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 1084
+    energyKj: 4534
+    protein_g: 26.7
+    fat_g: 35.8
+    satFat_g: 6.1
+    carbs_g: 174.1
+    fiber_g: 9.9
+    sugar_g: 106.2
+    sodium_mg: 617
+    availableCarb_g: 163.2
+  glycemic:
+    gi: 59
+    gl: 96
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 65
+  nutriScore:
+    grade: C
+    points: 6
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.4
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: 5.4
+    nr: 23.9
+    lim: 18.5
+    penalties:
+      satFat: 2.8
+      freeSugar: 13.2
+      sodium: 2.5
+    coverage: 1
+    energySources:
+      - name: "whole-wheat bread rolls"
+        pct: 31
+      - name: "honey"
+        pct: 23
+      - name: "extra virgin olive oil"
+        pct: 18
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitE: 65
+    riboflavin: 37
+    magnesium: 28
+    selenium: 28
+    calcium: 24
+    iron: 24
+    copper: 24
+    manganese: 23
+    vitB12: 22
+    choline: 22
+    phosphorus: 22
+    pantothenicAcid: 18
+    potassium: 16
+    vitK: 15
+    thiamin: 13
+    zinc: 13
+    vitB6: 12
+    folate: 12
+  processing:
+    minimallyProcessedPct: 87.9
+    ultraProcessedPct: 7.9
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 65.181
+    ratios:
+      oligos: 2.338
+      fructose: 60.931
+      polyols: 1.876
+      lactose: 2.41
+    perServing:
+      fructan_g: 0.396
+      gos_g: 0.294
+      excessFructose_g: 9.14
+      lactose_g: 2.41
+      sorbitol_g: 0.375
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. In a bowl, mix the quark with 2 tbsp of the olive oil and one egg yolk. Add the 30 g honey, the vanilla extract and the raisins, soaked beforehand and drained.
+2. Preheat the oven to 160 °C. Oil a baking tin of about 30 × 24 cm. Slice the rolls into rounds about 1 cm thick. Separate the remaining eggs into yolks and whites if not already done.
+3. In a bowl, whisk the oat milk with the remaining egg yolks, add 60 g of the honey and the remaining olive oil and mix well. Soak the roll slices in the sweetened milk a few at a time, so they soak it up well.
+4. Line the bottom of the oiled tin with a layer of soaked rolls. Spread the grated apple over them, sprinkle with the cinnamon and 60 g of the honey, then cover with another layer of rolls. Spread the quark filling on top, and finish with a final layer of soaked rolls. Bake in the preheated oven for 30 minutes.
+5. Whisk the egg whites with the remaining honey to stiff peaks. Take the pudding out of the oven and spread the meringue evenly over the top. Raise the oven temperature to 190 °C, return the tin to the oven and bake for another 10 minutes, or until the meringue is golden brown.

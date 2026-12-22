@@ -1,0 +1,243 @@
+---
+title: Peanut Tofu Stir-Fry with Green Beans
+description: Crisp golden tofu and snappy green beans tossed in a quick peanut butter, soy and lime sauce, topped with spring onion and peanuts. Ready in 20 minutes.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13958_1789923822711_peanut-butter-tofu-stir-fry-wok_58412ec4.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13958-mogyorovajas-tofus-wok-zoeldbabbal-20-perces-azsiai-vacsora
+author: Kifli Kukták
+servings: 2
+prepTime: PT10M
+cookTime: PT10M
+totalTime: PT20M
+cuisine: Asian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 400 g firm tofu
+    group: For the stir-fry
+    quantity: 400
+    unit: g
+    item: firm tofu
+    grams: 400
+    fdcId: 172475
+    matchConfidence: high
+    cooking: fried
+  - raw: 250 g green beans
+    group: For the stir-fry
+    quantity: 250
+    unit: g
+    item: green beans
+    grams: 250
+    fdcId: 169961
+    matchConfidence: high
+    cooking: fried
+  - raw: 3 spring onions
+    group: For the stir-fry
+    quantity: 3
+    item: spring onions
+    grams: 45
+    fdcId: 170005
+    matchConfidence: high
+    cooking: fried
+  - raw: 3 cloves garlic
+    group: For the stir-fry
+    quantity: 3
+    unit: cloves
+    item: garlic
+    grams: 9
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 3 tbsp smooth peanut butter
+    group: For the peanut sauce
+    quantity: 3
+    unit: tbsp
+    item: smooth peanut butter
+    grams: 48
+    milliliters: 44.3604
+    fdcId: 174294
+    matchConfidence: high
+    cooking: fried
+  - raw: 3 tbsp low-sodium soy sauce
+    group: For the peanut sauce
+    quantity: 3
+    unit: tbsp
+    item: low-sodium soy sauce
+    grams: 40.5
+    milliliters: 44.3604
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: fried
+  - raw: 30 ml lime juice
+    group: For the peanut sauce
+    quantity: 30
+    unit: ml
+    item: lime juice
+    grams: 30.7
+    milliliters: 30
+    fdcId: 168156
+    matchConfidence: high
+    cooking: fried
+  - raw: 3 tbsp warm water
+    group: For the peanut sauce
+    quantity: 3
+    unit: tbsp
+    item: warm water
+    grams: 44.4
+    milliliters: 44.3604
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: fried
+  - raw: 2 tbsp sunflower oil
+    group: For frying
+    quantity: 2
+    unit: tbsp
+    item: sunflower oil
+    grams: 27.2
+    milliliters: 29.5736
+    fdcId: 81014026
+    matchConfidence: high
+    cooking: fried
+  - raw: 30 g unsalted roasted peanuts
+    group: To serve
+    quantity: 30
+    unit: g
+    item: unsalted roasted peanuts
+    grams: 30
+    fdcId: 88078982
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 671
+    energyKj: 2808
+    protein_g: 46.9
+    fat_g: 47.2
+    satFat_g: 7
+    carbs_g: 28.3
+    fiber_g: 11.3
+    sugar_g: 9.3
+    sodium_mg: 879
+    availableCarb_g: 17
+  glycemic:
+    gi: 20
+    gl: 3
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: A
+    points: -4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.21
+  balance:
+    score: 7
+    band: high
+    nrf: 56.3
+    nr: 67.4
+    lim: 11
+    penalties:
+      satFat: 5.2
+      freeSugar: 0.1
+      sodium: 5.7
+    coverage: 1
+    energySources:
+      - name: "firm tofu"
+        pct: 43
+      - name: "smooth peanut butter"
+        pct: 21
+      - name: "sunflower oil"
+        pct: 18
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 143
+    copper: 115
+    calcium: 112
+    vitK: 84
+    selenium: 84
+    magnesium: 55
+    vitE: 53
+    iron: 45
+    phosphorus: 43
+    zinc: 40
+    thiamin: 38
+    vitB6: 33
+    riboflavin: 32
+    niacin: 31
+    folate: 28
+    vitC: 24
+    potassium: 23
+    pantothenicAcid: 18
+  processing:
+    minimallyProcessedPct: 34.3
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 12.799
+    ratios:
+      oligos: 12.296
+      fructose: 0.208
+      polyols: 0.796
+      lactose: 0
+    perServing:
+      fructan_g: 2.273
+      gos_g: 0.434
+      excessFructose_g: 0.031
+      lactose_g: 0
+      sorbitol_g: 0.191
+      mannitol_g: 0.127
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Gently press the tofu with kitchen paper to remove excess moisture, then cut it into cubes of about 2 cm.
+2. Trim both ends of the green beans and halve them if needed. Slice the spring onions, keeping the white and green parts separate, and crush or finely chop the garlic.
+3. In a small bowl, mix the smooth peanut butter, the soy sauce, the freshly squeezed lime juice and 2–3 tablespoons of warm water until you have a smooth, creamy sauce.
+4. Heat the sunflower oil in a wok or deep frying pan over high heat. Add the tofu cubes and fry on all sides for 5–6 minutes until golden and crisp. Lift the tofu out onto a plate.
+5. Add the green beans and the white parts of the spring onions to the same hot pan. Stir-fry, tossing, for 3–4 minutes so they stay crunchy. Add the crushed garlic for the last half minute, taking care not to burn it.
+6. Return the fried tofu to the vegetables, pour over the peanut sauce and toss quickly for 1 minute until the sauce coats everything nicely.
+7. Take off the heat and scatter with the sliced spring onion greens and roughly chopped unsalted peanuts. Serve hot on its own or with brown jasmine rice.
+
+## Tips
+
+- For extra-crisp tofu, toss the cubes in 1 teaspoon of cornflour before frying.
+- Leftovers keep well in an airtight container in the fridge; they are good the next day cold or reheated in a frying pan.

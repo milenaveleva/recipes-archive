@@ -1,0 +1,201 @@
+---
+title: Strawberry and Apple Almond Crumble
+description: Strawberries and apples baked under a crumble of spelt flour, oats, ground almonds and honey, topped with whole almonds.
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12567-epres-almas-morzsasueti-mandulaval
+  kcalPerServing: 545
+author: Kifli Kukták
+servings: 6
+prepTime: PT20M
+cookTime: PT30M
+totalTime: PT50M
+cuisine: British
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 400 g strawberries
+    group: Fruit
+    quantity: 400
+    unit: g
+    item: strawberries
+    grams: 400
+    fdcId: 167762
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 apples
+    group: Fruit
+    quantity: 2
+    item: apples
+    grams: 360
+    fdcId: 171688
+    matchConfidence: high
+    cooking: baked
+  - raw: 140 g whole-grain spelt flour
+    group: Crumble
+    quantity: 140
+    unit: g
+    item: whole-grain spelt flour
+    grams: 140
+    fdcId: 91003786
+    matchConfidence: medium
+    cooking: baked
+  - raw: 85 g rolled oats, chopped
+    group: Crumble
+    quantity: 85
+    unit: g
+    item: rolled oats
+    note: chopped
+    grams: 85
+    fdcId: 89000153
+    matchConfidence: high
+    cooking: baked
+  - raw: 85 g almonds (35 g ground for the crumble, 50 g whole for the top)
+    group: Crumble
+    quantity: 85
+    unit: g
+    item: almonds
+    note: 35 g ground for the crumble, 50 g whole for the top
+    grams: 85
+    fdcId: 83140870
+    matchConfidence: high
+    cooking: baked
+  - raw: 6 tbsp extra virgin olive oil
+    group: Crumble
+    quantity: 6
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 81
+    milliliters: 88.7208
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 1½ tbsp extra virgin olive oil (for the dishes)
+    group: Crumble
+    quantity: 1.5
+    unit: tbsp
+    item: extra virgin olive oil
+    note: for the dishes
+    grams: 20.3
+    milliliters: 22.1802
+    fdcId: 171413
+    matchConfidence: high
+    eatenFraction: 0.5
+    cooking: baked
+  - raw: 140 g honey
+    group: Crumble
+    quantity: 140
+    unit: g
+    item: honey
+    grams: 140
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 481
+    energyKj: 2013
+    protein_g: 8.4
+    fat_g: 25.2
+    satFat_g: 3
+    carbs_g: 60.4
+    fiber_g: 6.4
+    sugar_g: 29.6
+    sodium_mg: 5
+    availableCarb_g: 53.6
+  glycemic:
+    gi: 55
+    gl: 29
+    giBand: low
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 71
+  nutriScore:
+    grade: C
+    points: 4
+    category: general
+    version: "2023"
+    coverage: 0.93
+  inflammation:
+    score: 0
+    band: neutral
+    method: fii v5
+  balance:
+    score: 3
+    band: low
+    nrf: 23.9
+    nr: 35
+    lim: 11.2
+    penalties:
+      satFat: 3.1
+      freeSugar: 8
+      sodium: 0
+    coverage: 0.93
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 28
+      - name: "almonds"
+        pct: 18
+      - name: "whole-grain spelt flour"
+        pct: 17
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitE: 41
+    vitC: 37
+    manganese: 24
+    magnesium: 23
+    copper: 22
+    iron: 14
+    riboflavin: 11
+    vitK: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 25.717
+    ratios:
+      oligos: 1.707
+      fructose: 23.964
+      polyols: 0.9
+      lactose: 0
+    perServing:
+      fructan_g: 0.355
+      gos_g: 0.157
+      excessFructose_g: 3.595
+      lactose_g: 0
+      sorbitol_g: 0.18
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Heat the oven to 180 °C. Brush six small ovenproof dishes (or one medium dish) with the olive oil for the dishes.
+2. Hull and halve the strawberries; core the apples and cut them into small cubes. Divide the fruit among the dishes.
+3. With your fingertips rub together the flour, the oats, the ground almonds, the olive oil and the honey until the mixture forms crumbs.
+4. Scatter the crumble over the fruit, top with the whole almonds and bake for about 30 minutes, until golden and the fruit is bubbling at the edges.

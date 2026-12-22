@@ -1,0 +1,195 @@
+---
+title: Quince and Vanilla Pudding Cups with Crunchy Crumbs
+description: Layered cups of vanilla pudding, diced quince and toasted cinnamon biscuit crumbs.
+imageUrl: https://cdn.kifli.hu/images/meals/large/10650-1763663975247.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/10650-birsalmas-vanilias-poharkrem-ropogos-morzsaval
+  kcalPerServing: 315
+author: Kifli Kukták
+servings: 4
+prepTime: PT10M
+cookTime: PT15M
+totalTime: PT25M
+cuisine: Hungarian
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 1 packet (40 g) vanilla pudding powder
+    group: Ingredients
+    quantity: 1
+    item: packet (40 g) vanilla pudding powder
+    grams: 40
+    fdcId: 169698
+    matchConfidence: high
+    cooking: boiled
+    proxyOk: true
+  - raw: 500 ml oat milk, unsweetened
+    group: Ingredients
+    quantity: 500
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 515
+    milliliters: 500
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tbsp honey
+    group: Ingredients
+    quantity: 1
+    unit: tbsp
+    item: honey
+    grams: 18.9
+    milliliters: 14.7868
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: 50 g oat biscuits
+    group: Ingredients
+    quantity: 50
+    unit: g
+    item: oat biscuits
+    grams: 50
+    fdcId: 9000147
+    matchConfidence: medium
+    cooking: fried
+    proxyOk: true
+  - raw: 1 tsp ground cinnamon (optional)
+    group: Ingredients
+    quantity: 1
+    unit: tsp
+    item: ground cinnamon
+    note: optional
+    grams: 2.6
+    milliliters: 4.92892
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tbsp extra virgin olive oil
+    group: Ingredients
+    quantity: 1
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 quince, diced
+    group: Ingredients
+    quantity: 1
+    item: quince
+    note: diced
+    grams: 200
+    fdcId: 81007131
+    matchConfidence: high
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 227
+    energyKj: 951
+    protein_g: 2.7
+    fat_g: 8.8
+    satFat_g: 1.6
+    carbs_g: 36.6
+    fiber_g: 4.2
+    sugar_g: 14.9
+    sodium_mg: 57
+    availableCarb_g: 32.4
+  glycemic:
+    gi: 62
+    gl: 20
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 43
+  nutriScore:
+    grade: B
+    points: 2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.1
+    band: neutral
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 14.4
+    nr: 24
+    lim: 9.5
+    penalties:
+      satFat: 3.5
+      freeSugar: 5
+      sodium: 1.1
+    coverage: 1
+    energySources:
+      - name: "oat biscuits"
+        pct: 28
+      - name: "oat milk"
+        pct: 25
+      - name: "packet (40 g) vanilla pudding powder"
+        pct: 17
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 13
+    copper: 12
+    vitE: 10
+  processing:
+    minimallyProcessedPct: 47.5
+    ultraProcessedPct: 25
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 8.573
+    ratios:
+      oligos: 0.536
+      fructose: 8.305
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.098
+      gos_g: 0.063
+      excessFructose_g: 1.246
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Make the pudding: whisk the vanilla pudding powder with the milk and the honey, then cook until thick as directed on the packet. Leave to cool until lukewarm.
+2. Make the crumbs: coarsely crush the biscuits, mix with the cinnamon and toast in a frying pan in olive oil for 2–3 minutes until fragrant and lightly crisp.
+3. Assemble: layer into glasses crumbs at the bottom, then a portion of pudding, then diced quince. Repeat until everything is used up, finishing with crumbs on top.
+4. Serve: eat straight away, though the flavours come together even better after 1–2 hours in the fridge.

@@ -1,0 +1,280 @@
+---
+title: Carrot Salad with Tuna
+description: Grated carrot, red pepper and spring onion with raisins, toasted peanuts, lemon and crunchy whole-wheat croutons, topped with tuna and a ginger-soy yogurt dressing.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12260_1777206018049_carrot-salad-with-tuna-and-hazelnuts_2a644020.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12260-sargarepa-salata-tonhallal
+  kcalPerServing: 485
+author: Kifli Kukták
+servings: 2
+prepTime: PT20M
+cookTime: PT10M
+totalTime: PT30M
+cuisine: International
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 160 g canned tuna in its own juice, drained
+    group: Salad
+    quantity: 160
+    unit: g
+    item: canned tuna in its own juice
+    note: drained
+    grams: 160
+    fdcId: 173709
+    matchConfidence: medium
+    cooking: raw
+  - raw: 200 g carrots
+    group: Salad
+    quantity: 200
+    unit: g
+    item: carrots
+    grams: 200
+    fdcId: 170393
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 g peanuts
+    group: Salad
+    quantity: 30
+    unit: g
+    item: peanuts
+    grams: 30
+    fdcId: 172430
+    matchConfidence: high
+    cooking: fried
+  - raw: 150 g red bell pepper
+    group: Salad
+    quantity: 150
+    unit: g
+    item: red bell pepper
+    grams: 150
+    fdcId: 2258590
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 g spring onions
+    group: Salad
+    quantity: 30
+    unit: g
+    item: spring onions
+    grams: 30
+    fdcId: 170005
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 g raisins
+    group: Salad
+    quantity: 30
+    unit: g
+    item: raisins
+    grams: 30
+    fdcId: 168165
+    matchConfidence: high
+    cooking: raw
+  - raw: 75 ml lemon juice
+    group: Salad
+    quantity: 75
+    unit: ml
+    item: lemon juice
+    grams: 77.3
+    milliliters: 75
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 40 g Greek yogurt
+    group: Dressing
+    quantity: 40
+    unit: g
+    item: Greek yogurt
+    grams: 40
+    fdcId: 170903
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp ground ginger
+    group: Dressing
+    quantity: 1
+    unit: tsp
+    item: ground ginger
+    grams: 1.7
+    milliliters: 4.92892
+    fdcId: 170926
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp low-sodium soy sauce
+    group: Dressing
+    quantity: 1
+    unit: tsp
+    item: low-sodium soy sauce
+    grams: 4.5
+    milliliters: 4.92892
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: raw
+  - raw: 25 g whole-wheat bread roll
+    group: Croutons
+    quantity: 25
+    unit: g
+    item: whole-wheat bread roll
+    grams: 25
+    fdcId: 82007262
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp extra virgin olive oil
+    group: Croutons
+    quantity: 1
+    unit: tsp
+    item: extra virgin olive oil
+    grams: 4.5
+    milliliters: 4.92892
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 pinch ground black pepper
+    group: Pantry staples
+    quantity: 1
+    unit: pinch
+    item: ground black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 pinch salt
+    group: Pantry staples
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 349
+    energyKj: 1460
+    protein_g: 25.3
+    fat_g: 12.1
+    satFat_g: 1.9
+    carbs_g: 40.9
+    fiber_g: 6.9
+    sugar_g: 21.3
+    sodium_mg: 492
+    availableCarb_g: 33.2
+  glycemic:
+    gi: 39
+    gl: 13
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 57
+  nutriScore:
+    grade: A
+    points: -1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.3
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.17
+  balance:
+    score: 9
+    band: excellent
+    nrf: 114.4
+    nr: 124.1
+    lim: 9.7
+    penalties:
+      satFat: 2.7
+      freeSugar: 0.8
+      sodium: 6.1
+    coverage: 1
+    energySources:
+      - name: "peanuts"
+        pct: 24
+      - name: "canned tuna in its own juice"
+        pct: 20
+      - name: "raisins"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 145
+    selenium: 111
+    vitA: 110
+    vitB12: 89
+    niacin: 75
+    vitB6: 44
+    vitK: 42
+    copper: 40
+    manganese: 40
+    vitE: 30
+    folate: 27
+    riboflavin: 26
+    thiamin: 22
+    pantothenicAcid: 22
+    magnesium: 21
+    phosphorus: 21
+    potassium: 21
+    iron: 20
+    zinc: 16
+    choline: 10
+    calcium: 10
+  processing:
+    minimallyProcessedPct: 79.9
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 8.57
+    ratios:
+      oligos: 5.727
+      fructose: 4.534
+      polyols: 0.567
+      lactose: 0.584
+    perServing:
+      fructan_g: 1.129
+      gos_g: 0.073
+      excessFructose_g: 0.68
+      lactose_g: 0.584
+      sorbitol_g: 0.027
+      mannitol_g: 0.2
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Preheat the oven to 160 °C. Cut the bread roll into cubes of about 1 cm and toss them with the olive oil. Spread them on a baking tray lined with baking paper and bake for about 10 minutes until crisp.
+2. Toast the peanuts in a dry frying pan until golden, then chop them roughly.
+3. Drain the tuna thoroughly, then break it into smaller pieces in a bowl.
+4. Coarsely grate the carrots. Cut the pepper into thin strips and the spring onions into fine rings.
+5. Put the vegetables into a bowl, season with salt and pepper and mix. Press them lightly so they release a little juice.
+6. In a small bowl, stir the yogurt, ground ginger and soy sauce together until smooth.
+7. Add the lemon juice, raisins, croutons and half of the chopped peanuts to the vegetables and toss well.
+8. To serve, pile the tuna on top, sprinkle with the remaining peanuts and drizzle with the dressing.
+
+## Tips
+
+- For an even fresher taste, add a little fresh parsley or coriander to the salad.

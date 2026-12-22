@@ -1,0 +1,243 @@
+---
+title: Leek Frittata with Cheddar
+description: A light, airy oven-baked frittata of softened leek, garlic and thyme with grated cheddar.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12775_1777228827446_leek-and-cheddar-frittata_3e0ae213.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12775-porehagymas-frittata-cheddar-sajttal
+  kcalPerServing: 245
+author: Kifli Kukták
+servings: 4
+prepTime: PT10M
+cookTime: PT25M
+totalTime: PT35M
+cuisine: Italian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 170 g leeks
+    quantity: 170
+    unit: g
+    item: leeks
+    grams: 170
+    fdcId: 94967865
+    matchConfidence: high
+    cooking: fried
+  - raw: 3 cloves garlic
+    quantity: 3
+    unit: cloves
+    item: garlic
+    grams: 9
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 tsp extra virgin olive oil
+    quantity: 2
+    unit: tsp
+    item: extra virgin olive oil
+    grams: 9
+    milliliters: 9.85784
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: ½ tbsp extra virgin olive oil
+    quantity: 0.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 7.5
+    milliliters: 7.3934
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tbsp dried thyme
+    quantity: 1
+    unit: tbsp
+    item: dried thyme
+    grams: 3
+    milliliters: 14.7868
+    fdcId: 170938
+    matchConfidence: medium
+    cooking: fried
+  - raw: 6 eggs
+    quantity: 6
+    item: eggs
+    grams: 300
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 70 ml oat milk, unsweetened
+    quantity: 70
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 72.1
+    milliliters: 70
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: baked
+  - raw: 50 g cheddar, finely grated
+    quantity: 50
+    unit: g
+    item: cheddar
+    note: finely grated
+    grams: 50
+    fdcId: 173414
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp baking soda
+    quantity: 1
+    unit: tsp
+    item: baking soda
+    grams: 4.6
+    milliliters: 4.92892
+    fdcId: 175040
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 pinch salt
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 pinch ground black pepper
+    quantity: 1
+    unit: pinch
+    item: ground black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 221
+    energyKj: 923
+    protein_g: 13
+    fat_g: 15.8
+    satFat_g: 5.3
+    carbs_g: 6.6
+    fiber_g: 1.4
+    sugar_g: 2.9
+    sodium_mg: 548
+    availableCarb_g: 5.2
+  glycemic:
+    gi: 25
+    gl: 1
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 27
+  nutriScore:
+    grade: C
+    points: 5
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.21
+  balance:
+    score: 3
+    band: low
+    nrf: 25.2
+    nr: 48.2
+    lim: 22.9
+    penalties:
+      satFat: 12.1
+      freeSugar: 0
+      sodium: 10.8
+    coverage: 1
+    energySources:
+      - name: "eggs"
+        pct: 49
+      - name: "cheddar"
+        pct: 23
+      - name: "extra virgin olive oil"
+        pct: 17
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 49
+    choline: 33
+    riboflavin: 31
+    vitB12: 25
+    vitA: 20
+    pantothenicAcid: 20
+    phosphorus: 18
+    vitK: 16
+    iron: 14
+    zinc: 14
+    calcium: 13
+    vitE: 11
+    vitB6: 11
+  processing:
+    minimallyProcessedPct: 73.6
+    ultraProcessedPct: 3.6
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 8.693
+    ratios:
+      oligos: 8.1
+      fructose: 1.17
+      polyols: 0
+      lactose: 0.015
+    perServing:
+      fructan_g: 1.572
+      gos_g: 0.055
+      excessFructose_g: 0.175
+      lactose_g: 0.015
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Preheat the oven to 185–190 °C. Have a large ovenproof frying pan ready.
+2. Wash the leek well and slice it into thin rings. Peel the garlic and slice it thinly.
+3. Heat all the olive oil in the pan over medium heat. Add the leek, the garlic and the dried thyme and cook over medium heat for 5–6 minutes, until the leek softens.
+4. Meanwhile, beat the eggs in a bowl with the oat milk, the finely grated cheddar, the baking soda, salt and pepper. The baking soda makes the frittata really airy.
+5. When the leek base is ready, pour the egg mixture over it. Turn off the heat and put the pan in the preheated oven. Bake for 17–18 minutes at 185–190 °C.
+6. After baking, slice the frittata and serve warm or even cold.
+
+## Tips
+
+- The frittata is excellent cold too, so it is perfect for a mid-morning snack or afternoon bite the next day.

@@ -1,0 +1,168 @@
+---
+title: Chocolate Hazelnut Fudge with Coconut Milk
+description: Dark chocolate melted with olive oil and coconut milk, studded with toasted hazelnuts and set in the freezer, then cut into squares.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12712_1777226241279_chocolate-hazelnut-fudge-with-coconut-milk_e5d5d3d7.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12712-csokolades-fudge-toeroekmogyoroval-es-kokusztejjel
+author: Kifli Kukták
+servings: 14
+cuisine: International
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 300 g dark chocolate (at least 70 %)
+    group: Ingredients
+    quantity: 300
+    unit: g
+    item: dark chocolate
+    note: at least 70 %
+    grams: 300
+    fdcId: 170273
+    matchConfidence: high
+    cooking: raw
+  - raw: 1⅔ tbsp extra virgin olive oil
+    group: Ingredients
+    quantity: 1.667
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 22.5
+    milliliters: 24.6495956
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 100 g shelled hazelnuts
+    group: Ingredients
+    quantity: 100
+    unit: g
+    item: shelled hazelnuts
+    grams: 100
+    fdcId: 170581
+    matchConfidence: medium
+    cooking: fried
+  - raw: 250 ml reduced-fat coconut milk
+    group: Ingredients
+    quantity: 250
+    unit: ml
+    item: reduced-fat coconut milk
+    grams: 253.6
+    milliliters: 250
+    fdcId: 9000104
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp vanilla extract
+    group: Ingredients
+    quantity: 1
+    unit: tbsp
+    item: vanilla extract
+    grams: 12.6
+    milliliters: 14.7868
+    fdcId: 173471
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 204
+    energyKj: 854
+    protein_g: 2.9
+    fat_g: 16.6
+    satFat_g: 7.2
+    carbs_g: 11.3
+    fiber_g: 3
+    sugar_g: 5.7
+    sodium_mg: 5
+    availableCarb_g: 8.3
+  glycemic:
+    gi: 43
+    gl: 4
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 90
+  nutriScore:
+    grade: D
+    points: 15
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.7
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 9.7
+    nr: 32.4
+    lim: 22.7
+    penalties:
+      satFat: 17.5
+      freeSugar: 5
+      sodium: 0.1
+    coverage: 1
+    energySources:
+      - name: "dark chocolate"
+        pct: 63
+      - name: "shelled hazelnuts"
+        pct: 22
+      - name: "extra virgin olive oil"
+        pct: 7
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 58
+    manganese: 40
+    iron: 17
+    magnesium: 15
+    vitE: 10
+  processing:
+    minimallyProcessedPct: 30.2
+    ultraProcessedPct: 62.8
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.288
+    ratios:
+      oligos: 0.254
+      fructose: 0
+      polyols: 0.069
+      lactose: 0
+    perServing:
+      fructan_g: 0.065
+      gos_g: 0.012
+      excessFructose_g: 0
+      lactose_g: 0
+      sorbitol_g: 0.014
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - Canadian Nutrient File 2026 (Health Canada)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Line a dish of about 25 cm × 25 cm with cling film.
+2. Set up a bain-marie: pour a little water into a saucepan, bring it to the boil, then take it off the heat. Set a heatproof bowl on top so that its base does not touch the water. Add the broken dark chocolate and the olive oil and melt them slowly.
+3. Meanwhile, heat a frying pan over medium heat. Chop the hazelnuts roughly and toast them in the dry pan for 3–4 minutes, stirring constantly, until fragrant. Turn off the heat and leave the nuts to cool in the pan.
+4. When the chocolate has melted completely, take it off the steam. Add the toasted hazelnuts, the coconut milk and the vanilla extract and mix everything well.
+5. Pour the chocolate mixture into the lined dish, level it and freeze for at least 4 hours.
+6. Once set, lift the fudge out using the cling film, cut it into squares of any size and serve. It keeps in the freezer for 1–2 months.
+
+## Tips
+
+- Instead of hazelnuts, try 100 g walnuts, 100 g almonds or 50 g pine nuts for variety.

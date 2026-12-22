@@ -1,0 +1,212 @@
+---
+title: Apple and Ginger Spritz
+description: A sparkling autumn jug drink of apple juice, lemon and soda water sweetened with a ginger and sage honey syrup.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13148_1787091812425_autumn-apple-ginger-spritz-outdoors_f6ac8066.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13148-alma-gyoember-spritz
+author: Kifli Kukták
+servings: 4
+prepTime: PT10M
+cookTime: PT5M
+totalTime: PT15M
+cuisine: International
+course: Drink
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 2 tbsp honey
+    group: Syrup and spritz
+    quantity: 2
+    unit: tbsp
+    item: honey
+    grams: 42.4
+    milliliters: 29.5736
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 tbsp water
+    group: Syrup and spritz
+    quantity: 2
+    unit: tbsp
+    item: water
+    grams: 30
+    milliliters: 29.5736
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 10 g fresh ginger, sliced
+    group: Syrup and spritz
+    quantity: 10
+    unit: g
+    item: fresh ginger
+    note: sliced
+    grams: 10
+    fdcId: 169231
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 3 sage leaves, fresh, plus a few to garnish
+    group: Syrup and spritz
+    quantity: 3
+    item: sage leaves
+    note: fresh, plus a few to garnish
+    grams: 2
+    fdcId: 82011069
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 175 ml apple juice
+    group: Syrup and spritz
+    quantity: 175
+    unit: ml
+    item: apple juice
+    grams: 183.4
+    milliliters: 175
+    fdcId: 173933
+    matchConfidence: medium
+    cooking: raw
+  - raw: 30 ml lemon juice
+    group: Syrup and spritz
+    quantity: 30
+    unit: ml
+    item: lemon juice
+    grams: 30.9
+    milliliters: 30
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 600 ml soda water
+    group: Syrup and spritz
+    quantity: 600
+    unit: ml
+    item: soda water
+    grams: 600
+    milliliters: 600
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+  - raw: 300 g ice cubes
+    group: Syrup and spritz
+    quantity: 300
+    unit: g
+    item: ice cubes
+    grams: 300
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 apple, thinly sliced, to garnish
+    group: To serve and garnish
+    quantity: 1
+    item: apple
+    note: thinly sliced, to garnish
+    grams: 180
+    fdcId: 171688
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 1 orange, in wedges, to garnish
+    group: To serve and garnish
+    quantity: 1
+    item: orange
+    note: in wedges, to garnish
+    grams: 140
+    fdcId: 169918
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 55
+    energyKj: 230
+    protein_g: 0.1
+    fat_g: 0.1
+    satFat_g: 0
+    carbs_g: 14.4
+    fiber_g: 0.1
+    sugar_g: 13.3
+    sodium_mg: 7
+    availableCarb_g: 14.3
+  glycemic:
+    gi: 60
+    gl: 9
+    giBand: medium
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 61
+  nutriScore:
+    grade: C
+    points: 4
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.7
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -30
+    nr: 19
+    lim: 49.1
+    penalties:
+      satFat: 0.1
+      freeSugar: 48.4
+      sodium: 0.6
+    coverage: 1
+    energySources:
+      - name: "honey"
+        pct: 59
+      - name: "apple juice"
+        pct: 38
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  processing:
+    minimallyProcessedPct: 61.7
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 13.805
+    ratios:
+      oligos: 0.014
+      fructose: 13.2
+      polyols: 0.598
+      lactose: 0
+    perServing:
+      fructan_g: 0.003
+      gos_g: 0
+      excessFructose_g: 1.98
+      lactose_g: 0
+      sorbitol_g: 0.12
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Warm the honey and water in a small pan over a low heat until the honey has dissolved completely. Add the thinly sliced fresh ginger and the sage leaves. Simmer gently for 2–3 minutes to release the flavours, then turn off the heat and leave to cool completely. Finally strain the syrup through a fine sieve.
+2. Fill a large jug halfway with ice cubes. Pour in the strained, cooled ginger and sage syrup, the apple juice and the freshly squeezed lemon juice. Stir well with a long spoon.
+3. Top up the jug with cold sparkling soda water and add the thinly sliced apple, the orange wedges (or orange peel) and a few fresh sage leaves. Stir gently, pour into glasses filled with ice and serve straight away.
+
+## Tips
+
+- For a fuller flavour, add a little extra orange juice or a spicy non-alcoholic ginger beer alongside the soda water.
+- Make ahead for parties: the ginger and sage honey syrup keeps for 3–4 days in a sealed jar in the fridge, so filling the jug takes moments when guests arrive.

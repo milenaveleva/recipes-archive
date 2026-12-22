@@ -1,0 +1,203 @@
+---
+title: Pecan and Almond Stuffed Camembert on Toast
+description: Small Camemberts split and filled with a paste of pecans, almonds and apricot spread, served on toasted whole-wheat sourdough with a drizzle of honey and rosemary.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12694_1777225171519_camembert-with-nut-filling-and-sourdough-toast_09251705.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12694-dioval-toeltoett-camembert-piritoson
+  kcalPerServing: 645
+author: Kifli Kukták
+servings: 4
+prepTime: PT10M
+cookTime: PT5M
+totalTime: PT15M
+cuisine: French
+course: Appetizer
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 4 small Camembert cheeses (125 g each)
+    group: Ingredients
+    quantity: 4
+    unit: small
+    item: Camembert cheeses
+    note: 125 g each
+    grams: 500
+    fdcId: 84002408
+    matchConfidence: medium
+    cooking: raw
+  - raw: 50 g pecans
+    group: Ingredients
+    quantity: 50
+    unit: g
+    item: pecans
+    grams: 50
+    fdcId: 170182
+    matchConfidence: medium
+    cooking: raw
+  - raw: 50 g almonds
+    group: Ingredients
+    quantity: 50
+    unit: g
+    item: almonds
+    grams: 50
+    fdcId: 88553650
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp apricot spread, fruit-sweetened
+    group: Ingredients
+    quantity: 1
+    unit: tbsp
+    item: apricot spread
+    note: fruit-sweetened
+    grams: 20
+    milliliters: 14.7868
+    fdcId: 9000169
+    matchConfidence: medium
+    cooking: raw
+  - raw: 4 slices whole-wheat sourdough bread (about 160 g)
+    group: Ingredients
+    quantity: 4
+    item: slices whole-wheat sourdough bread
+    note: about 160 g
+    grams: 160
+    fdcId: 174091
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 tsp honey
+    group: Ingredients
+    quantity: 2
+    unit: tsp
+    item: honey
+    grams: 14.1
+    milliliters: 9.85784
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 4 sprigs rosemary, fresh
+    group: Ingredients
+    quantity: 4
+    unit: sprigs
+    item: rosemary
+    note: fresh
+    grams: 2
+    fdcId: 173473
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 685
+    energyKj: 2865
+    protein_g: 31.2
+    fat_g: 50.3
+    satFat_g: 24.1
+    carbs_g: 28.8
+    fiber_g: 3.8
+    sugar_g: 5.9
+    sodium_mg: 865
+    availableCarb_g: 25
+  glycemic:
+    gi: 49
+    gl: 12
+    giBand: low
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 83
+  nutriScore:
+    grade: E
+    points: 19
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.1
+    band: neutral
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 16
+    nr: 40.5
+    lim: 24.5
+    penalties:
+      satFat: 17.6
+      freeSugar: 1.4
+      sodium: 5.5
+    coverage: 0.97
+    energySources:
+      - name: "Camembert cheeses"
+        pct: 60
+      - name: "slices whole-wheat sourdough bread"
+        pct: 14
+      - name: "pecans"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitA: 71
+    vitB12: 68
+    selenium: 57
+    riboflavin: 56
+    calcium: 52
+    phosphorus: 43
+    zinc: 37
+    pantothenicAcid: 36
+    folate: 33
+    copper: 28
+    thiamin: 27
+    manganese: 27
+    vitE: 25
+    magnesium: 23
+    vitB6: 22
+    vitC: 18
+    niacin: 16
+  processing:
+    minimallyProcessedPct: 24.3
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.815
+    ratios:
+      oligos: 1.191
+      fructose: 1.22
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.252
+      gos_g: 0.105
+      excessFructose_g: 0.183
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - Taiwan FDA Food Nutrition Database
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Halve the Camemberts horizontally. Put the pecans, almonds and apricot spread into a food processor and blend to a thick paste. Fill the cheeses with it, then put their tops back on.
+2. Toast the sourdough slices in a dry frying pan or a toaster. Place the stuffed Camembert, cut into slices, on the toast.
+3. Finally drizzle a little honey over the cheese and garnish with fresh rosemary sprigs. Serve immediately.

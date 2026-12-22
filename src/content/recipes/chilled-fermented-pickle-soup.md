@@ -1,0 +1,237 @@
+---
+title: Chilled Fermented Pickle Soup
+description: A cold, creamy soup of blended Hungarian fermented cucumbers, Greek yogurt, dill and garlic, topped with sourdough croutons.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13053_1784872987729_chilled-fermented-cucumber-soup_352d5fd7.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13053-hideg-kovaszosuborka-leves-frissito-nyari-leves
+author: Kifli Kukták
+servings: 4
+cuisine: Hungarian
+course: Soup
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 500 g fermented cucumbers
+    quantity: 500
+    unit: g
+    item: fermented cucumbers
+    grams: 500
+    fdcId: 169379
+    matchConfidence: medium
+    cooking: raw
+  - raw: 150 ml fermented cucumber brine
+    quantity: 150
+    unit: ml
+    item: fermented cucumber brine
+    grams: 150
+    milliliters: 150
+    fdcId: 169379
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+  - raw: 400 g Greek yogurt
+    quantity: 400
+    unit: g
+    item: Greek yogurt
+    grams: 400
+    fdcId: 171304
+    matchConfidence: medium
+    cooking: raw
+  - raw: 200 g plant-based sour cream
+    quantity: 200
+    unit: g
+    item: plant-based sour cream
+    grams: 200
+    fdcId: 82019693
+    matchConfidence: medium
+    cooking: raw
+  - raw: 20 g dill, fresh
+    quantity: 20
+    unit: g
+    item: dill
+    note: fresh
+    grams: 20
+    fdcId: 172233
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 cloves garlic
+    quantity: 2
+    unit: cloves
+    item: garlic
+    grams: 6
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp extra virgin olive oil
+    quantity: 2
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp salt
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 pinch ground black pepper
+    quantity: 1
+    unit: pinch
+    item: ground black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 slices whole-grain sourdough bread
+    group: Topping
+    quantity: 2
+    item: slices whole-grain sourdough bread
+    grams: 80
+    fdcId: 172688
+    matchConfidence: medium
+    cooking: fried
+  - raw: ½ tbsp extra virgin olive oil, for the croutons
+    group: Topping
+    quantity: 0.5
+    unit: tbsp
+    item: extra virgin olive oil
+    note: for the croutons
+    grams: 6.7
+    milliliters: 7.3934
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+nutrition:
+  perServing:
+    energyKcal: 266
+    energyKj: 1114
+    protein_g: 14.2
+    fat_g: 15.5
+    satFat_g: 3.9
+    carbs_g: 18.4
+    fiber_g: 3.7
+    sugar_g: 7.2
+    sodium_mg: 2682
+    availableCarb_g: 14.6
+  glycemic:
+    gi: 38
+    gl: 6
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 50
+  nutriScore:
+    grade: C
+    points: 8
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.6
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.11
+  balance:
+    score: 1
+    band: poor
+    nrf: -10.5
+    nr: 41.2
+    lim: 51.7
+    penalties:
+      satFat: 7.3
+      freeSugar: 0.6
+      sodium: 43.8
+    coverage: 1
+    energySources:
+      - name: "Greek yogurt"
+        pct: 36
+      - name: "extra virgin olive oil"
+        pct: 28
+      - name: "slices whole-grain sourdough bread"
+        pct: 19
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 71
+    vitB12: 31
+    copper: 30
+    selenium: 29
+    manganese: 29
+    riboflavin: 27
+    phosphorus: 18
+    vitE: 14
+    pantothenicAcid: 12
+    calcium: 12
+    vitC: 11
+    iron: 10
+    magnesium: 10
+    zinc: 10
+  processing:
+    minimallyProcessedPct: 66
+    ultraProcessedPct: 27.3
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 5.258
+    ratios:
+      oligos: 2.102
+      fructose: 2.785
+      polyols: 0.072
+      lactose: 2.7
+    perServing:
+      fructan_g: 0.322
+      gos_g: 0.174
+      excessFructose_g: 0.418
+      lactose_g: 2.7
+      sorbitol_g: 0
+      mannitol_g: 0.014
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Cut the fermented cucumbers into smaller pieces and set aside 2 tablespoons, finely diced, for serving. Measure out about 150 ml of the brine.
+2. Put the chopped cucumbers, Greek yogurt, sour cream, crushed garlic and half of the finely chopped dill in a blender or deep bowl.
+3. Pour in the brine and the olive oil, season with a little salt and freshly ground black pepper and blend until completely creamy and silky.
+4. Cut the sourdough into small cubes. Heat a little olive oil in a pan and fry the bread cubes over a medium heat until golden and crisp.
+5. Chill the soup well before serving (at least 30 minutes).
+6. Ladle the soup into bowls and top with the reserved diced cucumber, the remaining dill, the warm croutons and a few drops of olive oil.
+
+## Tips
+
+- The soup is even more refreshing chilled for 1–2 hours before serving, or with an ice cube or two in each bowl.
+- Made with lactose-free Greek yogurt it suits lactose-intolerant diners too.

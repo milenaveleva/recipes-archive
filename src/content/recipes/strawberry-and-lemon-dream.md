@@ -1,0 +1,192 @@
+---
+title: Strawberry and Lemon Dream
+description: A no-bake layered dessert of ladyfingers and a lemony whipped plant-based cream and sour cream filling packed with chopped strawberries.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_10322_1775309269799_strawberry-lemon-cream-dessert-with-ladyfingers_e993578f.png
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/10322-epres-citromos-csoda
+author: GastroHobbi
+servings: 8
+prepTime: PT20M
+totalTime: PT20M
+cuisine: Hungarian
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 500 g strawberries, plus extra to decorate
+    group: Main ingredients
+    quantity: 500
+    unit: g
+    item: strawberries
+    note: plus extra to decorate
+    grams: 500
+    fdcId: 167762
+    matchConfidence: high
+    cooking: raw
+  - raw: zest of 2 large lemons
+    group: Main ingredients
+    item: zest of 2 large lemons
+    grams: 6
+    fdcId: 83140130
+    matchConfidence: high
+    cooking: raw
+  - raw: 90 ml lemon juice
+    group: Main ingredients
+    quantity: 90
+    unit: ml
+    item: lemon juice
+    grams: 92.8
+    milliliters: 90
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 500 ml cold plant-based whipping cream
+    group: Main ingredients
+    quantity: 500
+    unit: ml
+    item: cold plant-based whipping cream
+    grams: 500
+    milliliters: 500
+    fdcId: 82011214
+    matchConfidence: medium
+    cooking: raw
+  - raw: 500 g plant-based sour cream
+    group: Main ingredients
+    quantity: 500
+    unit: g
+    item: plant-based sour cream
+    grams: 500
+    fdcId: 82019693
+    matchConfidence: medium
+    cooking: raw
+  - raw: 100 g ladyfingers
+    group: Main ingredients
+    quantity: 100
+    unit: g
+    item: ladyfingers
+    grams: 100
+    fdcId: 172821
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+  - raw: 20 g honey
+    group: Main ingredients
+    quantity: 20
+    unit: g
+    item: honey
+    grams: 20
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp ground vanilla
+    group: Main ingredients
+    quantity: 1
+    unit: tsp
+    item: ground vanilla
+    grams: 5
+    milliliters: 4.92892
+    fdcId: 173471
+    matchConfidence: high
+    cooking: raw
+    proxyOk: true
+nutrition:
+  perServing:
+    energyKcal: 200
+    energyKj: 838
+    protein_g: 6.2
+    fat_g: 11.7
+    satFat_g: 1.6
+    carbs_g: 18.3
+    fiber_g: 1.9
+    sugar_g: 6.9
+    sodium_mg: 56
+    availableCarb_g: 16.3
+  glycemic:
+    gi: 42
+    gl: 7
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 34
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 0.94
+  inflammation:
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 7
+    band: high
+    nrf: 54.8
+    nr: 62.4
+    lim: 7.6
+    penalties:
+      satFat: 3.9
+      freeSugar: 2.5
+      sodium: 1.2
+    coverage: 0.94
+    energySources:
+      - name: "cold plant-based whipping cream"
+        pct: 47
+      - name: "ladyfingers"
+        pct: 23
+      - name: "plant-based sour cream"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 52
+    vitE: 24
+    manganese: 23
+    copper: 19
+    folate: 13
+  processing:
+    minimallyProcessedPct: 16
+    ultraProcessedPct: 84
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 3.964
+    ratios:
+      oligos: 2.165
+      fructose: 2.825
+      polyols: 0
+      lactose: 0.112
+    perServing:
+      fructan_g: 0.107
+      gos_g: 0.408
+      excessFructose_g: 0.424
+      lactose_g: 0.112
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Whip the cold plant-based cream to stiff peaks, then add the lemon zest and juice, the vanilla, the honey and the plant-based sour cream and mix well. Then fold in the chopped strawberries.
+2. Spread a thin layer of the cream in the bottom of a dish of any size, add a layer of ladyfingers, then cream again and ladyfingers again. Keep layering until everything is used up; the top layer should be cream.
+3. Chill for a few hours, and just before serving decorate the top with pieces of strawberry and fresh mint leaves.

@@ -1,0 +1,282 @@
+---
+title: Mediterranean Tray-Baked Peperonata with a Crisp Herb Crumb
+description: Strips of sweet pointed and yellow peppers roasted with red onion, garlic, cherry tomatoes, olives and capers, finished under a crisp parmesan and oregano crumb.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13525_1788480228881_sicilian-baked-peperonata-gratin_3c49d34f.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13525-mediterran-tepsis-peperonata-ropogos-fuszeres-morzsaval
+author: Kifli Kukták
+servings: 4
+prepTime: PT15M
+cookTime: PT35M
+totalTime: PT50M
+cuisine: Italian
+course: Side Dish
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 500 g red pointed peppers
+    group: Vegetables and base
+    quantity: 500
+    unit: g
+    item: red pointed peppers
+    grams: 500
+    fdcId: 2258590
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 yellow bell peppers
+    group: Vegetables and base
+    quantity: 2
+    item: yellow bell peppers
+    grams: 320
+    fdcId: 2258589
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 red onions
+    group: Vegetables and base
+    quantity: 2
+    item: red onions
+    grams: 200
+    fdcId: 89034234
+    matchConfidence: high
+    cooking: baked
+  - raw: 4 cloves garlic
+    group: Vegetables and base
+    quantity: 4
+    unit: cloves
+    item: garlic
+    grams: 12
+    fdcId: 169230
+    matchConfidence: high
+    cooking: baked
+  - raw: 250 g cherry tomatoes
+    group: Vegetables and base
+    quantity: 250
+    unit: g
+    item: cherry tomatoes
+    grams: 250
+    fdcId: 84009190
+    matchConfidence: high
+    cooking: baked
+  - raw: 100 g olives, drained
+    group: Vegetables and base
+    quantity: 100
+    unit: g
+    item: olives
+    note: drained
+    grams: 100
+    fdcId: 169094
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tbsp capers, drained
+    group: Vegetables and base
+    quantity: 2
+    unit: tbsp
+    item: capers
+    note: drained
+    grams: 18
+    milliliters: 29.5736
+    fdcId: 172238
+    matchConfidence: high
+    cooking: baked
+  - raw: 4 tbsp extra virgin olive oil
+    group: Pantry and spices
+    quantity: 4
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 54
+    milliliters: 59.1472
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp dried oregano
+    group: Pantry and spices
+    quantity: 1
+    unit: tsp
+    item: dried oregano
+    grams: 1
+    milliliters: 4.92892
+    fdcId: 171328
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp salt
+    group: Pantry and spices
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp ground black pepper
+    group: Pantry and spices
+    quantity: 1
+    unit: tsp
+    item: ground black pepper
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: baked
+  - raw: 60 g whole-wheat breadcrumbs
+    group: Crisp topping and garnish
+    quantity: 60
+    unit: g
+    item: whole-wheat breadcrumbs
+    grams: 60
+    fdcId: 172688
+    matchConfidence: high
+    cooking: baked
+  - raw: 40 g parmesan, finely grated
+    group: Crisp topping and garnish
+    quantity: 40
+    unit: g
+    item: parmesan
+    note: finely grated
+    grams: 40
+    fdcId: 170848
+    matchConfidence: medium
+    cooking: baked
+  - raw: 10 g basil, fresh
+    group: Crisp topping and garnish
+    quantity: 10
+    unit: g
+    item: basil
+    note: fresh
+    grams: 10
+    fdcId: 172232
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 318
+    energyKj: 1329
+    protein_g: 9.2
+    fat_g: 19.4
+    satFat_g: 4
+    carbs_g: 30.4
+    fiber_g: 6.2
+    sugar_g: 13.4
+    sodium_mg: 1057
+    availableCarb_g: 22.9
+  glycemic:
+    gi: 35
+    gl: 8
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 24
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.8
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.45
+  balance:
+    score: 9
+    band: excellent
+    nrf: 127
+    nr: 148
+    lim: 21.1
+    penalties:
+      satFat: 6.3
+      freeSugar: 0.4
+      sodium: 14.5
+    coverage: 1
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 38
+      - name: "whole-wheat breadcrumbs"
+        pct: 12
+      - name: "parmesan"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 293
+    vitE: 43
+    vitB6: 42
+    manganese: 40
+    copper: 33
+    vitA: 27
+    vitK: 26
+    riboflavin: 25
+    folate: 23
+    iron: 20
+    niacin: 19
+    thiamin: 18
+    calcium: 17
+    potassium: 17
+    pantothenicAcid: 16
+    phosphorus: 16
+    magnesium: 14
+    selenium: 13
+    zinc: 12
+  processing:
+    minimallyProcessedPct: 66.6
+    ultraProcessedPct: 11.9
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 14.617
+    ratios:
+      oligos: 13.144
+      fructose: 2.571
+      polyols: 0.362
+      lactose: 0.013
+    perServing:
+      fructan_g: 2.496
+      gos_g: 0.155
+      excessFructose_g: 0.386
+      lactose_g: 0.013
+      sorbitol_g: 0.072
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Preheat the oven to 200 °C. Wash and deseed the pointed and yellow peppers, then cut them into strips about 2–3 cm wide. Peel the red onions and cut into thin wedges; crush or finely chop the garlic. Halve the cherry tomatoes.
+2. In a small bowl, mix the breadcrumbs with the finely grated parmesan, a little of the oregano and 1 tablespoon of the olive oil to make a crumbly, slightly moist seasoned mixture.
+3. Arrange the pepper strips, red onion, crushed garlic and halved cherry tomatoes in a large baking tray or ovenproof dish. Scatter over the drained olives and capers. Drizzle with the remaining olive oil, season with the rest of the oregano, the salt and freshly ground black pepper, and toss well so the oil and spices coat the vegetables evenly.
+4. Roast in the preheated oven at 200 °C for about 25 minutes until the vegetables are soft and the edges of the peppers begin to caramelise.
+5. Take the tray out, scatter the parmesan crumb evenly over the top, then return to the oven for another 10–12 minutes until golden and crisp.
+6. Leave the peperonata to rest for 5 minutes out of the oven, then scatter with fresh basil leaves before serving. Serve warm or lukewarm with crusty whole-grain sourdough, or as a light Mediterranean side.
+
+## Tips
+
+- Peperonata is also wonderful the next day, cold or at room temperature: the sweet roast peppers and the salty, tangy olives and capers come together even more as it rests.
+- For more heat, add a pinch of chilli flakes or dried peperoncino to the vegetables before roasting.

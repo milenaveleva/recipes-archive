@@ -1,0 +1,305 @@
+---
+title: Creamy Cauliflower and Red Lentil Dahl
+description: Red lentils and cauliflower simmered with tomatoes, coconut milk, garam masala, turmeric and cumin until thick and creamy, served with brown basmati rice, coriander and lime.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_14271_1791039905249_cauliflower-red-lentil-dal_801dd474.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/14271-karfiolos-voeroeslencse-dahl-kremes-indiai-egytal
+author: Kifli Kukták
+servings: 4
+prepTime: PT15M
+cookTime: PT25M
+totalTime: PT40M
+cuisine: Indian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 400 g cauliflower
+    group: Curry base and vegetables
+    quantity: 400
+    unit: g
+    item: cauliflower
+    grams: 400
+    fdcId: 169986
+    matchConfidence: high
+    cooking: boiled
+  - raw: 250 g red lentils, dry
+    group: Curry base and vegetables
+    quantity: 250
+    unit: g
+    item: red lentils
+    note: dry
+    grams: 250
+    fdcId: 174284
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 400 g canned chopped tomatoes
+    group: Curry base and vegetables
+    quantity: 400
+    unit: g
+    item: canned chopped tomatoes
+    grams: 400
+    fdcId: 170501
+    matchConfidence: high
+    cooking: boiled
+  - raw: 400 ml reduced-fat coconut milk
+    group: Curry base and vegetables
+    quantity: 400
+    unit: ml
+    item: reduced-fat coconut milk
+    grams: 405.8
+    milliliters: 400
+    fdcId: 9000104
+    matchConfidence: high
+    cooking: boiled
+  - raw: 200 ml water
+    group: Curry base and vegetables
+    quantity: 200
+    unit: ml
+    item: water
+    grams: 200.3
+    milliliters: 200
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 1 onion
+    group: Curry base and vegetables
+    quantity: 1
+    item: onion
+    grams: 150
+    fdcId: 170000
+    matchConfidence: high
+    cooking: fried
+  - raw: 3 cloves garlic
+    group: Curry base and vegetables
+    quantity: 3
+    unit: cloves
+    item: garlic
+    grams: 9
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 20 g fresh ginger
+    group: Curry base and vegetables
+    quantity: 20
+    unit: g
+    item: fresh ginger
+    grams: 20
+    fdcId: 169231
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 tbsp extra virgin olive oil
+    group: Spices and oil
+    quantity: 2
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tbsp garam masala
+    group: Spices and oil
+    quantity: 1
+    unit: tbsp
+    item: garam masala
+    grams: 6
+    milliliters: 14.7868
+    fdcId: 9000110
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tsp ground turmeric
+    group: Spices and oil
+    quantity: 1
+    unit: tsp
+    item: ground turmeric
+    grams: 3
+    milliliters: 4.92892
+    fdcId: 172231
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tsp ground cumin
+    group: Spices and oil
+    quantity: 1
+    unit: tsp
+    item: ground cumin
+    grams: 2.1
+    milliliters: 4.92892
+    fdcId: 170923
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tsp salt
+    group: Spices and oil
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 320 g brown basmati rice, dry
+    group: To serve
+    quantity: 320
+    unit: g
+    item: brown basmati rice
+    note: dry
+    grams: 320
+    fdcId: 83110866
+    matchConfidence: high
+    cooking: boiled
+  - raw: 15 g coriander, fresh
+    group: To serve
+    quantity: 15
+    unit: g
+    item: coriander
+    note: fresh
+    grams: 15
+    fdcId: 84003192
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 lime, cut into wedges
+    group: To serve
+    quantity: 1
+    item: lime
+    note: cut into wedges
+    grams: 30
+    fdcId: 168155
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 736
+    energyKj: 3078
+    protein_g: 27.7
+    fat_g: 20.1
+    satFat_g: 9.5
+    carbs_g: 119.6
+    fiber_g: 15.3
+    sugar_g: 10.8
+    sodium_mg: 781
+    availableCarb_g: 102.9
+  glycemic:
+    gi: 52
+    gl: 53
+    giBand: low
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 87
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.5
+  balance:
+    score: 5
+    band: moderate
+    nrf: 34.8
+    nr: 45.9
+    lim: 11.1
+    penalties:
+      satFat: 6.4
+      freeSugar: 0
+      sodium: 4.6
+    coverage: 1
+    energySources:
+      - name: "brown basmati rice"
+        pct: 38
+      - name: "red lentils"
+        pct: 30
+      - name: "reduced-fat coconut milk"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 149
+    copper: 134
+    vitC: 62
+    iron: 60
+    niacin: 51
+    thiamin: 50
+    magnesium: 46
+    phosphorus: 42
+    zinc: 40
+    vitB6: 39
+    folate: 36
+    vitK: 35
+    pantothenicAcid: 35
+    selenium: 28
+    potassium: 27
+    vitE: 21
+    riboflavin: 14
+    choline: 12
+  processing:
+    minimallyProcessedPct: 84.8
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 17.385
+    ratios:
+      oligos: 12.236
+      fructose: 3.065
+      polyols: 7.234
+      lactose: 0
+    perServing:
+      fructan_g: 2.069
+      gos_g: 0.709
+      excessFructose_g: 0.46
+      lactose_g: 0
+      sorbitol_g: 0.077
+      mannitol_g: 2.817
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Wash the vegetables. Break the cauliflower into small, bite-sized florets. Finely chop the onion and grate or very finely chop the garlic and fresh ginger. Rinse the red lentils in a fine sieve under cold water.
+2. Heat the olive oil in a large pot over medium heat. Add the onion and fry for 3–4 minutes until translucent and golden.
+3. Add the garlic and ginger, then sprinkle in the garam masala, turmeric and cumin. Fry the spices for 1 minute, stirring constantly, until fragrant.
+4. Add the chopped tomatoes, coconut milk, rinsed lentils and cauliflower florets. Season with the salt and pour in 200 ml water. Stir well and bring to the boil.
+5. Lower the heat, half-cover the pot and simmer gently for 20–25 minutes, stirring now and then, until the lentils are silky and thick and the cauliflower is tender.
+6. While the dahl simmers, cook the brown basmati rice in twice its volume of lightly salted water for 30–35 minutes, then leave it covered for a few minutes.
+7. Spoon the hot cauliflower dahl into deep plates next to the rice. Sprinkle with freshly chopped coriander and serve with lime wedges.
+
+## Tips
+
+- If you like heat, fry a thinly sliced fresh chilli with the onion.
+- The spices soak into the lentils even more by the next day, so it is perfect for meal prep.

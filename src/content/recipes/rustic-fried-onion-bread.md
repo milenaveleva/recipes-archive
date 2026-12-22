@@ -1,0 +1,215 @@
+---
+title: Rustic Fried Onion Bread
+description: A fragrant whole-wheat and rye loaf studded with golden fried onions and caraway, with a soft crumb and a crisp crust. Makes two loaves.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12451_1777214600462_fried-onion-bread_aed14191.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12451-suelt-hagymas-hazi-kenyer
+author: Kifli Kukták
+servings: 24
+prepTime: PT1H40M
+cookTime: PT40M
+totalTime: PT2H20M
+cuisine: Hungarian
+course: Bread
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 600 g whole-wheat flour
+    quantity: 600
+    unit: g
+    item: whole-wheat flour
+    grams: 600
+    fdcId: 790085
+    matchConfidence: high
+    cooking: baked
+  - raw: 400 g whole-grain rye flour
+    quantity: 400
+    unit: g
+    item: whole-grain rye flour
+    grams: 400
+    fdcId: 168885
+    matchConfidence: medium
+    cooking: baked
+  - raw: 650 g onions
+    quantity: 650
+    unit: g
+    item: onions
+    grams: 650
+    fdcId: 170000
+    matchConfidence: high
+    cooking: fried
+  - raw: 5½ tbsp extra virgin olive oil, for frying
+    quantity: 5.5
+    unit: tbsp
+    item: extra virgin olive oil
+    note: for frying
+    grams: 74.3
+    milliliters: 81.3274
+    fdcId: 171413
+    matchConfidence: high
+    eatenFraction: 0.3
+    cooking: fried
+  - raw: 30 g fresh yeast
+    quantity: 30
+    unit: g
+    item: fresh yeast
+    grams: 30
+    fdcId: 83170379
+    matchConfidence: high
+    cooking: baked
+  - raw: 25 ml vinegar
+    quantity: 25
+    unit: ml
+    item: vinegar
+    grams: 25.4
+    milliliters: 25
+    fdcId: 173469
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tsp caraway seeds
+    group: Pantry staples
+    quantity: 2
+    unit: tsp
+    item: caraway seeds
+    grams: 4.2
+    milliliters: 9.85784
+    fdcId: 170918
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1½ tbsp salt
+    group: Pantry staples
+    quantity: 1.5
+    unit: tbsp
+    item: salt
+    grams: 25
+    milliliters: 22.1802
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+  - raw: 700 ml lukewarm water
+    quantity: 700
+    unit: ml
+    item: lukewarm water
+    grams: 701.2
+    milliliters: 700
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 169
+    energyKj: 706
+    protein_g: 7.2
+    fat_g: 2.1
+    satFat_g: 0.3
+    carbs_g: 31.9
+    fiber_g: 7.1
+    sugar_g: 1.6
+    sodium_mg: 400
+    availableCarb_g: 24.8
+  glycemic:
+    gi: 62
+    gl: 15
+    giBand: medium
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 61
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 0.98
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.1
+  balance:
+    score: 5
+    band: moderate
+    nrf: 37.7
+    nr: 48.9
+    lim: 11.2
+    penalties:
+      satFat: 0.9
+      freeSugar: 0
+      sodium: 10.3
+    coverage: 0.98
+    energySources:
+      - name: "whole-wheat flour"
+        pct: 55
+      - name: "whole-grain rye flour"
+        pct: 32
+      - name: "onions"
+        pct: 6
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 84
+    copper: 24
+    magnesium: 16
+    zinc: 16
+    selenium: 16
+    phosphorus: 14
+    thiamin: 13
+    niacin: 12
+    iron: 12
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 8.228
+    ratios:
+      oligos: 8.215
+      fructose: 0.025
+      polyols: 0.001
+      lactose: 0
+    perServing:
+      fructan_g: 1.812
+      gos_g: 0.193
+      excessFructose_g: 0.004
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Chop the onions coarsely. Fry them in the olive oil in a frying pan over a medium heat, stirring often, until golden brown. Lift the onions onto kitchen paper to drain off the excess oil. You need 250 g of fried onions for the bread.
+2. Pour 700 ml lukewarm (about 30 °C) water into a bowl and add all the other ingredients (the flours, yeast, vinegar, caraway and salt). Mix, then knead in a stand mixer for about 10 minutes. Add the fried onions one minute before the end of kneading.
+3. Turn the smooth dough out onto a lightly floured surface, dust with a little flour, cover with a clean tea towel or cling film and leave to rest for 30 minutes.
+4. Preheat the oven to 250 °C. Dust a baking tray thinly with flour.
+5. Divide the rested dough in two and shape into loaves. Place them seam side up in floured proving baskets (or bowls) and leave to rise for another 50 minutes.
+6. Turn the risen loaves out onto the tray and put them into the preheated, steam-filled oven. After 3 minutes, open the door to let the excess steam escape, lower the temperature to 180 °C and bake the loaves for 35–40 minutes.
+
+## Tips
+
+- To steam the oven, spray water onto the oven walls with a plant mister until a cloud of steam forms, then put the tray in immediately.
+- The bread is done when it sounds hollow when tapped on the bottom.
+- The olive oil is drained off the onions; about 30 % stays on them. Each loaf cuts into about 12 slices.

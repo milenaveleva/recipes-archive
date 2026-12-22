@@ -1,0 +1,234 @@
+---
+title: Strawberry Quark Cake with an Oat Base
+description: A no-bake cake with a peanut butter oat base and a set quark, yogurt and honey filling, ringed and topped with fresh strawberries.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12073_1777041720064_no-bake-strawberry-curd-cake-with-oat-crust_f48a2c93.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12073-epres-turotorta-zabpelyhes-alappal
+author: Kifli Kukták
+servings: 8
+prepTime: PT25M
+cookTime: PT5M
+totalTime: PT30M
+cuisine: Hungarian
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 4 g agar powder
+    group: Ingredients
+    quantity: 4
+    unit: g
+    item: agar powder
+    grams: 4
+    fdcId: 170090
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 150 ml water
+    group: Ingredients
+    quantity: 150
+    unit: ml
+    item: water
+    grams: 150
+    milliliters: 150
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 150 g fine rolled oats
+    group: Ingredients
+    quantity: 150
+    unit: g
+    item: fine rolled oats
+    grams: 150
+    fdcId: 84006136
+    matchConfidence: medium
+    cooking: raw
+  - raw: 60 g smooth peanut butter
+    group: Ingredients
+    quantity: 60
+    unit: g
+    item: smooth peanut butter
+    grams: 60
+    fdcId: 172470
+    matchConfidence: medium
+    cooking: raw
+  - raw: 4½ tbsp extra virgin olive oil
+    group: Ingredients
+    quantity: 4.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 60.8
+    milliliters: 66.5406
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 400 g fresh strawberries
+    group: Ingredients
+    quantity: 400
+    unit: g
+    item: fresh strawberries
+    grams: 400
+    fdcId: 167762
+    matchConfidence: high
+    cooking: raw
+  - raw: 750 g semi-skimmed quark (curd cheese)
+    group: Ingredients
+    quantity: 750
+    unit: g
+    item: semi-skimmed quark
+    note: curd cheese
+    grams: 750
+    fdcId: 83120174
+    matchConfidence: medium
+    cooking: raw
+  - raw: 300 g plain yogurt (3.5% fat)
+    group: Ingredients
+    quantity: 300
+    unit: g
+    item: plain yogurt
+    note: 3.5% fat
+    grams: 300
+    fdcId: 81013025
+    matchConfidence: medium
+    cooking: raw
+  - raw: 90 g runny honey
+    group: Ingredients
+    quantity: 90
+    unit: g
+    item: runny honey
+    grams: 90
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 g mint, fresh, to decorate
+    group: To decorate
+    quantity: 2
+    unit: g
+    item: mint
+    note: fresh, to decorate
+    grams: 2
+    fdcId: 173475
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 330
+    energyKj: 1382
+    protein_g: 19.5
+    fat_g: 14.9
+    satFat_g: 3
+    carbs_g: 32.8
+    fiber_g: 3.1
+    sugar_g: 17.9
+    sodium_mg: 65
+    availableCarb_g: 29.8
+  glycemic:
+    gi: 45
+    gl: 13
+    giBand: low
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 82
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.2
+    band: neutral
+    method: fii v5
+  balance:
+    score: 5
+    band: moderate
+    nrf: 32.4
+    nr: 43.4
+    lim: 11
+    penalties:
+      satFat: 4.6
+      freeSugar: 5.6
+      sodium: 0.8
+    coverage: 1
+    energySources:
+      - name: "fine rolled oats"
+        pct: 21
+      - name: "semi-skimmed quark"
+        pct: 21
+      - name: "extra virgin olive oil"
+        pct: 20
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 55
+    vitC: 34
+    vitB12: 33
+    riboflavin: 28
+    copper: 27
+    phosphorus: 25
+    pantothenicAcid: 20
+    folate: 19
+    zinc: 16
+    vitE: 14
+    calcium: 14
+    magnesium: 14
+    thiamin: 11
+    vitB6: 11
+    niacin: 10
+  processing:
+    minimallyProcessedPct: 79.1
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 8.075
+    ratios:
+      oligos: 0.685
+      fructose: 5.392
+      polyols: 0
+      lactose: 4.68
+    perServing:
+      fructan_g: 0.14
+      gos_g: 0.065
+      excessFructose_g: 0.809
+      lactose_g: 4.68
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Line the base of a 22 cm round cake tin with baking parchment. Put the agar powder in a small saucepan with 150 ml water and leave it to soak.
+2. Meanwhile make the base: in a medium bowl, mix the oats with the peanut butter and the olive oil. Spread the mixture over the base of the tin and press it down firmly with the bottom of a glass. Wash and halve the strawberries and arrange them around the side of the tin, cut side outwards. Keep the remaining strawberries in the fridge and put the tin in the fridge to chill as well.
+3. In a larger bowl, mix the quark with the yogurt and the honey. Bring the agar mixture to the boil, stirring constantly, and simmer for 1-2 minutes until the agar has completely dissolved. Pour it into the quark mixture straight away and stir well.
+4. Take the tin out of the fridge, pour the quark cream over the chilled base, and return it to the fridge for at least 4 hours (or overnight) until the cake has set completely.
+5. Before serving, decorate the cake with the reserved strawberries and fresh mint.
+
+## Tips
+
+- Before serving, run a knife dipped in hot water around the edge of the tin so the cake comes away neatly.

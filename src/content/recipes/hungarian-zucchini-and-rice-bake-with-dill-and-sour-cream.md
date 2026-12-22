@@ -1,0 +1,266 @@
+---
+title: Hungarian Zucchini and Rice Bake with Dill and Sour Cream
+description: Layers of young zucchini and paprika-spiced onion rice baked under a dill, sour cream and egg topping with golden Trappista cheese.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13286_1787735031323_hungarian-layered-zucchini-casserole_2d87823d.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13286-kapros-tejfoeloes-rakott-cukkini-hazias-nyari-egytaletel
+author: Kifli Kukták
+servings: 4
+prepTime: PT20M
+cookTime: PT35M
+totalTime: PT55M
+cuisine: Hungarian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 800 g young zucchini
+    group: Ingredients
+    quantity: 800
+    unit: g
+    item: young zucchini
+    grams: 800
+    fdcId: 169291
+    matchConfidence: medium
+    cooking: baked
+  - raw: 150 g brown rice, dry
+    group: Ingredients
+    quantity: 150
+    unit: g
+    item: brown rice
+    note: dry
+    grams: 150
+    fdcId: 169703
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 onion
+    group: Ingredients
+    quantity: 1
+    item: onion
+    grams: 110
+    fdcId: 170000
+    matchConfidence: high
+    cooking: fried
+  - raw: 3 cloves garlic
+    group: Ingredients
+    quantity: 3
+    unit: cloves
+    item: garlic
+    grams: 9
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 20 g dill, fresh
+    group: Ingredients
+    quantity: 20
+    unit: g
+    item: dill
+    note: fresh
+    grams: 20
+    fdcId: 172233
+    matchConfidence: high
+    cooking: baked
+  - raw: 350 g plant-based sour cream
+    group: Ingredients
+    quantity: 350
+    unit: g
+    item: plant-based sour cream
+    grams: 350
+    fdcId: 82019693
+    matchConfidence: medium
+    cooking: baked
+  - raw: 150 g trappista cheese, grated
+    group: Ingredients
+    quantity: 150
+    unit: g
+    item: trappista cheese
+    note: grated
+    grams: 150
+    fdcId: 87000109
+    matchConfidence: medium
+    cooking: baked
+    proxyOk: true
+  - raw: 1 egg
+    group: Ingredients
+    quantity: 1
+    item: egg
+    grams: 50
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tbsp sunflower oil
+    group: Seasoning and basics
+    quantity: 2
+    unit: tbsp
+    item: sunflower oil
+    grams: 27.2
+    milliliters: 29.5736
+    fdcId: 81014026
+    matchConfidence: high
+    cooking: fried
+  - raw: 4 tsp sweet paprika
+    group: Seasoning and basics
+    quantity: 4
+    unit: tsp
+    item: sweet paprika
+    grams: 9.1
+    milliliters: 19.71568
+    fdcId: 171329
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tsp salt
+    group: Seasoning and basics
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp ground black pepper
+    group: Seasoning and basics
+    quantity: 1
+    unit: tsp
+    item: ground black pepper
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 460
+    energyKj: 1927
+    protein_g: 19.9
+    fat_g: 24.4
+    satFat_g: 9.8
+    carbs_g: 42.6
+    fiber_g: 5.7
+    sugar_g: 7.6
+    sodium_mg: 933
+    availableCarb_g: 37
+  glycemic:
+    gi: 55
+    gl: 20
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 74
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.2
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.32
+  balance:
+    score: 5
+    band: moderate
+    nrf: 34.4
+    nr: 53.9
+    lim: 19.5
+    penalties:
+      satFat: 10.7
+      freeSugar: 0
+      sodium: 8.8
+    coverage: 1
+    energySources:
+      - name: "trappista cheese"
+        pct: 32
+      - name: "brown rice"
+        pct: 30
+      - name: "sunflower oil"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 82
+    vitC: 48
+    copper: 40
+    phosphorus: 38
+    vitB6: 37
+    riboflavin: 34
+    zinc: 32
+    selenium: 32
+    vitE: 29
+    calcium: 28
+    magnesium: 28
+    thiamin: 24
+    niacin: 23
+    folate: 22
+    pantothenicAcid: 21
+    vitA: 20
+    potassium: 19
+    vitB12: 17
+    iron: 17
+    vitK: 14
+    choline: 12
+  processing:
+    minimallyProcessedPct: 59.5
+    ultraProcessedPct: 8.5
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 11.396
+    ratios:
+      oligos: 8.901
+      fructose: 4.789
+      polyols: 0.045
+      lactose: 0.158
+    perServing:
+      fructan_g: 1.554
+      gos_g: 0.315
+      excessFructose_g: 0.718
+      lactose_g: 0.158
+      sorbitol_g: 0.009
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Cook the rice in twice its volume of lightly salted water until tender, then set aside covered to rest.
+2. Wash the zucchini, trim the ends and slice into rounds about half a centimetre thick. Salt lightly and leave for 10 minutes, then blot off the excess liquid with kitchen paper.
+3. Heat the sunflower oil in a frying pan, add the finely chopped onion and cook until translucent. Add the crushed garlic and the sweet paprika, then toss with the cooked rice and season with salt and pepper to taste.
+4. Mix the sour cream with the whole egg, the finely chopped fresh dill and a pinch of salt.
+5. Lightly oil a medium baking tray or dish. Lay half of the zucchini slices on the bottom, spread the seasoned onion rice evenly over them, then cover with the remaining zucchini.
+6. Pour the dill and sour cream topping evenly over the layers, then sprinkle with the grated Trappista cheese.
+7. Bake in an oven preheated to 180 °C for 30–35 minutes, until the zucchini is tender and the cheese on top is nicely golden. Leave to rest for 10 minutes before serving so it slices neatly.
+
+## Tips
+
+- For an even richer flavour, stir a little full-fat quark into the sour cream topping.
+- The baked dish keeps for 2–3 days in the fridge and stays very juicy when reheated.

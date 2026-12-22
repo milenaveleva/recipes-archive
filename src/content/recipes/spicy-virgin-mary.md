@@ -1,0 +1,197 @@
+---
+title: Spicy Virgin Mary
+description: Spiced tomato juice over crushed ice with Tabasco, Worcestershire sauce and black pepper, in a salt-rimmed glass with lemon and rosemary.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_10367_1775302537993_spicy-bloody-mary-cocktail_d9e7be67.png
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/10367-pikans-bloody-mary
+author: Kifli Kukták
+servings: 1
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Drink
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 200 ml spiced tomato juice
+    group: For the drink
+    quantity: 200
+    unit: ml
+    item: spiced tomato juice
+    grams: 203
+    milliliters: 200
+    fdcId: 170545
+    matchConfidence: high
+    cooking: raw
+  - raw: 3 dashes Tabasco sauce
+    group: For the drink
+    quantity: 3
+    unit: dashes
+    item: Tabasco sauce
+    grams: 2
+    milliliters: 1.848345
+    fdcId: 9000165
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+  - raw: 1 tsp Worcestershire sauce
+    group: For the drink
+    quantity: 1
+    unit: tsp
+    item: Worcestershire sauce
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 171610
+    matchConfidence: high
+    cooking: raw
+  - raw: 100 g crushed ice
+    group: For the drink
+    quantity: 100
+    unit: g
+    item: crushed ice
+    grams: 100
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 lemon slices
+    group: For the garnish
+    quantity: 2
+    item: lemon slices
+    grams: 10
+    fdcId: 167746
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 1 sprig rosemary
+    group: For the garnish
+    quantity: 1
+    unit: sprig
+    item: rosemary
+    grams: 1
+    fdcId: 173473
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 1 pinch sea salt, for the rim
+    group: Pantry staples
+    quantity: 1
+    unit: pinch
+    item: sea salt
+    note: for the rim
+    grams: 0.5
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: raw
+  - raw: ground black pepper, to taste
+    group: Pantry staples
+    item: ground black pepper
+    note: to taste
+    grams: 0.3
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 42
+    energyKj: 175
+    protein_g: 1.8
+    fat_g: 0.6
+    satFat_g: 0
+    carbs_g: 8.9
+    fiber_g: 0.9
+    sugar_g: 6.4
+    sodium_mg: 361
+    availableCarb_g: 8
+  glycemic:
+    gi: 23
+    gl: 2
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: B
+    points: 0
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.3
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.04
+  balance:
+    score: 9
+    band: excellent
+    nrf: 138.4
+    nr: 206.4
+    lim: 68
+    penalties:
+      satFat: 0.5
+      freeSugar: 29.9
+      sodium: 37.6
+    coverage: 0.99
+    energySources:
+      - name: "spiced tomato juice"
+        pct: 83
+      - name: "Worcestershire sauce"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 158
+    thiamin: 17
+    riboflavin: 13
+    copper: 12
+    potassium: 11
+    folate: 10
+    manganese: 10
+  processing:
+    minimallyProcessedPct: 1.8
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.39
+    ratios:
+      oligos: 0.165
+      fructose: 1.307
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.031
+      gos_g: 0.003
+      excessFructose_g: 0.196
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Dip the rim of the glass in water, then in sea salt.
+2. Put crushed ice in the glass, pour in the tomato juice, then season to taste with pepper, Tabasco and Worcestershire sauce.
+3. Garnish with lemon slices and a sprig of rosemary.

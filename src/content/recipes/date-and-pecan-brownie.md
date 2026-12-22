@@ -1,0 +1,174 @@
+---
+title: Date and Pecan Brownie
+description: A no-added-sugar brownie of blended dates, cocoa and pecans, baked briefly and drizzled with melted unsweetened chocolate.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_10436_1775303203566_sugar-free-date-and-pecan-brownie_1c27b686.png
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/10436-cukormentes-datolyas-pekandios-brownie
+author: Wéner-Kovács Fanni - Anyabőrben blog @anyaborbenblog
+servings: 12
+prepTime: PT10M
+cookTime: PT10M
+totalTime: PT20M
+cuisine: American
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 450 g pitted dates
+    group: Main ingredients
+    quantity: 450
+    unit: g
+    item: pitted dates
+    grams: 450
+    fdcId: 168191
+    matchConfidence: high
+    cooking: baked
+    prep: blended
+  - raw: 50 g cocoa powder, unsweetened
+    group: Main ingredients
+    quantity: 50
+    unit: g
+    item: cocoa powder
+    note: unsweetened
+    grams: 50
+    fdcId: 169593
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 tbsp extra virgin olive oil
+    group: Main ingredients
+    quantity: 2
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 50 g dark chocolate, unsweetened
+    group: Main ingredients
+    quantity: 50
+    unit: g
+    item: dark chocolate
+    note: unsweetened
+    grams: 50
+    fdcId: 167568
+    matchConfidence: medium
+    cooking: raw
+  - raw: 60 g pecans
+    group: Main ingredients
+    quantity: 60
+    unit: g
+    item: pecans
+    grams: 60
+    fdcId: 170182
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 202
+    energyKj: 843
+    protein_g: 2.6
+    fat_g: 9
+    satFat_g: 2.5
+    carbs_g: 31.7
+    fiber_g: 4.7
+    sugar_g: 25.2
+    sodium_mg: 3
+    availableCarb_g: 27.1
+  glycemic:
+    gi: 50
+    gl: 14
+    giBand: low
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 95
+  nutriScore:
+    grade: D
+    points: 17
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.2
+    band: neutral
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 16.8
+    nr: 29.3
+    lim: 12.5
+    penalties:
+      satFat: 6.2
+      freeSugar: 6.2
+      sodium: 0.1
+    coverage: 1
+    energySources:
+      - name: "pitted dates"
+        pct: 52
+      - name: "pecans"
+        pct: 17
+      - name: "dark chocolate"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 53
+    manganese: 29
+    magnesium: 14
+    zinc: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.929
+    ratios:
+      oligos: 0.45
+      fructose: 0
+      polyols: 0.704
+      lactose: 0
+    perServing:
+      fructan_g: 0.077
+      gos_g: 0.025
+      excessFructose_g: 0
+      lactose_g: 0
+      sorbitol_g: 0.141
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Blend the dates, cocoa, half of the chopped pecans and 1 tbsp water in a food processor or with a blender until creamy.
+2. Spread it into a shallow baking tin lined with baking paper and scatter the remaining pecans on top.
+3. Bake in an oven preheated to 180°C for 10 minutes.
+4. While it bakes, melt the chocolate over steam and drizzle it over the baked brownie.
+5. Delicious both warm and chilled.
+
+## Tips
+
+- Hazelnuts, walnuts or almonds can replace the pecans.
+- The small tray cuts into 12 squares.

@@ -1,0 +1,204 @@
+---
+title: Italian Dark Chocolate Biscuit Salami
+description: A no-bake Italian chocolate log packed with oat biscuits, almonds, pistachios, orange zest and a hint of coffee, chilled and sliced like salami.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_10289_1775307411049_italian-chocolate-biscuit-salami_29d6278d.png
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/10289-olasz-etcsokolades-keksz-szalami
+author: GastroHobbi
+servings: 10
+prepTime: PT20M
+cookTime: PT10M
+totalTime: PT30M
+cuisine: Italian
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 2¾ tbsp extra virgin olive oil
+    group: Main ingredients
+    quantity: 2.75
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 37
+    milliliters: 40.6637
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 150 g dark chocolate
+    group: Main ingredients
+    quantity: 150
+    unit: g
+    item: dark chocolate
+    grams: 150
+    fdcId: 170273
+    matchConfidence: high
+    cooking: raw
+  - raw: 150 g oat biscuits
+    group: Main ingredients
+    quantity: 150
+    unit: g
+    item: oat biscuits
+    grams: 150
+    fdcId: 9000147
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+  - raw: 60 g almonds
+    group: Main ingredients
+    quantity: 60
+    unit: g
+    item: almonds
+    grams: 60
+    fdcId: 88553650
+    matchConfidence: high
+    cooking: raw
+  - raw: 60 g pistachios
+    group: Main ingredients
+    quantity: 60
+    unit: g
+    item: pistachios
+    grams: 60
+    fdcId: 95577573
+    matchConfidence: high
+    cooking: raw
+  - raw: zest of 1 orange
+    group: Main ingredients
+    quantity: 1
+    item: zest of orange
+    grams: 6
+    fdcId: 169103
+    matchConfidence: high
+    cooking: raw
+  - raw: 15 g Dutch-process cocoa powder
+    group: Main ingredients
+    quantity: 15
+    unit: g
+    item: Dutch-process cocoa powder
+    grams: 15
+    fdcId: 169593
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tsp espresso
+    group: Main ingredients
+    quantity: 2
+    unit: tsp
+    item: espresso
+    grams: 10
+    milliliters: 9.85784
+    fdcId: 171890
+    matchConfidence: medium
+    cooking: raw
+  - raw: ½ tbsp honey
+    group: Main ingredients
+    quantity: 0.5
+    unit: tbsp
+    item: honey
+    grams: 10
+    milliliters: 7.3934
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 277
+    energyKj: 1159
+    protein_g: 5.9
+    fat_g: 21.3
+    satFat_g: 6.1
+    carbs_g: 17.4
+    fiber_g: 4.5
+    sugar_g: 7.4
+    sodium_mg: 18
+    availableCarb_g: 12.9
+  glycemic:
+    gi: 52
+    gl: 7
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 48
+  nutriScore:
+    grade: D
+    points: 15
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.3
+    band: neutral
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 17.5
+    nr: 33.5
+    lim: 16
+    penalties:
+      satFat: 11
+      freeSugar: 4.7
+      sodium: 0.3
+    coverage: 1
+    energySources:
+      - name: "dark chocolate"
+        pct: 32
+      - name: "oat biscuits"
+        pct: 27
+      - name: "pistachios"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 36
+    magnesium: 21
+    iron: 17
+    manganese: 15
+    vitE: 14
+  processing:
+    minimallyProcessedPct: 40.5
+    ultraProcessedPct: 32.4
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.452
+    ratios:
+      oligos: 1.269
+      fructose: 0.361
+      polyols: 0.006
+      lactose: 0
+    perServing:
+      fructan_g: 0.093
+      gos_g: 0.288
+      excessFructose_g: 0.054
+      lactose_g: 0
+      sorbitol_g: 0.001
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Taiwan FDA Food Nutrition Database
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Melt the olive oil with the dark chocolate, broken into pieces, over a pan of steaming water, then stir in the honey.
+2. Put the oat biscuits, chopped to any size you like, the almonds, pistachios, grated orange zest, cocoa powder and espresso in a bowl, pour the melted chocolate over them and mix thoroughly.
+3. Spread out a sheet of cling film, pile the chocolate mixture onto it, roll it up, shape it into a log and chill for at least an hour; it does no harm to leave it overnight.
+4. Slice and serve.

@@ -1,0 +1,183 @@
+---
+title: Crispy Rice Paper Pizza
+description: "A quick snack: rice paper crisped in a pan with egg, grated cheese and spring onion, folded like a quesadilla and served with chilli sauce."
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13287_1787736847070_vietnamese-rice-paper-pizza-banh-trang-nuong_02534b2c.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13287-ropogos-rizspapir-pizza-gyors-reggeli-vagy-tizorai
+author: Kifli Kukták
+servings: 2
+prepTime: PT5M
+cookTime: PT10M
+totalTime: PT15M
+cuisine: Vietnamese
+course: Snack
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 2 sheets rice paper
+    group: Ingredients
+    quantity: 2
+    item: sheets rice paper
+    grams: 18
+    fdcId: 81001169
+    matchConfidence: medium
+    cooking: fried
+  - raw: 2 eggs
+    group: Ingredients
+    quantity: 2
+    item: eggs
+    grams: 100
+    fdcId: 171287
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 spring onion
+    group: Ingredients
+    quantity: 1
+    item: spring onion
+    grams: 15
+    fdcId: 170005
+    matchConfidence: high
+    cooking: fried
+  - raw: 40 g grated cheese
+    group: Ingredients
+    quantity: 40
+    unit: g
+    item: grated cheese
+    grams: 40
+    fdcId: 87000109
+    matchConfidence: medium
+    cooking: fried
+    proxyOk: true
+  - raw: 1 tbsp sunflower oil
+    group: For frying and serving
+    quantity: 1
+    unit: tbsp
+    item: sunflower oil
+    grams: 13.6
+    milliliters: 14.7868
+    fdcId: 81014026
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tbsp chilli sauce
+    group: For frying and serving
+    quantity: 1
+    unit: tbsp
+    item: chilli sauce
+    grams: 15
+    milliliters: 14.7868
+    fdcId: 9000165
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 244
+    energyKj: 1019
+    protein_g: 11.1
+    fat_g: 18.2
+    satFat_g: 6.5
+    carbs_g: 8.6
+    fiber_g: 0.3
+    sugar_g: 0.4
+    sodium_mg: 572
+    availableCarb_g: 8.3
+  glycemic:
+    gi: 34
+    gl: 3
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: D
+    points: 13
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.2
+    band: neutral
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 11.8
+    nr: 35.4
+    lim: 23.6
+    penalties:
+      satFat: 13.4
+      freeSugar: 0
+      sodium: 10.2
+    coverage: 0.93
+    energySources:
+      - name: "grated cheese"
+        pct: 32
+      - name: "eggs"
+        pct: 29
+      - name: "sunflower oil"
+        pct: 25
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 33
+    vitB12: 24
+    choline: 23
+    riboflavin: 22
+    vitE: 21
+    phosphorus: 17
+    calcium: 14
+    vitA: 13
+    vitK: 13
+    pantothenicAcid: 13
+    zinc: 13
+  processing:
+    minimallyProcessedPct: 67.7
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 6
+    band: moderate
+    lowFodmap: false
+    load: 1.907
+    ratios:
+      oligos: 1.905
+      fructose: 0.005
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.371
+      gos_g: 0.01
+      excessFructose_g: 0.001
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Heat a frying pan with the sunflower oil over medium heat and lay a sheet of rice paper in it.
+2. Crack an egg onto it and spread it evenly over the whole surface.
+3. Sprinkle with cheese and finely chopped spring onion.
+4. As soon as the egg has set and the rice paper is crisp, fold it in half like a quesadilla.
+5. Fry until golden brown on both sides. Repeat with the second sheet. Serve children's portions without chilli; for adults, serve the sauce on the side.
+
+## Tips
+
+- For a school snack: it keeps in the fridge until the next day, but it is best made fresh in the morning before school.

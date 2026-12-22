@@ -1,0 +1,247 @@
+---
+title: Couscous Salad with Chickpeas and Tomatoes
+description: A quick Mediterranean salad of toasted couscous, chickpeas, cherry tomatoes, sesame and basil in a lemony olive oil dressing.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12380_1777211656644_couscous-salad-with-chickpeas-and-tomatoes_baabc934.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12380-kuszkusz-csicseriborsoval-es-paradicsommal-gyors-mediterran-salata
+  kcalPerServing: 585
+author: Kifli Kukták
+servings: 2
+cuisine: Mediterranean
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 160 g couscous, dry
+    quantity: 160
+    unit: g
+    item: couscous
+    note: dry
+    grams: 160
+    fdcId: 84003239
+    matchConfidence: high
+    cooking: boiled
+  - raw: 150 g cherry tomatoes
+    quantity: 150
+    unit: g
+    item: cherry tomatoes
+    grams: 150
+    fdcId: 84009190
+    matchConfidence: high
+    cooking: raw
+  - raw: 36 g chickpeas, dry
+    quantity: 36
+    unit: g
+    item: chickpeas
+    note: dry
+    grams: 36
+    fdcId: 173756
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 20 g sesame seeds
+    quantity: 20
+    unit: g
+    item: sesame seeds
+    grams: 20
+    fdcId: 169412
+    matchConfidence: high
+    cooking: fried
+  - raw: 10 g rocket
+    quantity: 10
+    unit: g
+    item: rocket
+    grams: 10
+    fdcId: 169387
+    matchConfidence: high
+    cooking: raw
+  - raw: 10 basil leaves, fresh
+    quantity: 10
+    item: basil leaves
+    note: fresh
+    grams: 5
+    fdcId: 172232
+    matchConfidence: high
+    cooking: raw
+  - raw: 6 tbsp extra virgin olive oil
+    quantity: 6
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 81
+    milliliters: 88.7208
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp white wine vinegar
+    quantity: 2
+    unit: tbsp
+    item: white wine vinegar
+    grams: 29.8
+    milliliters: 29.5736
+    fdcId: 82011220
+    matchConfidence: high
+    cooking: raw
+    proxyOk: true
+  - raw: 15 ml lemon juice, from ½ lemon
+    quantity: 15
+    unit: ml
+    item: lemon juice
+    note: from ½ lemon
+    grams: 15.5
+    milliliters: 15
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 pinch black pepper
+    quantity: 1
+    unit: pinch
+    item: black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 pinch salt
+    group: Pantry staples
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: raw
+  - raw: 240 ml water
+    quantity: 240
+    unit: ml
+    item: water
+    grams: 240.4
+    milliliters: 240
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 797
+    energyKj: 3334
+    protein_g: 16.9
+    fat_g: 48.7
+    satFat_g: 6.7
+    carbs_g: 77.9
+    fiber_g: 8.4
+    sugar_g: 6.7
+    sodium_mg: 96
+    availableCarb_g: 69.5
+  glycemic:
+    gi: 59
+    gl: 41
+    giBand: medium
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 95
+  nutriScore:
+    grade: B
+    points: 2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.01
+  balance:
+    score: 2
+    band: poor
+    nrf: 20
+    nr: 24.8
+    lim: 4.8
+    penalties:
+      satFat: 4.2
+      freeSugar: 0
+      sodium: 0.5
+    coverage: 1
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 45
+      - name: "couscous"
+        pct: 36
+      - name: "chickpeas"
+        pct: 9
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 72
+    copper: 51
+    vitE: 43
+    vitK: 35
+    vitC: 27
+    niacin: 24
+    magnesium: 24
+    folate: 23
+    pantothenicAcid: 22
+    thiamin: 21
+    iron: 20
+    phosphorus: 20
+    zinc: 18
+    vitB6: 14
+    selenium: 14
+    potassium: 12
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 6.646
+    ratios:
+      oligos: 5.867
+      fructose: 1.557
+      polyols: 0.001
+      lactose: 0
+    perServing:
+      fructan_g: 1.168
+      gos_g: 0.585
+      excessFructose_g: 0.234
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
+2. Heat 2 tablespoons of the olive oil in a saucepan, add the couscous and toast it over medium heat for 1 minute, stirring constantly. Pour in 240 ml water and bring to the boil. Take off the heat, cover and leave for 5–7 minutes until the couscous has absorbed all the water. Fluff it with a fork so the grains separate, then leave to cool.
+3. Toast the sesame seeds in a dry frying pan. Quarter the cherry tomatoes. Roughly chop the basil.
+4. Put 50 g of the tomatoes in a bowl and mix with a pinch of salt and pepper, 1 teaspoon of the chopped basil and 1 tablespoon of the oil. Add the rocket and toss.
+5. In a larger bowl, combine the cooled couscous, the chickpeas, the remaining tomatoes, the toasted sesame, the remaining basil and the lemon juice. Mix well and season with salt and pepper to taste. Finally add the vinegar and the remaining olive oil and toss everything once more.
+
+## Tips
+
+- For more flavour, use vegetable stock instead of water for the couscous.

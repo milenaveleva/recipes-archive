@@ -1,0 +1,286 @@
+---
+title: Suquet de Peix (Catalan Saffron Fish Stew)
+description: Cod and potatoes simmered in a saffron and smoked paprika tomato broth, thickened the Catalan way with a toasted almond and parsley picada.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13402_1788069812753_catalan-fish-stew-suquet-de-peix_40d636c8.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13402-suquet-de-peix-katalan-safranyos-halragu
+author: Kifli Kukták
+servings: 4
+prepTime: PT20M
+cookTime: PT30M
+totalTime: PT50M
+cuisine: Spanish
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 600 g cod fillets
+    group: Main ingredients
+    quantity: 600
+    unit: g
+    item: cod fillets
+    grams: 600
+    fdcId: 95401253
+    matchConfidence: high
+    cooking: boiled
+  - raw: 500 g potatoes
+    group: Main ingredients
+    quantity: 500
+    unit: g
+    item: potatoes
+    grams: 500
+    fdcId: 170026
+    matchConfidence: high
+    cooking: boiled
+  - raw: 200 g canned chopped tomatoes
+    group: Main ingredients
+    quantity: 200
+    unit: g
+    item: canned chopped tomatoes
+    grams: 200
+    fdcId: 170501
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 onion
+    group: Main ingredients
+    quantity: 1
+    item: onion
+    grams: 150
+    fdcId: 170000
+    matchConfidence: high
+    cooking: fried
+  - raw: 4 cloves garlic
+    group: Main ingredients
+    quantity: 4
+    unit: cloves
+    item: garlic
+    grams: 12
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 100 ml vegetable broth
+    group: Main ingredients
+    quantity: 100
+    unit: ml
+    item: vegetable broth
+    grams: 93.4
+    milliliters: 100
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tbsp lemon juice
+    group: Main ingredients
+    quantity: 1
+    unit: tbsp
+    item: lemon juice
+    grams: 15.3
+    milliliters: 14.7868
+    fdcId: 167747
+    matchConfidence: high
+    cooking: boiled
+  - raw: 500 ml vegetable broth
+    group: Main ingredients
+    quantity: 500
+    unit: ml
+    item: vegetable broth
+    grams: 467.1
+    milliliters: 500
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 40 g almonds
+    group: Main ingredients
+    quantity: 40
+    unit: g
+    item: almonds
+    grams: 40
+    fdcId: 88553650
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 pinch saffron
+    group: Main ingredients
+    quantity: 1
+    unit: pinch
+    item: saffron
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170934
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 20 g parsley, fresh
+    group: Main ingredients
+    quantity: 20
+    unit: g
+    item: parsley
+    note: fresh
+    grams: 20
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp smoked paprika
+    group: Main ingredients
+    quantity: 1
+    unit: tsp
+    item: smoked paprika
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 9000108
+    matchConfidence: medium
+    cooking: fried
+  - raw: 2¾ tbsp extra virgin olive oil
+    group: Basics
+    quantity: 2.75
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 37
+    milliliters: 40.6637
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tsp salt
+    group: Basics
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 pinch ground black pepper
+    group: Basics
+    quantity: 1
+    unit: pinch
+    item: ground black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 393
+    energyKj: 1645
+    protein_g: 34
+    fat_g: 15.3
+    satFat_g: 1.9
+    carbs_g: 33.7
+    fiber_g: 5.4
+    sugar_g: 6.2
+    sodium_mg: 1182
+    availableCarb_g: 28.3
+  glycemic:
+    gi: 47
+    gl: 13
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 68
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.39
+  balance:
+    score: 7
+    band: high
+    nrf: 46.6
+    nr: 62.3
+    lim: 15.7
+    penalties:
+      satFat: 2.5
+      freeSugar: 0.2
+      sodium: 13.1
+    coverage: 1
+    energySources:
+      - name: "cod fillets"
+        pct: 29
+      - name: "potatoes"
+        pct: 24
+      - name: "extra virgin olive oil"
+        pct: 21
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 79
+    vitC: 38
+    vitE: 34
+    vitB6: 32
+    copper: 30
+    magnesium: 27
+    potassium: 27
+    iron: 17
+    manganese: 17
+    thiamin: 15
+    niacin: 14
+    pantothenicAcid: 12
+  processing:
+    minimallyProcessedPct: 94.1
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 10.964
+    ratios:
+      oligos: 10.402
+      fructose: 1.114
+      polyols: 0.011
+      lactose: 0
+    perServing:
+      fructan_g: 1.997
+      gos_g: 0.107
+      excessFructose_g: 0.167
+      lactose_g: 0
+      sorbitol_g: 0.002
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Cut the cod into 4–5 cm pieces and season lightly with salt and pepper. Peel the potatoes and slice them into 5 mm rounds. Finely chop the onion and 2 cloves of garlic.
+2. Toast the almonds in a dry frying pan until golden, then set aside for the picada.
+3. Heat the extra virgin olive oil in a large, deep frying pan. Add the onion and cook over medium heat for 5 minutes. Stir in the remaining 2 cloves of garlic, crushed, and the smoked paprika, fry for half a minute, then add the chopped tomatoes.
+4. Pour in the 100 ml of vegetable broth and the lemon juice and boil for 2 minutes. Add the potato slices and the saffron and pour in the hot vegetable broth. Season with salt and pepper, then cover and simmer over low heat for 15 minutes, until the potatoes are almost tender.
+5. Make the picada: in a mortar or small food processor, grind the toasted almonds finely with the fresh parsley and 2–3 tablespoons of hot broth from the pan.
+6. Nestle the pieces of cod among the potatoes. Stir the almond and parsley picada into the sauce, then gently swirl the pan so the sauce thickens.
+7. Cover and simmer over low heat for another 6–8 minutes, until the cod is tender and flaky. Serve hot, sprinkled with fresh parsley, with crusty whole-wheat bread.
+
+## Tips
+
+- The almond picada is the traditional Catalan way of thickening: it gives the fish stew a silky, creamy sauce and a deep, rich flavour without any flour.
+- For an even richer stew, add a few peeled prawns along with the cod towards the end of cooking.

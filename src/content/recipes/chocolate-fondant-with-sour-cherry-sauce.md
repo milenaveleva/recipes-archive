@@ -1,0 +1,243 @@
+---
+title: Chocolate Fondant with Sour Cherry Sauce
+description: Molten-centred dark chocolate fondants served with a glossy sour cherry sauce and fresh mint.
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/11600-csokolade-fondant-meggyes-szosszal
+  kcalPerServing: 580
+author: Kifli Kukták
+servings: 5
+prepTime: PT30M
+cookTime: PT10M
+totalTime: PT40M
+cuisine: French
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 250 g dark chocolate
+    group: Fondant
+    quantity: 250
+    unit: g
+    item: dark chocolate
+    grams: 250
+    fdcId: 170273
+    matchConfidence: high
+    cooking: baked
+  - raw: 150 g honey
+    group: Fondant
+    quantity: 150
+    unit: g
+    item: honey
+    grams: 150
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 6½ tbsp extra virgin olive oil, plus extra for the moulds
+    group: Fondant
+    quantity: 6.5
+    unit: tbsp
+    item: extra virgin olive oil
+    note: plus extra for the moulds
+    grams: 87.8
+    milliliters: 96.1142
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 30 g whole-wheat flour
+    group: Fondant
+    quantity: 30
+    unit: g
+    item: whole-wheat flour
+    grams: 30
+    fdcId: 89000111
+    matchConfidence: high
+    cooking: baked
+  - raw: 4 eggs
+    group: Fondant
+    quantity: 4
+    item: eggs
+    grams: 200
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 5 g mint, fresh, to decorate
+    group: Fondant
+    quantity: 5
+    unit: g
+    item: mint
+    note: fresh, to decorate
+    grams: 5
+    fdcId: 173475
+    matchConfidence: medium
+    cooking: raw
+  - raw: 70 g honey
+    group: Sour cherry sauce
+    quantity: 70
+    unit: g
+    item: honey
+    grams: 70
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tsp vanilla extract
+    group: Sour cherry sauce
+    quantity: 1
+    unit: tsp
+    item: vanilla extract
+    grams: 4.2
+    milliliters: 4.92892
+    fdcId: 173471
+    matchConfidence: high
+    cooking: boiled
+  - raw: 300 g frozen sour cherries
+    group: Sour cherry sauce
+    quantity: 300
+    unit: g
+    item: frozen sour cherries
+    grams: 300
+    fdcId: 173954
+    matchConfidence: high
+    cooking: boiled
+  - raw: 20 g cornflour
+    group: Sour cherry sauce
+    quantity: 20
+    unit: g
+    item: cornflour
+    grams: 20
+    fdcId: 169698
+    matchConfidence: high
+    cooking: boiled
+  - raw: 200 ml water
+    group: Sour cherry sauce
+    quantity: 200
+    unit: ml
+    item: water
+    grams: 200.3
+    milliliters: 200
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 714
+    energyKj: 2987
+    protein_g: 10.5
+    fat_g: 43
+    satFat_g: 16
+    carbs_g: 74.9
+    fiber_g: 7.2
+    sugar_g: 53.6
+    sodium_mg: 72
+    availableCarb_g: 67.7
+  glycemic:
+    gi: 57
+    gl: 39
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 85
+  nutriScore:
+    grade: D
+    points: 17
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.7
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -0.5
+    nr: 24.6
+    lim: 25.1
+    penalties:
+      satFat: 11.2
+      freeSugar: 13.5
+      sodium: 0.4
+    coverage: 1
+    energySources:
+      - name: "dark chocolate"
+        pct: 42
+      - name: "extra virgin olive oil"
+        pct: 22
+      - name: "honey"
+        pct: 19
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 110
+    manganese: 48
+    iron: 42
+    magnesium: 32
+    selenium: 29
+    vitE: 22
+    zinc: 21
+    riboflavin: 20
+    phosphorus: 20
+    vitB12: 18
+    choline: 18
+    pantothenicAcid: 16
+    vitK: 13
+    potassium: 12
+    vitA: 11
+  processing:
+    minimallyProcessedPct: 58.1
+    ultraProcessedPct: 41.9
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 19.559
+    ratios:
+      oligos: 1.011
+      fructose: 15.224
+      polyols: 3.829
+      lactose: 0
+    perServing:
+      fructan_g: 0.212
+      gos_g: 0.024
+      excessFructose_g: 2.284
+      lactose_g: 0
+      sorbitol_g: 0.766
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. **The fondant:** Preheat the oven to 195 °C.
+2. Brush five ramekins (about 8 cm wide and 4.5 cm high) with olive oil.
+3. Melt the olive oil with the dark chocolate over a water bath. Stir until smooth, then leave to cool slightly.
+4. In a bowl, mix the eggs, 150 g honey and the flour. On a low speed, gradually add the chocolate mixture. Do not mix for too long, so the batter does not turn pale.
+5. Pour the batter into the prepared moulds and bake in the preheated oven for 10 minutes. The centres of the cakes should stay runny. Carefully run a knife around the edges and turn the fondants out onto plates.
+6. Serve with the sour cherry sauce and decorate with fresh mint. Serve immediately.
+7. **The sour cherry sauce:** Pour 200 ml water into a saucepan and add the remaining 70 g honey and the vanilla extract. Start heating, and add the cornflour while stirring constantly so that no lumps form. Bring to the boil, then add the frozen sour cherries.
+8. Cook over low heat until the cherries are heated through. Then strain the cherries and set them aside. Boil the liquid until thick, then return the cherries to it, stir and leave to cool.
+
+## Tips
+
+- If you use silicone moulds, there is no need to grease them.
+- The better the chocolate you use, the finer the dessert will be.

@@ -1,0 +1,231 @@
+---
+title: Marry Me Beans
+description: White beans simmered in a creamy tomato, sun-dried tomato and basil sauce with spinach and Parmesan.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_10697_1775306190000_creamy-tomato-and-white-bean-stew-with-spinach_c97a3d0f.png
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/10697-szeress-belem-bab
+  kcalPerServing: 385
+author: Kifli Kukták
+servings: 2
+prepTime: PT10M
+cookTime: PT15M
+totalTime: PT25M
+cuisine: Italian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 81 g white beans, dry
+    quantity: 81
+    unit: g
+    item: white beans
+    note: dry
+    grams: 81
+    fdcId: 175202
+    matchConfidence: high
+    cooking: boiled
+  - raw: 200 ml vegetable broth
+    quantity: 200
+    unit: ml
+    item: vegetable broth
+    grams: 186.8
+    milliliters: 200
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 150 g tomato passata
+    quantity: 150
+    unit: g
+    item: tomato passata
+    grams: 150
+    fdcId: 82020170
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 40 g sun-dried tomatoes
+    quantity: 40
+    unit: g
+    item: sun-dried tomatoes
+    grams: 40
+    fdcId: 168567
+    matchConfidence: high
+    cooking: fried
+  - raw: 40 g onion
+    quantity: 40
+    unit: g
+    item: onion
+    grams: 40
+    fdcId: 170000
+    matchConfidence: high
+    cooking: fried
+  - raw: 30 g garlic
+    quantity: 30
+    unit: g
+    item: garlic
+    grams: 30
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 50 g spinach
+    quantity: 50
+    unit: g
+    item: spinach
+    grams: 50
+    fdcId: 168462
+    matchConfidence: high
+    cooking: boiled
+  - raw: 30 g basil leaves, fresh
+    quantity: 30
+    unit: g
+    item: basil leaves
+    note: fresh
+    grams: 30
+    fdcId: 172232
+    matchConfidence: high
+    cooking: raw
+  - raw: 40 ml plant-based cooking cream
+    quantity: 40
+    unit: ml
+    item: plant-based cooking cream
+    grams: 40
+    milliliters: 40
+    fdcId: 82011214
+    matchConfidence: high
+    cooking: boiled
+  - raw: 20 g Parmesan
+    quantity: 20
+    unit: g
+    item: Parmesan
+    grams: 20
+    fdcId: 170848
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 321
+    energyKj: 1342
+    protein_g: 19.4
+    fat_g: 6.9
+    satFat_g: 2.1
+    carbs_g: 51.8
+    fiber_g: 11.6
+    sugar_g: 13.3
+    sodium_mg: 568
+    availableCarb_g: 40.1
+  glycemic:
+    gi: 38
+    gl: 15
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 46
+  nutriScore:
+    grade: A
+    points: -2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.3
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.28
+  balance:
+    score: 8
+    band: high
+    nrf: 78
+    nr: 89.5
+    lim: 11.5
+    penalties:
+      satFat: 3.3
+      freeSugar: 0.5
+      sodium: 7.7
+    coverage: 1
+    energySources:
+      - name: "white beans"
+        pct: 38
+      - name: "sun-dried tomatoes"
+        pct: 16
+      - name: "Parmesan"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 166
+    copper: 92
+    manganese: 83
+    potassium: 43
+    magnesium: 36
+    vitB6: 34
+    folate: 34
+    iron: 32
+    thiamin: 30
+    phosphorus: 27
+    vitC: 26
+    vitA: 25
+    vitE: 24
+    zinc: 24
+    riboflavin: 23
+    niacin: 21
+    calcium: 21
+    selenium: 21
+    pantothenicAcid: 20
+    choline: 13
+  processing:
+    minimallyProcessedPct: 65.7
+    ultraProcessedPct: 9.5
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 26.491
+    ratios:
+      oligos: 21.33
+      fructose: 10.31
+      polyols: 0.001
+      lactose: 0.011
+    perServing:
+      fructan_g: 3.967
+      gos_g: 0.611
+      excessFructose_g: 1.546
+      lactose_g: 0.011
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Soak the white beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
+2. The base: finely chop the onion and slice the garlic thinly. Heat a frying pan with a little oil and cook the onion until translucent. When it turns golden, add the garlic, fry briefly, then stir in the chopped sun-dried tomatoes.
+3. Purée and liquids: add the passata to the pan and fry for a minute, stirring constantly. Then pour in the broth and add the rinsed beans. Stir everything together well.
+4. Thicken and season: simmer for about 10 minutes, until the sauce thickens. Season with salt (carefully, as the broth and cheese are salty) and pepper, then stir in the chopped basil and the spinach.
+5. The creamy finish: finally stir in the cooking cream and the Parmesan for a really silky result.

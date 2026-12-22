@@ -1,0 +1,234 @@
+---
+title: Som Tum (Thai Green Papaya Salad)
+description: Shredded green papaya pounded with garlic, chilli, green beans and cherry tomatoes in a lime, fish sauce and honey dressing, finished with Thai basil and roasted peanuts.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12875_1777233774051_thai-green-papaya-salad-som-tum_6773b780.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12875-som-tum-thai-zoeld-papaya-salata
+  kcalPerServing: 315
+author: Kifli Kukták
+servings: 4
+prepTime: PT20M
+totalTime: PT20M
+cuisine: Thai
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 500 g green papaya
+    group: Salad
+    quantity: 500
+    unit: g
+    item: green papaya
+    grams: 500
+    fdcId: 169926
+    matchConfidence: high
+    cooking: raw
+    proxyOk: true
+  - raw: 200 g cherry tomatoes
+    group: Salad
+    quantity: 200
+    unit: g
+    item: cherry tomatoes
+    grams: 200
+    fdcId: 84009190
+    matchConfidence: high
+    cooking: raw
+  - raw: 100 g green beans
+    group: Salad
+    quantity: 100
+    unit: g
+    item: green beans
+    grams: 100
+    fdcId: 81006010
+    matchConfidence: high
+    cooking: raw
+  - raw: 150 g roasted unsalted peanuts
+    group: Salad
+    quantity: 150
+    unit: g
+    item: roasted unsalted peanuts
+    grams: 150
+    fdcId: 88078982
+    matchConfidence: high
+    cooking: raw
+  - raw: 10 g Thai basil, fresh
+    group: Salad
+    quantity: 10
+    unit: g
+    item: Thai basil
+    note: fresh
+    grams: 10
+    fdcId: 172232
+    matchConfidence: high
+    cooking: raw
+  - raw: 4 cloves garlic
+    group: Dressing
+    quantity: 4
+    unit: cloves
+    item: garlic
+    grams: 12
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 red chillies, to taste
+    group: Dressing
+    quantity: 2
+    item: red chillies
+    note: to taste
+    grams: 30
+    fdcId: 170106
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp honey
+    group: Dressing
+    quantity: 1
+    unit: tbsp
+    item: honey
+    grams: 21.2
+    milliliters: 14.7868
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 ml lime juice (from 1 lime)
+    group: Dressing
+    quantity: 30
+    unit: ml
+    item: lime juice
+    note: from 1 lime
+    grams: 30.7
+    milliliters: 30
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+  - raw: 3 tbsp fish sauce
+    group: Dressing
+    quantity: 3
+    unit: tbsp
+    item: fish sauce
+    grams: 54
+    milliliters: 44.3604
+    fdcId: 82011194
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 241
+    energyKj: 1009
+    protein_g: 8.8
+    fat_g: 10
+    satFat_g: 2.4
+    carbs_g: 32.9
+    fiber_g: 6.3
+    sugar_g: 18.7
+    sodium_mg: 1217
+    availableCarb_g: 26.6
+  glycemic:
+    gi: 50
+    gl: 13
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 16
+  nutriScore:
+    grade: C
+    points: 4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.21
+  balance:
+    score: 7
+    band: high
+    nrf: 67.2
+    nr: 98.4
+    lim: 31.2
+    penalties:
+      satFat: 5.1
+      freeSugar: 4.2
+      sodium: 22
+    coverage: 1
+    energySources:
+      - name: "roasted unsalted peanuts"
+        pct: 56
+      - name: "green papaya"
+        pct: 22
+      - name: "honey"
+        pct: 7
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 118
+    magnesium: 28
+    folate: 16
+    potassium: 13
+    copper: 13
+    vitE: 12
+    vitK: 12
+    vitA: 10
+    vitB6: 10
+    iron: 10
+  processing:
+    minimallyProcessedPct: 95.5
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 5.715
+    ratios:
+      oligos: 3.481
+      fructose: 3.836
+      polyols: 0.138
+      lactose: 0
+    perServing:
+      fructan_g: 0.714
+      gos_g: 0.038
+      excessFructose_g: 0.575
+      lactose_g: 0
+      sorbitol_g: 0.035
+      mannitol_g: 0.021
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Peel the papaya, cut it into thin julienne strips and put them in a bowl.
+2. Crush the garlic in a mortar, then add the green beans and the halved cherry tomatoes. Pound them a few times with the pestle so they release their juices.
+3. Add the chopped chillies and crush them lightly too.
+4. In a separate small bowl, stir the lime juice, fish sauce and honey together until the honey dissolves.
+5. Pour the dressing over the vegetables and toss everything thoroughly.
+6. Finally scatter the salad with fresh Thai basil and the golden roasted peanuts. Serve straight away.
+
+## Tips
+
+- If you can't find green papaya, use a firm unripe mango, or a mix of carrot and daikon for a similar texture.

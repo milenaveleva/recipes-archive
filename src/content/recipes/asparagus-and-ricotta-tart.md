@@ -1,0 +1,217 @@
+---
+title: Asparagus and Ricotta Tart
+description: A puff pastry tart filled with green asparagus, thyme-softened red onion, ricotta and a light egg custard.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12559_1777219053373_asparagus-and-ricotta-tart_48aab20c.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12559-zoeldspargas-ricottas-pite
+author: Kifli Kukták
+servings: 8
+cuisine: Italian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 300 g whole-wheat puff pastry
+    quantity: 300
+    unit: g
+    item: whole-wheat puff pastry
+    grams: 300
+    fdcId: 172790
+    matchConfidence: medium
+    cooking: baked
+    proxyOk: true
+  - raw: 500 g green asparagus
+    quantity: 500
+    unit: g
+    item: green asparagus
+    grams: 500
+    fdcId: 88571982
+    matchConfidence: high
+    cooking: baked
+  - raw: 250 g ricotta
+    quantity: 250
+    unit: g
+    item: ricotta
+    grams: 250
+    fdcId: 170851
+    matchConfidence: medium
+    cooking: baked
+  - raw: 3 eggs
+    quantity: 3
+    item: eggs
+    grams: 150
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 red onions
+    quantity: 2
+    item: red onions
+    grams: 220
+    fdcId: 89034234
+    matchConfidence: high
+    cooking: fried
+  - raw: 5 sprigs thyme, fresh
+    quantity: 5
+    unit: sprigs
+    item: thyme
+    note: fresh
+    grams: 3
+    fdcId: 173470
+    matchConfidence: high
+    cooking: fried
+  - raw: 50 ml oat milk, unsweetened
+    quantity: 50
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 52
+    milliliters: 50
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tbsp extra virgin olive oil
+    quantity: 1
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 pinch salt
+    group: Pantry staples
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 pinch black pepper
+    group: Pantry staples
+    quantity: 1
+    unit: pinch
+    item: black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 320
+    energyKj: 1340
+    protein_g: 10.1
+    fat_g: 21.1
+    satFat_g: 6.5
+    carbs_g: 23.8
+    fiber_g: 1.8
+    sugar_g: 2.7
+    sodium_mg: 180
+    availableCarb_g: 22.1
+  glycemic:
+    gi: 48
+    gl: 10
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 2
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.1
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.12
+  balance:
+    score: 2
+    band: poor
+    nrf: 13.8
+    nr: 26.4
+    lim: 12.6
+    penalties:
+      satFat: 10.2
+      freeSugar: 0
+      sodium: 2.4
+    coverage: 0.66
+    energySources:
+      - name: "whole-wheat puff pastry"
+        pct: 65
+      - name: "ricotta"
+        pct: 15
+      - name: "eggs"
+        pct: 8
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 31
+    riboflavin: 22
+    thiamin: 14
+    folate: 14
+    vitB12: 12
+    niacin: 11
+    iron: 11
+    manganese: 11
+    vitC: 10
+    phosphorus: 10
+  processing:
+    minimallyProcessedPct: 20
+    ultraProcessedPct: 65.4
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 13.269
+    ratios:
+      oligos: 12.656
+      fructose: 0.833
+      polyols: 0.308
+      lactose: 0.084
+    perServing:
+      fructan_g: 2.445
+      gos_g: 0.172
+      excessFructose_g: 0.125
+      lactose_g: 0.084
+      sorbitol_g: 0
+      mannitol_g: 0.062
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Heat the oven to 220 °C. Roll out the puff pastry and lay it in a lightly oiled tart tin about 28 cm across. Fold the edges back to make a thicker rim and prick the base with a fork. Cover with baking paper, weigh down with dried beans or lentils and blind-bake for 10–12 minutes. Then turn the oven down to 180 °C.
+2. While the pastry bakes, make the filling. Wash the asparagus and trim off the woody ends. Cut the spears into pieces about 2 cm long, keeping a few whole for decoration. Slice the red onions into half-moons, setting a little aside. Heat the rest of the olive oil in a frying pan and soften the onion with half of the chopped thyme until translucent. Add the cut asparagus (and the whole spears) and fry for another 4 minutes. Season with salt and pepper.
+3. In a bowl whisk the eggs with the oat milk and the remaining chopped thyme, and season with salt and pepper.
+4. Once the pastry is blind-baked, remove the weights and paper. Spread the fried asparagus and onion over it, crumble over the ricotta, then pour in the egg mixture. Decorate the top with the reserved whole asparagus and onion slices. Bake for 30–35 minutes, until the filling has set and turned golden.

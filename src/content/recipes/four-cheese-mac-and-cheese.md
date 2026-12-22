@@ -1,0 +1,270 @@
+---
+title: Four-Cheese Mac and Cheese
+description: Macaroni baked in a creamy cheddar, gouda and cream cheese sauce with smoked paprika, topped with parmesan and browned in a hot oven.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12099_1777042653292_four-cheese-mac-and-cheese-with-smoked-paprika-and-parsley_b1b3bdb4.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12099-negysajtos-mac-and-cheese-kremes-amerikai-teszta
+  kcalPerServing: 1150
+author: Kifli Kukták
+servings: 4
+prepTime: PT15M
+cookTime: PT25M
+totalTime: PT40M
+cuisine: American
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 320 g whole-wheat macaroni, dry
+    group: Ingredients
+    quantity: 320
+    unit: g
+    item: whole-wheat macaroni
+    note: dry
+    grams: 320
+    fdcId: 89000119
+    matchConfidence: high
+    cooking: boiled
+  - raw: 250 g cheddar
+    group: Ingredients
+    quantity: 250
+    unit: g
+    item: cheddar
+    grams: 250
+    fdcId: 173414
+    matchConfidence: medium
+    cooking: baked
+  - raw: 250 g gouda
+    group: Ingredients
+    quantity: 250
+    unit: g
+    item: gouda
+    grams: 250
+    fdcId: 87000109
+    matchConfidence: medium
+    cooking: baked
+  - raw: 100 g parmesan
+    group: Ingredients
+    quantity: 100
+    unit: g
+    item: parmesan
+    grams: 100
+    fdcId: 170848
+    matchConfidence: medium
+    cooking: baked
+  - raw: 175 g plain cream cheese
+    group: Ingredients
+    quantity: 175
+    unit: g
+    item: plain cream cheese
+    grams: 175
+    fdcId: 173418
+    matchConfidence: high
+    cooking: baked
+  - raw: 2¾ tbsp extra virgin olive oil
+    group: Ingredients
+    quantity: 2.75
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 37.5
+    milliliters: 40.6637
+    fdcId: 171413
+    matchConfidence: high
+    cooking: boiled
+  - raw: 3 tbsp whole-wheat flour
+    group: Ingredients
+    quantity: 3
+    unit: tbsp
+    item: whole-wheat flour
+    grams: 24
+    milliliters: 44.3604
+    fdcId: 790085
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 tsp smoked paprika
+    group: Ingredients
+    quantity: 2
+    unit: tsp
+    item: smoked paprika
+    grams: 4.6
+    milliliters: 9.85784
+    fdcId: 9000108
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 750 ml oat milk, unsweetened
+    group: Ingredients
+    quantity: 750
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 775
+    milliliters: 750
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tbsp extra virgin olive oil
+    group: Ingredients
+    quantity: 1
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 pinch ground white pepper
+    group: Ingredients
+    quantity: 1
+    unit: pinch
+    item: ground white pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170933
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 15 g parsley, fresh
+    group: Ingredients
+    quantity: 15
+    unit: g
+    item: parsley
+    note: fresh
+    grams: 15
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 pinch salt
+    group: Pantry staples
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 1257
+    energyKj: 5258
+    protein_g: 54.9
+    fat_g: 79.3
+    satFat_g: 40.1
+    carbs_g: 82.9
+    fiber_g: 5.9
+    sugar_g: 9.5
+    sodium_mg: 1429
+    availableCarb_g: 77
+  glycemic:
+    gi: 46
+    gl: 35
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 93
+  nutriScore:
+    grade: C
+    points: 7
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.2
+    band: neutral
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 10.1
+    nr: 31
+    lim: 20.9
+    penalties:
+      satFat: 16
+      freeSugar: 0
+      sodium: 4.9
+    coverage: 1
+    energySources:
+      - name: "whole-wheat macaroni"
+        pct: 23
+      - name: "cheddar"
+        pct: 20
+      - name: "gouda"
+        pct: 20
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    calcium: 99
+    phosphorus: 74
+    selenium: 69
+    vitK: 63
+    vitA: 60
+    zinc: 55
+    riboflavin: 54
+    vitB12: 47
+    vitE: 32
+    magnesium: 31
+    iron: 24
+    manganese: 23
+    copper: 18
+    pantothenicAcid: 15
+    thiamin: 13
+    vitB6: 10
+  processing:
+    minimallyProcessedPct: 33.7
+    ultraProcessedPct: 6.8
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 6
+    band: moderate
+    lowFodmap: false
+    load: 2.306
+    ratios:
+      oligos: 1.258
+      fructose: 0.008
+      polyols: 0.022
+      lactose: 1.662
+    perServing:
+      fructan_g: 0.268
+      gos_g: 0.109
+      excessFructose_g: 0.001
+      lactose_g: 1.662
+      sorbitol_g: 0.004
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Cook the pasta in lightly salted water, 3 minutes less than the packet says (it should stay al dente). Drain it, drizzle with a little of the olive oil and toss so it does not stick.
+2. Grate the cheddar and gouda finely. In a non-stick pan, heat the 2¾ tablespoons of olive oil, add the flour and make a light roux. Pour in the oat milk while stirring constantly and cook until thick. Season with the smoked paprika, salt and white pepper.
+3. Gradually add the grated cheeses to the sauce and let them melt completely. Put three-quarters of each hard cheese (cheddar and gouda) into the sauce and keep the rest for sprinkling. Finally stir in the cream cheese. If the sauce is too thick, thin it with a little oat milk. Pour the sauce over the pasta and mix well.
+4. Grease a baking dish thinly with the remaining olive oil and spread the cheesy pasta evenly in it. Sprinkle the top with the reserved grated cheese and the parmesan. Bake in an oven preheated to 250 °C for 7-8 minutes until the cheese is golden and bubbling. Serve sprinkled with freshly chopped parsley.
+
+## Tips
+
+- For an even crispier top, sprinkle a few whole-wheat breadcrumbs over the cheese before baking.

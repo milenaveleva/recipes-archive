@@ -1,0 +1,244 @@
+---
+title: French Roasted Pepper Tart with Goat Cheese
+description: A crisp puff-pastry tart topped with caramelised red onion, sweet pointed peppers and crumbled goat cheese, finished with thyme and a drizzle of honey.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_14460_1791669860549_french-baked-kapia-pepper-and-goat-cheese-tart_b04e3f79.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/14460-francia-tepsis-suelt-paprikas-lepeny-kecskesajttal-ropogos-mediterran-pite
+author: Kifli Kukták
+servings: 4
+prepTime: PT15M
+cookTime: PT25M
+totalTime: PT40M
+cuisine: French
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 1 package whole-wheat puff pastry (275 g)
+    group: Main ingredients
+    quantity: 1
+    unit: package
+    item: whole-wheat puff pastry
+    note: 275 g
+    grams: 275
+    fdcId: 172790
+    matchConfidence: medium
+    cooking: baked
+    proxyOk: true
+  - raw: 400 g red pointed peppers
+    group: Main ingredients
+    quantity: 400
+    unit: g
+    item: red pointed peppers
+    grams: 400
+    fdcId: 2258590
+    matchConfidence: high
+    cooking: baked
+  - raw: 150 g soft goat cheese
+    group: Main ingredients
+    quantity: 150
+    unit: g
+    item: soft goat cheese
+    grams: 150
+    fdcId: 95710049
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 red onions
+    group: Main ingredients
+    quantity: 2
+    item: red onions
+    grams: 300
+    fdcId: 170000
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 cloves garlic
+    group: Main ingredients
+    quantity: 2
+    unit: cloves
+    item: garlic
+    grams: 6
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 tbsp extra virgin olive oil
+    group: Pantry and seasoning
+    quantity: 2
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tsp honey
+    group: Pantry and seasoning
+    quantity: 1
+    unit: tsp
+    item: honey
+    grams: 7.1
+    milliliters: 4.92892
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 pinch salt
+    group: Pantry and seasoning
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 pinch ground black pepper
+    group: Pantry and seasoning
+    quantity: 1
+    unit: pinch
+    item: ground black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: baked
+  - raw: 5 g thyme, fresh
+    group: To serve
+    quantity: 5
+    unit: g
+    item: thyme
+    note: fresh
+    grams: 5
+    fdcId: 173470
+    matchConfidence: high
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 572
+    energyKj: 2395
+    protein_g: 11.4
+    fat_g: 38.3
+    satFat_g: 11.2
+    carbs_g: 47.6
+    fiber_g: 3.7
+    sugar_g: 10.2
+    sodium_mg: 359
+    availableCarb_g: 42.9
+  glycemic:
+    gi: 45
+    gl: 19
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 3
+  nutriScore:
+    grade: C
+    points: 6
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.3
+  balance:
+    score: 5
+    band: moderate
+    nrf: 33.9
+    nr: 46.9
+    lim: 13
+    penalties:
+      satFat: 9.8
+      freeSugar: 0.5
+      sodium: 2.7
+    coverage: 1
+    energySources:
+      - name: "whole-wheat puff pastry"
+        pct: 66
+      - name: "soft goat cheese"
+        pct: 12
+      - name: "extra virgin olive oil"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 141
+    folate: 34
+    selenium: 31
+    thiamin: 30
+    riboflavin: 27
+    manganese: 27
+    niacin: 25
+    vitB6: 24
+    vitA: 22
+    vitE: 21
+    copper: 18
+    vitK: 17
+    calcium: 15
+    iron: 14
+    magnesium: 10
+  processing:
+    minimallyProcessedPct: 21.9
+    ultraProcessedPct: 66.2
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 16.425
+    ratios:
+      oligos: 15.59
+      fructose: 0.704
+      polyols: 0.178
+      lactose: 0.788
+    perServing:
+      fructan_g: 2.927
+      gos_g: 0.345
+      excessFructose_g: 0.106
+      lactose_g: 0.788
+      sorbitol_g: 0.036
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Preheat the oven to 200 °C (top and bottom heat) and line a large baking tray with baking paper.
+2. Wash and deseed the peppers and cut them into thin, long strips. Peel and halve the red onions, then slice them into fine half-moons. Crush or finely chop the garlic.
+3. Heat 1 tbsp olive oil in a frying pan. Add the onion and a pinch of salt and cook over medium heat for 5–6 minutes, until soft and lightly caramelised. Stir in the garlic for the last minute, taking care it does not burn, then take the pan off the heat.
+4. Unroll the chilled puff pastry onto the tray on its own paper. With a sharp knife, score a shallow border about 1.5 cm from the edge all round without cutting through, then prick the inside densely with a fork, so the border rises and the middle stays crisp.
+5. Spread the onion and garlic evenly over the inner area and arrange the pepper strips on top in neat rows or rustically.
+6. Crumble the goat cheese over the vegetables, then scatter with the picked thyme leaves, salt and freshly ground black pepper. Drizzle with the remaining 1 tbsp olive oil.
+7. Bake in the preheated oven for 20–25 minutes, until the pastry edges have risen high and are golden and crisp and the goat cheese has softened and browned.
+8. Take the tart out of the oven and, while it is still warm, drizzle the honey over it. Scatter with a few more thyme sprigs, leave to rest for 3–5 minutes, then slice and serve warm.
+
+## Tips
+
+- For a richer flavour, add a few toasted pine nuts or black olives to the peppers before serving.
+- Brush the pastry border with a little beaten egg before baking for a glossier, deep golden crust.

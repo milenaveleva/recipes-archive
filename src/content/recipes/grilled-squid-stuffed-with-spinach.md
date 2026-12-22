@@ -1,0 +1,221 @@
+---
+title: Grilled Squid Stuffed with Spinach
+description: Squid tubes filled with baby spinach, shallots and garlic sautéed with rosemary, then grilled and served with lime wedges.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12868_1777233428384_grilled-stuffed-calamari-with-spinach_3c766657.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12868-grillezett-toeltoett-tintahal-spenottal
+author: Kifli Kukták
+servings: 4
+cuisine: Mediterranean
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 600 g squid tubes
+    quantity: 600
+    unit: g
+    item: squid tubes
+    grams: 600
+    fdcId: 174223
+    matchConfidence: medium
+    cooking: grilled
+  - raw: 250 g baby spinach
+    quantity: 250
+    unit: g
+    item: baby spinach
+    grams: 250
+    fdcId: 168462
+    matchConfidence: high
+    cooking: fried
+  - raw: 4 shallots
+    quantity: 4
+    item: shallots
+    grams: 160
+    fdcId: 170499
+    matchConfidence: high
+    cooking: fried
+  - raw: 6 cloves garlic
+    quantity: 6
+    unit: cloves
+    item: garlic
+    grams: 18
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 4 sprigs rosemary, fresh
+    quantity: 4
+    unit: sprigs
+    item: rosemary
+    note: fresh
+    fdcId: 173473
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: fried
+  - raw: 30 ml lime juice (from 1 lime)
+    quantity: 30
+    unit: ml
+    item: lime juice
+    note: from 1 lime
+    grams: 30.7
+    milliliters: 30
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+  - raw: 3 tbsp extra virgin olive oil
+    quantity: 3
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 40.5
+    milliliters: 44.3604
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 pinch black pepper
+    quantity: 1
+    unit: pinch
+    item: black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 pinch salt
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: fried
+nutrition:
+  perServing:
+    energyKcal: 278
+    energyKj: 1165
+    protein_g: 26.5
+    fat_g: 12.5
+    satFat_g: 2
+    carbs_g: 15.5
+    fiber_g: 2.9
+    sugar_g: 3.6
+    sodium_mg: 159
+    availableCarb_g: 12.6
+  glycemic:
+    gi: 29
+    gl: 4
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: A
+    points: -4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.8
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.36
+  balance:
+    score: 8
+    band: high
+    nrf: 75.4
+    nr: 81.5
+    lim: 6.1
+    penalties:
+      satFat: 3.6
+      freeSugar: 0.1
+      sodium: 2.5
+    coverage: 1
+    energySources:
+      - name: "squid tubes"
+        pct: 50
+      - name: "extra virgin olive oil"
+        pct: 32
+      - name: "shallots"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 330
+    vitK: 257
+    selenium: 125
+    vitB12: 77
+    riboflavin: 48
+    manganese: 36
+    phosphorus: 32
+    vitA: 31
+    vitC: 30
+    vitE: 30
+    folate: 30
+    magnesium: 26
+    zinc: 26
+    niacin: 23
+    vitB6: 23
+    choline: 21
+    potassium: 19
+    iron: 18
+    pantothenicAcid: 16
+    calcium: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 23.79
+    ratios:
+      oligos: 23.267
+      fructose: 1.045
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 4.557
+      gos_g: 0.096
+      excessFructose_g: 0.157
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Finely chop the shallots and slice the garlic. Heat 2 tbsp olive oil in a frying pan and sweat the shallots until translucent, then add the garlic and fry until fragrant.
+2. Add the baby spinach and the whole rosemary sprigs and season with salt and pepper. Cook until the spinach wilts, then take off the heat and leave to cool.
+3. Wash and drain the squid tubes, then drizzle with the remaining olive oil and half the lime juice, and season with pepper.
+4. Remove the rosemary sprigs from the spinach mixture, then stuff the squid with it. Close the openings with a skewer or toothpick.
+5. Cook the squid on a hot grill or in a frying pan for 3–4 minutes per side, until nicely coloured and cooked through. Serve drizzled with the remaining lime juice.
+
+## Tips
+
+- If you have no grill, a ridged cast-iron pan gives a perfect result in the kitchen.

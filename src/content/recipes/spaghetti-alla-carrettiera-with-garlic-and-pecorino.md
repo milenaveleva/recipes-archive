@@ -1,0 +1,217 @@
+---
+title: Spaghetti alla Carrettiera with Garlic and Pecorino
+description: A Sicilian pasta in which hot whole-wheat spaghetti softens a raw garlic, chilli and parsley oil, finished with aged pecorino and black pepper.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_14331_1791252142117_spaghetti-alla-carrettiera_f7b691ea.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/14331-spaghetti-alla-carrettiera-sziciliai-fokhagymas-teszta
+author: Kifli Kukták
+servings: 4
+prepTime: PT5M
+cookTime: PT10M
+totalTime: PT15M
+cuisine: Italian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 320 g whole-wheat spaghetti, dry
+    quantity: 320
+    unit: g
+    item: whole-wheat spaghetti
+    note: dry
+    grams: 320
+    fdcId: 169738
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 5 cloves garlic
+    quantity: 5
+    unit: cloves
+    item: garlic
+    grams: 15
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 g parsley, fresh
+    quantity: 30
+    unit: g
+    item: parsley
+    note: fresh
+    grams: 30
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 red chilli
+    quantity: 1
+    item: red chilli
+    grams: 15
+    fdcId: 88143836
+    matchConfidence: high
+    cooking: raw
+  - raw: 60 g aged pecorino, grated
+    quantity: 60
+    unit: g
+    item: aged pecorino
+    note: grated
+    grams: 60
+    fdcId: 9000139
+    matchConfidence: medium
+    cooking: raw
+  - raw: 4 tbsp extra virgin olive oil
+    quantity: 4
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 54
+    milliliters: 59.1472
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tsp salt, for the pasta water
+    quantity: 2
+    unit: tsp
+    item: salt
+    note: for the pasta water
+    grams: 12
+    milliliters: 9.85784
+    fdcId: 94402918
+    matchConfidence: medium
+    eatenFraction: 0.2
+    cooking: boiled
+  - raw: 1 tsp ground black pepper
+    quantity: 1
+    unit: tsp
+    item: ground black pepper
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 502
+    energyKj: 2102
+    protein_g: 15.1
+    fat_g: 24.5
+    satFat_g: 5.7
+    carbs_g: 60.5
+    fiber_g: 7.9
+    sugar_g: 2.3
+    sodium_mg: 566
+    availableCarb_g: 52.6
+  glycemic:
+    gi: 50
+    gl: 26
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 98
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.6
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.27
+  balance:
+    score: 2
+    band: poor
+    nrf: 19.4
+    nr: 30
+    lim: 10.5
+    penalties:
+      satFat: 5.6
+      freeSugar: 0
+      sodium: 4.9
+    coverage: 1
+    energySources:
+      - name: "whole-wheat spaghetti"
+        pct: 56
+      - name: "extra virgin olive oil"
+        pct: 24
+      - name: "aged pecorino"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 114
+    vitK: 111
+    manganese: 110
+    copper: 43
+    niacin: 29
+    magnesium: 24
+    zinc: 23
+    phosphorus: 20
+    thiamin: 19
+    vitE: 18
+    iron: 16
+    pantothenicAcid: 14
+    vitB6: 14
+    calcium: 14
+    folate: 13
+    vitC: 11
+    riboflavin: 11
+  processing:
+    minimallyProcessedPct: 88.3
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 4.15
+    ratios:
+      oligos: 3.918
+      fructose: 0.381
+      polyols: 0.082
+      lactose: 0
+    perServing:
+      fructan_g: 0.799
+      gos_g: 0.04
+      excessFructose_g: 0.057
+      lactose_g: 0
+      sorbitol_g: 0.016
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Bring a large pot of water to the boil and add the salt. When it is boiling hard, add the spaghetti and cook it al dente, 1 minute less than the packet says.
+2. Meanwhile, peel the garlic and chop it very finely or crush it. Finely chop the chilli and the parsley as well.
+3. In a large deep pan or bowl, mix the olive oil with the garlic, chilli and three quarters of the parsley. Leave it for a few minutes so the oil takes on the fresh flavours.
+4. Before draining the pasta, scoop out a small cup (about 100 ml) of the cooking water. Drain the spaghetti and toss it, while still hot, with the fragrant garlic oil and a little pasta water to form a creamy emulsion.
+5. Sprinkle with the freshly grated aged pecorino and freshly ground black pepper. Toss well, garnish with the reserved parsley and serve straight away, piping hot.
+
+## Tips
+
+- In the traditional Sicilian recipe the garlic is not fried: the heat of the pasta mellows it in the oil, so its aroma stays fresh and clean.
+- The salty pasta water is essential for a silky sauce, so don't pour it all away when draining.

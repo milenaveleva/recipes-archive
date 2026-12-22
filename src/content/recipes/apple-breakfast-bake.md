@@ -1,0 +1,231 @@
+---
+title: Apple Breakfast Bake
+description: A moist, healthy oat bake with grated apple, honey, yogurt and cinnamon; ready in 45 minutes, with optional dark chocolate or hazelnuts.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12032_1777040607037_apple-oat-breakfast-cake_f2f9f61e.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12032-almas-reggeli-suetemeny-egeszseges-es-szaftos-fit-recept
+  kcalPerServing: 415
+author: Kifli Kukták
+servings: 4
+prepTime: PT15M
+totalTime: PT15M
+cuisine: International
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 160 g quick-cooking rolled oats
+    group: Ingredients
+    quantity: 160
+    unit: g
+    item: quick-cooking rolled oats
+    grams: 160
+    fdcId: 89000153
+    matchConfidence: medium
+    cooking: baked
+  - raw: 100 g plain yogurt
+    group: Ingredients
+    quantity: 100
+    unit: g
+    item: plain yogurt
+    grams: 100
+    fdcId: 81013025
+    matchConfidence: high
+    cooking: baked
+  - raw: 50 g honey
+    group: Ingredients
+    quantity: 50
+    unit: g
+    item: honey
+    grams: 50
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 3 eggs
+    group: Ingredients
+    quantity: 3
+    item: eggs
+    grams: 150
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 5 g baking powder
+    group: Ingredients
+    quantity: 5
+    unit: g
+    item: baking powder
+    grams: 5
+    fdcId: 83170355
+    matchConfidence: high
+    cooking: baked
+  - raw: 5 g ground cinnamon
+    group: Ingredients
+    quantity: 5
+    unit: g
+    item: ground cinnamon
+    grams: 5
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 tbsp extra virgin olive oil
+    group: Ingredients
+    quantity: 2
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 400 g apples (about 2 large)
+    group: Ingredients
+    quantity: 400
+    unit: g
+    item: apples
+    note: about 2 large
+    grams: 400
+    fdcId: 171688
+    matchConfidence: high
+    cooking: baked
+  - raw: 70 g dark chocolate (at least 70 %)
+    group: Optional toppings
+    quantity: 70
+    unit: g
+    item: dark chocolate
+    note: at least 70 %
+    grams: 70
+    fdcId: 170273
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: baked
+  - raw: 100 g hazelnuts (or any nuts)
+    group: Optional toppings
+    quantity: 100
+    unit: g
+    item: hazelnuts
+    note: or any nuts
+    grams: 100
+    fdcId: 94969080
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 379
+    energyKj: 1585
+    protein_g: 11.5
+    fat_g: 14.4
+    satFat_g: 3.2
+    carbs_g: 55.1
+    fiber_g: 7.1
+    sugar_g: 22.4
+    sodium_mg: 215
+    availableCarb_g: 47.3
+  glycemic:
+    gi: 53
+    gl: 25
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 98
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.1
+    band: neutral
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 19.9
+    nr: 32
+    lim: 12.1
+    penalties:
+      satFat: 4.2
+      freeSugar: 5.4
+      sodium: 2.5
+    coverage: 1
+    energySources:
+      - name: "quick-cooking rolled oats"
+        pct: 40
+      - name: "extra virgin olive oil"
+        pct: 16
+      - name: "eggs"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 22
+    riboflavin: 18
+    choline: 17
+    magnesium: 17
+    phosphorus: 17
+    iron: 15
+    vitB12: 14
+    vitE: 13
+    pantothenicAcid: 12
+    manganese: 12
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 29.788
+    ratios:
+      oligos: 0.907
+      fructose: 27.464
+      polyols: 1.501
+      lactose: 0.739
+    perServing:
+      fructan_g: 0.144
+      gos_g: 0.128
+      excessFructose_g: 4.12
+      lactose_g: 0.739
+      sorbitol_g: 0.3
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Preheat the oven to 180 °C. Line a baking dish of about 15 x 20 cm with baking paper.
+2. In a large bowl, mix the oats, plain yogurt, honey, eggs, baking powder, cinnamon and the olive oil. Whisk the mixture smooth by hand.
+3. Wash the apples, grate them unpeeled on the coarse side of a grater, and fold them into the batter. If using the optional toppings, stir in the roughly chopped dark chocolate or hazelnuts now (or scatter them on top).
+4. Pour the mixture into the prepared dish and bake for 25-30 minutes at 180-190 °C until the top is golden.
+5. After baking, let it cool a little, then cut into 4 pieces and serve. Delicious warm or cold.
+
+## Tips
+
+- You can serve the bake with a little extra Greek yogurt or fresh berries.

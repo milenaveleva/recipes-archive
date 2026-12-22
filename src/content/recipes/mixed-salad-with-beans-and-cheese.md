@@ -1,0 +1,285 @@
+---
+title: Mixed Salad with Beans and Cheese
+description: A hearty single-serving salad of mixed leaves, red kidney beans, sweetcorn, sun-dried tomatoes, cheddar and smoked Edam with coriander and ginger, dressed with honey and balsamic.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_11572_1776980075006_mixed-salad-with-beans-and-cheese_1645dba0.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/11572-vegyes-salata-babbal-es-sajttal
+  kcalPerServing: 845
+author: Kifli Kukták
+servings: 1
+prepTime: PT15M
+cookTime: PT5M
+totalTime: PT20M
+cuisine: International
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 50 g honey
+    group: Dressing
+    quantity: 50
+    unit: g
+    item: honey
+    grams: 50
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 10 ml balsamic vinegar
+    group: Dressing
+    quantity: 10
+    unit: ml
+    item: balsamic vinegar
+    grams: 10.8
+    milliliters: 10
+    fdcId: 94975471
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp extra virgin olive oil
+    group: Dressing
+    quantity: 1
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 50 g mixed salad leaves (lollo rosso, lollo biondo, lamb's lettuce, rocket)
+    group: Salad
+    quantity: 50
+    unit: g
+    item: mixed salad leaves
+    note: lollo rosso, lollo biondo, lamb's lettuce, rocket
+    grams: 50
+    fdcId: 84009788
+    matchConfidence: medium
+    cooking: raw
+  - raw: 40 g cheddar cheese
+    group: Salad
+    quantity: 40
+    unit: g
+    item: cheddar cheese
+    grams: 40
+    fdcId: 173414
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 g smoked Edam cheese
+    group: Salad
+    quantity: 30
+    unit: g
+    item: smoked Edam cheese
+    grams: 30
+    fdcId: 84002448
+    matchConfidence: high
+    cooking: raw
+  - raw: 54 g red kidney beans, dry
+    group: Salad
+    quantity: 54
+    unit: g
+    item: red kidney beans
+    note: dry
+    grams: 54
+    fdcId: 173744
+    matchConfidence: high
+    cooking: boiled
+  - raw: 50 g canned sweetcorn, drained
+    group: Salad
+    quantity: 50
+    unit: g
+    item: canned sweetcorn
+    note: drained
+    grams: 50
+    fdcId: 168397
+    matchConfidence: medium
+    cooking: raw
+  - raw: 50 g sun-dried tomatoes
+    group: Salad
+    quantity: 50
+    unit: g
+    item: sun-dried tomatoes
+    grams: 50
+    fdcId: 168567
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp extra virgin olive oil, for the leaves
+    group: Salad
+    quantity: 1
+    unit: tbsp
+    item: extra virgin olive oil
+    note: for the leaves
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp coriander, fresh, finely chopped
+    group: Salad
+    quantity: 1
+    unit: tbsp
+    item: coriander
+    note: fresh, finely chopped
+    grams: 2
+    milliliters: 14.7868
+    fdcId: 84003192
+    matchConfidence: high
+    cooking: raw
+  - raw: 3 g fresh ginger, grated
+    group: Salad
+    quantity: 3
+    unit: g
+    item: fresh ginger
+    note: grated
+    grams: 3
+    fdcId: 169231
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 pinch black pepper
+    group: Pantry staples
+    quantity: 1
+    unit: pinch
+    item: black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 pinch salt
+    group: Pantry staples
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 1023
+    energyKj: 4280
+    protein_g: 39.1
+    fat_g: 51.3
+    satFat_g: 16.9
+    carbs_g: 113.9
+    fiber_g: 16.5
+    sugar_g: 65.5
+    sodium_mg: 876
+    availableCarb_g: 97.4
+  glycemic:
+    gi: 55
+    gl: 53
+    giBand: low
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 74
+  nutriScore:
+    grade: C
+    points: 8
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.2
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.15
+  balance:
+    score: 3
+    band: low
+    nrf: 22.9
+    nr: 42.9
+    lim: 20
+    penalties:
+      satFat: 8.2
+      freeSugar: 8
+      sodium: 3.7
+    coverage: 1
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 23
+      - name: "red kidney beans"
+        pct: 18
+      - name: "cheddar cheese"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 118
+    manganese: 81
+    phosphorus: 60
+    potassium: 55
+    riboflavin: 54
+    magnesium: 53
+    calcium: 52
+    iron: 50
+    zinc: 49
+    folate: 47
+    thiamin: 42
+    vitK: 40
+    vitB12: 38
+    selenium: 38
+    niacin: 36
+    vitA: 34
+    vitB6: 34
+    pantothenicAcid: 33
+    vitE: 31
+    vitC: 27
+    choline: 18
+  processing:
+    minimallyProcessedPct: 70.6
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 46.082
+    ratios:
+      oligos: 4.437
+      fructose: 43.011
+      polyols: 0.828
+      lactose: 0.048
+    perServing:
+      fructan_g: 0.698
+      gos_g: 0.606
+      excessFructose_g: 6.452
+      lactose_g: 0.048
+      sorbitol_g: 0.166
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Soak the kidney beans in plenty of cold water overnight, then drain, cover with fresh water and simmer for 50–60 minutes until tender. Drain, rinse and let them cool.
+2. **Making the dressing:** Put all the dressing ingredients into a small bowl and whisk thoroughly until smooth.
+3. **Assembling the salad:** Cut the cheddar into roughly 1 cm cubes. Cut the smoked Edam into thin strips, about 3 mm. Chop the sun-dried tomatoes roughly.
+4. In a large bowl, toss the mixed leaves with the olive oil, then season with salt and pepper.
+5. In another bowl, mix the diced cheddar, the tomatoes, the cooked kidney beans, the finely chopped coriander, the sweetcorn and the grated ginger.
+6. To serve, arrange the leaves on a plate, scatter the smoked Edam strips over them, then pile the bean and cheese mixture on top. Finally drizzle with the prepared dressing.
+
+## Tips
+
+- Use a hand whisk to mix the dressing ingredients thoroughly.
+- The salad is even more filling with fresh, crusty whole-wheat bread on the side.

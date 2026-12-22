@@ -1,0 +1,195 @@
+---
+title: Homemade Hot Fruit Punch
+description: Rosehip tea steeped with cinnamon and ginger, sweetened with honey and mixed with orange and lemon juice and chopped apple and orange.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12664_1777224050442_fruit-punch-with-cinnamon-and-ginger_17265eec.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12664-hazi-gyuemoelcspuncs
+author: Kifli Kukták
+servings: 5
+cuisine: Hungarian
+course: Drink
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 700 ml rosehip tea, brewed from 6 tea bags
+    quantity: 700
+    unit: ml
+    item: rosehip tea
+    note: brewed from 6 tea bags
+    grams: 700
+    milliliters: 700
+    fdcId: 171946
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 300 ml orange juice
+    quantity: 300
+    unit: ml
+    item: orange juice
+    grams: 300
+    milliliters: 300
+    fdcId: 169098
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 medium apple
+    quantity: 1
+    unit: medium
+    item: apple
+    grams: 180
+    fdcId: 171688
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 medium orange
+    quantity: 1
+    unit: medium
+    item: orange
+    grams: 130
+    fdcId: 169918
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 ml lemon juice
+    quantity: 30
+    unit: ml
+    item: lemon juice
+    grams: 30
+    milliliters: 30
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 lemon, sliced
+    quantity: 1
+    item: lemon
+    note: sliced
+    grams: 85
+    fdcId: 86000021
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 30 g honey
+    quantity: 30
+    unit: g
+    item: honey
+    grams: 30
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 cinnamon stick
+    group: Spices
+    quantity: 1
+    item: cinnamon stick
+    grams: 3
+    matchConfidence: none
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 15 g fresh ginger, peeled and sliced
+    group: Spices
+    quantity: 15
+    unit: g
+    item: fresh ginger
+    note: peeled and sliced
+    grams: 15
+    fdcId: 169231
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 77
+    energyKj: 323
+    protein_g: 0.7
+    fat_g: 0.3
+    satFat_g: 0
+    carbs_g: 19.6
+    fiber_g: 1.6
+    sugar_g: 16.2
+    sodium_mg: 7
+    availableCarb_g: 17.7
+  glycemic:
+    gi: 51
+    gl: 9
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 84
+  nutriScore:
+    grade: C
+    points: 4
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 8
+    band: high
+    nrf: 68.1
+    nr: 94.9
+    lim: 26.8
+    penalties:
+      satFat: 0.2
+      freeSugar: 26.2
+      sodium: 0.4
+    coverage: 1
+    energySources:
+      - name: "orange juice"
+        pct: 35
+      - name: "apple"
+        pct: 24
+      - name: "honey"
+        pct: 24
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 51
+    manganese: 31
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 13.017
+    ratios:
+      oligos: 0.264
+      fructose: 12.345
+      polyols: 0.54
+      lactose: 0
+    perServing:
+      fructan_g: 0.052
+      gos_g: 0.001
+      excessFructose_g: 1.852
+      lactose_g: 0
+      sorbitol_g: 0.108
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Bring 700 ml water to the boil in a large pan. As soon as it boils, take it off the heat and add the 6 rosehip tea bags, the cinnamon stick and the peeled, sliced ginger. Cover and leave to steep for 10 minutes.
+2. Meanwhile, prepare the fruit: wash the apple and cut it into cubes, peel and slice the orange, and wash and slice the lemon. Squeeze the orange and lemon juice if you are not using ready-made juice.
+3. After 10 minutes, remove the tea bags. Stir the honey into the warm tea, then pour in the orange and lemon juice and finally add the chopped fruit.
+4. Serve the punch straight away, piping hot.
+
+## Tips
+
+- A few cloves or a star anise make the punch even more special.

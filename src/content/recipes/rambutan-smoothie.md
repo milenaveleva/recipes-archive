@@ -1,0 +1,152 @@
+---
+title: Rambutan Smoothie
+description: Rambutan flesh and pineapple blended with coconut milk and coconut water into a smooth tropical smoothie.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12879_1777233847204_rambutan-smoothie_608c9730.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12879-rambutan-smoothie
+author: Kifli Kukták
+servings: 2
+cuisine: Southeast Asian
+course: Drink
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 8 rambutans
+    quantity: 8
+    item: rambutans
+    grams: 120
+    fdcId: 84007612
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 100 g pineapple
+    quantity: 100
+    unit: g
+    item: pineapple
+    grams: 100
+    fdcId: 89028923
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 140 ml reduced-fat coconut milk
+    quantity: 140
+    unit: ml
+    item: reduced-fat coconut milk
+    grams: 142
+    milliliters: 140
+    fdcId: 9000104
+    matchConfidence: high
+    cooking: raw
+  - raw: 200 ml coconut water
+    quantity: 200
+    unit: ml
+    item: coconut water
+    grams: 202.9
+    milliliters: 200
+    fdcId: 170174
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 136
+    energyKj: 569
+    protein_g: 2
+    fat_g: 6.6
+    satFat_g: 5.5
+    carbs_g: 19
+    fiber_g: 3.2
+    sugar_g: 15.7
+    sodium_mg: 112
+    availableCarb_g: 15.1
+  glycemic:
+    gi: 56
+    gl: 8
+    giBand: medium
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: D
+    points: 8
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.2
+    band: neutral
+    method: fii v5
+  balance:
+    score: 7
+    band: high
+    nrf: 47
+    nr: 79.4
+    lim: 32.4
+    penalties:
+      satFat: 20.4
+      freeSugar: 8.4
+      sodium: 3.6
+    coverage: 1
+    energySources:
+      - name: "reduced-fat coconut milk"
+        pct: 41
+      - name: "rambutans"
+        pct: 34
+      - name: "coconut water"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 59
+    manganese: 16
+    magnesium: 11
+    copper: 11
+  processing:
+    minimallyProcessedPct: 58.9
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 2.942
+    ratios:
+      oligos: 0.42
+      fructose: 2.288
+      polyols: 0.444
+      lactose: 0
+    perServing:
+      fructan_g: 0.099
+      gos_g: 0.017
+      excessFructose_g: 0.343
+      lactose_g: 0
+      sorbitol_g: 0.089
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Peel the rambutans and remove the stones. Use only the juicy white flesh.
+2. Cut the pineapple into small cubes.
+3. Put the fruit in a blender, pour in the coconut milk and coconut water, and blend until completely smooth and creamy. Serve straight away.
+
+## Tips
+
+- For an even more refreshing result, use chilled coconut water or add a few ice cubes before blending.

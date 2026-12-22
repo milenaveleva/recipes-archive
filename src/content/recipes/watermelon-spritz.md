@@ -1,0 +1,161 @@
+---
+title: Watermelon Spritz
+description: A refreshing non-alcoholic summer spritz of frozen watermelon blended with sparkling water, lime juice and honey.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13064_1785133271009_watermelon-spritz_797afac8.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13064-goeroegdinnyes-spritz-frissito-nyari-koktel
+author: Kifli Kukták
+servings: 2
+prepTime: PT10M
+totalTime: PT10M
+cuisine: International
+course: Drink
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 400 g watermelon
+    group: Ingredients
+    quantity: 400
+    unit: g
+    item: watermelon
+    grams: 400
+    fdcId: 167765
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 250 ml sparkling mineral water
+    group: Ingredients
+    quantity: 250
+    unit: ml
+    item: sparkling mineral water
+    grams: 250
+    milliliters: 250
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+  - raw: 15 ml lime juice
+    group: Ingredients
+    quantity: 15
+    unit: ml
+    item: lime juice
+    grams: 15.3
+    milliliters: 15
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 20 g honey
+    group: Ingredients
+    quantity: 20
+    unit: g
+    item: honey
+    grams: 20
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 5 g mint, fresh, to garnish
+    group: To garnish
+    quantity: 5
+    unit: g
+    item: mint
+    note: fresh, to garnish
+    grams: 5
+    fdcId: 173475
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 93
+    energyKj: 391
+    protein_g: 1.4
+    fat_g: 0.3
+    satFat_g: 0
+    carbs_g: 24.2
+    fiber_g: 1
+    sugar_g: 20.7
+    sodium_mg: 6
+    availableCarb_g: 22.7
+  glycemic:
+    gi: 53
+    gl: 12
+    giBand: low
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 97
+  nutriScore:
+    grade: C
+    points: 3
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 5
+    band: moderate
+    nrf: 32.2
+    nr: 57.2
+    lim: 25
+    penalties:
+      satFat: 0.2
+      freeSugar: 24.5
+      sodium: 0.3
+    coverage: 1
+    energySources:
+      - name: "watermelon"
+        pct: 64
+      - name: "honey"
+        pct: 33
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 21
+    copper: 12
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 31.127
+    ratios:
+      oligos: 3.056
+      fructose: 27.198
+      polyols: 2.4
+      lactose: 0
+    perServing:
+      fructan_g: 0.611
+      gos_g: 0
+      excessFructose_g: 4.08
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0.48
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Cut the rind off the watermelon, remove the seeds and cut the flesh into small pieces. Spread them out on a tray and freeze for at least 2 hours.
+2. Put the frozen watermelon into a blender with the sparkling water, lime juice and honey, and blend until smooth and thick.
+3. Add a little more sparkling water if needed to reach the consistency you like.
+4. Pour into glasses and garnish with a few reserved watermelon pieces and fresh mint leaves.

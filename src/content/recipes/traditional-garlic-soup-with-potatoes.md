@@ -1,0 +1,206 @@
+---
+title: Traditional Garlic Soup with Potatoes
+description: A traditional warming garlic soup with potatoes, bay leaf and marjoram, topped with crunchy croutons; ready in 35 minutes.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_11080_1775649303575_garlic-soup-with-potatoes-and-marjoram_161bda93.png
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/11080-hagyomanyos-fokhagymaleves-burgonyaval
+  kcalPerServing: 185
+author: Kifli Kukták
+servings: 4
+prepTime: PT10M
+cookTime: PT25M
+totalTime: PT35M
+cuisine: Czech
+course: Soup
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 300 g waxy potatoes
+    quantity: 300
+    unit: g
+    item: waxy potatoes
+    grams: 300
+    fdcId: 170026
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1.2 l vegetable stock
+    quantity: 1.2
+    unit: l
+    item: vegetable stock
+    grams: 1120.9
+    milliliters: 1200
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 8 cloves garlic
+    quantity: 8
+    unit: cloves
+    item: garlic
+    grams: 32
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tbsp extra virgin olive oil
+    quantity: 1
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tsp dried marjoram
+    quantity: 1
+    unit: tsp
+    item: dried marjoram
+    grams: 0.6
+    milliliters: 4.92892
+    fdcId: 170928
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 bay leaves
+    quantity: 2
+    item: bay leaves
+    fdcId: 170917
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 1 pinch ground black pepper
+    quantity: 1
+    unit: pinch
+    item: ground black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 30 g whole-wheat bread croutons
+    quantity: 30
+    unit: g
+    item: whole-wheat bread croutons
+    grams: 30
+    fdcId: 87003709
+    matchConfidence: medium
+    cooking: baked
+    proxyOk: true
+  - raw: 1 pinch salt
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 132
+    energyKj: 552
+    protein_g: 3.6
+    fat_g: 3.8
+    satFat_g: 0.6
+    carbs_g: 22.1
+    fiber_g: 2.5
+    sugar_g: 2.5
+    sodium_mg: 899
+    availableCarb_g: 19.6
+  glycemic:
+    gi: 65
+    gl: 13
+    giBand: medium
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 78
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.21
+  balance:
+    score: 2
+    band: poor
+    nrf: 13.3
+    nr: 46.5
+    lim: 33.2
+    penalties:
+      satFat: 2.3
+      freeSugar: 1.3
+      sodium: 29.6
+    coverage: 1
+    energySources:
+      - name: "waxy potatoes"
+        pct: 44
+      - name: "extra virgin olive oil"
+        pct: 23
+      - name: "whole-wheat bread croutons"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB6: 21
+    manganese: 18
+    copper: 17
+    vitC: 14
+    thiamin: 12
+  processing:
+    minimallyProcessedPct: 74.3
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 9.644
+    ratios:
+      oligos: 9.47
+      fructose: 0.347
+      polyols: 0
+      lactose: 0.001
+    perServing:
+      fructan_g: 1.84
+      gos_g: 0.067
+      excessFructose_g: 0.052
+      lactose_g: 0.001
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Peel the potatoes and cut them into roughly 1 cm cubes. Peel the garlic and slice it thinly.
+2. Heat the olive oil in a pot over a medium heat. Add the diced potatoes and fry them until golden, stirring often.
+3. Add the sliced garlic and the bay leaves. Fry for another minute (take care the garlic doesn't brown, or it turns bitter), then pour in the vegetable stock. Bring the soup to the boil, then lower the heat.
+4. Season with salt, pepper and the crumbled marjoram. Simmer over a low heat for about 20 minutes until the potatoes are completely tender. Sprinkle crunchy croutons on top to serve.

@@ -1,0 +1,253 @@
+---
+title: Autumn Squash and Mushroom Ragout
+description: A warming paprika-scented stew of squash, carrots and cremini mushrooms, finished with fresh parsley.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13550_1788563014790_hungarian-autumn-pumpkin-vegetable-stew_a56ebd3c.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13550-suetotoekoes-oszi-zoeldsegragu-melengeto-oszi-foetel
+author: Kifli Kukták
+servings: 4
+prepTime: PT20M
+cookTime: PT25M
+totalTime: PT45M
+cuisine: Hungarian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 600 g winter squash, peeled and seeded
+    group: Main ingredients
+    quantity: 600
+    unit: g
+    item: winter squash
+    note: peeled and seeded
+    grams: 600
+    fdcId: 169295
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 carrots
+    group: Main ingredients
+    quantity: 2
+    item: carrots
+    grams: 120
+    fdcId: 170393
+    matchConfidence: high
+    cooking: boiled
+  - raw: 250 g cremini mushrooms
+    group: Main ingredients
+    quantity: 250
+    unit: g
+    item: cremini mushrooms
+    grams: 250
+    fdcId: 168434
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 onion
+    group: Main ingredients
+    quantity: 1
+    item: onion
+    grams: 110
+    fdcId: 170000
+    matchConfidence: high
+    cooking: fried
+  - raw: 3 cloves garlic
+    group: Main ingredients
+    quantity: 3
+    unit: cloves
+    item: garlic
+    grams: 9
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 tbsp sunflower oil
+    group: Spices and pantry
+    quantity: 2
+    unit: tbsp
+    item: sunflower oil
+    grams: 27.2
+    milliliters: 29.5736
+    fdcId: 81014026
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tbsp sweet paprika
+    group: Spices and pantry
+    quantity: 1
+    unit: tbsp
+    item: sweet paprika
+    grams: 6.8
+    milliliters: 14.7868
+    fdcId: 171329
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp salt
+    group: Spices and pantry
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 pinch black pepper
+    group: Spices and pantry
+    quantity: 1
+    unit: pinch
+    item: black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 10 g parsley, fresh
+    group: To serve
+    quantity: 10
+    unit: g
+    item: parsley
+    note: fresh
+    grams: 10
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+  - raw: 250 ml water
+    group: Main ingredients
+    quantity: 250
+    unit: ml
+    item: water
+    grams: 250.4
+    milliliters: 250
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 174
+    energyKj: 727
+    protein_g: 4.1
+    fat_g: 7.4
+    satFat_g: 0.7
+    carbs_g: 27.3
+    fiber_g: 5.5
+    sugar_g: 7.2
+    sodium_mg: 605
+    availableCarb_g: 21.9
+  glycemic:
+    gi: 43
+    gl: 9
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 76
+  nutriScore:
+    grade: A
+    points: -3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.8
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.26
+  balance:
+    score: 9
+    band: excellent
+    nrf: 134.7
+    nr: 151.9
+    lim: 17.2
+    penalties:
+      satFat: 2
+      freeSugar: 0
+      sodium: 15.1
+    coverage: 1
+    energySources:
+      - name: "winter squash"
+        pct: 39
+      - name: "sunflower oil"
+        pct: 35
+      - name: "cremini mushrooms"
+        pct: 8
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitA: 111
+    copper: 49
+    vitK: 40
+    vitE: 37
+    vitC: 35
+    selenium: 29
+    riboflavin: 28
+    niacin: 27
+    pantothenicAcid: 24
+    vitB6: 24
+    manganese: 22
+    potassium: 20
+    thiamin: 18
+    magnesium: 15
+    folate: 13
+    iron: 11
+    phosphorus: 11
+    zinc: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 12.183
+    ratios:
+      oligos: 7.843
+      fructose: 0.499
+      polyols: 7.762
+      lactose: 0
+    perServing:
+      fructan_g: 1.48
+      gos_g: 0.089
+      excessFructose_g: 0.075
+      lactose_g: 0
+      sorbitol_g: 0.064
+      mannitol_g: 3.041
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Wash and clean the vegetables. Finely chop the onion and crush the garlic. Peel the squash (Hokkaido squash can keep its skin), remove the seeds and cut into roughly 2 cm cubes. Slice the carrots into rounds and cut the cremini mushrooms into wedges.
+2. Heat the sunflower oil in a deep frying pan or saucepan. Add the onion and cook over medium heat for 4–5 minutes until translucent. Stir in the garlic and fry for 1 more minute until fragrant.
+3. Take the pan off the heat, sprinkle in the sweet paprika, stir quickly and pour in about 100 ml of the water so the paprika doesn't turn bitter. Return to the heat.
+4. Add the carrots and mushrooms. Season with salt and pepper and simmer, covered, over moderate heat for 8–10 minutes until the mushrooms release their juices and shrink a little.
+5. Add the squash cubes. If needed, add a little more water (about 100–150 ml), cover and simmer gently for another 12–15 minutes until the squash is creamy-soft but not falling apart and the sauce is thick and rich.
+6. Turn off the heat and scatter the hot ragout with finely chopped fresh parsley. Serve on its own as a filling plant-based main, or with crusty whole-grain bread or boiled pearl barley.
+
+## Tips
+
+- For a richer dish, serve with a spoonful of plant-based sour cream and scatter with pumpkin seeds toasted in a dry pan.
+- It keeps for 2–3 days in a closed container in the fridge; reheated, the autumn spices meld even more.

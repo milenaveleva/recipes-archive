@@ -1,0 +1,251 @@
+---
+title: Tandoori Sea Bass
+description: Sea bass fillets marinated in tandoori paste, garlic-ginger paste, lemon and coriander, pan-fried until crisp-skinned, with a yogurt tartare sauce and salad.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12536_1777217825289_pan-seared-tandoori-sea-bass-with-tartar-sauce-and-mixed-sal_6e254da3.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12536-tandoori-tengeri-sueger-egzotikus-es-egeszseges-haletel
+  kcalPerServing: 285
+author: Kifli Kukták
+servings: 2
+prepTime: PT35M
+cookTime: PT10M
+totalTime: PT45M
+cuisine: Indian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 2 sea bass fillets
+    quantity: 2
+    item: sea bass fillets
+    grams: 300
+    fdcId: 175142
+    matchConfidence: medium
+    cooking: fried
+  - raw: 3 cloves garlic
+    quantity: 3
+    unit: cloves
+    item: garlic
+    grams: 9
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: 25 g fresh ginger
+    quantity: 25
+    unit: g
+    item: fresh ginger
+    grams: 25
+    fdcId: 169231
+    matchConfidence: high
+    cooking: raw
+  - raw: 3 tbsp rapeseed oil
+    quantity: 3
+    unit: tbsp
+    item: rapeseed oil
+    grams: 42
+    milliliters: 44.3604
+    fdcId: 84006159
+    matchConfidence: medium
+    cooking: fried
+  - raw: 60 g tandoori paste
+    quantity: 60
+    unit: g
+    item: tandoori paste
+    grams: 60
+    fdcId: 84006471
+    matchConfidence: medium
+    cooking: fried
+    proxyOk: true
+  - raw: 90 ml lemon juice (from 2 lemons)
+    quantity: 90
+    unit: ml
+    item: lemon juice
+    note: from 2 lemons
+    grams: 92.8
+    milliliters: 90
+    fdcId: 167747
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 lemon, cut into wedges
+    quantity: 1
+    item: lemon
+    note: cut into wedges
+    grams: 92
+    fdcId: 86000021
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 2 tbsp ground coriander
+    quantity: 2
+    unit: tbsp
+    item: ground coriander
+    grams: 10
+    milliliters: 29.5736
+    fdcId: 92006194
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 pinch salt
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: fried
+  - raw: 150 g Greek yogurt tartare sauce
+    group: To serve
+    quantity: 150
+    unit: g
+    item: Greek yogurt tartare sauce
+    grams: 150
+    fdcId: 171304
+    matchConfidence: high
+    cooking: raw
+    proxyOk: true
+  - raw: 100 g mixed salad leaves
+    group: To serve
+    quantity: 100
+    unit: g
+    item: mixed salad leaves
+    grams: 100
+    fdcId: 84009788
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 520
+    energyKj: 2176
+    protein_g: 37.7
+    fat_g: 33.1
+    satFat_g: 4.6
+    carbs_g: 19.2
+    fiber_g: 5.3
+    sugar_g: 6.8
+    sodium_mg: 795
+    availableCarb_g: 13.9
+  glycemic:
+    gi: 29
+    gl: 4
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.5
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.43
+  balance:
+    score: 6
+    band: moderate
+    nrf: 42.4
+    nr: 53.9
+    lim: 11.5
+    penalties:
+      satFat: 4.5
+      freeSugar: 0.4
+      sodium: 6.6
+    coverage: 1
+    energySources:
+      - name: "rapeseed oil"
+        pct: 36
+      - name: "sea bass fillets"
+        pct: 28
+      - name: "Greek yogurt tartare sauce"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 120
+    vitE: 46
+    vitB6: 44
+    vitB12: 40
+    vitD: 38
+    riboflavin: 38
+    phosphorus: 38
+    manganese: 38
+    magnesium: 35
+    pantothenicAcid: 29
+    vitC: 27
+    copper: 26
+    iron: 22
+    potassium: 22
+    niacin: 21
+    choline: 20
+    thiamin: 18
+    vitA: 17
+    calcium: 17
+    zinc: 17
+    vitK: 13
+    folate: 11
+  processing:
+    minimallyProcessedPct: 87.9
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 7.158
+    ratios:
+      oligos: 5.93
+      fructose: 0.497
+      polyols: 0.002
+      lactose: 1.956
+    perServing:
+      fructan_g: 1.127
+      gos_g: 0.059
+      excessFructose_g: 0.074
+      lactose_g: 1.956
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. First make the garlic-ginger paste: put the 3 garlic cloves, the peeled ginger, 1 tbsp oil and a pinch of salt in a small blender or mortar and blend or pound until creamy. Kept in a sealed jar in the fridge, it lasts for weeks, so it is worth making extra.
+2. In a bowl mix the tandoori paste, 2 tbsp of the garlic-ginger paste, salt, the juice of 2 lemons and the ground coriander.
+3. Coat the sea bass fillets thoroughly with this marinade and leave in the fridge for at least 30 minutes.
+4. Scrape the excess marinade off the fish before cooking. Heat a little oil in a frying pan and lay the fillets in skin side down. Fry for about 1–2 minutes per side, until the skin is nicely crisp.
+5. Serve the fish with the tartare sauce, lemon wedges and fresh mixed salad.
+
+## Tips
+
+- Do not overcook the fish so it stays juicy: as soon as the flesh turns white and flakes easily, it is done.

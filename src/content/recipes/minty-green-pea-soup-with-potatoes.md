@@ -1,0 +1,240 @@
+---
+title: Minty Green Pea Soup with Potatoes
+description: A smooth, bright green pea and mint soup, blended with oat milk and studded with tender potato cubes and whole peas.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12006_1777039902193_minty-green-pea-soup-with-potatoes_9a9a0252.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12006-mentas-zoeldborsokremleves-burgonyaval
+  kcalPerServing: 215
+author: Kifli Kukták
+servings: 4
+prepTime: PT10M
+cookTime: PT20M
+totalTime: PT30M
+cuisine: Hungarian
+course: Soup
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 1 large onion
+    group: Ingredients
+    quantity: 1
+    unit: large
+    item: onion
+    grams: 150
+    fdcId: 170000
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 large floury potatoes
+    group: Ingredients
+    quantity: 2
+    unit: large
+    item: floury potatoes
+    grams: 400
+    fdcId: 170026
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 20 ml sunflower oil
+    group: Ingredients
+    quantity: 20
+    unit: ml
+    item: sunflower oil
+    grams: 18.4
+    milliliters: 20
+    fdcId: 81014026
+    matchConfidence: high
+    cooking: fried
+  - raw: 1⅔ tbsp extra virgin olive oil
+    group: Ingredients
+    quantity: 1.667
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 22.5
+    milliliters: 24.6495956
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 700 ml vegetable broth
+    group: Ingredients
+    quantity: 700
+    unit: ml
+    item: vegetable broth
+    grams: 653.9
+    milliliters: 700
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 350 g frozen green peas
+    group: Ingredients
+    quantity: 350
+    unit: g
+    item: frozen green peas
+    grams: 350
+    fdcId: 170419
+    matchConfidence: high
+    cooking: boiled
+  - raw: 20 g mint, fresh
+    group: Ingredients
+    quantity: 20
+    unit: g
+    item: mint
+    note: fresh
+    grams: 20
+    fdcId: 173475
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 100 ml oat milk, unsweetened
+    group: Ingredients
+    quantity: 100
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 100
+    milliliters: 100
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 pinch salt
+    group: Ingredients
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 pinch ground black pepper
+    group: Ingredients
+    quantity: 1
+    unit: pinch
+    item: ground black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 275
+    energyKj: 1151
+    protein_g: 8
+    fat_g: 11.1
+    satFat_g: 1.4
+    carbs_g: 37.5
+    fiber_g: 8.1
+    sugar_g: 9.2
+    sodium_mg: 544
+    availableCarb_g: 29.5
+  glycemic:
+    gi: 57
+    gl: 17
+    giBand: medium
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 85
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.14
+  balance:
+    score: 7
+    band: high
+    nrf: 50.6
+    nr: 62
+    lim: 11.4
+    penalties:
+      satFat: 2.5
+      freeSugar: 0.3
+      sodium: 8.6
+    coverage: 1
+    energySources:
+      - name: "floury potatoes"
+        pct: 28
+      - name: "frozen green peas"
+        pct: 26
+      - name: "extra virgin olive oil"
+        pct: 18
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 51
+    copper: 34
+    vitB6: 29
+    thiamin: 27
+    manganese: 27
+    vitK: 22
+    vitE: 19
+    niacin: 18
+    iron: 16
+    riboflavin: 15
+    folate: 15
+    potassium: 15
+    magnesium: 14
+    zinc: 14
+    phosphorus: 13
+  processing:
+    minimallyProcessedPct: 93
+    ultraProcessedPct: 4
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 11.773
+    ratios:
+      oligos: 10.985
+      fructose: 1.575
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 2.06
+      gos_g: 0.143
+      excessFructose_g: 0.236
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Peel and finely chop the onion. Peel the potatoes and cut them into small cubes.
+2. Heat the sunflower oil and olive oil in a medium saucepan over medium heat. Add the chopped onion and sweat for 3-4 minutes until translucent.
+3. Add the diced potatoes and the vegetable broth to the onion. Bring to the boil over high heat, then lower the heat, cover and cook for 11-12 minutes until the potatoes are tender.
+4. Take half of the cooked potatoes out of the pan and set them aside. Then add 300 g of the frozen peas, the fresh mint and the oat milk to the soup. Cook uncovered over medium heat for another 3-4 minutes.
+5. Take the pan off the heat, season with salt and pepper, then blend everything smooth with a stick blender.
+6. Return the reserved potato cubes to the soup, add the remaining 50 g of peas, stir well and leave to stand for 3-4 minutes.
+7. Divide the soup into 4 portions and serve fresh.

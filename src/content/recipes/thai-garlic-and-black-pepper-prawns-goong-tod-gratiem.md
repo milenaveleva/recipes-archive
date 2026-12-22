@@ -1,0 +1,254 @@
+---
+title: Thai Garlic and Black Pepper Prawns (Goong Tod Gratiem)
+description: Prawns seared in garlic oil with crushed black pepper and glazed with soy, oyster and fish sauce, served over brown jasmine rice with crisp golden garlic, coriander and cucumber.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13610_1788761237278_thai-garlic-pepper-shrimp_4b41a960.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13610-goong-tod-gratiem-thai-fokhagymas-borsos-garnela
+author: Kifli Kukták
+servings: 2
+prepTime: PT10M
+cookTime: PT10M
+totalTime: PT20M
+cuisine: Thai
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 400 g raw prawns, shell on (about 340 g peeled)
+    group: Ingredients
+    quantity: 400
+    unit: g
+    item: raw prawns, shell on
+    note: about 340 g peeled
+    grams: 340
+    fdcId: 175179
+    matchConfidence: high
+    cooking: fried
+  - raw: 160 g brown jasmine rice, dry
+    group: Ingredients
+    quantity: 160
+    unit: g
+    item: brown jasmine rice
+    note: dry
+    grams: 160
+    fdcId: 169703
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 30 g garlic
+    group: Ingredients
+    quantity: 30
+    unit: g
+    item: garlic
+    grams: 30
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 cucumber
+    group: Ingredients
+    quantity: 1
+    item: cucumber
+    grams: 300
+    fdcId: 168409
+    matchConfidence: high
+    cooking: raw
+  - raw: 15 g coriander leaves, fresh
+    group: Ingredients
+    quantity: 15
+    unit: g
+    item: coriander leaves
+    note: fresh
+    grams: 15
+    fdcId: 84003192
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tsp black peppercorns
+    group: Seasoning and sauces
+    quantity: 2
+    unit: tsp
+    item: black peppercorns
+    grams: 4.6
+    milliliters: 9.85784
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tbsp low-sodium soy sauce
+    group: Seasoning and sauces
+    quantity: 1
+    unit: tbsp
+    item: low-sodium soy sauce
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tbsp oyster sauce
+    group: Seasoning and sauces
+    quantity: 1
+    unit: tbsp
+    item: oyster sauce
+    grams: 18
+    milliliters: 14.7868
+    fdcId: 84008026
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tsp fish sauce
+    group: Seasoning and sauces
+    quantity: 1
+    unit: tsp
+    item: fish sauce
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 82011194
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tsp honey
+    group: Seasoning and sauces
+    quantity: 1
+    unit: tsp
+    item: honey
+    grams: 7.1
+    milliliters: 4.92892
+    fdcId: 169640
+    matchConfidence: high
+    cooking: fried
+  - raw: 3 tbsp sunflower oil
+    group: Seasoning and sauces
+    quantity: 3
+    unit: tbsp
+    item: sunflower oil
+    grams: 40.9
+    milliliters: 44.3604
+    fdcId: 81014026
+    matchConfidence: high
+    cooking: fried
+nutrition:
+  perServing:
+    energyKcal: 697
+    energyKj: 2916
+    protein_g: 44
+    fat_g: 24.3
+    satFat_g: 2.6
+    carbs_g: 77.9
+    fiber_g: 5.2
+    sugar_g: 8
+    sodium_mg: 1094
+    availableCarb_g: 72.6
+  glycemic:
+    gi: 61
+    gl: 44
+    giBand: medium
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 84
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.27
+  balance:
+    score: 4
+    band: low
+    nrf: 31.7
+    nr: 41.5
+    lim: 9.8
+    penalties:
+      satFat: 1.8
+      freeSugar: 1.2
+      sodium: 6.8
+    coverage: 1
+    energySources:
+      - name: "brown jasmine rice"
+        pct: 42
+      - name: "sunflower oil"
+        pct: 26
+      - name: "raw prawns, shell on"
+        pct: 21
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 135
+    copper: 119
+    vitE: 70
+    phosphorus: 54
+    magnesium: 47
+    vitK: 44
+    zinc: 42
+    vitB6: 37
+    thiamin: 36
+    niacin: 35
+    selenium: 30
+    pantothenicAcid: 24
+    potassium: 22
+    iron: 20
+    riboflavin: 13
+    calcium: 13
+  processing:
+    minimallyProcessedPct: 97.7
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 15.462
+    ratios:
+      oligos: 13.738
+      fructose: 2.697
+      polyols: 0.75
+      lactose: 0
+    perServing:
+      fructan_g: 2.661
+      gos_g: 0.113
+      excessFructose_g: 0.405
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0.15
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Rinse the brown jasmine rice well in cold water, then cook it covered in twice its volume of lightly salted water over low heat for about 25 minutes until tender. Leave covered to rest.
+2. Finely chop the garlic, or crush it coarsely in a mortar together with the whole black peppercorns. Peel and devein the prawns, rinse them and pat completely dry with kitchen paper.
+3. In a small bowl mix the soy sauce, oyster sauce, fish sauce and honey into an even sauce.
+4. Heat the sunflower oil in a wok or deep frying pan over medium heat. Add half of the crushed garlic and fry until golden and crisp (about 1–2 minutes), then lift it out with a slotted spoon into a small bowl and set aside for garnish.
+5. Add the rest of the garlic and the crushed black pepper to the hot garlic oil left in the pan, then add the dried prawns. Sear them over high heat for 1.5–2 minutes until pink.
+6. Pour the sauce over the prawns and keep tossing for 1 more minute until the thick, glossy glaze coats them.
+7. Spoon the hot rice into deep plates, pile the fragrant garlic-pepper prawns on top, scatter with the reserved crisp golden garlic and fresh coriander, and serve with fresh cucumber slices.
+
+## Tips
+
+- Always pat the prawns thoroughly dry before cooking so they sear in the hot garlic oil instead of steaming.
+- Don't burn the crisp garlic: take it out as soon as it turns pale golden, as it keeps cooking in the hot oil in the bowl.

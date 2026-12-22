@@ -1,0 +1,200 @@
+---
+title: White Asparagus en Papillote with Roasted Baby Potatoes
+description: White asparagus steamed in a parchment parcel with dill, lemon and olive oil, roasted alongside crisp baby potatoes.
+imageUrl: https://cdn.kifli.hu/images/meals/large/13033-1778831041149.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13033-feher-sparga-en-papillote-suelt-parazs-burgonyaval
+author: Kifli Kukták
+servings: 2
+cuisine: French
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 1 bunch white asparagus (about 500 g), peeled and trimmed
+    quantity: 1
+    unit: bunch
+    item: white asparagus (about 500 g)
+    note: peeled and trimmed
+    grams: 375
+    fdcId: 168389
+    matchConfidence: medium
+    cooking: steamed
+  - raw: 300 g baby potatoes
+    quantity: 300
+    unit: g
+    item: baby potatoes
+    grams: 300
+    fdcId: 170029
+    matchConfidence: medium
+    cooking: baked
+  - raw: ½ lemon, thinly sliced
+    quantity: 0.5
+    item: lemon
+    note: thinly sliced
+    grams: 50
+    fdcId: 86000021
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: steamed
+  - raw: 2 tbsp extra virgin olive oil, for the asparagus
+    quantity: 2
+    unit: tbsp
+    item: extra virgin olive oil
+    note: for the asparagus
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: steamed
+  - raw: 1 tbsp extra virgin olive oil
+    quantity: 1
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 10 g dill, fresh
+    quantity: 10
+    unit: g
+    item: dill
+    note: fresh
+    grams: 10
+    fdcId: 172233
+    matchConfidence: high
+    cooking: steamed
+  - raw: salt, to taste
+    item: salt
+    note: to taste
+    grams: 2
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+  - raw: black pepper, to taste
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 324
+    energyKj: 1357
+    protein_g: 7.2
+    fat_g: 20.7
+    satFat_g: 2.9
+    carbs_g: 31.6
+    fiber_g: 6.7
+    sugar_g: 5.7
+    sodium_mg: 416
+    availableCarb_g: 24.8
+  glycemic:
+    gi: 65
+    gl: 16
+    giBand: medium
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 87
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.03
+  balance:
+    score: 6
+    band: moderate
+    nrf: 46.3
+    nr: 56.4
+    lim: 10.1
+    penalties:
+      satFat: 4.5
+      freeSugar: 0
+      sodium: 5.6
+    coverage: 1
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 55
+      - name: "baby potatoes"
+        pct: 32
+      - name: "white asparagus (about 500 g)"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 73
+    copper: 62
+    vitE: 34
+    iron: 31
+    folate: 29
+    thiamin: 28
+    vitC: 26
+    manganese: 26
+    riboflavin: 24
+    vitB6: 24
+    potassium: 23
+    niacin: 22
+    pantothenicAcid: 17
+    magnesium: 15
+    phosphorus: 15
+    zinc: 14
+    vitA: 10
+    choline: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 20.144
+    ratios:
+      oligos: 17.534
+      fructose: 4.375
+      polyols: 0.844
+      lactose: 0
+    perServing:
+      fructan_g: 3.507
+      gos_g: 0
+      excessFructose_g: 0.656
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0.169
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Preheat the oven to 200 °C and have a medium baking tray ready. Halve or quarter the baby potatoes (skin on) depending on their size and put them on the tray. Season with salt and pepper, drizzle with the 1 tablespoon of olive oil and toss. Spread them out and roast for 5 minutes.
+2. Meanwhile, prepare the asparagus. Peel it with a vegetable peeler, leaving the tips intact, and cut or snap off the woody ends (about 2–3 cm).
+3. Slice the lemon thinly and chop the dill finely. Lay the asparagus in the middle of a sheet of baking paper, sprinkle with the dill and a big pinch of salt, drizzle with the remaining olive oil, add the lemon slices, then fold the paper into a small parcel.
+4. Bring the top and bottom edges of the paper together above the asparagus. Fold over a strip about 2.5 cm wide and keep folding downwards, pressing each fold firmly, until you reach the asparagus. Tuck both ends of the paper under the parcel and press tight.
+5. Take the potatoes out of the oven, push them to one side of the tray and put the asparagus parcel in the empty space.
+6. Return to the oven for another 20 minutes; the asparagus will be perfectly al dente.

@@ -1,0 +1,135 @@
+---
+title: Perfect Hard-Boiled Eggs
+description: "The method for hard-boiled eggs with a creamy yolk and no grey ring: a simple, quick breakfast basic."
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12450_1777214592547_hard-boiled-eggs_223c00f4.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12450-toekeletes-kemeny-tojas-alaprecept-reggelihez
+author: Kifli Kukták
+servings: 2
+cuisine: International
+course: Side Dish
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 4 fresh eggs
+    quantity: 4
+    item: fresh eggs
+    grams: 200
+    fdcId: 171287
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 l water
+    quantity: 1
+    unit: l
+    item: water
+    grams: 1001.7
+    milliliters: 1000
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 143
+    energyKj: 598
+    protein_g: 12.6
+    fat_g: 9.5
+    satFat_g: 3.1
+    carbs_g: 0.7
+    fiber_g: 0
+    sugar_g: 0.4
+    sodium_mg: 142
+    availableCarb_g: 0.7
+  glycemic:
+    gi: 10
+    gl: 0
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 5
+    band: moderate
+    nrf: 33.5
+    nr: 48.8
+    lim: 15.2
+    penalties:
+      satFat: 10.9
+      freeSugar: 0
+      sodium: 4.3
+    coverage: 1
+    energySources:
+      - name: "fresh eggs"
+        pct: 100
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 56
+    choline: 43
+    riboflavin: 34
+    vitB12: 32
+    pantothenicAcid: 24
+    vitA: 18
+    phosphorus: 16
+    zinc: 12
+    vitD: 10
+    vitB6: 10
+    iron: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0
+    ratios:
+      oligos: 0
+      fructose: 0
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0
+      gos_g: 0
+      excessFructose_g: 0
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Place the eggs in a single layer in a small saucepan. Cover with enough cold water to come at least 5 cm above them.
+2. Bring the water to the boil and boil for exactly 1 minute. Then take the pan off the heat, cover with a lid and leave to stand for 12 minutes.
+3. After the 12 minutes, put the eggs straight into iced water to stop the cooking and make them easier to peel.
+
+## Tips
+
+- The method works for any number of eggs, as long as they sit in a single layer and are well covered with water.

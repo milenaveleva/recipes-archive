@@ -1,0 +1,190 @@
+---
+title: Chocolate Banana Smoothie Bowl with Peanut Butter
+description: Frozen banana blended with cocoa and peanut butter into a thick chocolate bowl, topped with fresh banana, coconut and dark chocolate.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_11845_1777030815267_cocoa-smoothie-bowl-with-banana-and-peanut-butter_5823f75b.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/11845-kakaos-smoothie-tal-banannal-es-mogyorovajjal
+  kcalPerServing: 645
+author: Kifli Kukták
+servings: 1
+prepTime: PT5M
+cookTime: PT5M
+totalTime: PT10M
+cuisine: International
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 400 g bananas (about 3)
+    quantity: 400
+    unit: g
+    item: bananas
+    note: about 3
+    grams: 400
+    fdcId: 173944
+    matchConfidence: high
+    cooking: raw
+  - raw: 10 g Dutch-process cocoa powder
+    quantity: 10
+    unit: g
+    item: Dutch-process cocoa powder
+    grams: 10
+    fdcId: 169593
+    matchConfidence: medium
+    cooking: raw
+  - raw: 50 ml oat milk, unsweetened
+    quantity: 50
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 52
+    milliliters: 50
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: raw
+  - raw: 25 g peanut butter
+    quantity: 25
+    unit: g
+    item: peanut butter
+    grams: 25
+    fdcId: 172470
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tbsp desiccated coconut
+    quantity: 1
+    unit: tbsp
+    item: desiccated coconut
+    grams: 5
+    milliliters: 14.7868
+    fdcId: 170170
+    matchConfidence: medium
+    cooking: raw
+  - raw: 5 g dark chocolate (min. 70 %), chopped
+    quantity: 5
+    unit: g
+    item: dark chocolate (min. 70 %)
+    note: chopped
+    grams: 5
+    fdcId: 170273
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 631
+    energyKj: 2639
+    protein_g: 13
+    fat_g: 22.3
+    satFat_g: 8.5
+    carbs_g: 108.7
+    fiber_g: 15.4
+    sugar_g: 55.1
+    sodium_mg: 33
+    availableCarb_g: 93.2
+  glycemic:
+    gi: 52
+    gl: 48
+    giBand: low
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 93
+  nutriScore:
+    grade: A
+    points: -2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.2
+    band: neutral
+    method: fii v5
+  balance:
+    score: 5
+    band: moderate
+    nrf: 32.9
+    nr: 40.2
+    lim: 7.3
+    penalties:
+      satFat: 6.7
+      freeSugar: 0.4
+      sodium: 0.2
+    coverage: 1
+    energySources:
+      - name: "bananas"
+        pct: 56
+      - name: "peanut butter"
+        pct: 24
+      - name: "Dutch-process cocoa powder"
+        pct: 6
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 105
+    vitB6: 96
+    manganese: 95
+    magnesium: 52
+    vitC: 39
+    niacin: 39
+    potassium: 38
+    pantothenicAcid: 34
+    riboflavin: 28
+    folate: 26
+    phosphorus: 23
+    vitE: 20
+    zinc: 20
+    iron: 19
+    thiamin: 16
+    selenium: 14
+    choline: 10
+  processing:
+    minimallyProcessedPct: 91.6
+    ultraProcessedPct: 8.4
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 7.7
+    ratios:
+      oligos: 7.616
+      fructose: 0
+      polyols: 0.169
+      lactose: 0
+    perServing:
+      fructan_g: 1.56
+      gos_g: 0.047
+      excessFructose_g: 0
+      lactose_g: 0
+      sorbitol_g: 0.034
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Taiwan FDA Food Nutrition Database
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Peel 2 medium bananas (about 300 g), slice them thinly and freeze for at least 4 hours (or overnight). Set the third banana aside for the topping.
+2. Put the frozen banana slices into a high-powered blender. Add the cocoa powder, oat milk and 20 g of the peanut butter and blend until completely smooth and creamy. Spoon into a bowl.
+3. Slice the reserved fresh banana. Top the bowl with the desiccated coconut, chopped dark chocolate and banana slices. Finally drizzle over the remaining 5 g of peanut butter and serve straight away.
+
+## Tips
+
+- Freeze the bananas when they are ripe and their skins are starting to brown: that is when they are sweetest.

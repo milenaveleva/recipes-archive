@@ -1,0 +1,167 @@
+---
+title: Raspberry Quark Ice Lollies
+description: Creamy frozen lollies blended from raspberries, banana and quark, dipped in dark chocolate and sprinkled with freeze-dried fruit.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12580_1777220149624_raspberry-quark-popsicles_2d5e3c2a.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12580-malnas-turos-jegkrem-egeszseges-nyari-husito
+  kcalPerServing: 85
+author: Kifli Kukták
+servings: 8
+prepTime: PT10M
+totalTime: PT10M
+cuisine: International
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 180 g frozen raspberries
+    group: Ingredients
+    quantity: 180
+    unit: g
+    item: frozen raspberries
+    grams: 180
+    fdcId: 167755
+    matchConfidence: high
+    cooking: raw
+  - raw: 120 g banana
+    group: Ingredients
+    quantity: 120
+    unit: g
+    item: banana
+    grams: 120
+    fdcId: 173944
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 250 g full-fat quark (túró)
+    group: Ingredients
+    quantity: 250
+    unit: g
+    item: full-fat quark
+    note: túró
+    grams: 250
+    fdcId: 85000070
+    matchConfidence: medium
+    cooking: raw
+  - raw: 30 g dark chocolate (70%)
+    group: To decorate
+    quantity: 30
+    unit: g
+    item: dark chocolate
+    note: 70%
+    grams: 30
+    fdcId: 170273
+    matchConfidence: high
+    cooking: raw
+  - raw: 5 g freeze-dried raspberries
+    group: To decorate
+    quantity: 5
+    unit: g
+    item: freeze-dried raspberries
+    grams: 5
+    fdcId: 9000175
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 107
+    energyKj: 448
+    protein_g: 2.9
+    fat_g: 6.7
+    satFat_g: 3.9
+    carbs_g: 9.5
+    fiber_g: 2.4
+    sugar_g: 5
+    sodium_mg: 10
+    availableCarb_g: 7
+  glycemic:
+    gi: 37
+    gl: 3
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 62
+  nutriScore:
+    grade: C
+    points: 4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.1
+    band: neutral
+    method: fii v5
+  balance:
+    score: 3
+    band: low
+    nrf: 22.4
+    nr: 43.4
+    lim: 21.1
+    penalties:
+      satFat: 18.1
+      freeSugar: 2.5
+      sodium: 0.4
+    coverage: 0.99
+    energySources:
+      - name: "full-fat quark"
+        pct: 53
+      - name: "dark chocolate"
+        pct: 21
+      - name: "banana"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 11
+    manganese: 11
+  processing:
+    minimallyProcessedPct: 79
+    ultraProcessedPct: 21
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.593
+    ratios:
+      oligos: 0.254
+      fructose: 0.82
+      polyols: 0.113
+      lactose: 1
+    perServing:
+      fructan_g: 0.051
+      gos_g: 0
+      excessFructose_g: 0.123
+      lactose_g: 1
+      sorbitol_g: 0
+      mannitol_g: 0.023
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Put the raspberries, banana and quark in a blender and blend until completely smooth.
+2. Pour the mixture into ice-lolly moulds and freeze for at least 4 hours.
+3. Before serving, leave the lollies at room temperature for a moment, or hold the moulds briefly under lukewarm running water, so they slide out easily.
+4. To make them more special, dip the lollies in melted dark chocolate, or just drizzle a little over them, and sprinkle with crushed freeze-dried fruit.
+
+## Tips
+
+- For a sweeter lolly, blend in a little honey.
+- Stored in an airtight box in the freezer, the lollies keep for up to 2 weeks.

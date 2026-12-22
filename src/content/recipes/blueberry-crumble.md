@@ -1,0 +1,191 @@
+---
+title: Blueberry Crumble
+description: Blueberries under a crisp oat crumble bound with olive oil, honey, vanilla and cinnamon.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_11853_1777030951232_blueberry-oat-crumble_a1d9571a.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/11853-afonyas-crumble-egeszseges-es-ropogos-desszert
+  kcalPerServing: 128
+author: Kifli Kukták
+servings: 6
+prepTime: PT10M
+cookTime: PT20M
+totalTime: PT30M
+cuisine: British
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 200 g frozen blueberries
+    group: Fruit base
+    quantity: 200
+    unit: g
+    item: frozen blueberries
+    grams: 200
+    fdcId: 171711
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp cornstarch
+    group: Fruit base
+    quantity: 1
+    unit: tsp
+    item: cornstarch
+    grams: 3
+    milliliters: 4.92892
+    fdcId: 169698
+    matchConfidence: high
+    cooking: baked
+  - raw: 50 g quick-cooking rolled oats
+    group: Crumble
+    quantity: 50
+    unit: g
+    item: quick-cooking rolled oats
+    grams: 50
+    fdcId: 89000153
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1⅔ tbsp extra virgin olive oil
+    group: Crumble
+    quantity: 1.667
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 22.5
+    milliliters: 24.6495956
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tbsp honey
+    group: Crumble
+    quantity: 2
+    unit: tbsp
+    item: honey
+    grams: 42.4
+    milliliters: 29.5736
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp vanilla extract
+    group: Crumble
+    quantity: 1
+    unit: tsp
+    item: vanilla extract
+    grams: 4.2
+    milliliters: 4.92892
+    fdcId: 173471
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp ground cinnamon
+    group: Crumble
+    quantity: 1
+    unit: tsp
+    item: ground cinnamon
+    grams: 2.6
+    milliliters: 4.92892
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 110
+    energyKj: 462
+    protein_g: 1.4
+    fat_g: 4.5
+    satFat_g: 0.6
+    carbs_g: 17.4
+    fiber_g: 1.9
+    sugar_g: 9.3
+    sodium_mg: 1
+    availableCarb_g: 15.5
+  glycemic:
+    gi: 58
+    gl: 9
+    giBand: medium
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 96
+  nutriScore:
+    grade: C
+    points: 5
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.2
+    band: neutral
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 10.8
+    nr: 24.2
+    lim: 13.4
+    penalties:
+      satFat: 2.9
+      freeSugar: 10.5
+      sodium: 0
+    coverage: 1
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 30
+      - name: "quick-cooking rolled oats"
+        pct: 29
+      - name: "honey"
+        pct: 19
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 2.742
+    ratios:
+      oligos: 0.19
+      fructose: 2.647
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.031
+      gos_g: 0.026
+      excessFructose_g: 0.397
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Preheat the oven to 180–185 °C and get ready a baking dish of about 20 cm × 25 cm.
+2. Weigh the oats into a large bowl and pour over the olive oil. Add the honey, vanilla extract and ground cinnamon and mix well.
+3. Scatter the frozen blueberries over the base of the dish, add the cornstarch and toss together. Spread the oat mixture evenly over the top so it covers the fruit completely.
+4. Bake at 180–185 °C for 15–20 minutes, until the top is golden brown and crisp.
+5. Take it out of the oven, let it cool a little, then divide into 6 portions and serve. It is best warm.
+
+## Tips
+
+- Garnish with fresh blueberries or a spoonful of Greek yogurt when serving.

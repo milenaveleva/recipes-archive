@@ -1,0 +1,193 @@
+---
+title: Three-Layer Pudding Cake with a Biscuit Base
+description: A no-bake cake of a crushed biscuit base under a set vanilla, caramel and chocolate pudding made with oat milk and honey.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_11821_1777029722198_layered-pudding-cake-with-graham-crust_50deb3d7.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/11821-haromretegu-pudingos-suetemeny-graham-alappal
+author: Kifli Kukták
+servings: 8
+cuisine: International
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 150 g whole-wheat biscuits
+    group: Biscuit base
+    quantity: 150
+    unit: g
+    item: whole-wheat biscuits
+    grams: 150
+    fdcId: 9000147
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+  - raw: 4½ tbsp extra virgin olive oil
+    group: Biscuit base
+    quantity: 4.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 60
+    milliliters: 66.5406
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 800 ml oat milk, unsweetened (150 ml for the base, 650 ml for the pudding)
+    group: Biscuit base and pudding
+    quantity: 800
+    unit: ml
+    item: oat milk, unsweetened
+    note: 150 ml for the base, 650 ml for the pudding
+    grams: 824
+    milliliters: 800
+    fdcId: 9000103
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 140 g cornstarch
+    group: Pudding
+    quantity: 140
+    unit: g
+    item: cornstarch
+    grams: 140
+    fdcId: 169698
+    matchConfidence: high
+    cooking: boiled
+  - raw: 16 g cocoa powder
+    group: Pudding
+    quantity: 16
+    unit: g
+    item: cocoa powder
+    grams: 16
+    fdcId: 169593
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 tsp vanilla extract
+    group: Pudding
+    quantity: 2
+    unit: tsp
+    item: vanilla extract
+    grams: 8
+    milliliters: 9.85784
+    fdcId: 173471
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 tbsp honey
+    group: Pudding
+    quantity: 2
+    unit: tbsp
+    item: honey
+    grams: 42.4
+    milliliters: 29.5736
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 299
+    energyKj: 1251
+    protein_g: 3.5
+    fat_g: 15.1
+    satFat_g: 2.8
+    carbs_g: 37.6
+    fiber_g: 2.5
+    sugar_g: 10.8
+    sodium_mg: 55
+    availableCarb_g: 35.1
+  glycemic:
+    gi: 62
+    gl: 22
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 35
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.4
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: 5.7
+    nr: 15.8
+    lim: 10.1
+    penalties:
+      satFat: 4.7
+      freeSugar: 4.7
+      sodium: 0.8
+    coverage: 1
+    energySources:
+      - name: "whole-wheat biscuits"
+        pct: 31
+      - name: "extra virgin olive oil"
+        pct: 22
+      - name: "cornstarch"
+        pct: 22
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 13
+    vitE: 10
+    magnesium: 10
+    manganese: 10
+  processing:
+    minimallyProcessedPct: 53.5
+    ultraProcessedPct: 15.2
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 6
+    band: moderate
+    lowFodmap: false
+    load: 2.151
+    ratios:
+      oligos: 0.634
+      fructose: 1.834
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.123
+      gos_g: 0.067
+      excessFructose_g: 0.275
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Line a round cake tin (22 cm) with baking paper.
+2. Make the biscuit base: blitz the biscuits finely in a food processor. Add the olive oil and 150 ml of the oat milk and mix until the mixture comes together. Press it evenly into the base of the tin with a glass or your hand.
+3. Make the pudding: bring 400 ml of the remaining oat milk to the boil in a large pan over medium heat. Whisk the remaining 250 ml oat milk with the cornstarch, cocoa and vanilla in a bowl until smooth. When the milk is hot, pour in the starch mixture, add the 2 tbsp honey and stir constantly for 1–2 minutes until thick.
+4. Pour the thick pudding over the biscuit base and refrigerate for at least 2 hours until fully set. Slice and serve.
+
+## Tips
+
+- Decorate the top with fresh berries or a little grated dark chocolate.

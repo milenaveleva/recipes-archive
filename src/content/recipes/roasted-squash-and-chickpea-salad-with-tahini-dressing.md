@@ -1,0 +1,252 @@
+---
+title: Roasted Squash and Chickpea Salad with Tahini Dressing
+description: An autumn salad of roasted squash and crisp chickpeas on baby spinach, topped with feta, pomegranate seeds and a creamy lemon-tahini dressing.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_14013_1790114668131_roasted-pumpkin-and-chickpea-salad_acc4cb51.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/14013-suelt-suetotoekoes-csicseriborso-salata
+author: Kifli Kukták
+servings: 4
+prepTime: PT15M
+cookTime: PT30M
+totalTime: PT45M
+cuisine: Middle Eastern
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 600 g winter squash, peeled and diced
+    group: Ingredients
+    quantity: 600
+    unit: g
+    item: winter squash
+    note: peeled and diced
+    grams: 600
+    fdcId: 169295
+    matchConfidence: high
+    cooking: baked
+  - raw: 144 g chickpeas, dry
+    group: Ingredients
+    quantity: 144
+    unit: g
+    item: chickpeas
+    note: dry
+    grams: 144
+    fdcId: 173756
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 100 g baby spinach
+    group: Ingredients
+    quantity: 100
+    unit: g
+    item: baby spinach
+    grams: 100
+    fdcId: 168462
+    matchConfidence: high
+    cooking: raw
+  - raw: 150 g feta
+    group: Ingredients
+    quantity: 150
+    unit: g
+    item: feta
+    grams: 150
+    fdcId: 87000108
+    matchConfidence: medium
+    cooking: raw
+  - raw: seeds of 1 pomegranate
+    group: Ingredients
+    quantity: 1
+    item: seeds of pomegranate
+    grams: 150
+    fdcId: 169134
+    matchConfidence: high
+    cooking: raw
+  - raw: 60 g tahini
+    group: Ingredients
+    quantity: 60
+    unit: g
+    item: tahini
+    grams: 60
+    fdcId: 169410
+    matchConfidence: medium
+    cooking: raw
+  - raw: 3 tbsp extra virgin olive oil
+    group: Ingredients
+    quantity: 3
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 40.5
+    milliliters: 44.3604
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 45 ml lemon juice (1 lemon)
+    group: Ingredients
+    quantity: 45
+    unit: ml
+    item: lemon juice
+    note: 1 lemon
+    grams: 46.4
+    milliliters: 45
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tsp ground cumin
+    group: Ingredients
+    quantity: 2
+    unit: tsp
+    item: ground cumin
+    grams: 4.2
+    milliliters: 9.85784
+    fdcId: 170923
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 pinch salt
+    group: Ingredients
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+  - raw: 3 tbsp lukewarm water
+    group: Ingredients
+    quantity: 3
+    unit: tbsp
+    item: lukewarm water
+    grams: 44.4
+    milliliters: 44.3604
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 524
+    energyKj: 2191
+    protein_g: 19.4
+    fat_g: 28.9
+    satFat_g: 8.2
+    carbs_g: 53.4
+    fiber_g: 11
+    sugar_g: 12.8
+    sodium_mg: 777
+    availableCarb_g: 42.5
+  glycemic:
+    gi: 44
+    gl: 19
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 77
+  nutriScore:
+    grade: A
+    points: -1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 7
+    band: high
+    nrf: 54.7
+    nr: 69.1
+    lim: 14.4
+    penalties:
+      satFat: 7.8
+      freeSugar: 0.1
+      sodium: 6.5
+    coverage: 1
+    energySources:
+      - name: "chickpeas"
+        pct: 26
+      - name: "feta"
+        pct: 19
+      - name: "extra virgin olive oil"
+        pct: 17
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 115
+    vitA: 103
+    manganese: 101
+    copper: 69
+    folate: 54
+    vitC: 48
+    thiamin: 45
+    riboflavin: 42
+    vitB6: 36
+    vitE: 32
+    phosphorus: 32
+    pantothenicAcid: 30
+    zinc: 29
+    magnesium: 28
+    vitB12: 26
+    calcium: 26
+    iron: 25
+    niacin: 23
+    potassium: 22
+    selenium: 13
+  processing:
+    minimallyProcessedPct: 80.7
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 14.453
+    ratios:
+      oligos: 4.759
+      fructose: 2.412
+      polyols: 9.657
+      lactose: 0.011
+    perServing:
+      fructan_g: 0.746
+      gos_g: 0.58
+      excessFructose_g: 0.362
+      lactose_g: 0.011
+      sorbitol_g: 0
+      mannitol_g: 1.931
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
+2. Preheat the oven to 200 °C (180 °C fan). Peel and deseed the squash and cut it into bite-sized cubes of about 2 cm. Rinse and drain the chickpeas well, then pat them dry with paper towels.
+3. Put the squash cubes and chickpeas on a baking tray. Drizzle with half of the olive oil, sprinkle with the ground cumin and a pinch of salt, and toss well.
+4. Roast in the preheated oven for 25–30 minutes, until the squash is tender and lightly caramelised and the chickpeas are crisp.
+5. While the vegetables roast, make the tahini dressing: in a small bowl, whisk the tahini with the freshly squeezed lemon juice, the remaining olive oil, a pinch of salt and 2–3 tablespoons of lukewarm water until creamy and smooth.
+6. Remove the pomegranate seeds. Spread the baby spinach over a large bowl or platter as a bed, then pile the slightly cooled roasted squash and crisp chickpeas on top.
+7. Crumble the feta over the top, scatter with the pomegranate seeds and drizzle generously with the lemon-tahini dressing. Serve immediately.
+
+## Tips
+
+- To remove pomegranate seeds easily, hold the halved fruit cut side down in your palm over a bowl and tap the skin firmly with a wooden spoon.
+- If the dressing thickens too much while whisking, add 1–2 more teaspoons of lukewarm water until creamy.

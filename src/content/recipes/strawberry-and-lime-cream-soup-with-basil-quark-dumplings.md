@@ -1,0 +1,233 @@
+---
+title: Strawberry and Lime Cream Soup with Basil Quark Dumplings
+description: A chilled, creamy strawberry soup with lime and honey, served with little basil and lemon quark dumplings.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13062_1785078174619_chilled-strawberry-lime-soup-with-cottage-cheese-dumplings_752474b7.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13062-lime-os-eperkremleves-koennyu-nyari-husito
+author: Kifli Kukták
+servings: 4
+prepTime: PT15M
+cookTime: PT10M
+totalTime: PT25M
+cuisine: Hungarian
+course: Soup
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 500 g strawberries
+    group: Strawberry soup
+    quantity: 500
+    unit: g
+    item: strawberries
+    grams: 500
+    fdcId: 167762
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 lime, zest and juice
+    group: Strawberry soup
+    quantity: 1
+    item: lime
+    note: zest and juice
+    grams: 35
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+  - raw: 200 g Greek yogurt
+    group: Strawberry soup
+    quantity: 200
+    unit: g
+    item: Greek yogurt
+    grams: 200
+    fdcId: 171304
+    matchConfidence: medium
+    cooking: raw
+  - raw: 100 ml plant-based whipping cream
+    group: Strawberry soup
+    quantity: 100
+    unit: ml
+    item: plant-based whipping cream
+    grams: 100
+    milliliters: 100
+    fdcId: 82011214
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tbsp honey
+    group: Strawberry soup
+    quantity: 2
+    unit: tbsp
+    item: honey
+    grams: 42.4
+    milliliters: 29.5736
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 250 g quark (túró)
+    group: Basil quark dumplings
+    quantity: 250
+    unit: g
+    item: quark
+    note: túró
+    grams: 250
+    fdcId: 83120174
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 3 tbsp whole-wheat semolina
+    group: Basil quark dumplings
+    quantity: 3
+    unit: tbsp
+    item: whole-wheat semolina
+    grams: 30
+    milliliters: 44.3604
+    fdcId: 790085
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 egg
+    group: Basil quark dumplings
+    quantity: 1
+    item: egg
+    grams: 50
+    fdcId: 171287
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 pinch basil, fresh
+    group: Basil quark dumplings
+    quantity: 1
+    unit: pinch
+    item: basil
+    note: fresh
+    grams: 2
+    milliliters: 0.3080575
+    fdcId: 172232
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tsp lemon zest
+    group: Basil quark dumplings
+    quantity: 1
+    unit: tsp
+    item: lemon zest
+    grams: 2
+    milliliters: 4.92892
+    fdcId: 167746
+    matchConfidence: high
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 253
+    energyKj: 1058
+    protein_g: 18.1
+    fat_g: 8
+    satFat_g: 2.1
+    carbs_g: 29.4
+    fiber_g: 3.4
+    sugar_g: 19.8
+    sodium_mg: 72
+    availableCarb_g: 26.1
+  glycemic:
+    gi: 42
+    gl: 11
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 78
+  nutriScore:
+    grade: A
+    points: -1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.7
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 7
+    band: high
+    nrf: 63
+    nr: 75.3
+    lim: 12.3
+    penalties:
+      satFat: 4.1
+      freeSugar: 7
+      sodium: 1.2
+    coverage: 1
+    energySources:
+      - name: "Greek yogurt"
+        pct: 19
+      - name: "quark"
+        pct: 18
+      - name: "strawberries"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 85
+    manganese: 36
+    riboflavin: 32
+    vitB12: 30
+    phosphorus: 23
+    copper: 21
+    selenium: 20
+    folate: 17
+    pantothenicAcid: 16
+    zinc: 14
+    vitE: 13
+    calcium: 12
+    vitB6: 11
+    magnesium: 11
+  processing:
+    minimallyProcessedPct: 66.8
+    ultraProcessedPct: 15
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 9.717
+    ratios:
+      oligos: 0.901
+      fructose: 7.423
+      polyols: 0
+      lactose: 3.685
+    perServing:
+      fructan_g: 0.104
+      gos_g: 0.111
+      excessFructose_g: 1.114
+      lactose_g: 3.685
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Wash the strawberries well, hull them and put them into a blender or a deep bowl.
+2. Add the Greek yogurt, the cream, the honey and the freshly squeezed juice and finely grated zest of the lime.
+3. Blend until silky and creamy. Taste and add a little more honey if needed, then chill for at least 30 minutes.
+4. For the dumplings, mash the quark with a fork. Mix in the egg, the semolina, the grated lemon zest and the finely chopped fresh basil.
+5. Leave the quark mixture to rest in the fridge for 15–20 minutes so the semolina swells.
+6. With wet hands, shape small bite-sized dumplings. Cook them in gently simmering water until they rise to the surface, then cook for 2 more minutes.
+7. Lift the dumplings out with a slotted spoon and leave them to cool until lukewarm.
+8. Ladle the ice-cold strawberry soup into bowls, place 3–4 basil quark dumplings in the middle and garnish with a fresh basil leaf and a slice of lime.
+
+## Tips
+
+- For an even more refreshing result, add 1–2 ice cubes or a few frozen strawberries to the soup when serving.

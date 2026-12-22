@@ -1,0 +1,228 @@
+---
+title: Banana and Chocolate Muffins
+description: Moist, quick muffins made with ripe bananas, yogurt, whole-wheat flour and Dutch cocoa, studded with white chocolate.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_11982_1777039418038_banana-chocolate-muffins-with-white-chocolate-chunks_51293fa8.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/11982-bananos-csokolades-muffin-szaftos-es-gyors-edesseg
+author: Kifli Kukták
+servings: 12
+cuisine: American
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 2 ripe bananas
+    group: Ingredients
+    quantity: 2
+    item: ripe bananas
+    grams: 240
+    fdcId: 173944
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 eggs
+    group: Ingredients
+    quantity: 2
+    item: eggs
+    grams: 100
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 300 g plain yogurt
+    group: Ingredients
+    quantity: 300
+    unit: g
+    item: plain yogurt
+    grams: 300
+    fdcId: 81013025
+    matchConfidence: high
+    cooking: baked
+  - raw: 3⅓ tbsp extra virgin olive oil
+    group: Ingredients
+    quantity: 3.333
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 45
+    milliliters: 49.2844044
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 30 ml lemon juice
+    group: Ingredients
+    quantity: 30
+    unit: ml
+    item: lemon juice
+    grams: 30.9
+    milliliters: 30
+    fdcId: 167747
+    matchConfidence: high
+    cooking: baked
+  - raw: 180 g whole-wheat flour
+    group: Ingredients
+    quantity: 180
+    unit: g
+    item: whole-wheat flour
+    grams: 180
+    fdcId: 790085
+    matchConfidence: high
+    cooking: baked
+  - raw: 30 g Dutch-process cocoa powder
+    group: Ingredients
+    quantity: 30
+    unit: g
+    item: Dutch-process cocoa powder
+    grams: 30
+    fdcId: 169593
+    matchConfidence: medium
+    cooking: baked
+  - raw: 100 g honey
+    group: Ingredients
+    quantity: 100
+    unit: g
+    item: honey
+    grams: 100
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp baking powder
+    group: Ingredients
+    quantity: 1
+    unit: tsp
+    item: baking powder
+    grams: 4
+    milliliters: 4.92892
+    fdcId: 172804
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp baking soda
+    group: Ingredients
+    quantity: 1
+    unit: tsp
+    item: baking soda
+    grams: 5
+    milliliters: 4.92892
+    fdcId: 175040
+    matchConfidence: medium
+    cooking: baked
+  - raw: 100 g white chocolate
+    group: Ingredients
+    quantity: 100
+    unit: g
+    item: white chocolate
+    grams: 100
+    fdcId: 167571
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 217
+    energyKj: 907
+    protein_g: 5.5
+    fat_g: 9.2
+    satFat_g: 3.4
+    carbs_g: 29.7
+    fiber_g: 2.8
+    sugar_g: 15.5
+    sodium_mg: 174
+    availableCarb_g: 27
+  glycemic:
+    gi: 61
+    gl: 16
+    giBand: medium
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 79
+  nutriScore:
+    grade: C
+    points: 10
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.4
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: 5.9
+    nr: 28
+    lim: 22.2
+    penalties:
+      satFat: 7.8
+      freeSugar: 10.9
+      sodium: 3.5
+    coverage: 1
+    energySources:
+      - name: "whole-wheat flour"
+        pct: 26
+      - name: "white chocolate"
+        pct: 21
+      - name: "extra virgin olive oil"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 30
+    copper: 22
+    selenium: 14
+    phosphorus: 13
+    riboflavin: 10
+    magnesium: 10
+  processing:
+    minimallyProcessedPct: 79.3
+    ultraProcessedPct: 20.7
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 3.808
+    ratios:
+      oligos: 1.072
+      fructose: 2.902
+      polyols: 0
+      lactose: 0.739
+    perServing:
+      fructan_g: 0.232
+      gos_g: 0.055
+      excessFructose_g: 0.435
+      lactose_g: 0.739
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Preheat the oven to 180 °C and get 12 silicone muffin moulds ready.
+2. Peel the bananas and mash them with a fork in a large bowl. Add the 2 eggs, the yogurt, the olive oil and the lemon juice and mix well.
+3. Sift the flour, Dutch cocoa, baking powder and baking soda into the mixture and add the honey. Mix everything into a smooth batter with a hand whisk.
+4. Chop the white chocolate into small pieces and gently fold it into the batter. Take care not to overmix.
+5. Divide the batter between the prepared moulds and put them in the hot oven. Bake at 175-180 °C for about 30-35 minutes.
+6. Take the muffins out of the oven and leave them to cool in the moulds for 10 minutes. Then remove them and let them rest for about an hour before serving.
+
+## Tips
+
+- Use the ripest, brown-speckled bananas you can find, as they give the muffins the best flavour and texture.

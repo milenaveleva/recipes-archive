@@ -1,0 +1,193 @@
+---
+title: Grilled Plums with Honey Mascarpone
+description: Cinnamon-honey plums grilled until soft, served with vanilla mascarpone and flaked almonds.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13116_1786447533169_grilled-plums-with-mascarpone-and-honey_bea89061.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13116-grillezett-szilva-mascarponeval-es-mezzel
+author: Kifli Kukták
+servings: 2
+prepTime: PT10M
+cookTime: PT10M
+totalTime: PT20M
+cuisine: International
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 8 plums, halved and stoned
+    quantity: 8
+    item: plums
+    note: halved and stoned
+    grams: 400
+    fdcId: 169949
+    matchConfidence: high
+    cooking: grilled
+  - raw: 1 tsp extra virgin olive oil
+    quantity: 1
+    unit: tsp
+    item: extra virgin olive oil
+    grams: 4.5
+    milliliters: 4.92892
+    fdcId: 171413
+    matchConfidence: high
+    cooking: grilled
+  - raw: ½ tsp ground cinnamon
+    quantity: 0.5
+    unit: tsp
+    item: ground cinnamon
+    grams: 1.3
+    milliliters: 2.46446
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: grilled
+  - raw: 2 tbsp honey
+    quantity: 2
+    unit: tbsp
+    item: honey
+    grams: 42.4
+    milliliters: 29.5736
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 150 g mascarpone
+    quantity: 150
+    unit: g
+    item: mascarpone
+    grams: 150
+    fdcId: 82019584
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp vanilla bean paste
+    quantity: 1
+    unit: tsp
+    item: vanilla bean paste
+    grams: 4.2
+    milliliters: 4.92892
+    fdcId: 173471
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+  - raw: 1 tbsp flaked almonds
+    quantity: 1
+    unit: tbsp
+    item: flaked almonds
+    grams: 6
+    milliliters: 14.7868
+    fdcId: 83140870
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 479
+    energyKj: 2005
+    protein_g: 6.6
+    fat_g: 32.2
+    satFat_g: 19.9
+    carbs_g: 43.6
+    fiber_g: 3.2
+    sugar_g: 39.9
+    sodium_mg: 26
+    availableCarb_g: 37.8
+  glycemic:
+    gi: 60
+    gl: 22
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 47
+  nutriScore:
+    grade: C
+    points: 9
+    category: general
+    version: "2023"
+    coverage: 0.99
+  inflammation:
+    score: -0.1
+    band: neutral
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -3.1
+    nr: 25.2
+    lim: 28.3
+    penalties:
+      satFat: 20.8
+      freeSugar: 7.3
+      sodium: 0.2
+    coverage: 0.99
+    energySources:
+      - name: "mascarpone"
+        pct: 58
+      - name: "plums"
+        pct: 19
+      - name: "honey"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitA: 34
+    vitC: 17
+    copper: 17
+    riboflavin: 16
+    vitE: 15
+    vitB12: 15
+    vitK: 13
+    manganese: 12
+    pantothenicAcid: 11
+    phosphorus: 11
+    calcium: 10
+  processing:
+    minimallyProcessedPct: 42.2
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 21.496
+    ratios:
+      oligos: 0.072
+      fructose: 7.338
+      polyols: 13.001
+      lactose: 2.243
+    perServing:
+      fructan_g: 0.018
+      gos_g: 0.004
+      excessFructose_g: 1.101
+      lactose_g: 2.243
+      sorbitol_g: 2.6
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Halve the plums, remove the stones and put them in a bowl. Add the olive oil, 1 tsp of the honey and the cinnamon, and toss gently.
+2. Cook the plums on a hot barbecue or contact grill until completely soft and lightly charred on both sides.
+3. Meanwhile, mix the mascarpone with most of the remaining honey and the vanilla paste until smooth and thick.
+4. Divide the grilled plums between bowls with a spoonful of the mascarpone cream. Sprinkle with flaked almonds, drizzle with the last of the honey and serve straight away.
+
+## Tips
+
+- No barbecue? Cook the plums in a hot griddle pan or under the oven grill.

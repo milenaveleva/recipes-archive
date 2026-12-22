@@ -1,0 +1,261 @@
+---
+title: Gorgonzola and Pear Risotto
+description: A creamy risotto with diced pear, gorgonzola and parmesan, topped with toasted walnuts.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13162_1787317483325_gorgonzola-pear-risotto-with-walnuts_9c3d5e4d.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13162-gorgonzolas-koertes-rizotto-kremes-olasz-vacsora
+author: Kifli Kukták
+servings: 4
+prepTime: PT10M
+cookTime: PT20M
+totalTime: PT30M
+cuisine: Italian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 320 g short-grain brown rice, dry
+    group: Risotto base
+    quantity: 320
+    unit: g
+    item: short-grain brown rice
+    note: dry
+    grams: 320
+    fdcId: 86000076
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 pears
+    group: Risotto base
+    quantity: 2
+    item: pears
+    grams: 320
+    fdcId: 169118
+    matchConfidence: high
+    cooking: boiled
+  - raw: 150 g gorgonzola
+    group: Risotto base
+    quantity: 150
+    unit: g
+    item: gorgonzola
+    grams: 150
+    fdcId: 82012524
+    matchConfidence: high
+    cooking: raw
+  - raw: 50 g walnuts
+    group: Risotto base
+    quantity: 50
+    unit: g
+    item: walnuts
+    grams: 50
+    fdcId: 170187
+    matchConfidence: medium
+    cooking: fried
+  - raw: 2 shallots
+    group: Risotto base
+    quantity: 2
+    item: shallots
+    grams: 60
+    fdcId: 170499
+    matchConfidence: high
+    cooking: fried
+  - raw: 100 ml vegetable broth
+    group: Risotto base
+    quantity: 100
+    unit: ml
+    item: vegetable broth
+    grams: 100
+    milliliters: 100
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tbsp lemon juice
+    group: Risotto base
+    quantity: 1
+    unit: tbsp
+    item: lemon juice
+    grams: 15.3
+    milliliters: 14.7868
+    fdcId: 167747
+    matchConfidence: high
+    cooking: boiled
+  - raw: 900 ml vegetable broth
+    group: Risotto base
+    quantity: 900
+    unit: ml
+    item: vegetable broth
+    grams: 840.7
+    milliliters: 900
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 40 g parmesan
+    group: Risotto base
+    quantity: 40
+    unit: g
+    item: parmesan
+    grams: 40
+    fdcId: 173431
+    matchConfidence: medium
+    cooking: raw
+  - raw: 5 tbsp extra virgin olive oil
+    group: For frying and seasoning
+    quantity: 5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 67.5
+    milliliters: 73.934
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 pinch salt
+    group: For frying and seasoning
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 pinch black pepper
+    group: For frying and seasoning
+    quantity: 1
+    unit: pinch
+    item: black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 757
+    energyKj: 3167
+    protein_g: 19.7
+    fat_g: 40.7
+    satFat_g: 11.5
+    carbs_g: 82.1
+    fiber_g: 5.7
+    sugar_g: 10.9
+    sodium_mg: 1176
+    availableCarb_g: 74.7
+  glycemic:
+    gi: 64
+    gl: 48
+    giBand: medium
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 92
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.2
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.06
+  balance:
+    score: 2
+    band: poor
+    nrf: 10.3
+    nr: 24.8
+    lim: 14.5
+    penalties:
+      satFat: 7.6
+      freeSugar: 0.2
+      sodium: 6.8
+    coverage: 0.66
+    energySources:
+      - name: "short-grain brown rice"
+        pct: 38
+      - name: "extra virgin olive oil"
+        pct: 20
+      - name: "gorgonzola"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    phosphorus: 39
+    magnesium: 37
+    copper: 34
+    calcium: 24
+    manganese: 24
+    riboflavin: 19
+    vitA: 18
+    vitE: 18
+    vitB12: 17
+    zinc: 16
+    vitK: 14
+    pantothenicAcid: 13
+    vitB6: 13
+    iron: 13
+    thiamin: 11
+    niacin: 10
+    potassium: 10
+  processing:
+    minimallyProcessedPct: 77.2
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 34.573
+    ratios:
+      oligos: 9.327
+      fructose: 20.701
+      polyols: 9.2
+      lactose: 0.015
+    perServing:
+      fructan_g: 1.786
+      gos_g: 0.117
+      excessFructose_g: 3.105
+      lactose_g: 0.015
+      sorbitol_g: 1.84
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Toast the walnuts in a dry pan over medium heat for 2–3 minutes until fragrant, then chop roughly and set aside. Peel and core the pears and cut them into small, even cubes. Finely chop the shallots.
+2. Bring the vegetable broth to the boil in a small pan, then keep it hot over the lowest heat.
+3. In a heavy-based pan, heat the olive oil with half of the olive oil. Add the shallots and soften for 2–3 minutes until translucent without letting them brown.
+4. Add the rice and toast for 1–2 minutes, stirring, until the edges of the grains turn translucent. Pour in the broth and let it evaporate completely.
+5. Add the hot broth one ladleful at a time, stirring constantly, adding the next ladle only when the rice has absorbed the previous one. Brown rice needs about 35–40 minutes to become creamy and al dente; add a little hot water if the broth runs out.
+6. For the last 5 minutes of cooking, stir in the diced pear so it softens slightly but stays fresh.
+7. Take the pan off the heat. Add the cubed gorgonzola, the grated parmesan and the remaining olive oil. Season with salt and freshly ground black pepper and beat vigorously (mantecatura) until silky and creamy. Cover and rest for 2 minutes.
+8. Serve in deep plates, topped with the toasted walnuts and a little more freshly ground pepper. Serve hot straight away.
+
+## Tips
+
+- The secret of a good risotto is hot broth: cold liquid stalls the cooking and the rice will not release its starch evenly.
+- For an extra flavour, finish each plate with a few drops of acacia honey or balsamic glaze.

@@ -1,0 +1,242 @@
+---
+title: Tomato Gnocchi with Mozzarella
+description: Pan-crisped potato gnocchi simmered in a quick tomato and garlic sauce, topped with torn fresh mozzarella and basil.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12017_1777040151724_gnocchi-with-tomato-sauce-and-mozzarella_7ccc1d6d.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12017-paradicsomos-gnocchi-mozzarellaval
+  kcalPerServing: 610
+author: Kifli Kukták
+servings: 4
+prepTime: PT10M
+cookTime: PT20M
+totalTime: PT30M
+cuisine: Italian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 2 onions
+    group: Ingredients
+    quantity: 2
+    item: onions
+    grams: 220
+    fdcId: 170000
+    matchConfidence: high
+    cooking: fried
+  - raw: 4 cloves garlic
+    group: Ingredients
+    quantity: 4
+    unit: cloves
+    item: garlic
+    grams: 12
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 15 g basil, fresh
+    group: Ingredients
+    quantity: 15
+    unit: g
+    item: basil
+    note: fresh
+    grams: 15
+    fdcId: 172232
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp sunflower oil
+    group: Ingredients
+    quantity: 2
+    unit: tbsp
+    item: sunflower oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 81014026
+    matchConfidence: high
+    cooking: fried
+  - raw: 1½ tbsp extra virgin olive oil
+    group: Ingredients
+    quantity: 1.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 22.5
+    milliliters: 22.1802
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 500 g potato gnocchi
+    group: Ingredients
+    quantity: 500
+    unit: g
+    item: potato gnocchi
+    grams: 500
+    fdcId: 82026264
+    matchConfidence: high
+    cooking: fried
+  - raw: 220 g canned chopped tomatoes
+    group: Ingredients
+    quantity: 220
+    unit: g
+    item: canned chopped tomatoes
+    grams: 220
+    fdcId: 170501
+    matchConfidence: high
+    cooking: boiled
+  - raw: 150 ml vegetable stock
+    group: Ingredients
+    quantity: 150
+    unit: ml
+    item: vegetable stock
+    grams: 150
+    milliliters: 150
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 250 g fresh mozzarella
+    group: Ingredients
+    quantity: 250
+    unit: g
+    item: fresh mozzarella
+    grams: 250
+    fdcId: 96164820
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 pinch salt
+    group: Ingredients
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 pinch ground black pepper
+    group: Ingredients
+    quantity: 1
+    unit: pinch
+    item: ground black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 534
+    energyKj: 2235
+    protein_g: 19.4
+    fat_g: 26.6
+    satFat_g: 1.8
+    carbs_g: 57.3
+    fiber_g: 4.9
+    sugar_g: 9.4
+    sodium_mg: 672
+    availableCarb_g: 52.4
+  glycemic:
+    gi: 52
+    gl: 27
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 0.87
+  inflammation:
+    score: -0.7
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.36
+  balance:
+    score: 3
+    band: low
+    nrf: 20.6
+    nr: 28
+    lim: 7.4
+    penalties:
+      satFat: 1.9
+      freeSugar: 0
+      sodium: 5.5
+    coverage: 0.87
+    energySources:
+      - name: "potato gnocchi"
+        pct: 41
+      - name: "fresh mozzarella"
+        pct: 30
+      - name: "sunflower oil"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitE: 28
+    calcium: 20
+    vitK: 19
+    copper: 17
+    vitC: 13
+    manganese: 12
+    vitB6: 11
+    magnesium: 11
+    potassium: 11
+  processing:
+    minimallyProcessedPct: 25.6
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 16.878
+    ratios:
+      oligos: 16.077
+      fructose: 1.185
+      polyols: 0
+      lactose: 0.417
+    perServing:
+      fructan_g: 3.095
+      gos_g: 0.12
+      excessFructose_g: 0.178
+      lactose_g: 0.417
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Peel the onions and garlic, then chop them finely. Tear the fresh basil leaves roughly.
+2. In a frying pan over medium heat, heat the sunflower oil and the olive oil. Add the gnocchi and fry, stirring constantly, for 7-8 minutes until golden brown.
+3. Add the chopped onion and garlic to the pan and fry together for another 3-4 minutes over medium heat.
+4. Pour in the canned tomatoes and the vegetable stock. Season with salt and pepper to taste, then cook over medium heat for 7-8 minutes until the sauce thickens.
+5. Turn off the heat and stir the fresh basil into the sauce.
+6. Divide the gnocchi into 4 portions, tear fresh mozzarella over each and serve immediately.
+
+## Tips
+
+- For an even more intense flavour, sprinkle a little grated parmesan over the top when serving.

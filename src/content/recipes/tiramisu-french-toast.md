@@ -1,0 +1,228 @@
+---
+title: Tiramisu French Toast
+description: Whole-wheat toast soaked in a coffee egg mixture, pan-fried and layered with a whipped honey cream-cheese filling under a dusting of cocoa.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_11849_1777030880729_tiramisu-french-toast_c291c414.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/11849-tiramisu-francia-piritos
+  kcalPerServing: 485
+author: Kifli Kukták
+servings: 1
+prepTime: PT5M
+cookTime: PT10M
+totalTime: PT15M
+cuisine: Italian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 1 egg
+    quantity: 1
+    item: egg
+    grams: 50
+    fdcId: 171287
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tsp instant coffee
+    quantity: 1
+    unit: tsp
+    item: instant coffee
+    grams: 1
+    milliliters: 4.92892
+    fdcId: 171893
+    matchConfidence: medium
+    cooking: fried
+  - raw: 4 tbsp oat milk, unsweetened (divided)
+    quantity: 4
+    unit: tbsp
+    item: oat milk, unsweetened
+    note: divided
+    grams: 62
+    milliliters: 59.1472
+    fdcId: 9000103
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tsp honey
+    quantity: 1
+    unit: tsp
+    item: honey
+    grams: 7.1
+    milliliters: 4.92892
+    fdcId: 169640
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 slices whole-wheat sandwich bread
+    quantity: 2
+    item: slices whole-wheat sandwich bread
+    grams: 60
+    fdcId: 172688
+    matchConfidence: medium
+    cooking: fried
+  - raw: ¾ tbsp extra virgin olive oil
+    quantity: 0.75
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 10.1
+    milliliters: 11.0901
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 60 g plain cream cheese
+    quantity: 60
+    unit: g
+    item: plain cream cheese
+    grams: 60
+    fdcId: 173418
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp runny honey
+    quantity: 1
+    unit: tbsp
+    item: runny honey
+    grams: 21.2
+    milliliters: 14.7868
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: ½ tsp Dutch-process cocoa powder
+    quantity: 0.5
+    unit: tsp
+    item: Dutch-process cocoa powder
+    grams: 0.9
+    milliliters: 2.46446
+    fdcId: 169593
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 pinch salt
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: fried
+nutrition:
+  perServing:
+    energyKcal: 641
+    energyKj: 2681
+    protein_g: 19.5
+    fat_g: 37.4
+    satFat_g: 15.5
+    carbs_g: 58.4
+    fiber_g: 3.9
+    sugar_g: 30.4
+    sodium_mg: 705
+    availableCarb_g: 54.5
+  glycemic:
+    gi: 63
+    gl: 34
+    giBand: medium
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 93
+  nutriScore:
+    grade: D
+    points: 14
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.2
+    band: neutral
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: 0.8
+    nr: 25.6
+    lim: 24.8
+    penalties:
+      satFat: 12.1
+      freeSugar: 8
+      sodium: 4.8
+    coverage: 1
+    energySources:
+      - name: "plain cream cheese"
+        pct: 33
+      - name: "slices whole-wheat sandwich bread"
+        pct: 24
+      - name: "extra virgin olive oil"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 66
+    manganese: 64
+    riboflavin: 37
+    vitE: 29
+    choline: 29
+    vitA: 28
+    copper: 28
+    pantothenicAcid: 27
+    phosphorus: 25
+    thiamin: 24
+    vitB12: 21
+    niacin: 20
+    zinc: 20
+    magnesium: 16
+    vitB6: 15
+    iron: 15
+    calcium: 14
+    folate: 12
+    vitK: 10
+  processing:
+    minimallyProcessedPct: 39.1
+    ultraProcessedPct: 28.4
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 15.956
+    ratios:
+      oligos: 1.063
+      fructose: 14.352
+      polyols: 0
+      lactose: 2.144
+    perServing:
+      fructan_g: 0.182
+      gos_g: 0.134
+      excessFructose_g: 2.153
+      lactose_g: 2.144
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. In a shallow dish, beat the egg with the instant coffee and 2 tbsp of the oat milk. Add the teaspoon of honey and a pinch of salt and mix well. Soak the slices of bread in the mixture for about 60–90 seconds per side so they absorb the liquid well.
+2. Meanwhile, heat the olive oil in a medium frying pan over a medium heat.
+3. Put the soaked slices into the hot pan and fry for 2–3 minutes on each side, until golden brown. Set the toasts aside.
+4. Make the cream: in a bowl, combine the cream cheese, the tablespoon of honey and the remaining 2 tbsp of oat milk. Whisk with an electric mixer on high for 1–2 minutes until light and fluffy.
+5. To assemble, put one slice of toast on a plate and spread it with half of the cream. Cover with the other slice and spread the rest of the cream on top. Finally, sift over the cocoa powder and serve straight away.

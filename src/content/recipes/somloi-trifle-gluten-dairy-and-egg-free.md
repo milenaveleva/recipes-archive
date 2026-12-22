@@ -1,0 +1,265 @@
+---
+title: Somlói Trifle (Gluten-, Dairy- and Egg-Free)
+description: "A free-from take on the Hungarian somlói galuska: cubes of walnut sponge layered with cocoa and vanilla pudding and an orange soak, topped with walnuts."
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_10540_1775306574569_somloi-trifle-with-walnuts-and-orange_2ff58922.png
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/10540-somloi-galuska-gluten-tej-es-tojasmentesen
+  kcalPerServing: 385
+author: Kifli Kukták
+servings: 6
+prepTime: PT45M
+cookTime: PT25M
+totalTime: PT1H10M
+cuisine: Hungarian
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 80 g ground walnuts
+    group: Main ingredients
+    quantity: 80
+    unit: g
+    item: ground walnuts
+    grams: 80
+    fdcId: 170187
+    matchConfidence: medium
+    cooking: baked
+  - raw: 20 g instant chocolate pudding powder
+    group: Main ingredients
+    quantity: 20
+    unit: g
+    item: instant chocolate pudding powder
+    grams: 20
+    fdcId: 169698
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+  - raw: 20 g instant vanilla pudding powder
+    group: Main ingredients
+    quantity: 20
+    unit: g
+    item: instant vanilla pudding powder
+    grams: 20
+    fdcId: 169698
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+  - raw: 70 ml orange juice
+    group: Main ingredients
+    quantity: 70
+    unit: ml
+    item: orange juice
+    grams: 70
+    milliliters: 70
+    fdcId: 169098
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp grated orange zest
+    group: Main ingredients
+    quantity: 1
+    unit: tbsp
+    item: grated orange zest
+    grams: 7
+    milliliters: 14.7868
+    fdcId: 169103
+    matchConfidence: high
+    cooking: raw
+  - raw: 35 g honey
+    group: Main ingredients
+    quantity: 35
+    unit: g
+    item: honey
+    grams: 35
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 40 g dates
+    group: Main ingredients
+    quantity: 40
+    unit: g
+    item: dates
+    grams: 40
+    fdcId: 168191
+    matchConfidence: high
+    cooking: baked
+  - raw: ½ tsp baking soda
+    group: Main ingredients
+    quantity: 0.5
+    unit: tsp
+    item: baking soda
+    grams: 2
+    milliliters: 2.46446
+    fdcId: 175040
+    matchConfidence: medium
+    cooking: baked
+  - raw: 60 g coconut cream
+    group: Main ingredients
+    quantity: 60
+    unit: g
+    item: coconut cream
+    grams: 60
+    fdcId: 84002982
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tbsp apple cider vinegar
+    group: Main ingredients
+    quantity: 1
+    unit: tbsp
+    item: apple cider vinegar
+    grams: 15
+    milliliters: 14.7868
+    fdcId: 173469
+    matchConfidence: medium
+    cooking: baked
+  - raw: 240 g reduced-fat coconut milk
+    group: Main ingredients
+    quantity: 240
+    unit: g
+    item: reduced-fat coconut milk
+    grams: 240
+    fdcId: 9000104
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp vanilla extract
+    group: Main ingredients
+    quantity: 1
+    unit: tsp
+    item: vanilla extract
+    grams: 5
+    milliliters: 4.92892
+    fdcId: 173471
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 pinch salt
+    group: Pantry staples
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 1
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+  - raw: 145 ml water
+    group: Pantry staples
+    quantity: 145
+    unit: ml
+    item: water
+    grams: 145
+    milliliters: 145
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 218
+    energyKj: 914
+    protein_g: 2.7
+    fat_g: 14.7
+    satFat_g: 5.7
+    carbs_g: 19.9
+    fiber_g: 1.6
+    sugar_g: 11.4
+    sodium_mg: 160
+    availableCarb_g: 18.4
+  glycemic:
+    gi: 54
+    gl: 10
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 58
+  nutriScore:
+    grade: D
+    points: 12
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.1
+    band: neutral
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -2.7
+    nr: 18.9
+    lim: 21.6
+    penalties:
+      satFat: 13.1
+      freeSugar: 5.3
+      sodium: 3.2
+    coverage: 1
+    energySources:
+      - name: "ground walnuts"
+        pct: 43
+      - name: "reduced-fat coconut milk"
+        pct: 14
+      - name: "coconut cream"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 33
+    manganese: 28
+  processing:
+    minimallyProcessedPct: 85.6
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 3.07
+    ratios:
+      oligos: 0.603
+      fructose: 2.391
+      polyols: 0.377
+      lactose: 0
+    perServing:
+      fructan_g: 0.135
+      gos_g: 0.036
+      excessFructose_g: 0.359
+      lactose_g: 0
+      sorbitol_g: 0.075
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Dissolve the salt, the honey and the baking soda in the wet ingredients, then add the flour (and the walnuts for the walnut sponge) and whisk by hand until smooth.
+2. Pour the two batters into the two halves of a 21 × 19 cm tin lined with baking paper and put it in the oven.
+3. Bake at 180°C, top and bottom heat, for 25 minutes.
+4. While the sponge bakes, make the puddings and the orange soak.
+5. Mix the wet and dry pudding ingredients separately, then combine them.
+6. Whisk by hand and set aside. It may seem runny at first, but it thickens while you make the walnut topping and the orange soak and cut the sponge.
+7. Cut the cooled sponge into roughly 1.5 cm cubes and layer them in a large dish with the puddings and the walnut topping, putting walnuts on every layer of pudding and on top.
+8. Decorate with plant-based whipped cream if you like.
+9. Chill for a few hours before serving.

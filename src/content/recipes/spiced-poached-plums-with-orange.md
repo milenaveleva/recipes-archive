@@ -1,0 +1,221 @@
+---
+title: Spiced Poached Plums with Orange
+description: "A classic autumn dessert: halved plums gently poached in a spiced orange and honey syrup with cinnamon and cloves, served warm with vanilla whipped cream."
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13687_1788998777639_spiced-poached-plums-in-red-wine_ed4c76bc.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13687-fuszeres-borban-parolt-szilva-klasszikus-oszi-desszert
+author: Kifli Kukták
+servings: 4
+prepTime: PT15M
+cookTime: PT20M
+totalTime: PT35M
+cuisine: European
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 600 g plums
+    group: Spiced poached plums
+    quantity: 600
+    unit: g
+    item: plums
+    grams: 600
+    fdcId: 169949
+    matchConfidence: high
+    cooking: boiled
+    prep: blended
+  - raw: 300 ml water
+    group: Spiced poached plums
+    quantity: 300
+    unit: ml
+    item: water
+    grams: 300.5
+    milliliters: 300
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 2 tbsp lemon juice
+    group: Spiced poached plums
+    quantity: 2
+    unit: tbsp
+    item: lemon juice
+    grams: 30.5
+    milliliters: 29.5736
+    fdcId: 167747
+    matchConfidence: high
+    cooking: boiled
+  - raw: 100 g honey
+    group: Spiced poached plums
+    quantity: 100
+    unit: g
+    item: honey
+    grams: 100
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 cinnamon sticks
+    group: Spiced poached plums
+    quantity: 2
+    item: cinnamon sticks
+    grams: 5
+    fdcId: 171320
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 4 whole cloves
+    group: Spiced poached plums
+    quantity: 4
+    item: whole cloves
+    grams: 0.4
+    fdcId: 171321
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 1 orange (zest strips and juice)
+    group: Spiced poached plums
+    quantity: 1
+    item: orange
+    note: zest strips and juice
+    grams: 80
+    fdcId: 169098
+    matchConfidence: high
+    cooking: boiled
+  - raw: 200 ml plant-based whipping cream
+    group: To serve
+    quantity: 200
+    unit: ml
+    item: plant-based whipping cream
+    grams: 200
+    milliliters: 200
+    fdcId: 82011214
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp vanilla extract
+    group: To serve
+    quantity: 1
+    unit: tsp
+    item: vanilla extract
+    grams: 4.2
+    milliliters: 4.92892
+    fdcId: 173471
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tsp honey
+    group: To serve
+    quantity: 2
+    unit: tsp
+    item: honey
+    grams: 14.1
+    milliliters: 9.85784
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 245
+    energyKj: 1027
+    protein_g: 2.9
+    fat_g: 7.8
+    satFat_g: 0.9
+    carbs_g: 44.4
+    fiber_g: 2.2
+    sugar_g: 41.1
+    sodium_mg: 14
+    availableCarb_g: 40.2
+  glycemic:
+    gi: 60
+    gl: 24
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 63
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.1
+    band: neutral
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: 8.1
+    nr: 33.7
+    lim: 25.6
+    penalties:
+      satFat: 1.7
+      freeSugar: 23.6
+      sodium: 0.2
+    coverage: 1
+    energySources:
+      - name: "honey"
+        pct: 35
+      - name: "plant-based whipping cream"
+        pct: 31
+      - name: "plums"
+        pct: 28
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 25
+    vitE: 20
+    copper: 18
+    vitK: 11
+  processing:
+    minimallyProcessedPct: 69
+    ultraProcessedPct: 31
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 20.769
+    ratios:
+      oligos: 1.12
+      fructose: 10.459
+      polyols: 9.75
+      lactose: 0
+    perServing:
+      fructan_g: 0.054
+      gos_g: 0.17
+      excessFructose_g: 1.569
+      lactose_g: 0
+      sorbitol_g: 1.95
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Wash the plums thoroughly, halve them and remove the stones. Wash the orange in warm water, pare off 3–4 wide strips of zest (without the white pith) and squeeze out the juice.
+2. Pour the water and lemon juice into a medium saucepan with the freshly squeezed orange juice, the orange zest, the honey, the cinnamon sticks and the cloves. Warm over medium heat until the honey has dissolved, then boil for 2–3 minutes to release the aromas.
+3. Place the halved plums cut side down in the hot spiced liquid. Turn the heat down low and poach the fruit at a gentle simmer for 8–10 minutes, until tender but still holding its shape.
+4. Carefully lift the plums into a bowl with a slotted spoon. Boil the remaining spiced liquid over high heat for another 5–8 minutes until it becomes a pleasantly thick, glossy syrup, remove the cinnamon sticks and cloves, then pour it back over the plums and leave to cool until lukewarm.
+5. Whip the well-chilled plant-based whipping cream with the vanilla extract and 2 teaspoons of honey until stiff. Divide the warm spiced plums between glasses or dessert bowls, drizzle generously with the ruby syrup and crown each with a spoonful of fresh vanilla whipped cream.
+
+## Tips
+
+- The dessert can be made ahead: the poached plums keep in the fridge for 2–3 days, and the flavours blend even better. Serve cold or gently reheated.
+- Instead of whipped cream, a scoop of vanilla ice cream or mascarpone cream also goes beautifully.

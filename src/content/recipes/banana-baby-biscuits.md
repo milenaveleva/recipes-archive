@@ -1,0 +1,159 @@
+---
+title: Banana Baby Biscuits
+description: Simple teething biscuits of mashed banana, whole-wheat and durum flour and a little olive oil, rolled thin and cut into shapes.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_10273_1775301498515_banana-baby-biscuits_d484220d.png
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/10273-bananos-babakeksz
+author: ManóMenü
+servings: 8
+prepTime: PT10M
+cookTime: PT15M
+totalTime: PT25M
+cuisine: Hungarian
+course: Snack
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 120 g banana (about 1)
+    group: Main ingredients
+    quantity: 120
+    unit: g
+    item: banana
+    note: about 1
+    grams: 120
+    fdcId: 173944
+    matchConfidence: high
+    cooking: baked
+  - raw: 120 g whole-wheat flour
+    group: Main ingredients
+    quantity: 120
+    unit: g
+    item: whole-wheat flour
+    grams: 120
+    fdcId: 89000111
+    matchConfidence: high
+    cooking: baked
+  - raw: 120 g whole-grain durum flour
+    group: Main ingredients
+    quantity: 120
+    unit: g
+    item: whole-grain durum flour
+    grams: 120
+    fdcId: 96000030
+    matchConfidence: medium
+    cooking: baked
+    proxyOk: true
+  - raw: 2¼ tbsp extra virgin olive oil
+    group: Main ingredients
+    quantity: 2.25
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 30
+    milliliters: 33.2703
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 148
+    energyKj: 619
+    protein_g: 4
+    fat_g: 4.6
+    satFat_g: 0.7
+    carbs_g: 24.2
+    fiber_g: 3.3
+    sugar_g: 2.5
+    sodium_mg: 1
+    availableCarb_g: 20.9
+  glycemic:
+    gi: 63
+    gl: 13
+    giBand: medium
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 59
+  nutriScore:
+    grade: A
+    points: -2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.1
+    band: neutral
+    method: fii v5
+  balance:
+    score: 4
+    band: low
+    nrf: 30.9
+    nr: 33.1
+    lim: 2.2
+    penalties:
+      satFat: 2.2
+      freeSugar: 0
+      sodium: 0
+    coverage: 1
+    energySources:
+      - name: "whole-wheat flour"
+        pct: 35
+      - name: "whole-grain durum flour"
+        pct: 34
+      - name: "extra virgin olive oil"
+        pct: 22
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 25
+    manganese: 21
+    magnesium: 11
+    copper: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.662
+    ratios:
+      oligos: 1.662
+      fructose: 0
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.369
+      gos_g: 0.105
+      excessFructose_g: 0
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Mix the olive oil thoroughly with the banana mashed with a fork, then add the flours a little at a time. You should get a dough that is easy to knead; wrap it in cling film and chill for 20 minutes.
+2. Roll the dough out 2-3 mm thick between two sheets of baking paper and cut out the shapes you like. Bake at 160°C (fan) for 12-15 minutes.
+
+## Tips
+
+- Makes 16 biscuits; a serving is 2 biscuits.

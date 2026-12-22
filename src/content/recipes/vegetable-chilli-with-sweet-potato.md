@@ -1,0 +1,278 @@
+---
+title: Vegetable Chilli with Sweet Potato
+description: A hearty meat-free chilli of sweet potato, peppers, celery and tomato, simmered with chilli, oregano and paprika.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_11799_1777030648766_vegetable-chili-with-sweet-potatoes_5a59c2c2.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/11799-zoeldseges-chili-edesburgonyaval
+author: Kifli Kukták
+servings: 3
+cookTime: PT50M
+totalTime: PT50M
+cuisine: Mexican
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 150 g onion
+    quantity: 150
+    unit: g
+    item: onion
+    grams: 150
+    fdcId: 170000
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 cloves garlic
+    quantity: 2
+    unit: cloves
+    item: garlic
+    grams: 6
+    fdcId: 169230
+    matchConfidence: high
+    cooking: boiled
+  - raw: 50 g celery
+    quantity: 50
+    unit: g
+    item: celery
+    grams: 50
+    fdcId: 169988
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 jalapeño
+    quantity: 1
+    item: jalapeño
+    grams: 15
+    fdcId: 168576
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 200 g sweet potato
+    quantity: 200
+    unit: g
+    item: sweet potato
+    grams: 200
+    fdcId: 168482
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tbsp extra virgin olive oil
+    quantity: 1
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 15 g tomato paste
+    quantity: 15
+    unit: g
+    item: tomato paste
+    grams: 15
+    fdcId: 170459
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 400 g canned chopped tomatoes
+    quantity: 400
+    unit: g
+    item: canned chopped tomatoes
+    grams: 400
+    fdcId: 170501
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 tsp chilli powder
+    quantity: 2
+    unit: tsp
+    item: chilli powder
+    grams: 5.3
+    milliliters: 9.85784
+    fdcId: 171319
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1.5 tbsp dried oregano
+    quantity: 1.5
+    unit: tbsp
+    item: dried oregano
+    grams: 4.5
+    milliliters: 22.1802
+    fdcId: 171328
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 tsp sweet paprika
+    quantity: 2
+    unit: tsp
+    item: sweet paprika
+    grams: 4.5
+    milliliters: 9.85784
+    fdcId: 171329
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 bay leaf
+    quantity: 1
+    item: bay leaf
+    grams: 0.2
+    fdcId: 170917
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 250 g red bell pepper
+    quantity: 250
+    unit: g
+    item: red bell pepper
+    grams: 250
+    fdcId: 2258590
+    matchConfidence: high
+    cooking: boiled
+  - raw: 250 g green bell pepper
+    quantity: 250
+    unit: g
+    item: green bell pepper
+    grams: 250
+    fdcId: 2258588
+    matchConfidence: high
+    cooking: boiled
+  - raw: 800 ml water
+    quantity: 800
+    unit: ml
+    item: water
+    grams: 801.4
+    milliliters: 800
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 10 g parsley or coriander, fresh
+    quantity: 10
+    unit: g
+    item: parsley or coriander
+    note: fresh
+    grams: 10
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 225
+    energyKj: 940
+    protein_g: 6.2
+    fat_g: 5.8
+    satFat_g: 0.9
+    carbs_g: 43.1
+    fiber_g: 9
+    sugar_g: 16
+    sodium_mg: 335
+    availableCarb_g: 33.1
+  glycemic:
+    gi: 30
+    gl: 10
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 38
+  nutriScore:
+    grade: A
+    points: -4
+    category: general
+    version: "2023"
+    coverage: 0.82
+  inflammation:
+    score: -2
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.34
+  balance:
+    score: 10
+    band: excellent
+    nrf: 181.1
+    nr: 189.8
+    lim: 8.7
+    penalties:
+      satFat: 2.1
+      freeSugar: 0.2
+      sodium: 6.5
+    coverage: 0.82
+    energySources:
+      - name: "sweet potato"
+        pct: 26
+      - name: "canned chopped tomatoes"
+        pct: 19
+      - name: "extra virgin olive oil"
+        pct: 18
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 218
+    vitK: 74
+    copper: 57
+    vitB6: 56
+    vitA: 48
+    vitE: 41
+    manganese: 36
+    riboflavin: 28
+    niacin: 25
+    pantothenicAcid: 25
+    potassium: 24
+    iron: 23
+    thiamin: 22
+    folate: 21
+    magnesium: 17
+    phosphorus: 12
+    zinc: 11
+    calcium: 10
+  processing:
+    minimallyProcessedPct: 79.2
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 13.208
+    ratios:
+      oligos: 10.938
+      fructose: 3.96
+      polyols: 0.582
+      lactose: 0
+    perServing:
+      fructan_g: 2.081
+      gos_g: 0.106
+      excessFructose_g: 0.594
+      lactose_g: 0
+      sorbitol_g: 0.066
+      mannitol_g: 0.167
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Finely chop the onion and garlic and dice the celery small. Deseed and chop the jalapeño. Peel the sweet potato and cut it into cubes of about 1 × 1 cm.
+2. Heat the oil in a medium pan over high heat and fry the prepared vegetables for about 2 minutes. Stir in the tomato paste and fry for 1 more minute. Add the chopped tomatoes, then fill the empty can twice with water and add it (about 800 ml). Add the chilli powder, oregano, paprika and bay leaf and stir. Cover and simmer over medium heat for 35–45 minutes, until the sweet potato is tender.
+3. Meanwhile, clean the bell peppers, remove the cores and cut them into cubes the same size as the sweet potato. When the sweet potato is soft, add the peppers to the pan and cook for another 3–5 minutes, until tender but still crunchy.
+4. Divide the vegetable chilli between 3 plates. Before serving, sprinkle each portion with freshly chopped parsley or coriander.
+
+## Tips
+
+- Serve with a spoonful of plant-based sour cream or avocado slices for an even creamier dish.

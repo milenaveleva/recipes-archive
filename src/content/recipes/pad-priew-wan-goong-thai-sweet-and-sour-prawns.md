@@ -1,0 +1,282 @@
+---
+title: Pad Priew Wan Goong (Thai Sweet and Sour Prawns)
+description: A quick Thai wok stir-fry of prawns, pineapple, pepper and cucumber in a sweet and sour sauce, served with brown jasmine rice.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13861_1789589081359_thai-sweet-and-sour-shrimp_f06fe55d.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13861-pad-priew-wan-goong-thai-edes-savanyu-garnela
+author: Kifli Kukták
+servings: 2
+prepTime: PT15M
+cookTime: PT15M
+totalTime: PT30M
+cuisine: Thai
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 400 g peeled raw prawns
+    group: Stir-fry
+    quantity: 400
+    unit: g
+    item: peeled raw prawns
+    grams: 400
+    fdcId: 96128100
+    matchConfidence: high
+    cooking: fried
+  - raw: 200 g pineapple
+    group: Stir-fry
+    quantity: 200
+    unit: g
+    item: pineapple
+    grams: 200
+    fdcId: 89028923
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 red bell pepper
+    group: Stir-fry
+    quantity: 1
+    item: red bell pepper
+    grams: 150
+    fdcId: 2258590
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 cucumber
+    group: Stir-fry
+    quantity: 1
+    item: cucumber
+    grams: 300
+    fdcId: 168409
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 onion
+    group: Stir-fry
+    quantity: 1
+    item: onion
+    grams: 110
+    fdcId: 170000
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 cloves garlic
+    group: Stir-fry
+    quantity: 2
+    unit: cloves
+    item: garlic
+    grams: 6
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 tbsp tomato paste
+    group: Sauce and frying
+    quantity: 2
+    unit: tbsp
+    item: tomato paste
+    grams: 32
+    milliliters: 29.5736
+    fdcId: 170459
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 tbsp low-sodium soy sauce
+    group: Sauce and frying
+    quantity: 2
+    unit: tbsp
+    item: low-sodium soy sauce
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tbsp fish sauce
+    group: Sauce and frying
+    quantity: 1
+    unit: tbsp
+    item: fish sauce
+    grams: 18
+    milliliters: 14.7868
+    fdcId: 174531
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tbsp honey
+    group: Sauce and frying
+    quantity: 1
+    unit: tbsp
+    item: honey
+    grams: 21
+    milliliters: 14.7868
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: 3 tbsp water
+    group: Sauce and frying
+    quantity: 3
+    unit: tbsp
+    item: water
+    grams: 44.4
+    milliliters: 44.3604
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 2 tbsp sunflower oil
+    group: Sauce and frying
+    quantity: 2
+    unit: tbsp
+    item: sunflower oil
+    grams: 27.2
+    milliliters: 29.5736
+    fdcId: 81014026
+    matchConfidence: high
+    cooking: fried
+  - raw: 160 g brown jasmine rice, dry
+    group: To serve
+    quantity: 160
+    unit: g
+    item: brown jasmine rice
+    note: dry
+    grams: 160
+    fdcId: 169703
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 spring onions
+    group: To serve
+    quantity: 2
+    item: spring onions
+    grams: 30
+    fdcId: 170005
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 716
+    energyKj: 2994
+    protein_g: 38.6
+    fat_g: 18
+    satFat_g: 2.5
+    carbs_g: 103.7
+    fiber_g: 7.5
+    sugar_g: 31.6
+    sodium_mg: 1508
+    availableCarb_g: 95.4
+  glycemic:
+    gi: 57
+    gl: 54
+    giBand: medium
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 70
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.2
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.36
+  balance:
+    score: 7
+    band: high
+    nrf: 51.1
+    nr: 66.1
+    lim: 15.1
+    penalties:
+      satFat: 1.7
+      freeSugar: 4.2
+      sodium: 9.2
+    coverage: 1
+    energySources:
+      - name: "brown jasmine rice"
+        pct: 41
+      - name: "peeled raw prawns"
+        pct: 20
+      - name: "sunflower oil"
+        pct: 17
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 131
+    manganese: 124
+    vitE: 72
+    magnesium: 59
+    vitK: 52
+    vitB6: 48
+    copper: 48
+    niacin: 44
+    thiamin: 40
+    iron: 36
+    potassium: 33
+    selenium: 30
+    pantothenicAcid: 28
+    phosphorus: 28
+    riboflavin: 24
+    zinc: 24
+    calcium: 23
+    folate: 19
+    vitA: 15
+  processing:
+    minimallyProcessedPct: 96.7
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 18.833
+    ratios:
+      oligos: 16.139
+      fructose: 4.947
+      polyols: 0.442
+      lactose: 0
+    perServing:
+      fructan_g: 3.064
+      gos_g: 0.198
+      excessFructose_g: 0.742
+      lactose_g: 0
+      sorbitol_g: 0.027
+      mannitol_g: 0.15
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Rinse the rice well, then cook it in twice its volume of lightly salted water, covered, for about 25 minutes until tender.
+2. Pat the prawns dry with kitchen paper. Cut the onion into wedges and the pepper and peeled cucumber into bite-sized pieces. Finely chop the garlic and slice the spring onions diagonally.
+3. In a small bowl, mix the tomato paste, soy sauce, fish sauce, honey and 2–3 tablespoons of water until the honey dissolves.
+4. Heat a wok or deep frying pan until very hot with the sunflower oil. Add the garlic and fry for about 30 seconds until fragrant.
+5. Add the prawns and stir-fry over high heat for 1–2 minutes until they turn pink. Lift them out onto a plate so they do not dry out.
+6. Put the onion, pepper, cucumber and pineapple into the pan and stir-fry, tossing, for 2–3 minutes so they stay crunchy.
+7. Pour the sweet and sour sauce over the vegetables, bring to the boil, then return the prawns and toss for 1 minute until lightly coated in the sauce.
+8. Serve the Pad Priew Wan Goong with the hot rice, sprinkled with the sliced spring onions.
+
+## Tips
+
+- Don't cook the vegetables and cucumber for too long: the point of a Thai wok dish is that they stay fresh and crunchy.
+- If you like heat, add a sliced Thai bird's eye chilli (prik kee noo) with the garlic.

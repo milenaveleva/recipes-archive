@@ -1,0 +1,172 @@
+---
+title: Apple Rings in Puff Pastry
+description: Apple rings wrapped in strips of puff pastry, brushed with cinnamon egg and baked golden, finished with a drizzle of honey.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_11880_1777032924242_cinnamon-apple-pastry-rings_79fe3d00.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/11880-almas-gyuruk-leveles-tesztaban
+author: Kifli Kukták
+servings: 10
+prepTime: PT15M
+cookTime: PT25M
+totalTime: PT40M
+cuisine: International
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 300 g puff pastry, rolled
+    quantity: 300
+    unit: g
+    item: puff pastry
+    note: rolled
+    grams: 300
+    fdcId: 172790
+    matchConfidence: medium
+    cooking: baked
+    proxyOk: true
+  - raw: 400 g apples (about 2 large)
+    quantity: 400
+    unit: g
+    item: apples
+    note: about 2 large
+    grams: 400
+    fdcId: 171688
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 egg
+    quantity: 1
+    item: egg
+    grams: 50
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tsp ground cinnamon
+    quantity: 2
+    unit: tsp
+    item: ground cinnamon
+    grams: 5.2
+    milliliters: 9.85784
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: baked
+  - raw: 10 g honey, to drizzle
+    quantity: 10
+    unit: g
+    item: honey
+    note: to drizzle
+    grams: 10
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 198
+    energyKj: 827
+    protein_g: 2.9
+    fat_g: 12
+    satFat_g: 3.1
+    carbs_g: 20.3
+    fiber_g: 1.7
+    sugar_g: 5.2
+    sodium_mg: 82
+    availableCarb_g: 18.3
+  glycemic:
+    gi: 51
+    gl: 9
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 28
+  nutriScore:
+    grade: C
+    points: 8
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.6
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: 2.9
+    nr: 13.3
+    lim: 10.4
+    penalties:
+      satFat: 7.8
+      freeSugar: 0.8
+      sodium: 1.8
+    coverage: 1
+    energySources:
+      - name: "puff pastry"
+        pct: 84
+      - name: "apples"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 16
+    thiamin: 11
+    manganese: 11
+    folate: 10
+  processing:
+    minimallyProcessedPct: 16.3
+    ultraProcessedPct: 83.7
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 10.538
+    ratios:
+      oligos: 0.671
+      fructose: 9.602
+      polyols: 0.6
+      lactose: 0
+    perServing:
+      fructan_g: 0.117
+      gos_g: 0.085
+      excessFructose_g: 1.44
+      lactose_g: 0
+      sorbitol_g: 0.12
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Cut the washed apples into slices about half a centimetre thick.
+2. Remove the core from the centre of each apple ring with a cutter or a knife.
+3. Cut the puff pastry into 10 strips of equal length.
+4. Take a pastry strip, thread it through an apple ring and wrap it around. Each apple ring gets one strip.
+5. Place the wrapped apple rings on a baking tray lined with baking paper.
+6. In a small bowl, beat the egg with the ground cinnamon, then brush the tops of the apple rings generously with it.
+7. Bake in a preheated oven at 180 °C for about 25 minutes until golden brown.
+8. Drizzle the baked apple rings with honey while still warm.
+
+## Tips
+
+- Serve with a spoonful of Greek yogurt.

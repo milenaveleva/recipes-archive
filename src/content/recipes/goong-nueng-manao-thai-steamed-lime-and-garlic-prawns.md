@@ -1,0 +1,239 @@
+---
+title: Goong Nueng Manao (Thai Steamed Lime and Garlic Prawns)
+description: Prawns steamed on lime slices and dressed with a sharp, fiery lime, garlic, chilli and fish sauce dressing, served with jasmine rice in 20 minutes.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_14385_1791403573285_thai-steamed-lime-and-garlic-shrimp_f67f41b2.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/14385-goong-nueng-manao-thai-parolt-lime-os-garnela
+author: Kifli Kukták
+servings: 2
+prepTime: PT10M
+cookTime: PT10M
+totalTime: PT20M
+cuisine: Thai
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 400 g raw prawns in their shells (about 340 g peeled)
+    group: Prawns and steaming
+    quantity: 400
+    unit: g
+    item: raw prawns in their shells
+    note: about 340 g peeled
+    grams: 340
+    fdcId: 175179
+    matchConfidence: high
+    cooking: steamed
+  - raw: juice of 2 limes
+    group: Prawns and steaming
+    quantity: 2
+    item: juice of limes
+    grams: 60
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 lime, thinly sliced
+    group: Prawns and steaming
+    quantity: 1
+    item: lime
+    note: thinly sliced
+    grams: 65
+    fdcId: 168155
+    matchConfidence: high
+    eatenFraction: 0.1
+    cooking: steamed
+  - raw: 4 cloves garlic
+    group: Prawns and steaming
+    quantity: 4
+    unit: cloves
+    item: garlic
+    grams: 12
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 red chillies
+    group: Prawns and steaming
+    quantity: 2
+    item: red chillies
+    grams: 30
+    fdcId: 170106
+    matchConfidence: high
+    cooking: raw
+  - raw: 100 ml vegetable stock
+    group: Lime and chilli dressing
+    quantity: 100
+    unit: ml
+    item: vegetable stock
+    grams: 93.4
+    milliliters: 100
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: raw
+  - raw: 45 ml fish sauce
+    group: Lime and chilli dressing
+    quantity: 45
+    unit: ml
+    item: fish sauce
+    grams: 54.8
+    milliliters: 45
+    fdcId: 174531
+    matchConfidence: high
+    cooking: raw
+  - raw: 11.3 g honey
+    group: Lime and chilli dressing
+    quantity: 11.3
+    unit: g
+    item: honey
+    grams: 11.3
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 160 g brown jasmine rice
+    group: Rice and garnish
+    quantity: 160
+    unit: g
+    item: brown jasmine rice
+    grams: 160
+    fdcId: 169706
+    matchConfidence: high
+    cooking: boiled
+  - raw: 20 g coriander, fresh
+    group: Rice and garnish
+    quantity: 20
+    unit: g
+    item: coriander
+    note: fresh
+    grams: 20
+    fdcId: 84003192
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 488
+    energyKj: 2043
+    protein_g: 42.8
+    fat_g: 3.2
+    satFat_g: 0.6
+    carbs_g: 73.3
+    fiber_g: 3.8
+    sugar_g: 8.1
+    sodium_mg: 2502
+    availableCarb_g: 69.5
+  glycemic:
+    gi: 61
+    gl: 42
+    giBand: medium
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 91
+  nutriScore:
+    grade: C
+    points: 4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.21
+  balance:
+    score: 4
+    band: low
+    nrf: 29.6
+    nr: 54.6
+    lim: 25.1
+    penalties:
+      satFat: 0.6
+      freeSugar: 2.2
+      sodium: 22.3
+    coverage: 1
+    energySources:
+      - name: "brown jasmine rice"
+        pct: 59
+      - name: "raw prawns in their shells"
+        pct: 30
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 143
+    copper: 95
+    magnesium: 55
+    vitB6: 40
+    phosphorus: 40
+    vitC: 39
+    zinc: 38
+    vitK: 29
+    niacin: 28
+    thiamin: 26
+    pantothenicAcid: 22
+    vitE: 20
+    potassium: 18
+    iron: 17
+    calcium: 13
+    folate: 11
+  processing:
+    minimallyProcessedPct: 97.6
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 7.11
+    ratios:
+      oligos: 6.047
+      fructose: 2.087
+      polyols: 0.04
+      lactose: 0
+    perServing:
+      fructan_g: 1.145
+      gos_g: 0.081
+      excessFructose_g: 0.313
+      lactose_g: 0
+      sorbitol_g: 0.008
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Rinse the jasmine rice in cold water several times, then cook it in twice its volume of lightly salted water for about 12–15 minutes and keep it warm, covered.
+2. Clean the prawns: peel off the shells (you can leave the tail tips on for a nicer look), make a shallow cut along the back and remove the dark vein, then rinse under cold water and pat dry.
+3. Chop the garlic cloves and red chillies very finely. Finely chop the coriander leaves and tender stalks. Squeeze the juice of two limes and slice the third lime thinly.
+4. In a small bowl, stir the warm vegetable stock with the cane honey until it dissolves completely. Add the fresh lime juice and the fish sauce, then stir in the chopped garlic, the chilli and half of the coriander.
+5. Arrange the lime slices on a deep heatproof plate and lay the prawns neatly on top. Drizzle with half of the garlic and lime dressing.
+6. Set the plate on a rack in a steamer over boiling water, or in a covered deep pan, and steam covered over medium-high heat for exactly 4–6 minutes, until the prawns turn pink and tender. Take care not to overcook them.
+7. Carefully lift the hot plate out of the steamer and pour over the reserved fresh dressing along with the juices gathered during steaming.
+8. Sprinkle generously with the remaining coriander and serve straight away with the hot jasmine rice.
+
+## Tips
+
+- Prawns cook very quickly: as soon as they turn pink and curl into a C shape, take them off the steam so they stay juicy and tender.
+- For a milder dish, remove the chillies' seeds and membranes before chopping.

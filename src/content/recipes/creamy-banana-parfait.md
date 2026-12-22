@@ -1,0 +1,221 @@
+---
+title: Creamy Banana Parfait
+description: Layered glasses of honey-toasted oats, a vanilla quark pudding and sliced banana.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_11925_1777034303481_creamy-banana-parfait-with-oats-and-curd-cheese_3fde235c.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/11925-kremes-bananos-parfait
+author: Kifli Kukták
+servings: 2
+cuisine: International
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 2 medium bananas
+    group: Base
+    quantity: 2
+    unit: medium
+    item: bananas
+    grams: 236
+    fdcId: 173944
+    matchConfidence: high
+    cooking: raw
+  - raw: 400 ml oat milk, unsweetened
+    group: Pudding layer
+    quantity: 400
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 412
+    milliliters: 400
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: boiled
+  - raw: 250 g semi-fat quark
+    group: Pudding layer
+    quantity: 250
+    unit: g
+    item: semi-fat quark
+    grams: 250
+    fdcId: 91000076
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 g vanilla custard powder
+    group: Pudding layer
+    quantity: 30
+    unit: g
+    item: vanilla custard powder
+    grams: 30
+    fdcId: 169698
+    matchConfidence: high
+    cooking: boiled
+    proxyOk: true
+  - raw: 40 g honey
+    group: Pudding layer
+    quantity: 40
+    unit: g
+    item: honey
+    grams: 40
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tbsp extra virgin olive oil
+    group: Oat layer
+    quantity: 1
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 15
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 15 g honey
+    group: Oat layer
+    quantity: 15
+    unit: g
+    item: honey
+    grams: 15
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 60 g rolled oats
+    group: Oat layer
+    quantity: 60
+    unit: g
+    item: rolled oats
+    grams: 60
+    fdcId: 89000153
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 pinch ground cinnamon
+    group: Oat layer
+    quantity: 1
+    unit: pinch
+    item: ground cinnamon
+    grams: 0.2
+    milliliters: 0.3080575
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 708
+    energyKj: 2961
+    protein_g: 23
+    fat_g: 24.8
+    satFat_g: 10.1
+    carbs_g: 104
+    fiber_g: 6.3
+    sugar_g: 48.5
+    sodium_mg: 123
+    availableCarb_g: 97.7
+  glycemic:
+    gi: 57
+    gl: 56
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 82
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.6
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 8.6
+    nr: 22.9
+    lim: 14.3
+    penalties:
+      satFat: 7.2
+      freeSugar: 6.4
+      sodium: 0.8
+    coverage: 1
+    energySources:
+      - name: "semi-fat quark"
+        pct: 27
+      - name: "rolled oats"
+        pct: 16
+      - name: "bananas"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 28
+    vitB6: 27
+    magnesium: 23
+    copper: 19
+    potassium: 17
+    vitE: 15
+    calcium: 13
+    vitC: 12
+    iron: 12
+    thiamin: 10
+    pantothenicAcid: 10
+  processing:
+    minimallyProcessedPct: 87.2
+    ultraProcessedPct: 12.8
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 13.057
+    ratios:
+      oligos: 3.334
+      fructose: 9.515
+      polyols: 0
+      lactose: 3.75
+    perServing:
+      fructan_g: 0.631
+      gos_g: 0.169
+      excessFructose_g: 1.427
+      lactose_g: 3.75
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. First make the pudding layer: in a small pan, mix the oat milk, custard powder and honey. Cook over medium heat, stirring constantly, for 2-3 minutes until it thickens. Take it off the heat and whisk in the quark with a hand whisk. Cover with cling film so that it touches the surface of the cream (this stops a skin forming), then chill in the fridge for 30-60 minutes.
+2. Meanwhile, peel the bananas and slice them into rounds about 4 mm thick. In a bowl, mix the ingredients for the oat layer (olive oil, honey, oats, cinnamon), then divide the mixture between the bottoms of two glasses of about 250 ml.
+3. Take the cooled pudding out of the fridge, remove the film and whisk it smooth. Divide half the pudding between the glasses over the oat layer, then top with half the banana slices. Layer the rest of the pudding on top, and finish with the remaining banana.
+4. Chill the filled glasses for at least 30 minutes, though the parfait can also be served straight away.
+
+## Tips
+
+- Before serving, you can sprinkle the top with a little extra cinnamon or chopped hazelnuts.

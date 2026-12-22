@@ -1,0 +1,247 @@
+---
+title: Fish Stock
+description: A rich, clear stock made from white fish heads and trimmings with leek, celery, parsley root and fennel, the base for fish dishes.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12356_1777210471341_fish-stock-broth_e37f562f.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12356-halalaple-gazdag-es-tiszta-izu-alap-a-haletelekhez
+author: Kifli Kukták
+servings: 6
+prepTime: PT20M
+cookTime: PT1H
+totalTime: PT1H20M
+cuisine: French
+course: Soup
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 1500 g white fish heads and trimmings
+    quantity: 1500
+    unit: g
+    item: white fish heads and trimmings
+    grams: 1500
+    fdcId: 171955
+    matchConfidence: high
+    eatenFraction: 0.1
+    cooking: boiled
+    proxyOk: true
+  - raw: 150 g leek, white part
+    quantity: 150
+    unit: g
+    item: leek
+    note: white part
+    grams: 150
+    fdcId: 94967865
+    matchConfidence: high
+    eatenFraction: 0.2
+    cooking: boiled
+  - raw: 100 g celery
+    quantity: 100
+    unit: g
+    item: celery
+    grams: 100
+    fdcId: 169988
+    matchConfidence: high
+    eatenFraction: 0.2
+    cooking: boiled
+  - raw: 100 g parsley root, peeled
+    quantity: 100
+    unit: g
+    item: parsley root
+    note: peeled
+    grams: 100
+    fdcId: 84006328
+    matchConfidence: high
+    eatenFraction: 0.2
+    cooking: boiled
+    proxyOk: true
+  - raw: 60 g onion, peeled
+    quantity: 60
+    unit: g
+    item: onion
+    note: peeled
+    grams: 60
+    fdcId: 170000
+    matchConfidence: high
+    eatenFraction: 0.2
+    cooking: boiled
+  - raw: 60 g button mushrooms
+    quantity: 60
+    unit: g
+    item: button mushrooms
+    grams: 60
+    fdcId: 88680485
+    matchConfidence: high
+    eatenFraction: 0.2
+    cooking: boiled
+  - raw: 50 g fennel bulb, trimmed
+    quantity: 50
+    unit: g
+    item: fennel bulb
+    note: trimmed
+    grams: 50
+    fdcId: 169385
+    matchConfidence: high
+    eatenFraction: 0.2
+    cooking: boiled
+  - raw: 1.5 tbsp extra virgin olive oil
+    quantity: 1.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 23
+    milliliters: 22.1802
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 150 ml vegetable broth
+    quantity: 150
+    unit: ml
+    item: vegetable broth
+    grams: 140.1
+    milliliters: 150
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1.5 tbsp lemon juice
+    quantity: 1.5
+    unit: tbsp
+    item: lemon juice
+    grams: 22.9
+    milliliters: 22.1802
+    fdcId: 167747
+    matchConfidence: high
+    cooking: boiled
+  - raw: 5 black peppercorns
+    group: Pantry staples
+    quantity: 5
+    item: black peppercorns
+    grams: 0.3
+    fdcId: 170931
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 1 pinch salt
+    group: Pantry staples
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2.5 l cold water
+    quantity: 2.5
+    unit: l
+    item: cold water
+    grams: 2504.4
+    milliliters: 2500
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 62
+    energyKj: 260
+    protein_g: 4.7
+    fat_g: 4.1
+    satFat_g: 0.6
+    carbs_g: 1.8
+    fiber_g: 0.4
+    sugar_g: 0.8
+    sodium_mg: 110
+    availableCarb_g: 1.3
+  glycemic:
+    gi: 17
+    gl: 0
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 26
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.2
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.01
+  balance:
+    score: 4
+    band: low
+    nrf: 31.3
+    nr: 44.1
+    lim: 12.8
+    penalties:
+      satFat: 4.6
+      freeSugar: 0.5
+      sodium: 7.7
+    coverage: 1
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 55
+      - name: "white fish heads and trimmings"
+        pct: 33
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 14
+  processing:
+    minimallyProcessedPct: 98.1
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.465
+    ratios:
+      oligos: 1.285
+      fructose: 0.161
+      polyols: 0.198
+      lactose: 0
+    perServing:
+      fructan_g: 0.245
+      gos_g: 0.012
+      excessFructose_g: 0.024
+      lactose_g: 0
+      sorbitol_g: 0.001
+      mannitol_g: 0.039
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Fillet the fish and cut the trimmings and heads into smaller pieces. Put them in a bowl and rinse thoroughly in cold water to remove any impurities.
+2. Cut the celery, parsley root, fennel, leek and onion into roughly 1 cm cubes. Halve the mushrooms.
+3. Heat the olive oil in a stockpot over medium heat. Add the parsley root, leek, onion and celery and fry for 2 minutes, stirring constantly. Add the fennel and fry for another minute. Finally add the mushrooms, the salt, the broth and the lemon juice, and boil until the liquid has reduced to a third.
+4. Add the fish bones and heads and pour in just enough cold water to cover. Bring to the boil, then immediately turn the heat to the lowest setting and skim the foam off the surface with a spoon. Add the peppercorns and simmer uncovered on the lowest possible heat for 40 minutes. Strain through a fine sieve into a clean pot and boil over medium heat until reduced to about 2 litres.

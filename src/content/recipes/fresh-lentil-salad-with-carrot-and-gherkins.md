@@ -1,0 +1,224 @@
+---
+title: Fresh Lentil Salad with Carrot and Gherkins
+description: A bright, simple salad of tender lentils with crunchy diced carrot, onion, pickled gherkins, parsley and lemon.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_11921_1777034142632_fresh-lentil-salad-with-carrots-and-pickles_75adfdf7.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/11921-frissito-lencsesalata-sargarepaval-es-csemegeuborkaval
+  kcalPerServing: 245
+author: Kifli Kukták
+servings: 2
+prepTime: PT15M
+cookTime: PT15M
+totalTime: PT30M
+cuisine: Hungarian
+course: Side Dish
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 100 g brown lentils, dry
+    group: Ingredients
+    quantity: 100
+    unit: g
+    item: brown lentils
+    note: dry
+    grams: 100
+    fdcId: 172420
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 medium carrot
+    group: Ingredients
+    quantity: 1
+    unit: medium
+    item: carrot
+    grams: 61
+    fdcId: 170393
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 small onion
+    group: Ingredients
+    quantity: 1
+    unit: small
+    item: onion
+    grams: 70
+    fdcId: 170000
+    matchConfidence: high
+    cooking: raw
+  - raw: 3 medium pickled gherkins
+    group: Ingredients
+    quantity: 3
+    unit: medium
+    item: pickled gherkins
+    grams: 105
+    fdcId: 83130246
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 ml lemon juice (1 small lemon)
+    group: Ingredients
+    quantity: 30
+    unit: ml
+    item: lemon juice
+    note: 1 small lemon
+    grams: 30.9
+    milliliters: 30
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 15 g parsley, fresh
+    group: Ingredients
+    quantity: 15
+    unit: g
+    item: parsley
+    note: fresh
+    grams: 15
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 pinch ground black pepper
+    group: Ingredients
+    quantity: 1
+    unit: pinch
+    item: ground black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+  - raw: 300 ml water
+    group: Pantry
+    quantity: 300
+    unit: ml
+    item: water
+    grams: 300.5
+    milliliters: 300
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: ½ tsp salt
+    group: Pantry
+    quantity: 0.5
+    unit: tsp
+    item: salt
+    grams: 3
+    milliliters: 2.46446
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 218
+    energyKj: 912
+    protein_g: 13.7
+    fat_g: 0.8
+    satFat_g: 0.1
+    carbs_g: 41.6
+    fiber_g: 7.9
+    sugar_g: 5.6
+    sodium_mg: 964
+    availableCarb_g: 33.7
+  glycemic:
+    gi: 30
+    gl: 10
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 85
+  nutriScore:
+    grade: A
+    points: -3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.14
+  balance:
+    score: 7
+    band: high
+    nrf: 53.2
+    nr: 73.1
+    lim: 19.9
+    penalties:
+      satFat: 0.3
+      freeSugar: 0.4
+      sodium: 19.2
+    coverage: 0.81
+    energySources:
+      - name: "brown lentils"
+        pct: 81
+      - name: "carrot"
+        pct: 6
+      - name: "onion"
+        pct: 6
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 108
+    copper: 38
+    manganese: 37
+    folate: 34
+    vitA: 32
+    thiamin: 26
+    vitC: 25
+    iron: 20
+    vitB6: 16
+    zinc: 16
+    pantothenicAcid: 15
+    phosphorus: 13
+    potassium: 11
+    choline: 10
+  processing:
+    minimallyProcessedPct: 95.8
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 9.8
+    ratios:
+      oligos: 8.602
+      fructose: 2.063
+      polyols: 0.333
+      lactose: 0
+    perServing:
+      fructan_g: 1.441
+      gos_g: 0.507
+      excessFructose_g: 0.309
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0.067
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Put the lentils in a pot, add 300 ml water and bring to the boil over high heat. As soon as the water boils, salt it, turn the heat down to medium, cover the pot and cook the lentils for 13-15 minutes, until tender but not falling apart.
+2. Meanwhile prepare the other ingredients: peel the carrot and cut it into small dice (about the size of a lentil). Peel the onion and chop it finely together with the gherkins. Chop the parsley too.
+3. Put the chopped carrot, onion and gherkins in a medium bowl. Once the lentils are cooked, rinse them with cold water and add them to the vegetables.
+4. Finally add the chopped parsley, season the salad with salt, pepper and freshly squeezed lemon juice. Toss well and serve.
+
+## Tips
+
+- The salad is even better if you chill it for an hour before serving so the flavours can come together.

@@ -1,0 +1,257 @@
+---
+title: Traditional Potato Soup with Wild Mushrooms
+description: A hearty traditional potato soup with dried wild mushrooms, root vegetables, caraway and marjoram.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_11062_1775648941840_traditional-czech-potato-and-mushroom-soup_e2180825.png
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/11062-hagyomanyos-burgonyaleves-erdei-gombaval
+  kcalPerServing: 215
+author: Kifli Kukták
+servings: 4
+prepTime: PT15M
+cookTime: PT25M
+totalTime: PT40M
+cuisine: Hungarian
+course: Soup
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 400 g waxy potatoes
+    quantity: 400
+    unit: g
+    item: waxy potatoes
+    grams: 400
+    fdcId: 170026
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 260 g onions
+    quantity: 260
+    unit: g
+    item: onions
+    grams: 260
+    fdcId: 170000
+    matchConfidence: high
+    cooking: fried
+  - raw: 100 g carrots
+    quantity: 100
+    unit: g
+    item: carrots
+    grams: 100
+    fdcId: 170393
+    matchConfidence: high
+    cooking: boiled
+  - raw: 100 g celeriac
+    quantity: 100
+    unit: g
+    item: celeriac
+    grams: 100
+    fdcId: 170400
+    matchConfidence: high
+    cooking: boiled
+  - raw: 100 g parsley root
+    quantity: 100
+    unit: g
+    item: parsley root
+    grams: 100
+    fdcId: 84006328
+    matchConfidence: high
+    cooking: boiled
+    proxyOk: true
+  - raw: 3 cloves garlic
+    quantity: 3
+    unit: cloves
+    item: garlic
+    grams: 12
+    fdcId: 169230
+    matchConfidence: high
+    cooking: boiled
+  - raw: 30 g dried wild mushrooms
+    quantity: 30
+    unit: g
+    item: dried wild mushrooms
+    grams: 30
+    fdcId: 81008013
+    matchConfidence: high
+    cooking: boiled
+    proxyOk: true
+  - raw: 5 1/2 tbsp extra virgin olive oil
+    quantity: 5.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 75
+    milliliters: 81.3274
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 40 g whole-wheat flour
+    quantity: 40
+    unit: g
+    item: whole-wheat flour
+    grams: 40
+    fdcId: 89000111
+    matchConfidence: high
+    cooking: fried
+  - raw: 15 g parsley, fresh
+    quantity: 15
+    unit: g
+    item: parsley
+    note: fresh
+    grams: 15
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp dried marjoram
+    quantity: 1
+    unit: tsp
+    item: dried marjoram
+    grams: 0.6
+    milliliters: 4.92892
+    fdcId: 170928
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp ground caraway
+    quantity: 1
+    unit: tsp
+    item: ground caraway
+    grams: 2.1
+    milliliters: 4.92892
+    fdcId: 170918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 pinch ground black pepper
+    quantity: 1
+    unit: pinch
+    item: ground black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp salt
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 366
+    energyKj: 1530
+    protein_g: 7.1
+    fat_g: 19.7
+    satFat_g: 2.7
+    carbs_g: 45.1
+    fiber_g: 10.4
+    sugar_g: 7.6
+    sodium_mg: 629
+    availableCarb_g: 33.9
+  glycemic:
+    gi: 61
+    gl: 20
+    giBand: medium
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 76
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.7
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.36
+  balance:
+    score: 5
+    band: moderate
+    nrf: 38.6
+    nr: 49.8
+    lim: 11.2
+    penalties:
+      satFat: 3.7
+      freeSugar: 0
+      sodium: 7.5
+    coverage: 1
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 45
+      - name: "waxy potatoes"
+        pct: 21
+      - name: "whole-wheat flour"
+        pct: 9
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 79
+    vitC: 32
+    vitB6: 29
+    vitA: 23
+    copper: 22
+    vitE: 21
+    potassium: 20
+    manganese: 17
+    magnesium: 16
+    iron: 13
+    thiamin: 12
+    niacin: 12
+    folate: 11
+    phosphorus: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 16.028
+    ratios:
+      oligos: 14.856
+      fructose: 0.215
+      polyols: 2.13
+      lactose: 0
+    perServing:
+      fructan_g: 2.834
+      gos_g: 0.185
+      excessFructose_g: 0.032
+      lactose_g: 0
+      sorbitol_g: 0.081
+      mannitol_g: 0.771
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Pour hot water over the dried mushrooms and leave them to soften. Peel the potatoes and root vegetables (carrot, celeriac, parsley root) and cut them into cubes. Finely chop the onion. Heat the olive oil in a pot, add the onion and cook until translucent. Then sprinkle in the flour and make a light roux.
+2. Pour water or stock over the roux, stir thoroughly and bring to the boil. Add the diced potatoes, the vegetables, the drained mushrooms and the ground caraway. Cook until the vegetables and potatoes are tender, about 15–20 minutes.
+3. At the end, add the crushed garlic and the dried marjoram (rub it between your palms a little to release its aroma). Season the soup with salt and pepper. Finally stir in the chopped fresh parsley and serve.

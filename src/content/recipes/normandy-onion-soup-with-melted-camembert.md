@@ -1,0 +1,266 @@
+---
+title: Normandy Onion Soup with Melted Camembert
+description: Slowly caramelised onion soup with thyme, topped with whole-wheat baguette toasts and melting Camembert.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13773_1789297520246_french-normandy-onion-soup-with-camembert_f2809a4e.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13773-normandiai-almaboros-hagymaleves-olvasztott-camemberttel
+author: Kifli Kukták
+servings: 4
+prepTime: PT15M
+cookTime: PT35M
+totalTime: PT50M
+cuisine: French
+course: Soup
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 800 g onions
+    group: Soup base
+    quantity: 800
+    unit: g
+    item: onions
+    grams: 800
+    fdcId: 170000
+    matchConfidence: high
+    cooking: fried
+  - raw: 3 tbsp extra virgin olive oil
+    group: Soup base
+    quantity: 3
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 40.5
+    milliliters: 44.3604
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 3 cloves garlic
+    group: Soup base
+    quantity: 3
+    unit: cloves
+    item: garlic
+    grams: 9
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tbsp whole-wheat flour
+    group: Soup base
+    quantity: 1
+    unit: tbsp
+    item: whole-wheat flour
+    grams: 8
+    milliliters: 14.7868
+    fdcId: 168893
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 300 ml vegetable stock
+    group: Soup base
+    quantity: 300
+    unit: ml
+    item: vegetable stock
+    grams: 280.2
+    milliliters: 300
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 3 tbsp lemon juice
+    group: Soup base
+    quantity: 3
+    unit: tbsp
+    item: lemon juice
+    grams: 45.8
+    milliliters: 44.3604
+    fdcId: 167747
+    matchConfidence: high
+    cooking: boiled
+  - raw: 800 ml vegetable stock
+    group: Soup base
+    quantity: 800
+    unit: ml
+    item: vegetable stock
+    grams: 747.3
+    milliliters: 800
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp dried thyme
+    group: Soup base
+    quantity: 1
+    unit: tsp
+    item: dried thyme
+    grams: 1
+    milliliters: 4.92892
+    fdcId: 170938
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tsp salt
+    group: Soup base
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 pinch black pepper
+    group: Soup base
+    quantity: 1
+    unit: pinch
+    item: black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 whole-wheat baguette
+    group: Toasts and serving
+    quantity: 1
+    item: whole-wheat baguette
+    grams: 250
+    fdcId: 86000688
+    matchConfidence: high
+    cooking: baked
+  - raw: 150 g Camembert
+    group: Toasts and serving
+    quantity: 150
+    unit: g
+    item: Camembert
+    grams: 150
+    fdcId: 84002408
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 480
+    energyKj: 2007
+    protein_g: 15.4
+    fat_g: 21.8
+    satFat_g: 8.6
+    carbs_g: 58.2
+    fiber_g: 5.6
+    sugar_g: 10.8
+    sodium_mg: 1878
+    availableCarb_g: 52.6
+  glycemic:
+    gi: 46
+    gl: 24
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 3
+  nutriScore:
+    grade: C
+    points: 5
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.2
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.33
+  balance:
+    score: 1
+    band: poor
+    nrf: 6.7
+    nr: 33.1
+    lim: 26.4
+    penalties:
+      satFat: 9
+      freeSugar: 0.4
+      sodium: 17
+    coverage: 1
+    energySources:
+      - name: "whole-wheat baguette"
+        pct: 33
+      - name: "Camembert"
+        pct: 26
+      - name: "extra virgin olive oil"
+        pct: 19
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 33
+    vitA: 25
+    riboflavin: 25
+    vitB6: 24
+    thiamin: 23
+    copper: 23
+    phosphorus: 21
+    pantothenicAcid: 20
+    calcium: 20
+    vitC: 18
+    folate: 17
+    zinc: 17
+    selenium: 17
+    vitE: 14
+    vitK: 12
+    vitB12: 11
+    magnesium: 11
+    niacin: 10
+    potassium: 10
+  processing:
+    minimallyProcessedPct: 71.5
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 39.077
+    ratios:
+      oligos: 39.013
+      fructose: 0.127
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 7.362
+      gos_g: 0.551
+      excessFructose_g: 0.019
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Peel the onions, halve them and slice into thin half-moons. Finely chop the garlic.
+2. Heat the olive oil in a heavy-based pan over medium heat. Add the sliced onions, sprinkle with the salt and cook over low to medium heat, stirring often, for 25–30 minutes until deep golden brown and sweet.
+3. Add the crushed garlic and the thyme and fry for another minute. Sprinkle over the flour and cook, stirring, for 1–2 minutes so it will thicken the base a little.
+4. Pour 300 ml of the stock and the lemon juice over the caramelised onions, scraping up the tasty browned bits from the bottom of the pan, and simmer for 3–4 minutes.
+5. Add the rest of the hot vegetable stock and season with pepper, then cover and simmer slowly over low heat for another 15 minutes so the flavours come together.
+6. Preheat the oven to 200 °C (grill setting). Slice the baguette into finger-thick rounds, lay them on a baking tray and top the larger slices with thick slices of the creamy Camembert.
+7. Put the cheese toasts into the hot oven for 5–7 minutes, until the Camembert is temptingly melted and the edges of the bread are golden.
+8. Ladle the hot soup into deep bowls, float a melting Camembert toast on top of each and serve immediately, steaming hot.
+
+## Tips
+
+- For an even richer bowl, drizzle a few drops of acacia honey over the Camembert toasts or scatter them with roughly crushed walnuts.
+- Do not rush the caramelising: a low flame and patience bring out the natural sweetness and deep flavour of the onions.

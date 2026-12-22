@@ -1,0 +1,245 @@
+---
+title: Celery Penne with Cherry Tomatoes
+description: Light, crunchy penne with sliced celery, sweet cherry tomatoes, garlic, chilli and Parmesan in just 20 minutes.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_14138_1790561245272_italian-penne-with-celery-and-cherry-tomatoes_d58f3b56.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/14138-szarzelleres-penne-koktelparadicsommal-gyors-olasz-teszta
+author: Kifli Kukták
+servings: 4
+prepTime: PT10M
+cookTime: PT10M
+totalTime: PT20M
+cuisine: Italian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 320 g whole-wheat penne, dry
+    group: Pasta and vegetables
+    quantity: 320
+    unit: g
+    item: whole-wheat penne
+    note: dry
+    grams: 320
+    fdcId: 169738
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 300 g celery stalks
+    group: Pasta and vegetables
+    quantity: 300
+    unit: g
+    item: celery stalks
+    grams: 300
+    fdcId: 169988
+    matchConfidence: high
+    cooking: fried
+  - raw: 250 g cherry tomatoes
+    group: Pasta and vegetables
+    quantity: 250
+    unit: g
+    item: cherry tomatoes
+    grams: 250
+    fdcId: 84009190
+    matchConfidence: high
+    cooking: fried
+  - raw: 3 cloves garlic
+    group: Pasta and vegetables
+    quantity: 3
+    unit: cloves
+    item: garlic
+    grams: 9
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 3½ tbsp extra virgin olive oil
+    group: For frying and seasoning
+    quantity: 3.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 47
+    milliliters: 51.7538
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 pinch chilli flakes
+    group: For frying and seasoning
+    quantity: 1
+    unit: pinch
+    item: chilli flakes
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170932
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tsp salt
+    group: For frying and seasoning
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 pinch ground black pepper
+    group: For frying and seasoning
+    quantity: 1
+    unit: pinch
+    item: ground black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: fried
+  - raw: 60 g Parmesan, grated
+    group: To serve
+    quantity: 60
+    unit: g
+    item: Parmesan
+    note: grated
+    grams: 60
+    fdcId: 173431
+    matchConfidence: medium
+    cooking: raw
+  - raw: 20 g parsley, fresh
+    group: To serve
+    quantity: 20
+    unit: g
+    item: parsley
+    note: fresh
+    grams: 20
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 477
+    energyKj: 1996
+    protein_g: 18.2
+    fat_g: 18.4
+    satFat_g: 4.6
+    carbs_g: 65.6
+    fiber_g: 9.9
+    sugar_g: 5.6
+    sodium_mg: 896
+    availableCarb_g: 55
+  glycemic:
+    gi: 48
+    gl: 26
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 93
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.16
+  balance:
+    score: 4
+    band: low
+    nrf: 28.9
+    nr: 41.9
+    lim: 13
+    penalties:
+      satFat: 4.8
+      freeSugar: 0
+      sodium: 8.2
+    coverage: 1
+    energySources:
+      - name: "whole-wheat penne"
+        pct: 59
+      - name: "extra virgin olive oil"
+        pct: 22
+      - name: "Parmesan"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 121
+    manganese: 113
+    vitK: 94
+    copper: 49
+    niacin: 32
+    phosphorus: 31
+    zinc: 29
+    vitC: 27
+    magnesium: 27
+    thiamin: 23
+    pantothenicAcid: 20
+    calcium: 20
+    riboflavin: 19
+    folate: 19
+    vitB6: 18
+    iron: 18
+    vitE: 16
+    potassium: 11
+  processing:
+    minimallyProcessedPct: 87
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 6.681
+    ratios:
+      oligos: 2.626
+      fructose: 1.607
+      polyols: 3.751
+      lactose: 0.023
+    perServing:
+      fructan_g: 0.54
+      gos_g: 0.041
+      excessFructose_g: 0.241
+      lactose_g: 0.023
+      sorbitol_g: 0
+      mannitol_g: 0.75
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Bring a large pot of lightly salted water to the boil for the pasta. Wash the celery well, peel the stringy outer parts with a vegetable peeler, then slice it thinly on the diagonal, about 5 mm thick. Wash and halve the cherry tomatoes and thinly slice the garlic.
+2. When the water boils, add the penne and cook according to the packet until al dente. Before draining, scoop out a mugful (about 150 ml) of the starchy cooking water for the sauce.
+3. While the pasta cooks, heat the olive oil in a large, deep frying pan over medium heat. Add the garlic and the chilli flakes and fry for 1 minute until fragrant, taking care not to burn them.
+4. Add the celery and the halved cherry tomatoes. Season with salt and pepper and fry over higher heat for 4–5 minutes until the celery is tender-crisp and the tomatoes start to collapse and release their sweet juices.
+5. Tip the drained hot penne into the vegetables. Add about 80–100 ml of the reserved cooking water and half of the grated Parmesan, then toss over low heat for 1–2 minutes until the pasta has a silky, glossy coating.
+6. Turn off the heat and stir in the finely chopped parsley. Serve hot, topped with the remaining Parmesan and a few drops of olive oil.
+
+## Tips
+
+- Don't discard the tender celery leaves: chop them with the parsley and stir them into the pasta for extra aroma.
+- The starchy pasta water is essential: tossed with the olive oil and Parmesan, it forms a creamy natural emulsion without any cream.

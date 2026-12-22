@@ -1,0 +1,250 @@
+---
+title: Creamy Kohlrabi Főzelék
+description: A homely, creamy Hungarian kohlrabi and carrot stew thickened with sour cream and finished with fresh parsley. A quick, filling autumn vegetarian main.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_14125_1790514310660_creamy-hungarian-kohlrabi-pottage_6be8f70b.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/14125-vajas-karalabefozelek-kremes-es-hazias-oszi-foetel
+author: Kifli Kukták
+servings: 4
+prepTime: PT15M
+cookTime: PT20M
+totalTime: PT35M
+cuisine: Hungarian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 800 g kohlrabi
+    group: Vegetables
+    quantity: 800
+    unit: g
+    item: kohlrabi
+    grams: 800
+    fdcId: 168424
+    matchConfidence: high
+    cooking: boiled
+  - raw: 200 g carrots
+    group: Vegetables
+    quantity: 200
+    unit: g
+    item: carrots
+    grams: 200
+    fdcId: 170393
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 onion
+    group: Vegetables
+    quantity: 1
+    item: onion
+    grams: 110
+    fdcId: 170000
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 cloves garlic
+    group: Vegetables
+    quantity: 2
+    unit: cloves
+    item: garlic
+    grams: 6
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 500 ml vegetable broth
+    group: Vegetables
+    quantity: 500
+    unit: ml
+    item: vegetable broth
+    grams: 467.1
+    milliliters: 500
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 tbsp extra virgin olive oil
+    group: Thickening and seasoning
+    quantity: 2
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 150 g plant-based sour cream
+    group: Thickening and seasoning
+    quantity: 150
+    unit: g
+    item: plant-based sour cream
+    grams: 150
+    fdcId: 82019693
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 25 g whole-wheat flour
+    group: Thickening and seasoning
+    quantity: 25
+    unit: g
+    item: whole-wheat flour
+    grams: 25
+    fdcId: 790085
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tsp salt
+    group: Thickening and seasoning
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 pinch ground black pepper
+    group: Thickening and seasoning
+    quantity: 1
+    unit: pinch
+    item: ground black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 20 g parsley, fresh
+    group: Garnish
+    quantity: 20
+    unit: g
+    item: parsley
+    note: fresh
+    grams: 20
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 200
+    energyKj: 836
+    protein_g: 7.8
+    fat_g: 8.1
+    satFat_g: 1.1
+    carbs_g: 27.1
+    fiber_g: 7.2
+    sugar_g: 10.6
+    sodium_mg: 1006
+    availableCarb_g: 19.5
+  glycemic:
+    gi: 31
+    gl: 6
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 37
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.5
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.21
+  balance:
+    score: 9
+    band: excellent
+    nrf: 104
+    nr: 129
+    lim: 25
+    penalties:
+      satFat: 2.8
+      freeSugar: 0.3
+      sodium: 21.9
+    coverage: 1
+    energySources:
+      - name: "kohlrabi"
+        pct: 30
+      - name: "extra virgin olive oil"
+        pct: 30
+      - name: "whole-wheat flour"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 108
+    vitK: 80
+    vitA: 46
+    copper: 41
+    manganese: 31
+    vitB6: 25
+    potassium: 20
+    thiamin: 15
+    magnesium: 15
+    folate: 12
+    phosphorus: 12
+    vitE: 11
+    niacin: 11
+    iron: 10
+  processing:
+    minimallyProcessedPct: 88.7
+    ultraProcessedPct: 8.4
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 8.837
+    ratios:
+      oligos: 8.184
+      fructose: 0.238
+      polyols: 1
+      lactose: 0.068
+    perServing:
+      fructan_g: 1.501
+      gos_g: 0.191
+      excessFructose_g: 0.036
+      lactose_g: 0.068
+      sorbitol_g: 0.3
+      mannitol_g: 0.1
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Wash and peel the vegetables. Cut the kohlrabi and carrots into even 1.5 cm cubes or thin batons. Finely dice the onion and crush or grate the garlic.
+2. Heat the olive oil in a saucepan over medium heat, add the onion and cook for about 3–4 minutes until translucent. Stir in the garlic and cook for another half minute until fragrant.
+3. Add the kohlrabi and carrots, season with salt and pepper, and cook in the olive oil for 3–5 minutes, stirring, so the flavours come together and the vegetables caramelise slightly.
+4. Pour in enough hot vegetable broth (about 500 ml) to just cover the vegetables. Cover, turn the heat down and simmer gently for about 15–20 minutes until the vegetables are tender but still have a slight bite.
+5. For the thickening, whisk the sour cream and the flour in a small bowl until completely smooth. Stir in 1–2 ladlefuls of the hot cooking liquid to temper it, then pour it back into the pan in a thin stream, stirring constantly.
+6. Bring the főzelék to the boil over medium heat and cook for another 2–3 minutes so the flour cooks through and the sauce becomes silky and creamy. For an even creamier texture, blend a third of the vegetables with a stick blender.
+7. Turn off the heat, stir in the freshly chopped parsley, taste and adjust the seasoning. Serve hot on its own, with crisp vegetable patties or with a fried egg.
+
+## Tips
+
+- If the kohlrabi is young and tender, keep its small inner leaves: wash, shred and stir them in with the parsley for extra freshness and colour.
+- The főzelék keeps for 2–3 days in the fridge; if it thickens too much when reheated, loosen it with a little hot broth or water.

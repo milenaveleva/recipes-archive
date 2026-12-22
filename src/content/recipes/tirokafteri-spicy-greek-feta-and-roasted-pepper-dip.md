@@ -1,0 +1,239 @@
+---
+title: Tirokafteri (Spicy Greek Feta and Roasted Pepper Dip)
+description: A creamy Greek dip of roasted red peppers, feta, Greek yogurt and chilli, drizzled with olive oil and oregano and served with warm whole-wheat pita.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13150_1787119462452_spicy-greek-feta-dip-tirokafteri_bb42406f.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13150-goeroeg-pikans-fetakrem-tirokafteri-kremes-nyari-martogatos
+author: Kifli Kukták
+servings: 4
+prepTime: PT10M
+cookTime: PT20M
+totalTime: PT30M
+cuisine: Greek
+course: Appetizer
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 400 g red kapia peppers
+    group: For the feta dip
+    quantity: 400
+    unit: g
+    item: red kapia peppers
+    grams: 400
+    fdcId: 2258590
+    matchConfidence: high
+    cooking: baked
+  - raw: 200 g feta cheese
+    group: For the feta dip
+    quantity: 200
+    unit: g
+    item: feta cheese
+    grams: 200
+    fdcId: 87000108
+    matchConfidence: high
+    cooking: raw
+  - raw: 100 g Greek yogurt
+    group: For the feta dip
+    quantity: 100
+    unit: g
+    item: Greek yogurt
+    grams: 100
+    fdcId: 171304
+    matchConfidence: medium
+    cooking: raw
+  - raw: 3 tbsp extra virgin olive oil
+    group: For the feta dip
+    quantity: 3
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 40.5
+    milliliters: 44.3604
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 clove garlic
+    group: For the feta dip
+    quantity: 1
+    unit: clove
+    item: garlic
+    grams: 3
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 red chilli
+    group: For the feta dip
+    quantity: 1
+    item: red chilli
+    grams: 15
+    fdcId: 88143836
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp red wine vinegar
+    group: For the feta dip
+    quantity: 1
+    unit: tsp
+    item: red wine vinegar
+    grams: 5
+    milliliters: 4.92892
+    fdcId: 82011220
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 pinch salt
+    group: For the feta dip
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp dried oregano
+    group: To serve
+    quantity: 1
+    unit: tsp
+    item: dried oregano
+    grams: 1
+    milliliters: 4.92892
+    fdcId: 171328
+    matchConfidence: medium
+    cooking: raw
+  - raw: 4 whole-wheat pitas
+    group: To serve
+    quantity: 4
+    item: whole-wheat pitas
+    grams: 240
+    fdcId: 87003709
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 470
+    energyKj: 1968
+    protein_g: 18.4
+    fat_g: 27.5
+    satFat_g: 10.2
+    carbs_g: 41.3
+    fiber_g: 5.1
+    sugar_g: 7.6
+    sodium_mg: 1178
+    availableCarb_g: 35.3
+  glycemic:
+    gi: 49
+    gl: 17
+    giBand: low
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 83
+  nutriScore:
+    grade: D
+    points: 11
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.08
+  balance:
+    score: 6
+    band: moderate
+    nrf: 40.9
+    nr: 63.4
+    lim: 22.5
+    penalties:
+      satFat: 10.9
+      freeSugar: 0.8
+      sodium: 10.9
+    coverage: 1
+    energySources:
+      - name: "whole-wheat pitas"
+        pct: 34
+      - name: "feta cheese"
+        pct: 29
+      - name: "extra virgin olive oil"
+        pct: 19
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 134
+    selenium: 66
+    manganese: 53
+    riboflavin: 52
+    vitB12: 43
+    vitB6: 40
+    thiamin: 28
+    pantothenicAcid: 27
+    phosphorus: 27
+    vitE: 26
+    copper: 26
+    zinc: 25
+    vitA: 24
+    calcium: 22
+    niacin: 20
+    folate: 19
+    iron: 15
+    magnesium: 14
+    vitK: 12
+  processing:
+    minimallyProcessedPct: 37.5
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 3.265
+    ratios:
+      oligos: 1.7
+      fructose: 1.817
+      polyols: 0.26
+      lactose: 0.675
+    perServing:
+      fructan_g: 0.311
+      gos_g: 0.132
+      excessFructose_g: 0.273
+      lactose_g: 0.675
+      sorbitol_g: 0.052
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Preheat the oven to 220 °C or switch on the grill. Wash the peppers and the chilli (halved and deseeded) and place them on a baking tray lined with baking paper.
+2. Roast the peppers for about 15–20 minutes, until the skins blacken and blister. Take them out, put them in a bowl, cover tightly with foil for 10 minutes, then peel them and remove the stems and seeds.
+3. Put the roasted pepper flesh, the garlic, the cubed feta, the Greek yogurt, the red wine vinegar and 2 tbsp of the olive oil in a food processor or blender.
+4. Blend until creamy, leaving a few small pieces of cheese and pepper for a rustic texture if you like. Taste and season with a pinch of salt if needed.
+5. Spoon the dip into a bowl, drizzle with the remaining olive oil and sprinkle with dried oregano. Serve with freshly toasted warm pita.
+
+## Tips
+
+- For a smokier flavour, roast the peppers over an open flame or on a barbecue.
+- Kept in a well-sealed container in the fridge, the dip stays fresh for 3–4 days. Take it out 15 minutes before serving so the flavours come through at room temperature.

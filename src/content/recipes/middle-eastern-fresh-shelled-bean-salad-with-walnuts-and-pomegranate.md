@@ -1,0 +1,298 @@
+---
+title: Middle Eastern Fresh Shelled Bean Salad with Walnuts and Pomegranate
+description: Tender fresh shelling beans tossed in a creamy tahini, lemon and cumin dressing with red onion, parsley and mint, topped with feta, toasted walnuts and pomegranate.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_14647_1792379161746_middle-eastern-borlotti-bean-salad-with-walnuts-and-pomegran_f22704f2.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/14647-koezel-keleti-fejtettbab-salata-dioval-es-granatalmaval
+author: Kifli Kukták
+servings: 4
+prepTime: PT15M
+cookTime: PT15M
+totalTime: PT30M
+cuisine: Middle Eastern
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 450 g fresh shelled borlotti beans
+    group: Salad
+    quantity: 450
+    unit: g
+    item: fresh shelled borlotti beans
+    grams: 450
+    fdcId: 169958
+    matchConfidence: medium
+    cooking: boiled
+    proxyOk: true
+  - raw: 150 g feta
+    group: Salad
+    quantity: 150
+    unit: g
+    item: feta
+    grams: 150
+    fdcId: 87000108
+    matchConfidence: medium
+    cooking: raw
+  - raw: 60 g walnuts
+    group: Salad
+    quantity: 60
+    unit: g
+    item: walnuts
+    grams: 60
+    fdcId: 170187
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 pomegranate (seeds)
+    group: Salad
+    quantity: 1
+    item: pomegranate
+    note: seeds
+    grams: 150
+    fdcId: 169134
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 red onion
+    group: Salad
+    quantity: 1
+    item: red onion
+    grams: 100
+    fdcId: 89034234
+    matchConfidence: high
+    cooking: raw
+  - raw: 15 g parsley, fresh
+    group: Salad
+    quantity: 15
+    unit: g
+    item: parsley
+    note: fresh
+    grams: 15
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+  - raw: 10 g mint, fresh
+    group: Salad
+    quantity: 10
+    unit: g
+    item: mint
+    note: fresh
+    grams: 10
+    fdcId: 173475
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tbsp tahini
+    group: Tahini dressing
+    quantity: 2
+    unit: tbsp
+    item: tahini
+    grams: 30
+    milliliters: 29.5736
+    fdcId: 169410
+    matchConfidence: medium
+    cooking: raw
+  - raw: 3 tbsp extra virgin olive oil
+    group: Tahini dressing
+    quantity: 3
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 40.5
+    milliliters: 44.3604
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 40 ml lemon juice (1 lemon)
+    group: Tahini dressing
+    quantity: 40
+    unit: ml
+    item: lemon juice
+    note: 1 lemon
+    grams: 41.3
+    milliliters: 40
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 cloves garlic
+    group: Tahini dressing
+    quantity: 2
+    unit: cloves
+    item: garlic
+    grams: 6
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp ground cumin
+    group: Tahini dressing
+    quantity: 1
+    unit: tsp
+    item: ground cumin
+    grams: 2.1
+    milliliters: 4.92892
+    fdcId: 170923
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 pinch fine salt
+    group: Tahini dressing
+    quantity: 1
+    unit: pinch
+    item: fine salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 pinch ground black pepper
+    group: Tahini dressing
+    quantity: 1
+    unit: pinch
+    item: ground black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+  - raw: 3 tbsp cold water
+    group: Tahini dressing
+    quantity: 3
+    unit: tbsp
+    item: cold water
+    grams: 44.4
+    milliliters: 44.3604
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 579
+    energyKj: 2422
+    protein_g: 22.2
+    fat_g: 33.5
+    satFat_g: 8.4
+    carbs_g: 51.4
+    fiber_g: 10.6
+    sugar_g: 6.8
+    sodium_mg: 839
+    availableCarb_g: 40.8
+  glycemic:
+    gi: 66
+    gl: 27
+    giBand: medium
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 0.58
+  inflammation:
+    score: -0.6
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.2
+  balance:
+    score: 3
+    band: low
+    nrf: 24.4
+    nr: 38.2
+    lim: 13.7
+    penalties:
+      satFat: 7.3
+      freeSugar: 0.2
+      sodium: 6.3
+    coverage: 0.58
+    energySources:
+      - name: "fresh shelled borlotti beans"
+        pct: 33
+      - name: "walnuts"
+        pct: 18
+      - name: "feta"
+        pct: 17
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 64
+    vitK: 62
+    manganese: 58
+    thiamin: 47
+    riboflavin: 41
+    vitB6: 32
+    phosphorus: 30
+    iron: 29
+    zinc: 27
+    vitB12: 26
+    magnesium: 26
+    folate: 24
+    potassium: 23
+    calcium: 22
+    pantothenicAcid: 19
+    vitC: 17
+    selenium: 15
+    vitE: 13
+    niacin: 12
+  processing:
+    minimallyProcessedPct: 82.5
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 8.496
+    ratios:
+      oligos: 7.313
+      fructose: 2.355
+      polyols: 0
+      lactose: 0.011
+    perServing:
+      fructan_g: 1.352
+      gos_g: 0.18
+      excessFructose_g: 0.353
+      lactose_g: 0.011
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Cook the fresh shelled beans in lightly salted boiling water until tender but still with a pleasant bite (about 12–15 minutes), then drain and leave to cool until lukewarm.
+2. Slice the red onion into thin half-moons. Pick the crunchy seeds out of the pomegranate. Toast the walnuts in a dry frying pan for 2–3 minutes until fragrant and golden, then chop coarsely once cool. Chop the parsley and mint leaves finely.
+3. In a small bowl, stir together the tahini, the freshly squeezed lemon juice, the crushed garlic, the ground cumin, salt and pepper until smooth. Drizzle in the olive oil and 2–3 tablespoons cold water until you have a velvety, creamy dressing.
+4. In a large salad bowl, toss the cooked beans with the sliced onion and half of the fresh herbs. Pour over the silky tahini dressing and fold gently so the sauce coats every bean.
+5. Leave the salad to rest at room temperature for 10 minutes so the tender beans soak up the lemony, spiced flavours.
+6. Before serving, scatter over the crumbled feta, the toasted walnuts, the ruby pomegranate seeds and the remaining fresh herbs. Serve as a hearty main with warm whole-wheat pitta.
+
+## Tips
+
+- The salad is delicious lukewarm or cold, and the flavours meld even better by the next day in the fridge.
+- For a more vivid Middle Eastern note, sprinkle with a little za'atar or lemony sumac before serving.

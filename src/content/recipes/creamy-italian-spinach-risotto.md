@@ -1,0 +1,257 @@
+---
+title: Creamy Italian Spinach Risotto
+description: A creamy risotto stirred with a bright green spinach and parmesan purée, finished with olive oil and thyme.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13021_1777239960351_creamy-italian-spinach-risotto_c7981701.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13021-spenotos-olasz-kremes-rizotto
+  kcalPerServing: 785
+author: Kifli Kukták
+servings: 2
+prepTime: PT15M
+cookTime: PT30M
+totalTime: PT45M
+cuisine: Italian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 160 g short-grain brown rice, dry
+    quantity: 160
+    unit: g
+    item: short-grain brown rice
+    note: dry
+    grams: 160
+    fdcId: 86000076
+    matchConfidence: high
+    cooking: boiled
+  - raw: 125 g fresh spinach
+    quantity: 125
+    unit: g
+    item: fresh spinach
+    grams: 125
+    fdcId: 168462
+    matchConfidence: high
+    cooking: blanched
+  - raw: 1 l vegetable broth
+    quantity: 1
+    unit: l
+    item: vegetable broth
+    grams: 934.1
+    milliliters: 1000
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 150 ml vegetable broth
+    quantity: 150
+    unit: ml
+    item: vegetable broth
+    grams: 140.1
+    milliliters: 150
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1½ tbsp lemon juice
+    quantity: 1.5
+    unit: tbsp
+    item: lemon juice
+    grams: 22.9
+    milliliters: 22.1802
+    fdcId: 167747
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 shallots
+    quantity: 2
+    item: shallots
+    grams: 50
+    fdcId: 170499
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 cloves garlic
+    quantity: 2
+    unit: cloves
+    item: garlic
+    grams: 6
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 5½ tbsp extra virgin olive oil
+    quantity: 5.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 74.3
+    milliliters: 81.3274
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 50 g parmesan, grated
+    quantity: 50
+    unit: g
+    item: parmesan
+    note: grated
+    grams: 50
+    fdcId: 173431
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 sprig thyme, fresh
+    quantity: 1
+    unit: sprig
+    item: thyme
+    note: fresh
+    grams: 1
+    fdcId: 173470
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 tbsp extra virgin olive oil
+    quantity: 2
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 pinch black pepper
+    quantity: 1
+    unit: pinch
+    item: black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 pinch salt
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 908
+    energyKj: 3797
+    protein_g: 19
+    fat_g: 60.4
+    satFat_g: 12
+    carbs_g: 76.9
+    fiber_g: 4.4
+    sugar_g: 5.9
+    sodium_mg: 2144
+    availableCarb_g: 72.6
+  glycemic:
+    gi: 64
+    gl: 47
+    giBand: medium
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 84
+  nutriScore:
+    grade: C
+    points: 4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.32
+  balance:
+    score: 2
+    band: poor
+    nrf: 15.1
+    nr: 32.3
+    lim: 17.2
+    penalties:
+      satFat: 6.6
+      freeSugar: 0.3
+      sodium: 10.3
+    coverage: 0.77
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 49
+      - name: "short-grain brown rice"
+        pct: 32
+      - name: "parmesan"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 281
+    vitE: 58
+    vitA: 45
+    magnesium: 44
+    phosphorus: 39
+    calcium: 32
+    manganese: 31
+    riboflavin: 25
+    iron: 24
+    vitC: 22
+    folate: 22
+    copper: 20
+    vitB6: 19
+    potassium: 16
+    thiamin: 15
+    vitB12: 15
+    zinc: 13
+    selenium: 13
+    pantothenicAcid: 12
+  processing:
+    minimallyProcessedPct: 85.6
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 19.569
+    ratios:
+      oligos: 19.15
+      fructose: 0.799
+      polyols: 0
+      lactose: 0.038
+    perServing:
+      fructan_g: 3.692
+      gos_g: 0.155
+      excessFructose_g: 0.12
+      lactose_g: 0.038
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Bring a pan of salted water to the boil and blanch the spinach for 1 minute, then plunge it straight into iced water to keep its bright colour. Squeeze it out thoroughly and put it in a blender with 20 g of the grated parmesan, a pinch of salt, 1 tablespoon of olive oil and a little of the spinach cooking water. Blend to a smooth purée and set aside.
+2. Rinse the brown rice. Warm about 2 tablespoons of olive oil in a deep pan over a low heat.
+3. Finely chop the shallots, add them to the pan and soften until translucent, then add the crushed garlic and cook for 1 more minute. Add the rice and toast it, stirring constantly, until the grains turn glossy. Pour in the 150 ml broth and the lemon juice, add the thyme, salt and pepper, and let the liquid almost evaporate. Then add the hot broth one ladleful at a time, waiting until the rice has absorbed it before adding the next. Keep going until the rice is al dente (soft outside, with a slight bite in the middle); brown rice needs about 40–45 minutes. Take off the heat and stir in the spinach purée, the remaining parmesan and the remaining olive oil. Stir well until perfectly creamy.

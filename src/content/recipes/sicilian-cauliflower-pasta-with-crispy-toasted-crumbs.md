@@ -1,0 +1,264 @@
+---
+title: Sicilian Cauliflower Pasta with Crispy Toasted Crumbs
+description: Whole-wheat spaghetti tossed with golden pan-roasted cauliflower, garlic, chilli, raisins and pine nuts, finished with crisp toasted breadcrumbs and pecorino.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13403_1788073442509_sicilian-cauliflower-spaghetti-with-crispy-pangrattato_02ad8dd4.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13403-sziciliai-karfiolos-teszta-ropogos-piritott-morzsaval
+author: Kifli Kukták
+servings: 4
+prepTime: PT10M
+cookTime: PT15M
+totalTime: PT25M
+cuisine: Italian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 320 g whole-wheat spaghetti, dry
+    group: Ingredients
+    quantity: 320
+    unit: g
+    item: whole-wheat spaghetti
+    note: dry
+    grams: 320
+    fdcId: 169738
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 head cauliflower
+    group: Ingredients
+    quantity: 1
+    unit: head
+    item: cauliflower
+    grams: 600
+    fdcId: 169986
+    matchConfidence: high
+    cooking: fried
+  - raw: 4 cloves garlic
+    group: Ingredients
+    quantity: 4
+    unit: cloves
+    item: garlic
+    grams: 12
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 40 g raisins
+    group: Ingredients
+    quantity: 40
+    unit: g
+    item: raisins
+    grams: 40
+    fdcId: 168165
+    matchConfidence: high
+    cooking: fried
+  - raw: 30 g pine nuts
+    group: Ingredients
+    quantity: 30
+    unit: g
+    item: pine nuts
+    grams: 30
+    fdcId: 170591
+    matchConfidence: high
+    cooking: baked
+  - raw: 4 tbsp extra virgin olive oil
+    group: Pantry and spices
+    quantity: 4
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 54
+    milliliters: 59.1472
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 pinch fine salt
+    group: Pantry and spices
+    quantity: 1
+    unit: pinch
+    item: fine salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 pinch chilli flakes
+    group: Pantry and spices
+    quantity: 1
+    unit: pinch
+    item: chilli flakes
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170932
+    matchConfidence: high
+    cooking: fried
+  - raw: 50 g whole-wheat breadcrumbs
+    group: Crispy crumbs and to serve
+    quantity: 50
+    unit: g
+    item: whole-wheat breadcrumbs
+    grams: 50
+    fdcId: 9000124
+    matchConfidence: medium
+    cooking: fried
+  - raw: 50 g aged pecorino
+    group: Crispy crumbs and to serve
+    quantity: 50
+    unit: g
+    item: aged pecorino
+    grams: 50
+    fdcId: 9000139
+    matchConfidence: medium
+    cooking: raw
+  - raw: 15 g parsley, fresh
+    group: Crispy crumbs and to serve
+    quantity: 15
+    unit: g
+    item: parsley
+    note: fresh
+    grams: 15
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+  - raw: 3 l water, for cooking
+    group: Ingredients
+    quantity: 3
+    unit: l
+    item: water
+    note: for cooking
+    grams: 3005.2
+    milliliters: 3000
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 619
+    energyKj: 2591
+    protein_g: 21.2
+    fat_g: 26
+    satFat_g: 5.2
+    carbs_g: 84.2
+    fiber_g: 12.7
+    sugar_g: 13
+    sodium_mg: 418
+    availableCarb_g: 69.4
+  glycemic:
+    gi: 52
+    gl: 36
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 95
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.21
+  balance:
+    score: 5
+    band: moderate
+    nrf: 38.5
+    nr: 45.8
+    lim: 7.3
+    penalties:
+      satFat: 4.2
+      freeSugar: 0.2
+      sodium: 2.9
+    coverage: 1
+    energySources:
+      - name: "whole-wheat spaghetti"
+        pct: 45
+      - name: "extra virgin olive oil"
+        pct: 19
+      - name: "pine nuts"
+        pct: 8
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 165
+    selenium: 124
+    vitK: 83
+    vitC: 76
+    copper: 67
+    niacin: 41
+    magnesium: 36
+    pantothenicAcid: 34
+    zinc: 34
+    thiamin: 33
+    vitB6: 31
+    phosphorus: 31
+    folate: 29
+    vitE: 25
+    iron: 23
+    riboflavin: 22
+    calcium: 17
+    potassium: 16
+    choline: 13
+  processing:
+    minimallyProcessedPct: 84.3
+    ultraProcessedPct: 7.8
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 27.422
+    ratios:
+      oligos: 4.524
+      fructose: 4.032
+      polyols: 21.128
+      lactose: 0
+    perServing:
+      fructan_g: 0.899
+      gos_g: 0.108
+      excessFructose_g: 0.605
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 4.226
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Wash the cauliflower and break it into small, bite-sized florets. Toast the pine nuts in a dry frying pan until golden, then set aside. In the same pan, fry the breadcrumbs in 1 tablespoon of olive oil until crisp and golden (the Sicilian mollica atturrata), then put them in a separate bowl.
+2. Bring a large pot of plenty of salted water to the boil for the spaghetti. Drop the cauliflower florets into the boiling water and cook for 4–5 minutes, until just tender-crisp. Lift the cauliflower out with a slotted spoon, then cook the spaghetti al dente in the same boiling water.
+3. Heat the remaining 3 tablespoons of olive oil in a deep frying pan. Add the finely chopped garlic and the chilli flakes and fry for half a minute until fragrant. Add the drained cauliflower florets and the raisins and fry over medium-high heat for 5–6 minutes, until the edges of the florets are nicely browned.
+4. Lift the cooked pasta straight into the cauliflower pan with a little of the cooking water (about half a ladle). Toss well over high heat for 1 minute so the silky sauce coats the spaghetti. Stir in the toasted pine nuts and the finely chopped parsley.
+5. Serve straight away in deep plates, sprinkled generously with the crisp toasted breadcrumbs and finely grated aged pecorino.
+
+## Tips
+
+- In Sicilian cooking, toasted breadcrumbs are the 'poor man's parmesan', giving the saucy pasta an irresistible crunch.

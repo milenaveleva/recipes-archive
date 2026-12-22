@@ -1,0 +1,255 @@
+---
+title: Grilled Sardine Skewers with Lemon Dip
+description: Whole sardines rubbed with thyme, rosemary and lemon zest, grilled on skewers with cherry tomatoes and sourdough toast, served with a lemony plant-based sour cream dip.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12898_1777234579916_grilled-sardine-skewers-with-herbs-and-lemon_13e5951f.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12898-grillezett-szardinia-nyarsak-citromos-martogatoval
+  kcalPerServing: 385
+author: Kifli Kukták
+servings: 2
+prepTime: PT15M
+cookTime: PT10M
+totalTime: PT25M
+cuisine: Mediterranean
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 400 g whole sardines
+    group: Skewers
+    quantity: 400
+    unit: g
+    item: whole sardines
+    grams: 240
+    fdcId: 82026065
+    matchConfidence: medium
+    cooking: grilled
+  - raw: 1 tbsp extra virgin olive oil
+    group: Skewers
+    quantity: 1
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: grilled
+  - raw: 1 chilli
+    group: Skewers
+    quantity: 1
+    item: chilli
+    grams: 15
+    fdcId: 9000166
+    matchConfidence: high
+    cooking: grilled
+  - raw: 1 tsp lemon zest (from ½ lemon)
+    group: Skewers
+    quantity: 1
+    unit: tsp
+    item: lemon zest
+    note: from ½ lemon
+    grams: 2
+    milliliters: 4.92892
+    fdcId: 167746
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 sprig thyme, fresh
+    group: Skewers
+    quantity: 1
+    unit: sprig
+    item: thyme
+    note: fresh
+    grams: 1
+    fdcId: 173470
+    matchConfidence: high
+    cooking: grilled
+  - raw: 1 sprig rosemary, fresh
+    group: Skewers
+    quantity: 1
+    unit: sprig
+    item: rosemary
+    note: fresh
+    grams: 1
+    fdcId: 173473
+    matchConfidence: high
+    cooking: grilled
+  - raw: 150 g cherry tomatoes on the vine
+    group: Skewers
+    quantity: 150
+    unit: g
+    item: cherry tomatoes on the vine
+    grams: 150
+    fdcId: 84009190
+    matchConfidence: medium
+    cooking: grilled
+  - raw: 2 slices whole-wheat sourdough bread
+    group: Skewers
+    quantity: 2
+    item: slices whole-wheat sourdough bread
+    grams: 35
+    fdcId: 172688
+    matchConfidence: medium
+    cooking: grilled
+  - raw: 100 g plant-based sour cream
+    group: Lemon dip
+    quantity: 100
+    unit: g
+    item: plant-based sour cream
+    grams: 100
+    fdcId: 82019693
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp lemon juice
+    group: Lemon dip
+    quantity: 1
+    unit: tsp
+    item: lemon juice
+    grams: 5.1
+    milliliters: 4.92892
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 pinch salt
+    group: Lemon dip
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 pinch black pepper
+    group: Lemon dip
+    quantity: 1
+    unit: pinch
+    item: black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 348
+    energyKj: 1454
+    protein_g: 28.7
+    fat_g: 19.8
+    satFat_g: 4.5
+    carbs_g: 15.2
+    fiber_g: 4.2
+    sugar_g: 4.1
+    sodium_mg: 351
+    availableCarb_g: 11
+  glycemic:
+    gi: 33
+    gl: 4
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 60
+  nutriScore:
+    grade: A
+    points: -1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.03
+  balance:
+    score: 6
+    band: moderate
+    nrf: 45.6
+    nr: 56.9
+    lim: 11.2
+    penalties:
+      satFat: 6.4
+      freeSugar: 0.4
+      sodium: 4.4
+    coverage: 0.97
+    energySources:
+      - name: "whole sardines"
+        pct: 55
+      - name: "extra virgin olive oil"
+        pct: 17
+      - name: "slices whole-wheat sourdough bread"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB12: 322
+    selenium: 124
+    vitD: 69
+    copper: 69
+    niacin: 63
+    manganese: 43
+    vitB6: 35
+    phosphorus: 34
+    vitC: 33
+    riboflavin: 25
+    potassium: 23
+    iron: 22
+    zinc: 22
+    pantothenicAcid: 21
+    magnesium: 19
+    vitE: 13
+    thiamin: 12
+    calcium: 10
+  processing:
+    minimallyProcessedPct: 25.6
+    ultraProcessedPct: 19.1
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 3.48
+    ratios:
+      oligos: 0.757
+      fructose: 2.904
+      polyols: 0.151
+      lactose: 0.092
+    perServing:
+      fructan_g: 0.059
+      gos_g: 0.164
+      excessFructose_g: 0.436
+      lactose_g: 0.092
+      sorbitol_g: 0.03
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Wash the sardines and pat them dry. Clean the larger fish: carefully slit the belly and pull out the innards, taking care not to damage the delicate flesh.
+2. Strip the thyme and rosemary leaves from the sprigs and chop them finely. Wash the lemon and finely grate the zest of half of it. Mix the herbs with the lemon zest and the chopped chilli.
+3. Thread the sardines onto 4 skewers and sprinkle them with the herb mixture. Rest in the fridge for at least 1 hour so the flavours meld.
+4. Just before grilling, drizzle the fish with olive oil.
+5. Heat the grill and cook the sardines on both sides: smaller ones need 1½ minutes per side, larger ones 2 minutes. Put the cherry tomatoes and the bread slices, drizzled with a little of the olive oil, on the grill too and toast them.
+6. For the dip, mix the plant-based sour cream with a teaspoon of lemon juice, then season with salt and pepper. Serve alongside the hot sardine skewers.

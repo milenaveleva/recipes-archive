@@ -1,0 +1,220 @@
+---
+title: Chocolate-Banana Chia Waffles
+description: Flourless waffles of mashed banana, eggs, melted dark chocolate, hazelnut butter and chia, served with berries and a spoonful of plant-based sour cream.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12676_1777224592785_chocolate-banana-chia-waffles_877282c1.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12676-csokolades-bananos-gofri-chia-maggal
+author: Kifli Kukták
+servings: 2
+prepTime: PT15M
+cookTime: PT10M
+totalTime: PT25M
+cuisine: International
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 1 ripe banana
+    quantity: 1
+    item: ripe banana
+    grams: 118
+    fdcId: 173944
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 eggs
+    quantity: 2
+    item: eggs
+    grams: 100
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 30 g dark chocolate
+    quantity: 30
+    unit: g
+    item: dark chocolate
+    grams: 30
+    fdcId: 170273
+    matchConfidence: high
+    cooking: baked
+  - raw: 30 g hazelnut butter
+    quantity: 30
+    unit: g
+    item: hazelnut butter
+    grams: 30
+    fdcId: 170581
+    matchConfidence: medium
+    cooking: baked
+    proxyOk: true
+  - raw: 15 g chia seeds
+    quantity: 15
+    unit: g
+    item: chia seeds
+    grams: 15
+    fdcId: 84008209
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp extra virgin olive oil
+    quantity: 1
+    unit: tsp
+    item: extra virgin olive oil
+    grams: 4.5
+    milliliters: 4.92892
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp baking powder
+    quantity: 1
+    unit: tsp
+    item: baking powder
+    grams: 4
+    milliliters: 4.92892
+    fdcId: 172804
+    matchConfidence: medium
+    cooking: baked
+  - raw: 60 g frozen mixed berries
+    group: To serve
+    quantity: 60
+    unit: g
+    item: frozen mixed berries
+    grams: 60
+    fdcId: 9000167
+    matchConfidence: high
+    cooking: raw
+    proxyOk: true
+  - raw: 2 tbsp plant-based sour cream
+    group: To serve
+    quantity: 2
+    unit: tbsp
+    item: plant-based sour cream
+    grams: 30
+    milliliters: 29.5736
+    fdcId: 82019693
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 385
+    energyKj: 1611
+    protein_g: 12.6
+    fat_g: 25.6
+    satFat_g: 6.5
+    carbs_g: 30.6
+    fiber_g: 8.6
+    sugar_g: 14.2
+    sodium_mg: 238
+    availableCarb_g: 22
+  glycemic:
+    gi: 45
+    gl: 10
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 78
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 5
+    band: moderate
+    nrf: 35
+    nr: 48.1
+    lim: 13.1
+    penalties:
+      satFat: 8.5
+      freeSugar: 1.9
+      sodium: 2.7
+    coverage: 1
+    energySources:
+      - name: "hazelnut butter"
+        pct: 24
+      - name: "dark chocolate"
+        pct: 23
+      - name: "eggs"
+        pct: 19
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 87
+    copper: 84
+    phosphorus: 36
+    selenium: 33
+    magnesium: 27
+    iron: 25
+    vitE: 24
+    choline: 24
+    vitB6: 23
+    riboflavin: 22
+    pantothenicAcid: 22
+    calcium: 20
+    zinc: 19
+    vitB12: 17
+    folate: 13
+    vitC: 12
+    potassium: 12
+    thiamin: 11
+  processing:
+    minimallyProcessedPct: 75
+    ultraProcessedPct: 25
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 6
+    band: moderate
+    lowFodmap: false
+    load: 2.367
+    ratios:
+      oligos: 2.053
+      fructose: 0.6
+      polyols: 0
+      lactose: 0.027
+    perServing:
+      fructan_g: 0.382
+      gos_g: 0.131
+      excessFructose_g: 0.09
+      lactose_g: 0.027
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Mash the banana thoroughly with a fork. Melt the dark chocolate with the olive oil over a bain-marie or in the microwave.
+2. Mix the mashed banana with the melted chocolate, then add the eggs, hazelnut butter, chia seeds and baking powder. Work into an even batter and leave to rest for 10 minutes so the chia seeds swell.
+3. Preheat the waffle iron. Cook the waffles for about 10 minutes until cooked through. Serve with fresh (or thawed) berries and a spoonful of plant-based sour cream.
+
+## Tips
+
+- For a richer treat, add an extra spoonful of hazelnut butter.

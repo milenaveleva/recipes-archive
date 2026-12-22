@@ -1,0 +1,257 @@
+---
+title: Turkish Barbunya Pilaki Salad
+description: A Turkish olive-oil dish of borlotti beans braised with carrot, onion, garlic and tomato paste, served cool with lemon juice, olive oil and plenty of parsley.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_14070_1790319986171_turkish-barbunya-pilaki-salad_cc0d7b01.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/14070-toeroek-barbunya-pilaki-salata-gazdag-oszi-tarkababtal
+author: Kifli Kukták
+servings: 4
+prepTime: PT15M
+cookTime: PT20M
+totalTime: PT35M
+cuisine: Turkish
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 202 g borlotti beans, dry
+    group: Beans and vegetables
+    quantity: 202
+    unit: g
+    item: borlotti beans
+    note: dry
+    grams: 202
+    fdcId: 175189
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 carrots
+    group: Beans and vegetables
+    quantity: 2
+    item: carrots
+    grams: 140
+    fdcId: 170393
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 onion
+    group: Beans and vegetables
+    quantity: 1
+    item: onion
+    grams: 110
+    fdcId: 170000
+    matchConfidence: high
+    cooking: fried
+  - raw: 4 cloves garlic
+    group: Beans and vegetables
+    quantity: 4
+    unit: cloves
+    item: garlic
+    grams: 12
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: juice of 1 lemon
+    group: Beans and vegetables
+    quantity: 1
+    item: juice of lemon
+    grams: 45
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 g parsley, fresh
+    group: Beans and vegetables
+    quantity: 30
+    unit: g
+    item: parsley
+    note: fresh
+    grams: 30
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+  - raw: 4½ tbsp extra virgin olive oil
+    group: Seasoning and braising
+    quantity: 4.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 60.7
+    milliliters: 66.5406
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 30 g tomato paste
+    group: Seasoning and braising
+    quantity: 30
+    unit: g
+    item: tomato paste
+    grams: 30
+    fdcId: 170459
+    matchConfidence: medium
+    cooking: fried
+  - raw: 3.8 g honey
+    group: Seasoning and braising
+    quantity: 3.8
+    unit: g
+    item: honey
+    grams: 3.8
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tsp salt
+    group: Seasoning and braising
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp ground black pepper
+    group: Seasoning and braising
+    quantity: 1
+    unit: tsp
+    item: ground black pepper
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 200 ml water
+    group: Seasoning and braising
+    quantity: 200
+    unit: ml
+    item: water
+    grams: 200.3
+    milliliters: 200
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 348
+    energyKj: 1456
+    protein_g: 13.1
+    fat_g: 16.1
+    satFat_g: 2.3
+    carbs_g: 40.9
+    fiber_g: 14.8
+    sugar_g: 6.7
+    sodium_mg: 608
+    availableCarb_g: 26.1
+  glycemic:
+    gi: 38
+    gl: 10
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 12
+  nutriScore:
+    grade: A
+    points: -6
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.37
+  balance:
+    score: 7
+    band: high
+    nrf: 49
+    nr: 60.7
+    lim: 11.7
+    penalties:
+      satFat: 3.3
+      freeSugar: 0.7
+      sodium: 7.6
+    coverage: 1
+    energySources:
+      - name: "borlotti beans"
+        pct: 49
+      - name: "extra virgin olive oil"
+        pct: 39
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 116
+    folate: 40
+    copper: 38
+    vitA: 33
+    manganese: 31
+    thiamin: 23
+    vitC: 21
+    vitE: 19
+    magnesium: 18
+    iron: 17
+    zinc: 17
+    phosphorus: 16
+    potassium: 16
+    vitB6: 14
+    selenium: 14
+    riboflavin: 10
+  processing:
+    minimallyProcessedPct: 98.2
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 12.097
+    ratios:
+      oligos: 11.667
+      fructose: 0.51
+      polyols: 0.35
+      lactose: 0
+    perServing:
+      fructan_g: 2.101
+      gos_g: 0.619
+      excessFructose_g: 0.076
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0.07
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Soak the borlotti beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
+2. Rinse the borlotti beans well in a sieve under cold water and drain them thoroughly.
+3. Peel the carrots and cut them into rounds about half a centimetre thick. Finely dice the onion; peel the garlic cloves and slice them thinly.
+4. Heat half of the olive oil (about 2 tbsp) in a deep pan. Add the chopped onion and the sliced carrots and cook over medium heat for 5–6 minutes, until the onion is translucent and the carrot slightly softened.
+5. Add the sliced garlic and the tomato paste and fry for another 1–2 minutes, until the paste loses its raw acidity and smells fragrant. Sprinkle in the honey, which balances the acidity and brings out the sweetness of the carrots.
+6. Fold in the drained beans and season with the salt and freshly ground black pepper. Pour in about 150–200 ml water, cover, and simmer gently over low heat for 15 minutes, until the vegetables are completely tender and the sauce coats the beans in a thick, glossy layer.
+7. Take off the heat and let the dish cool completely to room temperature (traditional Turkish pilaki is best cold or lukewarm). Before serving, squeeze over the lemon juice, drizzle with the remaining olive oil and scatter generously with finely chopped parsley. Serve with fresh flatbread or pita.
+
+## Tips
+
+- Barbunya pilaki is a classic of the olive-oil dishes (zeytinyağlılar) and is even better the next day after resting in the fridge, as the beans soak up the sweet, silky vegetable sauce.

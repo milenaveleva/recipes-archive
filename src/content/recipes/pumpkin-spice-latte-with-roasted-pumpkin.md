@@ -1,0 +1,221 @@
+---
+title: Pumpkin Spice Latte with Roasted Pumpkin
+description: "A homemade pumpkin spice latte: roasted Hokkaido squash blended with warming spices, stirred into hot oat milk and poured over espresso."
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_11976_1777039179437_homemade-pumpkin-spice-latte-with-whipped-cream_70df9659.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/11976-pumpkin-spice-latte-suelt-suetotoekkel
+  kcalPerServing: 180
+author: Kifli Kukták
+servings: 1
+prepTime: PT10M
+cookTime: PT30M
+totalTime: PT40M
+cuisine: American
+course: Drink
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 1 tbsp roasted Hokkaido squash purée (from ½ squash)
+    group: Ingredients
+    quantity: 1
+    unit: tbsp
+    item: roasted Hokkaido squash purée
+    note: from ½ squash
+    grams: 25
+    milliliters: 14.7868
+    fdcId: 86001744
+    matchConfidence: medium
+    cooking: baked
+    prep: blended
+  - raw: ¼ tsp ground cinnamon
+    group: Ingredients
+    quantity: 0.25
+    unit: tsp
+    item: ground cinnamon
+    grams: 0.7
+    milliliters: 1.23223
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 pinch ground cardamom
+    group: Ingredients
+    quantity: 1
+    unit: pinch
+    item: ground cardamom
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170919
+    matchConfidence: medium
+    cooking: raw
+  - raw: ¼ tsp vanilla extract
+    group: Ingredients
+    quantity: 0.25
+    unit: tsp
+    item: vanilla extract
+    grams: 1.1
+    milliliters: 1.23223
+    fdcId: 173471
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 pinch ground nutmeg
+    group: Ingredients
+    quantity: 1
+    unit: pinch
+    item: ground nutmeg
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 171326
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tbsp honey
+    group: Ingredients
+    quantity: 1
+    unit: tbsp
+    item: honey
+    grams: 23
+    milliliters: 14.7868
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 200 ml oat milk, unsweetened
+    group: Ingredients
+    quantity: 200
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 200
+    milliliters: 200
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 shot espresso (30 ml)
+    group: Ingredients
+    quantity: 1
+    item: shot espresso
+    note: 30 ml
+    grams: 30
+    fdcId: 82018071
+    matchConfidence: medium
+    cooking: raw
+  - raw: 20 g plant-based whipping cream, whipped
+    group: Ingredients
+    quantity: 20
+    unit: g
+    item: plant-based whipping cream
+    note: whipped
+    grams: 20
+    fdcId: 82011214
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 205
+    energyKj: 856
+    protein_g: 2.7
+    fat_g: 5.3
+    satFat_g: 0.7
+    carbs_g: 38.1
+    fiber_g: 1.2
+    sugar_g: 27.3
+    sodium_mg: 76
+    availableCarb_g: 36.9
+  glycemic:
+    gi: 63
+    gl: 22
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 96
+  nutriScore:
+    grade: E
+    points: 14
+    category: beverage
+    version: "2023"
+    coverage: 0.9
+  inflammation:
+    score: 0.2
+    band: neutral
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -1.5
+    nr: 20.6
+    lim: 22.1
+    penalties:
+      satFat: 1.8
+      freeSugar: 18.7
+      sodium: 1.6
+    coverage: 0.9
+    energySources:
+      - name: "oat milk"
+        pct: 43
+      - name: "honey"
+        pct: 34
+      - name: "plant-based whipping cream"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 22
+    vitB6: 17
+    vitE: 13
+    copper: 12
+  processing:
+    minimallyProcessedPct: 41.1
+    ultraProcessedPct: 58.9
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 9.722
+    ratios:
+      oligos: 1.074
+      fructose: 7.961
+      polyols: 1.224
+      lactose: 0
+    perServing:
+      fructan_g: 0.123
+      gos_g: 0.137
+      excessFructose_g: 1.194
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0.245
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Peel the squash, cut it into small cubes and spread them on a baking tray lined with baking paper. Roast in an oven preheated to 180-200 °C for about 30 minutes until completely soft.
+2. Put the roasted squash in a blender, add 3 tsp ground cinnamon, 1½ tsp ground cardamom, 2 tsp vanilla extract, the nutmeg and one tablespoon of honey. Blend to a creamy, smooth purée. (Keep the leftover purée in the fridge for your next coffee!)
+3. Pour the oat milk into a small saucepan and add a tablespoon of the freshly made pumpkin purée and the remaining honey to taste. Heat it up, but do not let it boil. You can also use a milk frother for a creamier result.
+4. Make a fresh shot of espresso. Pour the coffee into a tall glass or mug, then pour over the spiced pumpkin milk. Top with the whipped plant-based cream and dust with a little ground cinnamon.
+
+## Tips
+
+- Leftover pumpkin purée keeps for 3-4 days in an airtight container in the fridge, or you can freeze it in small portions.

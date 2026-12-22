@@ -1,0 +1,292 @@
+---
+title: Tuna-Stuffed Eggs with Roasted Pepper
+description: Hard-boiled egg whites filled with a tuna, olive and roasted red pepper mixture, served on quick-pickled onion.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12409_1777213000658_tuna-stuffed-eggs_4f749b07.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12409-tojas-tonhallal
+author: Kifli Kukták
+servings: 2
+prepTime: PT20M
+cookTime: PT10M
+totalTime: PT30M
+cuisine: Hungarian
+course: Appetizer
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 3 eggs, hard-boiled
+    quantity: 3
+    item: eggs
+    note: hard-boiled
+    grams: 150
+    fdcId: 171287
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 can (160 g) tuna in water, drained (120 g)
+    quantity: 160
+    unit: g
+    item: tuna in water, drained
+    note: 120 g
+    grams: 120
+    fdcId: 86000825
+    matchConfidence: medium
+    cooking: raw
+  - raw: 70 g Greek yogurt
+    quantity: 70
+    unit: g
+    item: Greek yogurt
+    grams: 70
+    fdcId: 171304
+    matchConfidence: medium
+    cooking: raw
+  - raw: 60 g onion
+    quantity: 60
+    unit: g
+    item: onion
+    grams: 60
+    fdcId: 170000
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 g pitted green olives
+    quantity: 30
+    unit: g
+    item: pitted green olives
+    grams: 30
+    fdcId: 332791
+    matchConfidence: high
+    cooking: raw
+  - raw: 170 g red bell pepper
+    quantity: 170
+    unit: g
+    item: red bell pepper
+    grams: 170
+    fdcId: 2258590
+    matchConfidence: high
+    cooking: baked
+  - raw: 4 g garlic
+    quantity: 4
+    unit: g
+    item: garlic
+    grams: 4
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: 13 g mustard
+    quantity: 13
+    unit: g
+    item: mustard
+    grams: 13
+    fdcId: 172234
+    matchConfidence: high
+    cooking: raw
+  - raw: 5 g honey
+    quantity: 5
+    unit: g
+    item: honey
+    grams: 5
+    fdcId: 169640
+    matchConfidence: high
+    eatenFraction: 0.3
+    cooking: raw
+  - raw: 15 ml red wine vinegar
+    quantity: 15
+    unit: ml
+    item: red wine vinegar
+    grams: 15.1
+    milliliters: 15
+    fdcId: 82011220
+    matchConfidence: high
+    eatenFraction: 0.3
+    cooking: raw
+  - raw: 1 tbsp extra virgin olive oil
+    quantity: 1
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tbsp chopped chives
+    group: To garnish
+    quantity: 1
+    unit: tbsp
+    item: chopped chives
+    grams: 3
+    milliliters: 14.7868
+    fdcId: 169994
+    matchConfidence: high
+    cooking: raw
+  - raw: 6 parsley leaves
+    group: To garnish
+    quantity: 6
+    item: parsley leaves
+    grams: 1
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 pinch salt
+    group: Pantry staples
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1¼ tsp ground black pepper
+    group: Pantry staples
+    quantity: 1.25
+    unit: tsp
+    item: ground black pepper
+    grams: 2.9
+    milliliters: 6.161149999999999
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tbsp water
+    quantity: 2
+    unit: tbsp
+    item: water
+    grams: 29.6
+    milliliters: 29.5736
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 333
+    energyKj: 1392
+    protein_g: 28.8
+    fat_g: 18.7
+    satFat_g: 4.7
+    carbs_g: 13.7
+    fiber_g: 2.9
+    sugar_g: 7.3
+    sodium_mg: 677
+    availableCarb_g: 10
+  glycemic:
+    gi: 16
+    gl: 2
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 6
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.32
+  balance:
+    score: 8
+    band: high
+    nrf: 71
+    nr: 87.3
+    lim: 16.3
+    penalties:
+      satFat: 7.1
+      freeSugar: 0.4
+      sodium: 8.8
+    coverage: 1
+    energySources:
+      - name: "eggs"
+        pct: 32
+      - name: "tuna in water, drained"
+        pct: 19
+      - name: "extra virgin olive oil"
+        pct: 18
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 142
+    vitB12: 120
+    vitC: 118
+    niacin: 51
+    riboflavin: 46
+    vitB6: 36
+    choline: 35
+    vitA: 29
+    pantothenicAcid: 29
+    vitE: 27
+    phosphorus: 27
+    vitK: 21
+    folate: 20
+    copper: 20
+    manganese: 19
+    zinc: 17
+    vitD: 16
+    iron: 15
+    magnesium: 12
+    potassium: 12
+    thiamin: 10
+    calcium: 10
+  processing:
+    minimallyProcessedPct: 73.7
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 8.057
+    ratios:
+      oligos: 7.333
+      fructose: 0.383
+      polyols: 0.151
+      lactose: 0.913
+    perServing:
+      fructan_g: 1.401
+      gos_g: 0.065
+      excessFructose_g: 0.057
+      lactose_g: 0.913
+      sorbitol_g: 0.03
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Hard-boil the eggs. Preheat the oven to 250 °C. Wash the pepper, pat it dry, rub it with oil, salt it and put it on a baking tray. Roast in the hot oven for 8 minutes.
+2. Put the roasted pepper in a bowl, cover tightly with cling film and leave to steam for 6 minutes. Then peel off the skin with a small knife, halve the pepper and remove the seeds. Cut half of the flesh into 0.5 cm cubes and the other half into thin strips.
+3. In a small bowl, mix two thirds of the onion (about 40 g), finely sliced, with 2 tbsp water, the vinegar and the honey. Set aside to pickle.
+4. Finely chop the olives and the garlic. Drain the tuna, put it in a bowl and add the Greek yogurt, the rest of the onion, finely chopped, the mustard, the olives, the garlic, the pepper, the chopped chives and the diced roasted pepper. Mix well.
+5. Peel the hard-boiled eggs, halve them lengthways and lift out the yolks. Brush the yolks thinly with oil and set aside.
+6. Spoon the tuna filling into the hollows of the egg whites and top with the reserved yolks. To serve, pile the drained pickled onion onto the plate, arrange the stuffed eggs on top and garnish with the pepper strips and fresh parsley.

@@ -1,0 +1,194 @@
+---
+title: Chocolate Fondant with Lemon Balm
+description: Individual French chocolate fondants with a molten centre, the honey blended with fresh lemon balm for a bright, herbal note.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12933_1777236238809_chocolate-fondant-with-lemon-balm_8c5073b6.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12933-csokolade-fondant-citromfuvel-kenyezteto-francia-desszert
+  kcalPerServing: 425
+author: Kifli Kukták
+servings: 4
+prepTime: PT20M
+cookTime: PT10M
+totalTime: PT30M
+cuisine: French
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 100 g dark chocolate, chopped
+    quantity: 100
+    unit: g
+    item: dark chocolate
+    note: chopped
+    grams: 100
+    fdcId: 170272
+    matchConfidence: high
+    cooking: baked
+  - raw: 4 tbsp extra virgin olive oil
+    quantity: 4
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 54
+    milliliters: 59.1472
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: ½ tbsp extra virgin olive oil, for greasing the moulds
+    quantity: 0.5
+    unit: tbsp
+    item: extra virgin olive oil
+    note: for greasing the moulds
+    grams: 6.7
+    milliliters: 7.3934
+    fdcId: 171413
+    matchConfidence: high
+    eatenFraction: 0.5
+    cooking: baked
+  - raw: 3 eggs, at room temperature
+    quantity: 3
+    item: eggs
+    note: at room temperature
+    grams: 150
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 100 g honey
+    quantity: 100
+    unit: g
+    item: honey
+    grams: 100
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 50 g whole-wheat flour
+    quantity: 50
+    unit: g
+    item: whole-wheat flour
+    grams: 50
+    fdcId: 790085
+    matchConfidence: high
+    cooking: baked
+  - raw: 10 g lemon balm leaves, fresh
+    quantity: 10
+    unit: g
+    item: lemon balm leaves
+    note: fresh
+    grams: 10
+    fdcId: 173475
+    matchConfidence: high
+    cooking: baked
+    proxyOk: true
+nutrition:
+  perServing:
+    energyKcal: 448
+    energyKj: 1876
+    protein_g: 8.3
+    fat_g: 27.8
+    satFat_g: 8.7
+    carbs_g: 43.1
+    fiber_g: 3.5
+    sugar_g: 29.9
+    sodium_mg: 58
+    availableCarb_g: 39.5
+  glycemic:
+    gi: 63
+    gl: 25
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 71
+  nutriScore:
+    grade: D
+    points: 18
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.6
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -1.7
+    nr: 21.9
+    lim: 23.5
+    penalties:
+      satFat: 9.7
+      freeSugar: 13.2
+      sodium: 0.6
+    coverage: 0.78
+    energySources:
+      - name: "dark chocolate"
+        pct: 32
+      - name: "extra virgin olive oil"
+        pct: 28
+      - name: "honey"
+        pct: 17
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 46
+    manganese: 36
+    selenium: 30
+    vitE: 18
+    iron: 18
+    choline: 17
+    riboflavin: 16
+    magnesium: 16
+    phosphorus: 15
+    zinc: 15
+    vitB12: 13
+    pantothenicAcid: 12
+  processing:
+    minimallyProcessedPct: 67.7
+    ultraProcessedPct: 32.3
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 8.985
+    ratios:
+      oligos: 0.592
+      fructose: 8.65
+      polyols: 0
+      lactose: 0.078
+    perServing:
+      fructan_g: 0.134
+      gos_g: 0.044
+      excessFructose_g: 1.297
+      lactose_g: 0.078
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Melt the chocolate with the olive oil in a bowl over a pan of simmering water, then let it cool a little. Blend the honey with the fresh lemon balm leaves into a fine, fragrant mixture.
+2. Put the lemon balm honey in a bowl, add the eggs and whisk until pale and foamy. The eggs must not be cold, or the chocolate mixture may seize. Gently fold in the melted chocolate with a hand whisk.
+3. Finally fold in the sifted flour with a spatula. Grease the moulds with olive oil; you can line their sides with baking paper to make turning them out easier. Divide the mixture between the moulds, leaving about 1 cm below the rim.
+4. Rest the moulds in the fridge for at least 1 hour. This helps the centre of the fondant stay molten after baking.
+5. Preheat the oven to 180 °C (fan). Depending on the size of the moulds, bake for 8–10 minutes. It is worth baking just one first as a test: the top should be crusted and the sides set enough to turn it out while the centre stays runny. Serve straight away!
+
+## Tips
+
+- Serve with fresh berries or a scoop of vanilla ice cream for the perfect contrast.

@@ -1,0 +1,284 @@
+---
+title: Squash Risotto with Roasted Garlic and Ricotta
+description: A soft brown-rice risotto stirred through with a purée of roasted Hokkaido squash, garlic, ricotta and plant cream, finished with Parmesan.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12627_1777222607900_pumpkin-risotto-with-roasted-garlic-and-ricotta_8f617723.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12627-suetotoekoes-rizotto-suelt-fokhagymaval-es-ricottaval
+  kcalPerServing: 485
+author: Kifli Kukták
+servings: 4
+prepTime: PT15M
+cookTime: PT30M
+totalTime: PT45M
+cuisine: Italian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: ½ medium Hokkaido squash (about 600 g)
+    group: Main ingredients
+    quantity: 0.5
+    unit: medium
+    item: Hokkaido squash
+    note: about 600 g
+    grams: 600
+    fdcId: 168448
+    matchConfidence: high
+    cooking: baked
+    proxyOk: true
+  - raw: 5 cloves garlic
+    group: Main ingredients
+    quantity: 5
+    unit: cloves
+    item: garlic
+    grams: 15
+    fdcId: 169230
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 pinch black pepper
+    group: Main ingredients
+    quantity: 1
+    unit: pinch
+    item: black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: baked
+  - raw: 140 g ricotta
+    group: Main ingredients
+    quantity: 140
+    unit: g
+    item: ricotta
+    grams: 140
+    fdcId: 170851
+    matchConfidence: medium
+    cooking: raw
+  - raw: 60 ml plant-based cooking cream
+    group: Main ingredients
+    quantity: 60
+    unit: ml
+    item: plant-based cooking cream
+    grams: 60
+    milliliters: 60
+    fdcId: 82011214
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp extra virgin olive oil
+    group: Main ingredients
+    quantity: 2
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 white onion
+    group: Main ingredients
+    quantity: 1
+    item: white onion
+    grams: 110
+    fdcId: 170000
+    matchConfidence: high
+    cooking: fried
+  - raw: 320 g brown arborio rice, dry
+    group: Main ingredients
+    quantity: 320
+    unit: g
+    item: brown arborio rice
+    note: dry
+    grams: 320
+    fdcId: 169706
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 100 ml vegetable broth
+    group: Main ingredients
+    quantity: 100
+    unit: ml
+    item: vegetable broth
+    grams: 93.4
+    milliliters: 100
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tbsp lemon juice
+    group: Main ingredients
+    quantity: 1
+    unit: tbsp
+    item: lemon juice
+    grams: 15.3
+    milliliters: 14.7868
+    fdcId: 167747
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 l vegetable broth
+    group: Main ingredients
+    quantity: 1
+    unit: l
+    item: vegetable broth
+    grams: 934.1
+    milliliters: 1000
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 50 g Parmesan, finely grated
+    group: Main ingredients
+    quantity: 50
+    unit: g
+    item: Parmesan
+    note: finely grated
+    grams: 50
+    fdcId: 173431
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 pinch salt
+    group: Pantry staples
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 545
+    energyKj: 2280
+    protein_g: 16.5
+    fat_g: 18.5
+    satFat_g: 6.2
+    carbs_g: 80.2
+    fiber_g: 4.1
+    sugar_g: 8
+    sodium_mg: 1059
+    availableCarb_g: 76
+  glycemic:
+    gi: 63
+    gl: 48
+    giBand: medium
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 88
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.31
+  balance:
+    score: 5
+    band: moderate
+    nrf: 35.4
+    nr: 49.7
+    lim: 14.4
+    penalties:
+      satFat: 5.7
+      freeSugar: 0.2
+      sodium: 8.4
+    coverage: 1
+    energySources:
+      - name: "brown arborio rice"
+        pct: 53
+      - name: "extra virgin olive oil"
+        pct: 11
+      - name: "ricotta"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 146
+    vitA: 80
+    copper: 54
+    vitB6: 37
+    magnesium: 37
+    pantothenicAcid: 35
+    phosphorus: 35
+    thiamin: 34
+    riboflavin: 31
+    niacin: 30
+    vitE: 29
+    zinc: 26
+    calcium: 23
+    vitB12: 20
+    potassium: 20
+    vitC: 17
+    iron: 17
+    selenium: 11
+    folate: 10
+  processing:
+    minimallyProcessedPct: 74.3
+    ultraProcessedPct: 4.2
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 14.469
+    ratios:
+      oligos: 11.384
+      fructose: 0.089
+      polyols: 5.969
+      lactose: 0.113
+    perServing:
+      fructan_g: 2.084
+      gos_g: 0.209
+      excessFructose_g: 0.013
+      lactose_g: 0.113
+      sorbitol_g: 0
+      mannitol_g: 1.194
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Preheat the oven to 180 °C.
+2. Wash the squash, cut it into large pieces and put them in a roasting tin.
+3. Peel the garlic and add it to the tin next to the squash.
+4. Drizzle with 1 tablespoon of olive oil, season with salt and pepper and roast for 20–30 minutes, until the squash is completely soft.
+5. Heat the broth in a saucepan.
+6. Meanwhile heat the remaining 1 tablespoon of olive oil in a deep frying pan. Peel the onion and chop it finely.
+7. Soften the onion, then add the rice and toast it until translucent.
+8. Pour in 100 ml of the broth and the lemon juice and let it bubble away.
+9. Turn the heat down to medium.
+10. Add the hot broth to the rice gradually, only as much as just covers it each time. When the rice has absorbed the liquid, add the next ladleful. Keep going until the rice is al dente; brown rice takes about 40 minutes.
+11. Blend the roasted squash and garlic with the ricotta and the plant cream until you have a creamy purée.
+12. Stir the squash purée into the cooked rice.
+13. Add the finely grated Parmesan, stir, and season with salt and pepper to taste.
+14. The risotto should be soft and loose, spreading gently on the plate.
+
+## Tips
+
+- The secret of a perfect risotto is constant stirring and adding the broth gradually, which makes it really creamy.

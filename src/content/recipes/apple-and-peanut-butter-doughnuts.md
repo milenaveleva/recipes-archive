@@ -1,0 +1,173 @@
+---
+title: Apple and Peanut Butter "Doughnuts"
+description: "Cored apple rings spread with peanut butter and topped with honey, cinnamon and crunchy granola: a quick, no-cook fruity snack."
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13296_1787742152763_apple-peanut-butter-donut-rings_c83cc956.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13296-almas-mogyorovajas-fankok-gyuemoelcsoes-tizorai
+author: Kifli Kukták
+servings: 2
+prepTime: PT5M
+totalTime: PT5M
+cuisine: International
+course: Snack
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 1 large apple
+    group: Ingredients
+    quantity: 1
+    unit: large
+    item: apple
+    grams: 220
+    fdcId: 171688
+    matchConfidence: high
+    cooking: raw
+  - raw: 3 tbsp peanut butter
+    group: Ingredients
+    quantity: 3
+    unit: tbsp
+    item: peanut butter
+    grams: 48.4
+    milliliters: 44.3604
+    fdcId: 172470
+    matchConfidence: medium
+    cooking: raw
+  - raw: 3 tbsp granola
+    group: Ingredients
+    quantity: 3
+    unit: tbsp
+    item: granola
+    grams: 25
+    milliliters: 44.3604
+    fdcId: 9000147
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 pinch ground cinnamon
+    group: Ingredients
+    quantity: 1
+    unit: pinch
+    item: ground cinnamon
+    grams: 0.2
+    milliliters: 0.3080575
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp honey
+    group: Ingredients
+    quantity: 1
+    unit: tsp
+    item: honey
+    grams: 7.1
+    milliliters: 4.92892
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 275
+    energyKj: 1153
+    protein_g: 7.1
+    fat_g: 16.6
+    satFat_g: 3.4
+    carbs_g: 29.1
+    fiber_g: 5.2
+    sugar_g: 18.6
+    sodium_mg: 17
+    availableCarb_g: 23.1
+  glycemic:
+    gi: 47
+    gl: 11
+    giBand: low
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 63
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.1
+    band: neutral
+    method: fii v5
+  balance:
+    score: 3
+    band: low
+    nrf: 21.1
+    nr: 30.9
+    lim: 9.9
+    penalties:
+      satFat: 6.2
+      freeSugar: 3.4
+      sodium: 0.3
+    coverage: 1
+    energySources:
+      - name: "peanut butter"
+        pct: 53
+      - name: "granola"
+        pct: 23
+      - name: "apple"
+        pct: 21
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    niacin: 20
+    manganese: 20
+    vitE: 16
+    magnesium: 15
+    copper: 15
+  processing:
+    minimallyProcessedPct: 77.3
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 28.666
+    ratios:
+      oligos: 0.682
+      fructose: 26.675
+      polyols: 1.65
+      lactose: 0
+    perServing:
+      fructan_g: 0.166
+      gos_g: 0.038
+      excessFructose_g: 4.001
+      lactose_g: 0
+      sorbitol_g: 0.33
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Wash the apple well, pat it dry and cut it into round slices about 1 cm thick.
+2. Cut the core out of the middle of each apple ring (for example with a round cutter or apple corer) to get doughnut-shaped rings.
+3. Spread the tops of the apple rings evenly with the peanut butter.
+4. Drizzle thinly with honey, then sprinkle with a pinch of ground cinnamon and the crunchy granola.
+
+## Tips
+
+- For a school snack, they are best made just before leaving in the morning. You can slow the browning of the apple by brushing the rings with a few drops of fresh lemon juice after slicing.

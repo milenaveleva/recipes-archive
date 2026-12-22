@@ -1,0 +1,225 @@
+---
+title: Apple Pie with Meringue
+description: A sponge base spread with apricot jam and topped with a cinnamon-scented apple, raisin and almond filling under a golden, torched meringue.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12302_1777208053237_apple-cake-with-meringue_ff40a637.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12302-almas-pite-habbal
+author: Kifli Kukták
+servings: 12
+prepTime: PT20M
+cookTime: PT25M
+totalTime: PT45M
+cuisine: Hungarian
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 500 g apples
+    quantity: 500
+    unit: g
+    item: apples
+    grams: 500
+    fdcId: 171688
+    matchConfidence: high
+    cooking: boiled
+  - raw: 220 g honey
+    quantity: 220
+    unit: g
+    item: honey
+    grams: 220
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: 60 g vanilla custard powder
+    quantity: 60
+    unit: g
+    item: vanilla custard powder
+    grams: 60
+    fdcId: 169698
+    matchConfidence: medium
+    cooking: boiled
+    proxyOk: true
+  - raw: 1 tsp vanilla extract
+    quantity: 1
+    unit: tsp
+    item: vanilla extract
+    grams: 4.2
+    milliliters: 4.92892
+    fdcId: 173471
+    matchConfidence: high
+    cooking: boiled
+  - raw: 50 g raisins
+    quantity: 50
+    unit: g
+    item: raisins
+    grams: 50
+    fdcId: 168165
+    matchConfidence: high
+    cooking: boiled
+  - raw: 50 g flaked almonds
+    quantity: 50
+    unit: g
+    item: flaked almonds
+    grams: 50
+    fdcId: 83140870
+    matchConfidence: high
+    cooking: raw
+  - raw: 3 tbsp apricot jam
+    quantity: 3
+    unit: tbsp
+    item: apricot jam
+    grams: 60
+    milliliters: 44.3604
+    fdcId: 170645
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 whole-wheat sponge base (about 28 cm, 200 g)
+    quantity: 1
+    item: whole-wheat sponge base
+    note: about 28 cm, 200 g
+    grams: 200
+    fdcId: 82007340
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+  - raw: juice of 1/2 lemon
+    quantity: 0.5
+    item: juice of lemon
+    grams: 20
+    fdcId: 167747
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 pinch ground cinnamon
+    quantity: 1
+    unit: pinch
+    item: ground cinnamon
+    grams: 0.2
+    milliliters: 0.3080575
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 3 egg whites
+    quantity: 3
+    item: egg whites
+    grams: 99
+    fdcId: 172183
+    matchConfidence: high
+    cooking: raw
+  - raw: 500 ml water
+    quantity: 500
+    unit: ml
+    item: water
+    grams: 500.9
+    milliliters: 500
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 217
+    energyKj: 908
+    protein_g: 4
+    fat_g: 3.4
+    satFat_g: 0.4
+    carbs_g: 45.3
+    fiber_g: 3.1
+    sugar_g: 25.4
+    sodium_mg: 101
+    availableCarb_g: 41.8
+  glycemic:
+    gi: 56
+    gl: 23
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 54
+  nutriScore:
+    grade: C
+    points: 8
+    category: general
+    version: "2023"
+    coverage: 0.96
+  inflammation:
+    score: 0.6
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: 2.6
+    nr: 22
+    lim: 19.4
+    penalties:
+      satFat: 0.9
+      freeSugar: 16.5
+      sodium: 2
+    coverage: 0.85
+    energySources:
+      - name: "whole-wheat sponge base"
+        pct: 30
+      - name: "honey"
+        pct: 26
+      - name: "flaked almonds"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  processing:
+    minimallyProcessedPct: 94.4
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 19.403
+    ratios:
+      oligos: 0.916
+      fructose: 17.717
+      polyols: 1.226
+      lactose: 0.006
+    perServing:
+      fructan_g: 0.17
+      gos_g: 0.07
+      excessFructose_g: 2.658
+      lactose_g: 0.006
+      sorbitol_g: 0.245
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Peel and core the apples and cut them into roughly 1.5 cm cubes.
+2. Pour 500 ml water into a large pan, add 150 g of the honey and warm it over a medium heat to about 38–40 °C. Take out 150 ml, whisk it with the custard powder until smooth, then pour it back into the pan. Bring to the boil, stirring constantly, then lower the heat.
+3. Add the apple cubes, the vanilla and the cinnamon. Cook over a low heat for about 10 minutes. Pour in the lemon juice, stir, and keep cooking until the apples are soft. If the mixture is too thick, add a little water.
+4. When the apples are soft, stir in the raisins and almonds. Take off the heat and leave to cool.
+5. Put the sponge base into a 28 cm cake tin and spread the top with apricot jam. Smooth the apple filling over it, then chill in the fridge.
+6. Whisk the egg whites with the remaining 70 g honey to stiff peaks. Spread the meringue over the top of the cake with a spatula. Brown the top with a kitchen torch, or briefly under a hot oven grill, until golden.
+
+## Tips
+
+- You will need a 28 cm cake tin and a spatula.

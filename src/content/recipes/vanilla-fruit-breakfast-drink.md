@@ -1,0 +1,183 @@
+---
+title: Vanilla Fruit Breakfast Drink
+description: Banana, orange and carrot blended with almond milk, vanilla and a scoop of protein powder.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_10263_1775305814037_vanilla-fruit-breakfast-smoothie_02993595.png
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/10263-vanilias-gyuemoelcsoes-reggeli-ital
+  kcalPerServing: 325
+author: Kifli Kukták
+servings: 1
+prepTime: PT10M
+totalTime: PT10M
+cuisine: International
+course: Drink
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 1 ripe banana
+    group: Main ingredients
+    quantity: 1
+    item: ripe banana
+    grams: 81
+    fdcId: 173944
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 1 orange
+    group: Main ingredients
+    quantity: 1
+    item: orange
+    grams: 130
+    fdcId: 169918
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 1 carrot
+    group: Main ingredients
+    quantity: 1
+    item: carrot
+    grams: 61
+    fdcId: 170393
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 1 tsp ground vanilla
+    group: Main ingredients
+    quantity: 1
+    unit: tsp
+    item: ground vanilla
+    grams: 3
+    milliliters: 4.92892
+    fdcId: 173471
+    matchConfidence: high
+    cooking: raw
+    proxyOk: true
+  - raw: 20 g protein powder
+    group: Main ingredients
+    quantity: 20
+    unit: g
+    item: protein powder
+    grams: 20
+    fdcId: 9000117
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+  - raw: 475 ml almond milk, unsweetened
+    group: Main ingredients
+    quantity: 475
+    unit: ml
+    item: almond milk
+    note: unsweetened
+    grams: 475
+    milliliters: 475
+    fdcId: 9000101
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 311
+    energyKj: 1300
+    protein_g: 19.8
+    fat_g: 6.5
+    satFat_g: 0.5
+    carbs_g: 46.9
+    fiber_g: 7.9
+    sugar_g: 28.9
+    sodium_mg: 579
+    availableCarb_g: 39
+  glycemic:
+    gi: 46
+    gl: 18
+    giBand: low
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 53
+  nutriScore:
+    grade: B
+    points: 1
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 8
+    band: high
+    nrf: 85.8
+    nr: 98.7
+    lim: 12.9
+    penalties:
+      satFat: 0.8
+      freeSugar: 4
+      sodium: 8.1
+    coverage: 1
+    energySources:
+      - name: "protein powder"
+        pct: 24
+      - name: "ripe banana"
+        pct: 23
+      - name: "almond milk"
+        pct: 23
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 77
+    vitA: 58
+    iron: 36
+    vitB6: 27
+    copper: 27
+    manganese: 23
+    vitE: 20
+    magnesium: 20
+    potassium: 17
+    thiamin: 16
+    pantothenicAcid: 16
+    riboflavin: 15
+    folate: 14
+    niacin: 13
+    calcium: 10
+  processing:
+    minimallyProcessedPct: 53.3
+    ultraProcessedPct: 46.7
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 4.125
+    ratios:
+      oligos: 3.076
+      fructose: 1.487
+      polyols: 0.611
+      lactose: 0
+    perServing:
+      fructan_g: 0.597
+      gos_g: 0.076
+      excessFructose_g: 0.223
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0.122
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Peel the orange, and slice the banana and the carrot.
+2. Put everything into the blender and blend thoroughly until creamy.

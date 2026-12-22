@@ -1,0 +1,156 @@
+---
+title: Cinnamon Shortbread Biscuits
+description: Fragrant, crumbly cinnamon biscuits made with whole-wheat flour, rolled thin and cut into rounds.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12477_1777215633885_cinnamon-butter-cookies_1e06d267.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12477-fahejas-vajas-keksz-illatos-es-omlos-hazi-suetemeny
+author: Kifli Kukták
+servings: 30
+prepTime: PT20M
+cookTime: PT10M
+totalTime: PT30M
+cuisine: International
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 200 g whole-wheat flour
+    quantity: 200
+    unit: g
+    item: whole-wheat flour
+    grams: 200
+    fdcId: 89000111
+    matchConfidence: high
+    cooking: baked
+  - raw: 11 tbsp extra virgin olive oil
+    quantity: 11
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 148.5
+    milliliters: 162.6548
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 75 g whole-wheat flour
+    quantity: 75
+    unit: g
+    item: whole-wheat flour
+    grams: 75
+    fdcId: 89000111
+    matchConfidence: high
+    cooking: baked
+  - raw: 60 g honey
+    quantity: 60
+    unit: g
+    item: honey
+    grams: 60
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp ground cinnamon
+    quantity: 1
+    unit: tsp
+    item: ground cinnamon
+    grams: 2.6
+    milliliters: 4.92892
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 82
+    energyKj: 341
+    protein_g: 1.2
+    fat_g: 5.2
+    satFat_g: 0.7
+    carbs_g: 8.3
+    fiber_g: 1
+    sugar_g: 1.8
+    sodium_mg: 0
+    availableCarb_g: 7.3
+  glycemic:
+    gi: 68
+    gl: 5
+    giBand: medium
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 100
+  nutriScore:
+    grade: C
+    points: 10
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.2
+    band: neutral
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 12.7
+    nr: 21.1
+    lim: 8.4
+    penalties:
+      satFat: 4.4
+      freeSugar: 4
+      sodium: 0
+    coverage: 1
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 54
+      - name: "whole-wheat flour"
+        pct: 39
+      - name: "honey"
+        pct: 7
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.911
+    ratios:
+      oligos: 0.436
+      fructose: 0.692
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.098
+      gos_g: 0.032
+      excessFructose_g: 0.104
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Sift the flours together with the cinnamon. Add the honey and olive oil and knead into a smooth, slightly sticky dough. Shape it into a ball, wrap it in cling film and chill for at least two hours, or overnight.
+2. Knead the chilled dough lightly by hand on a floured surface, then roll it out about 5 mm thick. If you have a patterned rolling pin, roll over the dough with it at the end. Cut out 6 cm rounds; a biscuit stamp works too, as the dough keeps its pattern after baking. Place the rounds on a baking sheet lined with baking paper, leaving a little space between them.
+3. Bake in an oven preheated to 180 °C for about 10 minutes. Leave the biscuits on the tray for 5 more minutes, then move them to a rack to cool completely.

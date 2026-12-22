@@ -1,0 +1,261 @@
+---
+title: Italian Baked Aubergine Balls in Tomato Sauce (Polpette di Melanzane)
+description: Tender roasted-aubergine balls bound with breadcrumbs, egg and Parmesan, baked in a garlicky tomato sauce under melting mozzarella and fresh basil.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_14044_1790226239177_italian-baked-eggplant-meatballs_48a82d71.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/14044-olasz-suelt-padlizsangolyok-paradicsommartasban-polpette-di-melanzane
+author: Kifli Kukták
+servings: 4
+prepTime: PT20M
+cookTime: PT30M
+totalTime: PT50M
+cuisine: Italian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 800 g aubergines
+    group: Aubergine balls
+    quantity: 800
+    unit: g
+    item: aubergines
+    grams: 800
+    fdcId: 169228
+    matchConfidence: high
+    cooking: baked
+  - raw: 120 g whole-wheat breadcrumbs
+    group: Aubergine balls
+    quantity: 120
+    unit: g
+    item: whole-wheat breadcrumbs
+    grams: 120
+    fdcId: 9000124
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 egg
+    group: Aubergine balls
+    quantity: 1
+    item: egg
+    grams: 50
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 3 cloves garlic
+    group: Aubergine balls
+    quantity: 3
+    unit: cloves
+    item: garlic
+    grams: 9
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tsp dried oregano
+    group: Aubergine balls
+    quantity: 1
+    unit: tsp
+    item: dried oregano
+    grams: 1
+    milliliters: 4.92892
+    fdcId: 171328
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp salt
+    group: Aubergine balls
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp ground black pepper
+    group: Aubergine balls
+    quantity: 1
+    unit: tsp
+    item: ground black pepper
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: baked
+  - raw: 3 tbsp extra virgin olive oil
+    group: Aubergine balls
+    quantity: 3
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 40.5
+    milliliters: 44.3604
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 400 g canned chopped tomatoes
+    group: Tomato sauce and cheese
+    quantity: 400
+    unit: g
+    item: canned chopped tomatoes
+    grams: 400
+    fdcId: 170501
+    matchConfidence: high
+    cooking: baked
+  - raw: 125 g mozzarella
+    group: Tomato sauce and cheese
+    quantity: 125
+    unit: g
+    item: mozzarella
+    grams: 125
+    fdcId: 96164820
+    matchConfidence: high
+    cooking: baked
+  - raw: 60 g Parmesan
+    group: Tomato sauce and cheese
+    quantity: 60
+    unit: g
+    item: Parmesan
+    grams: 60
+    fdcId: 170848
+    matchConfidence: medium
+    cooking: baked
+  - raw: 20 g basil, fresh
+    group: Tomato sauce and cheese
+    quantity: 20
+    unit: g
+    item: basil
+    note: fresh
+    grams: 20
+    fdcId: 172232
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 449
+    energyKj: 1879
+    protein_g: 22.5
+    fat_g: 23.5
+    satFat_g: 4.5
+    carbs_g: 40.7
+    fiber_g: 11.1
+    sugar_g: 13.8
+    sodium_mg: 1229
+    availableCarb_g: 29.4
+  glycemic:
+    gi: 45
+    gl: 13
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 58
+  nutriScore:
+    grade: B
+    points: 2
+    category: general
+    version: "2023"
+    coverage: 0.92
+  inflammation:
+    score: -1.1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.25
+  balance:
+    score: 5
+    band: moderate
+    nrf: 35.2
+    nr: 53.3
+    lim: 18.1
+    penalties:
+      satFat: 5.4
+      freeSugar: 0.8
+      sodium: 11.9
+    coverage: 0.92
+    energySources:
+      - name: "whole-wheat breadcrumbs"
+        pct: 26
+      - name: "extra virgin olive oil"
+        pct: 20
+      - name: "mozzarella"
+        pct: 18
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 79
+    copper: 55
+    vitK: 38
+    selenium: 37
+    calcium: 34
+    vitE: 32
+    thiamin: 29
+    niacin: 29
+    vitB6: 28
+    pantothenicAcid: 26
+    phosphorus: 25
+    riboflavin: 24
+    magnesium: 24
+    iron: 21
+    potassium: 21
+    folate: 20
+    zinc: 19
+    vitC: 16
+    choline: 13
+  processing:
+    minimallyProcessedPct: 36.4
+    ultraProcessedPct: 25.8
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 4.693
+    ratios:
+      oligos: 2.754
+      fructose: 2.103
+      polyols: 1.1
+      lactose: 0.225
+    perServing:
+      fructan_g: 0.525
+      gos_g: 0.094
+      excessFructose_g: 0.315
+      lactose_g: 0.225
+      sorbitol_g: 0.22
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Preheat the oven to 200 °C. Wash the aubergines, halve them lengthwise and score the flesh in a criss-cross pattern. Brush with a little olive oil, salt lightly and place cut side down on a baking tray lined with baking paper. Roast for 25–30 minutes, until completely soft inside.
+2. Leave the roasted aubergines to cool slightly, then scoop the soft flesh into a bowl with a spoon. Chop it to a pulp with a fork or knife; if it is too wet, press out the excess liquid in a sieve.
+3. Add the breadcrumbs, the egg, half of the grated Parmesan, one finely crushed garlic clove, half of the dried oregano, and salt and pepper to the aubergine pulp. Knead into an even, mouldable mixture and shape it into walnut-sized balls.
+4. Heat 2 tablespoons of olive oil in a frying pan, add the remaining 2 chopped garlic cloves and fry for half a minute. Add the chopped tomatoes, the rest of the oregano, salt and pepper and simmer gently for 5 minutes. Stir in half of the chopped fresh basil.
+5. Pour the thick tomato sauce into a medium baking dish and arrange the aubergine balls evenly in it.
+6. Tear the mozzarella over the top, sprinkle with the remaining grated Parmesan and drizzle with a few drops of olive oil.
+7. Bake at 200 °C for 20–25 minutes, until the balls are cooked through, the sauce is bubbling and the mozzarella is golden on top. Scatter with fresh basil leaves and serve with crusty whole-wheat bread.
+
+## Tips
+
+- If the aubergine mixture is too soft to shape, add another 1–2 tablespoons of breadcrumbs.
+- It is a light vegetarian one-dish meal on its own, but also a perfect family dinner tossed with whole-wheat spaghetti or penne.

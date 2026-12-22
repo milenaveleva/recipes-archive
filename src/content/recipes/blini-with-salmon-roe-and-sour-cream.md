@@ -1,0 +1,239 @@
+---
+title: Blini with Salmon Roe and Sour Cream
+description: Light yeasted buckwheat blini, pan-fried and served warm with sour cream, salmon roe, lemon and fresh dill.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12284_1777207189316_bliny-with-caviar-and-sour-cream_e131700d.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12284-blini-kaviarral-es-tejfoellel
+author: Kifli Kukták
+servings: 5
+prepTime: PT1H15M
+cookTime: PT15M
+totalTime: PT1H30M
+cuisine: Russian
+course: Appetizer
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 120 g whole-wheat flour
+    quantity: 120
+    unit: g
+    item: whole-wheat flour
+    grams: 120
+    fdcId: 89000111
+    matchConfidence: high
+    cooking: fried
+  - raw: 120 g buckwheat flour
+    quantity: 120
+    unit: g
+    item: buckwheat flour
+    grams: 120
+    fdcId: 89000161
+    matchConfidence: high
+    cooking: fried
+  - raw: 10 g fresh yeast
+    quantity: 10
+    unit: g
+    item: fresh yeast
+    grams: 10
+    fdcId: 83170379
+    matchConfidence: high
+    cooking: fried
+  - raw: 240 ml oat milk, unsweetened
+    quantity: 240
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 247
+    milliliters: 240
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 egg
+    quantity: 1
+    item: egg
+    grams: 50
+    fdcId: 171287
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tbsp sunflower oil, for the pan
+    quantity: 1
+    unit: tbsp
+    item: sunflower oil
+    note: for the pan
+    grams: 13.6
+    milliliters: 14.7868
+    fdcId: 81014026
+    matchConfidence: high
+    eatenFraction: 0.7
+    cooking: fried
+  - raw: 100 g plant-based sour cream
+    quantity: 100
+    unit: g
+    item: plant-based sour cream
+    grams: 100
+    fdcId: 82019693
+    matchConfidence: medium
+    cooking: raw
+  - raw: 100 g salmon roe
+    quantity: 100
+    unit: g
+    item: salmon roe
+    grams: 100
+    fdcId: 81010140
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 lemon, zest and juice
+    quantity: 1
+    item: lemon
+    note: zest and juice
+    grams: 50
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 10 g dill, fresh
+    quantity: 10
+    unit: g
+    item: dill
+    note: fresh
+    grams: 10
+    fdcId: 172233
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 pinches black pepper
+    quantity: 2
+    unit: pinches
+    item: black pepper
+    grams: 0.3
+    milliliters: 0.616115
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1.5 tsp salt
+    quantity: 1.5
+    unit: tsp
+    item: salt
+    grams: 9
+    milliliters: 7.39338
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: fried
+nutrition:
+  perServing:
+    energyKcal: 280
+    energyKj: 1172
+    protein_g: 16
+    fat_g: 8
+    satFat_g: 1.2
+    carbs_g: 38.5
+    fiber_g: 4
+    sugar_g: 2.8
+    sodium_mg: 910
+    availableCarb_g: 34.5
+  glycemic:
+    gi: 63
+    gl: 22
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 54
+  nutriScore:
+    grade: C
+    points: 4
+    category: general
+    version: "2023"
+    coverage: 0.99
+  inflammation:
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.01
+  balance:
+    score: 5
+    band: moderate
+    nrf: 33.6
+    nr: 50.2
+    lim: 16.5
+    penalties:
+      satFat: 2.2
+      freeSugar: 0.2
+      sodium: 14.1
+    coverage: 0.99
+    energySources:
+      - name: "whole-wheat flour"
+        pct: 29
+      - name: "buckwheat flour"
+        pct: 28
+      - name: "salmon roe"
+        pct: 18
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    magnesium: 25
+    vitE: 21
+    iron: 17
+    vitA: 10
+  processing:
+    minimallyProcessedPct: 89
+    ultraProcessedPct: 11
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.717
+    ratios:
+      oligos: 1.587
+      fructose: 0.073
+      polyols: 0.15
+      lactose: 0.036
+    perServing:
+      fructan_g: 0.32
+      gos_g: 0.155
+      excessFructose_g: 0.011
+      lactose_g: 0.036
+      sorbitol_g: 0.008
+      mannitol_g: 0.022
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Separate the egg into yolk and white.
+2. Crumble the yeast into the lukewarm milk in a small bowl and stir.
+3. In the bowl of a food processor, mix the two flours, a pinch of pepper and the salt. Add the egg yolk and the yeasted milk. Knead on a medium speed for about 5 minutes until completely smooth. Cover with a clean tea towel and leave to rise in a warm place for 1 hour.
+4. Whisk the egg white to stiff peaks, then gently fold it into the risen batter.
+5. Lightly grease a heavy frying pan with oil and heat it over a medium heat. Spoon in the batter to make small pancakes about 5 cm across. Cook for 1–2 minutes on each side until golden brown.
+6. Serve the warm blini with a spoonful of sour cream, salmon roe, a slice of lemon and fresh dill. Sprinkle with grated lemon zest and the remaining freshly ground pepper.
+
+## Tips
+
+- The milk must not be too hot when you add the yeast, or the heat will kill it.
+- A cast-iron pan is best for cooking blini.
+- Use a good-quality thick sour cream for serving.
+- The salmon roe can be replaced with slices of smoked salmon.

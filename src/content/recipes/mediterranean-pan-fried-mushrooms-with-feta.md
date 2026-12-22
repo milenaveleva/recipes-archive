@@ -1,0 +1,229 @@
+---
+title: Mediterranean Pan-Fried Mushrooms with Feta
+description: Golden pan-fried mushrooms with zucchini and cherry tomatoes, seasoned with oregano and finished with crumbled feta. A quick, juicy vegetarian dinner.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13056_1784905362248_mediterranean-sauteed-mushrooms-with-zucchini-and-feta_3334a19f.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13056-mediterran-serpenyos-gomba-fetaval-koennyu-vacsora
+author: Kifli Kukták
+servings: 2
+cuisine: Mediterranean
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 400 g white mushrooms
+    group: Main ingredients
+    quantity: 400
+    unit: g
+    item: white mushrooms
+    grams: 400
+    fdcId: 88680485
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 zucchini
+    group: Main ingredients
+    quantity: 1
+    item: zucchini
+    grams: 200
+    fdcId: 169291
+    matchConfidence: medium
+    cooking: fried
+  - raw: 150 g feta cheese
+    group: Main ingredients
+    quantity: 150
+    unit: g
+    item: feta cheese
+    grams: 150
+    fdcId: 87000108
+    matchConfidence: high
+    cooking: raw
+  - raw: 200 g cherry tomatoes
+    group: Main ingredients
+    quantity: 200
+    unit: g
+    item: cherry tomatoes
+    grams: 200
+    fdcId: 84009190
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 tbsp extra virgin olive oil
+    group: Seasonings
+    quantity: 2
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 cloves garlic
+    group: Seasonings
+    quantity: 2
+    unit: cloves
+    item: garlic
+    grams: 6
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tsp dried oregano
+    group: Seasonings
+    quantity: 1
+    unit: tsp
+    item: dried oregano
+    grams: 1
+    milliliters: 4.92892
+    fdcId: 171328
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 pinch salt
+    group: Seasonings
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 pinch ground black pepper
+    group: Seasonings
+    quantity: 1
+    unit: pinch
+    item: ground black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: fried
+nutrition:
+  perServing:
+    energyKcal: 419
+    energyKj: 1751
+    protein_g: 19.3
+    fat_g: 30.7
+    satFat_g: 12.9
+    carbs_g: 22.6
+    fiber_g: 7.9
+    sugar_g: 6.6
+    sodium_mg: 1475
+    availableCarb_g: 14.7
+  glycemic:
+    gi: 14
+    gl: 2
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: C
+    points: 5
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.26
+  balance:
+    score: 3
+    band: low
+    nrf: 23.1
+    nr: 53.9
+    lim: 30.8
+    penalties:
+      satFat: 15.4
+      freeSugar: 0
+      sodium: 15.3
+    coverage: 1
+    energySources:
+      - name: "feta cheese"
+        pct: 48
+      - name: "extra virgin olive oil"
+        pct: 29
+      - name: "white mushrooms"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    riboflavin: 57
+    vitB12: 53
+    vitC: 45
+    vitB6: 33
+    potassium: 28
+    calcium: 26
+    phosphorus: 26
+    zinc: 25
+    pantothenicAcid: 22
+    selenium: 22
+    manganese: 18
+    vitE: 17
+    thiamin: 17
+    folate: 15
+    iron: 15
+    copper: 15
+    vitK: 14
+    magnesium: 14
+    vitA: 13
+    niacin: 10
+  processing:
+    minimallyProcessedPct: 51.6
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 7.184
+    ratios:
+      oligos: 3.397
+      fructose: 4.115
+      polyols: 1.359
+      lactose: 0.023
+    perServing:
+      fructan_g: 0.669
+      gos_g: 0.01
+      excessFructose_g: 0.617
+      lactose_g: 0.023
+      sorbitol_g: 0.072
+      mannitol_g: 0.472
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Clean the mushrooms and cut them into quarters. Wash the zucchini and cut it into half-moons. Halve the cherry tomatoes and crush the garlic.
+2. Heat the olive oil in a large frying pan over medium heat. Add the crushed garlic and the mushrooms and fry for 4–5 minutes until golden brown.
+3. Add the zucchini and the halved cherry tomatoes. Season with oregano, a pinch of salt and freshly ground black pepper. Fry for another 3–4 minutes until the vegetables soften slightly but stay crisp.
+4. Take the pan off the heat, crumble the feta over the warm vegetables and serve straight away, on its own or with fresh bread.
+
+## Tips
+
+- Serve with crusty whole-grain sourdough or pita bread for dipping.
+- Don't wash the mushrooms in water before frying; just wipe them with kitchen paper so they brown nicely.

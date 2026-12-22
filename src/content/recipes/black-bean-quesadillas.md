@@ -1,0 +1,254 @@
+---
+title: Black Bean Quesadillas
+description: Crisp whole-wheat tortillas filled with a smoky cumin black bean and sweetcorn mash and melting cheddar, served with sour cream, lime and coriander.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13860_1789585470475_black-bean-quesadilla_d99a0830.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13860-fekete-babos-quesadilla-ropogos-mexikoi-street-food
+author: Kifli Kukták
+servings: 2
+prepTime: PT10M
+cookTime: PT10M
+totalTime: PT20M
+cuisine: Mexican
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 109 g black beans, dry
+    quantity: 109
+    unit: g
+    item: black beans
+    note: dry
+    grams: 109
+    fdcId: 175186
+    matchConfidence: high
+    cooking: boiled
+  - raw: 4 whole-wheat tortillas
+    quantity: 4
+    item: whole-wheat tortillas
+    grams: 240
+    fdcId: 174081
+    matchConfidence: high
+    cooking: fried
+  - raw: 150 g cheddar cheese, grated
+    quantity: 150
+    unit: g
+    item: cheddar cheese
+    note: grated
+    grams: 150
+    fdcId: 173414
+    matchConfidence: high
+    cooking: fried
+  - raw: 150 g canned sweetcorn, drained
+    quantity: 150
+    unit: g
+    item: canned sweetcorn
+    note: drained
+    grams: 150
+    fdcId: 169214
+    matchConfidence: medium
+    cooking: fried
+    proxyOk: true
+  - raw: 1 onion
+    quantity: 1
+    item: onion
+    grams: 110
+    fdcId: 170000
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 cloves garlic
+    quantity: 2
+    unit: cloves
+    item: garlic
+    grams: 6
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tsp ground cumin
+    quantity: 1
+    unit: tsp
+    item: ground cumin
+    grams: 2.1
+    milliliters: 4.92892
+    fdcId: 170923
+    matchConfidence: medium
+    cooking: fried
+  - raw: 2 tbsp extra virgin olive oil
+    quantity: 2
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 pinch salt
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: fried
+  - raw: 150 g plant-based sour cream
+    quantity: 150
+    unit: g
+    item: plant-based sour cream
+    grams: 150
+    fdcId: 82019693
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 lime, cut into wedges (about 30 ml juice)
+    quantity: 1
+    item: lime, cut into wedges
+    note: about 30 ml juice
+    grams: 30
+    fdcId: 168156
+    matchConfidence: medium
+    cooking: raw
+  - raw: 15 g coriander, fresh
+    quantity: 15
+    unit: g
+    item: coriander
+    note: fresh
+    grams: 15
+    fdcId: 84003192
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 1099
+    energyKj: 4596
+    protein_g: 46.3
+    fat_g: 53.4
+    satFat_g: 22.4
+    carbs_g: 113
+    fiber_g: 23.8
+    sugar_g: 11
+    sodium_mg: 1498
+    availableCarb_g: 89.2
+  glycemic:
+    gi: 49
+    gl: 43
+    giBand: low
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 10
+  nutriScore:
+    grade: B
+    points: 2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.36
+  balance:
+    score: 3
+    band: low
+    nrf: 25.1
+    nr: 41.6
+    lim: 16.5
+    penalties:
+      satFat: 10.2
+      freeSugar: 0.4
+      sodium: 5.9
+    coverage: 1
+    energySources:
+      - name: "whole-wheat tortillas"
+        pct: 34
+      - name: "cheddar cheese"
+        pct: 28
+      - name: "black beans"
+        pct: 17
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 126
+    thiamin: 114
+    copper: 94
+    folate: 88
+    phosphorus: 85
+    calcium: 72
+    riboflavin: 65
+    zinc: 61
+    magnesium: 53
+    iron: 49
+    niacin: 47
+    manganese: 43
+    vitB6: 39
+    vitK: 38
+    vitA: 31
+    potassium: 28
+    vitE: 27
+    vitC: 19
+    vitB12: 19
+    pantothenicAcid: 17
+  processing:
+    minimallyProcessedPct: 31
+    ultraProcessedPct: 3.1
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 19.939
+    ratios:
+      oligos: 19.126
+      fructose: 0.059
+      polyols: 1.341
+      lactose: 0.225
+    perServing:
+      fructan_g: 3.323
+      gos_g: 1.2
+      excessFructose_g: 0.009
+      lactose_g: 0.225
+      sorbitol_g: 0.268
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Soak the black beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
+2. Finely chop the onion and garlic. Heat 1 tablespoon of olive oil in a frying pan and cook the onion over medium heat until translucent. Add the garlic and cumin and fry for 1 minute until fragrant.
+3. Add the rinsed and drained black beans and the sweetcorn. Season with salt, then mash roughly half of the beans with a fork or potato masher to get a creamy but still textured filling. Cook together for 2–3 minutes, then take off the heat.
+4. Lay a tortilla on a clean board. Sprinkle grated cheddar over one half, spoon on a quarter of the spiced bean and corn filling, cover with another layer of cheddar and fold the tortilla in half. Repeat with the remaining tortillas.
+5. Heat a dry frying pan (or one brushed with the remaining olive oil) over medium heat. Add the folded quesadillas and cook for about 2–3 minutes on each side until golden and crisp and the cheese has fully melted.
+6. Transfer the crisp quesadillas to a board and cut each into wedges. Serve hot straight away with plant-based sour cream, chopped fresh coriander and lime wedges.
+
+## Tips
+
+- If you like it hot, slice a little fresh or pickled jalapeño into the filling.
+- Brushing the outside of the tortillas thinly with olive oil before cooking makes them even crisper.

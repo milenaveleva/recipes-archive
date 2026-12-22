@@ -1,0 +1,222 @@
+---
+title: No-Bake Cheesecake with Berries
+description: A no-bake cheesecake with an oat biscuit base and a light lemon and vanilla cream cheese filling, set in the fridge and topped with summer berries.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_10321_1787929772514_berry-cheesecake_10830c73.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/10321-sajttorta-bogyos-gyuemoelcsoekkel
+author: Pataky Péter
+servings: 12
+prepTime: PT30M
+totalTime: PT30M
+cuisine: American
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 200 g oat biscuits or graham crackers
+    group: Base
+    quantity: 200
+    unit: g
+    item: oat biscuits or graham crackers
+    grams: 200
+    fdcId: 9000147
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+  - raw: 6½ tbsp extra virgin olive oil
+    group: Base
+    quantity: 6.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 90
+    milliliters: 96.1142
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp honey
+    group: Base
+    quantity: 1
+    unit: tbsp
+    item: honey
+    grams: 21.2
+    milliliters: 14.7868
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 300 ml plant-based whipping cream
+    group: Filling
+    quantity: 300
+    unit: ml
+    item: plant-based whipping cream
+    grams: 300
+    milliliters: 300
+    fdcId: 82011214
+    matchConfidence: medium
+    cooking: raw
+  - raw: 700 g plain cream cheese
+    group: Filling
+    quantity: 700
+    unit: g
+    item: plain cream cheese
+    grams: 700
+    fdcId: 173418
+    matchConfidence: high
+    cooking: raw
+  - raw: 100 g honey
+    group: Filling
+    quantity: 100
+    unit: g
+    item: honey
+    grams: 100
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 50 g plant-based sour cream
+    group: Filling
+    quantity: 50
+    unit: g
+    item: plant-based sour cream
+    grams: 50
+    fdcId: 82019693
+    matchConfidence: medium
+    cooking: raw
+  - raw: 45 ml lemon juice and the zest of 1 lemon
+    group: Filling
+    quantity: 45
+    unit: ml
+    item: lemon juice and the zest of 1 lemon
+    grams: 48
+    milliliters: 45
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp vanilla extract, to taste
+    group: Filling
+    quantity: 1
+    unit: tsp
+    item: vanilla extract
+    note: to taste
+    grams: 4.2
+    milliliters: 4.92892
+    fdcId: 173471
+    matchConfidence: high
+    cooking: raw
+  - raw: 300 g mixed berries
+    group: Fruit
+    quantity: 300
+    unit: g
+    item: mixed berries
+    grams: 300
+    fdcId: 9000167
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 437
+    energyKj: 1829
+    protein_g: 7.9
+    fat_g: 35.7
+    satFat_g: 14.2
+    carbs_g: 22.7
+    fiber_g: 2.6
+    sugar_g: 15.2
+    sodium_mg: 203
+    availableCarb_g: 20.1
+  glycemic:
+    gi: 52
+    gl: 10
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 41
+  nutriScore:
+    grade: D
+    points: 16
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.1
+    band: neutral
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -0.1
+    nr: 23.1
+    lim: 23.2
+    penalties:
+      satFat: 16.2
+      freeSugar: 4.9
+      sodium: 2
+    coverage: 1
+    energySources:
+      - name: "plain cream cheese"
+        pct: 46
+      - name: "oat biscuits or graham crackers"
+        pct: 19
+      - name: "extra virgin olive oil"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitE: 23
+    vitA: 21
+    manganese: 12
+    riboflavin: 11
+  processing:
+    minimallyProcessedPct: 25.5
+    ultraProcessedPct: 9.1
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 5.436
+    ratios:
+      oligos: 0.738
+      fructose: 4.024
+      polyols: 0
+      lactose: 2.087
+    perServing:
+      fructan_g: 0.05
+      gos_g: 0.116
+      excessFructose_g: 0.604
+      lactose_g: 2.087
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. For the base, warm the olive oil with the honey and crush the biscuits, then mix them together and press into the bottom of a lined tin. Chill.
+2. For the filling, beat the room-temperature cream cheese thoroughly with the honey, vanilla and plant-based sour cream, then add the lemon juice and zest.
+3. Whip the ice-cold plant-based cream to stiff peaks, then fold it gently into the cream cheese mixture.
+4. Spread the filling over the cold biscuit base with a spatula, cover with cling film and chill for at least 6 hours.
+5. Top with the berries before serving.
+
+## Tips
+
+- Serve it plain or with summer fruit.

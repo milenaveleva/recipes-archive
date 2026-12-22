@@ -1,0 +1,253 @@
+---
+title: Breaded Celeriac Schnitzel with Tartare Sauce
+description: Thick celeriac slices par-boiled, coated in whole-wheat flour, egg and crumbs and fried until golden, served with a quick yogurt tartare sauce.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13735_1789167858201_crispy-breaded-celeriac-with-tartar-sauce_9ab4c656.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13735-rantott-zeller-kivuel-ropogos-beluel-puha-oszi-foetel
+author: Kifli Kukták
+servings: 4
+prepTime: PT15M
+cookTime: PT20M
+totalTime: PT35M
+cuisine: Hungarian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 800 g celeriac
+    group: Breaded celeriac
+    quantity: 800
+    unit: g
+    item: celeriac
+    grams: 800
+    fdcId: 170400
+    matchConfidence: high
+    cooking: fried
+  - raw: 150 g whole-wheat flour, for coating
+    group: Breaded celeriac
+    quantity: 150
+    unit: g
+    item: whole-wheat flour
+    note: for coating
+    grams: 150
+    fdcId: 790085
+    matchConfidence: high
+    eatenFraction: 0.4
+    cooking: fried
+  - raw: 2 eggs
+    group: Breaded celeriac
+    quantity: 2
+    item: eggs
+    grams: 100
+    fdcId: 171287
+    matchConfidence: high
+    cooking: fried
+  - raw: 200 g whole-wheat breadcrumbs, for coating
+    group: Breaded celeriac
+    quantity: 200
+    unit: g
+    item: whole-wheat breadcrumbs
+    note: for coating
+    grams: 200
+    fdcId: 9000124
+    matchConfidence: medium
+    eatenFraction: 0.6
+    cooking: fried
+  - raw: 250 ml sunflower oil, for frying
+    group: Breaded celeriac
+    quantity: 250
+    unit: ml
+    item: sunflower oil
+    note: for frying
+    grams: 230
+    milliliters: 250
+    fdcId: 84006189
+    matchConfidence: high
+    eatenFraction: 0.2
+    cooking: fried
+  - raw: 1 tsp salt
+    group: Breaded celeriac
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tsp ground black pepper
+    group: Breaded celeriac
+    quantity: 1
+    unit: tsp
+    item: ground black pepper
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: fried
+  - raw: 150 g plant-based sour cream
+    group: Tartare sauce
+    quantity: 150
+    unit: g
+    item: plant-based sour cream
+    grams: 150
+    fdcId: 82019693
+    matchConfidence: medium
+    cooking: raw
+  - raw: 100 g Greek yogurt
+    group: Tartare sauce
+    quantity: 100
+    unit: g
+    item: Greek yogurt
+    grams: 100
+    fdcId: 171304
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tbsp mustard
+    group: Tartare sauce
+    quantity: 1
+    unit: tbsp
+    item: mustard
+    grams: 15.6
+    milliliters: 14.7868
+    fdcId: 172234
+    matchConfidence: high
+    cooking: raw
+  - raw: 15 ml lemon juice
+    group: Tartare sauce
+    quantity: 15
+    unit: ml
+    item: lemon juice
+    grams: 15.5
+    milliliters: 15
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 440
+    energyKj: 1842
+    protein_g: 18
+    fat_g: 18.6
+    satFat_g: 3.2
+    carbs_g: 51.8
+    fiber_g: 8.6
+    sugar_g: 6.7
+    sodium_mg: 1082
+    availableCarb_g: 38.9
+  glycemic:
+    gi: 52
+    gl: 20
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 67
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.07
+  balance:
+    score: 5
+    band: moderate
+    nrf: 37.5
+    nr: 52.6
+    lim: 15.1
+    penalties:
+      satFat: 3.6
+      freeSugar: 0.8
+      sodium: 10.7
+    coverage: 1
+    energySources:
+      - name: "whole-wheat breadcrumbs"
+        pct: 26
+      - name: "sunflower oil"
+        pct: 24
+      - name: "celeriac"
+        pct: 19
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 89
+    vitK: 75
+    vitE: 59
+    selenium: 52
+    copper: 42
+    phosphorus: 39
+    vitB6: 31
+    riboflavin: 30
+    thiamin: 29
+    pantothenicAcid: 29
+    niacin: 26
+    magnesium: 26
+    zinc: 23
+    iron: 21
+    choline: 19
+    potassium: 19
+    vitC: 18
+    calcium: 17
+    vitB12: 16
+    folate: 13
+  processing:
+    minimallyProcessedPct: 69.3
+    ultraProcessedPct: 30.1
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 14.793
+    ratios:
+      oligos: 1.942
+      fructose: 1.362
+      polyols: 12.1
+      lactose: 0.72
+    perServing:
+      fructan_g: 0.286
+      gos_g: 0.277
+      excessFructose_g: 0.204
+      lactose_g: 0.72
+      sorbitol_g: 0.44
+      mannitol_g: 4.4
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Peel the celeriac thoroughly, then cut it into even slices about 1–1.5 cm thick.
+2. Bring a large pot of water to the boil with part of the salt. Add the celeriac slices and cook for 6–8 minutes until half-tender but still holding their shape. Drain, then pat dry thoroughly with kitchen paper.
+3. Set up the classic breading station: whole-wheat flour in one shallow dish, the eggs beaten with a pinch of salt and pepper in another, and the breadcrumbs in a third.
+4. Season the dried celeriac slices lightly on both sides with salt and pepper, then dredge in flour, dip in the beaten egg and finally coat thoroughly in breadcrumbs.
+5. Heat the sunflower oil in a frying pan to a medium heat. Fry the breaded celeriac for 3–4 minutes per side until evenly golden and crisp. Drain off the excess fat on kitchen paper.
+6. In a small bowl, stir the plant-based sour cream, Greek yogurt, mustard and fresh lemon juice until smooth. Season to taste with a pinch of salt and ground black pepper.
+7. Serve the hot, crisp breaded celeriac with the homemade tartare sauce, alongside parsley potatoes or steamed brown rice.
+
+## Tips
+
+- Par-boiling is the key to perfect breaded celeriac: without it the coating would burn before the thick slices were tender.
+- Stir a little finely chopped fresh parsley or chives into the tartare sauce for extra freshness.

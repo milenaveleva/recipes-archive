@@ -1,0 +1,252 @@
+---
+title: Sicilian Stuffed Roasted Peppers
+description: Pepper halves baked with a Sicilian-style filling of breadcrumbs, parmesan, olives, capers, toasted pine nuts, garlic and parsley until crisp and golden.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13649_1788879905705_sicilian-stuffed-peppers_e4b33f0a.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13649-sziciliai-toeltoett-suelt-paprika-mediterran-izek
+author: Kifli Kukták
+servings: 4
+prepTime: PT20M
+cookTime: PT35M
+totalTime: PT55M
+cuisine: Italian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 4 red bell peppers
+    group: Peppers and filling
+    quantity: 4
+    item: red bell peppers
+    grams: 800
+    fdcId: 2258590
+    matchConfidence: high
+    cooking: baked
+  - raw: 100 g whole-wheat breadcrumbs
+    group: Peppers and filling
+    quantity: 100
+    unit: g
+    item: whole-wheat breadcrumbs
+    grams: 100
+    fdcId: 9000124
+    matchConfidence: medium
+    cooking: baked
+  - raw: 60 g parmesan
+    group: Peppers and filling
+    quantity: 60
+    unit: g
+    item: parmesan
+    grams: 60
+    fdcId: 170848
+    matchConfidence: medium
+    cooking: baked
+  - raw: 60 g black olives
+    group: Peppers and filling
+    quantity: 60
+    unit: g
+    item: black olives
+    grams: 60
+    fdcId: 86000251
+    matchConfidence: high
+    cooking: baked
+  - raw: 25 g capers
+    group: Peppers and filling
+    quantity: 25
+    unit: g
+    item: capers
+    grams: 25
+    fdcId: 172238
+    matchConfidence: high
+    cooking: baked
+  - raw: 30 g pine nuts
+    group: Peppers and filling
+    quantity: 30
+    unit: g
+    item: pine nuts
+    grams: 30
+    fdcId: 170591
+    matchConfidence: high
+    cooking: baked
+  - raw: 3 cloves garlic
+    group: Peppers and filling
+    quantity: 3
+    unit: cloves
+    item: garlic
+    grams: 9
+    fdcId: 169230
+    matchConfidence: high
+    cooking: baked
+  - raw: 20 g parsley, fresh
+    group: Peppers and filling
+    quantity: 20
+    unit: g
+    item: parsley
+    note: fresh
+    grams: 20
+    fdcId: 170416
+    matchConfidence: high
+    cooking: baked
+  - raw: 3½ tbsp extra virgin olive oil
+    group: Basics
+    quantity: 3.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 47.3
+    milliliters: 51.7538
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp salt
+    group: Basics
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp ground black pepper
+    group: Basics
+    quantity: 1
+    unit: tsp
+    item: ground black pepper
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 398
+    energyKj: 1663
+    protein_g: 13.6
+    fat_g: 25
+    satFat_g: 5
+    carbs_g: 33.4
+    fiber_g: 6.4
+    sugar_g: 10.4
+    sodium_mg: 1179
+    availableCarb_g: 25.2
+  glycemic:
+    gi: 48
+    gl: 12
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 56
+  nutriScore:
+    grade: C
+    points: 4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.7
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.22
+  balance:
+    score: 9
+    band: excellent
+    nrf: 102.4
+    nr: 122.2
+    lim: 19.9
+    penalties:
+      satFat: 6.2
+      freeSugar: 0.7
+      sodium: 12.9
+    coverage: 0.95
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 26
+      - name: "whole-wheat breadcrumbs"
+        pct: 24
+      - name: "parmesan"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 274
+    vitK: 91
+    manganese: 82
+    vitE: 45
+    vitB6: 41
+    vitA: 39
+    copper: 35
+    riboflavin: 32
+    niacin: 26
+    folate: 26
+    thiamin: 25
+    selenium: 25
+    calcium: 22
+    iron: 22
+    phosphorus: 22
+    magnesium: 20
+    pantothenicAcid: 19
+    zinc: 19
+    potassium: 13
+  processing:
+    minimallyProcessedPct: 54.1
+    ultraProcessedPct: 24.3
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 3.073
+    ratios:
+      oligos: 2.803
+      fructose: 0.167
+      polyols: 0.356
+      lactose: 0.017
+    perServing:
+      fructan_g: 0.547
+      gos_g: 0.09
+      excessFructose_g: 0.025
+      lactose_g: 0.017
+      sorbitol_g: 0.071
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Preheat the oven to 190 °C (180 °C fan). Wash the peppers, halve them lengthways, and carefully remove the seeds and membranes, keeping the stalks intact.
+2. Toast the pine nuts in a dry frying pan over low heat for 2–3 minutes until fragrant, then set aside to cool.
+3. In a mixing bowl, combine the breadcrumbs, the finely grated parmesan, the chopped olives, the rinsed and drained capers, the crushed garlic and the finely chopped parsley.
+4. Add the toasted pine nuts, the salt and freshly ground black pepper, and drizzle with 40 ml of the olive oil. Mix the filling well until it is moist and crumbly.
+5. Place the pepper halves cut side up in a lightly oiled baking tin or ovenproof dish. Spoon in the spiced Sicilian crumb filling, press it down lightly, and drizzle the tops with the remaining 10 ml of olive oil.
+6. Bake in the preheated oven for 30–35 minutes, until the peppers are soft and the parmesan crumbs on top form a crisp, golden crust. Let them rest for 5–10 minutes before serving.
+
+## Tips
+
+- In Sicily a spoonful of soaked raisins is often added to the filling, giving a pleasant sweet contrast to the salty capers and olives.
+- Serve as a vegetarian main with a crisp green salad, or as a Mediterranean side with grilled dishes.

@@ -1,0 +1,249 @@
+---
+title: Crispy Zucchini Fries with Herb Dip
+description: Zucchini batons coated in whole-wheat flour, egg and breadcrumbs, fried until golden and served with a chilled herb, lemon-zest and plant-based sour cream dip.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12322_1777208972662_zucchini-fries-with-herb-dip_f08247eb.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12322-cukkinisuelt-hasabok-zoeldfuszeres-martogatossal-ropogos-snack
+  kcalPerServing: 320
+author: Kifli Kukták
+servings: 4
+prepTime: PT30M
+cookTime: PT15M
+totalTime: PT45M
+cuisine: International
+course: Snack
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 600 g zucchini
+    group: Zucchini fries
+    quantity: 600
+    unit: g
+    item: zucchini
+    grams: 600
+    fdcId: 169291
+    matchConfidence: medium
+    cooking: fried
+  - raw: 100 g whole-wheat flour
+    group: Zucchini fries
+    quantity: 100
+    unit: g
+    item: whole-wheat flour
+    grams: 100
+    fdcId: 87004500
+    matchConfidence: medium
+    cooking: fried
+  - raw: 200 g whole-wheat breadcrumbs
+    group: Zucchini fries
+    quantity: 200
+    unit: g
+    item: whole-wheat breadcrumbs
+    grams: 200
+    fdcId: 9000124
+    matchConfidence: medium
+    cooking: fried
+  - raw: 2 eggs
+    group: Zucchini fries
+    quantity: 2
+    item: eggs
+    grams: 100
+    fdcId: 171287
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 l sunflower oil, for deep-frying (about 60 g absorbed)
+    group: Zucchini fries
+    quantity: 1
+    unit: l
+    item: sunflower oil, for deep-frying
+    note: about 60 g absorbed
+    grams: 60
+    milliliters: 1000
+    fdcId: 172338
+    matchConfidence: medium
+    cooking: fried
+  - raw: 250 g plant-based sour cream
+    group: Herb dip
+    quantity: 250
+    unit: g
+    item: plant-based sour cream
+    grams: 250
+    fdcId: 82019693
+    matchConfidence: medium
+    cooking: raw
+  - raw: 10 g chives
+    group: Herb dip
+    quantity: 10
+    unit: g
+    item: chives
+    grams: 10
+    fdcId: 169994
+    matchConfidence: high
+    cooking: raw
+  - raw: 10 g parsley, fresh
+    group: Herb dip
+    quantity: 10
+    unit: g
+    item: parsley
+    note: fresh
+    grams: 10
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+  - raw: 3 g mint, fresh
+    group: Herb dip
+    quantity: 3
+    unit: g
+    item: mint
+    note: fresh
+    grams: 3
+    fdcId: 173475
+    matchConfidence: medium
+    cooking: raw
+  - raw: grated zest of 1 lemon
+    group: Herb dip
+    quantity: 1
+    item: grated zest of lemon
+    grams: 2
+    fdcId: 167746
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp salt (most for the zucchini, a pinch for the dip)
+    group: Pantry staples
+    quantity: 1
+    unit: tsp
+    item: salt
+    note: most for the zucchini, a pinch for the dip
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 499
+    energyKj: 2087
+    protein_g: 20
+    fat_g: 22.3
+    satFat_g: 3.2
+    carbs_g: 57.3
+    fiber_g: 9.3
+    sugar_g: 8
+    sodium_mg: 992
+    availableCarb_g: 48
+  glycemic:
+    gi: 61
+    gl: 29
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 59
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 5
+    band: moderate
+    nrf: 39.3
+    nr: 52.3
+    lim: 13
+    penalties:
+      satFat: 3.2
+      freeSugar: 1.1
+      sodium: 8.6
+    coverage: 1
+    energySources:
+      - name: "whole-wheat breadcrumbs"
+        pct: 39
+      - name: "sunflower oil, for deep-frying"
+        pct: 27
+      - name: "whole-wheat flour"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 113
+    vitE: 60
+    selenium: 54
+    vitK: 52
+    copper: 48
+    thiamin: 37
+    vitC: 36
+    niacin: 33
+    vitB6: 32
+    riboflavin: 31
+    phosphorus: 30
+    magnesium: 29
+    pantothenicAcid: 26
+    zinc: 26
+    iron: 23
+    folate: 22
+    choline: 18
+    potassium: 17
+    calcium: 14
+  processing:
+    minimallyProcessedPct: 55.7
+    ultraProcessedPct: 44.3
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 6.222
+    ratios:
+      oligos: 4.586
+      fructose: 3.159
+      polyols: 0
+      lactose: 0.112
+    perServing:
+      fructan_g: 0.81
+      gos_g: 0.393
+      excessFructose_g: 0.474
+      lactose_g: 0.112
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Wash the zucchini, dry them thoroughly, then cut them into batons about 6 cm long and 1 cm wide. Salt them (use about 5 g salt) and leave to stand for 20 minutes. Then pat off the released moisture with kitchen paper.
+2. Heat plenty of oil to about 180 °C in a pan. Beat the eggs in a bowl.
+3. Toss the zucchini batons first in the flour, then in the beaten egg and finally in the breadcrumbs. Fry them straight away in the hot oil until golden brown. Lift the fries onto a plate lined with kitchen paper to soak up the excess fat.
+4. Finely chop the chives, parsley and mint. Mix them with the sour cream, the grated lemon zest and the remaining salt, then chill so the flavours can meld. (Grate only the yellow zest of the lemon; the white pith is bitter.)
+
+## Tips
+
+- For a lighter version, use Greek yogurt for the dip.

@@ -1,0 +1,239 @@
+---
+title: Zucchini and Ricotta Puff Pastry Galette
+description: A quick puff pastry galette spread with garlicky ricotta and Parmesan, topped with thin zucchini and cherry tomatoes.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13105_1786168963930_zucchini-ricotta-galette_70c9d782.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13105-cukkinis-ricottas-galette-nyari-sos-pite
+author: Kifli Kukták
+servings: 4
+prepTime: PT15M
+cookTime: PT25M
+totalTime: PT40M
+cuisine: French
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 300 g whole-wheat puff pastry
+    quantity: 300
+    unit: g
+    item: whole-wheat puff pastry
+    grams: 300
+    fdcId: 94977292
+    matchConfidence: medium
+    cooking: baked
+    proxyOk: true
+  - raw: 250 g ricotta
+    quantity: 250
+    unit: g
+    item: ricotta
+    grams: 250
+    fdcId: 170851
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 zucchini
+    quantity: 1
+    item: zucchini
+    grams: 200
+    fdcId: 169291
+    matchConfidence: medium
+    cooking: baked
+  - raw: 150 g cherry tomatoes
+    quantity: 150
+    unit: g
+    item: cherry tomatoes
+    grams: 150
+    fdcId: 84009190
+    matchConfidence: high
+    cooking: baked
+  - raw: 40 g Parmesan, grated
+    quantity: 40
+    unit: g
+    item: Parmesan
+    note: grated
+    grams: 40
+    fdcId: 170848
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 cloves garlic
+    quantity: 2
+    unit: cloves
+    item: garlic
+    grams: 6
+    fdcId: 169230
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tbsp extra virgin olive oil
+    quantity: 2
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 egg, beaten, for brushing
+    quantity: 1
+    item: egg
+    note: beaten, for brushing
+    grams: 50
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 15 g basil, fresh
+    quantity: 15
+    unit: g
+    item: basil
+    note: fresh
+    grams: 15
+    fdcId: 172232
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 pinch salt
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 pinch black pepper
+    quantity: 1
+    unit: pinch
+    item: black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 534
+    energyKj: 2234
+    protein_g: 14.7
+    fat_g: 40.5
+    satFat_g: 16.2
+    carbs_g: 30.3
+    fiber_g: 4.8
+    sugar_g: 3
+    sodium_mg: 364
+    availableCarb_g: 25.5
+  glycemic:
+    gi: 42
+    gl: 11
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: C
+    points: 7
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.11
+  balance:
+    score: 2
+    band: poor
+    nrf: 12.5
+    nr: 30.6
+    lim: 18.1
+    penalties:
+      satFat: 15.2
+      freeSugar: 0
+      sodium: 3
+    coverage: 1
+    energySources:
+      - name: "whole-wheat puff pastry"
+        pct: 57
+      - name: "ricotta"
+        pct: 18
+      - name: "extra virgin olive oil"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    riboflavin: 25
+    vitE: 24
+    calcium: 22
+    vitC: 20
+    vitK: 19
+    vitB12: 19
+    phosphorus: 18
+    selenium: 18
+    vitA: 15
+    magnesium: 15
+    pantothenicAcid: 11
+    vitB6: 11
+    iron: 11
+    potassium: 11
+    zinc: 10
+    copper: 10
+  processing:
+    minimallyProcessedPct: 18.2
+    ultraProcessedPct: 56.9
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 3.868
+    ratios:
+      oligos: 2.875
+      fructose: 1.808
+      polyols: 0
+      lactose: 0.18
+    perServing:
+      fructan_g: 0.539
+      gos_g: 0.154
+      excessFructose_g: 0.271
+      lactose_g: 0.18
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Preheat the oven to 200 °C (conventional). Line a baking tray with baking paper and unroll the puff pastry onto it.
+2. Mix the ricotta with the crushed garlic, half the grated Parmesan, a pinch of salt, black pepper and a little olive oil.
+3. Spread the ricotta over the pastry, leaving a 2–3 cm border.
+4. Slice the zucchini very thinly and halve the cherry tomatoes. Arrange them neatly on the ricotta.
+5. Fold the edges of the pastry over the filling and brush the border with the beaten egg. Sprinkle with the remaining Parmesan and drizzle with the remaining olive oil.
+6. Bake in the preheated oven for 20–25 minutes, until the pastry is golden and crisp and the vegetables are tender.
+7. Scatter with fresh basil leaves before serving and slice warm or lukewarm.
+
+## Tips
+
+- Slice the zucchini very thinly with a mandoline so it cooks through with the pastry.

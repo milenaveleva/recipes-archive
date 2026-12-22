@@ -1,0 +1,182 @@
+---
+title: Chocolate Pear Smoothie with Cashews
+description: A creamy blend of fresh pears, cashews and cardamom with soy milk, cocoa and honey.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12919_1777235366262_chocolate-pear-cashew-smoothie_8bab04d0.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12919-csokis-koertes-smoothie-kesudioval
+author: Kifli Kukták
+servings: 4
+cuisine: International
+course: Drink
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 1 l soy milk, unsweetened
+    quantity: 1
+    unit: l
+    item: soy milk
+    note: unsweetened
+    grams: 1030
+    milliliters: 1000
+    fdcId: 9000102
+    matchConfidence: high
+    cooking: raw
+  - raw: 20 g cocoa powder
+    quantity: 20
+    unit: g
+    item: cocoa powder
+    grams: 20
+    fdcId: 169593
+    matchConfidence: medium
+    cooking: raw
+  - raw: 40 g honey
+    quantity: 40
+    unit: g
+    item: honey
+    grams: 40
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 3 pears
+    quantity: 3
+    item: pears
+    grams: 500
+    fdcId: 169118
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 150 g cashews
+    quantity: 150
+    unit: g
+    item: cashews
+    grams: 150
+    fdcId: 170162
+    matchConfidence: high
+    cooking: raw
+  - raw: 3 cardamom pods
+    quantity: 3
+    item: cardamom pods
+    grams: 1
+    fdcId: 170919
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 428
+    energyKj: 1790
+    protein_g: 17.4
+    fat_g: 23.2
+    satFat_g: 4.4
+    carbs_g: 44
+    fiber_g: 6.3
+    sugar_g: 24.1
+    sodium_mg: 96
+    availableCarb_g: 35.2
+  glycemic:
+    gi: 37
+    gl: 13
+    giBand: low
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 88
+  nutriScore:
+    grade: B
+    points: 2
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.1
+    band: neutral
+    method: fii v5
+  balance:
+    score: 4
+    band: low
+    nrf: 28
+    nr: 39.4
+    lim: 11.4
+    penalties:
+      satFat: 5.1
+      freeSugar: 5.3
+      sodium: 1
+    coverage: 1
+    energySources:
+      - name: "cashews"
+        pct: 48
+      - name: "soy milk"
+        pct: 23
+      - name: "pears"
+        pct: 17
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 156
+    manganese: 62
+    magnesium: 47
+    phosphorus: 36
+    zinc: 31
+    thiamin: 27
+    vitK: 26
+    iron: 26
+    selenium: 24
+    riboflavin: 22
+    vitB6: 21
+    potassium: 19
+    folate: 18
+    pantothenicAcid: 13
+  processing:
+    minimallyProcessedPct: 76.8
+    ultraProcessedPct: 23.2
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 54.66
+    ratios:
+      oligos: 9.982
+      fructose: 35.293
+      polyols: 14.375
+      lactose: 0
+    perServing:
+      fructan_g: 0.581
+      gos_g: 2.414
+      excessFructose_g: 5.294
+      lactose_g: 0
+      sorbitol_g: 2.875
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Wash the pears, remove the cores and cut them into large pieces. (With organic pears you can leave the skin on for more fibre.)
+2. Put the pear pieces in a blender, add the cashews and the whole cardamom pods (or just their seeds for a stronger flavour), the cocoa powder and the honey, then pour in the soy milk.
+3. Blend until completely smooth and creamy.
+4. Pour into glasses and top each with a slice of fresh pear and a few roughly crushed cashews.
+
+## Tips
+
+- For an even creamier result, soak the cashews in water for 1–2 hours before using them.

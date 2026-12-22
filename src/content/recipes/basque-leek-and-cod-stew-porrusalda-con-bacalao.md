@@ -1,0 +1,240 @@
+---
+title: Basque Leek and Cod Stew (Porrusalda con Bacalao)
+description: A light, warming Basque one-pot of slowly sweated leeks, potatoes and carrots in vegetable broth, with tender cod gently steamed on top.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_14586_1792166718809_basque-cod-and-leek-stew-porrusalda_f15777be.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/14586-baszk-porehagymas-tokehal-porrusalda-con-bacalao
+author: Kifli Kukták
+servings: 4
+prepTime: PT15M
+cookTime: PT30M
+totalTime: PT45M
+cuisine: Spanish
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 500 g cod fillet
+    group: Fish and vegetables
+    quantity: 500
+    unit: g
+    item: cod fillet
+    grams: 500
+    fdcId: 95401253
+    matchConfidence: high
+    cooking: steamed
+  - raw: 3 leeks (about 450 g trimmed)
+    group: Fish and vegetables
+    quantity: 3
+    item: leeks
+    note: about 450 g trimmed
+    grams: 450
+    fdcId: 94967865
+    matchConfidence: high
+    cooking: boiled
+  - raw: 400 g potatoes
+    group: Fish and vegetables
+    quantity: 400
+    unit: g
+    item: potatoes
+    grams: 400
+    fdcId: 170026
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 carrots
+    group: Fish and vegetables
+    quantity: 2
+    item: carrots
+    grams: 120
+    fdcId: 170393
+    matchConfidence: high
+    cooking: boiled
+  - raw: 4 cloves garlic
+    group: Fish and vegetables
+    quantity: 4
+    unit: cloves
+    item: garlic
+    grams: 12
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 800 ml vegetable broth
+    group: Broth and pantry
+    quantity: 800
+    unit: ml
+    item: vegetable broth
+    grams: 747.3
+    milliliters: 800
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 3½ tbsp extra virgin olive oil
+    group: Broth and pantry
+    quantity: 3.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 47.3
+    milliliters: 51.7538
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tsp fine salt
+    group: Broth and pantry
+    quantity: 1
+    unit: tsp
+    item: fine salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 pinch ground black pepper
+    group: Broth and pantry
+    quantity: 1
+    unit: pinch
+    item: ground black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+  - raw: 15 g parsley, fresh
+    group: To serve
+    quantity: 15
+    unit: g
+    item: parsley
+    note: fresh
+    grams: 15
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 339
+    energyKj: 1420
+    protein_g: 26.4
+    fat_g: 13.1
+    satFat_g: 1.9
+    carbs_g: 31.5
+    fiber_g: 5.9
+    sugar_g: 8.2
+    sodium_mg: 1227
+    availableCarb_g: 25.5
+  glycemic:
+    gi: 46
+    gl: 12
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 69
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.7
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.21
+  balance:
+    score: 7
+    band: high
+    nrf: 49.8
+    nr: 68.5
+    lim: 18.8
+    penalties:
+      satFat: 2.8
+      freeSugar: 0.2
+      sodium: 15.7
+    coverage: 1
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 31
+      - name: "cod fillet"
+        pct: 28
+      - name: "potatoes"
+        pct: 23
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 70
+    vitC: 41
+    vitA: 35
+    vitB6: 28
+    potassium: 26
+    vitE: 21
+    copper: 20
+    magnesium: 16
+    manganese: 14
+    thiamin: 13
+    iron: 12
+    riboflavin: 10
+    niacin: 10
+  processing:
+    minimallyProcessedPct: 97.2
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 22.099
+    ratios:
+      oligos: 20.425
+      fructose: 3.049
+      polyols: 0.3
+      lactose: 0
+    perServing:
+      fructan_g: 3.956
+      gos_g: 0.129
+      excessFructose_g: 0.457
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0.06
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Wash the leeks thoroughly between the layers, then slice the white and light green parts into 1–2 cm rings. Peel and slice the carrots, and thinly slice the garlic cloves.
+2. Heat the olive oil in a heavy-based pan over medium heat. Add the garlic and leeks and sweat for 5–6 minutes with a little salt, without letting them brown, until soft and sweetly fragrant.
+3. Peel the potatoes and break them into chunks the Spanish way: cut a little way into the potato with a knife, then lever the piece off, so the released starch thickens the broth.
+4. Add the potatoes and carrots to the leeks and pour in the hot vegetable broth. Bring to the boil, then cover and simmer gently over low heat for 15–20 minutes until the potatoes and carrots are completely tender.
+5. Cut the cod into large bite-sized pieces and season lightly with ground black pepper.
+6. Lay the fish carefully on top of the simmering vegetables. Cover and steam very gently over the lowest heat for 4–5 minutes, until the fish is just cooked through, juicy and flaky.
+7. Take off the heat, sprinkle generously with finely chopped parsley, leave to rest for 2 minutes and serve piping hot in deep bowls.
+
+## Tips
+
+- Breaking the potatoes is the traditional Basque trick: the starch released along the rough edges gives the broth a silky, full body without any flour.
+- Never overcook the cod: as soon as the flesh turns opaque white and flakes easily, take it off the heat so it stays perfectly juicy.

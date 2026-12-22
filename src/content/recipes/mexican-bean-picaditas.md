@@ -1,0 +1,292 @@
+---
+title: Mexican Bean Picaditas
+description: "Crisp Veracruz street food: pinched masa cakes spread with refried black beans and topped with fresh tomato-jalapeño salsa, crumbled feta, sour cream, red onion and coriander."
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_14722_1792616782934_mexican-bean-picaditas-street-food_a8923a03.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/14722-mexikoi-babos-picaditas-ropogos-veracruzi-street-food
+author: Kifli Kukták
+servings: 4
+prepTime: PT20M
+cookTime: PT20M
+totalTime: PT40M
+cuisine: Mexican
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 350 g masa harina (corn flour)
+    group: For the cakes and the bean purée
+    quantity: 350
+    unit: g
+    item: masa harina
+    note: corn flour
+    grams: 350
+    fdcId: 2710835
+    matchConfidence: medium
+    cooking: fried
+  - raw: 109 g black beans, dry
+    group: For the cakes and the bean purée
+    quantity: 109
+    unit: g
+    item: black beans
+    note: dry
+    grams: 109
+    fdcId: 175186
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 onion
+    group: For the cakes and the bean purée
+    quantity: 1
+    item: onion
+    grams: 110
+    fdcId: 170000
+    matchConfidence: high
+    cooking: fried
+  - raw: 3 cloves garlic
+    group: For the cakes and the bean purée
+    quantity: 3
+    unit: cloves
+    item: garlic
+    grams: 9
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 4 tbsp extra virgin olive oil
+    group: For the cakes and the bean purée
+    quantity: 4
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 54
+    milliliters: 59.1472
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 400 ml lukewarm water
+    group: For the cakes and the bean purée
+    quantity: 400
+    unit: ml
+    item: lukewarm water
+    grams: 400.7
+    milliliters: 400
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 2 tsp ground cumin
+    group: Seasoning
+    quantity: 2
+    unit: tsp
+    item: ground cumin
+    grams: 4.2
+    milliliters: 9.85784
+    fdcId: 170923
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1.5 tsp fine salt
+    group: Seasoning
+    quantity: 1.5
+    unit: tsp
+    item: fine salt
+    grams: 9
+    milliliters: 7.39338
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: fried
+  - raw: 2 vine tomatoes
+    group: Toppings and serving
+    quantity: 2
+    item: vine tomatoes
+    grams: 240
+    fdcId: 170457
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 jalapeño
+    group: Toppings and serving
+    quantity: 1
+    item: jalapeño
+    grams: 20
+    fdcId: 168576
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 red onion
+    group: Toppings and serving
+    quantity: 1
+    item: red onion
+    grams: 110
+    fdcId: 170000
+    matchConfidence: high
+    cooking: raw
+  - raw: 120 g feta
+    group: Toppings and serving
+    quantity: 120
+    unit: g
+    item: feta
+    grams: 120
+    fdcId: 87000108
+    matchConfidence: medium
+    cooking: raw
+  - raw: 120 g plant-based sour cream
+    group: Toppings and serving
+    quantity: 120
+    unit: g
+    item: plant-based sour cream
+    grams: 120
+    fdcId: 82019693
+    matchConfidence: medium
+    cooking: raw
+  - raw: 15 g coriander, fresh
+    group: Toppings and serving
+    quantity: 15
+    unit: g
+    item: coriander
+    note: fresh
+    grams: 15
+    fdcId: 84003192
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 lime (juice)
+    group: Toppings and serving
+    quantity: 1
+    item: lime
+    note: juice
+    grams: 30
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 671
+    energyKj: 2808
+    protein_g: 20.2
+    fat_g: 25.3
+    satFat_g: 6.4
+    carbs_g: 95
+    fiber_g: 12.8
+    sugar_g: 5.2
+    sodium_mg: 1435
+    availableCarb_g: 82.2
+  glycemic:
+    gi: 52
+    gl: 42
+    giBand: low
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 0.76
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.3
+  balance:
+    score: 2
+    band: poor
+    nrf: 20.3
+    nr: 36
+    lim: 15.7
+    penalties:
+      satFat: 6.3
+      freeSugar: 0
+      sodium: 9.3
+    coverage: 0.76
+    energySources:
+      - name: "masa harina"
+        pct: 48
+      - name: "extra virgin olive oil"
+        pct: 18
+      - name: "black beans"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 46
+    manganese: 41
+    phosphorus: 38
+    thiamin: 34
+    magnesium: 34
+    vitB6: 31
+    zinc: 29
+    iron: 27
+    vitC: 26
+    riboflavin: 26
+    vitK: 24
+    folate: 24
+    calcium: 23
+    vitB12: 21
+    potassium: 19
+    vitE: 18
+    niacin: 16
+    pantothenicAcid: 12
+    selenium: 12
+  processing:
+    minimallyProcessedPct: 85.9
+    ultraProcessedPct: 2
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 14.284
+    ratios:
+      oligos: 13.795
+      fructose: 0.905
+      polyols: 0.01
+      lactose: 0.063
+    perServing:
+      fructan_g: 2.496
+      gos_g: 0.503
+      excessFructose_g: 0.136
+      lactose_g: 0.063
+      sorbitol_g: 0.002
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Soak the black beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
+2. Heat 2 tablespoons of the olive oil in a heavy frying pan over medium heat. Add the finely chopped onion and cook for 3–4 minutes until translucent. Add the finely chopped garlic and cook for 1 more minute until fragrant.
+3. Add the rinsed and drained black beans, the ground cumin and half of the salt. Pour in about 80–100 ml lukewarm water, then mash the beans thoroughly with a potato masher or fork while simmering for 5–6 minutes, until you have a thick, creamy bean purée (frijoles refritos). Turn off the heat and keep warm.
+4. Make the fresh salsa: finely dice the tomatoes, the halved and deseeded jalapeño and half of the red onion. Mix them in a bowl with finely chopped fresh coriander, the juice of half the lime and a pinch of salt. Cut the remaining red onion into thin rings for serving.
+5. In a bowl, mix the masa harina with the remaining salt. Gradually add about 300–330 ml lukewarm water and knead into a soft, pliable dough that neither sticks to your hands nor cracks. Divide it into 8 equal balls and cover with a clean tea towel for 5–10 minutes.
+6. One at a time, flatten the balls between two sheets of baking paper into rounds about 10–12 cm across and 6–8 mm thick. Heat a dry frying pan over medium-high heat and cook the cakes dry for 1½–2 minutes on one side, then turn and cook the other side for 1–1½ minutes, until cooked through but still pliable.
+7. Take the cakes out of the pan and, while they are hot (mind the steam; you can use a tea towel or kitchen paper), pinch up the edges all round with your fingers into a rim and pinch the middle lightly in a few places. This characteristic pinching (pellizcada) makes the rim that stops the topping running off.
+8. Put the pan back on the heat and warm the remaining 2 tablespoons of olive oil. Lay in the pinched picaditas rim side up and fry over medium heat for 2–3 minutes, until the undersides are crisp and golden. Meanwhile spoon a little of the hot oil into the hollows too.
+9. Spread the hollow of each hot, crisp cake generously with the warm black bean purée. Top with the fresh tomato-jalapeño salsa, crumble over plenty of salty feta, drizzle with cold sour cream and finish with the reserved red onion rings and fresh coriander leaves. Serve at once, hot, with fresh lime wedges.
+
+## Tips
+
+- Do the pinching while the cakes are hot, straight after the first cooking: once the dough cools it loses its elasticity and cracks. If it feels too hot, use a clean tea towel to shape them.
+- The masa dough can be made a little ahead; keep it covered with a damp cloth so it doesn't dry out.

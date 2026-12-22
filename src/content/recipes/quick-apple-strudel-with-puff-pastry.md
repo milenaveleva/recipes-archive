@@ -1,0 +1,201 @@
+---
+title: Quick Apple Strudel with Puff Pastry
+description: An easy strudel of puff pastry rolled around a grated apple, honey, cinnamon and raisin filling and baked until golden. Makes 12 slices.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_11968_1777035491018_traditional-apple-strudel-with-raisins-and-cinnamon_9b2f9f2e.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/11968-gyors-almas-retes-leveles-tesztabol
+author: Kifli Kukták
+servings: 12
+prepTime: PT20M
+cookTime: PT40M
+totalTime: PT1H
+cuisine: Hungarian
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 2 sheets puff pastry (2 × 275 g)
+    group: Ingredients
+    quantity: 2
+    item: sheets puff pastry
+    note: 2 × 275 g
+    grams: 550
+    fdcId: 82023420
+    matchConfidence: medium
+    cooking: baked
+  - raw: 13 medium apples, peeled
+    group: Ingredients
+    quantity: 13
+    unit: medium
+    item: apples
+    note: peeled
+    grams: 2080
+    fdcId: 171688
+    matchConfidence: high
+    eatenFraction: 0.85
+    cooking: baked
+  - raw: 160 g honey
+    group: Ingredients
+    quantity: 160
+    unit: g
+    item: honey
+    grams: 160
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tbsp runny honey
+    group: Ingredients
+    quantity: 1
+    unit: tbsp
+    item: runny honey
+    grams: 21.2
+    milliliters: 14.7868
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tsp ground cinnamon
+    group: Ingredients
+    quantity: 2
+    unit: tsp
+    item: ground cinnamon
+    grams: 5.2
+    milliliters: 9.85784
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: baked
+  - raw: 50 g raisins
+    group: Ingredients
+    quantity: 50
+    unit: g
+    item: raisins
+    grams: 50
+    fdcId: 168165
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 egg
+    group: Ingredients
+    quantity: 1
+    item: egg
+    grams: 50
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tsp honey, to glaze
+    group: Ingredients
+    quantity: 2
+    unit: tsp
+    item: honey
+    note: to glaze
+    grams: 14.1
+    milliliters: 9.85784
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 322
+    energyKj: 1347
+    protein_g: 3.7
+    fat_g: 10.5
+    satFat_g: 5
+    carbs_g: 56.9
+    fiber_g: 4.7
+    sugar_g: 32.5
+    sodium_mg: 217
+    availableCarb_g: 51.1
+  glycemic:
+    gi: 51
+    gl: 26
+    giBand: low
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 100
+  nutriScore:
+    grade: C
+    points: 6
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.5
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -2.6
+    nr: 16.8
+    lim: 19.4
+    penalties:
+      satFat: 7.7
+      freeSugar: 8.7
+      sodium: 2.9
+    coverage: 0.78
+    energySources:
+      - name: "sheets puff pastry"
+        pct: 55
+      - name: "apples"
+        pct: 24
+      - name: "honey"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  processing:
+    minimallyProcessedPct: 45.2
+    ultraProcessedPct: 54.8
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 43.536
+    ratios:
+      oligos: 0.829
+      fructose: 40.872
+      polyols: 2.21
+      lactose: 0.078
+    perServing:
+      fructan_g: 0.143
+      gos_g: 0.102
+      excessFructose_g: 6.131
+      lactose_g: 0.078
+      sorbitol_g: 0.442
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Peel and grate the apples. Squeeze out the excess juice so it does not make the pastry soggy.
+2. Add the honey, the cinnamon, the raisins and the ground cinnamon to the grated apple, and mix well.
+3. Unroll the puff pastry sheets and spread the apple filling evenly over them.
+4. Roll the pastry up tightly and place the rolls on a baking tray lined with baking paper.
+5. Beat the egg in a small bowl and brush the tops of the strudels generously with it.
+6. Put the tray in an oven preheated to 200 °C and bake for about 40 minutes, until golden brown.
+7. After baking, let it cool completely, then glaze with a little honey before serving and cut into 12 slices.
+
+## Tips
+
+- For an even crisper result, scatter a few whole-wheat breadcrumbs on the pastry under the apple filling: they soak up the remaining moisture.

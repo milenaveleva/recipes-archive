@@ -1,0 +1,292 @@
+---
+title: Greek Zucchini Fritters with Tzatziki
+description: Crisp Greek zucchini fritters (kolokithokeftedes) with feta, dill and mint, served with a cool homemade tzatziki.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13081_1785499380914_greek-zucchini-feta-fritters-with-tzatziki_8501a1b3.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13081-goeroeg-cukkinifasirt-tzatzikivel-ropogos-nyari-eloetel
+author: Kifli Kukták
+servings: 4
+prepTime: PT20M
+cookTime: PT15M
+totalTime: PT35M
+cuisine: Greek
+course: Appetizer
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 500 g zucchini
+    group: Zucchini fritters
+    quantity: 500
+    unit: g
+    item: zucchini
+    grams: 500
+    fdcId: 169291
+    matchConfidence: medium
+    cooking: fried
+  - raw: 150 g feta cheese
+    group: Zucchini fritters
+    quantity: 150
+    unit: g
+    item: feta cheese
+    grams: 150
+    fdcId: 87000108
+    matchConfidence: high
+    cooking: fried
+  - raw: 4 tbsp whole-wheat flour
+    group: Zucchini fritters
+    quantity: 4
+    unit: tbsp
+    item: whole-wheat flour
+    grams: 32
+    milliliters: 59.1472
+    fdcId: 790085
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 egg
+    group: Zucchini fritters
+    quantity: 1
+    item: egg
+    grams: 50
+    fdcId: 171287
+    matchConfidence: high
+    cooking: fried
+  - raw: 3 spring onions
+    group: Zucchini fritters
+    quantity: 3
+    item: spring onions
+    grams: 45
+    fdcId: 170005
+    matchConfidence: high
+    cooking: fried
+  - raw: 20 g dill, fresh
+    group: Zucchini fritters
+    quantity: 20
+    unit: g
+    item: dill
+    note: fresh
+    grams: 20
+    fdcId: 172233
+    matchConfidence: high
+    cooking: fried
+  - raw: 15 g mint, fresh
+    group: Zucchini fritters
+    quantity: 15
+    unit: g
+    item: mint
+    note: fresh
+    grams: 15
+    fdcId: 173475
+    matchConfidence: medium
+    cooking: fried
+  - raw: 4 tbsp extra virgin olive oil, for frying
+    group: Seasoning and frying
+    quantity: 4
+    unit: tbsp
+    item: extra virgin olive oil
+    note: for frying
+    grams: 54
+    milliliters: 59.1472
+    fdcId: 171413
+    matchConfidence: high
+    eatenFraction: 0.5
+    cooking: fried
+  - raw: 1 tsp salt
+    group: Seasoning and frying
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: fried
+  - raw: ½ tsp black pepper
+    group: Seasoning and frying
+    quantity: 0.5
+    unit: tsp
+    item: black pepper
+    grams: 1.1
+    milliliters: 2.46446
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: fried
+  - raw: 250 g Greek yogurt
+    group: Tzatziki
+    quantity: 250
+    unit: g
+    item: Greek yogurt
+    grams: 250
+    fdcId: 171304
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 cucumber
+    group: Tzatziki
+    quantity: 1
+    item: cucumber
+    grams: 300
+    fdcId: 168409
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 cloves garlic
+    group: Tzatziki
+    quantity: 2
+    unit: cloves
+    item: garlic
+    grams: 6
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp lemon juice
+    group: Tzatziki
+    quantity: 1
+    unit: tbsp
+    item: lemon juice
+    grams: 15.3
+    milliliters: 14.7868
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp extra virgin olive oil
+    group: Tzatziki
+    quantity: 1
+    unit: tsp
+    item: extra virgin olive oil
+    grams: 4.5
+    milliliters: 4.92892
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 322
+    energyKj: 1348
+    protein_g: 17.3
+    fat_g: 21.4
+    satFat_g: 8.6
+    carbs_g: 17.3
+    fiber_g: 3.3
+    sugar_g: 7.7
+    sodium_mg: 1321
+    availableCarb_g: 14
+  glycemic:
+    gi: 28
+    gl: 4
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 35
+  nutriScore:
+    grade: C
+    points: 5
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.14
+  balance:
+    score: 3
+    band: low
+    nrf: 20.9
+    nr: 52.2
+    lim: 31.3
+    penalties:
+      satFat: 13.4
+      freeSugar: 0.1
+      sodium: 17.8
+    coverage: 1
+    energySources:
+      - name: "feta cheese"
+        pct: 31
+      - name: "extra virgin olive oil"
+        pct: 22
+      - name: "Greek yogurt"
+        pct: 19
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    riboflavin: 55
+    vitK: 39
+    vitB12: 38
+    manganese: 34
+    selenium: 33
+    vitC: 32
+    phosphorus: 27
+    vitB6: 26
+    pantothenicAcid: 23
+    zinc: 23
+    calcium: 22
+    copper: 22
+    folate: 16
+    thiamin: 15
+    magnesium: 15
+    potassium: 15
+    iron: 14
+    vitA: 13
+    vitE: 12
+    choline: 12
+    niacin: 11
+  processing:
+    minimallyProcessedPct: 68.6
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 7.98
+    ratios:
+      oligos: 5.375
+      fructose: 3.193
+      polyols: 0.376
+      lactose: 1.641
+    perServing:
+      fructan_g: 1.068
+      gos_g: 0.045
+      excessFructose_g: 0.479
+      lactose_g: 1.641
+      sorbitol_g: 0
+      mannitol_g: 0.075
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Grate the zucchini on the coarse side of a grater, salt it lightly and leave it in a sieve for 15 minutes. Then squeeze out as much liquid as you can.
+2. For the tzatziki, grate the cucumber and squeeze out the juice, then mix it with the Greek yogurt, crushed garlic, lemon juice, the teaspoon of olive oil, a little salt and some of the finely chopped dill. Keep in the fridge until serving.
+3. In a bowl, mix the squeezed zucchini with the crumbled feta, finely chopped spring onions, mint and the rest of the dill, the beaten egg and the flour. Season with freshly ground black pepper.
+4. Heat the olive oil in a frying pan over medium heat. Shape tablespoonfuls of the mixture into flat patties and fry them for 3–4 minutes on each side until golden and crisp.
+5. Drain the fritters on kitchen paper to soak up the excess oil. Serve warm with the cold, refreshing tzatziki.
+
+## Tips
+
+- The secret of zucchini fritters is squeezing the zucchini thoroughly: if it stays too wet, the fritters can fall apart while frying.
+- Serve with whole-wheat pita and a fresh Greek salad for a full summer lunch.

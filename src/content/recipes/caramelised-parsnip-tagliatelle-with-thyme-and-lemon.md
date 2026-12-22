@@ -1,0 +1,243 @@
+---
+title: Caramelised Parsnip Tagliatelle with Thyme and Lemon
+description: Whole-wheat tagliatelle with golden caramelised parsnip and fresh thyme, tossed with lemon, Parmesan and toasted walnuts.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_14337_1791273929063_caramelized-parsnip-tagliatelle-with-thyme-and-walnuts_14910fcf.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/14337-karamellizalt-paszternakos-tagliatelle-olasz-oszi-teszta
+author: Kifli Kukták
+servings: 4
+prepTime: PT10M
+cookTime: PT15M
+totalTime: PT25M
+cuisine: Italian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 500 g parsnips
+    quantity: 500
+    unit: g
+    item: parsnips
+    grams: 500
+    fdcId: 84006328
+    matchConfidence: high
+    cooking: fried
+  - raw: 320 g whole-wheat tagliatelle, dry
+    quantity: 320
+    unit: g
+    item: whole-wheat tagliatelle
+    note: dry
+    grams: 320
+    fdcId: 169738
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 3 cloves garlic
+    quantity: 3
+    unit: cloves
+    item: garlic
+    grams: 9
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 1¾ tbsp extra virgin olive oil
+    quantity: 1.75
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 22.5
+    milliliters: 25.8769
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 tbsp extra virgin olive oil
+    quantity: 2
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 50 g Parmesan, grated
+    quantity: 50
+    unit: g
+    item: Parmesan
+    note: grated
+    grams: 50
+    fdcId: 170848
+    matchConfidence: medium
+    cooking: raw
+  - raw: 40 g walnuts
+    quantity: 40
+    unit: g
+    item: walnuts
+    grams: 40
+    fdcId: 170187
+    matchConfidence: medium
+    cooking: baked
+  - raw: 5 g thyme, fresh
+    quantity: 5
+    unit: g
+    item: thyme
+    note: fresh
+    grams: 5
+    fdcId: 173470
+    matchConfidence: high
+    cooking: fried
+  - raw: zest and a squeeze of juice from 1 organic lemon
+    item: zest and a squeeze of juice from 1 organic lemon
+    grams: 20
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp salt
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 pinch ground black pepper
+    quantity: 1
+    unit: pinch
+    item: ground black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: fried
+nutrition:
+  perServing:
+    energyKcal: 591
+    energyKj: 2473
+    protein_g: 19.2
+    fat_g: 25.1
+    satFat_g: 4.5
+    carbs_g: 79.6
+    fiber_g: 13.5
+    sugar_g: 9.6
+    sodium_mg: 744
+    availableCarb_g: 65.1
+  glycemic:
+    gi: 50
+    gl: 33
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 97
+  nutriScore:
+    grade: B
+    points: 2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.2
+  balance:
+    score: 3
+    band: low
+    nrf: 25.6
+    nr: 34.9
+    lim: 9.3
+    penalties:
+      satFat: 3.8
+      freeSugar: 0
+      sodium: 5.5
+    coverage: 1
+    energySources:
+      - name: "whole-wheat tagliatelle"
+        pct: 48
+      - name: "extra virgin olive oil"
+        pct: 19
+      - name: "parsnips"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 130
+    selenium: 119
+    copper: 70
+    niacin: 41
+    phosphorus: 34
+    magnesium: 33
+    vitK: 31
+    zinc: 31
+    thiamin: 27
+    folate: 27
+    vitB6: 23
+    riboflavin: 22
+    pantothenicAcid: 22
+    calcium: 18
+    iron: 18
+    vitE: 16
+    potassium: 16
+    vitC: 15
+  processing:
+    minimallyProcessedPct: 91.7
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 4.648
+    ratios:
+      oligos: 4.444
+      fructose: 0.393
+      polyols: 0
+      lactose: 0.014
+    perServing:
+      fructan_g: 0.897
+      gos_g: 0.064
+      excessFructose_g: 0.059
+      lactose_g: 0.014
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Peel the parsnips, quarter them lengthways and cut into thin slices or half-moons. Crush or finely chop the garlic. Toast the walnuts in a dry pan for 2–3 minutes until fragrant, then chop roughly.
+2. Bring a large pan of salted water to the boil and cook the tagliatelle al dente according to the packet. Before draining, scoop out about 150 ml of the starchy cooking water.
+3. In a wide frying pan, heat the 2 tablespoons of olive oil and half of the remaining olive oil. Add the parsnip and the picked thyme leaves. Fry over medium heat for 8–10 minutes, until the parsnip is golden and sweetly caramelised, crisp outside and soft inside.
+4. Add the garlic and fry for 1 more minute, taking care it does not burn. Season with the salt and freshly ground black pepper.
+5. Add the drained hot tagliatelle to the pan with the rest of the olive oil, the grated lemon zest and a little lemon juice. Pour in some of the reserved cooking water, sprinkle with most of the Parmesan and toss vigorously for 1–2 minutes, until a silky, glossy emulsion coats the pasta.
+6. Serve straight away, topped with the crunchy toasted walnuts, extra Parmesan and a few fresh thyme leaves.
+
+## Tips
+
+- Fry the parsnip rather than stewing it, so it develops a caramelised crust; its natural sweetness pairs beautifully with the salty Parmesan and fresh lemon.

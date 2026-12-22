@@ -1,0 +1,254 @@
+---
+title: French Apple and Leek Soup with Melted Brie Baguette
+description: A velvety blended soup of leeks and tart apples with thyme, served with baguette toasts topped with melted brie.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_14524_1791889423618_french-leek-and-apple-veloute-with-melted-brie-baguette_ca373f39.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/14524-francia-almas-porehagymaleves-olvasztott-brie-bagettel
+author: Kifli Kukták
+servings: 4
+prepTime: PT15M
+totalTime: PT15M
+cuisine: French
+course: Soup
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 3 leeks (white and light green parts)
+    group: For the soup
+    quantity: 3
+    item: leeks
+    note: white and light green parts
+    grams: 450
+    fdcId: 169246
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 tart apples
+    group: For the soup
+    quantity: 2
+    item: tart apples
+    grams: 300
+    fdcId: 171688
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 cloves garlic
+    group: For the soup
+    quantity: 2
+    unit: cloves
+    item: garlic
+    grams: 6
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 800 ml vegetable broth
+    group: For the soup
+    quantity: 800
+    unit: ml
+    item: vegetable broth
+    grams: 800
+    milliliters: 800
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 100 ml plant-based cooking cream
+    group: For the soup
+    quantity: 100
+    unit: ml
+    item: plant-based cooking cream
+    grams: 100
+    milliliters: 100
+    fdcId: 82011214
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1½ tbsp extra virgin olive oil
+    group: Seasoning and fat
+    quantity: 1.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 20.3
+    milliliters: 22.1802
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 pinch salt
+    group: Seasoning and fat
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 pinch ground black pepper
+    group: Seasoning and fat
+    quantity: 1
+    unit: pinch
+    item: ground black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp dried thyme
+    group: Seasoning and fat
+    quantity: 1
+    unit: tsp
+    item: dried thyme
+    grams: 1
+    milliliters: 4.92892
+    fdcId: 170938
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 whole-wheat baguette (250 g)
+    group: For the cheese toasts
+    quantity: 1
+    item: whole-wheat baguette
+    note: 250 g
+    grams: 250
+    fdcId: 172688
+    matchConfidence: medium
+    cooking: baked
+    proxyOk: true
+  - raw: 150 g brie
+    group: For the cheese toasts
+    quantity: 150
+    unit: g
+    item: brie
+    grams: 150
+    fdcId: 87000020
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 495
+    energyKj: 2072
+    protein_g: 18
+    fat_g: 22.4
+    satFat_g: 8.7
+    carbs_g: 58.5
+    fiber_g: 7.7
+    sugar_g: 16.6
+    sodium_mg: 1148
+    availableCarb_g: 50.1
+  glycemic:
+    gi: 59
+    gl: 30
+    giBand: medium
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 62
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.13
+  balance:
+    score: 3
+    band: low
+    nrf: 24.8
+    nr: 44.8
+    lim: 20
+    penalties:
+      satFat: 8.8
+      freeSugar: 1.1
+      sodium: 10.1
+    coverage: 1
+    energySources:
+      - name: "whole-wheat baguette"
+        pct: 32
+      - name: "brie"
+        pct: 27
+      - name: "leeks"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 87
+    vitK: 59
+    selenium: 41
+    copper: 39
+    vitE: 33
+    thiamin: 32
+    vitB6: 31
+    riboflavin: 30
+    calcium: 29
+    folate: 26
+    iron: 26
+    niacin: 23
+    magnesium: 23
+    phosphorus: 22
+    vitA: 21
+    zinc: 21
+    pantothenicAcid: 18
+    vitC: 14
+    vitB12: 14
+    potassium: 11
+  processing:
+    minimallyProcessedPct: 31.3
+    ultraProcessedPct: 39.5
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 47.56
+    ratios:
+      oligos: 34.432
+      fructose: 25.124
+      polyols: 1.125
+      lactose: 0.006
+    perServing:
+      fructan_g: 6.565
+      gos_g: 0.415
+      excessFructose_g: 3.769
+      lactose_g: 0.006
+      sorbitol_g: 0.225
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Wash the white and light green parts of the leeks thoroughly, then slice them into rings. Peel, core and dice the apples. Crush the garlic.
+2. Heat the olive oil in a heavy-based pan, add the leeks and garlic and cook over medium heat for about 6–8 minutes, until soft and collapsed but not browned.
+3. Add the diced apple and the thyme, then pour in the hot vegetable broth. Season with salt and pepper. Bring to the boil, then cover and cook over low heat for 15 minutes, until the apple and leeks are completely soft.
+4. Take off the heat, add the cream and blend the soup with a stick blender until completely smooth and velvety. Adjust the seasoning with salt and freshly ground black pepper if needed.
+5. Preheat the oven to 200 °C (grill setting). Slice the baguette diagonally and lay the slices on a tray lined with baking paper. Top each with a thick slice of brie and, if you like, a little thyme. Put in the hot oven for 4–6 minutes, until the cheese melts and browns lightly.
+6. Ladle the hot, silky apple and leek soup into deep bowls and serve at once with the warm brie baguette slices.
+
+## Tips
+
+- For an even silkier soup, pass it through a fine sieve after blending.
+- Choose a tart apple variety (such as Jonathan or Idared): its fruity acidity balances the natural sweetness of the leeks and the creaminess of the brie.

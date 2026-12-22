@@ -1,0 +1,275 @@
+---
+title: Leftover Vegetable Főzelék with Toasted Bread Cubes
+description: A thrifty Hungarian vegetable stew made from whatever is left in the fridge, thickened with a sour-cream roux and topped with crisp toasted bread cubes and parsley.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_14036_1790197672177_leftover-vegetable-pottage-with-croutons_9d4a15a4.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/14036-maradekmento-zoeldsegfozelek-piritott-kenyerkockakkal
+author: Kifli Kukták
+servings: 4
+prepTime: PT10M
+cookTime: PT20M
+totalTime: PT30M
+cuisine: Hungarian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 600 g mixed vegetables (carrot, parsley root, broccoli, celery, kohlrabi)
+    group: Stew base
+    quantity: 600
+    unit: g
+    item: mixed vegetables
+    note: carrot, parsley root, broccoli, celery, kohlrabi
+    grams: 600
+    fdcId: 94574587
+    matchConfidence: medium
+    cooking: boiled
+    proxyOk: true
+  - raw: 1 onion
+    group: Stew base
+    quantity: 1
+    item: onion
+    grams: 110
+    fdcId: 170000
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 cloves garlic
+    group: Stew base
+    quantity: 2
+    unit: cloves
+    item: garlic
+    grams: 6
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 800 ml vegetable broth
+    group: Stew base
+    quantity: 800
+    unit: ml
+    item: vegetable broth
+    grams: 747.3
+    milliliters: 800
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 150 g plant-based sour cream
+    group: Thickening
+    quantity: 150
+    unit: g
+    item: plant-based sour cream
+    grams: 150
+    fdcId: 82019693
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 30 g whole-wheat flour
+    group: Thickening
+    quantity: 30
+    unit: g
+    item: whole-wheat flour
+    grams: 30
+    fdcId: 790085
+    matchConfidence: high
+    cooking: boiled
+  - raw: 3 tbsp cold water
+    group: Thickening
+    quantity: 3
+    unit: tbsp
+    item: cold water
+    grams: 44.4
+    milliliters: 44.3604
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 2 tbsp sunflower oil
+    group: Spices and fats
+    quantity: 2
+    unit: tbsp
+    item: sunflower oil
+    grams: 27.2
+    milliliters: 29.5736
+    fdcId: 81014026
+    matchConfidence: high
+    cooking: fried
+  - raw: 1½ tbsp extra virgin olive oil
+    group: Spices and fats
+    quantity: 1.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 20.3
+    milliliters: 22.1802
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tsp salt
+    group: Spices and fats
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: ½ tsp ground black pepper
+    group: Spices and fats
+    quantity: 0.5
+    unit: tsp
+    item: ground black pepper
+    grams: 1.1
+    milliliters: 2.46446
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 200 g stale whole-wheat bread
+    group: Crisp bread and garnish
+    quantity: 200
+    unit: g
+    item: stale whole-wheat bread
+    grams: 200
+    fdcId: 172688
+    matchConfidence: high
+    cooking: fried
+  - raw: 30 g parsley, fresh
+    group: Crisp bread and garnish
+    quantity: 30
+    unit: g
+    item: parsley
+    note: fresh
+    grams: 30
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 387
+    energyKj: 1620
+    protein_g: 14
+    fat_g: 15.7
+    satFat_g: 2
+    carbs_g: 53.3
+    fiber_g: 13.1
+    sugar_g: 12.7
+    sodium_mg: 1415
+    availableCarb_g: 37.7
+  glycemic:
+    gi: 49
+    gl: 18
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 61
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.24
+  balance:
+    score: 7
+    band: high
+    nrf: 49.8
+    nr: 69.5
+    lim: 19.7
+    penalties:
+      satFat: 2.6
+      freeSugar: 1.2
+      sodium: 15.9
+    coverage: 1
+    energySources:
+      - name: "stale whole-wheat bread"
+        pct: 33
+      - name: "mixed vegetables"
+        pct: 22
+      - name: "sunflower oil"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 112
+    manganese: 82
+    vitA: 50
+    vitE: 48
+    copper: 40
+    thiamin: 36
+    niacin: 30
+    selenium: 29
+    vitC: 28
+    magnesium: 23
+    riboflavin: 21
+    vitB6: 20
+    iron: 20
+    phosphorus: 20
+    folate: 19
+    zinc: 19
+    pantothenicAcid: 14
+    potassium: 13
+    calcium: 11
+  processing:
+    minimallyProcessedPct: 60.7
+    ultraProcessedPct: 36.9
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 17.344
+    ratios:
+      oligos: 11.59
+      fructose: 4.844
+      polyols: 6.592
+      lactose: 0.073
+    perServing:
+      fructan_g: 2.166
+      gos_g: 0.288
+      excessFructose_g: 0.727
+      lactose_g: 0.073
+      sorbitol_g: 0.257
+      mannitol_g: 2.381
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Cut the stale bread into cubes of about 1.5 cm. Finely chop the onion and garlic. Wash and trim the leftover vegetables from the fridge (for example carrot, parsley root, broccoli, celery, kohlrabi) and cut them into even, bite-sized pieces.
+2. Heat the sunflower oil in a heavy-based saucepan, add the chopped onion with a pinch of salt and cook until translucent, 4–5 minutes. Stir in the garlic and fry for another half minute until fragrant.
+3. Add the prepared vegetables and stir over medium heat for 2–3 minutes. Pour in the vegetable broth and season with salt and freshly ground black pepper. Bring to the boil, then cover and simmer gently for about 15–20 minutes, until the vegetables are tender but still hold their shape.
+4. In a small bowl, stir the sour cream with the whole-wheat flour and a few tablespoons of cold water until smooth. Temper it with a ladle of the hot liquid from the pan, mix well, then pour it into the stew in a thin stream while stirring constantly. Bring back to the boil and simmer gently for another 2–3 minutes, until the főzelék is velvety and thick.
+5. While the stew thickens, heat the olive oil in a frying pan. Add the bread cubes, season lightly with salt and pepper and toast over medium heat, shaking the pan often, for 4–5 minutes until evenly golden and crisp.
+6. Ladle the hot stew into deep plates. Pile the freshly toasted bread cubes on top and sprinkle generously with chopped fresh parsley. Serve immediately.
+
+## Tips
+
+- Cooked vegetables left over from a soup work too: add them in the last 5 minutes, before thickening.
+- Toss the bread cubes with a clove of garlic or a pinch of smoked paprika in the pan for extra character.

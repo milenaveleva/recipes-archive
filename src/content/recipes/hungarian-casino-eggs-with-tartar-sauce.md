@@ -1,0 +1,254 @@
+---
+title: Hungarian Casino Eggs with Tartar Sauce
+description: "Nostalgic Hungarian stuffed eggs: hard-boiled egg whites piped with a silky mustard yolk cream, set on a bed of lemony tartar sauce, with paprika, parsley and whole-wheat rolls."
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13963_1789941929565_hungarian-casino-deviled-eggs-with-tartar-sauce_72a02e49.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13963-klasszikus-kaszinotojas-tartarmartassal-hagyomanyos-magyar-brunch
+author: Kifli Kukták
+servings: 4
+prepTime: PT15M
+cookTime: PT10M
+totalTime: PT25M
+cuisine: Hungarian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 6 eggs
+    group: Casino eggs and tartar sauce
+    quantity: 6
+    item: eggs
+    grams: 300
+    fdcId: 171287
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2¾ tbsp extra virgin olive oil
+    group: Casino eggs and tartar sauce
+    quantity: 2.75
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 37.5
+    milliliters: 40.6637
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 150 g plant-based sour cream
+    group: Casino eggs and tartar sauce
+    quantity: 150
+    unit: g
+    item: plant-based sour cream
+    grams: 150
+    fdcId: 82019693
+    matchConfidence: medium
+    cooking: raw
+  - raw: 150 g Greek yogurt
+    group: Casino eggs and tartar sauce
+    quantity: 150
+    unit: g
+    item: Greek yogurt
+    grams: 150
+    fdcId: 171304
+    matchConfidence: medium
+    cooking: raw
+  - raw: 4 tsp mustard
+    group: Casino eggs and tartar sauce
+    quantity: 4
+    unit: tsp
+    item: mustard
+    grams: 20
+    milliliters: 19.71568
+    fdcId: 172234
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 ml lemon juice
+    group: Casino eggs and tartar sauce
+    quantity: 30
+    unit: ml
+    item: lemon juice
+    grams: 30.9
+    milliliters: 30
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 1½ tsp honey
+    group: Casino eggs and tartar sauce
+    quantity: 1.5
+    unit: tsp
+    item: honey
+    grams: 10.6
+    milliliters: 7.39338
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp salt
+    group: Seasoning and serving
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: raw
+  - raw: ¾ tsp ground black pepper
+    group: Seasoning and serving
+    quantity: 0.75
+    unit: tsp
+    item: ground black pepper
+    grams: 1.7
+    milliliters: 3.69669
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp sweet paprika
+    group: Seasoning and serving
+    quantity: 1
+    unit: tsp
+    item: sweet paprika
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 171329
+    matchConfidence: medium
+    cooking: raw
+  - raw: 10 g parsley, fresh
+    group: Seasoning and serving
+    quantity: 10
+    unit: g
+    item: parsley
+    note: fresh
+    grams: 10
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+  - raw: 4 whole-wheat bread rolls
+    group: To serve
+    quantity: 4
+    item: whole-wheat bread rolls
+    grams: 160
+    fdcId: 82007262
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 378
+    energyKj: 1582
+    protein_g: 18.1
+    fat_g: 21.9
+    satFat_g: 5
+    carbs_g: 28.2
+    fiber_g: 3
+    sugar_g: 7.2
+    sodium_mg: 927
+    availableCarb_g: 25.2
+  glycemic:
+    gi: 50
+    gl: 13
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 9
+  nutriScore:
+    grade: C
+    points: 6
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.06
+  balance:
+    score: 3
+    band: low
+    nrf: 20.7
+    nr: 40
+    lim: 19.3
+    penalties:
+      satFat: 6.7
+      freeSugar: 2
+      sodium: 10.7
+    coverage: 1
+    energySources:
+      - name: "whole-wheat bread rolls"
+        pct: 31
+      - name: "eggs"
+        pct: 28
+      - name: "extra virgin olive oil"
+        pct: 22
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 52
+    vitK: 42
+    riboflavin: 35
+    vitB12: 35
+    choline: 34
+    vitE: 29
+    pantothenicAcid: 22
+    phosphorus: 18
+    vitA: 16
+    iron: 16
+    magnesium: 13
+    copper: 13
+    calcium: 12
+    zinc: 12
+    vitC: 10
+    vitB6: 10
+    folate: 10
+  processing:
+    minimallyProcessedPct: 94.8
+    ultraProcessedPct: 4.4
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 6
+    band: moderate
+    lowFodmap: false
+    load: 2.161
+    ratios:
+      oligos: 0.993
+      fructose: 1.13
+      polyols: 0.012
+      lactose: 1.046
+    perServing:
+      fructan_g: 0.118
+      gos_g: 0.179
+      excessFructose_g: 0.169
+      lactose_g: 1.046
+      sorbitol_g: 0.002
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Put the eggs in a saucepan, cover with cold water, and boil for exactly 9–10 minutes from the moment it boils, until hard. Cool them immediately in cold water, then peel carefully.
+2. Halve the hard-boiled eggs lengthways. Gently lift the yolks out into a bowl and set the whites aside for serving.
+3. Add the olive oil, 1 tablespoon of the mustard, 1 tablespoon of the plant-based sour cream, a little salt and freshly ground black pepper to the yolks. Mash and whisk with a fork or small whisk into a silky, smooth cream.
+4. In another bowl, make the classic tartar sauce: mix the Greek yogurt with the remaining plant-based sour cream and mustard. Season with a little fresh lemon juice, the honey and a pinch of salt and pepper until you have a balanced, mild sauce.
+5. Spread the cool tartar sauce evenly over the bottom of a serving platter.
+6. Put the yolk cream into a piping bag (or use two teaspoons) and fill the hollows of the egg whites generously. Arrange the filled eggs on the bed of tartar sauce.
+7. Sprinkle the tops with a pinch of sweet paprika, garnish with finely chopped fresh parsley and serve straight away with fresh whole-wheat rolls for the perfect Hungarian brunch.
+
+## Tips
+
+- For a perfectly smooth, bubble-free filling, push the yolks through a fine sieve before mixing.
+- You can make it the evening before: covered in the fridge, the flavours come together, so in the morning you only need to serve the fresh rolls alongside.

@@ -1,0 +1,266 @@
+---
+title: Pla Rad Sauce Makham (Thai Tamarind Cod)
+description: Crisp pan-fried cod in a glossy sweet-sour tamarind and fish sauce glaze, topped with fried shallots, garlic, chilli and coriander and served with brown jasmine rice.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_14093_1790399187505_thai-crispy-tamarind-fish_0e0eb2cd.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/14093-pla-rad-sauce-makham-thai-tamarindos-tokehal
+author: Kifli Kukták
+servings: 2
+prepTime: PT10M
+cookTime: PT15M
+totalTime: PT25M
+cuisine: Thai
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 400 g cod fillets
+    group: Fish and side
+    quantity: 400
+    unit: g
+    item: cod fillets
+    grams: 400
+    fdcId: 95401253
+    matchConfidence: high
+    cooking: fried
+  - raw: 160 g brown jasmine rice, dry
+    group: Fish and side
+    quantity: 160
+    unit: g
+    item: brown jasmine rice
+    note: dry
+    grams: 160
+    fdcId: 169703
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 tbsp cornstarch
+    group: Fish and side
+    quantity: 2
+    unit: tbsp
+    item: cornstarch
+    grams: 16
+    milliliters: 29.5736
+    fdcId: 169698
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 tbsp tamarind paste
+    group: Tamarind sauce and oil
+    quantity: 2
+    unit: tbsp
+    item: tamarind paste
+    grams: 30
+    milliliters: 29.5736
+    fdcId: 167763
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tbsp honey
+    group: Tamarind sauce and oil
+    quantity: 1
+    unit: tbsp
+    item: honey
+    grams: 18.9
+    milliliters: 14.7868
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 tbsp fish sauce
+    group: Tamarind sauce and oil
+    quantity: 2
+    unit: tbsp
+    item: fish sauce
+    grams: 36
+    milliliters: 29.5736
+    fdcId: 174531
+    matchConfidence: high
+    cooking: boiled
+  - raw: 50 ml sunflower oil, for shallow-frying
+    group: Tamarind sauce and oil
+    quantity: 50
+    unit: ml
+    item: sunflower oil
+    note: for shallow-frying
+    grams: 46.1
+    milliliters: 50
+    fdcId: 81014026
+    matchConfidence: high
+    eatenFraction: 0.4
+    cooking: fried
+  - raw: 2 tbsp water
+    group: Tamarind sauce and oil
+    quantity: 2
+    unit: tbsp
+    item: water
+    grams: 29.6
+    milliliters: 29.5736
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 3 shallots
+    group: Aromatics and serving
+    quantity: 3
+    item: shallots
+    grams: 90
+    fdcId: 170499
+    matchConfidence: high
+    cooking: fried
+  - raw: 3 cloves garlic
+    group: Aromatics and serving
+    quantity: 3
+    unit: cloves
+    item: garlic
+    grams: 9
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 red chilli
+    group: Aromatics and serving
+    quantity: 1
+    item: red chilli
+    grams: 15
+    fdcId: 88143836
+    matchConfidence: high
+    cooking: raw
+  - raw: 10 g coriander, fresh
+    group: Aromatics and serving
+    quantity: 10
+    unit: g
+    item: coriander
+    note: fresh
+    grams: 10
+    fdcId: 84003192
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 739
+    energyKj: 3092
+    protein_g: 44.6
+    fat_g: 20.4
+    satFat_g: 2.7
+    carbs_g: 95.2
+    fiber_g: 5.6
+    sugar_g: 18.4
+    sodium_mg: 1557
+    availableCarb_g: 89.7
+  glycemic:
+    gi: 64
+    gl: 57
+    giBand: medium
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 74
+  nutriScore:
+    grade: B
+    points: 2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.36
+  balance:
+    score: 3
+    band: low
+    nrf: 21.3
+    nr: 34.4
+    lim: 13.1
+    penalties:
+      satFat: 1.9
+      freeSugar: 2.1
+      sodium: 9.2
+    coverage: 1
+    energySources:
+      - name: "brown jasmine rice"
+        pct: 40
+      - name: "cod fillets"
+        pct: 21
+      - name: "sunflower oil"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 111
+    magnesium: 48
+    vitE: 40
+    vitB6: 39
+    niacin: 38
+    thiamin: 36
+    copper: 35
+    selenium: 31
+    potassium: 27
+    phosphorus: 23
+    zinc: 19
+    pantothenicAcid: 17
+    iron: 16
+    vitK: 14
+    riboflavin: 10
+    folate: 10
+  processing:
+    minimallyProcessedPct: 99.1
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 31.349
+    ratios:
+      oligos: 28.19
+      fructose: 6.153
+      polyols: 0.165
+      lactose: 0
+    perServing:
+      fructan_g: 5.496
+      gos_g: 0.17
+      excessFructose_g: 0.923
+      lactose_g: 0
+      sorbitol_g: 0.033
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Rinse the rice under cold running water until the water runs clear. Bring it to the boil in twice its volume of lightly salted water, then cover and simmer over low heat until tender. Turn off the heat and leave it to rest covered.
+2. Rinse the cod fillets and pat them completely dry with kitchen paper, then cut into 2–3 large pieces. Dust them thinly with the cornstarch and gently shake off the excess; this makes the fish crisp outside and juicy inside. Peel and thinly slice the shallots and garlic, and slice the chilli into rings.
+3. Heat the sunflower oil in a pan over medium heat. Add the thinly sliced shallots and fry until golden and crisp (about 3–4 minutes). Lift them out with a slotted spoon onto kitchen paper to drain. Fry the garlic the same way for 1 minute, then set aside.
+4. Carefully lay the coated cod pieces into the same hot pan. Fry for 3–4 minutes on each side until golden brown, crisp outside and cooked through and flaky inside. Lift the fish out carefully onto a warm plate.
+5. Pour the excess oil out of the pan, leaving just a little. Add the tamarind paste, the cane honey, the fish sauce and 2 tablespoons of water. Bring to the boil over medium heat and simmer for 2–3 minutes, stirring constantly, until the honey has fully dissolved and the sauce is thick, glossy and sweet-sour.
+6. Arrange the crisp cod on serving plates and spoon the hot tamarind sauce generously over it. Pile the crisp fried shallots, toasted garlic, fresh chilli rings and coriander leaves on top. Serve at once with the steaming jasmine rice.
+
+## Tips
+
+- The secret of the crisp crust is a completely dry fillet before coating, and oil that is properly hot before frying.
+- Adjust the sauce to taste: a little more sugar for sweeter, or a squeeze of lime juice for sharper.

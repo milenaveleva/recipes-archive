@@ -1,0 +1,175 @@
+---
+title: Tropical Blueberry Smoothie
+description: Spinach, blueberries and pineapple blended with coconut water and a few mint leaves.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_10258_1775305874232_tropical-blueberry-spinach-smoothie_59338b97.png
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/10258-tropusi-afonyas-smoothie
+  kcalPerServing: 185
+author: Kifli Kukták
+servings: 1
+prepTime: PT10M
+totalTime: PT10M
+cuisine: International
+course: Drink
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 30 g spinach
+    group: Main ingredients
+    quantity: 30
+    unit: g
+    item: spinach
+    grams: 30
+    fdcId: 168462
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 150 g blueberries
+    group: Main ingredients
+    quantity: 150
+    unit: g
+    item: blueberries
+    grams: 150
+    fdcId: 171711
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 80 g pineapple
+    group: Main ingredients
+    quantity: 80
+    unit: g
+    item: pineapple
+    grams: 80
+    fdcId: 169124
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 3 mint leaves
+    group: Main ingredients
+    quantity: 3
+    item: mint leaves
+    grams: 0.5
+    fdcId: 173475
+    matchConfidence: medium
+    cooking: raw
+  - raw: 360 ml coconut water
+    group: Main ingredients
+    quantity: 360
+    unit: ml
+    item: coconut water
+    grams: 360
+    milliliters: 360
+    fdcId: 170174
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 201
+    energyKj: 841
+    protein_g: 5
+    fat_g: 1.4
+    satFat_g: 0.7
+    carbs_g: 46.7
+    fiber_g: 9.4
+    sugar_g: 32.3
+    sodium_mg: 404
+    availableCarb_g: 34.8
+  glycemic:
+    gi: 47
+    gl: 16
+    giBand: low
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 80
+  nutriScore:
+    grade: C
+    points: 4
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.3
+    band: anti-inflammatory
+    method: fii v5
+  balance:
+    score: 9
+    band: excellent
+    nrf: 89.4
+    nr: 114.9
+    lim: 25.5
+    penalties:
+      satFat: 1.7
+      freeSugar: 15.1
+      sodium: 8.7
+    coverage: 1
+    energySources:
+      - name: "blueberries"
+        pct: 43
+      - name: "coconut water"
+        pct: 34
+      - name: "pineapple"
+        pct: 20
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 145
+    manganese: 88
+    vitC: 78
+    copper: 40
+    magnesium: 32
+    riboflavin: 28
+    potassium: 27
+    folate: 23
+    thiamin: 21
+    vitB6: 20
+    vitA: 17
+    iron: 14
+    vitE: 10
+    niacin: 10
+    pantothenicAcid: 10
+    calcium: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 9.253
+    ratios:
+      oligos: 0.573
+      fructose: 8.34
+      polyols: 0.626
+      lactose: 0
+    perServing:
+      fructan_g: 0.136
+      gos_g: 0.024
+      excessFructose_g: 1.251
+      lactose_g: 0
+      sorbitol_g: 0.125
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Wash the ingredients and cut the pineapple into small 1-2 cm pieces so the blade handles it easily.
+2. Put everything into the blender and blend thoroughly until creamy.

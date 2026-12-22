@@ -1,0 +1,298 @@
+---
+title: Lentil Ragù with Creamy Polenta
+description: A hearty ragù of lentils, carrot, celeriac, dried mushrooms and tomatoes seasoned with soy, Worcestershire sauce and thyme, served over soft polenta.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12962_1777237522574_lentil-ragu-with-creamy-polenta_9fc70418.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12962-lencseragu-kremes-polentaval
+  kcalPerServing: 485
+author: Kifli Kukták
+servings: 3
+prepTime: PT15M
+cookTime: PT30M
+totalTime: PT45M
+cuisine: Italian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 150 g brown lentils, dry
+    group: Ragù
+    quantity: 150
+    unit: g
+    item: brown lentils
+    note: dry
+    grams: 150
+    fdcId: 172420
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 onion
+    group: Ragù
+    quantity: 1
+    item: onion
+    grams: 110
+    fdcId: 170000
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 carrots
+    group: Ragù
+    quantity: 2
+    item: carrots
+    grams: 120
+    fdcId: 170393
+    matchConfidence: high
+    cooking: fried
+  - raw: ⅓ celeriac
+    group: Ragù
+    quantity: 0.333
+    item: celeriac
+    grams: 200
+    fdcId: 170400
+    matchConfidence: high
+    cooking: fried
+  - raw: 3 cloves garlic, crushed
+    group: Ragù
+    quantity: 3
+    unit: cloves
+    item: garlic
+    note: crushed
+    grams: 9
+    fdcId: 169230
+    matchConfidence: high
+    cooking: boiled
+  - raw: 35 g dried mushrooms
+    group: Ragù
+    quantity: 35
+    unit: g
+    item: dried mushrooms
+    grams: 35
+    fdcId: 81008013
+    matchConfidence: high
+    cooking: boiled
+    proxyOk: true
+  - raw: 1 can (400 g) chopped tomatoes
+    group: Ragù
+    quantity: 400
+    unit: g
+    item: chopped tomatoes
+    grams: 400
+    fdcId: 170457
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 20 g tomato paste
+    group: Ragù
+    quantity: 20
+    unit: g
+    item: tomato paste
+    grams: 20
+    fdcId: 170459
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tbsp sunflower oil
+    group: Ragù
+    quantity: 1
+    unit: tbsp
+    item: sunflower oil
+    grams: 13.6
+    milliliters: 14.7868
+    fdcId: 81014026
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 tsp low-sodium soy sauce
+    group: Ragù
+    quantity: 2
+    unit: tsp
+    item: low-sodium soy sauce
+    grams: 9
+    milliliters: 9.85784
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 tsp Worcestershire sauce
+    group: Ragù
+    quantity: 2
+    unit: tsp
+    item: Worcestershire sauce
+    grams: 11.5
+    milliliters: 9.85784
+    fdcId: 171610
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tsp dried thyme
+    group: Ragù
+    quantity: 1
+    unit: tsp
+    item: dried thyme
+    grams: 1
+    milliliters: 4.92892
+    fdcId: 170938
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 pinch black pepper
+    group: Ragù
+    quantity: 1
+    unit: pinch
+    item: black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 150 g whole-grain cornmeal, dry
+    group: Polenta
+    quantity: 150
+    unit: g
+    item: whole-grain cornmeal
+    note: dry
+    grams: 150
+    fdcId: 169750
+    matchConfidence: high
+    cooking: boiled
+  - raw: 900 ml water
+    group: Polenta
+    quantity: 900
+    unit: ml
+    item: water
+    grams: 901.6
+    milliliters: 900
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 1 pinch salt
+    group: Pantry staples
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 527
+    energyKj: 2204
+    protein_g: 22.6
+    fat_g: 7.9
+    satFat_g: 0.9
+    carbs_g: 99.4
+    fiber_g: 19.6
+    sugar_g: 12.3
+    sodium_mg: 333
+    availableCarb_g: 78.4
+  glycemic:
+    gi: 44
+    gl: 34
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 37
+  nutriScore:
+    grade: A
+    points: -8
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.38
+  balance:
+    score: 7
+    band: high
+    nrf: 56.9
+    nr: 60.8
+    lim: 3.9
+    penalties:
+      satFat: 0.9
+      freeSugar: 0.3
+      sodium: 2.7
+    coverage: 1
+    energySources:
+      - name: "whole-grain cornmeal"
+        pct: 34
+      - name: "brown lentils"
+        pct: 33
+      - name: "sunflower oil"
+        pct: 8
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 63
+    copper: 61
+    thiamin: 46
+    vitK: 43
+    vitB6: 39
+    vitA: 38
+    folate: 37
+    iron: 37
+    vitC: 34
+    magnesium: 33
+    phosphorus: 31
+    potassium: 31
+    zinc: 28
+    niacin: 27
+    vitE: 25
+    pantothenicAcid: 25
+    riboflavin: 22
+    selenium: 17
+    choline: 15
+  processing:
+    minimallyProcessedPct: 93.3
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 15.698
+    ratios:
+      oligos: 11.874
+      fructose: 2.648
+      polyols: 5
+      lactose: 0
+    perServing:
+      fructan_g: 2.067
+      gos_g: 0.539
+      excessFructose_g: 0.397
+      lactose_g: 0
+      sorbitol_g: 0.187
+      mannitol_g: 1.813
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Soak the lentils for at least 1 hour. Drain off the soaking water, then cook them in fresh, lightly salted water for about 15–20 minutes until tender. Take care not to overcook them.
+2. Prepare the vegetables. Cut the carrots and celeriac into small dice and chop the onion. Pour hot water over the dried mushrooms, leave to stand, then drain.
+3. Heat the oil in a frying pan, add the onion, carrot and celeriac and fry for a few minutes. Stir in the tomato paste, the chopped tomatoes and the mushrooms. Season with soy sauce, Worcestershire sauce, thyme, salt and pepper. Simmer for 10–15 minutes, topping up with water as needed. Finally stir in the cooked lentils and the crushed garlic. Bring to the boil for a minute.
+4. Bring the cornmeal to the boil in 900 ml of lightly salted water. Cook, stirring constantly, until creamy and tender. Serve the lentil ragù with the hot polenta.

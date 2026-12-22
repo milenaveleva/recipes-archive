@@ -1,0 +1,161 @@
+---
+title: Vanilla Egg-Yolk Pudding with Coconut Milk
+description: A silky pudding of egg yolks, coconut milk, tapioca starch, honey and vanilla, whisked over a water bath.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12654_1777223669518_vanilla-egg-yolk-pudding-with-coconut-milk_9e5c72d9.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12654-vanilias-tojassargaja-puding-kokusztejjel
+  kcalPerServing: 145
+author: Kifli Kukták
+servings: 6
+prepTime: PT35M
+cookTime: PT5M
+totalTime: PT40M
+cuisine: International
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 6 egg yolks
+    quantity: 6
+    item: egg yolks
+    grams: 102
+    fdcId: 172184
+    matchConfidence: high
+    cooking: boiled
+  - raw: 200 ml reduced-fat coconut milk
+    quantity: 200
+    unit: ml
+    item: reduced-fat coconut milk
+    grams: 200
+    milliliters: 200
+    fdcId: 9000104
+    matchConfidence: high
+    cooking: boiled
+  - raw: 20 g tapioca starch
+    quantity: 20
+    unit: g
+    item: tapioca starch
+    grams: 20
+    fdcId: 9000149
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 50 g honey
+    quantity: 50
+    unit: g
+    item: honey
+    grams: 50
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: seeds of 1 vanilla pod
+    item: seeds of 1 vanilla pod
+    grams: 2
+    fdcId: 96004100
+    matchConfidence: high
+    cooking: boiled
+    proxyOk: true
+nutrition:
+  perServing:
+    energyKcal: 119
+    energyKj: 496
+    protein_g: 3.1
+    fat_g: 7.4
+    satFat_g: 4.1
+    carbs_g: 10.9
+    fiber_g: 0.1
+    sugar_g: 7.3
+    sodium_mg: 10
+    availableCarb_g: 10.9
+  glycemic:
+    gi: 56
+    gl: 6
+    giBand: medium
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 63
+  nutriScore:
+    grade: D
+    points: 11
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.6
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -6.4
+    nr: 23
+    lim: 29.4
+    penalties:
+      satFat: 17.5
+      freeSugar: 11.5
+      sodium: 0.4
+    coverage: 0.95
+    energySources:
+      - name: "egg yolks"
+        pct: 46
+      - name: "reduced-fat coconut milk"
+        pct: 22
+      - name: "honey"
+        pct: 21
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    choline: 21
+    selenium: 17
+    vitB12: 12
+  processing:
+    minimallyProcessedPct: 77.8
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 3.074
+    ratios:
+      oligos: 0.117
+      fructose: 2.883
+      polyols: 0.126
+      lactose: 0.012
+    perServing:
+      fructan_g: 0.027
+      gos_g: 0.008
+      excessFructose_g: 0.432
+      lactose_g: 0.012
+      sorbitol_g: 0.025
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Set up a water bath: bring water to the boil in a large pan, then turn the heat down to medium. Set a heatproof bowl on top, ideally a metal one that conducts heat well.
+2. Put all the ingredients in the bowl: the egg yolks, coconut milk, tapioca starch, honey and vanilla seeds. Whisk by hand for about 2–3 minutes until frothy and thickened.
+3. Take the pudding off the heat and leave it to cool for at least 20 minutes.
+4. Spoon the pudding into glasses and chill for another 15 minutes until completely cold. Serve with a spoonful of quark or fresh seasonal fruit.
+
+## Tips
+
+- For an even creamier finish, top with fresh berries or desiccated coconut before serving.

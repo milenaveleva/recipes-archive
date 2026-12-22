@@ -1,0 +1,158 @@
+---
+title: Arabic Shortbread Cookies with Pistachios
+description: Crumbly whole-grain spelt shortbread rounds, each topped with a single pistachio.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12154_1777044412718_arabic-butter-cookies-with-pistachios_d6260056.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12154-arab-vajas-keksz-pisztaciaval
+author: Kifli Kukták
+servings: 20
+prepTime: PT40M
+cookTime: PT15M
+totalTime: PT55M
+cuisine: Middle Eastern
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 120 g whole spelt flour
+    group: Main ingredients
+    quantity: 120
+    unit: g
+    item: whole spelt flour
+    grams: 120
+    fdcId: 86001723
+    matchConfidence: medium
+    cooking: baked
+  - raw: 80 g honey
+    group: Main ingredients
+    quantity: 80
+    unit: g
+    item: honey
+    grams: 80
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 5 tbsp extra virgin olive oil
+    group: Main ingredients
+    quantity: 5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 67.5
+    milliliters: 73.934
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 20 unsalted pistachios (or almonds)
+    group: Main ingredients
+    quantity: 20
+    item: unsalted pistachios
+    note: or almonds
+    grams: 14
+    fdcId: 170184
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 66
+    energyKj: 276
+    protein_g: 1
+    fat_g: 3.9
+    satFat_g: 0.5
+    carbs_g: 7.8
+    fiber_g: 1
+    sugar_g: 3.4
+    sodium_mg: 0
+    availableCarb_g: 6.8
+  glycemic:
+    gi: 60
+    gl: 4
+    giBand: medium
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 49
+  nutriScore:
+    grade: D
+    points: 11
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.5
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: 6.4
+    nr: 20.3
+    lim: 13.9
+    penalties:
+      satFat: 4
+      freeSugar: 9.9
+      sodium: 0
+    coverage: 1
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 45
+      - name: "whole spelt flour"
+        pct: 30
+      - name: "honey"
+        pct: 18
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.622
+    ratios:
+      oligos: 0.387
+      fructose: 1.428
+      polyols: 0.001
+      lactose: 0
+    perServing:
+      fructan_g: 0.061
+      gos_g: 0.055
+      excessFructose_g: 0.214
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Weigh the whole spelt flour, the honey and the olive oil into a large bowl and knead into a smooth dough. Rest the dough in the fridge for at least 30 minutes.
+2. After resting, preheat the oven to 160°C and line a baking tray with baking paper. Take the dough out of the fridge and shape it into 20 equal balls. Place them on the tray and gently flatten each with your palm to about 1 cm thick. Press a pistachio into the centre of each cookie.
+3. Bake the cookies in the preheated oven at 155-160°C for 10-15 minutes.
+4. Take the cookies out of the oven and leave them to cool on the tray for 10 minutes. They are then ready to serve.
+
+## Tips
+
+- If you have no pistachios, blanched almonds work just as well.

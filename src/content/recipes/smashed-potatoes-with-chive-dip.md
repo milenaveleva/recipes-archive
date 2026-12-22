@@ -1,0 +1,237 @@
+---
+title: Smashed Potatoes with Chive Dip
+description: Boiled baby potatoes smashed flat and roasted crisp with garlic and smoked paprika, served with a garlicky chive dip.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_10648_1775305218743_crispy-smashed-potatoes-with-chive-sour-cream-dip_dbf0f246.png
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/10648-lapitott-burgonya
+  kcalPerServing: 355
+author: Kifli Kukták
+servings: 2
+prepTime: PT35M
+cookTime: PT25M
+totalTime: PT1H
+cuisine: International
+course: Side Dish
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 600 g small potatoes
+    group: Potatoes
+    quantity: 600
+    unit: g
+    item: small potatoes
+    grams: 600
+    fdcId: 170026
+    matchConfidence: high
+    cooking: baked
+  - raw: ½ tsp garlic powder
+    group: Potatoes
+    quantity: 0.5
+    unit: tsp
+    item: garlic powder
+    grams: 1.6
+    milliliters: 2.46446
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: baked
+  - raw: ⅓ tsp smoked paprika
+    group: Potatoes
+    quantity: 0.333
+    unit: tsp
+    item: smoked paprika
+    grams: 0.8
+    milliliters: 1.64133036
+    fdcId: 9000108
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 tbsp extra virgin olive oil
+    group: Potatoes
+    quantity: 2
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: salt, to taste
+    group: Potatoes
+    item: salt
+    note: to taste
+    fdcId: 94402918
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: baked
+  - raw: black pepper, to taste
+    group: Potatoes
+    item: black pepper
+    note: to taste
+    fdcId: 170931
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: baked
+  - raw: 120 g plant-based sour cream
+    group: Dip
+    quantity: 120
+    unit: g
+    item: plant-based sour cream
+    grams: 120
+    fdcId: 82019693
+    matchConfidence: medium
+    cooking: raw
+  - raw: 10 g chives
+    group: Dip
+    quantity: 10
+    unit: g
+    item: chives
+    grams: 10
+    fdcId: 169994
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 clove garlic
+    group: Dip
+    quantity: 1
+    unit: clove
+    item: garlic
+    grams: 3
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: salt, to taste
+    group: Dip
+    item: salt
+    note: to taste
+    fdcId: 94402918
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 384
+    energyKj: 1608
+    protein_g: 8.8
+    fat_g: 15
+    satFat_g: 2.1
+    carbs_g: 55.6
+    fiber_g: 7.2
+    sugar_g: 3
+    sodium_mg: 40
+    availableCarb_g: 48.4
+  glycemic:
+    gi: 76
+    gl: 37
+    giBand: high
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 96
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.21
+  balance:
+    score: 6
+    band: moderate
+    nrf: 46.2
+    nr: 49.4
+    lim: 3.2
+    penalties:
+      satFat: 2.7
+      freeSugar: 0
+      sodium: 0.4
+    coverage: 1
+    energySources:
+      - name: "small potatoes"
+        pct: 60
+      - name: "extra virgin olive oil"
+        pct: 31
+      - name: "plant-based sour cream"
+        pct: 7
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 60
+    vitB6: 53
+    copper: 45
+    potassium: 29
+    manganese: 28
+    vitK: 23
+    niacin: 19
+    magnesium: 19
+    thiamin: 18
+    pantothenicAcid: 18
+    phosphorus: 17
+    iron: 16
+    vitE: 15
+    folate: 14
+    zinc: 11
+  processing:
+    minimallyProcessedPct: 93
+    ultraProcessedPct: 7
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 5.36
+    ratios:
+      oligos: 5.223
+      fructose: 0.159
+      polyols: 0.008
+      lactose: 0.108
+    perServing:
+      fructan_g: 0.93
+      gos_g: 0.17
+      excessFructose_g: 0.024
+      lactose_g: 0.108
+      sorbitol_g: 0.002
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Put the potatoes in a large pot of salted water and boil until tender. Depending on their size this takes about 20–30 minutes.
+2. Drain the potatoes, transfer them to a clean tea towel and leave to dry and cool for 5 minutes.
+3. Meanwhile preheat the oven to 230°C and line a baking tray with baking paper.
+4. Place the potatoes one by one on the tray and press each one flat with the bottom of a glass or mug.
+5. The thinner you smash them, the crispier they get. Leave the smashed potatoes to cool for 5 minutes so the steam escapes.
+6. In a small bowl mix the oil, salt, pepper, garlic powder and smoked paprika, then brush each potato with the mixture.
+7. Roast in the preheated oven for 25 minutes, or until nicely browned and crisp.
+8. Meanwhile make the dip: mix the sour cream with the finely chopped chives and the crushed garlic, season with salt and stir.
+9. Serve the smashed potatoes straight away with the dip.

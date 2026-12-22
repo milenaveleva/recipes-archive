@@ -1,0 +1,209 @@
+---
+title: Creamy White Bean Soup with Rosemary
+description: "A quick, velvety white bean soup: half the beans blended with vegetable broth, the rest left whole, flavoured with garlic and rosemary."
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12008_1777039971617_creamy-white-bean-soup-with-rosemary-and-garlic_ffa9d90d.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12008-kremes-feherbab-kremleves-rozmaringgal
+  kcalPerServing: 285
+author: Kifli Kukták
+servings: 4
+prepTime: PT5M
+cookTime: PT15M
+totalTime: PT20M
+cuisine: Italian
+course: Soup
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 162 g white beans, dry
+    group: Ingredients
+    quantity: 162
+    unit: g
+    item: white beans
+    note: dry
+    grams: 162
+    fdcId: 175202
+    matchConfidence: high
+    cooking: boiled
+  - raw: 300 ml vegetable broth
+    group: Ingredients
+    quantity: 300
+    unit: ml
+    item: vegetable broth
+    grams: 280.2
+    milliliters: 300
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 4 cloves garlic
+    group: Ingredients
+    quantity: 4
+    unit: cloves
+    item: garlic
+    grams: 12
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 20 ml sunflower oil
+    group: Ingredients
+    quantity: 20
+    unit: ml
+    item: sunflower oil
+    grams: 18.4
+    milliliters: 20
+    fdcId: 81014026
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tsp dried rosemary
+    group: Ingredients
+    quantity: 1
+    unit: tsp
+    item: dried rosemary
+    grams: 1.2
+    milliliters: 4.92892
+    fdcId: 171333
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 pinch salt
+    group: Ingredients
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 pinch ground black pepper
+    group: Ingredients
+    quantity: 1
+    unit: pinch
+    item: ground black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 173
+    energyKj: 722
+    protein_g: 9
+    fat_g: 5.1
+    satFat_g: 0.5
+    carbs_g: 26.1
+    fiber_g: 6.4
+    sugar_g: 1.8
+    sodium_mg: 246
+    availableCarb_g: 19.6
+  glycemic:
+    gi: 32
+    gl: 6
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 93
+  nutriScore:
+    grade: A
+    points: -2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.21
+  balance:
+    score: 6
+    band: moderate
+    nrf: 46.1
+    nr: 54
+    lim: 7.9
+    penalties:
+      satFat: 1.5
+      freeSugar: 0.2
+      sodium: 6.2
+    coverage: 1
+    energySources:
+      - name: "white beans"
+        pct: 71
+      - name: "sunflower oil"
+        pct: 24
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 35
+    copper: 31
+    folate: 18
+    vitE: 13
+    magnesium: 12
+    zinc: 12
+    thiamin: 11
+    iron: 11
+    selenium: 10
+  processing:
+    minimallyProcessedPct: 98
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 6.376
+    ratios:
+      oligos: 6.352
+      fructose: 0.049
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 1.121
+      gos_g: 0.461
+      excessFructose_g: 0.007
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Soak the white beans in plenty of cold water overnight, then drain, cover with fresh water and simmer for about 1-1½ hours until tender. Drain, keeping a little of the cooking liquid.
+2. Get a blender ready. Put half of the cooked beans in it with a little of their cooking liquid, pour in the vegetable broth and blend until smooth.
+3. Peel and finely chop the garlic.
+4. Heat the sunflower oil in a saucepan over medium heat. Add the chopped garlic and fry for 2-3 minutes until fragrant.
+5. Pour the blended bean base into the pan, add the dried rosemary, the remaining whole beans and salt and pepper to taste. Bring to the boil over high heat, then lower the heat, cover and cook for 10-11 minutes.
+6. Turn off the heat and serve the hot soup immediately. You can serve toasted bread alongside.
+
+## Tips
+
+- For an even creamier texture, add a little plant-based cooking cream at the end of cooking.

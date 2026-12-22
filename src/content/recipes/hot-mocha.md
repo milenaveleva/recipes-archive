@@ -1,0 +1,156 @@
+---
+title: Hot Mocha
+description: Hot coffee with cocoa stirred in, sweetened with a little honey and topped with whipped plant-based cream. A quick, comforting hot drink.
+imageUrl: https://cdn.kifli.hu/images/meals/large/10582-1737535353943.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/10582-baileys-hot-mocha
+  kcalPerServing: 255
+author: Kifli Kukták
+servings: 1
+prepTime: PT5M
+cookTime: PT5M
+totalTime: PT10M
+cuisine: International
+course: Drink
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 250 ml hot coffee, brewed
+    group: Drink
+    quantity: 250
+    unit: ml
+    item: hot coffee
+    note: brewed
+    grams: 250
+    milliliters: 250
+    fdcId: 171890
+    matchConfidence: medium
+    cooking: raw
+  - raw: 10 g organic cocoa powder
+    group: Drink
+    quantity: 10
+    unit: g
+    item: organic cocoa powder
+    grams: 10
+    fdcId: 169593
+    matchConfidence: medium
+    cooking: raw
+  - raw: 10 g honey
+    group: Drink
+    quantity: 10
+    unit: g
+    item: honey
+    grams: 10
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 20 g plant-based whipping cream, whipped
+    group: Drink
+    quantity: 20
+    unit: g
+    item: plant-based whipping cream
+    note: whipped
+    grams: 20
+    fdcId: 82011214
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 103
+    energyKj: 430
+    protein_g: 2.9
+    fat_g: 5.2
+    satFat_g: 1.6
+    carbs_g: 12.8
+    fiber_g: 2.4
+    sugar_g: 8.6
+    sodium_mg: 14
+    availableCarb_g: 10.4
+  glycemic:
+    gi: 59
+    gl: 6
+    giBand: medium
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 82
+  nutriScore:
+    grade: C
+    points: 4
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.2
+    band: neutral
+    method: fii v5
+  balance:
+    score: 4
+    band: low
+    nrf: 27
+    nr: 51.5
+    lim: 24.5
+    penalties:
+      satFat: 7.9
+      freeSugar: 16
+      sodium: 0.6
+    coverage: 1
+    energySources:
+      - name: "organic cocoa powder"
+        pct: 38
+      - name: "honey"
+        pct: 30
+      - name: "plant-based whipping cream"
+        pct: 30
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 45
+    manganese: 21
+    riboflavin: 18
+    magnesium: 15
+    pantothenicAcid: 14
+  processing:
+    minimallyProcessedPct: 70.4
+    ultraProcessedPct: 29.6
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 3.693
+    ratios:
+      oligos: 0.466
+      fructose: 3.46
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.023
+      gos_g: 0.07
+      excessFructose_g: 0.519
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Stir the cocoa powder and honey into the hot coffee until completely dissolved.
+2. Serve topped with the whipped plant-based cream and decorate with chocolate shavings.

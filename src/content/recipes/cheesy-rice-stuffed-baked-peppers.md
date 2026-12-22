@@ -1,0 +1,262 @@
+---
+title: Cheesy Rice-Stuffed Baked Peppers
+description: A leftover-saving dish of Hungarian wax peppers stuffed with leftover rice, onion, paprika, egg, plant-based sour cream and Trappista cheese, baked under a golden cheese topping.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_14094_1790402788597_baked-rice-stuffed-peppers_c70fc2a8.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/14094-maradekmento-sajtos-rizzsel-toeltoett-suelt-paprika
+author: Kifli Kukták
+servings: 4
+prepTime: PT15M
+cookTime: PT35M
+totalTime: PT50M
+cuisine: Hungarian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 118 g brown rice, dry
+    group: Main ingredients
+    quantity: 118
+    unit: g
+    item: brown rice
+    note: dry
+    grams: 118
+    fdcId: 169703
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 4 Hungarian wax peppers
+    group: Main ingredients
+    quantity: 4
+    item: Hungarian wax peppers
+    grams: 400
+    fdcId: 2747660
+    matchConfidence: high
+    cooking: baked
+  - raw: 150 g Trappista cheese, grated
+    group: Main ingredients
+    quantity: 150
+    unit: g
+    item: Trappista cheese
+    note: grated
+    grams: 150
+    fdcId: 87000109
+    matchConfidence: high
+    cooking: baked
+  - raw: 150 g plant-based sour cream
+    group: Main ingredients
+    quantity: 150
+    unit: g
+    item: plant-based sour cream
+    grams: 150
+    fdcId: 82019693
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 egg
+    group: Main ingredients
+    quantity: 1
+    item: egg
+    grams: 50
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 onion
+    group: Main ingredients
+    quantity: 1
+    item: onion
+    grams: 110
+    fdcId: 170000
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 cloves garlic
+    group: Main ingredients
+    quantity: 2
+    unit: cloves
+    item: garlic
+    grams: 6
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 tbsp sunflower oil
+    group: Seasoning and baking
+    quantity: 2
+    unit: tbsp
+    item: sunflower oil
+    grams: 27.2
+    milliliters: 29.5736
+    fdcId: 81014026
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp sweet paprika
+    group: Seasoning and baking
+    quantity: 1
+    unit: tsp
+    item: sweet paprika
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 171329
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tsp salt
+    group: Seasoning and baking
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 pinch black pepper
+    group: Seasoning and baking
+    quantity: 1
+    unit: pinch
+    item: black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: baked
+  - raw: 15 g parsley, fresh
+    group: To garnish
+    quantity: 15
+    unit: g
+    item: parsley
+    note: fresh
+    grams: 15
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 391
+    energyKj: 1635
+    protein_g: 15.3
+    fat_g: 22.4
+    satFat_g: 9.4
+    carbs_g: 32.3
+    fiber_g: 4
+    sugar_g: 4.5
+    sodium_mg: 898
+    availableCarb_g: 28.2
+  glycemic:
+    gi: 55
+    gl: 15
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 77
+  nutriScore:
+    grade: C
+    points: 4
+    category: general
+    version: "2023"
+    coverage: 0.68
+  inflammation:
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.21
+  balance:
+    score: 5
+    band: moderate
+    nrf: 37.5
+    nr: 65.3
+    lim: 27.8
+    penalties:
+      satFat: 17.8
+      freeSugar: 0
+      sodium: 10
+    coverage: 0.68
+    energySources:
+      - name: "Trappista cheese"
+        pct: 38
+      - name: "brown rice"
+        pct: 28
+      - name: "sunflower oil"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 117
+    vitK: 54
+    manganese: 44
+    phosphorus: 28
+    selenium: 27
+    calcium: 24
+    zinc: 23
+    vitE: 22
+    copper: 19
+    riboflavin: 17
+    vitB12: 17
+    magnesium: 16
+    vitB6: 14
+    thiamin: 13
+    niacin: 13
+    vitA: 12
+    pantothenicAcid: 11
+    iron: 10
+  processing:
+    minimallyProcessedPct: 58
+    ultraProcessedPct: 4.3
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 6.61
+    ratios:
+      oligos: 6.412
+      fructose: 0.181
+      polyols: 0.148
+      lactose: 0.068
+    perServing:
+      fructan_g: 1.147
+      gos_g: 0.176
+      excessFructose_g: 0.027
+      lactose_g: 0.068
+      sorbitol_g: 0.03
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Cook the brown rice in plenty of boiling salted water until tender; drain.
+2. Wash the peppers well, cut off the stalk tops (set the caps aside) and carefully remove the seeds. Finely dice the onion and crush the garlic. Preheat the oven to 190 °C.
+3. Loosen the cold leftover cooked rice in a bowl with a fork so the grains separate.
+4. Heat 1 tablespoon of the oil in a pan and cook the onion until translucent, 3–4 minutes. Add the crushed garlic and the sweet paprika, then after half a minute take the pan off the heat and let it cool to lukewarm.
+5. Mix the softened onion base into the cooked rice. Add the beaten egg, 100 g plant-based sour cream, half of the grated cheese (about 75 g) and half of the finely chopped parsley. Season with the salt and freshly ground black pepper and mix thoroughly.
+6. Fill the peppers with the cheesy, spiced rice filling without packing it too tightly. Put the reserved caps back on top and arrange the peppers in a lightly oiled baking tin or ovenproof dish.
+7. Drizzle the tops of the peppers with the rest of the oil and the remaining 50 g sour cream, then sprinkle with the remaining grated cheese. Bake in the preheated oven at 190 °C for 30–35 minutes, until the peppers are soft and the cheese on top is golden.
+8. Let them rest for 5 minutes after baking. Scatter with the remaining fresh parsley and serve warm.
+
+## Tips
+
+- If you have other leftover roasted or boiled vegetables in the fridge (carrot, courgette or mushrooms), chop them small and mix them into the rice filling.
+- Instead of wax peppers you can use sweet pointed or bell peppers for a sweeter flavour.

@@ -1,0 +1,217 @@
+---
+title: Vanilla Custard Slice with an Oat Base
+description: "A lighter take on the Hungarian krémes: a baked oat and almond base, a thick vanilla custard made with oat milk and a whipped quark and cream cheese top."
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12704_1777225699966_healthy-vanilla-custard-slice-with-oat-crust_421c74e1.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12704-egeszseges-kremes-zabpelyhes-alappal
+author: Kifli Kukták
+servings: 10
+prepTime: PT20M
+cookTime: PT25M
+totalTime: PT45M
+cuisine: Hungarian
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 90 g rolled oats
+    group: Base
+    quantity: 90
+    unit: g
+    item: rolled oats
+    grams: 90
+    fdcId: 89000153
+    matchConfidence: high
+    cooking: baked
+  - raw: 25 g almond flour
+    group: Base
+    quantity: 25
+    unit: g
+    item: almond flour
+    grams: 25
+    fdcId: 91006087
+    matchConfidence: high
+    cooking: baked
+  - raw: 80 g honey (20 g for the base, 30 g for the custard, 30 g for the cream)
+    group: Base
+    quantity: 80
+    unit: g
+    item: honey
+    note: 20 g for the base, 30 g for the custard, 30 g for the cream
+    grams: 80
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 1½ tbsp extra virgin olive oil
+    group: Base
+    quantity: 1.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 20.3
+    milliliters: 22.1802
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 40 ml water
+    group: Base
+    quantity: 40
+    unit: ml
+    item: water
+    grams: 40.1
+    milliliters: 40
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 600 ml oat milk, unsweetened
+    group: Custard
+    quantity: 600
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 600
+    milliliters: 600
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: boiled
+  - raw: 76 g vanilla pudding powder (2 packets)
+    group: Custard
+    quantity: 76
+    unit: g
+    item: vanilla pudding powder
+    note: 2 packets
+    grams: 76
+    fdcId: 169698
+    matchConfidence: high
+    cooking: boiled
+    proxyOk: true
+  - raw: 200 g semi-fat quark (túró)
+    group: Cream
+    quantity: 200
+    unit: g
+    item: semi-fat quark
+    note: túró
+    grams: 200
+    fdcId: 83120174
+    matchConfidence: medium
+    cooking: raw
+  - raw: 200 g plain cream cheese
+    group: Cream
+    quantity: 200
+    unit: g
+    item: plain cream cheese
+    grams: 200
+    fdcId: 173418
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 232
+    energyKj: 969
+    protein_g: 6.9
+    fat_g: 11.2
+    satFat_g: 4.6
+    carbs_g: 26.7
+    fiber_g: 1.2
+    sugar_g: 10.4
+    sodium_mg: 93
+    availableCarb_g: 25.5
+  glycemic:
+    gi: 58
+    gl: 15
+    giBand: medium
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 65
+  nutriScore:
+    grade: C
+    points: 6
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.1
+    band: neutral
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: 4.9
+    nr: 22.2
+    lim: 17.3
+    penalties:
+      satFat: 9.8
+      freeSugar: 5.7
+      sodium: 1.7
+    coverage: 1
+    energySources:
+      - name: "plain cream cheese"
+        pct: 30
+      - name: "rolled oats"
+        pct: 15
+      - name: "vanilla pudding powder"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitE: 10
+    riboflavin: 10
+  processing:
+    minimallyProcessedPct: 52.2
+    ultraProcessedPct: 11.4
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 3.755
+    ratios:
+      oligos: 0.499
+      fructose: 2.768
+      polyols: 0
+      lactose: 1.475
+    perServing:
+      fructan_g: 0.094
+      gos_g: 0.055
+      excessFructose_g: 0.415
+      lactose_g: 1.475
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Preheat the oven to 180 °C and line an 18 cm cake tin with baking paper.
+2. Make the base: grind the oats to a flour in a food processor and tip into a bowl. Add the almond flour, 20 g honey, the olive oil and the water, and knead into a dough. Press it into the bottom of the tin about 0.5 cm thick, smooth it with the bottom of a glass and bake for 10–15 minutes.
+3. Meanwhile make the custard: bring 400 ml of the oat milk to the boil with 30 g honey over medium heat. Whisk the remaining 200 ml oat milk with the pudding powder until free of lumps, then pour it into the hot milk. Cook, stirring constantly, until thick.
+4. Pour the hot custard over the baked base and leave it to cool in the fridge for about 3 hours.
+5. Finally make the cream: beat the quark, cream cheese and the remaining 30 g honey until fluffy, then spread it evenly over the cooled custard layer.
+6. Leave the slice to rest in the fridge for at least 2 hours before serving.

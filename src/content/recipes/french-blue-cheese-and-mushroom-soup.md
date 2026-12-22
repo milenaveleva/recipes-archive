@@ -1,0 +1,276 @@
+---
+title: French Blue Cheese and Mushroom Soup
+description: A silky cream of chestnut mushroom soup blended with blue cheese, topped with golden mushroom slices and toasted walnuts.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13848_1789542648075_french-cream-of-mushroom-soup-with-blue-cheese-and-walnuts_1bbccd1a.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13848-francia-keksajtos-gombakremleves-selymes-es-gazdag
+author: Kifli Kukták
+servings: 4
+prepTime: PT15M
+cookTime: PT20M
+totalTime: PT35M
+cuisine: French
+course: Soup
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 500 g chestnut mushrooms
+    group: Soup
+    quantity: 500
+    unit: g
+    item: chestnut mushrooms
+    grams: 500
+    fdcId: 168434
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 shallots
+    group: Soup
+    quantity: 2
+    item: shallots
+    grams: 60
+    fdcId: 170499
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 cloves garlic
+    group: Soup
+    quantity: 2
+    unit: cloves
+    item: garlic
+    grams: 6
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tbsp lemon juice
+    group: Soup
+    quantity: 1
+    unit: tbsp
+    item: lemon juice
+    grams: 15.3
+    milliliters: 14.7868
+    fdcId: 167747
+    matchConfidence: high
+    cooking: boiled
+  - raw: 850 ml vegetable stock
+    group: Soup
+    quantity: 850
+    unit: ml
+    item: vegetable stock
+    grams: 794
+    milliliters: 850
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 150 ml plant-based cooking cream
+    group: Soup
+    quantity: 150
+    unit: ml
+    item: plant-based cooking cream
+    grams: 150
+    milliliters: 150
+    fdcId: 82011214
+    matchConfidence: high
+    cooking: boiled
+  - raw: 80 g blue cheese
+    group: Soup
+    quantity: 80
+    unit: g
+    item: blue cheese
+    grams: 80
+    fdcId: 83120354
+    matchConfidence: high
+    cooking: raw
+  - raw: 2¼ tbsp extra virgin olive oil
+    group: Soup
+    quantity: 2.25
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 30.4
+    milliliters: 33.2703
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 3 sprigs thyme, fresh
+    group: Soup
+    quantity: 3
+    unit: sprigs
+    item: thyme
+    note: fresh
+    grams: 2
+    fdcId: 173470
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tsp salt
+    group: Soup
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 pinch ground black pepper
+    group: Soup
+    quantity: 1
+    unit: pinch
+    item: ground black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 40 g walnuts
+    group: To serve
+    quantity: 40
+    unit: g
+    item: walnuts
+    grams: 40
+    fdcId: 170187
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 whole-wheat baguette (about 250 g)
+    group: To serve
+    quantity: 1
+    item: whole-wheat baguette
+    note: about 250 g
+    grams: 250
+    fdcId: 172688
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 472
+    energyKj: 1975
+    protein_g: 18.7
+    fat_g: 28.1
+    satFat_g: 6.6
+    carbs_g: 39.4
+    fiber_g: 5.8
+    sugar_g: 8.1
+    sodium_mg: 1707
+    availableCarb_g: 33.5
+  glycemic:
+    gi: 57
+    gl: 19
+    giBand: medium
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 69
+  nutriScore:
+    grade: C
+    points: 5
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.2
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.18
+  balance:
+    score: 2
+    band: poor
+    nrf: 15
+    nr: 39
+    lim: 24
+    penalties:
+      satFat: 7
+      freeSugar: 1.2
+      sodium: 15.7
+    coverage: 1
+    energySources:
+      - name: "whole-wheat baguette"
+        pct: 33
+      - name: "walnuts"
+        pct: 15
+      - name: "blue cheese"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 112
+    selenium: 92
+    manganese: 89
+    riboflavin: 64
+    pantothenicAcid: 50
+    niacin: 47
+    thiamin: 37
+    vitE: 34
+    phosphorus: 34
+    zinc: 33
+    vitB6: 26
+    magnesium: 21
+    potassium: 20
+    calcium: 19
+    folate: 18
+    vitB12: 16
+    iron: 16
+    vitK: 12
+    vitA: 11
+  processing:
+    minimallyProcessedPct: 38
+    ultraProcessedPct: 45.4
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 17.218
+    ratios:
+      oligos: 11.896
+      fructose: 5.102
+      polyols: 5.535
+      lactose: 0.006
+    perServing:
+      fructan_g: 2.179
+      gos_g: 0.31
+      excessFructose_g: 0.765
+      lactose_g: 0.006
+      sorbitol_g: 0.115
+      mannitol_g: 2.099
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Clean and slice the mushrooms. Finely chop the shallots and garlic. Set aside a handful of the nicest mushroom slices for serving.
+2. Heat half of the olive oil in a deep pot. Add the shallots and garlic and cook over medium heat for 2–3 minutes until translucent.
+3. Add the sliced mushrooms and the thyme leaves and fry over higher heat for 6–8 minutes until the mushrooms are well browned.
+4. Pour in 100 ml of the vegetable stock and the lemon juice and let it bubble for 2 minutes, scraping up the browned bits from the bottom of the pot.
+5. Pour in the rest of the warm stock and season with salt and pepper (remember the blue cheese is salty too). Cover and simmer gently for 15 minutes.
+6. Take the soup off the heat, add the plant-based cooking cream and 60 g of the crumbled blue cheese (keep the remaining 20 g for serving). Blend with a powerful stick blender until completely smooth and velvety.
+7. Toast the walnuts in a dry frying pan for 2–3 minutes until fragrant, then chop roughly. In the same pan, fry the reserved mushroom slices in the remaining olive oil until golden. Slice and toast the baguette.
+8. Ladle the hot soup into deep bowls and top with the fried mushrooms, the remaining crumbled blue cheese and the toasted walnuts. Serve with the warm, crisp baguette slices.
+
+## Tips
+
+- French blue cheeses such as Roquefort or Bleu d'Auvergne paired with earthy chestnut mushrooms are a classic of autumn bistro cooking.
+- Always toast the walnuts dry just before serving: the heat releases their oils and gives a crunchy, nutty contrast to the creamy soup.

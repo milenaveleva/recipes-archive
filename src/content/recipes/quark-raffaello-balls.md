@@ -1,0 +1,148 @@
+---
+title: Quark Raffaello Balls
+description: No-bake coconut balls of quark, ground almonds and honey, each hiding a whole almond and rolled in desiccated coconut.
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12646-turos-raffaello-golyok
+  kcalPerServing: 68
+author: Kifli Kukták
+servings: 10
+prepTime: PT15M
+totalTime: PT15M
+cuisine: Hungarian
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 150 g semi-fat quark (túró)
+    quantity: 150
+    unit: g
+    item: semi-fat quark
+    note: túró
+    grams: 150
+    fdcId: 91000076
+    matchConfidence: high
+    cooking: raw
+  - raw: 60 g desiccated coconut (40 g for the mixture, 20 g for rolling)
+    quantity: 60
+    unit: g
+    item: desiccated coconut
+    note: 40 g for the mixture, 20 g for rolling
+    grams: 60
+    fdcId: 170170
+    matchConfidence: medium
+    cooking: raw
+  - raw: 10 g honey
+    quantity: 10
+    unit: g
+    item: honey
+    grams: 10
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 g blanched almonds (20 g finely ground, 10 whole)
+    quantity: 30
+    unit: g
+    item: blanched almonds
+    note: 20 g finely ground, 10 whole
+    grams: 30
+    fdcId: 83140870
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 84
+    energyKj: 351
+    protein_g: 3
+    fat_g: 7
+    satFat_g: 4.6
+    carbs_g: 2.9
+    fiber_g: 1
+    sugar_g: 1.8
+    sodium_mg: 8
+    availableCarb_g: 1.9
+  glycemic:
+    gi: 32
+    gl: 1
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 43
+  nutriScore:
+    grade: D
+    points: 15
+    category: general
+    version: "2023"
+    coverage: 0.88
+  inflammation:
+    score: 0.5
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -1.5
+    nr: 28.1
+    lim: 29.6
+    penalties:
+      satFat: 27.2
+      freeSugar: 2
+      sodium: 0.4
+    coverage: 0.88
+    energySources:
+      - name: "desiccated coconut"
+        pct: 47
+      - name: "semi-fat quark"
+        pct: 27
+      - name: "blanched almonds"
+        pct: 22
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.883
+    ratios:
+      oligos: 0.219
+      fructose: 0.346
+      polyols: 0.202
+      lactose: 0.45
+    perServing:
+      fructan_g: 0.054
+      gos_g: 0.011
+      excessFructose_g: 0.052
+      lactose_g: 0.45
+      sorbitol_g: 0.04
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Livsmedelsverket Swedish food composition database
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. In a bowl, mix the quark, 40 g of the coconut, the finely ground almonds and the honey. Chill the mixture for at least 30 minutes so it firms up.
+2. Shape the chilled mixture into small balls with your hands. Press a whole almond into the centre of each, then roll them in the remaining coconut.
+3. Chill the finished balls for at least 5 more minutes before serving.
+4. Always keep them in the fridge, where they last about a week.
+
+## Tips
+
+- If the quark is very wet, squeeze out the excess moisture through a sieve for a better texture.

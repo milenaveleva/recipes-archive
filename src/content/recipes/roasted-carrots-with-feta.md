@@ -1,0 +1,243 @@
+---
+title: Roasted Carrots with Feta
+description: Oven-roasted carrots with smoked paprika and chilli, glazed in the hot tin with soy sauce and honey and finished with crumbled feta and parsley.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_11722_1777023269264_roasted-carrots-with-feta_24a666b5.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/11722-suelt-sargarepa-fetaval
+  kcalPerServing: 320
+author: Kifli Kukták
+servings: 2
+prepTime: PT10M
+cookTime: PT25M
+totalTime: PT35M
+cuisine: Mediterranean
+course: Side Dish
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 500 g carrots
+    quantity: 500
+    unit: g
+    item: carrots
+    grams: 500
+    fdcId: 170393
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tbsp extra virgin olive oil
+    quantity: 2
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: ½ tsp garlic granules
+    quantity: 0.5
+    unit: tsp
+    item: garlic granules
+    grams: 1.6
+    milliliters: 2.46446
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: baked
+  - raw: ½ tsp smoked paprika
+    quantity: 0.5
+    unit: tsp
+    item: smoked paprika
+    grams: 1.1
+    milliliters: 2.46446
+    fdcId: 171329
+    matchConfidence: high
+    cooking: baked
+  - raw: 3 tbsp low-sodium soy sauce
+    quantity: 3
+    unit: tbsp
+    item: low-sodium soy sauce
+    grams: 40.5
+    milliliters: 44.3604
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 pinch chilli powder
+    quantity: 1
+    unit: pinch
+    item: chilli powder
+    grams: 0.2
+    milliliters: 0.3080575
+    fdcId: 171319
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp honey
+    quantity: 1
+    unit: tsp
+    item: honey
+    grams: 7.1
+    milliliters: 4.92892
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 100 g feta
+    quantity: 100
+    unit: g
+    item: feta
+    grams: 100
+    fdcId: 87000108
+    matchConfidence: medium
+    cooking: raw
+  - raw: 15 g parsley, fresh
+    quantity: 15
+    unit: g
+    item: parsley
+    note: fresh
+    grams: 15
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp water
+    quantity: 1
+    unit: tbsp
+    item: water
+    grams: 14.8
+    milliliters: 14.7868
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 1 pinch salt
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 pinch black pepper
+    quantity: 1
+    unit: pinch
+    item: black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 387
+    energyKj: 1617
+    protein_g: 13
+    fat_g: 25.5
+    satFat_g: 9.3
+    carbs_g: 29.6
+    fiber_g: 7.7
+    sugar_g: 15.1
+    sodium_mg: 1907
+    availableCarb_g: 21.9
+  glycemic:
+    gi: 39
+    gl: 8
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 93
+  nutriScore:
+    grade: C
+    points: 10
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.12
+  balance:
+    score: 8
+    band: high
+    nrf: 69.7
+    nr: 104.6
+    lim: 35
+    penalties:
+      satFat: 12
+      freeSugar: 1.5
+      sodium: 21.4
+    coverage: 1
+    energySources:
+      - name: "feta"
+        pct: 35
+      - name: "extra virgin olive oil"
+        pct: 31
+      - name: "carrots"
+        pct: 27
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitA: 232
+    vitK: 138
+    riboflavin: 48
+    vitB6: 36
+    vitB12: 35
+    vitE: 27
+    manganese: 26
+    pantothenicAcid: 25
+    phosphorus: 24
+    vitC: 23
+    calcium: 23
+    thiamin: 21
+    potassium: 21
+    zinc: 21
+    niacin: 20
+    folate: 19
+    copper: 19
+    selenium: 15
+    magnesium: 13
+    iron: 11
+  processing:
+    minimallyProcessedPct: 62.1
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 7.157
+    ratios:
+      oligos: 5.191
+      fructose: 1.405
+      polyols: 2.513
+      lactose: 0.015
+    perServing:
+      fructan_g: 1.016
+      gos_g: 0.048
+      excessFructose_g: 0.211
+      lactose_g: 0.015
+      sorbitol_g: 0.003
+      mannitol_g: 0.5
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Preheat the oven to 210 °C. Peel the carrots and cut them into diagonal slices. Put them in a small baking tin, drizzle with the olive oil and sprinkle with the smoked paprika, chilli, garlic granules, salt and pepper. Toss well, then roast in the preheated oven for about 25 minutes, until the carrots are tender.
+2. Take the tin out of the oven and, while it is still hot, add the honey, the soy sauce and 1 tbsp water. Toss well so the glaze coats every piece. Serve scattered with crumbled feta and finely chopped fresh parsley.

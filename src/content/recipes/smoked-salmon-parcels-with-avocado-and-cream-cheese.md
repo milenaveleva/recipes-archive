@@ -1,0 +1,185 @@
+---
+title: Smoked Salmon Parcels with Avocado and Cream Cheese
+description: Smoked salmon wrapped around avocado and cream cheese, served on mixed leaves with a creamy balsamic dressing.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12881_1777233909118_smoked-salmon-and-avocado-salad-ball_8dd28215.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12881-fuestoelt-lazacos-salata-avokadoval
+  kcalPerServing: 420
+author: Kifli Kukták
+servings: 1
+prepTime: PT10M
+cookTime: PT5M
+totalTime: PT15M
+cuisine: International
+course: Appetizer
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 70 g smoked salmon
+    quantity: 70
+    unit: g
+    item: smoked salmon
+    grams: 70
+    fdcId: 96122410
+    matchConfidence: high
+    cooking: raw
+  - raw: 80 g avocado
+    quantity: 80
+    unit: g
+    item: avocado
+    grams: 80
+    fdcId: 171705
+    matchConfidence: high
+    cooking: raw
+  - raw: 45 g plain cream cheese
+    quantity: 45
+    unit: g
+    item: plain cream cheese
+    grams: 45
+    fdcId: 173418
+    matchConfidence: high
+    cooking: raw
+  - raw: 50 g mixed salad leaves
+    quantity: 50
+    unit: g
+    item: mixed salad leaves
+    grams: 50
+    fdcId: 169249
+    matchConfidence: high
+    cooking: raw
+    proxyOk: true
+  - raw: 10 ml balsamic vinegar
+    quantity: 10
+    unit: ml
+    item: balsamic vinegar
+    grams: 10.8
+    milliliters: 10
+    fdcId: 94975471
+    matchConfidence: high
+    cooking: raw
+  - raw: 1½ tbsp extra virgin olive oil
+    quantity: 1.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 20.3
+    milliliters: 22.1802
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 584
+    energyKj: 2445
+    protein_g: 23.6
+    fat_g: 50.4
+    satFat_g: 14.6
+    carbs_g: 11.7
+    fiber_g: 4.2
+    sugar_g: 5.5
+    sodium_mg: 1473
+    availableCarb_g: 7.5
+  glycemic:
+    gi: 20
+    gl: 2
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: D
+    points: 12
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: 8.2
+    nr: 31.9
+    lim: 23.8
+    penalties:
+      satFat: 12.5
+      freeSugar: 0.3
+      sodium: 11
+    coverage: 0.75
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 31
+      - name: "plain cream cheese"
+        pct: 27
+      - name: "avocado"
+        pct: 22
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 77
+    vitA: 37
+    vitE: 34
+    pantothenicAcid: 28
+    vitB6: 27
+    folate: 22
+    copper: 20
+    riboflavin: 19
+    potassium: 18
+    vitC: 13
+    manganese: 11
+    niacin: 10
+  processing:
+    minimallyProcessedPct: 55.6
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 6
+    band: moderate
+    lowFodmap: false
+    load: 2.135
+    ratios:
+      oligos: 0.137
+      fructose: 0.925
+      polyols: 0.001
+      lactose: 1.604
+    perServing:
+      fructan_g: 0
+      gos_g: 0.027
+      excessFructose_g: 0.139
+      lactose_g: 1.604
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Cut the avocado into thin slices.
+2. Spread a sheet of cling film about the size of an A4 page on the work surface.
+3. Lay three slices of smoked salmon side by side in the middle of the film. Put the avocado slices on the salmon, then place a tablespoon of cream cheese (about 15 g) in the centre.
+4. Gather up the edges of the film and twist gently but firmly until the salmon encloses the filling completely and forms a neat ball.
+5. Make the dressing: blend the remaining cream cheese (30 g) with the balsamic vinegar and olive oil until smooth, using a stick blender or a hand whisk.
+6. Put the mixed leaves on a plate, set the salmon ball in the centre, drizzle with the dressing and serve.

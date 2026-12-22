@@ -1,0 +1,231 @@
+---
+title: Healthy Cocoa Bomb Cake
+description: An oat-flour, carrot, banana and apple chocolate cake, sweetened with fruit and a little honey and spread with a banana-cocoa glaze.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12641_1777223243409_healthy-cocoa-oat-cake-with-banana-frosting_c8f21098.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12641-egeszseges-kakaos-bomba-zabpelyhes-gyuemoelcsoes-fitt-suetemeny
+author: Kifli Kukták
+servings: 8
+cookTime: PT45M
+totalTime: PT45M
+cuisine: International
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 260 g carrots
+    group: Main ingredients
+    quantity: 260
+    unit: g
+    item: carrots
+    grams: 260
+    fdcId: 170393
+    matchConfidence: high
+    cooking: baked
+  - raw: 680 g bananas (for the batter and the glaze)
+    group: Main ingredients
+    quantity: 680
+    unit: g
+    item: bananas
+    note: for the batter and the glaze
+    grams: 680
+    fdcId: 173944
+    matchConfidence: high
+    cooking: baked
+    prep: blended
+  - raw: 320 g apples
+    group: Main ingredients
+    quantity: 320
+    unit: g
+    item: apples
+    grams: 320
+    fdcId: 171688
+    matchConfidence: high
+    cooking: baked
+    prep: blended
+  - raw: 250 g quick-cooking oats
+    group: Main ingredients
+    quantity: 250
+    unit: g
+    item: quick-cooking oats
+    grams: 250
+    fdcId: 84006136
+    matchConfidence: medium
+    cooking: baked
+  - raw: 72 g Dutch-process cocoa powder, unsweetened, for the batter and the glaze
+    group: Main ingredients
+    quantity: 72
+    unit: g
+    item: Dutch-process cocoa powder
+    note: unsweetened, for the batter and the glaze
+    grams: 72
+    fdcId: 169593
+    matchConfidence: medium
+    cooking: baked
+  - raw: 3 tbsp honey
+    group: Main ingredients
+    quantity: 3
+    unit: tbsp
+    item: honey
+    grams: 63
+    milliliters: 44.3604
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tbsp extra virgin olive oil
+    group: Main ingredients
+    quantity: 2
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 20 g baking powder
+    group: Main ingredients
+    quantity: 20
+    unit: g
+    item: baking powder
+    grams: 20
+    fdcId: 83170355
+    matchConfidence: high
+    cooking: baked
+  - raw: 10 g desiccated coconut
+    group: Main ingredients
+    quantity: 10
+    unit: g
+    item: desiccated coconut
+    grams: 10
+    fdcId: 170170
+    matchConfidence: medium
+    cooking: baked
+  - raw: 100 ml water
+    group: Pantry staples
+    quantity: 100
+    unit: ml
+    item: water
+    grams: 100.2
+    milliliters: 100
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 330
+    energyKj: 1379
+    protein_g: 7.2
+    fat_g: 9.6
+    satFat_g: 3
+    carbs_g: 59.7
+    fiber_g: 9.1
+    sugar_g: 23.1
+    sodium_mg: 324
+    availableCarb_g: 50.2
+  glycemic:
+    gi: 52
+    gl: 26
+    giBand: low
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 95
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0
+    band: neutral
+    method: fii v5
+  balance:
+    score: 4
+    band: low
+    nrf: 31.4
+    nr: 46.4
+    lim: 15
+    penalties:
+      satFat: 4.6
+      freeSugar: 6.1
+      sodium: 4.3
+    coverage: 1
+    energySources:
+      - name: "quick-cooking oats"
+        pct: 36
+      - name: "bananas"
+        pct: 23
+      - name: "Dutch-process cocoa powder"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 96
+    copper: 70
+    phosphorus: 32
+    vitA: 29
+    magnesium: 27
+    vitB6: 25
+    pantothenicAcid: 15
+    zinc: 15
+    iron: 14
+    potassium: 14
+    selenium: 14
+    thiamin: 11
+    vitC: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 13.844
+    ratios:
+      oligos: 2.765
+      fructose: 11.978
+      polyols: 0.484
+      lactose: 0
+    perServing:
+      fructan_g: 0.538
+      gos_g: 0.108
+      excessFructose_g: 1.797
+      lactose_g: 0
+      sorbitol_g: 0.128
+      mannitol_g: 0.065
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Preheat the oven to 180 °C. Line a cake tin (about 25 cm across) with baking paper, grease the sides with a little olive oil and sprinkle with the desiccated coconut.
+2. Peel the carrots, grate them finely, then squeeze out the excess moisture thoroughly.
+3. Peel about 500 g of the bananas for the batter and core the apples, then blend both together.
+4. Blend the oats to a fine flour. Add the other batter ingredients (grated carrot, fruit purée, about 54 g of the cocoa powder, honey, olive oil, baking powder, water) and mix to a smooth batter.
+5. Pour the mixture into the prepared tin and bake at 180 °C for about 45 minutes. Check with a skewer that the middle is cooked. Leave to cool completely.
+6. Meanwhile make the glaze: peel and blend the remaining bananas and mix thoroughly with the remaining cocoa powder.
+7. Spread the banana-cocoa cream evenly over the top of the cooled cake. Serve in slices.

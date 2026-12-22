@@ -1,0 +1,261 @@
+---
+title: Greek Zucchini Balls with Feta and Dill
+description: Crisp golden zucchini balls with feta, dill, mint and spring onion, pan-fried in olive oil. Lovely with tzatziki.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13088_1785737009778_greek-zucchini-feta-balls-with-dill_97328092.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13088-goeroeg-cukkinigolyok-fetaval-es-kaporral-ropogos-nyari-kedvenc
+author: Kifli Kukták
+servings: 4
+prepTime: PT15M
+cookTime: PT15M
+totalTime: PT30M
+cuisine: Greek
+course: Appetizer
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 500 g zucchini
+    group: Zucchini balls
+    quantity: 500
+    unit: g
+    item: zucchini
+    grams: 500
+    fdcId: 169291
+    matchConfidence: medium
+    cooking: fried
+  - raw: 150 g feta cheese
+    group: Zucchini balls
+    quantity: 150
+    unit: g
+    item: feta cheese
+    grams: 150
+    fdcId: 87000108
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 egg
+    group: Zucchini balls
+    quantity: 1
+    item: egg
+    grams: 50
+    fdcId: 171287
+    matchConfidence: high
+    cooking: fried
+  - raw: 80 g whole-wheat flour
+    group: Zucchini balls
+    quantity: 80
+    unit: g
+    item: whole-wheat flour
+    grams: 80
+    fdcId: 790085
+    matchConfidence: high
+    cooking: fried
+  - raw: 50 g whole-wheat breadcrumbs
+    group: Zucchini balls
+    quantity: 50
+    unit: g
+    item: whole-wheat breadcrumbs
+    grams: 50
+    fdcId: 9000124
+    matchConfidence: medium
+    cooking: fried
+  - raw: 3 spring onions
+    group: Zucchini balls
+    quantity: 3
+    item: spring onions
+    grams: 45
+    fdcId: 170005
+    matchConfidence: high
+    cooking: fried
+  - raw: 20 g dill, fresh
+    group: Zucchini balls
+    quantity: 20
+    unit: g
+    item: dill
+    note: fresh
+    grams: 20
+    fdcId: 172233
+    matchConfidence: high
+    cooking: fried
+  - raw: 15 g mint, fresh
+    group: Zucchini balls
+    quantity: 15
+    unit: g
+    item: mint
+    note: fresh
+    grams: 15
+    fdcId: 173475
+    matchConfidence: medium
+    cooking: fried
+  - raw: 2 cloves garlic
+    group: Zucchini balls
+    quantity: 2
+    unit: cloves
+    item: garlic
+    grams: 6
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 3½ tbsp extra virgin olive oil, for frying
+    group: Zucchini balls
+    quantity: 3.5
+    unit: tbsp
+    item: extra virgin olive oil
+    note: for frying
+    grams: 47.3
+    milliliters: 51.7538
+    fdcId: 171413
+    matchConfidence: high
+    eatenFraction: 0.5
+    cooking: fried
+  - raw: 1 pinch salt
+    group: Zucchini balls
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 pinch ground black pepper
+    group: Zucchini balls
+    quantity: 1
+    unit: pinch
+    item: ground black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: fried
+nutrition:
+  perServing:
+    energyKcal: 324
+    energyKj: 1357
+    protein_g: 15.4
+    fat_g: 17.3
+    satFat_g: 7
+    carbs_g: 28.4
+    fiber_g: 5.2
+    sugar_g: 4.7
+    sodium_mg: 851
+    availableCarb_g: 23.2
+  glycemic:
+    gi: 60
+    gl: 14
+    giBand: medium
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 83
+  nutriScore:
+    grade: C
+    points: 6
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.11
+  balance:
+    score: 4
+    band: low
+    nrf: 29.7
+    nr: 52.4
+    lim: 22.7
+    penalties:
+      satFat: 10.8
+      freeSugar: 0.4
+      sodium: 11.4
+    coverage: 1
+    energySources:
+      - name: "feta cheese"
+        pct: 31
+      - name: "whole-wheat flour"
+        pct: 23
+      - name: "extra virgin olive oil"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 66
+    riboflavin: 43
+    selenium: 36
+    vitK: 29
+    vitC: 28
+    copper: 27
+    vitB6: 26
+    phosphorus: 26
+    zinc: 25
+    thiamin: 22
+    calcium: 19
+    niacin: 18
+    pantothenicAcid: 18
+    vitB12: 18
+    magnesium: 18
+    iron: 17
+    folate: 16
+    vitE: 13
+    vitA: 12
+    potassium: 12
+    choline: 11
+  processing:
+    minimallyProcessedPct: 53.9
+    ultraProcessedPct: 14.9
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 7.536
+    ratios:
+      oligos: 6.223
+      fructose: 2.615
+      polyols: 0.001
+      lactose: 0.011
+    perServing:
+      fructan_g: 1.245
+      gos_g: 0.123
+      excessFructose_g: 0.392
+      lactose_g: 0.011
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Grate the zucchini on the coarse side of a grater, sprinkle with a pinch of salt and leave for 10–15 minutes. Then squeeze out the excess liquid thoroughly in a clean tea towel or sieve.
+2. Finely chop the spring onions, dill and mint, and crush the garlic cloves. Crumble the feta.
+3. In a bowl, mix the squeezed zucchini with the crumbled feta, the herbs, spring onions and garlic. Add the egg, flour and breadcrumbs, season with pepper and mix into an even mixture.
+4. Shape the mixture into walnut-sized balls. Heat the olive oil in a frying pan over medium heat and fry the balls for 3–4 minutes on each side until golden brown. Drain on kitchen paper and serve with fresh tzatziki.
+
+## Tips
+
+- For an extra crisp coating, roll the shaped balls in a little more whole-wheat breadcrumbs before frying.

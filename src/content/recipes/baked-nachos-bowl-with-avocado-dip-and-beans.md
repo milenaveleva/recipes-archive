@@ -1,0 +1,246 @@
+---
+title: Baked Nachos Bowl with Avocado Dip and Beans
+description: Oven-crisped whole-wheat tortilla chips loaded with cheddar, a creamy avocado and white-cheese dip, sweetcorn, red beans, jalapeño and coriander.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_11794_1777030081292_baked-nachos-platter-with-avocado-dip-and-beans_eb329c0b.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/11794-suelt-nachos-tal-avokado-dippel-es-babbal
+  kcalPerServing: 450
+author: Kifli Kukták
+servings: 4
+cuisine: Mexican
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 6 whole-wheat tortillas (25 cm)
+    quantity: 6
+    item: whole-wheat tortillas
+    note: 25 cm
+    grams: 360
+    fdcId: 174081
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 large avocado (about 200 g)
+    quantity: 1
+    unit: large
+    item: avocado
+    note: about 200 g
+    grams: 200
+    fdcId: 171705
+    matchConfidence: high
+    cooking: raw
+  - raw: 100 g white brined cheese (feta-style)
+    quantity: 100
+    unit: g
+    item: white brined cheese
+    note: feta-style
+    grams: 100
+    fdcId: 87000108
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp plant-based sour cream
+    quantity: 1
+    unit: tbsp
+    item: plant-based sour cream
+    grams: 15
+    milliliters: 14.7868
+    fdcId: 82019693
+    matchConfidence: medium
+    cooking: raw
+  - raw: 15 ml lime juice (juice of 1/2 lime)
+    quantity: 15
+    unit: ml
+    item: lime juice
+    note: juice of 1/2 lime
+    grams: 15.3
+    milliliters: 15
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+  - raw: 5 g coriander leaves, fresh
+    quantity: 5
+    unit: g
+    item: coriander leaves
+    note: fresh
+    grams: 5
+    fdcId: 84003192
+    matchConfidence: high
+    cooking: raw
+  - raw: 80 g cheddar
+    quantity: 80
+    unit: g
+    item: cheddar
+    grams: 80
+    fdcId: 173414
+    matchConfidence: medium
+    cooking: raw
+  - raw: 100 g frozen sweetcorn, thawed
+    quantity: 100
+    unit: g
+    item: frozen sweetcorn
+    note: thawed
+    grams: 100
+    fdcId: 94486500
+    matchConfidence: high
+    cooking: raw
+  - raw: 79 g red kidney beans, dry
+    quantity: 79
+    unit: g
+    item: red kidney beans
+    note: dry
+    grams: 79
+    fdcId: 173744
+    matchConfidence: high
+    cooking: boiled
+  - raw: 60 g pickled jalapeños (optional)
+    quantity: 60
+    unit: g
+    item: pickled jalapeños
+    note: optional
+    grams: 60
+    fdcId: 170080
+    matchConfidence: medium
+    cooking: raw
+  - raw: salt to taste
+    item: salt to taste
+    grams: 1
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: raw
+  - raw: black pepper to taste
+    item: black pepper to taste
+    grams: 0.3
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 599
+    energyKj: 2507
+    protein_g: 24.1
+    fat_g: 29.5
+    satFat_g: 13.3
+    carbs_g: 61.9
+    fiber_g: 15.3
+    sugar_g: 4.4
+    sodium_mg: 1498
+    availableCarb_g: 46.4
+  glycemic:
+    gi: 55
+    gl: 25
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 20
+  nutriScore:
+    grade: C
+    points: 8
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.01
+  balance:
+    score: 2
+    band: poor
+    nrf: 19.6
+    nr: 42.2
+    lim: 22.5
+    penalties:
+      satFat: 11.1
+      freeSugar: 0.5
+      sodium: 10.9
+    coverage: 1
+    energySources:
+      - name: "whole-wheat tortillas"
+        pct: 47
+      - name: "avocado"
+        pct: 13
+      - name: "cheddar"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 79
+    thiamin: 75
+    folate: 54
+    copper: 52
+    riboflavin: 51
+    phosphorus: 47
+    calcium: 38
+    niacin: 37
+    zinc: 37
+    vitB6: 36
+    magnesium: 31
+    vitB12: 27
+    pantothenicAcid: 24
+    iron: 24
+    vitK: 19
+    potassium: 18
+    manganese: 15
+    vitE: 14
+    vitA: 13
+    vitC: 12
+  processing:
+    minimallyProcessedPct: 27.8
+    ultraProcessedPct: 0.3
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 3.5
+    ratios:
+      oligos: 3.142
+      fructose: 0.016
+      polyols: 0.662
+      lactose: 0.038
+    perServing:
+      fructan_g: 0.509
+      gos_g: 0.429
+      excessFructose_g: 0.002
+      lactose_g: 0.038
+      sorbitol_g: 0.132
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Soak the red kidney beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
+2. Preheat the oven to 180–185 °C. Line a baking tray (about 30 × 40 cm) with baking paper. Cut the tortillas into squares of about 4 × 4 cm.
+3. Spread the tortilla pieces over the tray. Bake for 8–9 minutes, until crisp, stirring halfway so they brown evenly.
+4. While the tortillas bake, make the dip: peel and stone the avocado, cut it into small cubes and put it in a bowl. Crumble in the white cheese, add the sour cream, lime juice, salt and pepper and mix well. Roughly chop the coriander and set aside.
+5. Divide the baked tortilla pieces between plates. Grate the cheddar over the still-warm chips, spoon on the avocado dip and scatter with the sweetcorn, the cooked rinsed beans, the jalapeños and the fresh coriander. Serve straight away.
+
+## Tips
+
+- For an even creamier texture, mash the avocado with the cheese and sour cream with a fork.

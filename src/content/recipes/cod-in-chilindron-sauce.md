@@ -1,0 +1,266 @@
+---
+title: Cod in Chilindrón Sauce
+description: Spanish-style cod fillets simmered in a sweet, slow-cooked sauce of pointed and green peppers, onion, smoked paprika and tomatoes.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_14468_1791698657781_spanish-cod-chilindron_8b705de7.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/14468-tokehal-chilindron-martassal-szaftos-spanyol-klasszikus
+author: Kifli Kukták
+servings: 4
+prepTime: PT15M
+cookTime: PT20M
+totalTime: PT35M
+cuisine: Spanish
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 600 g cod fillets
+    group: For the sauce and fish
+    quantity: 600
+    unit: g
+    item: cod fillets
+    grams: 600
+    fdcId: 95401253
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 red pointed peppers
+    group: For the sauce and fish
+    quantity: 2
+    item: red pointed peppers
+    grams: 240
+    fdcId: 2258590
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 green pepper
+    group: For the sauce and fish
+    quantity: 1
+    item: green pepper
+    grams: 120
+    fdcId: 170427
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 onion
+    group: For the sauce and fish
+    quantity: 1
+    item: onion
+    grams: 110
+    fdcId: 170000
+    matchConfidence: high
+    cooking: fried
+  - raw: 4 cloves garlic
+    group: For the sauce and fish
+    quantity: 4
+    unit: cloves
+    item: garlic
+    grams: 12
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 400 g canned chopped tomatoes
+    group: For the sauce and fish
+    quantity: 400
+    unit: g
+    item: canned chopped tomatoes
+    grams: 400
+    fdcId: 170501
+    matchConfidence: high
+    cooking: boiled
+  - raw: 100 ml vegetable broth
+    group: For the sauce and fish
+    quantity: 100
+    unit: ml
+    item: vegetable broth
+    grams: 100
+    milliliters: 100
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tbsp lemon juice
+    group: For the sauce and fish
+    quantity: 1
+    unit: tbsp
+    item: lemon juice
+    grams: 15.3
+    milliliters: 14.7868
+    fdcId: 167747
+    matchConfidence: high
+    cooking: boiled
+  - raw: 3 tbsp extra virgin olive oil
+    group: Basics and spices
+    quantity: 3
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 40.5
+    milliliters: 44.3604
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tsp smoked paprika
+    group: Basics and spices
+    quantity: 1
+    unit: tsp
+    item: smoked paprika
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 9000108
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 pinch salt
+    group: Basics and spices
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 pinch ground black pepper
+    group: Basics and spices
+    quantity: 1
+    unit: pinch
+    item: ground black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 10 g parsley, fresh
+    group: To garnish
+    quantity: 10
+    unit: g
+    item: parsley
+    note: fresh
+    grams: 10
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 277
+    energyKj: 1160
+    protein_g: 29.9
+    fat_g: 11.4
+    satFat_g: 1.7
+    carbs_g: 17
+    fiber_g: 4
+    sugar_g: 9.2
+    sodium_mg: 390
+    availableCarb_g: 12.4
+  glycemic:
+    gi: 12
+    gl: 2
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: A
+    points: -3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.7
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.31
+  balance:
+    score: 9
+    band: excellent
+    nrf: 99
+    nr: 108.3
+    lim: 9.3
+    penalties:
+      satFat: 3
+      freeSugar: 0.1
+      sodium: 6.1
+    coverage: 1
+    energySources:
+      - name: "cod fillets"
+        pct: 41
+      - name: "extra virgin olive oil"
+        pct: 32
+      - name: "canned chopped tomatoes"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 121
+    vitK: 49
+    vitE: 32
+    copper: 28
+    vitB6: 27
+    potassium: 22
+    magnesium: 17
+    manganese: 17
+    vitA: 15
+    iron: 14
+    thiamin: 13
+    riboflavin: 13
+    niacin: 13
+    pantothenicAcid: 11
+    folate: 11
+  processing:
+    minimallyProcessedPct: 88
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 8.774
+    ratios:
+      oligos: 7.602
+      fructose: 2.187
+      polyols: 0.158
+      lactose: 0
+    perServing:
+      fructan_g: 1.454
+      gos_g: 0.066
+      excessFructose_g: 0.328
+      lactose_g: 0
+      sorbitol_g: 0.032
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Prepare the vegetables: finely chop the onion, crush the garlic, and core the pointed and green peppers and cut them into thin strips.
+2. Rinse the cod fillets under cold water and pat them thoroughly dry with kitchen paper. Cut them into large, even portions and season lightly with salt and pepper.
+3. Heat 2 tbsp olive oil in a large, deep frying pan. Add the onion and the pepper strips and cook over medium heat for about 8–10 minutes, until the vegetables are soft and smell sweet. Add the garlic and the smoked paprika and stir for half a minute, taking care the paprika does not burn.
+4. Pour in the broth and boil for 2 minutes. Add the canned tomatoes, season with a little salt and freshly ground black pepper, then simmer the sauce over low heat for 10 minutes until it thickens.
+5. Lay the seasoned cod in the thick chilindrón sauce. Cover the pan and cook over low heat for 8–10 minutes, until the fish is cooked through, white and flaky and has taken on the flavour of the vegetables.
+6. Drizzle with the remaining olive oil, scatter with finely chopped parsley and serve with crusty bread or roasted potatoes to mop up the thick sauce.
+
+## Tips
+
+- The secret of chilindrón sauce is patience: the slower the peppers and onion cook, the sweeter and silkier the base becomes.
+- Taste the sauce before adding extra salt.

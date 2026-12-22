@@ -1,0 +1,142 @@
+---
+title: Blueberry Ice Lollies with Sour Cream
+description: Three-ingredient frozen lollies of blended blueberries, banana and plant-based sour cream.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12581_1777220216131_blueberry-sour-cream-popsicles_75a13478.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12581-afonyas-jegkrem-tejfoellel
+  kcalPerServing: 55
+author: Kifli Kukták
+servings: 8
+prepTime: PT10M
+totalTime: PT10M
+cuisine: International
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 160 g blueberries, fresh or frozen
+    group: Ingredients
+    quantity: 160
+    unit: g
+    item: blueberries
+    note: fresh or frozen
+    grams: 160
+    fdcId: 171711
+    matchConfidence: high
+    cooking: raw
+  - raw: 120 g banana (about 1 large)
+    group: Ingredients
+    quantity: 120
+    unit: g
+    item: banana
+    note: about 1 large
+    grams: 120
+    fdcId: 173944
+    matchConfidence: high
+    cooking: raw
+  - raw: 100 g plant-based sour cream
+    group: Ingredients
+    quantity: 100
+    unit: g
+    item: plant-based sour cream
+    grams: 100
+    fdcId: 82019693
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 30
+    energyKj: 127
+    protein_g: 0.8
+    fat_g: 0.4
+    satFat_g: 0
+    carbs_g: 6.7
+    fiber_g: 1
+    sugar_g: 3.9
+    sodium_mg: 5
+    availableCarb_g: 5.7
+  glycemic:
+    gi: 50
+    gl: 3
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 96
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1
+    band: anti-inflammatory
+    method: fii v5
+  balance:
+    score: 7
+    band: high
+    nrf: 49.5
+    nr: 51
+    lim: 1.5
+    penalties:
+      satFat: 0.8
+      freeSugar: 0
+      sodium: 0.7
+    coverage: 1
+    energySources:
+      - name: "banana"
+        pct: 44
+      - name: "blueberries"
+        pct: 38
+      - name: "plant-based sour cream"
+        pct: 18
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  processing:
+    minimallyProcessedPct: 81.6
+    ultraProcessedPct: 18.4
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.441
+    ratios:
+      oligos: 0.369
+      fructose: 0.12
+      polyols: 0
+      lactose: 0.023
+    perServing:
+      fructan_g: 0.053
+      gos_g: 0.033
+      excessFructose_g: 0.018
+      lactose_g: 0.023
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Put all the ingredients in a blender and blend until smooth.
+2. Pour the mixture into ice-lolly moulds and freeze for at least 4 hours.
+3. Before serving, leave the lollies at room temperature for a moment, or hold the moulds briefly under lukewarm running water, so they slide out easily.
+
+## Tips
+
+- For a sweeter lolly, blend in a little honey.

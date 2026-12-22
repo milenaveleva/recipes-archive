@@ -1,0 +1,189 @@
+---
+title: Protein Quark Sheet Cake
+description: A simple whole-grain spelt sheet cake with vanilla whey protein, topped with a layer of low-fat quark.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_11820_1777029653530_spelt-protein-cake-with-curd-cheese_2fddff96.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/11820-proteines-turos-suetemeny
+author: Kifli Kukták
+servings: 12
+prepTime: PT15M
+cookTime: PT55M
+totalTime: PT1H10M
+cuisine: Hungarian
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 400 g whole-grain spelt flour
+    group: Main ingredients
+    quantity: 400
+    unit: g
+    item: whole-grain spelt flour
+    grams: 400
+    fdcId: 91003786
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 eggs
+    group: Main ingredients
+    quantity: 2
+    item: eggs
+    grams: 100
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 30 g runny honey
+    group: Main ingredients
+    quantity: 30
+    unit: g
+    item: runny honey
+    grams: 30
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 30 g vanilla whey protein powder
+    group: Main ingredients
+    quantity: 30
+    unit: g
+    item: vanilla whey protein powder
+    grams: 30
+    fdcId: 9000117
+    matchConfidence: medium
+    cooking: baked
+    proxyOk: true
+  - raw: 300 g low-fat quark (túró)
+    group: Main ingredients
+    quantity: 300
+    unit: g
+    item: low-fat quark
+    note: túró
+    grams: 300
+    fdcId: 85000071
+    matchConfidence: medium
+    cooking: raw
+  - raw: 80 ml rapeseed oil
+    group: Main ingredients
+    quantity: 80
+    unit: ml
+    item: rapeseed oil
+    grams: 73
+    milliliters: 80
+    fdcId: 84006159
+    matchConfidence: medium
+    cooking: baked
+  - raw: 220 ml sparkling mineral water
+    group: Main ingredients
+    quantity: 220
+    unit: ml
+    item: sparkling mineral water
+    grams: 220.4
+    milliliters: 220
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 216
+    energyKj: 906
+    protein_g: 9.6
+    fat_g: 8.2
+    satFat_g: 0.9
+    carbs_g: 27.5
+    fiber_g: 3
+    sugar_g: 3.2
+    sodium_mg: 45
+    availableCarb_g: 24.4
+  glycemic:
+    gi: 57
+    gl: 14
+    giBand: medium
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 8
+  nutriScore:
+    grade: A
+    points: -1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.2
+    band: neutral
+    method: fii v5
+  balance:
+    score: 4
+    band: low
+    nrf: 27.3
+    nr: 32.1
+    lim: 4.8
+    penalties:
+      satFat: 2
+      freeSugar: 1.9
+      sodium: 0.9
+    coverage: 1
+    energySources:
+      - name: "whole-grain spelt flour"
+        pct: 54
+      - name: "rapeseed oil"
+        pct: 25
+      - name: "low-fat quark"
+        pct: 7
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    iron: 11
+    riboflavin: 10
+    magnesium: 10
+  processing:
+    minimallyProcessedPct: 95.7
+    ultraProcessedPct: 4.3
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 6
+    band: moderate
+    lowFodmap: false
+    load: 2.386
+    ratios:
+      oligos: 1.508
+      fructose: 0.88
+      polyols: 0
+      lactose: 0.875
+    perServing:
+      fructan_g: 0.315
+      gos_g: 0.137
+      excessFructose_g: 0.132
+      lactose_g: 0.875
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Preheat the oven to 180 °C and line a deep baking tin (about 25 × 25 cm) with baking paper.
+2. Sift the spelt flour into a large bowl and add the eggs, honey, vanilla protein powder, sparkling water and rapeseed oil. Mix with a stand mixer or hand whisk into a smooth, slightly runny batter. Pour it into the prepared tin and bake at 180–185 °C for 50–55 minutes.
+3. Leave the cake in the tin for 5 minutes, then lift it out and let it cool for at least 30 minutes. Finally, spread the quark evenly over the top. Slice and serve.
+
+## Tips
+
+- Flavour the quark with a little lemon zest or vanilla extract for a richer taste.

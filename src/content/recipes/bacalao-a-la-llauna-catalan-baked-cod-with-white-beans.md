@@ -1,0 +1,256 @@
+---
+title: "Bacalao a la Llauna: Catalan Baked Cod with White Beans"
+description: Floured cod seared in olive oil and baked on white beans with a garlic and smoked paprika sauce, finished with plenty of parsley.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13905_1789747484936_catalan-baked-cod-with-white-beans_55fdd519.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13905-katalan-tepsis-tokehal-feherbabbal-bacalao-a-la-llauna
+author: Kifli Kukták
+servings: 4
+prepTime: PT15M
+cookTime: PT20M
+totalTime: PT35M
+cuisine: Spanish
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 600 g cod fillet
+    group: Ingredients
+    quantity: 600
+    unit: g
+    item: cod fillet
+    grams: 600
+    fdcId: 95401253
+    matchConfidence: high
+    cooking: fried
+  - raw: 163 g white beans, dry
+    group: Ingredients
+    quantity: 163
+    unit: g
+    item: white beans
+    note: dry
+    grams: 163
+    fdcId: 175202
+    matchConfidence: high
+    cooking: boiled
+  - raw: 5 cloves garlic
+    group: Ingredients
+    quantity: 5
+    unit: cloves
+    item: garlic
+    grams: 15
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 4 tbsp extra virgin olive oil
+    group: Ingredients
+    quantity: 4
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 54
+    milliliters: 59.1472
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tsp smoked paprika
+    group: Ingredients
+    quantity: 1
+    unit: tsp
+    item: smoked paprika
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 171329
+    matchConfidence: high
+    cooking: fried
+  - raw: 100 ml vegetable broth
+    group: Ingredients
+    quantity: 100
+    unit: ml
+    item: vegetable broth
+    grams: 93.4
+    milliliters: 100
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tbsp lemon juice
+    group: Ingredients
+    quantity: 1
+    unit: tbsp
+    item: lemon juice
+    grams: 15.3
+    milliliters: 14.7868
+    fdcId: 167747
+    matchConfidence: high
+    cooking: boiled
+  - raw: 30 g parsley, fresh
+    group: Ingredients
+    quantity: 30
+    unit: g
+    item: parsley
+    note: fresh
+    grams: 30
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 g whole-wheat flour, for dredging
+    group: Ingredients
+    quantity: 30
+    unit: g
+    item: whole-wheat flour
+    note: for dredging
+    grams: 30
+    fdcId: 790085
+    matchConfidence: high
+    eatenFraction: 0.5
+    cooking: fried
+  - raw: 1 tsp salt
+    group: Ingredients
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tsp ground black pepper
+    group: Ingredients
+    quantity: 1
+    unit: tsp
+    item: ground black pepper
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: fried
+nutrition:
+  perServing:
+    energyKcal: 384
+    energyKj: 1605
+    protein_g: 36.6
+    fat_g: 14.9
+    satFat_g: 2.2
+    carbs_g: 29.8
+    fiber_g: 7.4
+    sugar_g: 1.7
+    sodium_mg: 744
+    availableCarb_g: 22.5
+  glycemic:
+    gi: 26
+    gl: 6
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 92
+  nutriScore:
+    grade: A
+    points: -2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.27
+  balance:
+    score: 6
+    band: moderate
+    nrf: 44
+    nr: 55.4
+    lim: 11.3
+    penalties:
+      satFat: 2.8
+      freeSugar: 0.1
+      sodium: 8.4
+    coverage: 1
+    energySources:
+      - name: "white beans"
+        pct: 32
+      - name: "extra virgin olive oil"
+        pct: 31
+      - name: "cod fillet"
+        pct: 30
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 112
+    manganese: 45
+    copper: 35
+    magnesium: 24
+    potassium: 23
+    vitE: 21
+    folate: 21
+    iron: 18
+    zinc: 14
+    vitC: 13
+    thiamin: 12
+    selenium: 12
+    phosphorus: 11
+    vitB6: 10
+  processing:
+    minimallyProcessedPct: 99.7
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 6.995
+    ratios:
+      oligos: 6.866
+      fructose: 0.245
+      polyols: 0.011
+      lactose: 0
+    perServing:
+      fructan_g: 1.229
+      gos_g: 0.476
+      excessFructose_g: 0.037
+      lactose_g: 0
+      sorbitol_g: 0.002
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Soak the white beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
+2. Heat the oven to 200 °C (top and bottom heat). Rinse the cod fillets, pat them completely dry with kitchen paper and cut into 4 equal portions. Season both sides with half the salt and pepper, then dredge lightly in the flour, shaking off the excess.
+3. Heat 3 tablespoons of the olive oil in a large frying pan over medium-high heat. Fry the floured fish for 2 minutes on each side until golden. Lift the fish carefully onto a plate.
+4. Add the remaining tablespoon of olive oil to the pan and turn the heat down to medium. Add the thinly sliced garlic and fry for about 1 minute until fragrant and pale golden; do not let it burn.
+5. Take the pan off the heat, sprinkle in the smoked paprika and stir it into the oil. Pour in the vegetable broth and lemon juice, return to the heat and simmer for 1–2 minutes until it reduces to a glossy sauce.
+6. Spread the drained white beans evenly over the bottom of a baking dish. Drizzle with half the garlic and paprika sauce and sprinkle with the remaining salt and pepper and half the chopped parsley.
+7. Lay the seared cod on the beans, skin side down, and spoon the rest of the thick sauce and garlic slices over the top.
+8. Bake for 10–12 minutes until the fish is cooked through, lightly browned on top and the beans have taken on the smoky flavours. Scatter with fresh parsley and serve hot with whole-grain bread.
+
+## Tips
+
+- Cod overcooks easily: take it out as soon as the flesh turns snow-white and separates into flakes, so it stays moist.

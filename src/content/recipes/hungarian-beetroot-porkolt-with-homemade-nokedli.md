@@ -1,0 +1,304 @@
+---
+title: Hungarian Beetroot Pörkölt with Homemade Nokedli
+description: Beetroot braised in a classic Hungarian onion, pepper, tomato and paprika stew base until tender and saucy, served over homemade dumplings with sour cream and parsley.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_14548_1792037073872_hungarian-beetroot-stew-with-nokedli-dumplings_049a317b.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/14548-szaftos-magyaros-ceklapoerkoelt-hazi-nokedlivel
+author: Kifli Kukták
+servings: 4
+prepTime: PT15M
+cookTime: PT35M
+totalTime: PT50M
+cuisine: Hungarian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 800 g beetroot
+    group: Main ingredients
+    quantity: 800
+    unit: g
+    item: beetroot
+    grams: 800
+    fdcId: 169145
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 onions
+    group: Main ingredients
+    quantity: 2
+    item: onions
+    grams: 300
+    fdcId: 170000
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 Hungarian wax peppers
+    group: Main ingredients
+    quantity: 2
+    item: Hungarian wax peppers
+    grams: 200
+    fdcId: 2747660
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 tomatoes
+    group: Main ingredients
+    quantity: 2
+    item: tomatoes
+    grams: 240
+    fdcId: 170457
+    matchConfidence: medium
+    cooking: fried
+  - raw: 3 cloves garlic
+    group: Main ingredients
+    quantity: 3
+    unit: cloves
+    item: garlic
+    grams: 9
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 400 g whole-wheat flour
+    group: Homemade nokedli
+    quantity: 400
+    unit: g
+    item: whole-wheat flour
+    grams: 400
+    fdcId: 89000111
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 eggs
+    group: Homemade nokedli
+    quantity: 2
+    item: eggs
+    grams: 100
+    fdcId: 171287
+    matchConfidence: high
+    cooking: boiled
+  - raw: 175 ml water, for the dumpling dough
+    group: Homemade nokedli
+    quantity: 175
+    unit: ml
+    item: water
+    note: for the dumpling dough
+    grams: 175.3
+    milliliters: 175
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 2 tbsp sunflower oil
+    group: Pantry and spices
+    quantity: 2
+    unit: tbsp
+    item: sunflower oil
+    grams: 27.2
+    milliliters: 29.5736
+    fdcId: 81014026
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 tbsp sweet paprika
+    group: Pantry and spices
+    quantity: 2
+    unit: tbsp
+    item: sweet paprika
+    grams: 13.6
+    milliliters: 29.5736
+    fdcId: 171329
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp ground caraway
+    group: Pantry and spices
+    quantity: 1
+    unit: tsp
+    item: ground caraway
+    grams: 2.1
+    milliliters: 4.92892
+    fdcId: 170918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp salt
+    group: Pantry and spices
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp ground black pepper
+    group: Pantry and spices
+    quantity: 1
+    unit: tsp
+    item: ground black pepper
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 300 ml warm water, for the stew
+    group: Pantry and spices
+    quantity: 300
+    unit: ml
+    item: warm water
+    note: for the stew
+    grams: 300.5
+    milliliters: 300
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 150 g plant-based sour cream
+    group: To serve and garnish
+    quantity: 150
+    unit: g
+    item: plant-based sour cream
+    grams: 150
+    fdcId: 82019693
+    matchConfidence: medium
+    cooking: raw
+  - raw: 10 g parsley, fresh
+    group: To serve and garnish
+    quantity: 10
+    unit: g
+    item: parsley
+    note: fresh
+    grams: 10
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 612
+    energyKj: 2562
+    protein_g: 23.3
+    fat_g: 13.5
+    satFat_g: 2
+    carbs_g: 107
+    fiber_g: 20.4
+    sugar_g: 21.9
+    sodium_mg: 780
+    availableCarb_g: 86.6
+  glycemic:
+    gi: 63
+    gl: 54
+    giBand: medium
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 71
+  nutriScore:
+    grade: A
+    points: -1
+    category: general
+    version: "2023"
+    coverage: 0.93
+  inflammation:
+    score: -1.3
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.37
+  balance:
+    score: 7
+    band: high
+    nrf: 55.9
+    nr: 63.2
+    lim: 7.3
+    penalties:
+      satFat: 1.7
+      freeSugar: 0
+      sodium: 5.5
+    coverage: 0.93
+    energySources:
+      - name: "whole-wheat flour"
+        pct: 56
+      - name: "beetroot"
+        pct: 14
+      - name: "sunflower oil"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 81
+    folate: 48
+    magnesium: 48
+    manganese: 45
+    vitK: 43
+    iron: 41
+    vitE: 36
+    copper: 35
+    potassium: 33
+    vitB6: 24
+    riboflavin: 21
+    selenium: 19
+    vitA: 18
+    phosphorus: 16
+    pantothenicAcid: 15
+    choline: 15
+    zinc: 14
+    thiamin: 11
+    calcium: 10
+  processing:
+    minimallyProcessedPct: 97.3
+    ultraProcessedPct: 2.7
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 27.829
+    ratios:
+      oligos: 25.66
+      fructose: 4.135
+      polyols: 0.135
+      lactose: 0.068
+    perServing:
+      fructan_g: 4.891
+      gos_g: 0.752
+      excessFructose_g: 0.62
+      lactose_g: 0.068
+      sorbitol_g: 0.027
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Wash and peel the beetroot and cut it into even cubes of about 1.5 cm. Finely chop the onions and garlic, and dice the wax peppers and tomatoes into smaller pieces.
+2. In a deep, heavy-based saucepan, heat the sunflower oil, add the chopped onion and fry over medium heat until golden.
+3. Add the diced peppers, tomatoes and crushed garlic. Cook together for a few minutes until the vegetables release their juices and form a rich, aromatic stew base.
+4. Take the pan off the heat, sprinkle with the paprika, ground caraway, salt and freshly ground black pepper, and stir well into the juices, taking care the paprika does not burn.
+5. Add the cubed beetroot, toss well in the spiced base, then pour in enough warm water (about 300 ml) to come barely halfway up.
+6. Cover and braise slowly over low to medium heat for about 30–35 minutes, until the beetroot is pleasantly tender but still holds its shape and the sauce is thick and velvety.
+7. For the dumplings, mix the flour with the eggs, a pinch of salt and about 150–200 ml water with a wooden spoon into a loose, lump-free batter. Do not overwork it, so the dumplings stay light and soft.
+8. Press the dough through a dumpling maker into a large pot of boiling salted water. Once they float to the surface, cook for 1–2 more minutes, then lift out with a slotted spoon and drain.
+9. Spoon plenty of the saucy beetroot stew over the warm dumplings, top each portion with a spoonful of cool sour cream, garnish with freshly chopped parsley and serve straight away.
+
+## Tips
+
+- The natural sweetness of the beetroot is beautifully balanced by the classic Hungarian stew base and the creamy tang of the sour cream.
+- Mix the dumpling dough only just before pressing it into the water, so the cooked dumplings are guaranteed to be soft and airy.

@@ -1,0 +1,217 @@
+---
+title: Tuscan Zucchini Scarpaccia with Pecorino
+description: A crisp, thin Tuscan zucchini and red onion flatbread bound with the vegetables' own juices, a little flour and cornmeal, and baked under aged pecorino.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_14786_1794830908296_tuscan-zucchini-and-cheese-scarpaccia_a85354a5.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/14786-toszkan-sajtos-cukkini-scarpaccia-ropogos-olasz-lepeny
+author: Kifli Kukták
+servings: 4
+prepTime: PT20M
+cookTime: PT35M
+totalTime: PT55M
+cuisine: Italian
+course: Appetizer
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 500 g zucchini
+    quantity: 500
+    unit: g
+    item: zucchini
+    grams: 500
+    fdcId: 169291
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 red onion
+    quantity: 1
+    item: red onion
+    grams: 110
+    fdcId: 170000
+    matchConfidence: high
+    cooking: baked
+  - raw: 120 g whole-wheat flour
+    quantity: 120
+    unit: g
+    item: whole-wheat flour
+    grams: 120
+    fdcId: 790085
+    matchConfidence: high
+    cooking: baked
+  - raw: 40 g whole-grain cornmeal
+    quantity: 40
+    unit: g
+    item: whole-grain cornmeal
+    grams: 40
+    fdcId: 169750
+    matchConfidence: high
+    cooking: baked
+  - raw: 100 g aged pecorino, grated
+    quantity: 100
+    unit: g
+    item: aged pecorino
+    note: grated
+    grams: 100
+    fdcId: 9000139
+    matchConfidence: medium
+    cooking: baked
+  - raw: 4 tbsp extra virgin olive oil
+    quantity: 4
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 54
+    milliliters: 59.1472
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp fine salt
+    quantity: 1
+    unit: tsp
+    item: fine salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 pinch ground black pepper
+    quantity: 1
+    unit: pinch
+    item: ground black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tbsp thyme leaves, fresh
+    quantity: 1
+    unit: tbsp
+    item: thyme leaves
+    note: fresh
+    grams: 2.4
+    milliliters: 14.7868
+    fdcId: 173470
+    matchConfidence: high
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 398
+    energyKj: 1664
+    protein_g: 13
+    fat_g: 23.1
+    satFat_g: 6.9
+    carbs_g: 35.7
+    fiber_g: 5.7
+    sugar_g: 4.5
+    sodium_mg: 1138
+    availableCarb_g: 30
+  glycemic:
+    gi: 59
+    gl: 18
+    giBand: medium
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 61
+  nutriScore:
+    grade: C
+    points: 9
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.13
+  balance:
+    score: 2
+    band: poor
+    nrf: 18.4
+    nr: 39.5
+    lim: 21.1
+    penalties:
+      satFat: 8.7
+      freeSugar: 0
+      sodium: 12.4
+    coverage: 1
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 30
+      - name: "whole-wheat flour"
+        pct: 28
+      - name: "aged pecorino"
+        pct: 25
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 61
+    copper: 26
+    vitC: 24
+    calcium: 21
+    magnesium: 21
+    vitB6: 19
+    thiamin: 18
+    vitE: 16
+    selenium: 16
+    niacin: 15
+    phosphorus: 15
+    zinc: 15
+    riboflavin: 13
+    vitK: 12
+    iron: 12
+    potassium: 11
+    folate: 10
+  processing:
+    minimallyProcessedPct: 75.3
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 8.211
+    ratios:
+      oligos: 6.92
+      fructose: 2.583
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 1.367
+      gos_g: 0.159
+      excessFructose_g: 0.387
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Slice the zucchini and red onion paper-thin with a mandoline or a sharp knife. Put them in a bowl, sprinkle with the salt, mix and leave for 20–25 minutes to release their juices. Don't pour away the juice: it makes the batter!
+2. Preheat the oven to 200 °C (180 °C fan). Line a large baking tray with baking paper, brush it thinly with 1 tablespoon of the olive oil and sprinkle with a little of the cornmeal for an extra crisp base.
+3. Gently squeeze the salted vegetables into another bowl and keep the liquid. To the liquid add the flour, the rest of the cornmeal, half the grated pecorino, the thyme leaves, the black pepper and 2 tablespoons of olive oil. Mix into a thick, smooth batter, then fold in the salted zucchini and onion. (If it is too thick, add 1–2 tablespoons of water.)
+4. Spread the mixture evenly and very thinly over the tray (about 5–7 mm) so it bakes crisp. Sprinkle with the remaining pecorino and drizzle with the last tablespoon of olive oil.
+5. Bake for 30–35 minutes, until the edges are golden brown and crisp and the cheese on top has caramelised. Let it cool in the tray for 5–10 minutes so it slices easily, then cut into squares or wedges and serve lukewarm.
+
+## Tips
+
+- The secret of a truly crisp scarpaccia is a thin layer: the zucchini slices should overlap, but the batter must not be too thick, so it is crisp outside and juicy inside.
+- A fresh rocket salad dressed with lemon and olive oil goes perfectly alongside.

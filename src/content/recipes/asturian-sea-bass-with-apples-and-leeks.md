@@ -1,0 +1,254 @@
+---
+title: Asturian Sea Bass with Apples and Leeks
+description: Crisp-skinned sea bass fillets finished in the oven on a silky sauce of leeks, garlic and apple wedges braised in apple juice and broth, in the style of Asturias.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_14060_1790283908114_asturian-sea-bass-with-cider-and-apples_5bf88496.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/14060-aszturiai-almaboros-sueger-omlos-spanyol-halvacsora
+author: Kifli Kukták
+servings: 4
+prepTime: PT15M
+cookTime: PT25M
+totalTime: PT40M
+cuisine: Spanish
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 600 g sea bass fillets
+    group: Main ingredients
+    quantity: 600
+    unit: g
+    item: sea bass fillets
+    grams: 600
+    fdcId: 175142
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 apples
+    group: Main ingredients
+    quantity: 2
+    item: apples
+    grams: 300
+    fdcId: 171688
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 leek
+    group: Main ingredients
+    quantity: 1
+    item: leek
+    grams: 150
+    fdcId: 169246
+    matchConfidence: high
+    cooking: fried
+  - raw: 3 cloves garlic
+    group: Main ingredients
+    quantity: 3
+    unit: cloves
+    item: garlic
+    grams: 9
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 250 ml apple juice, unsweetened
+    group: Main ingredients
+    quantity: 250
+    unit: ml
+    item: apple juice
+    note: unsweetened
+    grams: 262.1
+    milliliters: 250
+    fdcId: 173933
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 150 ml vegetable broth
+    group: Main ingredients
+    quantity: 150
+    unit: ml
+    item: vegetable broth
+    grams: 140.1
+    milliliters: 150
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 3 tbsp extra virgin olive oil
+    group: Spices and fat
+    quantity: 3
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 40.5
+    milliliters: 44.3604
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 1½ tbsp extra virgin olive oil
+    group: Spices and fat
+    quantity: 1.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 20.3
+    milliliters: 22.1802
+    fdcId: 171413
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tsp salt
+    group: Spices and fat
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+  - raw: ½ tsp ground black pepper
+    group: Spices and fat
+    quantity: 0.5
+    unit: tsp
+    item: ground black pepper
+    grams: 1.1
+    milliliters: 2.46446
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: baked
+  - raw: 15 g parsley, fresh
+    group: To garnish
+    quantity: 15
+    unit: g
+    item: parsley
+    note: fresh
+    grams: 15
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 379
+    energyKj: 1584
+    protein_g: 28.8
+    fat_g: 18.6
+    satFat_g: 2.9
+    carbs_g: 24.4
+    fiber_g: 2.9
+    sugar_g: 15.8
+    sodium_mg: 791
+    availableCarb_g: 20.9
+  glycemic:
+    gi: 37
+    gl: 8
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 39
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.19
+  balance:
+    score: 4
+    band: low
+    nrf: 27.8
+    nr: 44.1
+    lim: 16.3
+    penalties:
+      satFat: 3.9
+      freeSugar: 3.4
+      sodium: 9.1
+    coverage: 1
+    energySources:
+      - name: "sea bass fillets"
+        pct: 38
+      - name: "extra virgin olive oil"
+        pct: 35
+      - name: "apples"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 101
+    vitK: 76
+    vitB6: 41
+    vitD: 38
+    vitE: 26
+    phosphorus: 26
+    pantothenicAcid: 22
+    magnesium: 20
+    riboflavin: 18
+    choline: 18
+    thiamin: 17
+    vitB12: 17
+    niacin: 16
+    manganese: 16
+    copper: 14
+    vitC: 13
+    potassium: 13
+    vitA: 12
+    iron: 10
+  processing:
+    minimallyProcessedPct: 91.6
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 40.065
+    ratios:
+      oligos: 12.314
+      fructose: 31.928
+      polyols: 1.979
+      lactose: 0
+    perServing:
+      fructan_g: 2.389
+      gos_g: 0.074
+      excessFructose_g: 4.789
+      lactose_g: 0
+      sorbitol_g: 0.396
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Rinse the sea bass fillets, dry them thoroughly with paper towels and lightly score the skin side. Season both sides with salt and freshly ground black pepper.
+2. Peel and core the apples and cut them into wedges. Wash the leek thoroughly and slice it into rings; slice the garlic cloves thinly.
+3. Heat 2 tablespoons (about 30 ml) of the olive oil in a deep, ovenproof frying pan. Place the fillets skin side down and fry over medium-high heat for 2–3 minutes, until the skin is crisp. Carefully turn them, fry for another minute, then transfer to a plate.
+4. Add the remaining tablespoon (about 15 ml) of olive oil to the same pan, then the leek and garlic. Cook over medium heat for 4–5 minutes until soft, then add the apple wedges and fry for another 2 minutes.
+5. Pour in the apple juice and the vegetable broth. Bring to the boil over high heat and bubble for 3–4 minutes so the flavours come together. Stir in the olive oil to make the sauce silky.
+6. Return the fillets to the pan on top of the leek and apple sauce, crisp skin side up. Place in an oven preheated to 180 °C for 8–10 minutes, until the fish is tender and juicy.
+7. Sprinkle with finely chopped fresh parsley before serving. Serve on its own or with crusty whole-wheat bread or boiled new potatoes.
+
+## Tips
+
+- Always put the fillets skin side down into the hot pan first and fry for only 2–3 minutes so the skin stays crisp, then finish them gently in the oven in the sauce.

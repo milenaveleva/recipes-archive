@@ -1,0 +1,244 @@
+---
+title: Walnut Lattice Pie with Caramelised Apples
+description: A walnut shortcrust pie filled with honey-caramelised apples and vanilla, finished with a lattice top.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12456_1777214794224_walnut-lattice-tart-with-caramelized-apples-ro_e0ccffba.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12456-dios-pite-karamellizalt-almaval
+author: Kifli Kukták
+servings: 10
+prepTime: PT45M
+cookTime: PT1H15M
+totalTime: PT2H
+cuisine: Hungarian
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 150 g whole-wheat flour
+    group: Pastry
+    quantity: 150
+    unit: g
+    item: whole-wheat flour
+    grams: 150
+    fdcId: 790085
+    matchConfidence: high
+    cooking: baked
+  - raw: 7 tbsp extra virgin olive oil
+    group: Pastry
+    quantity: 7
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 94.5
+    milliliters: 103.5076
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 100 g walnuts, finely ground
+    group: Pastry
+    quantity: 100
+    unit: g
+    item: walnuts
+    note: finely ground
+    grams: 100
+    fdcId: 94413228
+    matchConfidence: high
+    cooking: baked
+  - raw: 80 g honey
+    group: Pastry
+    quantity: 80
+    unit: g
+    item: honey
+    grams: 80
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp baking powder
+    group: Pastry
+    quantity: 1
+    unit: tsp
+    item: baking powder
+    grams: 4
+    milliliters: 4.92892
+    fdcId: 172804
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 egg yolk
+    group: Pastry
+    quantity: 1
+    item: egg yolk
+    grams: 17
+    fdcId: 172184
+    matchConfidence: high
+    cooking: baked
+  - raw: 1.5 kg apples
+    group: Filling
+    quantity: 1.5
+    unit: kg
+    item: apples
+    grams: 1500
+    fdcId: 171688
+    matchConfidence: high
+    cooking: baked
+  - raw: 100 g honey
+    group: Filling
+    quantity: 100
+    unit: g
+    item: honey
+    grams: 100
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: 20 g potato starch
+    group: Filling
+    quantity: 20
+    unit: g
+    item: potato starch
+    grams: 20
+    fdcId: 92005020
+    matchConfidence: high
+    cooking: baked
+  - raw: 45 ml lemon juice
+    group: Filling
+    quantity: 45
+    unit: ml
+    item: lemon juice
+    grams: 46.4
+    milliliters: 45
+    fdcId: 167747
+    matchConfidence: high
+    cooking: boiled
+  - raw: seeds of ½ vanilla pod
+    group: Filling
+    item: seeds of ½ vanilla pod
+    grams: 2
+    fdcId: 173471
+    matchConfidence: medium
+    cooking: boiled
+    proxyOk: true
+  - raw: 1 pinch salt
+    group: Pantry staples
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+  - raw: 50 ml water
+    quantity: 50
+    unit: ml
+    item: water
+    grams: 50.1
+    milliliters: 50
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 358
+    energyKj: 1496
+    protein_g: 4.6
+    fat_g: 17.6
+    satFat_g: 2.2
+    carbs_g: 49
+    fiber_g: 5.6
+    sugar_g: 30.8
+    sodium_mg: 51
+    availableCarb_g: 42.3
+  glycemic:
+    gi: 53
+    gl: 22
+    giBand: low
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 94
+  nutriScore:
+    grade: C
+    points: 5
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0
+    band: neutral
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 10.4
+    nr: 22.5
+    lim: 12.1
+    penalties:
+      satFat: 3.1
+      freeSugar: 8.3
+      sodium: 0.6
+    coverage: 1
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 23
+      - name: "apples"
+        pct: 22
+      - name: "walnuts"
+        pct: 20
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 27
+    vitE: 13
+    copper: 13
+    magnesium: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 43.659
+    ratios:
+      oligos: 0.892
+      fructose: 40.962
+      polyols: 2.25
+      lactose: 0.001
+    perServing:
+      fructan_g: 0.2
+      gos_g: 0.067
+      excessFructose_g: 6.144
+      lactose_g: 0.001
+      sorbitol_g: 0.45
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Mix the flour with the baking powder, then stir in the salt and the finely ground walnuts. Add the olive oil, the honey and the egg yolk and bring the dough together quickly.
+2. Divide the dough into two equal parts. Wrap one half in cling film and put it in the fridge. Press the other half into the base of a 23 cm cake tin lined with baking paper. Prick it with a fork and chill for 30 minutes.
+3. Pre-bake the base in a fan oven preheated to 160 °C for 15 minutes.
+4. Wash, peel and quarter the apples, remove the cores, then cut each quarter into three slices.
+5. In a wide saucepan or deep frying pan, heat the honey with the lemon juice over a low heat, stirring, then let it bubble without stirring for 1–2 minutes until golden. Add the apples and the vanilla. Cook the apples for 5 minutes, stirring gently so they do not break up too much. Take off the heat. Mix the starch with 50 ml water and pour it into the apples, stirring constantly. Spread the filling evenly over the pre-baked base.
+6. Roll out the other half of the dough on a floured surface to about 4 mm thick, cut it into strips 1.5 cm wide and lay them over the pie in a lattice.
+7. Bake in a fan oven at 170 °C for 50–60 minutes. Leave to cool completely after baking.

@@ -1,0 +1,289 @@
+---
+title: Vietnamese Green Mango Salad with Prawns (Nộm Xoài)
+description: Crunchy julienned green mango, carrot and cucumber with perilla, mint, coriander and bean sprouts in a lime and fish-sauce dressing, topped with garlicky prawns and toasted peanuts.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12493_1777216239809_vietnamese-green-mango-salad-with-shrimp_0a75cd76.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12493-vietnami-mangosalata-garnelaval-nom-xoai
+  kcalPerServing: 285
+author: Kifli Kukták
+servings: 4
+prepTime: PT15M
+cookTime: PT15M
+totalTime: PT30M
+cuisine: Vietnamese
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 360 g raw prawns, peeled
+    quantity: 360
+    unit: g
+    item: raw prawns
+    note: peeled
+    grams: 360
+    fdcId: 96128100
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 green (unripe) mango
+    quantity: 1
+    item: green (unripe) mango
+    grams: 300
+    fdcId: 169910
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 carrot
+    quantity: 1
+    item: carrot
+    grams: 70
+    fdcId: 170393
+    matchConfidence: high
+    cooking: raw
+  - raw: ½ cucumber
+    quantity: 0.5
+    item: cucumber
+    grams: 150
+    fdcId: 168409
+    matchConfidence: high
+    cooking: raw
+  - raw: 10 g perilla leaves
+    quantity: 10
+    unit: g
+    item: perilla leaves
+    grams: 10
+    fdcId: 172232
+    matchConfidence: high
+    cooking: raw
+    proxyOk: true
+  - raw: 10 g mint, fresh
+    quantity: 10
+    unit: g
+    item: mint
+    note: fresh
+    grams: 10
+    fdcId: 173475
+    matchConfidence: medium
+    cooking: raw
+  - raw: 10 g coriander, fresh
+    quantity: 10
+    unit: g
+    item: coriander
+    note: fresh
+    grams: 10
+    fdcId: 84003192
+    matchConfidence: high
+    cooking: raw
+  - raw: 50 g mung bean sprouts
+    quantity: 50
+    unit: g
+    item: mung bean sprouts
+    grams: 50
+    fdcId: 169957
+    matchConfidence: high
+    cooking: raw
+  - raw: 50 g unsalted peanuts
+    quantity: 50
+    unit: g
+    item: unsalted peanuts
+    grams: 50
+    fdcId: 88078982
+    matchConfidence: high
+    cooking: fried
+  - raw: 6 g slices fresh ginger
+    quantity: 6
+    unit: g
+    item: slices fresh ginger
+    grams: 6
+    fdcId: 169231
+    matchConfidence: medium
+    cooking: fried
+  - raw: 2½ tbsp fish sauce
+    quantity: 2.5
+    unit: tbsp
+    item: fish sauce
+    grams: 45
+    milliliters: 36.967
+    fdcId: 174531
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 red chilli
+    quantity: 1
+    item: red chilli
+    grams: 15
+    fdcId: 88143836
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp lime juice
+    quantity: 2
+    unit: tbsp
+    item: lime juice
+    grams: 30.3
+    milliliters: 29.5736
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp honey
+    quantity: 2
+    unit: tbsp
+    item: honey
+    grams: 42.4
+    milliliters: 29.5736
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 cloves garlic
+    quantity: 2
+    unit: cloves
+    item: garlic
+    grams: 6
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 pinch salt
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 pinch black pepper
+    quantity: 1
+    unit: pinch
+    item: black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tbsp water
+    quantity: 2
+    unit: tbsp
+    item: water
+    grams: 29.6
+    milliliters: 29.5736
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 247
+    energyKj: 1036
+    protein_g: 16.5
+    fat_g: 7.9
+    satFat_g: 1.8
+    carbs_g: 31
+    fiber_g: 3.3
+    sugar_g: 24.4
+    sodium_mg: 1072
+    availableCarb_g: 27.6
+  glycemic:
+    gi: 41
+    gl: 11
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 72
+  nutriScore:
+    grade: C
+    points: 4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.6
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.17
+  balance:
+    score: 6
+    band: moderate
+    nrf: 46
+    nr: 77.6
+    lim: 31.7
+    penalties:
+      satFat: 3.6
+      freeSugar: 9.2
+      sodium: 18.8
+    coverage: 1
+    energySources:
+      - name: "raw prawns"
+        pct: 26
+      - name: "green (unripe) mango"
+        pct: 18
+      - name: "unsalted peanuts"
+        pct: 18
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 41
+    vitK: 28
+    vitA: 23
+    magnesium: 22
+    vitE: 20
+    copper: 18
+    iron: 16
+    folate: 15
+    vitB6: 13
+    potassium: 13
+    calcium: 11
+    manganese: 11
+  processing:
+    minimallyProcessedPct: 98.4
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 18.993
+    ratios:
+      oligos: 1.786
+      fructose: 17.655
+      polyols: 0.445
+      lactose: 0
+    perServing:
+      fructan_g: 0.359
+      gos_g: 0.017
+      excessFructose_g: 2.648
+      lactose_g: 0
+      sorbitol_g: 0.017
+      mannitol_g: 0.073
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Cut the mango, carrot and cucumber into thin matchsticks (julienne). Put them in a bowl with the bean sprouts and the chopped perilla, mint and coriander.
+2. Fry the prawns for 2–3 minutes, until pink and cooked through, with a little of the garlic and the ginger, then season with a little fish sauce (about ½ tbsp), salt and pepper.
+3. Make the dressing: mix the remaining 2 tbsp fish sauce, the lime juice, honey, half the chopped chilli and the rest of the garlic, crushed, with 2 tbsp water.
+4. Toss the salad thoroughly with the dressing. Season with salt and pepper to taste. Serve the prawns on top of the salad.
+5. Toast the peanuts, leave them to cool, then crush them coarsely. Sprinkle over the salad before serving.

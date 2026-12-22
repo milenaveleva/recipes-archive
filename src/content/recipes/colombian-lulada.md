@@ -1,0 +1,160 @@
+---
+title: Colombian Lulada
+description: A refreshing Colombian drink of lulo fruit blended with water, lime and honey, poured over ice with extra diced lulo.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12878_1777233839177_colombian-lulada-fruit-drink_4cd5a6b3.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12878-kolumbiai-lulada-gyuemoelcsital
+author: Kifli Kukták
+servings: 1
+prepTime: PT10M
+cookTime: PT5M
+totalTime: PT15M
+cuisine: Colombian
+course: Drink
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 3 lulo fruits (naranjilla)
+    quantity: 3
+    item: lulo fruits
+    note: naranjilla
+    grams: 180
+    fdcId: 167790
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+    prep: blended
+  - raw: 1½ tbsp honey
+    quantity: 1.5
+    unit: tbsp
+    item: honey
+    grams: 31.8
+    milliliters: 22.1802
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 15 ml lime juice (from ½ lime)
+    quantity: 15
+    unit: ml
+    item: lime juice
+    note: from ½ lime
+    grams: 15.3
+    milliliters: 15
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 235 ml still water
+    quantity: 235
+    unit: ml
+    item: still water
+    grams: 235
+    milliliters: 235
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+  - raw: 100 g ice
+    quantity: 100
+    unit: g
+    item: ice
+    grams: 100
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 145
+    energyKj: 609
+    protein_g: 1
+    fat_g: 0.4
+    satFat_g: 0
+    carbs_g: 38.1
+    fiber_g: 2.1
+    sugar_g: 33.1
+    sodium_mg: 15
+    availableCarb_g: 36
+  glycemic:
+    gi: 48
+    gl: 17
+    giBand: low
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 73
+  nutriScore:
+    grade: C
+    points: 6
+    category: beverage
+    version: "2023"
+    coverage: 0.68
+  inflammation:
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: 1.8
+    nr: 40.8
+    lim: 39
+    penalties:
+      satFat: 0
+      freeSugar: 38.6
+      sodium: 0.5
+    coverage: 1
+    energySources:
+      - name: "honey"
+        pct: 66
+      - name: "lulo fruits"
+        pct: 31
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 22
+    niacin: 17
+    vitC: 12
+    vitB6: 12
+    copper: 12
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 11.679
+    ratios:
+      oligos: 0.131
+      fructose: 11.613
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.026
+      gos_g: 0
+      excessFructose_g: 1.742
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Cut the lulo fruits in half, then into quarters. Remove the skin with a knife, or simply scoop out the flesh with a spoon. Cut the flesh into small cubes.
+2. Put two thirds of the diced lulo in a blender with the water, honey and lime juice. Blend until smooth.
+3. Pour the drink into a glass filled with ice, add the remaining lulo cubes and stir gently. Serve straight away.

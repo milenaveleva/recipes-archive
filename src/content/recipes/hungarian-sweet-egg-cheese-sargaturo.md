@@ -1,0 +1,205 @@
+---
+title: Hungarian Sweet Egg Cheese (Sárgatúró)
+description: 'A traditional Easter brunch dish: milk and eggs gently cooked with raisins until they curdle, then hung in cheesecloth to set into a sliceable, lightly sweet yellow "cheese", served with braided bread.'
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_14052_1790255063138_traditional-hungarian-egg-cheese_efa58e26.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/14052-hagyomanyos-hazi-sargaturo-kremes-uennepi-brunch
+author: Kifli Kukták
+servings: 6
+cuisine: Hungarian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 1000 ml oat milk, unsweetened
+    group: Egg cheese base
+    quantity: 1000
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 1030
+    milliliters: 1000
+    fdcId: 9000103
+    matchConfidence: high
+    eatenFraction: 0.5
+    cooking: boiled
+  - raw: 10 eggs
+    group: Egg cheese base
+    quantity: 10
+    item: eggs
+    grams: 500
+    fdcId: 171287
+    matchConfidence: high
+    cooking: boiled
+  - raw: 50 g raisins
+    group: Egg cheese base
+    quantity: 50
+    unit: g
+    item: raisins
+    grams: 50
+    fdcId: 168165
+    matchConfidence: high
+    cooking: boiled
+  - raw: 34 g honey
+    group: Seasoning
+    quantity: 34
+    unit: g
+    item: honey
+    grams: 34
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1½ tsp vanilla extract
+    group: Seasoning
+    quantity: 1.5
+    unit: tsp
+    item: vanilla extract
+    grams: 6.3
+    milliliters: 7.39338
+    fdcId: 173471
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 pinch salt
+    group: Seasoning
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 400 g whole-wheat braided loaf (kalács)
+    group: To serve
+    quantity: 400
+    unit: g
+    item: whole-wheat braided loaf
+    note: kalács
+    grams: 400
+    fdcId: 82007262
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+nutrition:
+  perServing:
+    energyKcal: 400
+    energyKj: 1672
+    protein_g: 17.2
+    fat_g: 13
+    satFat_g: 3.4
+    carbs_g: 54.3
+    fiber_g: 3.8
+    sugar_g: 18.1
+    sodium_mg: 451
+    availableCarb_g: 50.4
+  glycemic:
+    gi: 61
+    gl: 31
+    giBand: medium
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 35
+  nutriScore:
+    grade: C
+    points: 5
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0
+    band: neutral
+    method: fii v5
+  balance:
+    score: 3
+    band: low
+    nrf: 24.1
+    nr: 36.7
+    lim: 12.6
+    penalties:
+      satFat: 4.2
+      freeSugar: 3.5
+      sodium: 4.9
+    coverage: 1
+    energySources:
+      - name: "whole-wheat braided loaf"
+        pct: 49
+      - name: "eggs"
+        pct: 30
+      - name: "oat milk"
+        pct: 9
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 47
+    choline: 36
+    vitE: 29
+    riboflavin: 29
+    vitB12: 26
+    pantothenicAcid: 21
+    iron: 18
+    magnesium: 16
+    phosphorus: 16
+    vitA: 15
+    calcium: 13
+    copper: 12
+    zinc: 11
+  processing:
+    minimallyProcessedPct: 90.5
+    ultraProcessedPct: 9.5
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 4.937
+    ratios:
+      oligos: 1.329
+      fructose: 4.272
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.226
+      gos_g: 0.165
+      excessFructose_g: 0.641
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Crack the 10 eggs into a large bowl and add the honey, the vanilla honey and a pinch of salt. Whisk loosely with a hand whisk, without beating them frothy, so the cheese turns out smooth and silky.
+2. Pour the milk into a heavy-based saucepan, add the raisins and heat over medium heat until it just starts to simmer.
+3. Turn the heat to low, then slowly pour the beaten egg mixture into the hot milk in a thin stream while stirring constantly and gently with a wooden spoon.
+4. Cook over low heat for 10–15 minutes, stirring carefully. As the egg and milk proteins set, the mixture turns lumpy and the yellow curds separate from the translucent whey. When the whey is clear, take the pan off the heat.
+5. Line a deep sieve with clean cheesecloth or a cotton napkin and set it over a bowl. Carefully ladle in the curds and let the excess whey drain off.
+6. Gather the four corners of the cloth, twist them tightly, tie with kitchen string and hang in a cool place for 3–4 hours (or press under a weight in the fridge) until fully drained and set.
+7. Unwrap the sárgatúró, cut it into finger-thick slices and serve with fresh, fluffy braided milk loaf for breakfast or brunch.
+
+## Tips
+
+- Wrapped airtight in the fridge, sárgatúró stays fresh and sliceable for 3–4 days.
+- For a savoury version, leave out the sweeteners and add finely chopped fresh chives and spring onion.

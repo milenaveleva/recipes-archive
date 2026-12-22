@@ -1,0 +1,238 @@
+---
+title: Baked Peaches with Almond Crumble and Vanilla Sauce
+description: Halved peaches baked under an almond, oat and honey crumble, served warm on a quick vanilla custard sauce with fresh mint.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12040_1777040770860_baked-peaches-with-almond-crumble-and-vanilla-sauce_3817b630.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12040-oszibarack-mandulas-morzsaval-es-vaniliaoentettel
+  kcalPerServing: 235
+author: Kifli Kukták
+servings: 4
+prepTime: PT15M
+cookTime: PT25M
+totalTime: PT40M
+cuisine: International
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 2 large peaches
+    group: Ingredients
+    quantity: 2
+    unit: large
+    item: peaches
+    grams: 350
+    fdcId: 88004037
+    matchConfidence: high
+    cooking: baked
+  - raw: 20 g ground almonds
+    group: Ingredients
+    quantity: 20
+    unit: g
+    item: ground almonds
+    grams: 20
+    fdcId: 91006087
+    matchConfidence: medium
+    cooking: baked
+  - raw: 25 g quick-cooking rolled oats
+    group: Ingredients
+    quantity: 25
+    unit: g
+    item: quick-cooking rolled oats
+    grams: 25
+    fdcId: 89000153
+    matchConfidence: medium
+    cooking: baked
+  - raw: 40 g honey
+    group: Ingredients
+    quantity: 40
+    unit: g
+    item: honey
+    grams: 40
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 1½ tbsp extra virgin olive oil
+    group: Ingredients
+    quantity: 1.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 20.3
+    milliliters: 22.1802
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: ¼ tsp ground cinnamon
+    group: Ingredients
+    quantity: 0.25
+    unit: tsp
+    item: ground cinnamon
+    grams: 0.7
+    milliliters: 1.23223
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: baked
+  - raw: ¼ tsp baking powder
+    group: Ingredients
+    quantity: 0.25
+    unit: tsp
+    item: baking powder
+    grams: 1.1
+    milliliters: 1.23223
+    fdcId: 83170355
+    matchConfidence: high
+    cooking: baked
+  - raw: 300 ml oat milk, unsweetened
+    group: Ingredients
+    quantity: 300
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 309
+    milliliters: 300
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: boiled
+  - raw: 20 g cornstarch
+    group: Ingredients
+    quantity: 20
+    unit: g
+    item: cornstarch
+    grams: 20
+    fdcId: 169698
+    matchConfidence: high
+    cooking: boiled
+    proxyOk: true
+  - raw: ½ tsp vanilla extract
+    group: Ingredients
+    quantity: 0.5
+    unit: tsp
+    item: vanilla extract
+    grams: 2.1
+    milliliters: 2.46446
+    fdcId: 173471
+    matchConfidence: high
+    cooking: boiled
+  - raw: 3 g mint leaves, fresh
+    group: Ingredients
+    quantity: 3
+    unit: g
+    item: mint leaves
+    note: fresh
+    grams: 3
+    fdcId: 173475
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 219
+    energyKj: 915
+    protein_g: 3.6
+    fat_g: 9.2
+    satFat_g: 1.2
+    carbs_g: 33.6
+    fiber_g: 3.7
+    sugar_g: 15.9
+    sodium_mg: 61
+    availableCarb_g: 29
+  glycemic:
+    gi: 62
+    gl: 18
+    giBand: medium
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 62
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.1
+    band: neutral
+    method: fii v5
+  balance:
+    score: 3
+    band: low
+    nrf: 21.5
+    nr: 32.9
+    lim: 11.4
+    penalties:
+      satFat: 2.7
+      freeSugar: 7.5
+      sodium: 1.2
+    coverage: 1
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 21
+      - name: "oat milk"
+        pct: 16
+      - name: "peaches"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitE: 22
+    copper: 16
+    manganese: 14
+  processing:
+    minimallyProcessedPct: 84.4
+    ultraProcessedPct: 15.6
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 7.146
+    ratios:
+      oligos: 2.251
+      fructose: 5.211
+      polyols: 0.81
+      lactose: 0
+    perServing:
+      fructan_g: 0.447
+      gos_g: 0.054
+      excessFructose_g: 0.782
+      lactose_g: 0
+      sorbitol_g: 0.175
+      mannitol_g: 0.149
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Preheat the oven to 180 °C and line a baking tray with baking paper.
+2. Peel the peaches, halve them and place them on the tray cut side up. In a small bowl, mix the ground almonds with the oats, half the honey (20 g), the olive oil, cinnamon and baking powder. Divide the crumbly mixture over the peaches. Put the tray in the oven and bake for 20-25 minutes at 170-180 °C until the crumble is golden.
+3. Meanwhile, make the sauce: in a small saucepan, whisk the oat milk with the cornstarch, the vanilla extract and the remaining honey (20 g). Heat over low to medium heat for 3-5 minutes, stirring constantly, until the sauce thickens. Divide the custard among 4 small bowls.
+4. When the peaches are baked, set them on top of the vanilla sauce in the bowls and serve immediately, garnished with fresh mint.
+
+## Tips
+
+- Garnish the peaches with fresh mint just before serving for an even fresher taste.

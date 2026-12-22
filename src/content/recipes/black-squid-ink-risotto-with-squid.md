@@ -1,0 +1,328 @@
+---
+title: Black Squid-Ink Risotto with Squid
+description: A glossy jet-black brown-rice risotto coloured with squid ink, topped with quickly seared squid, roasted artichokes, capers and parsley.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_14346_1791305557837_black-squid-ink-risotto-with-calamari_1620920a.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/14346-fekete-rizotto-tintahallal
+author: Mezősi Roxána (@anya_sut_foz)
+servings: 4
+prepTime: PT15M
+cookTime: PT25M
+totalTime: PT40M
+cuisine: Italian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 150 g shallots
+    group: Risotto
+    quantity: 150
+    unit: g
+    item: shallots
+    grams: 150
+    fdcId: 170499
+    matchConfidence: high
+    cooking: fried
+  - raw: 5 cloves garlic
+    group: Risotto
+    quantity: 5
+    unit: cloves
+    item: garlic
+    grams: 15
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 320 g brown arborio rice, dry
+    group: Risotto
+    quantity: 320
+    unit: g
+    item: brown arborio rice
+    note: dry
+    grams: 320
+    fdcId: 169706
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 200 ml vegetable broth
+    group: Risotto
+    quantity: 200
+    unit: ml
+    item: vegetable broth
+    grams: 186.8
+    milliliters: 200
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 tbsp lemon juice
+    group: Risotto
+    quantity: 2
+    unit: tbsp
+    item: lemon juice
+    grams: 30
+    milliliters: 29.5736
+    fdcId: 167747
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1.5 l vegetable broth
+    group: Risotto
+    quantity: 1.5
+    unit: l
+    item: vegetable broth
+    grams: 1401.2
+    milliliters: 1500
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 10 g squid ink
+    group: Risotto
+    quantity: 10
+    unit: g
+    item: squid ink
+    grams: 10
+    matchConfidence: none
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 120 g Parmesan, grated
+    group: Risotto
+    quantity: 120
+    unit: g
+    item: Parmesan
+    note: grated
+    grams: 120
+    fdcId: 170848
+    matchConfidence: medium
+    cooking: raw
+  - raw: 5½ tbsp extra virgin olive oil
+    group: Risotto
+    quantity: 5.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 75
+    milliliters: 81.3274
+    fdcId: 171413
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 pinch salt
+    group: Risotto
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 pinch ground black pepper
+    group: Risotto
+    quantity: 1
+    unit: pinch
+    item: ground black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 pinch ground nutmeg
+    group: Risotto
+    quantity: 1
+    unit: pinch
+    item: ground nutmeg
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 171326
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 450 g cleaned squid
+    group: Seared squid and topping
+    quantity: 450
+    unit: g
+    item: cleaned squid
+    grams: 450
+    fdcId: 174223
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1¾ tbsp extra virgin olive oil
+    group: Seared squid and topping
+    quantity: 1.75
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 22.5
+    milliliters: 25.8769
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 100 g roasted artichoke hearts in oil, drained
+    group: Seared squid and topping
+    quantity: 100
+    unit: g
+    item: roasted artichoke hearts in oil
+    note: drained
+    grams: 100
+    fdcId: 82020155
+    matchConfidence: medium
+    cooking: fried
+    proxyOk: true
+  - raw: 20 g capers
+    group: Seared squid and topping
+    quantity: 20
+    unit: g
+    item: capers
+    grams: 20
+    fdcId: 85014282
+    matchConfidence: high
+    cooking: fried
+  - raw: 20 g parsley, fresh
+    group: Seared squid and topping
+    quantity: 20
+    unit: g
+    item: parsley
+    note: fresh
+    grams: 20
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp extra virgin olive oil
+    group: Seared squid and topping
+    quantity: 2
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+nutrition:
+  perServing:
+    energyKcal: 849
+    energyKj: 3552
+    protein_g: 37.1
+    fat_g: 42.8
+    satFat_g: 9.7
+    carbs_g: 78.9
+    fiber_g: 5.3
+    sugar_g: 6.4
+    sodium_mg: 1785
+    availableCarb_g: 73.7
+  glycemic:
+    gi: 60
+    gl: 44
+    giBand: medium
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 79
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.6
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.35
+  balance:
+    score: 2
+    band: poor
+    nrf: 19.9
+    nr: 35.1
+    lim: 15.1
+    penalties:
+      satFat: 5.7
+      freeSugar: 0.3
+      sodium: 9.1
+    coverage: 1
+    energySources:
+      - name: "brown arborio rice"
+        pct: 34
+      - name: "extra virgin olive oil"
+        pct: 32
+      - name: "Parmesan"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 275
+    manganese: 144
+    selenium: 106
+    vitK: 91
+    vitB12: 67
+    phosphorus: 57
+    riboflavin: 52
+    vitE: 48
+    magnesium: 44
+    zinc: 42
+    niacin: 41
+    vitB6: 41
+    pantothenicAcid: 38
+    calcium: 35
+    thiamin: 34
+    vitC: 23
+    iron: 21
+    potassium: 17
+    vitA: 16
+    choline: 15
+    folate: 12
+  processing:
+    minimallyProcessedPct: 83.1
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 34.219
+    ratios:
+      oligos: 33.769
+      fructose: 0.866
+      polyols: 0
+      lactose: 0.033
+    perServing:
+      fructan_g: 6.194
+      gos_g: 0.576
+      excessFructose_g: 0.13
+      lactose_g: 0.033
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Cut the cleaned squid bodies into rings, leave the tentacles whole and pat everything thoroughly dry with kitchen paper. Finely chop the shallots and 3 cloves of garlic, and finely chop the parsley. Bring the broth to the boil in a smaller pan and keep it at a gentle simmer.
+2. In a heavy-based pan, heat 2 tablespoons of the 5½ tablespoons of olive oil with 1 tablespoon of the 2 tablespoons of olive oil. Add the shallots and garlic and soften over low heat until translucent. Add the rice and toast it for 1–2 minutes, until the edges of the grains turn translucent.
+3. Pour in the 200 ml broth and the lemon juice and stir until almost fully absorbed. Then stir in the squid ink, which instantly turns the rice a striking deep black and gives it a savoury taste of the sea.
+4. Start adding the hot broth a ladleful at a time, stirring constantly and waiting until the rice has absorbed the liquid before adding more. Cook until al dente, about 35–40 minutes for brown rice.
+5. While the rice cooks, heat another frying pan until very hot with the 1¾ tablespoons of olive oil and the remaining tablespoon of the 2 tablespoons. Add the remaining 2 crushed garlic cloves and the dried squid rings and tentacles. Sear over high heat for just 2–3 minutes so they stay tender. Season with salt and pepper, then toss in the roasted artichokes and capers to warm through.
+6. Take the risotto off the heat for the classic mantecatura: stir in the remaining 3½ tablespoons of olive oil and 100 g of the finely grated Parmesan. Season with salt, freshly ground black pepper and a pinch of nutmeg. Cover for 2 minutes so it becomes perfectly silky and flowing.
+7. To serve, divide the black risotto between deep plates and pile the seared squid, artichokes and capers on top. Sprinkle with fresh parsley and the remaining 20 g grated Parmesan.
+
+## Tips
+
+- The secret of tender squid is lightning-fast cooking: 2–3 minutes in a hot pan is all it needs. Overcooked, it turns rubbery.

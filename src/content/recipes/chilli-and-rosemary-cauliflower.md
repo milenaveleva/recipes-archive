@@ -1,0 +1,231 @@
+---
+title: Chilli and Rosemary Cauliflower
+description: Pan-fried cauliflower florets finished with garlic, tomato paste, chilli, rosemary and a splash of coconut milk.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12638_1777223085300_spicy-cauliflower-with-chili-and-rosemary_80ae0602.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12638-chilis-rozmaringos-karfiol
+  kcalPerServing: 215
+author: Kifli Kukták
+servings: 4
+prepTime: PT10M
+cookTime: PT30M
+totalTime: PT40M
+cuisine: International
+course: Side Dish
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 1 cauliflower (about 800 g florets)
+    group: Main ingredients
+    quantity: 1
+    item: cauliflower
+    note: about 800 g florets
+    grams: 800
+    fdcId: 169986
+    matchConfidence: high
+    cooking: fried
+  - raw: 1½ tbsp extra virgin olive oil
+    group: Main ingredients
+    quantity: 1.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 20.3
+    milliliters: 22.1802
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 clove garlic
+    group: Main ingredients
+    quantity: 1
+    unit: clove
+    item: garlic
+    grams: 3
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 tbsp tomato paste
+    group: Main ingredients
+    quantity: 2
+    unit: tbsp
+    item: tomato paste
+    grams: 32
+    milliliters: 29.5736
+    fdcId: 170459
+    matchConfidence: medium
+    cooking: fried
+  - raw: ½ tsp chilli flakes
+    group: Main ingredients
+    quantity: 0.5
+    unit: tsp
+    item: chilli flakes
+    grams: 0.9
+    milliliters: 2.46446
+    fdcId: 170932
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tsp dried rosemary
+    group: Main ingredients
+    quantity: 1
+    unit: tsp
+    item: dried rosemary
+    grams: 1.2
+    milliliters: 4.92892
+    fdcId: 171333
+    matchConfidence: medium
+    cooking: fried
+  - raw: 100 g reduced-fat coconut milk
+    group: Main ingredients
+    quantity: 100
+    unit: g
+    item: reduced-fat coconut milk
+    grams: 100
+    fdcId: 9000104
+    matchConfidence: high
+    cooking: boiled
+  - raw: 5 g parsley leaves, fresh, to garnish
+    group: To garnish
+    quantity: 5
+    unit: g
+    item: parsley leaves
+    note: fresh, to garnish
+    grams: 5
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 pinch salt
+    group: Pantry staples
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: fried
+nutrition:
+  perServing:
+    energyKcal: 121
+    energyKj: 507
+    protein_g: 4.8
+    fat_g: 7.8
+    satFat_g: 2.7
+    carbs_g: 12.3
+    fiber_g: 4.8
+    sugar_g: 5.5
+    sodium_mg: 59
+    availableCarb_g: 4.6
+  glycemic:
+    gi: 25
+    gl: 1
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: A
+    points: -5
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.06
+  balance:
+    score: 9
+    band: excellent
+    nrf: 128.4
+    nr: 142.1
+    lim: 13.8
+    penalties:
+      satFat: 11.2
+      freeSugar: 0.4
+      sodium: 2.1
+    coverage: 1
+    energySources:
+      - name: "cauliflower"
+        pct: 39
+      - name: "extra virgin olive oil"
+        pct: 37
+      - name: "reduced-fat coconut milk"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 97
+    vitK: 46
+    pantothenicAcid: 25
+    vitB6: 21
+    folate: 21
+    manganese: 19
+    choline: 15
+    potassium: 15
+    copper: 15
+    riboflavin: 10
+  processing:
+    minimallyProcessedPct: 78.3
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 30.374
+    ratios:
+      oligos: 1.702
+      fructose: 1.254
+      polyols: 28.269
+      lactose: 0
+    perServing:
+      fructan_g: 0.315
+      gos_g: 0.032
+      excessFructose_g: 0.188
+      lactose_g: 0
+      sorbitol_g: 0.02
+      mannitol_g: 5.634
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Break the cauliflower into florets and wash them thoroughly.
+2. Heat the olive oil in a frying pan over medium heat.
+3. Add the cauliflower florets and fry over medium heat for at least 20 minutes, until tender and golden.
+4. Stir in the crushed garlic for the last minute.
+5. Add the tomato paste, chilli and rosemary and fry for another 2 minutes over medium heat.
+6. Pour in the coconut milk and let it simmer together for another 5 minutes.
+7. Season with salt to taste.
+
+## Tips
+
+- Serve on its own, or as a side with brown rice or whole-wheat pasta. Garnish with a few leaves of fresh parsley.

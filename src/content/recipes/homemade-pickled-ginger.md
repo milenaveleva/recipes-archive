@@ -1,0 +1,149 @@
+---
+title: Homemade Pickled Ginger
+description: Wafer-thin young ginger slices pickled in a honey and rice vinegar brine, the classic sushi accompaniment.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12391_1777212078752_homemade-pickled-ginger_9fa96db8.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12391-pacolt-gyoember-hazilag
+  kcalPerServing: 185
+author: Kifli Kukták
+servings: 8
+prepTime: PT15M
+cookTime: PT5M
+totalTime: PT20M
+cuisine: Japanese
+course: Condiment
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 1000 g fresh ginger
+    quantity: 1000
+    unit: g
+    item: fresh ginger
+    grams: 1000
+    fdcId: 169231
+    matchConfidence: high
+    cooking: blanched
+  - raw: 300 g honey
+    quantity: 300
+    unit: g
+    item: honey
+    grams: 300
+    fdcId: 169640
+    matchConfidence: high
+    eatenFraction: 0.3
+    cooking: boiled
+  - raw: 150 ml rice vinegar
+    quantity: 150
+    unit: ml
+    item: rice vinegar
+    grams: 150
+    milliliters: 150
+    fdcId: 81017016
+    matchConfidence: high
+    eatenFraction: 0.3
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 137
+    energyKj: 572
+    protein_g: 2.3
+    fat_g: 0.9
+    satFat_g: 0.3
+    carbs_g: 31.9
+    fiber_g: 2.5
+    sugar_g: 11.4
+    sodium_mg: 17
+    availableCarb_g: 29.4
+  glycemic:
+    gi: 67
+    gl: 20
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 31
+  nutriScore:
+    grade: A
+    points: -2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.1
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.23
+  balance:
+    score: 3
+    band: low
+    nrf: 20.8
+    nr: 35.7
+    lim: 15
+    penalties:
+      satFat: 0.9
+      freeSugar: 13.5
+      sodium: 0.5
+    coverage: 1
+    energySources:
+      - name: "fresh ginger"
+        pct: 73
+      - name: "honey"
+        pct: 25
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 31
+    magnesium: 12
+    manganese: 12
+    vitB6: 11
+    potassium: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.798
+    ratios:
+      oligos: 0.052
+      fructose: 1.772
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0
+      gos_g: 0.01
+      excessFructose_g: 0.709
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Peel the ginger and slice it wafer-thin. Drop it into a pan of boiling water and cook for about 1 minute: it should stay crisp. Drain, then cool it straight away in a bowl of iced water. Drain again and put it in a bowl.
+2. Bring the vinegar and honey to the boil in a small pan, then pour it, still hot, over the ginger. Leave to cool, then store in a tightly sealed jar. Kept in the fridge, the ginger lasts up to 6 months.
+
+## Tips
+
+- You can colour the ginger pink with a little beetroot juice: just add it to the vinegar and honey before boiling.

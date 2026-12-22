@@ -1,0 +1,291 @@
+---
+title: Mushroom and Spinach Lasagne with Cottage Cheese
+description: "A lighter vegetarian lasagne: whole-wheat sheets layered with a mushroom, tomato and spinach ragù and a cottage cheese and Edam filling, finished with fresh basil and oregano."
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_11981_1777039365256_spinach-and-mushroom-lasagna-with-cottage-cheese_719e9033.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/11981-gombas-spenotos-lasagne-cottage-cheese-szel
+  kcalPerServing: 385
+author: Kifli Kukták
+servings: 5
+prepTime: PT15M
+cookTime: PT45M
+totalTime: PT1H
+cuisine: Italian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 150 g onion
+    group: Ingredients
+    quantity: 150
+    unit: g
+    item: onion
+    grams: 150
+    fdcId: 170000
+    matchConfidence: high
+    cooking: fried
+  - raw: 500 g white mushrooms
+    group: Ingredients
+    quantity: 500
+    unit: g
+    item: white mushrooms
+    grams: 500
+    fdcId: 88680485
+    matchConfidence: medium
+    cooking: fried
+  - raw: 35 g garlic
+    group: Ingredients
+    quantity: 35
+    unit: g
+    item: garlic
+    grams: 35
+    fdcId: 169230
+    matchConfidence: high
+    cooking: boiled
+  - raw: 3 tbsp sunflower oil
+    group: Ingredients
+    quantity: 3
+    unit: tbsp
+    item: sunflower oil
+    grams: 40.9
+    milliliters: 44.3604
+    fdcId: 81014026
+    matchConfidence: high
+    cooking: fried
+  - raw: 220 g canned diced tomatoes
+    group: Ingredients
+    quantity: 220
+    unit: g
+    item: canned diced tomatoes
+    grams: 220
+    fdcId: 170501
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tbsp dried oregano
+    group: Ingredients
+    quantity: 1
+    unit: tbsp
+    item: dried oregano
+    grams: 3
+    milliliters: 14.7868
+    fdcId: 171328
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 300 g baby spinach
+    group: Ingredients
+    quantity: 300
+    unit: g
+    item: baby spinach
+    grams: 300
+    fdcId: 168462
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 egg
+    group: Ingredients
+    quantity: 1
+    item: egg
+    grams: 50
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 240 g cottage cheese
+    group: Ingredients
+    quantity: 240
+    unit: g
+    item: cottage cheese
+    grams: 240
+    fdcId: 172179
+    matchConfidence: high
+    cooking: baked
+  - raw: 100 g Edam cheese
+    group: Ingredients
+    quantity: 100
+    unit: g
+    item: Edam cheese
+    grams: 100
+    fdcId: 84002448
+    matchConfidence: high
+    cooking: baked
+  - raw: 400 g whole-wheat lasagne sheets, dry
+    group: Ingredients
+    quantity: 400
+    unit: g
+    item: whole-wheat lasagne sheets
+    note: dry
+    grams: 400
+    fdcId: 169738
+    matchConfidence: medium
+    cooking: baked
+  - raw: 10 g basil, fresh
+    group: To garnish
+    quantity: 10
+    unit: g
+    item: basil
+    note: fresh
+    grams: 10
+    fdcId: 172232
+    matchConfidence: high
+    cooking: raw
+  - raw: 10 g oregano, fresh
+    group: To garnish
+    quantity: 10
+    unit: g
+    item: oregano
+    note: fresh
+    grams: 10
+    fdcId: 9000119
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 pinch salt
+    group: Pantry
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 pinch ground black pepper
+    group: Pantry
+    quantity: 1
+    unit: pinch
+    item: ground black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 565
+    energyKj: 2365
+    protein_g: 28.8
+    fat_g: 19.5
+    satFat_g: 5.7
+    carbs_g: 77.5
+    fiber_g: 13.2
+    sugar_g: 7.3
+    sodium_mg: 508
+    availableCarb_g: 64.3
+  glycemic:
+    gi: 44
+    gl: 29
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 80
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.4
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.37
+  balance:
+    score: 7
+    band: high
+    nrf: 48
+    nr: 57
+    lim: 9
+    penalties:
+      satFat: 5.1
+      freeSugar: 0
+      sodium: 3.9
+    coverage: 1
+    energySources:
+      - name: "whole-wheat lasagne sheets"
+        pct: 50
+      - name: "sunflower oil"
+        pct: 13
+      - name: "Edam cheese"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 255
+    manganese: 138
+    selenium: 136
+    copper: 65
+    magnesium: 41
+    phosphorus: 40
+    vitA: 39
+    vitE: 38
+    riboflavin: 37
+    zinc: 37
+    niacin: 33
+    folate: 32
+    vitB6: 31
+    iron: 31
+    thiamin: 25
+    calcium: 25
+    pantothenicAcid: 24
+    potassium: 23
+    vitC: 20
+    vitB12: 15
+    choline: 10
+  processing:
+    minimallyProcessedPct: 76.5
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 14.458
+    ratios:
+      oligos: 12.726
+      fructose: 1.503
+      polyols: 0.68
+      lactose: 1.282
+    perServing:
+      fructan_g: 2.52
+      gos_g: 0.137
+      excessFructose_g: 0.225
+      lactose_g: 1.282
+      sorbitol_g: 0.036
+      mannitol_g: 0.236
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Peel and finely chop the onion. Clean the mushrooms and slice them thinly. Peel the garlic and grate it finely.
+2. Heat 3 tablespoons of oil in a frying pan over medium heat. Add the onion and mushrooms and fry for 6-7 minutes. Then add the diced tomatoes, sprinkle with the dried oregano, salt and pepper, and cook together for another 4-5 minutes.
+3. Meanwhile, preheat the oven to 190-195 °C and get a baking dish of about 25 x 30 cm ready.
+4. When the tomato base has thickened, add the baby spinach and the grated garlic and cook for another 3-4 minutes. Then take it off the heat. In a bowl, mix the grated Edam, the egg and the cottage cheese, and season with salt and pepper.
+5. Layer the lasagne: put half of the sheets in the bottom of the dish, spread half of the mushroom and spinach ragù over them, then spread half of the cheese mixture on top. Repeat the layers with the remaining ingredients. Bake in the preheated oven for 40-45 minutes.
+6. After baking, let it rest for a few minutes, then cut it into 5 portions and serve garnished with fresh basil or oregano.
+
+## Tips
+
+- Garnish the lasagne with fresh oregano or basil before serving for an even more intense flavour.

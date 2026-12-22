@@ -1,0 +1,184 @@
+---
+title: Ginger Lemonade
+description: A homemade honey-ginger syrup topped up with lemon juice, ice and sparkling mineral water. Refreshing and simple.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12289_1777207474664_lemon-ginger-lemonade_72bb804c.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12289-gyoemberes-limonade-frissito-hazi-ital
+author: Kifli Kukták
+servings: 7
+prepTime: PT10M
+cookTime: PT15M
+totalTime: PT25M
+cuisine: Hungarian
+course: Drink
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 200 g fresh ginger
+    group: For the syrup
+    quantity: 200
+    unit: g
+    item: fresh ginger
+    grams: 200
+    fdcId: 169231
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 500 g honey
+    group: For the syrup
+    quantity: 500
+    unit: g
+    item: honey
+    grams: 500
+    fdcId: 169640
+    matchConfidence: high
+    eatenFraction: 0.7
+    cooking: boiled
+  - raw: zest of 1/2 lemon
+    group: For the syrup
+    quantity: 0.5
+    item: zest of lemon
+    grams: 3
+    fdcId: 169103
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 500 ml water
+    group: For the syrup
+    quantity: 500
+    unit: ml
+    item: water
+    grams: 500
+    milliliters: 500
+    fdcId: 174158
+    matchConfidence: medium
+    eatenFraction: 0.7
+    cooking: boiled
+  - raw: 210 ml lemon juice (2 tbsp per glass)
+    group: For the lemonade
+    quantity: 210
+    unit: ml
+    item: lemon juice
+    note: 2 tbsp per glass
+    grams: 216.6
+    milliliters: 210
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 280 g ice cubes
+    group: For the lemonade
+    quantity: 280
+    unit: g
+    item: ice cubes
+    grams: 280
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1.4 l sparkling mineral water, chilled
+    group: For the lemonade
+    quantity: 1.4
+    unit: l
+    item: sparkling mineral water
+    note: chilled
+    grams: 1400
+    milliliters: 1400
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 159
+    energyKj: 664
+    protein_g: 0.3
+    fat_g: 0.1
+    satFat_g: 0
+    carbs_g: 43.3
+    fiber_g: 0.2
+    sugar_g: 41.8
+    sodium_mg: 8
+    availableCarb_g: 43.1
+  glycemic:
+    gi: 59
+    gl: 25
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 95
+  nutriScore:
+    grade: E
+    points: 13
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 1
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -38.9
+    nr: 14
+    lim: 53
+    penalties:
+      satFat: 0
+      freeSugar: 52.7
+      sodium: 0.2
+    coverage: 1
+    energySources:
+      - name: "honey"
+        pct: 96
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 14
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 6.6
+    ratios:
+      oligos: 0.054
+      fructose: 6.573
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.011
+      gos_g: 0
+      excessFructose_g: 2.629
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Peel the ginger and cut it into thin slices.
+2. In a pan, mix 500 ml water, the honey and the lemon zest, and bring to the boil over a medium heat. Simmer until syrupy, then add the sliced ginger.
+3. Cook for another 2 minutes, then leave the ginger syrup to cool to room temperature and strain it.
+4. For each glass, pour 5 tablespoons of ginger syrup and 2 tablespoons of lemon juice into a 300 ml glass. Add a few ice cubes, then top up with 200 ml chilled sparkling mineral water. Stir well.
+
+## Tips
+
+- For a prettier glass, add lemon slices and a few slices of fresh ginger.
+- Strained, the ginger syrup keeps for longer in a sealed jar in the fridge.

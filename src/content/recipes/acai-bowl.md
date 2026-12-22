@@ -1,0 +1,199 @@
+---
+title: Acai Bowl
+description: Acai blended with banana, mango and almond milk, topped with blueberries, strawberries, chia seeds and almond butter.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12893_1777234310521_acai-bowl-with-berries-and-almond-butter_c7f70ceb.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12893-acai-bowl-frissito-es-egeszseges-reggeli
+author: Kifli Kukták
+servings: 2
+prepTime: PT10M
+totalTime: PT10M
+cuisine: Brazilian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 200 g frozen unsweetened acai purée
+    quantity: 200
+    unit: g
+    item: frozen unsweetened acai purée
+    grams: 200
+    fdcId: 173950
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+  - raw: 1 banana
+    quantity: 1
+    item: banana
+    grams: 118
+    fdcId: 173944
+    matchConfidence: high
+    cooking: raw
+  - raw: ½ mango
+    quantity: 0.5
+    item: mango
+    grams: 100
+    fdcId: 169910
+    matchConfidence: high
+    cooking: raw
+  - raw: 50 ml almond milk, unsweetened
+    quantity: 50
+    unit: ml
+    item: almond milk
+    note: unsweetened
+    grams: 50
+    milliliters: 50
+    fdcId: 86001692
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tsp almond butter
+    quantity: 2
+    unit: tsp
+    item: almond butter
+    grams: 10
+    milliliters: 9.85784
+    fdcId: 168588
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tsp chia seeds
+    quantity: 2
+    unit: tsp
+    item: chia seeds
+    grams: 8
+    milliliters: 9.85784
+    fdcId: 84008209
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 g blueberries, to decorate
+    quantity: 30
+    unit: g
+    item: blueberries
+    note: to decorate
+    grams: 30
+    fdcId: 171711
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 g strawberries, to decorate
+    quantity: 30
+    unit: g
+    item: strawberries
+    note: to decorate
+    grams: 30
+    fdcId: 167762
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 208
+    energyKj: 870
+    protein_g: 3.7
+    fat_g: 6
+    satFat_g: 0.7
+    carbs_g: 40.1
+    fiber_g: 7.7
+    sugar_g: 25.5
+    sodium_mg: 14
+    availableCarb_g: 32.4
+  glycemic:
+    gi: 51
+    gl: 16
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 66
+  nutriScore:
+    grade: A
+    points: -3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.4
+    band: anti-inflammatory
+    method: fii v5
+  balance:
+    score: 7
+    band: high
+    nrf: 60.3
+    nr: 62.3
+    lim: 2
+    penalties:
+      satFat: 1.7
+      freeSugar: 0
+      sodium: 0.3
+    coverage: 1
+    energySources:
+      - name: "frozen unsweetened acai purée"
+        pct: 25
+      - name: "banana"
+        pct: 25
+      - name: "almond butter"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 40
+    manganese: 32
+    copper: 31
+    vitB6: 21
+    vitK: 18
+    vitE: 17
+    magnesium: 14
+    riboflavin: 13
+    folate: 13
+    niacin: 12
+    pantothenicAcid: 10
+    potassium: 10
+  processing:
+    minimallyProcessedPct: 94.3
+    ultraProcessedPct: 5.7
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 13.555
+    ratios:
+      oligos: 1.396
+      fructose: 12.857
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.274
+      gos_g: 0.045
+      excessFructose_g: 1.929
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Prepare the fruit: the acai (purée or powder), the peeled and chopped banana, and the stoned, diced mango.
+2. Put all the fruit in a blender, pour in the almond milk and blend until smooth, thick and creamy.
+3. Pour the mixture into two bowls and top with fresh blueberries, strawberries, chia seeds and a little almond butter. Serve straight away.

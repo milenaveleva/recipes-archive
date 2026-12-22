@@ -1,0 +1,286 @@
+---
+title: Leftover Soup-Vegetable Patties
+description: Crisp pan-fried patties made from leftover boiled carrots and parsley root with grated cheese, garlic and parsley, served with a cool sour cream dip.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13496_1788383030498_hungarian-leftover-soup-vegetable-patties_83a12661.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13496-maradekmento-leveszoeldseg-fasirt-ropogos-hazi-finomsag
+author: Kifli Kukták
+servings: 4
+prepTime: PT15M
+cookTime: PT15M
+totalTime: PT30M
+cuisine: Hungarian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 400 g carrots
+    group: For the patties
+    quantity: 400
+    unit: g
+    item: carrots
+    grams: 400
+    fdcId: 170393
+    matchConfidence: high
+    cooking: boiled
+  - raw: 200 g parsley root
+    group: For the patties
+    quantity: 200
+    unit: g
+    item: parsley root
+    grams: 200
+    fdcId: 84006328
+    matchConfidence: high
+    cooking: boiled
+    proxyOk: true
+  - raw: 2 eggs
+    group: For the patties
+    quantity: 2
+    item: eggs
+    grams: 100
+    fdcId: 171287
+    matchConfidence: high
+    cooking: fried
+  - raw: 100 g whole-wheat breadcrumbs
+    group: For the patties
+    quantity: 100
+    unit: g
+    item: whole-wheat breadcrumbs
+    grams: 100
+    fdcId: 172688
+    matchConfidence: high
+    cooking: fried
+  - raw: 40 g whole-wheat flour
+    group: For the patties
+    quantity: 40
+    unit: g
+    item: whole-wheat flour
+    grams: 40
+    fdcId: 89000111
+    matchConfidence: high
+    cooking: fried
+  - raw: 100 g trappista cheese, grated
+    group: For the patties
+    quantity: 100
+    unit: g
+    item: trappista cheese
+    note: grated
+    grams: 100
+    fdcId: 87000109
+    matchConfidence: medium
+    cooking: fried
+    proxyOk: true
+  - raw: 1 onion
+    group: For the patties
+    quantity: 1
+    item: onion
+    grams: 110
+    fdcId: 170000
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 cloves garlic
+    group: For the patties
+    quantity: 2
+    unit: cloves
+    item: garlic
+    grams: 6
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 20 g parsley, fresh
+    group: For the patties
+    quantity: 20
+    unit: g
+    item: parsley
+    note: fresh
+    grams: 20
+    fdcId: 170416
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tsp sweet paprika
+    group: For the patties
+    quantity: 1
+    unit: tsp
+    item: sweet paprika
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 171329
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tsp salt
+    group: For the patties
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tsp ground black pepper
+    group: For the patties
+    quantity: 1
+    unit: tsp
+    item: ground black pepper
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: fried
+  - raw: 100 ml sunflower oil, for shallow frying
+    group: For the patties
+    quantity: 100
+    unit: ml
+    item: sunflower oil
+    note: for shallow frying
+    grams: 92.1
+    milliliters: 100
+    fdcId: 81014026
+    matchConfidence: high
+    eatenFraction: 0.25
+    cooking: fried
+  - raw: 200 g plant-based sour cream
+    group: To serve
+    quantity: 200
+    unit: g
+    item: plant-based sour cream
+    grams: 200
+    fdcId: 82019693
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 394
+    energyKj: 1648
+    protein_g: 17.7
+    fat_g: 19.1
+    satFat_g: 7.1
+    carbs_g: 40.2
+    fiber_g: 8.8
+    sugar_g: 10.5
+    sodium_mg: 1010
+    availableCarb_g: 31
+  glycemic:
+    gi: 53
+    gl: 16
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 87
+  nutriScore:
+    grade: C
+    points: 5
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.27
+  balance:
+    score: 7
+    band: high
+    nrf: 52.8
+    nr: 73.5
+    lim: 20.7
+    penalties:
+      satFat: 9
+      freeSugar: 0.5
+      sodium: 11.1
+    coverage: 1
+    energySources:
+      - name: "trappista cheese"
+        pct: 25
+      - name: "whole-wheat breadcrumbs"
+        pct: 16
+      - name: "sunflower oil"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitA: 96
+    vitK: 94
+    manganese: 44
+    selenium: 34
+    vitE: 29
+    copper: 28
+    riboflavin: 27
+    phosphorus: 27
+    calcium: 24
+    zinc: 22
+    vitC: 21
+    vitB6: 21
+    folate: 20
+    magnesium: 19
+    thiamin: 18
+    niacin: 18
+    pantothenicAcid: 18
+    vitB12: 17
+    potassium: 17
+    iron: 16
+    choline: 15
+  processing:
+    minimallyProcessedPct: 53.4
+    ultraProcessedPct: 21.7
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 10.793
+    ratios:
+      oligos: 9.201
+      fructose: 2.081
+      polyols: 1.011
+      lactose: 0.093
+    perServing:
+      fructan_g: 1.684
+      gos_g: 0.287
+      excessFructose_g: 0.312
+      lactose_g: 0.093
+      sorbitol_g: 0.002
+      mannitol_g: 0.2
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Mash the leftover boiled carrots and parsley root coarsely in a large bowl with a fork or potato masher. A few small pieces are fine; they give the patties a good texture.
+2. Chop the onion and garlic very finely and chop the parsley. Grate the trappista cheese.
+3. Add the chopped onion, crushed garlic, parsley and grated cheese to the mashed vegetables.
+4. Crack in the eggs and sprinkle over the flour and half the breadcrumbs (50 g). Season with the paprika, salt and black pepper. Mix thoroughly, then leave for 10 minutes so the crumbs swell.
+5. With wet hands, shape the mixture into flat, palm-sized patties, then gently coat them in the remaining 50 g of breadcrumbs.
+6. Heat the sunflower oil in a frying pan over medium heat. Fry the patties for 3–4 minutes on each side until evenly golden and crisp.
+7. Drain the patties on kitchen paper and serve hot straight away with cool sour cream.
+
+## Tips
+
+- For more flavour, stir a little crushed garlic or chopped fresh chives into the sour cream dip.
+- The patties can also be baked: place them on a lined baking tray, spray lightly with sunflower oil and bake in a 200 °C oven for 20–25 minutes until crisp.

@@ -1,0 +1,211 @@
+---
+title: Cold Peach Soup
+description: A silky chilled peach soup blended with cream, Greek yogurt, honey and a hint of cinnamon, topped with toasted flaked almonds and mint.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13058_1784980968212_cold-peach-soup_14e6135b.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13058-hideg-oszibarackleves-husito-nyari-kremleves
+author: Kifli Kukták
+servings: 4
+prepTime: PT15M
+totalTime: PT15M
+cuisine: Hungarian
+course: Soup
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 600 g peaches
+    group: Soup
+    quantity: 600
+    unit: g
+    item: peaches
+    grams: 600
+    fdcId: 88004037
+    matchConfidence: high
+    cooking: raw
+  - raw: 200 ml plant-based whipping cream
+    group: Soup
+    quantity: 200
+    unit: ml
+    item: plant-based whipping cream
+    grams: 200
+    milliliters: 200
+    fdcId: 82011214
+    matchConfidence: medium
+    cooking: raw
+  - raw: 150 g Greek yogurt
+    group: Soup
+    quantity: 150
+    unit: g
+    item: Greek yogurt
+    grams: 150
+    fdcId: 171304
+    matchConfidence: medium
+    cooking: raw
+  - raw: 30 ml lemon juice
+    group: Soup
+    quantity: 30
+    unit: ml
+    item: lemon juice
+    grams: 30.9
+    milliliters: 30
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp honey
+    group: Flavouring and garnish
+    quantity: 2
+    unit: tbsp
+    item: honey
+    grams: 42.4
+    milliliters: 29.5736
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 pinch ground cinnamon
+    group: Flavouring and garnish
+    quantity: 1
+    unit: pinch
+    item: ground cinnamon
+    grams: 0.2
+    milliliters: 0.3080575
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: raw
+  - raw: 30 g flaked almonds
+    group: Flavouring and garnish
+    quantity: 30
+    unit: g
+    item: flaked almonds
+    grams: 30
+    fdcId: 83140870
+    matchConfidence: high
+    cooking: baked
+  - raw: 4 sprigs mint, fresh
+    group: Flavouring and garnish
+    quantity: 4
+    unit: sprigs
+    item: mint
+    note: fresh
+    grams: 4
+    fdcId: 173475
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 250
+    energyKj: 1045
+    protein_g: 8.2
+    fat_g: 13.7
+    satFat_g: 2.2
+    carbs_g: 28.1
+    fiber_g: 4.2
+    sugar_g: 19.3
+    sodium_mg: 27
+    availableCarb_g: 22.4
+  glycemic:
+    gi: 54
+    gl: 12
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 39
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 0.97
+  inflammation:
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 6
+    band: moderate
+    nrf: 39.9
+    nr: 51.8
+    lim: 11.9
+    penalties:
+      satFat: 4.3
+      freeSugar: 7.1
+      sodium: 0.5
+    coverage: 0.97
+    energySources:
+      - name: "plant-based whipping cream"
+        pct: 30
+      - name: "peaches"
+        pct: 23
+      - name: "flaked almonds"
+        pct: 18
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitE: 41
+    copper: 30
+    vitC: 16
+    riboflavin: 16
+    manganese: 16
+    vitB12: 12
+    phosphorus: 12
+    potassium: 12
+    magnesium: 11
+  processing:
+    minimallyProcessedPct: 69.6
+    ultraProcessedPct: 30.4
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 10.718
+    ratios:
+      oligos: 4.234
+      fructose: 6.724
+      polyols: 1.388
+      lactose: 0.978
+    perServing:
+      fructan_g: 0.686
+      gos_g: 0.179
+      excessFructose_g: 1.009
+      lactose_g: 0.978
+      sorbitol_g: 0.3
+      mannitol_g: 0.255
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Wash the peaches, remove the stones and cut them into small cubes. Set a few aside for serving.
+2. Put the peach cubes into a blender and add the cream, Greek yogurt, honey, lemon juice and a pinch of ground cinnamon.
+3. Blend until completely creamy and silky. Taste and add a little more honey or lemon juice if needed.
+4. Chill the soup in the fridge for at least 1–2 hours until really cold.
+5. Toast the flaked almonds in a dry frying pan over low heat for 1–2 minutes until golden, then leave to cool.
+6. Serve the chilled peach soup in deep plates or bowls, garnished with the reserved peach cubes, the toasted almonds and fresh mint leaves.
+
+## Tips
+
+- For an even more refreshing dish, add a few ice cubes to the soup just before serving.
+- It can also be made lactose-free with lactose-free yogurt.

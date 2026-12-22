@@ -1,0 +1,272 @@
+---
+title: Vietnamese Lemongrass and Chilli Prawns
+description: Prawns stir-fried with lemongrass, garlic, shallot and chilli, glazed in a fish sauce and honey sauce and served with brown rice, coriander and lime.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13335_1787843019596_vietnamese-lemongrass-chili-shrimp_ed49d5d2.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13335-vietnami-citromfueves-chilis-garnela-gyors-azsiai-vacsora
+author: Kifli Kukták
+servings: 2
+prepTime: PT10M
+cookTime: PT10M
+totalTime: PT20M
+cuisine: Vietnamese
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 400 g raw prawns, peeled
+    group: Main ingredients
+    quantity: 400
+    unit: g
+    item: raw prawns
+    note: peeled
+    grams: 400
+    fdcId: 175179
+    matchConfidence: medium
+    cooking: fried
+  - raw: 160 g brown rice, dry
+    group: Main ingredients
+    quantity: 160
+    unit: g
+    item: brown rice
+    note: dry
+    grams: 160
+    fdcId: 169703
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 lemongrass stalks, inner part finely chopped
+    group: Main ingredients
+    quantity: 2
+    item: lemongrass stalks
+    note: inner part finely chopped
+    grams: 20
+    fdcId: 168573
+    matchConfidence: medium
+    cooking: fried
+  - raw: 2 shallots
+    group: Main ingredients
+    quantity: 2
+    item: shallots
+    grams: 60
+    fdcId: 170499
+    matchConfidence: high
+    cooking: fried
+  - raw: 3 cloves garlic
+    group: Main ingredients
+    quantity: 3
+    unit: cloves
+    item: garlic
+    grams: 9
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 red chilli
+    group: Main ingredients
+    quantity: 1
+    item: red chilli
+    grams: 15
+    fdcId: 88143836
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 spring onions
+    group: Main ingredients
+    quantity: 2
+    item: spring onions
+    grams: 30
+    fdcId: 170005
+    matchConfidence: high
+    cooking: fried
+  - raw: 30 ml lime juice (1 lime)
+    group: Main ingredients
+    quantity: 30
+    unit: ml
+    item: lime juice
+    note: 1 lime
+    grams: 30.7
+    milliliters: 30
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp fish sauce
+    group: Sauces and oil
+    quantity: 2
+    unit: tbsp
+    item: fish sauce
+    grams: 36
+    milliliters: 29.5736
+    fdcId: 82011194
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tbsp low-sodium soy sauce
+    group: Sauces and oil
+    quantity: 1
+    unit: tbsp
+    item: low-sodium soy sauce
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tbsp honey
+    group: Sauces and oil
+    quantity: 1
+    unit: tbsp
+    item: honey
+    grams: 21.2
+    milliliters: 14.7868
+    fdcId: 169640
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 tbsp sunflower oil
+    group: Sauces and oil
+    quantity: 2
+    unit: tbsp
+    item: sunflower oil
+    grams: 27.2
+    milliliters: 29.5736
+    fdcId: 81014026
+    matchConfidence: high
+    cooking: fried
+  - raw: 10 g coriander, fresh
+    group: To serve
+    quantity: 10
+    unit: g
+    item: coriander
+    note: fresh
+    grams: 10
+    fdcId: 84003192
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 750
+    energyKj: 3140
+    protein_g: 50.3
+    fat_g: 24.9
+    satFat_g: 3.1
+    carbs_g: 83.5
+    fiber_g: 5
+    sugar_g: 14.1
+    sodium_mg: 2090
+    availableCarb_g: 78.5
+  glycemic:
+    gi: 62
+    gl: 49
+    giBand: medium
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 85
+  nutriScore:
+    grade: B
+    points: 2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.32
+  balance:
+    score: 3
+    band: low
+    nrf: 23.5
+    nr: 40.3
+    lim: 16.8
+    penalties:
+      satFat: 2.1
+      freeSugar: 2.6
+      sodium: 12.1
+    coverage: 1
+    energySources:
+      - name: "brown rice"
+        pct: 39
+      - name: "raw prawns"
+        pct: 23
+      - name: "sunflower oil"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 137
+    copper: 123
+    vitE: 58
+    phosphorus: 58
+    magnesium: 52
+    zinc: 45
+    vitK: 40
+    niacin: 35
+    thiamin: 33
+    vitB6: 33
+    selenium: 27
+    potassium: 23
+    iron: 22
+    pantothenicAcid: 17
+    calcium: 14
+    vitC: 12
+    riboflavin: 11
+    folate: 11
+  processing:
+    minimallyProcessedPct: 97.5
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 24.644
+    ratios:
+      oligos: 22.381
+      fructose: 4.361
+      polyols: 0.165
+      lactose: 0
+    perServing:
+      fructan_g: 4.346
+      gos_g: 0.156
+      excessFructose_g: 0.654
+      lactose_g: 0
+      sorbitol_g: 0.033
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Rinse the rice well in cold water, then cook it covered in twice its volume of water until tender.
+2. Remove the tough outer layer of the lemongrass and chop the tender inner stalk very finely. Chop the garlic, shallots and chilli, and slice the spring onions.
+3. Wash the prawns and pat them dry with kitchen paper. In a small bowl, mix the fish sauce, soy sauce and honey.
+4. Heat the sunflower oil in a frying pan or wok over high heat. Add the chopped lemongrass, garlic, shallots and chilli and stir-fry for 1 minute until fragrant.
+5. Add the prawns and stir-fry over high heat for 2-3 minutes until pink and seared.
+6. Pour in the sauce, toss, and let it caramelise for 1 minute so it coats the prawns. Stir in the spring onions, then take off the heat.
+7. Serve the hot lemongrass prawns with the rice, scatter with fresh coriander and drizzle with fresh lime juice.
+
+## Tips
+
+- The lower white and pale green part of the lemongrass is the most tender; chop it as finely as you can for the most intense aroma.
+- If you like it hotter, leave the chilli seeds in when frying.

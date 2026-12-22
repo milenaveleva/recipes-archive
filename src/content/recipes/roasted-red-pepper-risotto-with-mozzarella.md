@@ -1,0 +1,265 @@
+---
+title: Roasted Red Pepper Risotto with Mozzarella
+description: A creamy roasted red pepper risotto with Parmesan, torn mozzarella and toasted cashews.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_11099_1775649852374_roasted-red-pepper-risotto-with-mozzarella-and-cashews_c1f05cde.png
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/11099-suelt-paprikas-rizotto-mozzarellaval
+  kcalPerServing: 410
+author: Kifli Kukták
+servings: 5
+prepTime: PT15M
+cookTime: PT40M
+totalTime: PT55M
+cuisine: Italian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 4 red bell peppers
+    quantity: 4
+    item: red bell peppers
+    grams: 600
+    fdcId: 2258590
+    matchConfidence: high
+    cooking: baked
+  - raw: 400 g brown arborio rice, dry
+    quantity: 400
+    unit: g
+    item: brown arborio rice
+    note: dry
+    grams: 400
+    fdcId: 169706
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 l vegetable stock
+    quantity: 1
+    unit: l
+    item: vegetable stock
+    grams: 934.1
+    milliliters: 1000
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 100 ml vegetable stock
+    quantity: 100
+    unit: ml
+    item: vegetable stock
+    grams: 93.4
+    milliliters: 100
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tbsp lemon juice
+    quantity: 1
+    unit: tbsp
+    item: lemon juice
+    grams: 15.3
+    milliliters: 14.7868
+    fdcId: 167747
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 onion
+    quantity: 1
+    item: onion
+    grams: 110
+    fdcId: 170000
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 cloves garlic
+    quantity: 2
+    unit: cloves
+    item: garlic
+    grams: 8
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 tbsp extra virgin olive oil
+    quantity: 2
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 30
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 tbsp extra virgin olive oil, for frying
+    quantity: 2
+    unit: tbsp
+    item: extra virgin olive oil
+    note: for frying
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 50 g Parmesan, grated
+    quantity: 50
+    unit: g
+    item: Parmesan
+    note: grated
+    grams: 50
+    fdcId: 173431
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 125 g mozzarella
+    quantity: 125
+    unit: g
+    item: mozzarella
+    grams: 125
+    fdcId: 96164820
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 g cashews
+    quantity: 30
+    unit: g
+    item: cashews
+    grams: 30
+    fdcId: 170162
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 pinch salt
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 pinch ground black pepper
+    quantity: 1
+    unit: pinch
+    item: ground black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 583
+    energyKj: 2437
+    protein_g: 17.5
+    fat_g: 24.1
+    satFat_g: 4.3
+    carbs_g: 75.9
+    fiber_g: 4.8
+    sugar_g: 8.5
+    sodium_mg: 864
+    availableCarb_g: 69.9
+  glycemic:
+    gi: 61
+    gl: 43
+    giBand: medium
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 86
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 0.96
+  inflammation:
+    score: -1.3
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.2
+  balance:
+    score: 7
+    band: high
+    nrf: 50.8
+    nr: 61.3
+    lim: 10.5
+    penalties:
+      satFat: 3.9
+      freeSugar: 0.2
+      sodium: 6.4
+    coverage: 0.96
+    energySources:
+      - name: "brown arborio rice"
+        pct: 50
+      - name: "extra virgin olive oil"
+        pct: 17
+      - name: "mozzarella"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 164
+    manganese: 145
+    vitB6: 49
+    copper: 48
+    magnesium: 38
+    thiamin: 34
+    niacin: 31
+    vitE: 30
+    pantothenicAcid: 30
+    phosphorus: 28
+    vitA: 25
+    zinc: 24
+    riboflavin: 21
+    calcium: 20
+    folate: 16
+    vitK: 15
+    iron: 15
+    potassium: 13
+  processing:
+    minimallyProcessedPct: 80.3
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 7.872
+    ratios:
+      oligos: 7.611
+      fructose: 0.127
+      polyols: 0.213
+      lactose: 0.182
+    perServing:
+      fructan_g: 1.323
+      gos_g: 0.284
+      excessFructose_g: 0.019
+      lactose_g: 0.182
+      sorbitol_g: 0.043
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Preheat the oven to 180 °C. Wash the peppers, put them on a baking tray and roast for about 20 minutes until the skins start to blacken in places.
+2. Put the roasted peppers in a bowl, cover with foil or put them in a plastic bag so they soften in the steam. Leave them to cool completely.
+3. Peel off the skins and remove the seeds. Then either cut the peppers into small cubes or blend them with a little olive oil into a creamy purée.
+4. Peel and finely chop the onion and garlic. Heat half the olive oil in a pan, then cook the onion and garlic until translucent.
+5. Add the rice and toast it briefly. Pour in 100 ml of the stock and the lemon juice and let it bubble away.
+6. Gradually add the hot stock to the rice, only as much at a time as just covers it. Add the next ladleful only once the rice has absorbed the previous one.
+7. Season with salt and pepper and cook the rice until al dente. When it is done, stir in the remaining olive oil and the prepared roasted peppers (or purée).
+8. Finally add the grated Parmesan. Toast the cashews in a dry frying pan and chop them roughly. Tear the mozzarella into pieces. Serve the risotto with fresh herbs, mozzarella and the toasted cashews.

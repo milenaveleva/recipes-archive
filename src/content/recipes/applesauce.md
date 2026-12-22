@@ -1,0 +1,166 @@
+---
+title: Applesauce
+description: A simple unsweetened applesauce of stewed apples with lemon, cinnamon and vanilla. Good on its own, with yogurt or cakes, and as a natural sweetener in baking.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_10300_1775301836316_homemade-cinnamon-apple-sauce_17974f21.png
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/10300-almaszosz
+  kcalPerServing: 135
+author: ManóMenü
+servings: 4
+prepTime: PT5M
+cookTime: PT15M
+totalTime: PT20M
+cuisine: Hungarian
+course: Condiment
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 1 kg apples, peeled and cored
+    group: Main ingredients
+    quantity: 1
+    unit: kg
+    item: apples
+    note: peeled and cored
+    grams: 1000
+    fdcId: 171688
+    matchConfidence: high
+    cooking: boiled
+  - raw: ½ tsp ground cinnamon, to taste
+    group: Main ingredients
+    quantity: 0.5
+    unit: tsp
+    item: ground cinnamon
+    note: to taste
+    grams: 1.3
+    milliliters: 2.46446
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: boiled
+  - raw: ½ tsp vanilla extract, to taste
+    group: Main ingredients
+    quantity: 0.5
+    unit: tsp
+    item: vanilla extract
+    note: to taste
+    grams: 2.1
+    milliliters: 2.46446
+    fdcId: 173471
+    matchConfidence: high
+    cooking: boiled
+  - raw: 5 ml lemon juice
+    group: Main ingredients
+    quantity: 5
+    unit: ml
+    item: lemon juice
+    grams: 5.2
+    milliliters: 5
+    fdcId: 167747
+    matchConfidence: high
+    cooking: boiled
+  - raw: 100 ml water
+    group: Main ingredients
+    quantity: 100
+    unit: ml
+    item: water
+    grams: 100.2
+    milliliters: 100
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 133
+    energyKj: 555
+    protein_g: 0.7
+    fat_g: 0.4
+    satFat_g: 0.1
+    carbs_g: 34.9
+    fiber_g: 6.2
+    sugar_g: 26.1
+    sodium_mg: 3
+    availableCarb_g: 26.9
+  glycemic:
+    gi: 36
+    gl: 10
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 100
+  nutriScore:
+    grade: A
+    points: -2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.6
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 5
+    band: moderate
+    nrf: 35.8
+    nr: 36.2
+    lim: 0.4
+    penalties:
+      satFat: 0.3
+      freeSugar: 0
+      sodium: 0.1
+    coverage: 1
+    energySources:
+      - name: "apples"
+        pct: 98
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 61.596
+    ratios:
+      oligos: 0.002
+      fructose: 57.844
+      polyols: 3.75
+      lactose: 0
+    perServing:
+      fructan_g: 0
+      gos_g: 0
+      excessFructose_g: 8.677
+      lactose_g: 0
+      sorbitol_g: 0.75
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Applesauce is very versatile: serve it on its own, with cakes or yogurt, or alongside savoury dishes, and some sweet bakes can use it as a sweetener.
+2. Cut the apples into smaller pieces and put them in a pan with about 100 ml water and the lemon juice.
+3. Steam the apples, covered, for 10-15 minutes, then add the spices.
+4. After a few minutes, purée with a food processor to the texture you like. For a thicker sauce, cook it uncovered for a few more minutes.
+5. It keeps in the fridge for 5-6 days, or freeze it in lidded silicone purée moulds or ice cube trays.

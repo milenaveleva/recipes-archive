@@ -1,0 +1,196 @@
+---
+title: Egg-Free Banana Pudding
+description: A quick stovetop pudding of blended ripe banana and oat milk thickened with cornstarch, sweetened with honey and served chilled.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12778_1777228967379_banana-pudding-without-eggs_e72905ff.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12778-tojasmentes-bananpuding
+  kcalPerServing: 245
+author: Kifli Kukták
+servings: 2
+prepTime: PT5M
+cookTime: PT5M
+totalTime: PT10M
+cuisine: International
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 2 ripe bananas
+    quantity: 2
+    item: ripe bananas
+    grams: 240
+    fdcId: 173944
+    matchConfidence: high
+    cooking: boiled
+    prep: blended
+  - raw: 250 ml oat milk, unsweetened
+    quantity: 250
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 257.5
+    milliliters: 250
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tsp vanilla extract
+    quantity: 1
+    unit: tsp
+    item: vanilla extract
+    grams: 4.2
+    milliliters: 4.92892
+    fdcId: 173471
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 pinch ground turmeric
+    quantity: 1
+    unit: pinch
+    item: ground turmeric
+    grams: 0.2
+    milliliters: 0.3080575
+    fdcId: 172231
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 25 g cornstarch
+    quantity: 25
+    unit: g
+    item: cornstarch
+    grams: 25
+    fdcId: 169698
+    matchConfidence: high
+    cooking: boiled
+  - raw: 20 g honey
+    quantity: 20
+    unit: g
+    item: honey
+    grams: 20
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: ground cinnamon, to taste
+    group: To serve (optional)
+    item: ground cinnamon
+    note: to taste
+    fdcId: 171320
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: Dutch-process cocoa powder, to taste
+    group: To serve (optional)
+    item: Dutch-process cocoa powder
+    note: to taste
+    fdcId: 169593
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 248
+    energyKj: 1037
+    protein_g: 2.4
+    fat_g: 1.8
+    satFat_g: 0.3
+    carbs_g: 57.4
+    fiber_g: 3.3
+    sugar_g: 27.8
+    sodium_mg: 47
+    availableCarb_g: 54.1
+  glycemic:
+    gi: 58
+    gl: 31
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 79
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.4
+    band: mildly-pro-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.04
+  balance:
+    score: 2
+    band: poor
+    nrf: 9.6
+    nr: 20.7
+    lim: 11.1
+    penalties:
+      satFat: 0.7
+      freeSugar: 9.6
+      sodium: 0.8
+    coverage: 1
+    energySources:
+      - name: "ripe bananas"
+        pct: 43
+      - name: "oat milk"
+        pct: 23
+      - name: "cornstarch"
+        pct: 19
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB6: 24
+    manganese: 23
+    copper: 15
+  processing:
+    minimallyProcessedPct: 77.1
+    ultraProcessedPct: 22.9
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 4.711
+    ratios:
+      oligos: 2.499
+      fructose: 3.46
+      polyols: 0.001
+      lactose: 0
+    perServing:
+      fructan_g: 0.497
+      gos_g: 0.05
+      excessFructose_g: 0.519
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Have a large saucepan ready. Peel the bananas and put them in the pan with 200 ml oat milk, the vanilla extract and a pinch of turmeric. Blend completely smooth with a stick blender, then slowly bring to the boil over medium heat.
+2. Meanwhile, whisk the cornstarch into the remaining 50 ml oat milk until there are no lumps. As soon as the mixture in the pan starts to boil, lower the heat and pour in the cornstarch mixture and the honey. Cook, stirring constantly, until the pudding thickens (about 1–2 minutes).
+3. Pour the pudding into glasses or small bowls. Chill in the fridge for at least 1 hour before serving. Sprinkle with cinnamon or cocoa powder to taste.
+
+## Tips
+
+- Make the pudding even more special by topping it with fresh banana slices or chopped nuts when serving.

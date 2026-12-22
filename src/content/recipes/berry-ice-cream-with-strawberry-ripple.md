@@ -1,0 +1,188 @@
+---
+title: Berry Ice Cream with Strawberry Ripple
+description: A no-churn forest-fruit ice cream of whipped plant cream, honey and oat milk, marbled with a strawberry purée.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12899_1777234541377_fruit-swirl-ice-cream_12afe4ae.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12899-gyuemoelcsfagylalt-kremes-hazi-desszert-suritett-tejjel
+author: Kifli Kukták
+servings: 8
+prepTime: PT30M
+totalTime: PT30M
+cuisine: International
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 200 g frozen raspberries
+    group: Ice cream
+    quantity: 200
+    unit: g
+    item: frozen raspberries
+    grams: 200
+    fdcId: 167755
+    matchConfidence: high
+    cooking: raw
+  - raw: 100 g blueberries
+    group: Ice cream
+    quantity: 100
+    unit: g
+    item: blueberries
+    grams: 100
+    fdcId: 171711
+    matchConfidence: high
+    cooking: raw
+  - raw: 400 ml plant-based whipping cream
+    group: Ice cream
+    quantity: 400
+    unit: ml
+    item: plant-based whipping cream
+    grams: 400
+    milliliters: 400
+    fdcId: 82011214
+    matchConfidence: medium
+    cooking: raw
+  - raw: 200 g honey
+    group: Ice cream
+    quantity: 200
+    unit: g
+    item: honey
+    grams: 200
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 200 ml oat milk, unsweetened
+    group: Ice cream
+    quantity: 200
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 206
+    milliliters: 200
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: raw
+  - raw: 330 g fresh strawberries
+    group: Strawberry ripple
+    quantity: 330
+    unit: g
+    item: fresh strawberries
+    grams: 330
+    fdcId: 167762
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 16 g honey
+    group: Strawberry ripple
+    quantity: 16
+    unit: g
+    item: honey
+    grams: 16
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 203
+    energyKj: 848
+    protein_g: 2.6
+    fat_g: 8
+    satFat_g: 0.9
+    carbs_g: 33.2
+    fiber_g: 2.8
+    sugar_g: 28.3
+    sodium_mg: 23
+    availableCarb_g: 30.4
+  glycemic:
+    gi: 56
+    gl: 17
+    giBand: medium
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 92
+  nutriScore:
+    grade: C
+    points: 4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 19.8
+    nr: 44.8
+    lim: 25
+    penalties:
+      satFat: 2.2
+      freeSugar: 22.4
+      sodium: 0.5
+    coverage: 1
+    energySources:
+      - name: "honey"
+        pct: 40
+      - name: "plant-based whipping cream"
+        pct: 37
+      - name: "fresh strawberries"
+        pct: 7
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 36
+    manganese: 22
+    vitE: 21
+    copper: 14
+  processing:
+    minimallyProcessedPct: 56.9
+    ultraProcessedPct: 43.1
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 12.152
+    ratios:
+      oligos: 1.111
+      fructose: 11.471
+      polyols: 0.125
+      lactose: 0
+    perServing:
+      fructan_g: 0.05
+      gos_g: 0.178
+      excessFructose_g: 1.721
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0.025
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Make a purée from the forest fruits: let the frozen fruit thaw or warm it slightly, mix it with the fresh fruit, then purée with a stick blender. For a smoother texture, press it through a sieve.
+2. Mix the fruit purée with the 200 g honey and the oat milk and set aside. Whip the chilled plant-based whipping cream until stiff, then gently fold it into the fruit base with a spatula.
+3. If you have an ice-cream maker, use it to freeze the mixture. If not, pour it into a lidded container and put it in the freezer. After about an hour, make the strawberry ripple: blend the strawberries and stir in the 16 g honey. For a marbled effect, spoon islands of strawberry purée into the ice-cream base and swirl through the mixture with a skewer or knife.
+4. Leave the ice cream to freeze completely. Take it out of the freezer about 15 minutes before serving so it is easier to scoop.

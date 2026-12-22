@@ -1,0 +1,220 @@
+---
+title: Crunchy Chia and Oat Cookies
+description: Lemony oat cookies with chia seeds and a hint of thyme, crisp at the edges.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12412_1777213084487_oat-and-chia-seed-cookies-with-thyme_f98d3da1.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12412-ropogos-chia-magos-keksz-zabpehellyel
+author: Kifli Kukták
+servings: 12
+cuisine: International
+course: Snack
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 15 g chia seeds
+    quantity: 15
+    unit: g
+    item: chia seeds
+    grams: 15
+    fdcId: 84008209
+    matchConfidence: high
+    cooking: baked
+  - raw: 200 g whole-wheat flour
+    quantity: 200
+    unit: g
+    item: whole-wheat flour
+    grams: 200
+    fdcId: 89000111
+    matchConfidence: high
+    cooking: baked
+  - raw: 125 g honey
+    quantity: 125
+    unit: g
+    item: honey
+    grams: 125
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 7 tbsp extra virgin olive oil
+    quantity: 7
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 94.5
+    milliliters: 103.5076
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 100 g rolled oats
+    quantity: 100
+    unit: g
+    item: rolled oats
+    grams: 100
+    fdcId: 89000153
+    matchConfidence: high
+    cooking: baked
+  - raw: 75 ml lemon juice
+    quantity: 75
+    unit: ml
+    item: lemon juice
+    grams: 77.3
+    milliliters: 75
+    fdcId: 167747
+    matchConfidence: high
+    cooking: baked
+  - raw: ½ tsp dried thyme
+    quantity: 0.5
+    unit: tsp
+    item: dried thyme
+    grams: 0.5
+    milliliters: 2.46446
+    fdcId: 170938
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp baking soda
+    quantity: 1
+    unit: tsp
+    item: baking soda
+    grams: 4.6
+    milliliters: 4.92892
+    fdcId: 175040
+    matchConfidence: medium
+    cooking: baked
+  - raw: black tea, to serve
+    group: To serve
+    item: black tea
+    note: to serve
+    fdcId: 173227
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 1 pinch salt
+    group: Pantry staples
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+  - raw: 3 tbsp water
+    quantity: 3
+    unit: tbsp
+    item: water
+    grams: 44.4
+    milliliters: 44.3604
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 198
+    energyKj: 827
+    protein_g: 3.6
+    fat_g: 9.3
+    satFat_g: 1.3
+    carbs_g: 27.3
+    fiber_g: 3
+    sugar_g: 9.1
+    sodium_mg: 119
+    availableCarb_g: 24.3
+  glycemic:
+    gi: 63
+    gl: 15
+    giBand: medium
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 98
+  nutriScore:
+    grade: C
+    points: 10
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.2
+    band: neutral
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 10.4
+    nr: 25.1
+    lim: 14.7
+    penalties:
+      satFat: 3.3
+      freeSugar: 8.8
+      sodium: 2.6
+    coverage: 1
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 35
+      - name: "whole-wheat flour"
+        pct: 29
+      - name: "honey"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 4.184
+    ratios:
+      oligos: 1.065
+      fructose: 3.651
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.221
+      gos_g: 0.097
+      excessFructose_g: 0.548
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Measure the chia seeds into a small bowl, add 3 tbsp water, stir and leave to swell at room temperature for at least an hour, until it turns to a gel. Stir again before use.
+2. Whisk the olive oil and honey together until well combined and slightly thickened.
+3. In another bowl, mix the flour, baking soda, salt and dried thyme, then add the oats. Mix the soaked chia seeds with the lemon juice and add them to the oil and honey mixture a spoonful at a time. Finally, gently fold in the dry ingredients.
+4. Preheat the oven to 190 °C and line two baking trays with baking paper. Divide the dough into 12 equal portions. Shape them into balls the size of a ping-pong ball and place them well apart on the trays (about 10 × 10 cm apart). Flatten the balls to about 1–1.5 cm thick with the back of a wet spoon.
+5. Bake the cookies for 13–14 minutes, until the edges are lightly golden. They may still look soft when they come out, but they firm up as they cool. Move them straight onto a rack to cool so they stay crisp. Store in an airtight tin, and serve with a cup of black tea.
+
+## Tips
+
+- To bake two trays at once, use the fan setting at 170 °C and swap the trays after 10 minutes.

@@ -1,0 +1,249 @@
+---
+title: Spaghetti Squash with Crème Fraîche and Sun-Dried Tomato Pesto
+description: Roasted spaghetti squash with rosemary, nutmeg and pink pepper, finished with plant-based crème fraîche and a sun-dried tomato, Parmesan and pine nut pesto.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12622_1777222405936_spaghetti-squash-with-creme-fraiche-and-sun-dried-tomato-pes_32ee5aa6.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12622-spagetti-toek-creme-fraiche-sel-es-aszalt-paradicsomos-pestoval
+  kcalPerServing: 485
+author: Kifli Kukták
+servings: 4
+prepTime: PT15M
+cookTime: PT55M
+totalTime: PT1H10M
+cuisine: Italian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 2 spaghetti squash (about 2 kg)
+    group: Main ingredients
+    quantity: 2
+    item: spaghetti squash
+    note: about 2 kg
+    grams: 2000
+    fdcId: 169298
+    matchConfidence: high
+    cooking: baked
+  - raw: 200 g plant-based crème fraîche
+    group: Main ingredients
+    quantity: 200
+    unit: g
+    item: plant-based crème fraîche
+    grams: 200
+    fdcId: 82011214
+    matchConfidence: medium
+    cooking: baked
+  - raw: 4 sprigs rosemary, fresh
+    group: Main ingredients
+    quantity: 4
+    unit: sprigs
+    item: rosemary
+    note: fresh
+    grams: 4
+    fdcId: 173473
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: baked
+  - raw: 1 tsp ground nutmeg
+    group: Main ingredients
+    quantity: 1
+    unit: tsp
+    item: ground nutmeg
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 171326
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp pink peppercorns
+    group: Main ingredients
+    quantity: 1
+    unit: tsp
+    item: pink peppercorns
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 170931
+    matchConfidence: high
+    cooking: baked
+    proxyOk: true
+  - raw: 6 tbsp extra virgin olive oil (for the squash and the pesto)
+    group: Main ingredients
+    quantity: 6
+    unit: tbsp
+    item: extra virgin olive oil
+    note: for the squash and the pesto
+    grams: 81
+    milliliters: 88.7208
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 140 g sun-dried tomatoes in oil, drained
+    group: Main ingredients
+    quantity: 140
+    unit: g
+    item: sun-dried tomatoes in oil
+    note: drained
+    grams: 140
+    fdcId: 169384
+    matchConfidence: high
+    cooking: raw
+  - raw: 40 g grated Parmesan
+    group: Main ingredients
+    quantity: 40
+    unit: g
+    item: grated Parmesan
+    grams: 40
+    fdcId: 173431
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 clove garlic
+    group: Main ingredients
+    quantity: 1
+    unit: clove
+    item: garlic
+    grams: 3
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: 50 g pine nuts
+    group: Main ingredients
+    quantity: 50
+    unit: g
+    item: pine nuts
+    grams: 50
+    fdcId: 170591
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp salt
+    group: Pantry staples
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 616
+    energyKj: 2576
+    protein_g: 12.2
+    fat_g: 46.9
+    satFat_g: 7.4
+    carbs_g: 46.6
+    fiber_g: 10.3
+    sugar_g: 22.3
+    sodium_mg: 933
+    availableCarb_g: 36.3
+  glycemic:
+    gi: 25
+    gl: 9
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: B
+    points: 2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.12
+  balance:
+    score: 5
+    band: moderate
+    nrf: 32.4
+    nr: 45
+    lim: 12.6
+    penalties:
+      satFat: 6
+      freeSugar: 0
+      sodium: 6.6
+    coverage: 1
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 29
+      - name: "spaghetti squash"
+        pct: 25
+      - name: "pine nuts"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 92
+    copper: 67
+    vitE: 54
+    vitC: 50
+    niacin: 40
+    pantothenicAcid: 39
+    vitB6: 38
+    magnesium: 33
+    potassium: 27
+    thiamin: 26
+    vitK: 23
+    riboflavin: 23
+    phosphorus: 23
+    zinc: 23
+    calcium: 21
+    iron: 21
+    folate: 18
+    vitA: 11
+  processing:
+    minimallyProcessedPct: 51.8
+    ultraProcessedPct: 12.3
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 27.203
+    ratios:
+      oligos: 5.052
+      fructose: 4.775
+      polyols: 19.895
+      lactose: 0.015
+    perServing:
+      fructan_g: 0.783
+      gos_g: 0.259
+      excessFructose_g: 0.716
+      lactose_g: 0.015
+      sorbitol_g: 0
+      mannitol_g: 3.979
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Preheat the oven to 170 °C (with the grill function if possible). Wash the squash, halve them lengthways and scoop out the seeds with a spoon. Brush the insides with about 2 tablespoons of olive oil, season with salt, sprinkle a pinch of nutmeg and a few crushed pink peppercorns over each half, and lay a sprig of rosemary on each. Place on a tray lined with baking paper and roast for about 45–50 minutes, depending on size.
+2. Meanwhile make the pesto. Put the sun-dried tomatoes, the remaining olive oil, the grated Parmesan, the garlic and the pine nuts in a food processor and blend until smooth. Keep a few pine nuts whole for garnish.
+3. The squash is done when its flesh separates into spaghetti-like strands when pulled gently with a fork. Remove the rosemary sprigs and loosen the flesh with a fork. Put 50 g of crème fraîche on each half and return to the oven for 5 more minutes. Finally stir gently, add the pesto and serve warm.

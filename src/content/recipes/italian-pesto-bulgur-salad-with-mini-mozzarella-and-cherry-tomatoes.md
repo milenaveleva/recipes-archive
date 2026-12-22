@@ -1,0 +1,260 @@
+---
+title: Italian Pesto Bulgur Salad with Mini Mozzarella and Cherry Tomatoes
+description: Bulgur cooked in vegetable stock, tossed with basil pesto, lemon, cherry tomatoes, mini mozzarella balls, rocket and toasted pine nuts.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13255_1787634207216_italian-pesto-bulgur-salad-with-mozzarella_7eef94ca.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13255-olasz-pestos-bulgursalata-mini-mozzarellaval-es-koktelparadicsommal
+author: Kifli Kukták
+servings: 4
+prepTime: PT15M
+cookTime: PT15M
+totalTime: PT30M
+cuisine: Italian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 320 g bulgur, dry
+    group: Ingredients
+    quantity: 320
+    unit: g
+    item: bulgur
+    note: dry
+    grams: 320
+    fdcId: 84001929
+    matchConfidence: high
+    cooking: boiled
+  - raw: 500 ml vegetable stock
+    group: Ingredients
+    quantity: 500
+    unit: ml
+    item: vegetable stock
+    grams: 467.1
+    milliliters: 500
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 100 g basil pesto
+    group: Ingredients
+    quantity: 100
+    unit: g
+    item: basil pesto
+    grams: 100
+    fdcId: 84008029
+    matchConfidence: medium
+    cooking: raw
+  - raw: 200 g mini mozzarella balls
+    group: Ingredients
+    quantity: 200
+    unit: g
+    item: mini mozzarella balls
+    grams: 200
+    fdcId: 170845
+    matchConfidence: medium
+    cooking: raw
+  - raw: 250 g cherry tomatoes
+    group: Ingredients
+    quantity: 250
+    unit: g
+    item: cherry tomatoes
+    grams: 250
+    fdcId: 84009190
+    matchConfidence: high
+    cooking: raw
+  - raw: 50 g rocket
+    group: Ingredients
+    quantity: 50
+    unit: g
+    item: rocket
+    grams: 50
+    fdcId: 169387
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 g pine nuts
+    group: Ingredients
+    quantity: 30
+    unit: g
+    item: pine nuts
+    grams: 30
+    fdcId: 170591
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tbsp extra virgin olive oil
+    group: Ingredients
+    quantity: 2
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 15 ml lemon juice
+    group: Ingredients
+    quantity: 15
+    unit: ml
+    item: lemon juice
+    grams: 15.5
+    milliliters: 15
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp salt
+    group: Ingredients
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: ½ tsp black pepper
+    group: Ingredients
+    quantity: 0.5
+    unit: tsp
+    item: black pepper
+    grams: 1.1
+    milliliters: 2.46446
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+  - raw: 10 g basil, fresh
+    group: Ingredients
+    quantity: 10
+    unit: g
+    item: basil
+    note: fresh
+    grams: 10
+    fdcId: 172232
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 657
+    energyKj: 2750
+    protein_g: 24.2
+    fat_g: 33.9
+    satFat_g: 10.3
+    carbs_g: 68.8
+    fiber_g: 8.3
+    sugar_g: 4.7
+    sodium_mg: 1489
+    availableCarb_g: 60.6
+  glycemic:
+    gi: 54
+    gl: 32
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: C
+    points: 4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.04
+  balance:
+    score: 2
+    band: poor
+    nrf: 17.2
+    nr: 35
+    lim: 17.8
+    penalties:
+      satFat: 7.8
+      freeSugar: 0.1
+      sodium: 9.9
+    coverage: 1
+    energySources:
+      - name: "bulgur"
+        pct: 42
+      - name: "mini mozzarella balls"
+        pct: 23
+      - name: "basil pesto"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 95
+    vitB12: 48
+    copper: 48
+    zinc: 42
+    phosphorus: 37
+    niacin: 32
+    vitK: 30
+    magnesium: 29
+    calcium: 27
+    selenium: 25
+    vitC: 23
+    vitE: 22
+    thiamin: 20
+    iron: 20
+    riboflavin: 18
+    vitA: 16
+    potassium: 14
+    folate: 13
+    pantothenicAcid: 11
+  processing:
+    minimallyProcessedPct: 61.6
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 6.096
+    ratios:
+      oligos: 5.457
+      fructose: 1.278
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 1.214
+      gos_g: 0.323
+      excessFructose_g: 0.192
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Bring the vegetable stock to the boil in a saucepan with a pinch of salt. Add the bulgur, stir, then turn the heat to the lowest setting, cover and cook for 10–12 minutes, until the bulgur has absorbed all the liquid. Take off the heat, fluff the grains with a fork and leave to cool completely.
+2. Toast the pine nuts in a dry frying pan over medium heat for 2–3 minutes, stirring constantly, until golden and fragrant. Set aside on a plate to cool.
+3. Wash the cherry tomatoes and halve them. Drain the mini mozzarella balls (halve them if they are larger).
+4. Put the cooled bulgur in a large salad bowl. Stir in the basil pesto, half of the extra virgin olive oil and the lemon juice, then season with salt and freshly ground black pepper to taste.
+5. Fold in the halved cherry tomatoes, mini mozzarella, fresh rocket and the torn fresh basil leaves. Drizzle with the remaining olive oil, sprinkle the golden toasted pine nuts on top and serve straight away or chilled.
+
+## Tips
+
+- To make it more filling, add some chopped sun-dried tomatoes or pitted kalamata olives.
+- It keeps for 2 days in an airtight container in the fridge, so it is perfect for a meal-prep lunch or a picnic.

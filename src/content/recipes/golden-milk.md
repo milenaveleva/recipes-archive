@@ -1,0 +1,176 @@
+---
+title: Golden Milk
+description: A warming, creamy turmeric drink of almond milk simmered with fresh ginger, cinnamon and black pepper, lightly sweetened with honey.
+imageUrl: https://cdn.kifli.hu/images/meals/large/10575-1736425418940.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/10575-aranytej
+  kcalPerServing: 65
+author: Kifli Kukták
+servings: 2
+prepTime: PT5M
+cookTime: PT5M
+totalTime: PT10M
+cuisine: Indian
+course: Drink
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 500 ml almond milk, unsweetened
+    group: Main ingredients
+    quantity: 500
+    unit: ml
+    item: almond milk
+    note: unsweetened
+    grams: 510
+    milliliters: 500
+    fdcId: 9000101
+    matchConfidence: high
+    cooking: boiled
+  - raw: ¼ tsp ground turmeric
+    group: Main ingredients
+    quantity: 0.25
+    unit: tsp
+    item: ground turmeric
+    grams: 0.8
+    milliliters: 1.23223
+    fdcId: 172231
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 7 g piece fresh ginger
+    group: Main ingredients
+    quantity: 7
+    unit: g
+    item: piece fresh ginger
+    grams: 7
+    fdcId: 169231
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 1 pinch ground cinnamon
+    group: Main ingredients
+    quantity: 1
+    unit: pinch
+    item: ground cinnamon
+    grams: 0.3
+    milliliters: 0.3080575
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp honey
+    group: Main ingredients
+    quantity: 1
+    unit: tsp
+    item: honey
+    grams: 7.1
+    milliliters: 4.92892
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 pinch black pepper
+    group: Pantry staples
+    quantity: 1
+    unit: pinch
+    item: black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 51
+    energyKj: 213
+    protein_g: 1.1
+    fat_g: 2.5
+    satFat_g: 0.2
+    carbs_g: 6.7
+    fiber_g: 0.7
+    sugar_g: 5
+    sodium_mg: 184
+    availableCarb_g: 6
+  glycemic:
+    gi: 38
+    gl: 2
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 51
+  nutriScore:
+    grade: B
+    points: 2
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.1
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.16
+  balance:
+    score: 2
+    band: poor
+    nrf: 19
+    nr: 48.3
+    lim: 29.3
+    penalties:
+      satFat: 2.1
+      freeSugar: 11.5
+      sodium: 15.7
+    coverage: 1
+    energySources:
+      - name: "almond milk"
+        pct: 75
+      - name: "honey"
+        pct: 21
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  processing:
+    minimallyProcessedPct: 24.7
+    ultraProcessedPct: 75.3
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.388
+    ratios:
+      oligos: 0.314
+      fructose: 1.231
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.056
+      gos_g: 0.038
+      excessFructose_g: 0.185
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. In a small saucepan, combine the almond milk, turmeric, ginger, cinnamon and black pepper.
+2. Bring to the boil, then lower the heat and simmer gently for 5 minutes.
+3. Turn off the heat and stir in the honey, if using.
+4. Strain the mixture and pour into mugs.

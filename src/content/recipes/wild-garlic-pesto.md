@@ -1,0 +1,193 @@
+---
+title: Wild Garlic Pesto
+description: A ten-minute spring pesto of wild garlic, Parmesan, toasted pine nuts, olive oil and a squeeze of lemon.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_11873_1777032523098_wild-garlic-pesto-with-pine-nuts-and-parmesan_48d3f1b4.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/11873-medvehagyma-peszto-tavaszi-izbomba-10-perc-alatt
+  kcalPerServing: 450
+author: Kifli Kukták
+servings: 4
+prepTime: PT10M
+totalTime: PT10M
+cuisine: Italian
+course: Sauce
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 100 g wild garlic leaves
+    quantity: 100
+    unit: g
+    item: wild garlic leaves
+    grams: 100
+    fdcId: 169994
+    matchConfidence: high
+    cooking: raw
+    proxyOk: true
+  - raw: 50 g grated Parmesan
+    quantity: 50
+    unit: g
+    item: grated Parmesan
+    grams: 50
+    fdcId: 173431
+    matchConfidence: medium
+    cooking: raw
+  - raw: 50 g pine nuts, toasted
+    quantity: 50
+    unit: g
+    item: pine nuts
+    note: toasted
+    grams: 50
+    fdcId: 170591
+    matchConfidence: high
+    cooking: raw
+  - raw: 6⅔ tbsp extra virgin olive oil
+    quantity: 6.667
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 90
+    milliliters: 98.5835956
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 15 ml lemon juice
+    quantity: 15
+    unit: ml
+    item: lemon juice
+    grams: 15.5
+    milliliters: 15
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 pinch ground black pepper
+    quantity: 1
+    unit: pinch
+    item: ground black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 pinch salt
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 343
+    energyKj: 1435
+    protein_g: 7.2
+    fat_g: 34.6
+    satFat_g: 5.9
+    carbs_g: 3.4
+    fiber_g: 1.2
+    sugar_g: 1.1
+    sodium_mg: 252
+    availableCarb_g: 2.3
+  glycemic:
+    gi: 17
+    gl: 0
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: D
+    points: 16
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.2
+    band: neutral
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 18.6
+    nr: 30.5
+    lim: 11.9
+    penalties:
+      satFat: 8.6
+      freeSugar: 0.1
+      sodium: 3.2
+    coverage: 1
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 58
+      - name: "pine nuts"
+        pct: 25
+      - name: "grated Parmesan"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 62
+    manganese: 52
+    vitE: 30
+    copper: 23
+    calcium: 14
+    phosphorus: 14
+    vitC: 12
+    zinc: 12
+    magnesium: 10
+  processing:
+    minimallyProcessedPct: 84.9
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 7.813
+    ratios:
+      oligos: 7.492
+      fructose: 0.623
+      polyols: 0
+      lactose: 0.019
+    perServing:
+      fructan_g: 1.513
+      gos_g: 0.016
+      excessFructose_g: 0.094
+      lactose_g: 0.019
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Wash the wild garlic thoroughly, then dry it. Put it into a food processor or blender and chop it.
+2. Add the grated Parmesan and the pine nuts (toast them first in a dry frying pan until golden for a deeper flavour). With the motor running, pour in the olive oil until you reach the consistency you like.
+3. Finally season with salt, freshly ground pepper and a little lemon juice. Mix well and serve straight away, or put it into a clean jar and keep it in the fridge.
+
+## Tips
+
+- Pour a thin layer of olive oil over the pesto in the jar: it then keeps longer in the fridge without browning.

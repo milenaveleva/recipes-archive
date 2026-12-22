@@ -1,0 +1,173 @@
+---
+title: Creamy Hot Chocolate with Whipped Cream
+description: Dark chocolate melted into hot oat milk with vanilla, topped with whipped cream and a dusting of cocoa.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_11751_1777027279574_rich-hot-chocolate-with-whipped-cream-and-marshmallows_e2ab7db0.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/11751-kremes-forro-csokolade-tejszinhabbal
+author: Kifli Kukták
+servings: 1
+prepTime: PT2M
+cookTime: PT5M
+totalTime: PT7M
+cuisine: International
+course: Drink
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 50 g dark chocolate (70%)
+    quantity: 50
+    unit: g
+    item: dark chocolate
+    note: 70%
+    grams: 50
+    fdcId: 170273
+    matchConfidence: high
+    cooking: boiled
+  - raw: 200 ml oat milk, unsweetened
+    quantity: 200
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 206
+    milliliters: 200
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tsp vanilla extract
+    quantity: 1
+    unit: tsp
+    item: vanilla extract
+    grams: 4.2
+    milliliters: 4.92892
+    fdcId: 173471
+    matchConfidence: high
+    cooking: boiled
+  - raw: 30 ml plant-based whipping cream, whipped
+    group: To decorate
+    quantity: 30
+    unit: ml
+    item: plant-based whipping cream
+    note: whipped
+    grams: 30
+    milliliters: 30
+    fdcId: 82011214
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 pinch cocoa powder
+    group: To decorate
+    quantity: 1
+    unit: pinch
+    item: cocoa powder
+    grams: 0.5
+    milliliters: 0.3080575
+    fdcId: 169593
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 450
+    energyKj: 1881
+    protein_g: 6.6
+    fat_g: 28.1
+    satFat_g: 13.1
+    carbs_g: 40.3
+    fiber_g: 5.6
+    sugar_g: 20.4
+    sodium_mg: 89
+    availableCarb_g: 34.8
+  glycemic:
+    gi: 55
+    gl: 19
+    giBand: low
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 97
+  nutriScore:
+    grade: E
+    points: 16
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.7
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 8.7
+    nr: 29.5
+    lim: 20.8
+    penalties:
+      satFat: 14.6
+      freeSugar: 5.3
+      sodium: 0.9
+    coverage: 1
+    energySources:
+      - name: "dark chocolate"
+        pct: 67
+      - name: "oat milk"
+        pct: 20
+      - name: "plant-based whipping cream"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 111
+    manganese: 58
+    iron: 35
+    magnesium: 31
+    phosphorus: 18
+    zinc: 18
+    vitE: 17
+    potassium: 10
+  processing:
+    minimallyProcessedPct: 3.1
+    ultraProcessedPct: 96.9
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 4
+    band: moderate
+    lowFodmap: false
+    load: 1.098
+    ratios:
+      oligos: 1.098
+      fructose: 0
+      polyols: 0.001
+      lactose: 0
+    perServing:
+      fructan_g: 0.098
+      gos_g: 0.168
+      excessFructose_g: 0
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Taiwan FDA Food Nutrition Database
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Pour the oat milk into a small pan and heat over a medium heat until small bubbles appear. Do not let it boil.
+2. Meanwhile chop the dark chocolate finely. When the milk is hot, add the chopped chocolate and the vanilla extract.
+3. Whisk continuously with a hand whisk until the chocolate has completely melted and the drink is smooth and creamy.
+4. Pour the hot chocolate into a mug. Top with the whipped cream and dust with a little cocoa powder.

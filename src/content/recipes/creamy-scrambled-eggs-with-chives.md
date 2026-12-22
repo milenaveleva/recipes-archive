@@ -1,0 +1,179 @@
+---
+title: Creamy Scrambled Eggs with Chives
+description: Softly set, creamy scrambled eggs finished with olive oil and fresh chives.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12408_1777212897387_creamy-scrambled-eggs-with-chives_aa47e949.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12408-kremes-rantotta-snidlinggel
+  kcalPerServing: 385
+author: Kifli Kukták
+servings: 1
+prepTime: PT5M
+cookTime: PT5M
+totalTime: PT10M
+cuisine: French
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 3 eggs
+    quantity: 3
+    item: eggs
+    grams: 150
+    fdcId: 171287
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tbsp extra virgin olive oil
+    quantity: 1
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 15 ml plant-based cooking cream
+    quantity: 15
+    unit: ml
+    item: plant-based cooking cream
+    grams: 15
+    milliliters: 15
+    fdcId: 82011214
+    matchConfidence: high
+    cooking: fried
+  - raw: 10 g chives, fresh
+    quantity: 10
+    unit: g
+    item: chives
+    note: fresh
+    grams: 10
+    fdcId: 169994
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 pinch salt
+    group: Pantry staples
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 1
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: fried
+nutrition:
+  perServing:
+    energyKcal: 359
+    energyKj: 1504
+    protein_g: 19.6
+    fat_g: 30
+    satFat_g: 6.8
+    carbs_g: 1.8
+    fiber_g: 0.3
+    sugar_g: 1
+    sodium_mg: 599
+    availableCarb_g: 1.5
+  glycemic:
+    gi: 10
+    gl: 0
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: C
+    points: 6
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.1
+    band: neutral
+    method: fii v5
+  balance:
+    score: 3
+    band: low
+    nrf: 21.3
+    nr: 38
+    lim: 16.7
+    penalties:
+      satFat: 9.5
+      freeSugar: 0
+      sodium: 7.2
+    coverage: 1
+    energySources:
+      - name: "eggs"
+        pct: 60
+      - name: "extra virgin olive oil"
+        pct: 33
+      - name: "plant-based cooking cream"
+        pct: 6
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 84
+    choline: 68
+    riboflavin: 51
+    vitB12: 47
+    pantothenicAcid: 38
+    vitA: 30
+    vitE: 28
+    vitK: 26
+    phosphorus: 25
+    zinc: 19
+    folate: 16
+    iron: 16
+    vitB6: 15
+    copper: 15
+    vitD: 14
+  processing:
+    minimallyProcessedPct: 93.7
+    ultraProcessedPct: 6.3
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 3.305
+    ratios:
+      oligos: 3.186
+      fructose: 0.238
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.586
+      gos_g: 0.051
+      excessFructose_g: 0.036
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Crack the eggs into a bowl, pour in the cream and beat lightly with a fork.
+2. Heat a frying pan over low heat, pour in the egg mixture and keep scraping it up from the bottom with a spatula. After about 3 minutes, when the eggs start to set, add the olive oil while stirring constantly.
+3. After another minute and a half, take the pan off the heat. Season with salt to taste, stir, and finally sprinkle with the finely chopped fresh chives.

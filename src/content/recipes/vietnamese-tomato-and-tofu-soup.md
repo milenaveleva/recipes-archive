@@ -1,0 +1,230 @@
+---
+title: Vietnamese Tomato and Tofu Soup
+description: A light, refreshing Vietnamese soup of tofu and ripe tomatoes in vegetable broth seasoned with soy sauce, finished with spring onion and coriander.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13657_1788897983552_vietnamese-tomato-and-tofu-soup_83445cf5.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13657-vietnami-paradicsomos-tofu-leves-frissito-azsiai-leves
+author: Kifli Kukták
+servings: 2
+prepTime: PT10M
+cookTime: PT15M
+totalTime: PT25M
+cuisine: Vietnamese
+course: Soup
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 300 g firm tofu
+    group: Main ingredients
+    quantity: 300
+    unit: g
+    item: firm tofu
+    grams: 300
+    fdcId: 172475
+    matchConfidence: high
+    cooking: boiled
+  - raw: 300 g tomatoes
+    group: Main ingredients
+    quantity: 300
+    unit: g
+    item: tomatoes
+    grams: 300
+    fdcId: 170457
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 600 ml vegetable broth
+    group: Main ingredients
+    quantity: 600
+    unit: ml
+    item: vegetable broth
+    grams: 600
+    milliliters: 600
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 shallot
+    group: Main ingredients
+    quantity: 1
+    item: shallot
+    grams: 40
+    fdcId: 170499
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 cloves garlic
+    group: Main ingredients
+    quantity: 2
+    unit: cloves
+    item: garlic
+    grams: 6
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 spring onions
+    group: Main ingredients
+    quantity: 2
+    item: spring onions
+    grams: 30
+    fdcId: 170005
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp sunflower oil
+    group: Seasoning and frying
+    quantity: 1
+    unit: tbsp
+    item: sunflower oil
+    grams: 13.6
+    milliliters: 14.7868
+    fdcId: 81014026
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 tbsp low-sodium soy sauce
+    group: Seasoning and frying
+    quantity: 2
+    unit: tbsp
+    item: low-sodium soy sauce
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 15 g coriander, fresh
+    group: To serve
+    quantity: 15
+    unit: g
+    item: coriander
+    note: fresh
+    grams: 15
+    fdcId: 84003192
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 352
+    energyKj: 1472
+    protein_g: 30.4
+    fat_g: 20.5
+    satFat_g: 2.6
+    carbs_g: 19.2
+    fiber_g: 6.8
+    sugar_g: 9.5
+    sodium_mg: 1411
+    availableCarb_g: 12.4
+  glycemic:
+    gi: 21
+    gl: 3
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.28
+  balance:
+    score: 8
+    band: high
+    nrf: 69.1
+    nr: 90.7
+    lim: 21.6
+    penalties:
+      satFat: 3.7
+      freeSugar: 0.4
+      sodium: 17.4
+    coverage: 1
+    energySources:
+      - name: "firm tofu"
+        pct: 61
+      - name: "sunflower oil"
+        pct: 17
+      - name: "tomatoes"
+        pct: 8
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 98
+    calcium: 83
+    copper: 83
+    vitK: 56
+    selenium: 49
+    thiamin: 33
+    vitC: 31
+    iron: 31
+    magnesium: 30
+    phosphorus: 30
+    zinc: 27
+    vitE: 25
+    vitB6: 25
+    riboflavin: 23
+    folate: 22
+    potassium: 21
+    vitA: 14
+    niacin: 13
+    pantothenicAcid: 13
+  processing:
+    minimallyProcessedPct: 32.1
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 20.095
+    ratios:
+      oligos: 19.266
+      fructose: 1.659
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 3.656
+      gos_g: 0.295
+      excessFructose_g: 0.249
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Pat the tofu dry with kitchen paper and cut it into roughly 2 cm cubes. Wash the tomatoes and cut them into wedges. Finely chop the shallot and garlic. Slice the spring onions, keeping the white and green parts separate.
+2. Heat the oil in a pan over medium heat. Add the chopped shallot, the garlic and the white part of the spring onions, and fry for 1–2 minutes until fragrant.
+3. Add half of the tomato wedges and fry for 3–4 minutes until they release their juices. This gives the soup its characteristic colour and full flavour.
+4. Pour in the hot vegetable broth, add the soy sauce and bring to the boil. Add the tofu cubes and the rest of the tomato wedges. Turn the heat down and simmer gently for 8–10 minutes so the flavours meld while the tomatoes keep their shape.
+5. Taste the soup and adjust the seasoning with a little more soy sauce if needed. Ladle into deep bowls with the tofu and tomatoes, and scatter with the spring onion greens and fresh coriander leaves. Serve hot, with steamed rice on the side if you like.
+
+## Tips
+
+- For crisper tofu, brown the cubes in a little oil in a separate pan before adding them to the soup.
+- The soup is best with really ripe, flavourful tomatoes, which bring the most natural sweetness.

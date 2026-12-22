@@ -1,0 +1,235 @@
+---
+title: Roasted Tomato Soup with Croutons
+description: A smooth Italian-style soup of roasted onion and garlic blended with tomato paste, basil and vegetable broth, topped with crisp croutons.
+imageUrl: https://cdn.kifli.hu/images/meals/large/13458-1788346718731.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13458-olasz-ihletesu-suelt-paradicsomleves-levesgyoenggyel
+author: Kifli Kukták
+servings: 4
+cuisine: Italian
+course: Soup
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 210 g tomato paste (3 small tins)
+    group: Ingredients
+    quantity: 210
+    unit: g
+    item: tomato paste
+    note: 3 small tins
+    grams: 210
+    fdcId: 170459
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 onion
+    group: Ingredients
+    quantity: 1
+    item: onion
+    grams: 110
+    fdcId: 170000
+    matchConfidence: high
+    cooking: baked
+  - raw: 5 cloves garlic
+    group: Ingredients
+    quantity: 5
+    unit: cloves
+    item: garlic
+    grams: 15
+    fdcId: 169230
+    matchConfidence: high
+    cooking: baked
+  - raw: 4 tbsp extra virgin olive oil
+    group: Ingredients
+    quantity: 4
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 54
+    milliliters: 59.1472
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp dried oregano
+    group: Ingredients
+    quantity: 1
+    unit: tsp
+    item: dried oregano
+    grams: 1
+    milliliters: 4.92892
+    fdcId: 171328
+    matchConfidence: medium
+    cooking: baked
+  - raw: 20 g basil, fresh
+    group: Ingredients
+    quantity: 20
+    unit: g
+    item: basil
+    note: fresh
+    grams: 20
+    fdcId: 172232
+    matchConfidence: high
+    cooking: raw
+  - raw: 600 ml vegetable broth
+    group: Ingredients
+    quantity: 600
+    unit: ml
+    item: vegetable broth
+    grams: 560.5
+    milliliters: 600
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp honey
+    group: Ingredients
+    quantity: 1
+    unit: tsp
+    item: honey
+    grams: 7.1
+    milliliters: 4.92892
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: salt, to taste
+    group: Ingredients
+    item: salt
+    note: to taste
+    grams: 3
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: ground black pepper, to taste
+    group: Ingredients
+    item: ground black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 100 g whole-wheat croutons, to serve
+    group: Ingredients
+    quantity: 100
+    unit: g
+    item: whole-wheat croutons
+    note: to serve
+    grams: 100
+    fdcId: 94730274
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+nutrition:
+  perServing:
+    energyKcal: 202
+    energyKj: 845
+    protein_g: 4.1
+    fat_g: 14.1
+    satFat_g: 2
+    carbs_g: 18.4
+    fiber_g: 3.9
+    sugar_g: 10.7
+    sodium_mg: 8849
+    availableCarb_g: 14.4
+  glycemic:
+    gi: 51
+    gl: 7
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 10
+  nutriScore:
+    grade: E
+    points: 21
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.35
+  balance:
+    score: 1
+    band: poor
+    nrf: -130.6
+    nr: 68.3
+    lim: 198.9
+    penalties:
+      satFat: 5
+      freeSugar: 3.3
+      sodium: 190.6
+    coverage: 1
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 59
+      - name: "tomato paste"
+        pct: 21
+      - name: "onion"
+        pct: 5
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 31
+    vitE: 30
+    copper: 28
+    vitC: 25
+    potassium: 16
+    manganese: 16
+    iron: 14
+    vitA: 13
+    vitB6: 13
+    niacin: 12
+    magnesium: 11
+    riboflavin: 10
+  processing:
+    minimallyProcessedPct: 75.2
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 9.704
+    ratios:
+      oligos: 9.176
+      fructose: 1.025
+      polyols: 0.032
+      lactose: 0
+    perServing:
+      fructan_g: 1.758
+      gos_g: 0.078
+      excessFructose_g: 0.154
+      lactose_g: 0
+      sorbitol_g: 0.003
+      mannitol_g: 0.004
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Preheat the oven to 200 °C. Peel the onion and cut it into wedges. Place them on a baking tray lined with baking paper together with the peeled garlic cloves. Drizzle with olive oil (keep a little back for serving) and sprinkle with the dried oregano, salt and pepper. Roast for about 25–30 minutes, until the edges of the onion are slightly caramelised.
+2. Tip the roasted vegetables with their juices into a deep saucepan. Add the fresh basil leaves (keep a few for serving), the tomato paste and half of the broth. Blend with a stick blender until completely smooth and silky.
+3. Add the remaining broth until the soup has the consistency you like, then bring it to the boil. Taste and, if needed, adjust the seasoning with salt, pepper or a little honey to balance the acidity.
+4. Ladle the hot soup into deep bowls. Drizzle with olive oil, scatter with fresh basil leaves and, just before eating, pile a generous heap of crisp croutons in the middle. Serve with whole-grain sourdough bread.

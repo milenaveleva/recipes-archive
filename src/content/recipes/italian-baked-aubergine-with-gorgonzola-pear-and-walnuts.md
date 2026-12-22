@@ -1,0 +1,229 @@
+---
+title: Italian Baked Aubergine with Gorgonzola, Pear and Walnuts
+description: Thick aubergine slices roasted until golden, then topped with thin pear slices, crumbled gorgonzola, walnuts and thyme, drizzled with honey and baked until the cheese melts.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_14457_1791659051635_baked-eggplant-with-gorgonzola-pear-and-walnuts_01d913c6.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/14457-olasz-tepsis-suelt-padlizsan-gorgonzolaval-koertevel-es-dioval
+author: Kifli Kukták
+servings: 4
+prepTime: PT15M
+cookTime: PT30M
+totalTime: PT45M
+cuisine: Italian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 2 aubergines (about 600 g)
+    group: Main ingredients
+    quantity: 2
+    item: aubergines
+    note: about 600 g
+    grams: 600
+    fdcId: 169228
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 pears (about 360 g)
+    group: Main ingredients
+    quantity: 2
+    item: pears
+    note: about 360 g
+    grams: 360
+    fdcId: 169118
+    matchConfidence: high
+    cooking: baked
+  - raw: 150 g gorgonzola or other blue cheese
+    group: Main ingredients
+    quantity: 150
+    unit: g
+    item: gorgonzola or other blue cheese
+    grams: 150
+    fdcId: 83120354
+    matchConfidence: medium
+    cooking: baked
+  - raw: 50 g walnuts
+    group: Main ingredients
+    quantity: 50
+    unit: g
+    item: walnuts
+    grams: 50
+    fdcId: 170187
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 tbsp extra virgin olive oil
+    group: Seasoning
+    quantity: 2
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 20 g honey
+    group: Seasoning
+    quantity: 20
+    unit: g
+    item: honey
+    grams: 20
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 5 g thyme, fresh
+    group: Seasoning
+    quantity: 5
+    unit: g
+    item: thyme
+    note: fresh
+    grams: 5
+    fdcId: 173470
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp salt
+    group: Seasoning
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp ground black pepper
+    group: Seasoning
+    quantity: 1
+    unit: tsp
+    item: ground black pepper
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 383
+    energyKj: 1602
+    protein_g: 11.4
+    fat_g: 26.4
+    satFat_g: 9
+    carbs_g: 29
+    fiber_g: 8.5
+    sugar_g: 18.5
+    sodium_mg: 1034
+    availableCarb_g: 18.6
+  glycemic:
+    gi: 35
+    gl: 7
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 71
+  nutriScore:
+    grade: C
+    points: 6
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.6
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.11
+  balance:
+    score: 2
+    band: poor
+    nrf: 9.7
+    nr: 35.3
+    lim: 25.6
+    penalties:
+      satFat: 11.7
+      freeSugar: 2.1
+      sodium: 11.7
+    coverage: 1
+    energySources:
+      - name: "gorgonzola or other blue cheese"
+        pct: 34
+      - name: "walnuts"
+        pct: 23
+      - name: "extra virgin olive oil"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 45
+    manganese: 40
+    riboflavin: 20
+    calcium: 17
+    phosphorus: 17
+    zinc: 17
+    vitB6: 14
+    vitE: 13
+    vitK: 13
+    pantothenicAcid: 13
+    folate: 13
+    magnesium: 13
+    vitA: 12
+    potassium: 12
+    vitB12: 11
+  processing:
+    minimallyProcessedPct: 66.5
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 35.93
+    ratios:
+      oligos: 0.209
+      fructose: 24.65
+      polyols: 11.175
+      lactose: 0
+    perServing:
+      fructan_g: 0.046
+      gos_g: 0.017
+      excessFructose_g: 3.698
+      lactose_g: 0
+      sorbitol_g: 2.235
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Preheat the oven to 200 °C and line a baking tray with baking paper. Wash the aubergines, trim off the stalks, then cut lengthways into slices about 1.5–2 cm thick. Score the cut surfaces lightly in a criss-cross pattern with a sharp knife.
+2. Lay the aubergine slices on the tray, sprinkle with the salt, then brush both sides generously with extra virgin olive oil. Roast for about 20–25 minutes until golden and tender.
+3. While the aubergine roasts, wash and core the pears, then cut into thin wedges. Roughly chop the walnuts and crumble the gorgonzola into smaller pieces.
+4. Take the part-roasted aubergine out of the oven. Arrange the thin pear slices on top, crumble over the creamy gorgonzola, and sprinkle with the chopped walnuts, fresh thyme and freshly ground black pepper.
+5. Drizzle a little honey over the slices, then return to the oven for another 8–10 minutes, until the cheese has melted and browned nicely and the walnuts are fragrant. Serve fresh and warm, on its own or with a crusty baguette.
+
+## Tips
+
+- In place of gorgonzola you can also use another blue cheese or a creamy camembert if you prefer a milder cheese.
+- When serving, a few drops of balsamic glaze make the contrast between the roasted pear and the salty cheese even more intense.

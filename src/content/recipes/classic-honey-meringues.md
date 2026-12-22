@@ -1,0 +1,153 @@
+---
+title: Classic Honey Meringues
+description: Crisp Italian-method meringues made with a hot honey syrup and dried slowly in a low oven.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12518_1777217102755_sweet-meringue-kisses_cc49ae76.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12518-klasszikus-hazi-habcsok-ropogos-es-edes-vendegvaro
+author: Kifli Kukták
+servings: 8
+prepTime: PT20M
+cookTime: PT1H
+totalTime: PT1H20M
+cuisine: European
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 185 g honey
+    quantity: 185
+    unit: g
+    item: honey
+    grams: 185
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 3 egg whites (medium)
+    quantity: 3
+    item: egg whites
+    note: medium
+    grams: 99
+    fdcId: 172183
+    matchConfidence: high
+    cooking: baked
+  - raw: 50 ml water
+    quantity: 50
+    unit: ml
+    item: water
+    grams: 50.1
+    milliliters: 50
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: gel food colouring (optional)
+    group: Decoration
+    item: gel food colouring
+    note: optional
+    grams: 0
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+    proxyOk: true
+nutrition:
+  perServing:
+    energyKcal: 77
+    energyKj: 321
+    protein_g: 1.4
+    fat_g: 0
+    satFat_g: 0
+    carbs_g: 19.1
+    fiber_g: 0
+    sugar_g: 19.1
+    sodium_mg: 21
+    availableCarb_g: 19.1
+  glycemic:
+    gi: 61
+    gl: 12
+    giBand: medium
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 100
+  nutriScore:
+    grade: D
+    points: 17
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 1
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -44.2
+    nr: 6.5
+    lim: 50.7
+    penalties:
+      satFat: 0
+      freeSugar: 49.5
+      sodium: 1.2
+    coverage: 1
+    energySources:
+      - name: "honey"
+        pct: 92
+      - name: "egg whites"
+        pct: 8
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 3.005
+    ratios:
+      oligos: 0
+      fructose: 3
+      polyols: 0
+      lactose: 0.009
+    perServing:
+      fructan_g: 0
+      gos_g: 0
+      excessFructose_g: 1.2
+      lactose_g: 0.009
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Put the honey in a small saucepan with 50 ml water and heat over a medium flame. Simmer gently until the syrup thickens: it is ready when you can blow a bubble through a small wire loop dipped in it. This takes about 5 minutes.
+2. Keep the honey syrup hot until you use it.
+3. Whisk the 3 egg whites to soft peaks. Then pour in the hot syrup in a thin stream, whisking constantly. The meringue will warm up noticeably, turn white and thicken. Keep whisking hard until it cools back to at least body temperature.
+4. If you want coloured meringues, briefly mix in the gel food colouring now.
+5. Fill a piping bag with the meringue and pipe small walnut-sized mounds onto a lined baking tray. A plain or star nozzle gives different shapes.
+6. Put the trays in an oven preheated to 100 °C. Dry for 30 minutes, then open the oven door a crack, swap the trays and keep drying. Repeat until the meringues come away easily from the paper and are firm and dry inside. Leave to cool completely on a rack.
+7. Store in an airtight box so they stay crisp.
+
+## Tips
+
+- Use gel food colouring to tint the meringues, as it does not thin the foam.

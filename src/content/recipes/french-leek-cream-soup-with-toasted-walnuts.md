@@ -1,0 +1,263 @@
+---
+title: French Leek Cream Soup with Toasted Walnuts
+description: A festive, velvety French leek soup simmered with broth, finished with cream and nutmeg and topped with toasted walnuts and chives.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_14041_1790215660124_french-champagne-leek-soup-with-toasted-walnuts_607eec2f.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/14041-francia-pezsgos-porehagymakremleves-uennepi-es-selymes
+author: Kifli Kukták
+servings: 4
+prepTime: PT15M
+cookTime: PT25M
+totalTime: PT40M
+cuisine: French
+course: Soup
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 800 g leeks (white and light green parts)
+    group: For the soup
+    quantity: 800
+    unit: g
+    item: leeks
+    note: white and light green parts
+    grams: 800
+    fdcId: 94967865
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 tbsp extra virgin olive oil
+    group: For the soup
+    quantity: 2
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 cloves garlic
+    group: For the soup
+    quantity: 2
+    unit: cloves
+    item: garlic
+    grams: 6
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 150 ml vegetable broth
+    group: For the soup
+    quantity: 150
+    unit: ml
+    item: vegetable broth
+    grams: 150
+    milliliters: 150
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1½ tbsp lemon juice
+    group: For the soup
+    quantity: 1.5
+    unit: tbsp
+    item: lemon juice
+    grams: 22.9
+    milliliters: 22.1802
+    fdcId: 167747
+    matchConfidence: high
+    cooking: boiled
+  - raw: 750 ml vegetable broth
+    group: For the soup
+    quantity: 750
+    unit: ml
+    item: vegetable broth
+    grams: 700.6
+    milliliters: 750
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 150 ml plant-based cooking cream
+    group: For the soup
+    quantity: 150
+    unit: ml
+    item: plant-based cooking cream
+    grams: 150
+    milliliters: 150
+    fdcId: 82011214
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tsp salt
+    group: For the soup
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 pinch ground black pepper
+    group: For the soup
+    quantity: 1
+    unit: pinch
+    item: ground black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 pinch ground nutmeg
+    group: For the soup
+    quantity: 1
+    unit: pinch
+    item: ground nutmeg
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 171326
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 40 g walnuts
+    group: To serve
+    quantity: 40
+    unit: g
+    item: walnuts
+    grams: 40
+    fdcId: 170187
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tbsp chopped chives
+    group: To serve
+    quantity: 1
+    unit: tbsp
+    item: chopped chives
+    grams: 3
+    milliliters: 14.7868
+    fdcId: 169994
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 265
+    energyKj: 1110
+    protein_g: 5.1
+    fat_g: 19.7
+    satFat_g: 2.3
+    carbs_g: 19.7
+    fiber_g: 5.6
+    sugar_g: 10.8
+    sodium_mg: 1213
+    availableCarb_g: 14
+  glycemic:
+    gi: 17
+    gl: 2
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: B
+    points: 2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.11
+  balance:
+    score: 4
+    band: low
+    nrf: 29.7
+    nr: 54.5
+    lim: 24.7
+    penalties:
+      satFat: 4.4
+      freeSugar: 0.5
+      sodium: 19.9
+    coverage: 1
+    energySources:
+      - name: "walnuts"
+        pct: 27
+      - name: "leeks"
+        pct: 24
+      - name: "extra virgin olive oil"
+        pct: 22
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 33
+    copper: 30
+    vitE: 26
+    manganese: 26
+    vitK: 21
+    vitB6: 16
+    vitA: 15
+    potassium: 15
+    thiamin: 10
+    riboflavin: 10
+    magnesium: 10
+  processing:
+    minimallyProcessedPct: 74.5
+    ultraProcessedPct: 21.5
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 35.194
+    ratios:
+      oligos: 32.485
+      fructose: 5.417
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 6.171
+      gos_g: 0.343
+      excessFructose_g: 0.813
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Wash the white and light green parts of the leeks thoroughly to remove any soil between the layers, then slice them. Crush the garlic finely.
+2. Heat the olive oil in a deep saucepan over medium heat. Add the sliced leeks and garlic with a pinch of salt and cook slowly, covered, for about 10–12 minutes, until the leeks collapse and soften completely (do not let them brown; keep them pale).
+3. Pour in the sparkling broth, bring to the boil and reduce over high heat for 2–3 minutes.
+4. Pour in the hot vegetable broth and simmer gently for another 15 minutes, until the leeks are meltingly soft.
+5. Take the soup off the heat and blend with a stick blender until perfectly smooth and velvety. Stir in the cream, season with the salt, freshly ground black pepper and a hint of ground nutmeg, then simmer for one more minute over low heat.
+6. In a dry pan without fat, toast the roughly chopped walnuts over medium heat for 2–3 minutes until fragrant and golden, then take off the heat.
+7. Ladle the hot soup into deep plates and sprinkle with the toasted walnuts and finely chopped fresh chives. Serve immediately.
+
+## Tips
+
+- For an even silkier, restaurant-style texture, pass the blended soup through a fine sieve.
+- Make it a day ahead: the flavours develop further in the fridge. Reheat before serving and add the walnuts fresh.

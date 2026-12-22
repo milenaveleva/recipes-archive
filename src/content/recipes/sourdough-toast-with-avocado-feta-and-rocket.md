@@ -1,0 +1,306 @@
+---
+title: Sourdough Toast with Avocado, Feta and Rocket
+description: A crisp slice of sourdough spread with a chive and parmesan cream cheese, piled with avocado, spinach, rocket, feta, walnuts and pomegranate.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12101_1777042799371_sourdough-bread-with-avocado-feta-and-arugula_2d2157fb.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12101-kovaszos-kenyer-avokadoval-fetaval-es-rukkolaval
+  kcalPerServing: 585
+author: Kifli Kukták
+servings: 1
+prepTime: PT10M
+cookTime: PT5M
+totalTime: PT15M
+cuisine: Modern European
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 1 egg
+    group: Main ingredients
+    quantity: 1
+    item: egg
+    grams: 50
+    fdcId: 171287
+    matchConfidence: high
+    cooking: fried
+  - raw: ½ avocado
+    group: Main ingredients
+    quantity: 0.5
+    item: avocado
+    grams: 75
+    fdcId: 171705
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 g plain cream cheese
+    group: Main ingredients
+    quantity: 30
+    unit: g
+    item: plain cream cheese
+    grams: 30
+    fdcId: 173418
+    matchConfidence: high
+    cooking: raw
+  - raw: 10 g Greek yogurt
+    group: Main ingredients
+    quantity: 10
+    unit: g
+    item: Greek yogurt
+    grams: 10
+    fdcId: 171304
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 pinch chopped fresh chives
+    group: Main ingredients
+    quantity: 1
+    unit: pinch
+    item: chopped fresh chives
+    grams: 1
+    milliliters: 0.3080575
+    fdcId: 169994
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 g cherry tomatoes
+    group: Main ingredients
+    quantity: 30
+    unit: g
+    item: cherry tomatoes
+    grams: 30
+    fdcId: 84009190
+    matchConfidence: high
+    cooking: raw
+  - raw: 10 g baby spinach
+    group: Main ingredients
+    quantity: 10
+    unit: g
+    item: baby spinach
+    grams: 10
+    fdcId: 168462
+    matchConfidence: high
+    cooking: raw
+  - raw: 20 g grated parmesan
+    group: Main ingredients
+    quantity: 20
+    unit: g
+    item: grated parmesan
+    grams: 20
+    fdcId: 173431
+    matchConfidence: medium
+    cooking: raw
+  - raw: ¾ tbsp extra virgin olive oil
+    group: Main ingredients
+    quantity: 0.75
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 9
+    milliliters: 11.0901
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tsp black sesame seeds
+    group: Main ingredients
+    quantity: 1
+    unit: tsp
+    item: black sesame seeds
+    grams: 3
+    milliliters: 4.92892
+    fdcId: 169412
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 slice whole-grain sourdough bread
+    group: Main ingredients
+    quantity: 1
+    item: slice whole-grain sourdough bread
+    grams: 50
+    fdcId: 172688
+    matchConfidence: medium
+    cooking: fried
+  - raw: 30 g feta
+    group: Main ingredients
+    quantity: 30
+    unit: g
+    item: feta
+    grams: 30
+    fdcId: 87000108
+    matchConfidence: medium
+    cooking: raw
+  - raw: 20 g rocket
+    group: Main ingredients
+    quantity: 20
+    unit: g
+    item: rocket
+    grams: 20
+    fdcId: 169387
+    matchConfidence: high
+    cooking: raw
+  - raw: 10 g walnuts
+    group: Main ingredients
+    quantity: 10
+    unit: g
+    item: walnuts
+    grams: 10
+    fdcId: 170187
+    matchConfidence: medium
+    cooking: raw
+  - raw: 20 g pomegranate seeds
+    group: Main ingredients
+    quantity: 20
+    unit: g
+    item: pomegranate seeds
+    grams: 20
+    fdcId: 169134
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 pinch salt
+    group: Pantry staples
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 pinch ground black pepper
+    group: Pantry staples
+    quantity: 1
+    unit: pinch
+    item: ground black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 796
+    energyKj: 3328
+    protein_g: 33.3
+    fat_g: 58.4
+    satFat_g: 20.3
+    carbs_g: 37.3
+    fiber_g: 9.3
+    sugar_g: 9
+    sodium_mg: 1458
+    availableCarb_g: 28
+  glycemic:
+    gi: 46
+    gl: 12
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 69
+  nutriScore:
+    grade: D
+    points: 11
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.7
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.01
+  balance:
+    score: 2
+    band: poor
+    nrf: 19
+    nr: 40.2
+    lim: 21.2
+    penalties:
+      satFat: 12.7
+      freeSugar: 0.5
+      sodium: 8
+    coverage: 1
+    energySources:
+      - name: "slice whole-grain sourdough bread"
+        pct: 16
+      - name: "avocado"
+        pct: 15
+      - name: "plain cream cheese"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 86
+    manganese: 80
+    selenium: 78
+    riboflavin: 69
+    copper: 66
+    pantothenicAcid: 57
+    vitB12: 54
+    phosphorus: 50
+    folate: 45
+    calcium: 45
+    vitB6: 41
+    zinc: 41
+    vitA: 37
+    vitE: 37
+    thiamin: 36
+    choline: 32
+    magnesium: 31
+    niacin: 29
+    vitC: 26
+    iron: 23
+    potassium: 21
+  processing:
+    minimallyProcessedPct: 50.4
+    ultraProcessedPct: 15.8
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 7.113
+    ratios:
+      oligos: 1.551
+      fructose: 5.65
+      polyols: 0
+      lactose: 1.374
+    perServing:
+      fructan_g: 0.264
+      gos_g: 0.155
+      excessFructose_g: 0.848
+      lactose_g: 1.374
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Toast the slice of bread in a little of the olive oil in a frying pan until golden and crisp. Fry the egg in the same pan.
+2. In a small bowl, mix the cream cheese, the Greek yogurt, the finely chopped chives and half of the parmesan. Season with salt and pepper, then spread it evenly over the toasted bread.
+3. Top the cream with the sliced avocado, the baby spinach leaves, the rocket and the crumbled feta. Halve the cherry tomatoes and arrange them on top, then lay the fried egg alongside.
+4. Finally, scatter over the roughly chopped walnuts, the pomegranate seeds and the black sesame seeds. Before serving, drizzle with a little olive oil and sprinkle with the remaining parmesan. Garnish with fresh herbs if you like.
+
+## Tips
+
+- Use a ripe avocado for a creamier texture. If the avocado is still hard, put it in a paper bag next to an apple for a day.

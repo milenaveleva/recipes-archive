@@ -1,0 +1,245 @@
+---
+title: Crispy Cornmeal-Crusted Roast Potatoes
+description: Parboiled potato wedges tossed in garlicky oil and spiced cornmeal and roasted until crunchy outside and creamy inside, served with a cool parsley sour cream dip.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_14740_1792658274753_crispy-cornmeal-crusted-roasted-potatoes_0f60c775.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/14740-kukoricadaras-ropogos-tepsis-burgonya
+author: Kifli Kukták
+servings: 4
+prepTime: PT15M
+cookTime: PT35M
+totalTime: PT50M
+cuisine: Hungarian
+course: Side Dish
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 1 kg floury potatoes
+    group: Crispy roast potatoes
+    quantity: 1
+    unit: kg
+    item: floury potatoes
+    grams: 1000
+    fdcId: 170026
+    matchConfidence: medium
+    cooking: baked
+  - raw: 40 g whole-grain cornmeal
+    group: Crispy roast potatoes
+    quantity: 40
+    unit: g
+    item: whole-grain cornmeal
+    grams: 40
+    fdcId: 169697
+    matchConfidence: high
+    cooking: baked
+  - raw: 3 tbsp extra virgin olive oil
+    group: Crispy roast potatoes
+    quantity: 3
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 40.5
+    milliliters: 44.3604
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 4 cloves garlic
+    group: Crispy roast potatoes
+    quantity: 4
+    unit: cloves
+    item: garlic
+    grams: 12
+    fdcId: 169230
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp sweet paprika
+    group: Crispy roast potatoes
+    quantity: 1
+    unit: tsp
+    item: sweet paprika
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 171329
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp ground caraway
+    group: Crispy roast potatoes
+    quantity: 1
+    unit: tsp
+    item: ground caraway
+    grams: 2.1
+    milliliters: 4.92892
+    fdcId: 170918
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp fine salt (mostly in the cooking water)
+    group: Crispy roast potatoes
+    quantity: 1
+    unit: tsp
+    item: fine salt
+    note: mostly in the cooking water
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    eatenFraction: 0.3
+    cooking: boiled
+  - raw: 1 pinch ground black pepper
+    group: Crispy roast potatoes
+    quantity: 1
+    unit: pinch
+    item: ground black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: baked
+  - raw: 250 g plant-based sour cream
+    group: Dip and serving
+    quantity: 250
+    unit: g
+    item: plant-based sour cream
+    grams: 250
+    fdcId: 82019693
+    matchConfidence: medium
+    cooking: raw
+  - raw: 20 g parsley, fresh
+    group: Dip and serving
+    quantity: 20
+    unit: g
+    item: parsley
+    note: fresh
+    grams: 20
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 353
+    energyKj: 1478
+    protein_g: 8.8
+    fat_g: 12.1
+    satFat_g: 1.7
+    carbs_g: 54.5
+    fiber_g: 7.3
+    sugar_g: 2.8
+    sodium_mg: 212
+    availableCarb_g: 47.2
+  glycemic:
+    gi: 73
+    gl: 35
+    giBand: high
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 82
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.21
+  balance:
+    score: 7
+    band: high
+    nrf: 47.3
+    nr: 52.3
+    lim: 5
+    penalties:
+      satFat: 2.4
+      freeSugar: 0
+      sodium: 2.6
+    coverage: 1
+    energySources:
+      - name: "floury potatoes"
+        pct: 54
+      - name: "extra virgin olive oil"
+        pct: 25
+      - name: "whole-grain cornmeal"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 81
+    vitC: 57
+    vitB6: 47
+    copper: 42
+    manganese: 28
+    potassium: 26
+    magnesium: 20
+    niacin: 19
+    thiamin: 18
+    iron: 18
+    phosphorus: 17
+    pantothenicAcid: 16
+    folate: 14
+    vitE: 13
+    zinc: 11
+  processing:
+    minimallyProcessedPct: 92.1
+    ultraProcessedPct: 7.9
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 3.441
+    ratios:
+      oligos: 3.277
+      fructose: 0.205
+      polyols: 0.011
+      lactose: 0.112
+    perServing:
+      fructan_g: 0.536
+      gos_g: 0.177
+      excessFructose_g: 0.031
+      lactose_g: 0.112
+      sorbitol_g: 0.002
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Preheat the oven to 210 °C (top and bottom heat). Wash and peel the potatoes, then cut them into even wedges about 2–3 cm thick.
+2. Put the wedges in a pot, cover with cold water and add most of the salt. Once it boils, cook for exactly 6–7 minutes – they must not cook through, only the outside should start to soften.
+3. Drain them well, then shake the potatoes hard in the covered pot for 3–4 seconds. This roughens the edges so the cornmeal sticks much better and an extra-crisp crust forms in the oven.
+4. In a small bowl, mix the cornmeal with the sweet paprika, the ground caraway, freshly ground black pepper and another pinch of salt. Warm the olive oil and stir in the crushed garlic.
+5. Drizzle the potatoes with the garlic oil, then sprinkle the spiced cornmeal evenly over them. Toss gently but thoroughly so the grains stick everywhere.
+6. Line a large tray with baking paper and spread the wedges out in a single layer, not touching. Roast in the 210 °C oven for 30–35 minutes until beautifully golden and crisp, turning them carefully once halfway.
+7. While the potatoes roast, make the cool dip: mix the cold sour cream with the finely chopped fresh parsley and a pinch of salt.
+8. Pile the hot, fragrant cornmeal potatoes onto a platter, sprinkle with a little more fresh parsley and serve at once with the cold parsley sour cream.
+
+## Tips
+
+- Parboiling and shaking the potatoes are the key: the cornmeal and oil bake into the roughened surface, so the crust stays crisp for hours.
+- For more heat, add a pinch of hot or smoked paprika to the spice mix.

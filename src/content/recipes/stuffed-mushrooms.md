@@ -1,0 +1,250 @@
+---
+title: Stuffed Mushrooms
+description: Mushroom caps filled with their sautéed stems, onion, carrot, garlic and parsley bound with egg, topped with cheese and baked until golden.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_10370_1775302547543_vegetarian-stuffed-mushrooms-with-melted-cheese_1df3b709.png
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/10370-toeltoett-gomba
+author: ManóMenü
+servings: 5
+prepTime: PT15M
+cookTime: PT20M
+totalTime: PT35M
+cuisine: Hungarian
+course: Appetizer
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 10 large mushrooms (about 400 g)
+    group: Main ingredients
+    quantity: 10
+    unit: large
+    item: mushrooms
+    note: about 400 g
+    grams: 400
+    fdcId: 169251
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 red onion
+    group: Main ingredients
+    quantity: 1
+    item: red onion
+    grams: 110
+    fdcId: 89034234
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 small carrot, grated
+    group: Main ingredients
+    quantity: 1
+    unit: small
+    item: carrot
+    note: grated
+    grams: 50
+    fdcId: 170393
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 clove garlic
+    group: Main ingredients
+    quantity: 1
+    unit: clove
+    item: garlic
+    grams: 3
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 egg
+    group: Main ingredients
+    quantity: 1
+    item: egg
+    grams: 50
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp extra virgin olive oil
+    group: Main ingredients
+    quantity: 1
+    unit: tsp
+    item: extra virgin olive oil
+    grams: 4
+    milliliters: 4.92892
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 40 g grated cheese
+    group: Main ingredients
+    quantity: 40
+    unit: g
+    item: grated cheese
+    grams: 40
+    fdcId: 173431
+    matchConfidence: high
+    cooking: baked
+  - raw: 10 g parsley, fresh
+    group: Main ingredients
+    quantity: 10
+    unit: g
+    item: parsley
+    note: fresh
+    grams: 10
+    fdcId: 170416
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 pinch ground nutmeg
+    group: Main ingredients
+    quantity: 1
+    unit: pinch
+    item: ground nutmeg
+    grams: 0.3
+    milliliters: 0.3080575
+    fdcId: 171326
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tbsp rapeseed oil
+    group: Main ingredients
+    quantity: 1
+    unit: tbsp
+    item: rapeseed oil
+    grams: 14
+    milliliters: 14.7868
+    fdcId: 84006159
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tsp salt
+    group: Pantry staples
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 large pinch black pepper
+    group: Pantry staples
+    quantity: 1
+    unit: large
+    item: pinch black pepper
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: fried
+nutrition:
+  perServing:
+    energyKcal: 112
+    energyKj: 467
+    protein_g: 6.9
+    fat_g: 7
+    satFat_g: 2.1
+    carbs_g: 5.9
+    fiber_g: 1.5
+    sugar_g: 1.6
+    sodium_mg: 620
+    availableCarb_g: 4.3
+  glycemic:
+    gi: 22
+    gl: 1
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 16
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.14
+  balance:
+    score: 4
+    band: low
+    nrf: 28
+    nr: 61.5
+    lim: 33.4
+    penalties:
+      satFat: 9.3
+      freeSugar: 0
+      sodium: 24.1
+    coverage: 1
+    energySources:
+      - name: "grated cheese"
+        pct: 30
+      - name: "rapeseed oil"
+        pct: 23
+      - name: "mushrooms"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 32
+    vitK: 31
+    riboflavin: 30
+    pantothenicAcid: 26
+    selenium: 23
+    niacin: 18
+    vitA: 13
+    phosphorus: 13
+  processing:
+    minimallyProcessedPct: 70.3
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 7.148
+    ratios:
+      oligos: 5.135
+      fructose: 0.671
+      polyols: 3.343
+      lactose: 0.012
+    perServing:
+      fructan_g: 0.973
+      gos_g: 0.054
+      excessFructose_g: 0.101
+      lactose_g: 0.012
+      sorbitol_g: 0.068
+      mannitol_g: 1.269
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Clean the mushroom caps and finely chop the stems.
+2. Peel and finely chop the onion and garlic, and soften them in the oils with the salt.
+3. Add the chopped mushroom stems and the finely grated carrot and cook on until tender.
+4. Season with the nutmeg, pepper and fresh parsley, then after a few minutes take off the heat and leave to cool.
+5. When no longer hot, mix in the whole egg and spoon the filling into the mushroom caps. Sprinkle with grated cheese and bake in an oven preheated to 180 °C for 20 minutes, or at least until the cheese has browned a little on top.
+
+## Tips
+
+- Wild garlic or dill gives the filling an even more exciting flavour.

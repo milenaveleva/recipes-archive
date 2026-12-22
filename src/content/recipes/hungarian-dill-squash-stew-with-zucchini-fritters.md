@@ -1,0 +1,316 @@
+---
+title: Hungarian Dill Squash Stew with Zucchini Fritters
+description: Creamy summer squash főzelék with dill and sour cream, topped with crisp garlicky zucchini and cheese fritters.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13245_1787598278243_hungarian-summer-squash-stew-with-zucchini-fritters_9ad047d0.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13245-zsenge-toekfozelek-cukkinifasirttal-kremes-nyari-foetel
+author: Kifli Kukták
+servings: 4
+prepTime: PT15M
+cookTime: PT20M
+totalTime: PT35M
+cuisine: Hungarian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 1000 g shredded summer squash
+    group: For the squash stew and fritters
+    quantity: 1000
+    unit: g
+    item: shredded summer squash
+    grams: 1000
+    fdcId: 170487
+    matchConfidence: high
+    cooking: boiled
+  - raw: 500 g zucchini
+    group: For the squash stew and fritters
+    quantity: 500
+    unit: g
+    item: zucchini
+    grams: 500
+    fdcId: 169291
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 onion
+    group: For the squash stew and fritters
+    quantity: 1
+    item: onion
+    grams: 110
+    fdcId: 170000
+    matchConfidence: high
+    cooking: fried
+  - raw: 4 cloves garlic
+    group: For the squash stew and fritters
+    quantity: 4
+    unit: cloves
+    item: garlic
+    grams: 12
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 20 g dill, fresh
+    group: For the squash stew and fritters
+    quantity: 20
+    unit: g
+    item: dill
+    note: fresh
+    grams: 20
+    fdcId: 172233
+    matchConfidence: high
+    cooking: boiled
+  - raw: 200 g plant-based sour cream
+    group: For the squash stew and fritters
+    quantity: 200
+    unit: g
+    item: plant-based sour cream
+    grams: 200
+    fdcId: 82019693
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 egg
+    group: For the squash stew and fritters
+    quantity: 1
+    item: egg
+    grams: 50
+    fdcId: 171287
+    matchConfidence: high
+    cooking: fried
+  - raw: 30 g whole-wheat flour
+    group: For the squash stew and fritters
+    quantity: 30
+    unit: g
+    item: whole-wheat flour
+    grams: 30
+    fdcId: 790085
+    matchConfidence: high
+    cooking: boiled
+  - raw: 80 g whole-wheat breadcrumbs
+    group: For the squash stew and fritters
+    quantity: 80
+    unit: g
+    item: whole-wheat breadcrumbs
+    grams: 80
+    fdcId: 9000124
+    matchConfidence: medium
+    cooking: fried
+  - raw: 80 g trappista cheese
+    group: For the squash stew and fritters
+    quantity: 80
+    unit: g
+    item: trappista cheese
+    grams: 80
+    fdcId: 87000109
+    matchConfidence: high
+    cooking: fried
+    proxyOk: true
+  - raw: 2 tbsp sunflower oil, for the onion
+    group: Seasoning and frying
+    quantity: 2
+    unit: tbsp
+    item: sunflower oil
+    note: for the onion
+    grams: 27.2
+    milliliters: 29.5736
+    fdcId: 81014026
+    matchConfidence: high
+    cooking: fried
+  - raw: 50 ml sunflower oil, for frying
+    group: Seasoning and frying
+    quantity: 50
+    unit: ml
+    item: sunflower oil
+    note: for frying
+    grams: 46.1
+    milliliters: 50
+    fdcId: 81014026
+    matchConfidence: high
+    eatenFraction: 0.5
+    cooking: fried
+  - raw: 1 tsp salt
+    group: Seasoning and frying
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp ground black pepper
+    group: Seasoning and frying
+    quantity: 1
+    unit: tsp
+    item: ground black pepper
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp sweet paprika
+    group: Seasoning and frying
+    quantity: 1
+    unit: tsp
+    item: sweet paprika
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 171329
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tbsp white wine vinegar
+    group: Seasoning and frying
+    quantity: 1
+    unit: tbsp
+    item: white wine vinegar
+    grams: 14.9
+    milliliters: 14.7868
+    fdcId: 82011220
+    matchConfidence: high
+    cooking: boiled
+  - raw: 150 ml water
+    group: Seasoning and frying
+    quantity: 150
+    unit: ml
+    item: water
+    grams: 150.3
+    milliliters: 150
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 418
+    energyKj: 1748
+    protein_g: 18.4
+    fat_g: 23.7
+    satFat_g: 6.5
+    carbs_g: 36.7
+    fiber_g: 8.1
+    sugar_g: 11.9
+    sodium_mg: 921
+    availableCarb_g: 28.6
+  glycemic:
+    gi: 47
+    gl: 13
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 56
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.3
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.37
+  balance:
+    score: 7
+    band: high
+    nrf: 51.8
+    nr: 69.7
+    lim: 17.9
+    penalties:
+      satFat: 7.7
+      freeSugar: 0.5
+      sodium: 9.6
+    coverage: 1
+    energySources:
+      - name: "sunflower oil"
+        pct: 27
+      - name: "trappista cheese"
+        pct: 19
+      - name: "whole-wheat breadcrumbs"
+        pct: 18
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 83
+    vitC: 70
+    vitB6: 52
+    riboflavin: 50
+    vitE: 45
+    copper: 43
+    selenium: 33
+    phosphorus: 32
+    folate: 29
+    thiamin: 28
+    magnesium: 28
+    zinc: 28
+    potassium: 26
+    niacin: 22
+    calcium: 22
+    pantothenicAcid: 21
+    iron: 20
+    vitK: 16
+    choline: 14
+    vitA: 13
+    vitB12: 11
+  processing:
+    minimallyProcessedPct: 57.4
+    ultraProcessedPct: 23.8
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 14.18
+    ratios:
+      oligos: 11.068
+      fructose: 6.122
+      polyols: 0.012
+      lactose: 0.09
+    perServing:
+      fructan_g: 2.083
+      gos_g: 0.246
+      excessFructose_g: 0.918
+      lactose_g: 0.09
+      sorbitol_g: 0.002
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. In a pot, fry the finely chopped onion and 2 crushed garlic cloves in 2 tbsp sunflower oil until translucent.
+2. Take the pot off the heat, stir in the sweet paprika, then add the shredded squash and half of the chopped dill. Season with salt and pepper, add a little water (about 150 ml), cover and steam for 10–12 minutes until tender.
+3. Stir the sour cream smooth with the whole-wheat flour and a little of the cooking liquid to temper it, then pour it into the squash. Add the white wine vinegar and the rest of the dill and bring to the boil until pleasantly thickened.
+4. Coarsely grate the zucchini, salt lightly and leave for 10 minutes, then squeeze out the excess liquid thoroughly.
+5. Mix the squeezed zucchini with the egg, the grated trappista cheese, the remaining 2 crushed garlic cloves, the breadcrumbs, a little fresh dill, salt and ground black pepper. Work together well and shape into 8 flattish patties.
+6. Heat the remaining sunflower oil in a pan and fry the zucchini fritters over medium heat for 3–4 minutes on each side until golden and crisp.
+7. Ladle the creamy dill squash stew into deep plates and top each with 2 crisp zucchini fritters. Garnish with fresh dill and, if you like, a spoonful of cold sour cream.
+
+## Tips
+
+- The secret of crisp fritters is squeezing the zucchini thoroughly: the drier the grated zucchini, the crisper the crust.
+- For a lighter stew, thicken it with Greek yogurt.

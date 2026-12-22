@@ -1,0 +1,255 @@
+---
+title: Easter Sweet Bread Wreath with Almonds and Walnuts
+description: A braided whole-wheat yeast wreath with raisins and warm spices, topped with sliced almonds and walnuts.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_11881_1777032939287_easter-braided-sweet-bread-wreath_45650a95.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/11881-husveti-kalacskoszoru-mandulaval-es-dioval
+author: Kifli Kukták
+servings: 20
+prepTime: PT20M
+cookTime: PT40M
+totalTime: PT1H
+cuisine: Hungarian
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 500 g whole-wheat flour
+    quantity: 500
+    unit: g
+    item: whole-wheat flour
+    grams: 500
+    fdcId: 89000111
+    matchConfidence: high
+    cooking: baked
+  - raw: 100 g honey
+    quantity: 100
+    unit: g
+    item: honey
+    grams: 100
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 8.5 tbsp extra virgin olive oil
+    quantity: 8.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 114.7
+    milliliters: 125.6878
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 200 ml oat milk, unsweetened
+    quantity: 200
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 206
+    milliliters: 200
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: baked
+  - raw: 42 g fresh yeast
+    quantity: 42
+    unit: g
+    item: fresh yeast
+    grams: 42
+    fdcId: 81017082
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 egg yolks
+    quantity: 2
+    item: egg yolks
+    grams: 34
+    fdcId: 172184
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 egg white, for brushing
+    quantity: 1
+    item: egg white
+    note: for brushing
+    grams: 33
+    fdcId: 172183
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 pinch dried thyme
+    quantity: 1
+    unit: pinch
+    item: dried thyme
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170938
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 pinch ground star anise
+    quantity: 1
+    unit: pinch
+    item: ground star anise
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 171316
+    matchConfidence: high
+    cooking: baked
+    proxyOk: true
+  - raw: 1 pinch ground nutmeg
+    quantity: 1
+    unit: pinch
+    item: ground nutmeg
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 171326
+    matchConfidence: medium
+    cooking: baked
+  - raw: 40 g raisins
+    quantity: 40
+    unit: g
+    item: raisins
+    grams: 40
+    fdcId: 168165
+    matchConfidence: high
+    cooking: baked
+  - raw: 30 g sliced almonds
+    quantity: 30
+    unit: g
+    item: sliced almonds
+    grams: 30
+    fdcId: 88553650
+    matchConfidence: high
+    cooking: baked
+  - raw: 30 g walnuts
+    quantity: 30
+    unit: g
+    item: walnuts
+    grams: 30
+    fdcId: 170187
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 pinch salt
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 190
+    energyKj: 794
+    protein_g: 4.8
+    fat_g: 8.7
+    satFat_g: 1.2
+    carbs_g: 25.2
+    fiber_g: 3
+    sugar_g: 6.3
+    sodium_mg: 17
+    availableCarb_g: 22.2
+  glycemic:
+    gi: 67
+    gl: 15
+    giBand: medium
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 98
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.1
+    band: neutral
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 19.5
+    nr: 27.4
+    lim: 7.9
+    penalties:
+      satFat: 3.2
+      freeSugar: 4.3
+      sodium: 0.4
+    coverage: 1
+    energySources:
+      - name: "whole-wheat flour"
+        pct: 45
+      - name: "extra virgin olive oil"
+        pct: 27
+      - name: "honey"
+        pct: 8
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    folate: 11
+    vitE: 10
+  processing:
+    minimallyProcessedPct: 97.6
+    ultraProcessedPct: 2.4
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 2.935
+    ratios:
+      oligos: 1.299
+      fructose: 2.285
+      polyols: 0
+      lactose: 0.002
+    perServing:
+      fructan_g: 0.29
+      gos_g: 0.097
+      excessFructose_g: 0.343
+      lactose_g: 0.002
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. In a bowl, mix the flour, the honey, the olive oil, 100 ml of the oat milk, the egg yolks, the raisins and all the spices (salt, thyme, star anise, nutmeg).
+2. Warm the remaining 100 ml oat milk in a small pan. Take it off the heat, crumble in the yeast, cover with a tea towel and leave in a warm place until frothy.
+3. Add the frothy yeast to the other ingredients and knead into a smooth dough. Leave to rise in a warm place until doubled in size.
+4. Divide the risen dough into 5 equal parts and roll each into a long rope.
+5. Braid three ropes into a plait and simply twist the remaining two around each other.
+6. Line a baking tray with baking paper. Lay the plait on it and shape it into a ring. Lay the two twisted ropes in the middle or on top.
+7. To help the wreath keep its shape, stick a few toothpicks into it while it bakes.
+8. Brush the wreath with the egg white, then scatter over the sliced almonds and the roughly broken walnuts.
+9. Bake in an oven preheated to 180 °C for about 40 minutes until golden brown.
+10. Let the wreath cool completely, then decorate it with a pretty ribbon for festive serving.
+
+## Tips
+
+- The dough is best when every ingredient is at room temperature when you start.
+- For a richer flavour, soak the raisins in a little orange juice before baking.

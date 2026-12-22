@@ -1,0 +1,262 @@
+---
+title: Spaghetti Squash with Garlic Prawns
+description: A light, low-carb dish of herb-roasted spaghetti squash tossed with garlicky prawns and cherry tomatoes, ready in an hour.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_10596_1775305976392_spaghetti-squash-with-garlic-shrimp-and-cherry-tomatoes_f9598aea.png
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/10596-toekspagetti-rakkal
+author: Kifli Kukták
+servings: 2
+prepTime: PT10M
+cookTime: PT50M
+totalTime: PT1H
+cuisine: Mediterranean
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: ½ spaghetti squash
+    group: Ingredients
+    quantity: 0.5
+    item: spaghetti squash
+    grams: 600
+    fdcId: 169298
+    matchConfidence: high
+    cooking: baked
+  - raw: ½ tbsp extra virgin olive oil
+    group: Ingredients
+    quantity: 0.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 6.8
+    milliliters: 7.3934
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 150 g prawns, peeled and deveined
+    group: Ingredients
+    quantity: 150
+    unit: g
+    item: prawns
+    note: peeled and deveined
+    grams: 150
+    fdcId: 96128100
+    matchConfidence: high
+    cooking: fried
+  - raw: 14 g garlic
+    group: Ingredients
+    quantity: 14
+    unit: g
+    item: garlic
+    grams: 14
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 10 cherry tomatoes
+    group: Ingredients
+    quantity: 10
+    item: cherry tomatoes
+    grams: 170
+    fdcId: 84009190
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 g thyme, fresh
+    group: Ingredients
+    quantity: 2
+    unit: g
+    item: thyme
+    note: fresh
+    grams: 2
+    fdcId: 173470
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 g oregano, fresh
+    group: Ingredients
+    quantity: 2
+    unit: g
+    item: oregano
+    note: fresh
+    grams: 2
+    fdcId: 9000119
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 g rosemary, fresh
+    group: Ingredients
+    quantity: 2
+    unit: g
+    item: rosemary
+    note: fresh
+    grams: 2
+    fdcId: 173473
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 g tarragon, fresh
+    group: Ingredients
+    quantity: 2
+    unit: g
+    item: tarragon
+    note: fresh
+    grams: 2
+    fdcId: 83130857
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 g basil, fresh
+    group: Ingredients
+    quantity: 2
+    unit: g
+    item: basil
+    note: fresh
+    grams: 2
+    fdcId: 172232
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp extra virgin olive oil
+    group: Ingredients
+    quantity: 1
+    unit: tsp
+    item: extra virgin olive oil
+    grams: 4.5
+    milliliters: 4.92892
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: ¼ tsp salt
+    group: Pantry staples
+    quantity: 0.25
+    unit: tsp
+    item: salt
+    grams: 1
+    milliliters: 1.23223
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: fried
+  - raw: ½ tsp black pepper
+    group: Pantry staples
+    quantity: 0.5
+    unit: tsp
+    item: black pepper
+    grams: 1
+    milliliters: 2.46446
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: fried
+nutrition:
+  perServing:
+    energyKcal: 229
+    energyKj: 957
+    protein_g: 13.6
+    fat_g: 8
+    satFat_g: 1.4
+    carbs_g: 30.1
+    fiber_g: 6.8
+    sugar_g: 13.7
+    sodium_mg: 358
+    availableCarb_g: 23.3
+  glycemic:
+    gi: 18
+    gl: 4
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: A
+    points: -5
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.31
+  balance:
+    score: 7
+    band: high
+    nrf: 65.9
+    nr: 77.7
+    lim: 11.8
+    penalties:
+      satFat: 3.1
+      freeSugar: 1.9
+      sodium: 6.8
+    coverage: 1
+    energySources:
+      - name: "spaghetti squash"
+        pct: 41
+      - name: "prawns"
+        pct: 23
+      - name: "extra virgin olive oil"
+        pct: 22
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 34
+    manganese: 31
+    vitB6: 25
+    pantothenicAcid: 24
+    copper: 23
+    niacin: 20
+    iron: 20
+    magnesium: 20
+    vitE: 17
+    potassium: 17
+    thiamin: 14
+    calcium: 14
+    folate: 12
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 17.784
+    ratios:
+      oligos: 8.067
+      fructose: 1.813
+      polyols: 11.938
+      lactose: 0
+    perServing:
+      fructan_g: 1.547
+      gos_g: 0.066
+      excessFructose_g: 0.272
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 2.387
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Scoop the seeds out of the squash, then fill it with the fresh herbs and the olive oil. Cover with foil and bake in an oven preheated to 160°C (fan) for 45 minutes. Scrape out the roasted flesh with a fork to get spaghetti-like strands.
+2. Halve the washed cherry tomatoes and crush the garlic. Pour the olive oil into a hot deep frying pan, then add the garlic and the peeled, deveined prawns. Fry briefly, then add the tomatoes and season with salt and pepper. Cook for about 2 more minutes, finally stir in the spaghetti squash and season to taste.
+3. Serve garnished with basil leaves and a lemon wedge.

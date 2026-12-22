@@ -1,0 +1,142 @@
+---
+title: Cream-Topped Coffee
+description: Hot coffee sweetened with honey in a warmed glass, with a layer of lightly whipped plant cream floated on top.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_10362_1775302475983_classic-irish-coffee_b0ad31a6.png
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/10362-ir-kave
+  kcalPerServing: 145
+author: Kifli Kukták
+servings: 2
+prepTime: PT5M
+cookTime: PT5M
+totalTime: PT10M
+cuisine: Irish
+course: Drink
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 120 ml brewed coffee
+    group: Main ingredients
+    quantity: 120
+    unit: ml
+    item: brewed coffee
+    grams: 120
+    milliliters: 120
+    fdcId: 171890
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tsp honey
+    group: Main ingredients
+    quantity: 2
+    unit: tsp
+    item: honey
+    grams: 10
+    milliliters: 9.85784
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 20 ml plant-based whipping cream, lightly whipped
+    group: Main ingredients
+    quantity: 20
+    unit: ml
+    item: plant-based whipping cream
+    note: lightly whipped
+    grams: 20
+    milliliters: 20
+    fdcId: 82011214
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 31
+    energyKj: 130
+    protein_g: 0.4
+    fat_g: 1.5
+    satFat_g: 0.2
+    carbs_g: 4.3
+    fiber_g: 0
+    sugar_g: 4.3
+    sodium_mg: 4
+    availableCarb_g: 4.3
+  glycemic:
+    gi: 61
+    gl: 3
+    giBand: medium
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 100
+  nutriScore:
+    grade: D
+    points: 7
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.3
+    band: neutral
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -5.1
+    nr: 24.6
+    lim: 29.7
+    penalties:
+      satFat: 2.7
+      freeSugar: 26.5
+      sodium: 0.5
+    coverage: 1
+    energySources:
+      - name: "honey"
+        pct: 49
+      - name: "plant-based whipping cream"
+        pct: 49
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  processing:
+    minimallyProcessedPct: 51
+    ultraProcessedPct: 49
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.841
+    ratios:
+      oligos: 0.221
+      fructose: 1.73
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.01
+      gos_g: 0.034
+      excessFructose_g: 0.259
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Brew the coffee your preferred way.
+2. Take a stemmed glass, warm it with hot water, then pour the water out.
+3. Pour the coffee into the glass, leaving at least 1 cm at the top for the cream.
+4. Add the honey and stir until it has completely dissolved; this helps the cream float on top of the coffee.
+5. Hold a teaspoon just over the surface of the coffee and carefully pour the cream onto the spoon so that it stays on top.
+6. Remove the spoon and the drink is ready to serve. Drink the coffee through the cream without stirring.

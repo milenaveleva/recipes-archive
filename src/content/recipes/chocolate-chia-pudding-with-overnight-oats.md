@@ -1,0 +1,186 @@
+---
+title: Chocolate Chia Pudding with Overnight Oats
+description: A layered breakfast jar of banana overnight oats, raspberries and chocolate chia pudding.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13005_1777239336556_chocolate-chia-pudding-with-overnight-oats-and-raspberries_92be5b0d.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13005-csokolades-chia-puding-ejszakai-zabkasaval
+  kcalPerServing: 345
+author: Kifli Kukták
+servings: 1
+cuisine: International
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 30 g rolled oats
+    quantity: 30
+    unit: g
+    item: rolled oats
+    grams: 30
+    fdcId: 84006136
+    matchConfidence: medium
+    cooking: raw
+  - raw: 120 ml oat milk, unsweetened
+    quantity: 120
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 124
+    milliliters: 120
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: raw
+  - raw: 50 g banana
+    quantity: 50
+    unit: g
+    item: banana
+    grams: 50
+    fdcId: 173944
+    matchConfidence: high
+    cooking: raw
+  - raw: 50 g fresh raspberries
+    quantity: 50
+    unit: g
+    item: fresh raspberries
+    grams: 50
+    fdcId: 167755
+    matchConfidence: high
+    cooking: raw
+  - raw: 10 g chia seeds
+    quantity: 10
+    unit: g
+    item: chia seeds
+    grams: 10
+    fdcId: 84008209
+    matchConfidence: high
+    cooking: raw
+  - raw: 5 g Dutch-process cocoa powder
+    quantity: 5
+    unit: g
+    item: Dutch-process cocoa powder
+    grams: 5
+    fdcId: 169593
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+nutrition:
+  perServing:
+    energyKcal: 304
+    energyKj: 1274
+    protein_g: 8.8
+    fat_g: 9.3
+    satFat_g: 1.8
+    carbs_g: 52.2
+    fiber_g: 12
+    sugar_g: 13.2
+    sodium_mg: 47
+    availableCarb_g: 40.2
+  glycemic:
+    gi: 55
+    gl: 22
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 91
+  nutriScore:
+    grade: A
+    points: -1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1
+    band: anti-inflammatory
+    method: fii v5
+  balance:
+    score: 6
+    band: moderate
+    nrf: 46.3
+    nr: 49.8
+    lim: 3.6
+    penalties:
+      satFat: 2.9
+      freeSugar: 0
+      sodium: 0.7
+    coverage: 1
+    energySources:
+      - name: "rolled oats"
+        pct: 37
+      - name: "oat milk"
+        pct: 18
+      - name: "banana"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 119
+    copper: 75
+    magnesium: 29
+    phosphorus: 21
+    vitC: 19
+    vitB6: 18
+    zinc: 18
+    thiamin: 17
+    pantothenicAcid: 17
+    iron: 17
+    selenium: 14
+    niacin: 12
+    folate: 11
+    potassium: 11
+  processing:
+    minimallyProcessedPct: 82
+    ultraProcessedPct: 18
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 3.424
+    ratios:
+      oligos: 2.483
+      fructose: 1.633
+      polyols: 0.25
+      lactose: 0
+    perServing:
+      fructan_g: 0.438
+      gos_g: 0.222
+      excessFructose_g: 0.245
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0.05
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Set out two small bowls. In one, mix the oats with 70 ml of the oat milk and the banana, mashed well with a fork. In the other, stir the remaining 50 ml oat milk with the chia seeds and the cocoa powder.
+2. Layer a tall glass of about 200 ml: first the oat mixture, then half the raspberries, and finally pour the chocolate chia pudding on top.
+3. Top with the remaining raspberries and chill for at least 8 hours (or overnight) so everything comes together and softens.
+
+## Tips
+
+- For a sweeter version, add a little honey, though the ripe banana already sweetens it naturally.

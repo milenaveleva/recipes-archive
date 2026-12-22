@@ -1,0 +1,284 @@
+---
+title: Beetroot Curry with Coconut Milk
+description: Strips of beetroot fried with onion, garlic, ginger, tomato and warm spices, then simmered in coconut milk and finished with fresh coriander.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12303_1777208118751_beetroot-curry-with-coconut-milk_90217520.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12303-ceklacurry-kokusztejjel
+  kcalPerServing: 415
+author: Kifli Kukták
+servings: 4
+cuisine: Indian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 700 g fresh beetroot
+    quantity: 700
+    unit: g
+    item: fresh beetroot
+    grams: 700
+    fdcId: 169145
+    matchConfidence: high
+    cooking: boiled
+  - raw: 40 g red onion
+    quantity: 40
+    unit: g
+    item: red onion
+    grams: 40
+    fdcId: 89034234
+    matchConfidence: high
+    cooking: fried
+  - raw: 40 g onion
+    quantity: 40
+    unit: g
+    item: onion
+    grams: 40
+    fdcId: 170000
+    matchConfidence: high
+    cooking: fried
+  - raw: 5 g garlic
+    quantity: 5
+    unit: g
+    item: garlic
+    grams: 5
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 5 g fresh ginger
+    quantity: 5
+    unit: g
+    item: fresh ginger
+    grams: 5
+    fdcId: 169231
+    matchConfidence: high
+    cooking: fried
+  - raw: 70 g tomato
+    quantity: 70
+    unit: g
+    item: tomato
+    grams: 70
+    fdcId: 170457
+    matchConfidence: medium
+    cooking: fried
+  - raw: 300 ml reduced-fat coconut milk
+    quantity: 300
+    unit: ml
+    item: reduced-fat coconut milk
+    grams: 304.3
+    milliliters: 300
+    fdcId: 9000104
+    matchConfidence: high
+    cooking: boiled
+  - raw: 50 g sunflower oil
+    quantity: 50
+    unit: g
+    item: sunflower oil
+    grams: 50
+    fdcId: 81014026
+    matchConfidence: high
+    cooking: fried
+  - raw: 3 tbsp extra virgin olive oil
+    quantity: 3
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 40.5
+    milliliters: 44.3604
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tsp ground cardamom
+    quantity: 1
+    unit: tsp
+    item: ground cardamom
+    grams: 2
+    milliliters: 4.92892
+    fdcId: 170919
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tsp ground cinnamon
+    quantity: 1
+    unit: tsp
+    item: ground cinnamon
+    grams: 2.6
+    milliliters: 4.92892
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1/2 tsp ground coriander seed
+    quantity: 0.5
+    unit: tsp
+    item: ground coriander seed
+    grams: 0.9
+    milliliters: 2.46446
+    fdcId: 92006194
+    matchConfidence: high
+    cooking: fried
+  - raw: 1/2 tsp ground cloves
+    quantity: 0.5
+    unit: tsp
+    item: ground cloves
+    grams: 1.1
+    milliliters: 2.46446
+    fdcId: 171321
+    matchConfidence: medium
+    cooking: fried
+  - raw: 2 tsp curry powder
+    quantity: 2
+    unit: tsp
+    item: curry powder
+    grams: 4
+    milliliters: 9.85784
+    fdcId: 170924
+    matchConfidence: medium
+    cooking: fried
+  - raw: 15 g coriander, fresh
+    quantity: 15
+    unit: g
+    item: coriander
+    note: fresh
+    grams: 15
+    fdcId: 84003192
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp salt
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 200 ml water
+    quantity: 200
+    unit: ml
+    item: water
+    grams: 200.3
+    milliliters: 200
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 358
+    energyKj: 1500
+    protein_g: 4.3
+    fat_g: 29.8
+    satFat_g: 8.4
+    carbs_g: 22.4
+    fiber_g: 6.9
+    sugar_g: 13.9
+    sodium_mg: 711
+    availableCarb_g: 15.5
+  glycemic:
+    gi: 58
+    gl: 9
+    giBand: medium
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: C
+    points: 4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.22
+  balance:
+    score: 3
+    band: low
+    nrf: 20.6
+    nr: 40.8
+    lim: 20.3
+    penalties:
+      satFat: 11.7
+      freeSugar: 0
+      sodium: 8.6
+    coverage: 1
+    energySources:
+      - name: "sunflower oil"
+        pct: 31
+      - name: "extra virgin olive oil"
+        pct: 25
+      - name: "fresh beetroot"
+        pct: 21
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 59
+    vitE: 46
+    folate: 37
+    copper: 28
+    vitK: 18
+    iron: 17
+    magnesium: 15
+    potassium: 15
+    vitC: 12
+    vitB6: 11
+  processing:
+    minimallyProcessedPct: 83.3
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 11.554
+    ratios:
+      oligos: 10.146
+      fructose: 2.528
+      polyols: 0.288
+      lactose: 0
+    perServing:
+      fructan_g: 1.866
+      gos_g: 0.184
+      excessFructose_g: 0.379
+      lactose_g: 0
+      sorbitol_g: 0.058
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Clean the beetroot and cut it into strips about 0.5 cm thick. Put them in a bowl and set aside.
+2. Finely chop the red onion, the onion, the garlic, the ginger and the tomato.
+3. In a small bowl, mix the salt, cardamom, cloves, cinnamon, ground coriander and curry powder. In another bowl, mix 200 ml water with the coconut milk.
+4. Heat the sunflower oil and the olive oil in a pan, add both onions and fry for 1 minute, stirring constantly. Lower the heat, add the garlic, ginger and tomato, and fry for another half minute.
+5. Add the beetroot and fry for 1 minute, stirring. Sprinkle over the spice mix and fry for another minute to release the aromas.
+6. Pour in the coconut milk and water, stir and bring to the boil. Turn the heat to low and simmer for 6–8 minutes, stirring occasionally, or until the beetroot is tender.
+7. Take off the heat, taste and add more salt if needed. Finally, stir in the finely chopped fresh coriander. Serve with brown rice or wholemeal naan.

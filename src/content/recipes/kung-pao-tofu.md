@@ -1,0 +1,283 @@
+---
+title: Kung Pao Tofu
+description: Crisp cornstarch-coated tofu tossed in a hot wok with red pepper, peanuts, garlic, ginger and chilli in a glossy soy and rice-vinegar glaze.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13574_1788645777997_kung-pao-tofu-wok_d4cff230.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13574-kung-pao-tofu-wokban-20-perces-azsiai-vacsora
+author: Kifli Kukták
+servings: 2
+prepTime: PT10M
+cookTime: PT10M
+totalTime: PT20M
+cuisine: Chinese
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 400 g firm tofu
+    group: Main ingredients
+    quantity: 400
+    unit: g
+    item: firm tofu
+    grams: 400
+    fdcId: 172475
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 red bell pepper
+    group: Main ingredients
+    quantity: 1
+    item: red bell pepper
+    grams: 150
+    fdcId: 2258590
+    matchConfidence: high
+    cooking: fried
+  - raw: 3 spring onions
+    group: Main ingredients
+    quantity: 3
+    item: spring onions
+    grams: 45
+    fdcId: 170005
+    matchConfidence: high
+    cooking: fried
+  - raw: 50 g unsalted peanuts
+    group: Main ingredients
+    quantity: 50
+    unit: g
+    item: unsalted peanuts
+    grams: 50
+    fdcId: 88078982
+    matchConfidence: high
+    cooking: fried
+  - raw: 3 cloves garlic
+    group: Sauce and aromatics
+    quantity: 3
+    unit: cloves
+    item: garlic
+    grams: 9
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 15 g fresh ginger
+    group: Sauce and aromatics
+    quantity: 15
+    unit: g
+    item: fresh ginger
+    grams: 15
+    fdcId: 169231
+    matchConfidence: high
+    cooking: fried
+  - raw: 40 ml low-sodium soy sauce
+    group: Sauce and aromatics
+    quantity: 40
+    unit: ml
+    item: low-sodium soy sauce
+    grams: 36.5
+    milliliters: 40
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: fried
+  - raw: 20 ml rice vinegar
+    group: Sauce and aromatics
+    quantity: 20
+    unit: ml
+    item: rice vinegar
+    grams: 20
+    milliliters: 20
+    fdcId: 81017016
+    matchConfidence: high
+    cooking: fried
+  - raw: 15 g honey
+    group: Sauce and aromatics
+    quantity: 15
+    unit: g
+    item: honey
+    grams: 15
+    fdcId: 169640
+    matchConfidence: high
+    cooking: fried
+  - raw: 25 g cornstarch
+    group: Sauce and aromatics
+    quantity: 25
+    unit: g
+    item: cornstarch
+    grams: 25
+    fdcId: 169698
+    matchConfidence: high
+    cooking: fried
+  - raw: 30 ml sunflower oil
+    group: Sauce and aromatics
+    quantity: 30
+    unit: ml
+    item: sunflower oil
+    grams: 27.6
+    milliliters: 30
+    fdcId: 81014026
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tsp chilli flakes
+    group: Sauce and aromatics
+    quantity: 1
+    unit: tsp
+    item: chilli flakes
+    grams: 1.8
+    milliliters: 4.92892
+    fdcId: 170932
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 tsp sesame oil
+    group: To finish
+    quantity: 2
+    unit: tsp
+    item: sesame oil
+    grams: 9.1
+    milliliters: 9.85784
+    fdcId: 171016
+    matchConfidence: high
+    cooking: raw
+  - raw: 50 ml water
+    group: Sauce and aromatics
+    quantity: 50
+    unit: ml
+    item: water
+    grams: 50.1
+    milliliters: 50
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: fried
+nutrition:
+  perServing:
+    energyKcal: 668
+    energyKj: 2795
+    protein_g: 41.6
+    fat_g: 42.6
+    satFat_g: 6.1
+    carbs_g: 39.6
+    fiber_g: 8.5
+    sugar_g: 13.2
+    sodium_mg: 697
+    availableCarb_g: 30.3
+  glycemic:
+    gi: 33
+    gl: 10
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 20
+  nutriScore:
+    grade: A
+    points: -1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.3
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.43
+  balance:
+    score: 7
+    band: high
+    nrf: 63.4
+    nr: 74.3
+    lim: 10.9
+    penalties:
+      satFat: 4.5
+      freeSugar: 1.8
+      sodium: 4.5
+    coverage: 1
+    energySources:
+      - name: "firm tofu"
+        pct: 43
+      - name: "sunflower oil"
+        pct: 18
+      - name: "unsalted peanuts"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 122
+    calcium: 108
+    vitC: 107
+    copper: 96
+    selenium: 66
+    vitE: 53
+    vitK: 43
+    magnesium: 43
+    iron: 38
+    phosphorus: 36
+    thiamin: 33
+    zinc: 33
+    vitB6: 30
+    riboflavin: 29
+    folate: 26
+    potassium: 19
+    vitA: 14
+    niacin: 12
+    pantothenicAcid: 12
+  processing:
+    minimallyProcessedPct: 55.3
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 13.422
+    ratios:
+      oligos: 11.86
+      fructose: 2.972
+      polyols: 0.151
+      lactose: 0
+    perServing:
+      fructan_g: 2.172
+      gos_g: 0.421
+      excessFructose_g: 0.446
+      lactose_g: 0
+      sorbitol_g: 0.03
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Drain the tofu, press out the excess moisture with kitchen paper and cut into 2 cm cubes. Toss them in a bowl with 20 g of the cornstarch for an even, thin coating.
+2. Cut the red pepper into bite-sized pieces. Slice the spring onions, keeping the white and green parts separate. Finely chop the garlic and the fresh ginger.
+3. Mix the sauce in a small bowl: combine the soy sauce, rice vinegar, honey, 50 ml water and the remaining 5 g of cornstarch until smooth.
+4. Heat a wok over high heat with half of the sunflower oil. Add the coated tofu and fry for about 5–6 minutes until crisp and golden on all sides. Lift out onto a plate.
+5. Pour the remaining oil into the wok. Add the garlic, ginger, the white parts of the spring onions and the chilli flakes and stir-fry for 30 seconds until fragrant.
+6. Add the red pepper and the peanuts and stir-fry over high heat, tossing constantly, for 2–3 minutes so the pepper stays crisp.
+7. Return the crisp tofu to the wok and pour in the sauce. Toss well: the starch thickens the sauce within a minute into a glossy glaze that coats everything.
+8. Turn off the heat, drizzle with the sesame oil and scatter with the reserved green spring onion. Serve at once on its own or with freshly steamed brown rice.
+
+## Tips
+
+- Press the tofu well under a weight before frying: the drier its surface, the crisper the starch coating gets in the wok.
+- If you like it extra hot, fry a few Sichuan peppercorns with the garlic for an authentic aroma.

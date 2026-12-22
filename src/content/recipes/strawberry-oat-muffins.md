@@ -1,0 +1,193 @@
+---
+title: Strawberry Oat Muffins
+description: Light breakfast muffins of oats and whole-grain spelt flour with fresh strawberries, sweetened with honey.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_11808_1777029121550_strawberry-oat-muffins_c418ccf8.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/11808-epres-zabpelyhes-muffin-egeszseges-reggeli
+author: Kifli Kukták
+servings: 12
+prepTime: PT15M
+cookTime: PT30M
+totalTime: PT45M
+cuisine: International
+course: Snack
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 80 g rolled oats
+    group: Main ingredients
+    quantity: 80
+    unit: g
+    item: rolled oats
+    grams: 80
+    fdcId: 89000153
+    matchConfidence: high
+    cooking: baked
+  - raw: 150 g whole-grain spelt flour
+    group: Main ingredients
+    quantity: 150
+    unit: g
+    item: whole-grain spelt flour
+    grams: 150
+    fdcId: 91003786
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 eggs
+    group: Main ingredients
+    quantity: 2
+    item: eggs
+    grams: 100
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 40 g honey
+    group: Main ingredients
+    quantity: 40
+    unit: g
+    item: honey
+    grams: 40
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tsp baking powder
+    group: Main ingredients
+    quantity: 2
+    unit: tsp
+    item: baking powder
+    grams: 8
+    milliliters: 9.85784
+    fdcId: 172804
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp vanilla extract
+    group: Main ingredients
+    quantity: 1
+    unit: tsp
+    item: vanilla extract
+    grams: 4
+    milliliters: 4.92892
+    fdcId: 173471
+    matchConfidence: high
+    cooking: baked
+  - raw: 100 g fresh strawberries
+    group: Main ingredients
+    quantity: 100
+    unit: g
+    item: fresh strawberries
+    grams: 100
+    fdcId: 167762
+    matchConfidence: high
+    cooking: baked
+  - raw: 170 ml still water
+    group: Main ingredients
+    quantity: 170
+    unit: ml
+    item: still water
+    grams: 170.3
+    milliliters: 170
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 96
+    energyKj: 400
+    protein_g: 3.5
+    fat_g: 1.7
+    satFat_g: 0.4
+    carbs_g: 17.4
+    fiber_g: 2
+    sugar_g: 3.4
+    sodium_mg: 65
+    availableCarb_g: 15.4
+  glycemic:
+    gi: 58
+    gl: 9
+    giBand: medium
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 47
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.1
+    band: neutral
+    method: fii v5
+  balance:
+    score: 4
+    band: low
+    nrf: 31.5
+    nr: 42.3
+    lim: 10.7
+    penalties:
+      satFat: 2.1
+      freeSugar: 5.7
+      sodium: 3
+    coverage: 1
+    energySources:
+      - name: "whole-grain spelt flour"
+        pct: 46
+      - name: "rolled oats"
+        pct: 27
+      - name: "eggs"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.773
+    ratios:
+      oligos: 0.728
+      fructose: 1.409
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.144
+      gos_g: 0.074
+      excessFructose_g: 0.211
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Preheat the oven to 195–200 °C and line a 12-hole muffin tin with paper cases.
+2. In a large bowl, mix the oats, flour, eggs, honey, water, baking powder and vanilla extract. Cut the strawberries into small cubes and gently fold them into the batter.
+3. Fill the paper cases about two-thirds full. Bake the muffins at 195–200 °C for 25–30 minutes.
+4. Let the muffins cool in the tin for about 15 minutes, then lift them out and let them cool completely on a rack.
+
+## Tips
+
+- Serve with a little Greek yogurt or fresh fruit.

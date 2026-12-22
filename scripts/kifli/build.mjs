@@ -74,7 +74,8 @@ function buildRecipe(id, engine, existing, claimed, today, foodById) {
     imageUrl: raw.image ?? '',
     sourceName: 'kifli.hu',
     sourceUrl: raw.link,
-    sourceKcalPerServing: sourceKcal(raw, addLib.clampServings(Number(en.servings))),
+    // en.sourceKcal false: the source's figure is not per serving (e.g. a whole batch), so it is not shown.
+    sourceKcalPerServing: en.sourceKcal === false ? null : sourceKcal(raw, addLib.clampServings(Number(en.servings))),
   };
   const r = compileRecipe(en, form, engine, foodById, { createdAt: pick.createdAt ?? today, replaces: !!pick.replaces, today });
   const { draft } = r;

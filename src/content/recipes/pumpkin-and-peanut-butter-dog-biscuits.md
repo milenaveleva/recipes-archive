@@ -1,0 +1,170 @@
+---
+title: Pumpkin and Peanut Butter Dog Biscuits
+description: "Crunchy homemade dog biscuits from pumpkin purée, oat flour and peanut butter: a treat for dogs, not food for people. The nutrition scores on this page are human-diet estimates and do not describe a dog's needs."
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13151_1787122860890_pumpkin-peanut-butter-dog-biscuits_55a97f58.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13151-hazi-kutyakeksz-suetotoekkel-es-mogyorovajjal-egeszseges-jutalomfalat
+author: Kifli Kukták
+servings: 30
+prepTime: PT15M
+totalTime: PT15M
+cuisine: International
+course: Snack
+lists:
+  - Kifli favourites
+  - For Dogs
+ingredients:
+  - raw: 140 g oat flour
+    group: For the biscuit dough
+    quantity: 140
+    unit: g
+    item: oat flour
+    grams: 140
+    fdcId: 89030190
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 egg
+    group: For the biscuit dough
+    quantity: 1
+    item: egg
+    grams: 50
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 60 g pumpkin purée
+    group: For the biscuit dough
+    quantity: 60
+    unit: g
+    item: pumpkin purée
+    grams: 60
+    fdcId: 168450
+    matchConfidence: high
+    cooking: baked
+  - raw: 20 g natural peanut butter
+    group: For the biscuit dough
+    quantity: 20
+    unit: g
+    item: natural peanut butter
+    grams: 20
+    fdcId: 172470
+    matchConfidence: medium
+    cooking: baked
+  - raw: ½ tsp ground cinnamon
+    group: Spices
+    quantity: 0.5
+    unit: tsp
+    item: ground cinnamon
+    grams: 1.3
+    milliliters: 2.46446
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 25
+    energyKj: 106
+    protein_g: 1
+    fat_g: 0.8
+    satFat_g: 0.2
+    carbs_g: 3.8
+    fiber_g: 0.5
+    sugar_g: 0.2
+    sodium_mg: 3
+    availableCarb_g: 3.2
+  glycemic:
+    gi: 59
+    gl: 2
+    giBand: medium
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 3
+  nutriScore:
+    grade: A
+    points: -2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.2
+    band: neutral
+    method: fii v5
+  balance:
+    score: 6
+    band: moderate
+    nrf: 43.1
+    nr: 47.2
+    lim: 4.1
+    penalties:
+      satFat: 3.6
+      freeSugar: 0
+      sodium: 0.5
+    coverage: 1
+    energySources:
+      - name: "oat flour"
+        pct: 72
+      - name: "natural peanut butter"
+        pct: 16
+      - name: "egg"
+        pct: 9
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  processing:
+    minimallyProcessedPct: 97.3
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.179
+    ratios:
+      oligos: 0.131
+      fructose: 0
+      polyols: 0.095
+      lactose: 0
+    perServing:
+      fructan_g: 0.023
+      gos_g: 0.015
+      excessFructose_g: 0
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0.019
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
+---
+
+## Method
+
+1. Preheat the oven to 180 °C and line a baking tray with baking paper.
+2. In a bowl, mix the pumpkin purée, egg and peanut butter until smooth and even.
+3. Add the oat flour and the cinnamon, then knead into an even, firm dough that is not sticky.
+4. On a lightly floured surface, roll the dough out to about 4 mm thick and cut out shapes of your choice (bones or paws, for example).
+5. Place the biscuits on the prepared tray and bake in the preheated oven for about 30 minutes, until golden brown and firm.
+6. Let the biscuits cool completely, then store them in an airtight container.
+
+## Tips
+
+- Make sure the peanut butter is made from 100 % peanuts with no added sugar, salt or xylitol (birch sugar). In a well-sealed container the biscuits stay fresh and crunchy for weeks.

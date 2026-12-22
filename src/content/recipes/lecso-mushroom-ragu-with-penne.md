@@ -1,0 +1,247 @@
+---
+title: Lecsó Mushroom Ragù with Penne
+description: A seasonal pepper, tomato and brown mushroom ragù in the style of Hungarian lecsó, tossed with whole-wheat penne and fresh parsley.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13060_1785045769024_mushroom-lecho-pasta_c4844bb8.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13060-lecsos-gombas-ragu-tesztaval-szezonalis-nyari-kedvenc
+author: Kifli Kukták
+servings: 4
+prepTime: PT10M
+cookTime: PT15M
+totalTime: PT25M
+cuisine: Hungarian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 300 g cremini mushrooms
+    group: Ingredients
+    quantity: 300
+    unit: g
+    item: cremini mushrooms
+    grams: 300
+    fdcId: 168434
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 Hungarian wax peppers
+    group: Ingredients
+    quantity: 2
+    item: Hungarian wax peppers
+    grams: 200
+    fdcId: 168578
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 tomatoes
+    group: Ingredients
+    quantity: 2
+    item: tomatoes
+    grams: 240
+    fdcId: 170457
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 onion
+    group: Ingredients
+    quantity: 1
+    item: onion
+    grams: 110
+    fdcId: 170000
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 cloves garlic
+    group: Ingredients
+    quantity: 2
+    unit: cloves
+    item: garlic
+    grams: 6
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tbsp sweet paprika
+    group: Ingredients
+    quantity: 1
+    unit: tbsp
+    item: sweet paprika
+    grams: 6.8
+    milliliters: 14.7868
+    fdcId: 171329
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 320 g whole-wheat penne, dry
+    group: Ingredients
+    quantity: 320
+    unit: g
+    item: whole-wheat penne
+    note: dry
+    grams: 320
+    fdcId: 169738
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 tbsp extra virgin olive oil
+    group: Ingredients
+    quantity: 2
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tsp salt
+    group: Ingredients
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: ½ tsp black pepper
+    group: Ingredients
+    quantity: 0.5
+    unit: tsp
+    item: black pepper
+    grams: 1.1
+    milliliters: 2.46446
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 10 g parsley, fresh
+    group: Ingredients
+    quantity: 10
+    unit: g
+    item: parsley
+    note: fresh
+    grams: 10
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 402
+    energyKj: 1683
+    protein_g: 14.6
+    fat_g: 9.8
+    satFat_g: 1.4
+    carbs_g: 71.8
+    fiber_g: 10.3
+    sugar_g: 8.2
+    sodium_mg: 586
+    availableCarb_g: 61.5
+  glycemic:
+    gi: 45
+    gl: 27
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 84
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.24
+  balance:
+    score: 6
+    band: moderate
+    nrf: 45.6
+    nr: 53.7
+    lim: 8.1
+    penalties:
+      satFat: 1.7
+      freeSugar: 0
+      sodium: 6.3
+    coverage: 1
+    energySources:
+      - name: "whole-wheat penne"
+        pct: 70
+      - name: "extra virgin olive oil"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 146
+    manganese: 120
+    copper: 94
+    vitC: 55
+    niacin: 51
+    vitK: 47
+    riboflavin: 43
+    vitB6: 37
+    pantothenicAcid: 32
+    zinc: 32
+    thiamin: 30
+    phosphorus: 29
+    magnesium: 28
+    folate: 21
+    iron: 19
+    vitE: 16
+    potassium: 16
+    vitA: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 8.93
+    ratios:
+      oligos: 6.577
+      fructose: 1.321
+      polyols: 3.385
+      lactose: 0
+    perServing:
+      fructan_g: 1.285
+      gos_g: 0.086
+      excessFructose_g: 0.198
+      lactose_g: 0
+      sorbitol_g: 0.094
+      mannitol_g: 1.259
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Prepare the vegetables: finely chop the onion and garlic, slice the mushrooms, and dice the wax peppers and tomatoes.
+2. Heat the olive oil in a deep frying pan. Add the onion and soften it over low heat until translucent. Add the crushed garlic and fry for 1 minute.
+3. Take the pan off the heat, sprinkle in the sweet paprika and stir well, then add the diced peppers and tomatoes. Return to the heat, season with salt and pepper and cook, covered, for 8–10 minutes until you have a juicy lecsó base.
+4. Add the sliced mushrooms to the lecsó base and cook uncovered over medium heat for another 6–8 minutes, until the mushrooms soften and the sauce thickens slightly.
+5. Meanwhile, cook the penne in plenty of salted boiling water until al dente, following the packet instructions, then drain, keeping back a ladleful of the cooking water.
+6. Stir the cooked pasta into the mushroom lecsó ragù (adding a little pasta water if needed for a saucier result), sprinkle with freshly chopped parsley and serve hot.
+
+## Tips
+
+- Grate a little Parmesan or smoked cheese on top when serving for an even richer flavour.

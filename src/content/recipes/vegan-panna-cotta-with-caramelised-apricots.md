@@ -1,0 +1,217 @@
+---
+title: Vegan Panna Cotta with Caramelised Apricots
+description: A vanilla coconut-milk panna cotta set with agar, topped with a smooth sauce of apricots caramelised in honey with star anise.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12865_1777233221730_vegan-panna-cotta-with-flambeed-apricots_0ebb31be.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12865-vegan-panna-cotta-flambirozott-sargabarackkal
+  kcalPerServing: 485
+author: Kifli Kukták
+servings: 4
+prepTime: PT35M
+cookTime: PT10M
+totalTime: PT45M
+cuisine: Italian
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 500 ml reduced-fat coconut milk
+    group: Panna cotta
+    quantity: 500
+    unit: ml
+    item: reduced-fat coconut milk
+    grams: 507.2
+    milliliters: 500
+    fdcId: 9000104
+    matchConfidence: high
+    cooking: boiled
+  - raw: 120 g honey
+    group: Panna cotta
+    quantity: 120
+    unit: g
+    item: honey
+    grams: 120
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 vanilla pod
+    group: Panna cotta
+    quantity: 1
+    item: vanilla pod
+    matchConfidence: none
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 2 g agar powder
+    group: Panna cotta
+    quantity: 2
+    unit: g
+    item: agar powder
+    grams: 2
+    fdcId: 170090
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tbsp lime juice
+    group: Panna cotta
+    quantity: 1
+    unit: tbsp
+    item: lime juice
+    grams: 15.1
+    milliliters: 14.7868
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 400 g fresh apricots
+    group: Apricot sauce
+    quantity: 400
+    unit: g
+    item: fresh apricots
+    grams: 400
+    fdcId: 171697
+    matchConfidence: high
+    cooking: fried
+    prep: blended
+  - raw: 4 tbsp honey
+    group: Apricot sauce
+    quantity: 4
+    unit: tbsp
+    item: honey
+    grams: 84.8
+    milliliters: 59.1472
+    fdcId: 169640
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 star anise
+    group: Apricot sauce
+    quantity: 1
+    item: star anise
+    grams: 13
+    fdcId: 88713412
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: fried
+  - raw: 1½ tbsp extra virgin olive oil
+    group: Apricot sauce
+    quantity: 1.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 20.3
+    milliliters: 22.1802
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: fresh lemon balm, to decorate
+    group: To decorate
+    item: fresh lemon balm
+    note: to decorate
+    grams: 2
+    fdcId: 173475
+    matchConfidence: high
+    cooking: raw
+    proxyOk: true
+nutrition:
+  perServing:
+    energyKcal: 351
+    energyKj: 1469
+    protein_g: 2.6
+    fat_g: 16.3
+    satFat_g: 10.3
+    carbs_g: 55.5
+    fiber_g: 2.2
+    sugar_g: 52.6
+    sodium_mg: 10
+    availableCarb_g: 53.3
+  glycemic:
+    gi: 56
+    gl: 30
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 96
+  nutriScore:
+    grade: C
+    points: 9
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.5
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -18.3
+    nr: 21.8
+    lim: 40.1
+    penalties:
+      satFat: 14.7
+      freeSugar: 25.3
+      sodium: 0.1
+    coverage: 1
+    energySources:
+      - name: "honey"
+        pct: 44
+      - name: "reduced-fat coconut milk"
+        pct: 28
+      - name: "fresh apricots"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 23
+    manganese: 23
+    iron: 14
+    vitE: 12
+    vitC: 10
+  processing:
+    minimallyProcessedPct: 71.5
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 19.021
+    ratios:
+      oligos: 1.65
+      fructose: 17.718
+      polyols: 0.478
+      lactose: 0
+    perServing:
+      fructan_g: 0.307
+      gos_g: 0.057
+      excessFructose_g: 2.658
+      lactose_g: 0
+      sorbitol_g: 0.096
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Mix the coconut milk with the 120 g honey and the agar in a saucepan.
+2. Split the vanilla pod lengthways, scrape out the seeds and add both seeds and pod to the coconut milk. Bring to the boil, then turn off the heat and leave to infuse for 20 minutes. Bring back to the boil for 1 minute so the agar dissolves, stir in the lime juice, remove the vanilla pod and pour into glasses. Leave to cool and set.
+3. Halve the apricots and place them cut side down in a frying pan. Add the star anise and drizzle with the 4 tbsp honey.
+4. When the honey is bubbling, add the olive oil.
+5. Let the apricots cook in the pan for about 2 more minutes, until caramelised.
+6. Remove the star anise, then blend the apricots with the pan juices in a blender until smooth.
+7. Pour the apricot sauce over the set panna cotta and decorate with fresh lemon balm.

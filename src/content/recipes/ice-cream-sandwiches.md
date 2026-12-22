@@ -1,0 +1,147 @@
+---
+title: Ice Cream Sandwiches
+description: Vanilla ice cream pressed between two chocolate chip cookies and rolled in grated dark chocolate, ready in ten minutes.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12588_1777220666454_ice-cream-sandwich-with-chocolate_a0979aec.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12588-fagylaltos-szendvics-villamgyors-nyari-husito
+author: Kifli Kukták
+servings: 4
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 16 chocolate chip oat cookies (about 160 g)
+    group: Ingredients
+    quantity: 16
+    item: chocolate chip oat cookies
+    note: about 160 g
+    grams: 160
+    fdcId: 9000147
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+  - raw: 8 tbsp vanilla ice cream (about 160 g)
+    group: Ingredients
+    quantity: 8
+    unit: tbsp
+    item: vanilla ice cream
+    note: about 160 g
+    grams: 160
+    milliliters: 118.2944
+    fdcId: 86000483
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+  - raw: 100 g dark chocolate
+    group: Ingredients
+    quantity: 100
+    unit: g
+    item: dark chocolate
+    grams: 100
+    fdcId: 170273
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 410
+    energyKj: 1715
+    protein_g: 7.7
+    fat_g: 28.9
+    satFat_g: 12.4
+    carbs_g: 30.9
+    fiber_g: 6.7
+    sugar_g: 13.2
+    sodium_mg: 56
+    availableCarb_g: 24.2
+  glycemic:
+    gi: 52
+    gl: 12
+    giBand: low
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 36
+  nutriScore:
+    grade: D
+    points: 13
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.7
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: 7.3
+    nr: 28.7
+    lim: 21.4
+    penalties:
+      satFat: 15.2
+      freeSugar: 5.7
+      sodium: 0.6
+    coverage: 1
+    energySources:
+      - name: "chocolate chip oat cookies"
+        pct: 49
+      - name: "dark chocolate"
+        pct: 36
+      - name: "vanilla ice cream"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 49
+    magnesium: 28
+    iron: 25
+    manganese: 21
+  processing:
+    minimallyProcessedPct: 14.7
+    ultraProcessedPct: 36.5
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.749
+    ratios:
+      oligos: 0.337
+      fructose: 0
+      polyols: 0
+      lactose: 1.58
+    perServing:
+      fructan_g: 0.054
+      gos_g: 0.048
+      excessFructose_g: 0
+      lactose_g: 1.58
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Grate the dark chocolate or chop it finely with a sharp knife.
+2. Put a generous tablespoon of ice cream on the flat side of a cookie, cover with another cookie and press gently together to make a sandwich.
+3. Smooth the sides of the sandwich, where the ice cream shows, with a spoon, then roll them in the chopped dark chocolate. Serve straight away, or put them in the freezer for a short while.
+
+## Tips
+
+- Try other ice cream flavours too, such as strawberry or chocolate.

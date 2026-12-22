@@ -1,0 +1,178 @@
+---
+title: Homemade Instant Porridge with Fruit and Chocolate
+description: A make-ahead porridge mix of fine oats, cashews, dark chocolate, coconut milk powder and freeze-dried fruit; just add hot water.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12715_1777226359633_homemade-instant-oatmeal-porridge-with-freeze-dried-fruit-an_4d6b1604.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12715-hazi-instant-kasa-gyuemoelccsel-es-csokoladeval
+author: Kifli Kukták
+servings: 4
+prepTime: PT10M
+totalTime: PT10M
+cuisine: International
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 200 g fine rolled oats
+    group: Ingredients
+    quantity: 200
+    unit: g
+    item: fine rolled oats
+    grams: 200
+    fdcId: 89000153
+    matchConfidence: high
+    cooking: raw
+  - raw: 20 g cashews
+    group: Ingredients
+    quantity: 20
+    unit: g
+    item: cashews
+    grams: 20
+    fdcId: 170162
+    matchConfidence: high
+    cooking: raw
+  - raw: 40 g dark chocolate
+    group: Ingredients
+    quantity: 40
+    unit: g
+    item: dark chocolate
+    grams: 40
+    fdcId: 170273
+    matchConfidence: high
+    cooking: raw
+  - raw: 60 g coconut milk powder
+    group: Ingredients
+    quantity: 60
+    unit: g
+    item: coconut milk powder
+    grams: 60
+    fdcId: 170170
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+  - raw: 30 g freeze-dried fruit (e.g. mango and banana)
+    group: Ingredients
+    quantity: 30
+    unit: g
+    item: freeze-dried fruit
+    note: e.g. mango and banana
+    grams: 30
+    fdcId: 173945
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+  - raw: hot water, to serve
+    group: Ingredients
+    item: hot water
+    note: to serve
+    grams: 0
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 403
+    energyKj: 1688
+    protein_g: 9.8
+    fat_g: 19.9
+    satFat_g: 12.1
+    carbs_g: 51.3
+    fiber_g: 9.4
+    sugar_g: 7.9
+    sodium_mg: 9
+    availableCarb_g: 41.8
+  glycemic:
+    gi: 56
+    gl: 23
+    giBand: medium
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 83
+  nutriScore:
+    grade: D
+    points: 12
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.3
+    band: neutral
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 15.4
+    nr: 31.7
+    lim: 16.3
+    penalties:
+      satFat: 15
+      freeSugar: 1.2
+      sodium: 0.1
+    coverage: 1
+    energySources:
+      - name: "fine rolled oats"
+        pct: 47
+      - name: "coconut milk powder"
+        pct: 25
+      - name: "dark chocolate"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 48
+    manganese: 32
+    magnesium: 31
+    iron: 25
+    potassium: 11
+  processing:
+    minimallyProcessedPct: 85.2
+    ultraProcessedPct: 14.8
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 2.779
+    ratios:
+      oligos: 2.526
+      fructose: 0
+      polyols: 0.506
+      lactose: 0
+    perServing:
+      fructan_g: 0.393
+      gos_g: 0.315
+      excessFructose_g: 0
+      lactose_g: 0
+      sorbitol_g: 0.101
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Chop or break the cashews, the dark chocolate and the freeze-dried fruit into small pieces.
+2. Mix the oats, the coconut milk powder, the chopped chocolate, the nuts and the fruit thoroughly in a bowl.
+3. Store the mix in an airtight jar or box.
+4. To serve, take out one portion, pour over hot water to taste, stir and leave to stand for 2–3 minutes until the oats soften.
+
+## Tips
+
+- Stir in chia or hemp seeds for extra fibre.

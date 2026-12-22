@@ -1,0 +1,273 @@
+---
+title: Salmon Tacos with Red Cabbage Slaw
+description: Smoky pan-seared salmon cubes in warm whole-wheat tortillas with a coriander-garlic yogurt sauce, lime red cabbage slaw, sweetcorn and chilli.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13262_1787652166963_grilled-salmon-fish-tacos_d0ab3dd1.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13262-grillezett-lazacos-taco-kaposztasalataval
+author: Kifli Kukták
+servings: 2
+prepTime: PT15M
+cookTime: PT10M
+totalTime: PT25M
+cuisine: Mexican
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 400 g skin-on salmon fillet (about 370 g without skin)
+    group: Ingredients
+    quantity: 400
+    unit: g
+    item: skin-on salmon fillet
+    note: about 370 g without skin
+    grams: 370
+    fdcId: 175167
+    matchConfidence: high
+    cooking: fried
+  - raw: ⅓ tsp smoked paprika
+    group: Ingredients
+    quantity: 0.333
+    unit: tsp
+    item: smoked paprika
+    grams: 0.8
+    milliliters: 1.64133036
+    fdcId: 9000108
+    matchConfidence: medium
+    cooking: fried
+  - raw: ⅓ tsp garlic granules
+    group: Ingredients
+    quantity: 0.333
+    unit: tsp
+    item: garlic granules
+    grams: 1.1
+    milliliters: 1.64133036
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tsp extra virgin olive oil
+    group: Ingredients
+    quantity: 1
+    unit: tsp
+    item: extra virgin olive oil
+    grams: 4.5
+    milliliters: 4.92892
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 pinch salt
+    group: Ingredients
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: fried
+  - raw: 100 g red cabbage
+    group: Ingredients
+    quantity: 100
+    unit: g
+    item: red cabbage
+    grams: 100
+    fdcId: 169977
+    matchConfidence: high
+    cooking: raw
+  - raw: 160 g Greek yogurt
+    group: Ingredients
+    quantity: 160
+    unit: g
+    item: Greek yogurt
+    grams: 160
+    fdcId: 171304
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 clove garlic
+    group: Ingredients
+    quantity: 1
+    unit: clove
+    item: garlic
+    grams: 3
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: 20 g coriander, fresh
+    group: Ingredients
+    quantity: 20
+    unit: g
+    item: coriander
+    note: fresh
+    grams: 20
+    fdcId: 84003192
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 limes (about 60 ml juice)
+    group: Ingredients
+    quantity: 2
+    item: limes
+    note: about 60 ml juice
+    grams: 60
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+  - raw: 4 small whole-wheat tortillas
+    group: Ingredients
+    quantity: 4
+    unit: small
+    item: whole-wheat tortillas
+    grams: 160
+    fdcId: 174081
+    matchConfidence: high
+    cooking: baked
+  - raw: 50 g canned sweetcorn, drained
+    group: Ingredients
+    quantity: 50
+    unit: g
+    item: canned sweetcorn
+    note: drained
+    grams: 50
+    fdcId: 168397
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 red chilli
+    group: Ingredients
+    quantity: 1
+    item: red chilli
+    grams: 15
+    fdcId: 88143836
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 845
+    energyKj: 3534
+    protein_g: 54.7
+    fat_g: 47
+    satFat_g: 13.1
+    carbs_g: 50.9
+    fiber_g: 10
+    sugar_g: 8.8
+    sodium_mg: 767
+    availableCarb_g: 40.9
+  glycemic:
+    gi: 39
+    gl: 16
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 7
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.18
+  balance:
+    score: 5
+    band: moderate
+    nrf: 32
+    nr: 44.1
+    lim: 12.1
+    penalties:
+      satFat: 7.7
+      freeSugar: 0.4
+      sodium: 3.9
+    coverage: 1
+    energySources:
+      - name: "skin-on salmon fillet"
+        pct: 46
+      - name: "whole-wheat tortillas"
+        pct: 29
+      - name: "Greek yogurt"
+        pct: 9
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB12: 212
+    selenium: 150
+    niacin: 129
+    vitB6: 90
+    thiamin: 89
+    vitD: 81
+    phosphorus: 70
+    riboflavin: 63
+    pantothenicAcid: 55
+    vitC: 52
+    vitE: 49
+    folate: 48
+    vitK: 47
+    copper: 41
+    choline: 34
+    magnesium: 34
+    potassium: 27
+    zinc: 27
+    calcium: 25
+    iron: 21
+    vitA: 18
+    manganese: 11
+  processing:
+    minimallyProcessedPct: 68.7
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 5.58
+    ratios:
+      oligos: 4.132
+      fructose: 0.056
+      polyols: 0.754
+      lactose: 2.086
+    perServing:
+      fructan_g: 0.769
+      gos_g: 0.194
+      excessFructose_g: 0.008
+      lactose_g: 2.086
+      sorbitol_g: 0.151
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Mix the Greek yogurt with the finely chopped coriander, the crushed garlic and a pinch of salt.
+2. Slice the red cabbage into thin strips and put it in a bowl. Add 2 tbsp of the yogurt dip, a few fresh coriander leaves and the juice of one lime, season with salt and toss.
+3. Remove the skin from the salmon and cut the flesh into large cubes. Put them in a bowl, sprinkle with salt, garlic granules and smoked paprika, drizzle with the olive oil and toss.
+4. Heat a pan and sear the salmon cubes until golden and juicy on all sides.
+5. Warm the small tortillas on both sides in a dry pan. Spread them with the rest of the yogurt dip, pile on the red cabbage slaw and divide the seared salmon between them.
+6. Sprinkle with the sweetcorn, sliced chilli and fresh coriander leaves, finish with a squeeze of fresh lime juice and serve straight away.
+
+## Tips
+
+- You can also thread the salmon onto skewers and cook it on an outdoor or contact grill for an even smokier flavour.

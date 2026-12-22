@@ -1,0 +1,259 @@
+---
+title: Apple Slice with Thyme and Coconut Crumble
+description: A shortcrust apple slice spread with orange fruit spread, filled with thyme-scented apples and topped with a coconut crumble.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12458_1777214876557_apple-thyme-tart-with-coconut-crumble_0ed885e8.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12458-almas-pite-kakukkfuvel-es-kokuszos-morzsaval
+author: Kifli Kukták
+servings: 12
+prepTime: PT1H30M
+cookTime: PT45M
+totalTime: PT2H15M
+cuisine: Hungarian
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 300 g whole-wheat flour (200 g for the pastry, 100 g for the crumble)
+    group: Pastry and crumble
+    quantity: 300
+    unit: g
+    item: whole-wheat flour
+    note: 200 g for the pastry, 100 g for the crumble
+    grams: 300
+    fdcId: 790085
+    matchConfidence: high
+    cooking: baked
+  - raw: 15 tbsp extra virgin olive oil (8½ tbsp for the pastry, 6½ tbsp for the crumble)
+    group: Pastry and crumble
+    quantity: 15
+    unit: tbsp
+    item: extra virgin olive oil
+    note: 8½ tbsp for the pastry, 6½ tbsp for the crumble
+    grams: 202.5
+    milliliters: 221.802
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 100 g potato starch (50 g for the pastry, 50 g for the crumble)
+    group: Pastry and crumble
+    quantity: 100
+    unit: g
+    item: potato starch
+    note: 50 g for the pastry, 50 g for the crumble
+    grams: 100
+    fdcId: 92005020
+    matchConfidence: high
+    cooking: baked
+  - raw: 100 g honey (50 g for the pastry, 50 g for the crumble)
+    group: Pastry and crumble
+    quantity: 100
+    unit: g
+    item: honey
+    note: 50 g for the pastry, 50 g for the crumble
+    grams: 100
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 egg yolk
+    group: Pastry and crumble
+    quantity: 1
+    item: egg yolk
+    grams: 17
+    fdcId: 172184
+    matchConfidence: high
+    cooking: baked
+  - raw: 50 g desiccated coconut
+    group: Pastry and crumble
+    quantity: 50
+    unit: g
+    item: desiccated coconut
+    grams: 50
+    fdcId: 170170
+    matchConfidence: medium
+    cooking: baked
+  - raw: 50 g whole-wheat flour, for the crumble
+    group: Pastry and crumble
+    quantity: 50
+    unit: g
+    item: whole-wheat flour
+    note: for the crumble
+    grams: 50
+    fdcId: 790085
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 kg apples
+    group: Filling
+    quantity: 1
+    unit: kg
+    item: apples
+    grams: 1000
+    fdcId: 171688
+    matchConfidence: high
+    cooking: baked
+  - raw: 150 g orange fruit spread, no added sugar
+    group: Filling
+    quantity: 150
+    unit: g
+    item: orange fruit spread
+    note: no added sugar
+    grams: 150
+    fdcId: 9000169
+    matchConfidence: medium
+    cooking: baked
+  - raw: 3 tbsp honey
+    group: Filling
+    quantity: 3
+    unit: tbsp
+    item: honey
+    grams: 63.6
+    milliliters: 44.3604
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tbsp thyme leaves, fresh
+    group: Filling
+    quantity: 1
+    unit: tbsp
+    item: thyme leaves
+    note: fresh
+    grams: 3
+    milliliters: 14.7868
+    fdcId: 173470
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 pinch salt
+    group: Pantry staples
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 tbsp ice-cold water
+    quantity: 2
+    unit: tbsp
+    item: ice-cold water
+    grams: 29.6
+    milliliters: 29.5736
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 425
+    energyKj: 1777
+    protein_g: 5.2
+    fat_g: 20.9
+    satFat_g: 5
+    carbs_g: 57.4
+    fiber_g: 5.8
+    sugar_g: 25.4
+    sodium_mg: 18
+    availableCarb_g: 50.9
+  glycemic:
+    gi: 60
+    gl: 30
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 74
+  nutriScore:
+    grade: C
+    points: 7
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.2
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.01
+  balance:
+    score: 2
+    band: poor
+    nrf: 15.9
+    nr: 29.6
+    lim: 13.7
+    penalties:
+      satFat: 5.9
+      freeSugar: 7.7
+      sodium: 0.2
+    coverage: 0.92
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 35
+      - name: "whole-wheat flour"
+        pct: 25
+      - name: "honey"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 53
+    vitC: 48
+    copper: 23
+    vitE: 19
+    selenium: 16
+    magnesium: 12
+    thiamin: 11
+    vitK: 10
+    niacin: 10
+    phosphorus: 10
+    zinc: 10
+  processing:
+    minimallyProcessedPct: 94.7
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 26.128
+    ratios:
+      oligos: 1.484
+      fructose: 23.995
+      polyols: 1.391
+      lactose: 0.001
+    perServing:
+      fructan_g: 0.337
+      gos_g: 0.108
+      excessFructose_g: 3.599
+      lactose_g: 0.001
+      sorbitol_g: 0.278
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. For the pastry, weigh out 200 g flour and 50 g starch, sift them together and stir in the salt. Add 8½ tbsp olive oil, 50 g honey, the egg yolk and 2 tbsp ice-cold water and bring together quickly. Shape into a ball, wrap in cling film and chill for at least an hour.
+2. Roll the rested pastry out on baking paper into a rectangle the size of your baking tin (about 25 × 35 cm). Prick it with a fork and chill for another 30 minutes.
+3. While the pastry chills, make the filling. Peel and quarter the apples, remove the cores and slice thinly. Mix with the 3 tbsp honey and the fresh thyme.
+4. Spread the chilled pastry base with the orange fruit spread, then spread the apple filling evenly over it.
+5. For the crumble, mix the remaining 100 g whole-wheat flour, the 50 g whole-wheat flour for the crumble, the remaining 50 g starch and the coconut. Add the remaining 6½ tbsp olive oil and 50 g honey and work together with your fingers or a fork until crumbly. Scatter over the pie.
+6. Bake in a fan oven preheated to 170 °C for about 45 minutes, until golden on top.

@@ -1,0 +1,175 @@
+---
+title: Quick Tuna Melt Toastie with Mozzarella
+description: Whole-wheat toasties filled with tuna, diced mozzarella, tomato and fresh basil, pressed until golden and melting.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12645_1777223312579_toasted-whole-grain-tuna-and-mozzarella-sandwiches_114da690.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12645-gyors-tonhalas-melegszendvics-mozzarellaval
+  kcalPerServing: 420
+author: Kifli Kukták
+servings: 2
+prepTime: PT10M
+cookTime: PT5M
+totalTime: PT15M
+cuisine: International
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 125 g mozzarella
+    quantity: 125
+    unit: g
+    item: mozzarella
+    grams: 125
+    fdcId: 96164820
+    matchConfidence: high
+    cooking: grilled
+  - raw: 2 tomatoes
+    quantity: 2
+    item: tomatoes
+    grams: 246
+    fdcId: 170457
+    matchConfidence: medium
+    cooking: grilled
+  - raw: 100 g canned tuna in water, drained
+    quantity: 100
+    unit: g
+    item: canned tuna in water
+    note: drained
+    grams: 100
+    fdcId: 173709
+    matchConfidence: medium
+    cooking: grilled
+  - raw: 4 slices whole-wheat sandwich bread
+    quantity: 4
+    item: slices whole-wheat sandwich bread
+    grams: 112
+    fdcId: 87003709
+    matchConfidence: high
+    cooking: grilled
+  - raw: 10 g basil, fresh
+    quantity: 10
+    unit: g
+    item: basil
+    note: fresh
+    grams: 10
+    fdcId: 172232
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 373
+    energyKj: 1560
+    protein_g: 29
+    fat_g: 13.9
+    satFat_g: 0.4
+    carbs_g: 36.3
+    fiber_g: 5.1
+    sugar_g: 5.8
+    sodium_mg: 451
+    availableCarb_g: 31.2
+  glycemic:
+    gi: 45
+    gl: 14
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 88
+  nutriScore:
+    grade: A
+    points: -3
+    category: general
+    version: "2023"
+    coverage: 0.78
+  inflammation:
+    score: -0.7
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 6
+    band: moderate
+    nrf: 41.9
+    nr: 48.7
+    lim: 6.8
+    penalties:
+      satFat: 0.6
+      freeSugar: 0.9
+      sodium: 5.3
+    coverage: 0.78
+    energySources:
+      - name: "mozzarella"
+        pct: 42
+      - name: "slices whole-wheat sandwich bread"
+        pct: 40
+      - name: "canned tuna in water"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 109
+    vitB12: 53
+    manganese: 51
+    niacin: 46
+    copper: 31
+    vitK: 26
+    vitB6: 24
+    calcium: 23
+    thiamin: 21
+    vitC: 19
+    iron: 19
+    magnesium: 17
+    phosphorus: 16
+    pantothenicAcid: 13
+    potassium: 13
+    zinc: 13
+  processing:
+    minimallyProcessedPct: 6.2
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 3.317
+    ratios:
+      oligos: 0.993
+      fructose: 2.608
+      polyols: 0
+      lactose: 0.424
+    perServing:
+      fructan_g: 0.174
+      gos_g: 0.121
+      excessFructose_g: 0.391
+      lactose_g: 0.424
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Preheat the sandwich press.
+2. Cut the mozzarella and tomatoes into small cubes. Drain the tuna.
+3. Spread the tuna, mozzarella and tomato evenly over two slices of whole-wheat bread.
+4. Scatter with fresh basil, then cover with the remaining two slices. Toast in the sandwich press until golden brown. Without a press, cook them in a frying pan over medium heat until the cheese has melted inside.
+
+## Tips
+
+- A few olives or capers make the toastie even more interesting.

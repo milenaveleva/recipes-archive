@@ -1,0 +1,239 @@
+---
+title: Skillet Sauerkraut Omelette with a Cheese Crust
+description: A quick skillet omelette of eggs poured over caraway-fried sauerkraut and spring onion, topped with cheese that crisps into a golden crust, served with a spoonful of sour cream.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_14616_1792267428928_hungarian-sauerkraut-and-egg-skillet-with-melted-cheese_4bc13fee.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/14616-serpenyos-kaposztas-tojaslepeny-sajtos-kereggel
+author: Kifli Kukták
+servings: 2
+prepTime: PT10M
+cookTime: PT10M
+totalTime: PT20M
+cuisine: Hungarian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 4 eggs
+    group: Main ingredients
+    quantity: 4
+    item: eggs
+    grams: 200
+    fdcId: 171287
+    matchConfidence: high
+    cooking: fried
+  - raw: 250 g sauerkraut, squeezed
+    group: Main ingredients
+    quantity: 250
+    unit: g
+    item: sauerkraut
+    note: squeezed
+    grams: 250
+    fdcId: 169279
+    matchConfidence: high
+    cooking: fried
+  - raw: 80 g Trappista cheese, grated
+    group: Main ingredients
+    quantity: 80
+    unit: g
+    item: Trappista cheese
+    note: grated
+    grams: 80
+    fdcId: 84002448
+    matchConfidence: medium
+    cooking: fried
+    proxyOk: true
+  - raw: 2 spring onions
+    group: Main ingredients
+    quantity: 2
+    item: spring onions
+    grams: 30
+    fdcId: 170005
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tbsp extra virgin olive oil
+    group: Pantry and spices
+    quantity: 1
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 1/2 tsp ground caraway
+    group: Pantry and spices
+    quantity: 0.5
+    unit: tsp
+    item: ground caraway
+    grams: 1.1
+    milliliters: 2.46446
+    fdcId: 170918
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1/2 tsp sweet paprika
+    group: Pantry and spices
+    quantity: 0.5
+    unit: tsp
+    item: sweet paprika
+    grams: 1.1
+    milliliters: 2.46446
+    fdcId: 171329
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 pinch fine salt
+    group: Pantry and spices
+    quantity: 1
+    unit: pinch
+    item: fine salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 pinch ground black pepper
+    group: Pantry and spices
+    quantity: 1
+    unit: pinch
+    item: ground black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: fried
+  - raw: 100 g plant-based sour cream
+    group: To serve
+    quantity: 100
+    unit: g
+    item: plant-based sour cream
+    grams: 100
+    fdcId: 82019693
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 401
+    energyKj: 1678
+    protein_g: 27
+    fat_g: 28.4
+    satFat_g: 11.1
+    carbs_g: 9.2
+    fiber_g: 4.8
+    sugar_g: 3.4
+    sodium_mg: 1425
+    availableCarb_g: 4.4
+  glycemic:
+    gi: 10
+    gl: 0
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: C
+    points: 5
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.6
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.01
+  balance:
+    score: 4
+    band: low
+    nrf: 27.5
+    nr: 56.8
+    lim: 29.3
+    penalties:
+      satFat: 13.9
+      freeSugar: 0
+      sodium: 15.4
+    coverage: 1
+    energySources:
+      - name: "eggs"
+        pct: 36
+      - name: "Trappista cheese"
+        pct: 36
+      - name: "extra virgin olive oil"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 69
+    riboflavin: 49
+    choline: 49
+    vitK: 46
+    vitB12: 46
+    phosphorus: 38
+    calcium: 34
+    copper: 31
+    zinc: 30
+    vitA: 29
+    pantothenicAcid: 29
+    vitC: 27
+    iron: 24
+    vitB6: 22
+    folate: 22
+    vitE: 17
+    manganese: 16
+    magnesium: 13
+    vitD: 12
+    potassium: 11
+  processing:
+    minimallyProcessedPct: 52.6
+    ultraProcessedPct: 5.6
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 4.569
+    ratios:
+      oligos: 4.275
+      fructose: 0.16
+      polyols: 0.338
+      lactose: 0.09
+    perServing:
+      fructan_g: 0.74
+      gos_g: 0.161
+      excessFructose_g: 0.024
+      lactose_g: 0.09
+      sorbitol_g: 0.068
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Taste the sauerkraut; if it is too salty or sour, rinse it in cold water. Squeeze out the excess liquid thoroughly and chop it into slightly shorter strands on a board.
+2. Slice the spring onions finely, keeping the green parts aside, and grate the cheese coarsely. Crack the eggs into a bowl, add a pinch of salt, freshly ground black pepper and the sweet paprika, and beat with a fork until frothy.
+3. Heat the olive oil in a medium (24–26 cm) frying pan over medium heat. Add the ground caraway and the white parts of the spring onion and fry for half a minute until fragrant.
+4. Add the squeezed sauerkraut and fry over medium-high heat for 4–5 minutes, until the moisture has evaporated and the edges of the cabbage are golden and toasty.
+5. Spread the sauerkraut evenly over the base of the pan. Pour over the beaten eggs, let them run between the strands, then sprinkle with most of the grated cheese. Lower the heat, cover with a lid and cook for 3–4 minutes until the omelette sets and the cheese melts.
+6. Carefully flip the omelette with a spatula, or put the pan under a hot grill for a few minutes, so the cheese layer crisps to a golden crust.
+7. Slide the hot omelette onto a plate, scatter with the reserved spring onion greens, and serve with cold, creamy sour cream. With fresh whole-grain sourdough it makes a hearty autumn breakfast.
+
+## Tips
+
+- Squeezing the sauerkraut is the key step: if it stays too wet it steams instead of browning. Drier strands caramelise beautifully in the caraway butter.

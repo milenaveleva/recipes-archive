@@ -1,0 +1,248 @@
+---
+title: Whole-Wheat Penne with Smoked Salmon and Yogurt Sauce
+description: Whole-wheat penne with carrots, cherry tomatoes and green olives simmered in stock, finished with yogurt, smoked salmon and parsley.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_11838_1777030568961_whole-grain-penne-with-smoked-salmon-and-yogurt-sauce_222c616e.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/11838-teljes-kiorlesu-teszta-fuestoelt-lazaccal-es-joghurtos-szosszal
+  kcalPerServing: 410
+author: Kifli Kukták
+servings: 3
+prepTime: PT10M
+cookTime: PT15M
+totalTime: PT25M
+cuisine: Mediterranean
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 240 g whole-wheat penne, dry
+    group: Main ingredients
+    quantity: 240
+    unit: g
+    item: whole-wheat penne
+    note: dry
+    grams: 240
+    fdcId: 169738
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 140 g carrots, thinly sliced
+    group: Main ingredients
+    quantity: 140
+    unit: g
+    item: carrots
+    note: thinly sliced
+    grams: 140
+    fdcId: 170393
+    matchConfidence: high
+    cooking: fried
+  - raw: 100 g cherry tomatoes, halved
+    group: Main ingredients
+    quantity: 100
+    unit: g
+    item: cherry tomatoes
+    note: halved
+    grams: 100
+    fdcId: 84009190
+    matchConfidence: high
+    cooking: boiled
+  - raw: 50 g pitted green olives, halved
+    group: Main ingredients
+    quantity: 50
+    unit: g
+    item: pitted green olives
+    note: halved
+    grams: 50
+    fdcId: 332791
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tsp dried dill
+    group: Main ingredients
+    quantity: 1
+    unit: tsp
+    item: dried dill
+    grams: 1
+    milliliters: 4.92892
+    fdcId: 171322
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 100 ml vegetable stock
+    group: Main ingredients
+    quantity: 100
+    unit: ml
+    item: vegetable stock
+    grams: 100
+    milliliters: 100
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 100 g plain fat-free yogurt
+    group: Main ingredients
+    quantity: 100
+    unit: g
+    item: plain fat-free yogurt
+    grams: 100
+    fdcId: 89034636
+    matchConfidence: high
+    cooking: raw
+  - raw: 100 g smoked salmon, cut into small pieces
+    group: Main ingredients
+    quantity: 100
+    unit: g
+    item: smoked salmon
+    note: cut into small pieces
+    grams: 100
+    fdcId: 169813
+    matchConfidence: high
+    cooking: raw
+  - raw: 15 g parsley, fresh, finely chopped
+    group: Main ingredients
+    quantity: 15
+    unit: g
+    item: parsley
+    note: fresh, finely chopped
+    grams: 15
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 pinch salt
+    group: Main ingredients
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 pinch ground black pepper
+    group: Main ingredients
+    quantity: 1
+    unit: pinch
+    item: ground black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 469
+    energyKj: 1964
+    protein_g: 33.9
+    fat_g: 9.3
+    satFat_g: 2.2
+    carbs_g: 68.2
+    fiber_g: 10.1
+    sugar_g: 7.6
+    sodium_mg: 491
+    availableCarb_g: 58.1
+  glycemic:
+    gi: 47
+    gl: 27
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 95
+  nutriScore:
+    grade: A
+    points: -1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.6
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 7
+    band: high
+    nrf: 47.5
+    nr: 54.4
+    lim: 6.9
+    penalties:
+      satFat: 2.3
+      freeSugar: 0
+      sodium: 4.5
+    coverage: 1
+    energySources:
+      - name: "whole-wheat penne"
+        pct: 60
+      - name: "smoked salmon"
+        pct: 25
+      - name: "pitted green olives"
+        pct: 5
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB12: 251
+    selenium: 159
+    manganese: 110
+    niacin: 80
+    vitK: 77
+    copper: 53
+    vitA: 43
+    phosphorus: 39
+    thiamin: 37
+    pantothenicAcid: 35
+    vitB6: 32
+    magnesium: 30
+    riboflavin: 28
+    zinc: 27
+    vitC: 20
+    iron: 19
+    potassium: 16
+    folate: 15
+    choline: 15
+    vitE: 12
+    calcium: 11
+  processing:
+    minimallyProcessedPct: 70.5
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 6
+    band: moderate
+    lowFodmap: false
+    load: 2.166
+    ratios:
+      oligos: 1.425
+      fructose: 0.987
+      polyols: 0.467
+      lactose: 0
+    perServing:
+      fructan_g: 0.307
+      gos_g: 0.034
+      excessFructose_g: 0.148
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0.093
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Bring a large pan of salted water to the boil, add the pasta and cook over high heat for 14–15 minutes until al dente. Drain.
+2. In a large frying pan or saucepan, fry the carrots over medium heat without oil (or with a splash of water) for about 3 minutes. Add the tomatoes, olives, salt, pepper, dill and vegetable stock. Lower the heat and simmer together for 5–6 minutes.
+3. Turn off the heat, stir the yogurt into the vegetables, then add the smoked salmon and the cooked pasta. Toss well.
+4. Sprinkle with fresh parsley and serve at once.

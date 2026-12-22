@@ -1,0 +1,258 @@
+---
+title: Tuscan Crispy Polenta Salad
+description: Golden pan-fried polenta cubes on rocket with cherry and sun-dried tomatoes in a balsamic dressing, topped with toasted pine nuts and shaved Parmesan.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_14198_1790776978072_crispy-tuscan-polenta-salad_91705aed.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/14198-toszkan-ropogos-polentasalata-olasz-oszi-gabonatal
+author: Kifli Kukták
+servings: 2
+prepTime: PT25M
+cookTime: PT20M
+totalTime: PT45M
+cuisine: Italian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 200 g whole-grain cornmeal (polenta), dry
+    group: Salad base and vegetables
+    quantity: 200
+    unit: g
+    item: whole-grain cornmeal (polenta)
+    note: dry
+    grams: 200
+    fdcId: 169697
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 800 ml water (for the polenta)
+    group: Salad base and vegetables
+    quantity: 800
+    unit: ml
+    item: water
+    note: for the polenta
+    grams: 801.4
+    milliliters: 800
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 100 g rocket
+    group: Salad base and vegetables
+    quantity: 100
+    unit: g
+    item: rocket
+    grams: 100
+    fdcId: 169387
+    matchConfidence: high
+    cooking: raw
+  - raw: 200 g cherry tomatoes
+    group: Salad base and vegetables
+    quantity: 200
+    unit: g
+    item: cherry tomatoes
+    grams: 200
+    fdcId: 84009190
+    matchConfidence: high
+    cooking: raw
+  - raw: 80 g sun-dried tomatoes
+    group: Salad base and vegetables
+    quantity: 80
+    unit: g
+    item: sun-dried tomatoes
+    grams: 80
+    fdcId: 168567
+    matchConfidence: high
+    cooking: raw
+  - raw: 50 g Parmesan, shaved
+    group: Salad base and vegetables
+    quantity: 50
+    unit: g
+    item: Parmesan
+    note: shaved
+    grams: 50
+    fdcId: 170848
+    matchConfidence: medium
+    cooking: raw
+  - raw: 30 g pine nuts
+    group: Salad base and vegetables
+    quantity: 30
+    unit: g
+    item: pine nuts
+    grams: 30
+    fdcId: 170591
+    matchConfidence: high
+    cooking: baked
+  - raw: 3 tbsp extra virgin olive oil
+    group: Dressing and seasoning
+    quantity: 3
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 37
+    milliliters: 44.3604
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 20 ml balsamic vinegar
+    group: Dressing and seasoning
+    quantity: 20
+    unit: ml
+    item: balsamic vinegar
+    grams: 21.6
+    milliliters: 20
+    fdcId: 94975471
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp salt
+    group: Dressing and seasoning
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp ground black pepper
+    group: Dressing and seasoning
+    quantity: 1
+    unit: tsp
+    item: ground black pepper
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 858
+    energyKj: 3588
+    protein_g: 27.2
+    fat_g: 40.6
+    satFat_g: 8
+    carbs_g: 107.6
+    fiber_g: 16.3
+    sugar_g: 23.9
+    sodium_mg: 1506
+    availableCarb_g: 91.4
+  glycemic:
+    gi: 57
+    gl: 52
+    giBand: medium
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: C
+    points: 4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.07
+  balance:
+    score: 5
+    band: moderate
+    nrf: 36.4
+    nr: 48.7
+    lim: 12.3
+    penalties:
+      satFat: 4.7
+      freeSugar: 0
+      sodium: 7.6
+    coverage: 1
+    energySources:
+      - name: "whole-grain cornmeal (polenta)"
+        pct: 40
+      - name: "extra virgin olive oil"
+        pct: 19
+      - name: "sun-dried tomatoes"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 131
+    copper: 119
+    vitK: 78
+    magnesium: 65
+    vitC: 55
+    phosphorus: 55
+    thiamin: 54
+    iron: 52
+    niacin: 51
+    potassium: 48
+    riboflavin: 43
+    zinc: 43
+    selenium: 43
+    vitB6: 42
+    pantothenicAcid: 36
+    calcium: 35
+    vitE: 33
+    folate: 31
+    vitA: 18
+    choline: 15
+    vitB12: 13
+  processing:
+    minimallyProcessedPct: 88.6
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 23.114
+    ratios:
+      oligos: 0.816
+      fructose: 22.691
+      polyols: 0.001
+      lactose: 0.028
+    perServing:
+      fructan_g: 0.134
+      gos_g: 0.067
+      excessFructose_g: 3.404
+      lactose_g: 0.028
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Bring 800 ml lightly salted water to the boil in a saucepan. Slowly sprinkle in the cornmeal while stirring constantly, then cook over low heat, stirring often, for about 10–15 minutes until thick.
+2. Spread the warm polenta about 1.5–2 cm thick on a small tray lined with baking paper and leave it to cool and set completely (about 20 minutes).
+3. Cut the set polenta into bite-sized cubes of about 2 × 2 cm. Heat 20 ml olive oil in a frying pan and fry the polenta cubes for about 8–10 minutes, turning, until golden and crisp on all sides. Drain on kitchen paper.
+4. Toast the pine nuts in a dry frying pan over low heat until golden, taking care not to burn them. Set aside to cool.
+5. Wash and halve the cherry tomatoes. Slice the sun-dried tomatoes into thin strips.
+6. For the dressing, whisk the remaining 20 ml olive oil with the balsamic vinegar, a pinch of salt and freshly ground black pepper in a small bowl.
+7. In a large salad bowl, mix the washed and drained rocket with the halved cherry tomatoes and the sun-dried tomato strips.
+8. Drizzle with the balsamic dressing and toss gently so the leaves are evenly coated.
+9. Divide the salad between plates, top with the still-warm crisp polenta cubes, sprinkle with the toasted pine nuts and finish with freshly shaved Parmesan. Serve at once.
+
+## Tips
+
+- You can cook the polenta the evening before and let it set in the fridge; cold, it is even easier to cut into neat cubes.
+- For extra crunch, bake the polenta cubes in a 200 °C fan oven for 20 minutes instead of frying.

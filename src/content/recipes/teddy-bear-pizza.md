@@ -1,0 +1,225 @@
+---
+title: Teddy Bear Pizza
+description: "A quick, yeast-free kids' pizza: a quark and spelt dough cut into a teddy-bear shape, topped with fresh tomato sauce, cheese and olives."
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_10302_1775301941460_bear-shaped-pizza-for-kids_fc86a504.png
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/10302-macis-pizza
+author: ManóMenü
+servings: 1
+prepTime: PT15M
+cookTime: PT15M
+totalTime: PT30M
+cuisine: Italian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 30 g low-fat quark
+    group: Dough
+    quantity: 30
+    unit: g
+    item: low-fat quark
+    grams: 30
+    fdcId: 83120174
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 tbsp rapeseed oil
+    group: Dough
+    quantity: 2
+    unit: tbsp
+    item: rapeseed oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 84006159
+    matchConfidence: medium
+    cooking: baked
+  - raw: 50 g whole spelt flour
+    group: Dough
+    quantity: 50
+    unit: g
+    item: whole spelt flour
+    grams: 50
+    fdcId: 86001723
+    matchConfidence: medium
+    cooking: baked
+  - raw: ½ tsp baking powder
+    group: Dough
+    quantity: 0.5
+    unit: tsp
+    item: baking powder
+    grams: 2.3
+    milliliters: 2.46446
+    fdcId: 172804
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 spring onion
+    group: Tomato sauce
+    quantity: 1
+    item: spring onion
+    grams: 15
+    fdcId: 170005
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 clove garlic
+    group: Tomato sauce
+    quantity: 1
+    unit: clove
+    item: garlic
+    grams: 3
+    fdcId: 169230
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2-3 ripe tomatoes
+    group: Tomato sauce
+    quantity: 2
+    quantity2: 3
+    item: ripe tomatoes
+    grams: 250
+    fdcId: 170457
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 40 g mozzarella or maasdam cheese
+    group: Topping
+    quantity: 40
+    unit: g
+    item: mozzarella or maasdam cheese
+    grams: 40
+    fdcId: 170845
+    matchConfidence: medium
+    cooking: baked
+  - raw: 15 g olives
+    group: Topping
+    quantity: 15
+    unit: g
+    item: olives
+    grams: 15
+    fdcId: 82013032
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 632
+    energyKj: 2642
+    protein_g: 22.8
+    fat_g: 40.1
+    satFat_g: 8.1
+    carbs_g: 51.5
+    fiber_g: 12.1
+    sugar_g: 8.8
+    sodium_mg: 511
+    availableCarb_g: 39.4
+  glycemic:
+    gi: 47
+    gl: 19
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: A
+    points: -1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.21
+  balance:
+    score: 5
+    band: moderate
+    nrf: 38.1
+    nr: 48
+    lim: 9.9
+    penalties:
+      satFat: 6.4
+      freeSugar: 0
+      sodium: 3.5
+    coverage: 1
+    energySources:
+      - name: "rapeseed oil"
+        pct: 38
+      - name: "whole spelt flour"
+        pct: 26
+      - name: "mozzarella or maasdam cheese"
+        pct: 19
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 65
+    vitK: 59
+    phosphorus: 56
+    vitE: 50
+    copper: 50
+    vitC: 39
+    calcium: 36
+    zinc: 32
+    vitB12: 26
+    iron: 25
+    magnesium: 25
+    thiamin: 23
+    riboflavin: 23
+    vitB6: 22
+    vitA: 20
+    potassium: 19
+    selenium: 19
+    folate: 17
+    niacin: 12
+    pantothenicAcid: 11
+  processing:
+    minimallyProcessedPct: 73.5
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 10.614
+    ratios:
+      oligos: 8.846
+      fructose: 2.392
+      polyols: 0
+      lactose: 1.143
+    perServing:
+      fructan_g: 1.763
+      gos_g: 0.238
+      excessFructose_g: 0.359
+      lactose_g: 1.143
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Mix the dough ingredients, press the dough out by hand and cut it into the shape you like (we cut out a teddy bear).
+2. For the sauce, chop the spring onion, garlic and tomatoes and simmer them into a thick sauce.
+3. Pre-bake the base for a few minutes at 190°C (fan), then spread it with the tomato sauce and top with the cheese and olives.
+4. Bake for about 10 minutes until done.

@@ -1,0 +1,166 @@
+---
+title: Homemade Chocolate Truffles
+description: Twelve soft chocolate balls of almond butter, coconut milk, coconut oil, honey and cocoa, rolled in more cocoa.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_11861_1777031200177_homemade-chocolate-balls_dc61d578.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/11861-hazi-csokoladegolyok
+author: Kifli Kukták
+servings: 12
+cuisine: International
+course: Snack
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 1½ tbsp extra virgin olive oil
+    quantity: 1.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 20.3
+    milliliters: 22.1802
+    fdcId: 171413
+    matchConfidence: high
+    cooking: boiled
+  - raw: 100 g almond butter
+    quantity: 100
+    unit: g
+    item: almond butter
+    grams: 100
+    fdcId: 168588
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 100 ml reduced-fat coconut milk
+    quantity: 100
+    unit: ml
+    item: reduced-fat coconut milk
+    grams: 100
+    milliliters: 100
+    fdcId: 9000104
+    matchConfidence: high
+    cooking: boiled
+  - raw: 30 g runny honey
+    quantity: 30
+    unit: g
+    item: runny honey
+    grams: 30
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: 35 g Dutch-process cocoa powder (30 g for the mixture, 5 g for rolling)
+    quantity: 35
+    unit: g
+    item: Dutch-process cocoa powder
+    note: 30 g for the mixture, 5 g for rolling
+    grams: 35
+    fdcId: 169593
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 pinch salt
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 92
+    energyKj: 384
+    protein_g: 2.4
+    fat_g: 7.7
+    satFat_g: 1.6
+    carbs_g: 4.9
+    fiber_g: 1.6
+    sugar_g: 2.5
+    sodium_mg: 15
+    availableCarb_g: 3.4
+  glycemic:
+    gi: 43
+    gl: 1
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 61
+  nutriScore:
+    grade: C
+    points: 9
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 5
+    band: moderate
+    nrf: 34.2
+    nr: 48
+    lim: 13.8
+    penalties:
+      satFat: 8.6
+      freeSugar: 4.5
+      sodium: 0.7
+    coverage: 1
+    energySources:
+      - name: "almond butter"
+        pct: 56
+      - name: "extra virgin olive oil"
+        pct: 16
+      - name: "Dutch-process cocoa powder"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 22
+    vitE: 15
+    manganese: 14
+  processing:
+    minimallyProcessedPct: 92.8
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 1.011
+    ratios:
+      oligos: 0.228
+      fructose: 0.865
+      polyols: 0.031
+      lactose: 0
+    perServing:
+      fructan_g: 0.057
+      gos_g: 0.011
+      excessFructose_g: 0.13
+      lactose_g: 0
+      sorbitol_g: 0.006
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Put the olive oil, almond butter, coconut milk, honey and a pinch of salt into a small pan and stir together. Warm over a medium heat for 3–4 minutes, stirring constantly.
+2. Add 30 g of the cocoa powder and keep cooking and stirring for another 2–3 minutes, until a thick paste forms.
+3. Take it off the heat, transfer the paste to a bowl and chill it in the fridge for about 30–35 minutes.
+4. Shape the chilled paste into 12 balls and roll them in the remaining 5 g of cocoa powder. Serve straight away.

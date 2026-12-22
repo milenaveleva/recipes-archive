@@ -1,0 +1,185 @@
+---
+title: Gourmet Easter Devilled Eggs
+description: Beetroot-dyed devilled eggs with a mustard yogurt filling, topped with roe, gherkins, roasted pepper and fresh herbs.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_10694_1775305535069_gourmet-beetroot-deviled-eggs_e437c8e1.png
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/10694-gourmet-husveti-toeltoett-tojasok
+  kcalPerServing: 115
+author: Kifli Kukták
+servings: 12
+prepTime: PT30M
+cookTime: PT10M
+totalTime: PT40M
+cuisine: International
+course: Appetizer
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 6 eggs
+    quantity: 6
+    item: eggs
+    grams: 300
+    fdcId: 171287
+    matchConfidence: high
+    cooking: boiled
+  - raw: 300 g vacuum-packed cooked beetroot
+    quantity: 300
+    unit: g
+    item: vacuum-packed cooked beetroot
+    grams: 300
+    fdcId: 169145
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 2 tbsp Greek yogurt
+    quantity: 2
+    unit: tbsp
+    item: Greek yogurt
+    grams: 30
+    milliliters: 29.5736
+    fdcId: 171304
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tsp English mustard
+    quantity: 2
+    unit: tsp
+    item: English mustard
+    grams: 10
+    milliliters: 9.85784
+    fdcId: 83170364
+    matchConfidence: medium
+    cooking: raw
+  - raw: 50 g lumpfish or trout roe
+    quantity: 50
+    unit: g
+    item: lumpfish or trout roe
+    grams: 50
+    fdcId: 86000589
+    matchConfidence: high
+    cooking: raw
+  - raw: 6 gherkins, halved
+    quantity: 6
+    item: gherkins
+    note: halved
+    grams: 60
+    fdcId: 83130246
+    matchConfidence: medium
+    cooking: raw
+  - raw: 3 g dill, fresh
+    quantity: 3
+    unit: g
+    item: dill
+    note: fresh
+    grams: 3
+    fdcId: 172233
+    matchConfidence: high
+    cooking: raw
+  - raw: ½ roasted red pepper, sliced
+    quantity: 0.5
+    item: roasted red pepper
+    note: sliced
+    grams: 40
+    fdcId: 82020275
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 46
+    energyKj: 191
+    protein_g: 4.1
+    fat_g: 2.8
+    satFat_g: 0.9
+    carbs_g: 0.8
+    fiber_g: 0.1
+    sugar_g: 0.5
+    sodium_mg: 188
+    availableCarb_g: 0.7
+  glycemic:
+    gi: 14
+    gl: 0
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: C
+    points: 4
+    category: general
+    version: "2023"
+    coverage: 0.98
+  inflammation:
+    score: -1
+    band: anti-inflammatory
+    method: fii v5
+  balance:
+    score: 6
+    band: moderate
+    nrf: 44
+    nr: 71.7
+    lim: 27.7
+    penalties:
+      satFat: 9.8
+      freeSugar: 0
+      sodium: 17.9
+    coverage: 0.85
+    energySources:
+      - name: "eggs"
+        pct: 78
+      - name: "lumpfish or trout roe"
+        pct: 10
+      - name: "Greek yogurt"
+        pct: 5
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 14
+    choline: 11
+  processing:
+    minimallyProcessedPct: 96.1
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.104
+    ratios:
+      oligos: 0
+      fructose: 0.063
+      polyols: 0.009
+      lactose: 0.065
+    perServing:
+      fructan_g: 0
+      gos_g: 0
+      excessFructose_g: 0.025
+      lactose_g: 0.065
+      sorbitol_g: 0.001
+      mannitol_g: 0.001
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Boil the eggs in rapidly boiling salted water for exactly 9 minutes (or to taste), then drain and cool under cold running water.
+2. Blend the vacuum-packed beetroot until smooth in a food processor and put it in a bowl. Peel the eggs and submerge them in the beetroot purée (add a little water if needed so they are fully covered). Leave to marinate in the fridge for 2–16 hours (2–6 hours gives a pink colour, 16 hours a deeper purple). You can leave some eggs white for contrast.
+3. Peel and halve the eggs lengthways. Scoop the yolks into a bowl and mix them with the Greek yogurt and English mustard until creamy.
+4. Fill the egg whites with the mixture. Use a piping bag for a more elegant look.
+5. Decorate the eggs with the gourmet toppings: a spoonful of roe, a halved gherkin or strips of roasted pepper. Sprinkle with fresh dill.

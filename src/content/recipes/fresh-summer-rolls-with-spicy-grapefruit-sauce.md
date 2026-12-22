@@ -1,0 +1,291 @@
+---
+title: Fresh Summer Rolls with Spicy Grapefruit Sauce
+description: Rice paper rolls packed with cucumber, carrot, peppers, lettuce, grapefruit, basil and mint, with a sweet, sour and spicy lime dipping sauce.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12383_1777211810127_vietnamese-summer-rolls-with-nuoc-cham-dipping-sauce_c14ca928.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12383-frissito-nyari-tekercsek-pikans-szosszal
+author: Kifli Kukták
+servings: 4
+prepTime: PT30M
+cookTime: PT10M
+totalTime: PT40M
+cuisine: Vietnamese
+course: Appetizer
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 100 g honey
+    group: Sauce
+    quantity: 100
+    unit: g
+    item: honey
+    grams: 100
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: 90 ml fish sauce
+    group: Sauce
+    quantity: 90
+    unit: ml
+    item: fish sauce
+    grams: 109.6
+    milliliters: 90
+    fdcId: 174531
+    matchConfidence: high
+    cooking: raw
+  - raw: 20 g sriracha
+    group: Sauce
+    quantity: 20
+    unit: g
+    item: sriracha
+    grams: 20
+    fdcId: 171186
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tbsp chopped fresh coriander
+    group: Sauce
+    quantity: 1
+    unit: tbsp
+    item: chopped fresh coriander
+    grams: 4
+    milliliters: 14.7868
+    fdcId: 84003192
+    matchConfidence: high
+    cooking: raw
+  - raw: 20 g fresh ginger
+    group: Sauce
+    quantity: 20
+    unit: g
+    item: fresh ginger
+    grams: 20
+    fdcId: 169231
+    matchConfidence: high
+    cooking: raw
+  - raw: 20 g red chilli
+    group: Sauce
+    quantity: 20
+    unit: g
+    item: red chilli
+    grams: 20
+    fdcId: 170106
+    matchConfidence: medium
+    cooking: raw
+  - raw: 100 ml lime juice, from 300 g limes
+    group: Sauce
+    quantity: 100
+    unit: ml
+    item: lime juice
+    note: from 300 g limes
+    grams: 102.3
+    milliliters: 100
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+  - raw: 120 g rice paper sheets
+    group: Rolls
+    quantity: 120
+    unit: g
+    item: rice paper sheets
+    grams: 120
+    fdcId: 81001169
+    matchConfidence: medium
+    cooking: raw
+  - raw: 240 g cucumber
+    group: Rolls
+    quantity: 240
+    unit: g
+    item: cucumber
+    grams: 240
+    fdcId: 168409
+    matchConfidence: high
+    cooking: raw
+  - raw: 240 g carrots
+    group: Rolls
+    quantity: 240
+    unit: g
+    item: carrots
+    grams: 240
+    fdcId: 170393
+    matchConfidence: high
+    cooking: raw
+  - raw: 70 g red bell pepper
+    group: Rolls
+    quantity: 70
+    unit: g
+    item: red bell pepper
+    grams: 70
+    fdcId: 2258590
+    matchConfidence: high
+    cooking: raw
+  - raw: 70 g green bell pepper
+    group: Rolls
+    quantity: 70
+    unit: g
+    item: green bell pepper
+    grams: 70
+    fdcId: 2258588
+    matchConfidence: high
+    cooking: raw
+  - raw: 60 g romaine lettuce
+    group: Rolls
+    quantity: 60
+    unit: g
+    item: romaine lettuce
+    grams: 60
+    fdcId: 88493240
+    matchConfidence: medium
+    cooking: raw
+  - raw: 12 basil leaves, fresh
+    group: Rolls
+    quantity: 12
+    item: basil leaves
+    note: fresh
+    grams: 6
+    fdcId: 172232
+    matchConfidence: high
+    cooking: raw
+  - raw: 12 mint leaves, fresh
+    group: Rolls
+    quantity: 12
+    item: mint leaves
+    note: fresh
+    grams: 4
+    fdcId: 173475
+    matchConfidence: medium
+    cooking: raw
+  - raw: 300 g pink grapefruit
+    group: Rolls
+    quantity: 300
+    unit: g
+    item: pink grapefruit
+    grams: 300
+    fdcId: 174675
+    matchConfidence: high
+    cooking: raw
+  - raw: 250 ml water
+    group: Sauce
+    quantity: 250
+    unit: ml
+    item: water
+    grams: 250.4
+    milliliters: 250
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 272
+    energyKj: 1139
+    protein_g: 3.9
+    fat_g: 0.6
+    satFat_g: 0.1
+    carbs_g: 67.6
+    fiber_g: 4.2
+    sugar_g: 28
+    sodium_mg: 2506
+    availableCarb_g: 63.2
+  glycemic:
+    gi: 48
+    gl: 30
+    giBand: low
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 39
+  nutriScore:
+    grade: C
+    points: 8
+    category: general
+    version: "2023"
+    coverage: 0.75
+  inflammation:
+    score: -0.7
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.23
+  balance:
+    score: 4
+    band: low
+    nrf: 30
+    nr: 91.4
+    lim: 61.4
+    penalties:
+      satFat: 0.2
+      freeSugar: 21.1
+      sodium: 40
+    coverage: 0.95
+    energySources:
+      - name: "rice paper sheets"
+        pct: 37
+      - name: "honey"
+        pct: 28
+      - name: "carrots"
+        pct: 9
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 104
+    vitA: 63
+    vitB6: 25
+    vitK: 24
+    magnesium: 21
+    copper: 19
+    manganese: 16
+    pantothenicAcid: 15
+    folate: 15
+    potassium: 14
+    riboflavin: 13
+    niacin: 13
+    thiamin: 11
+  processing:
+    minimallyProcessedPct: 94.8
+    ultraProcessedPct: 1.7
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 11.883
+    ratios:
+      oligos: 1.771
+      fructose: 10.03
+      polyols: 0.967
+      lactose: 0
+    perServing:
+      fructan_g: 0.332
+      gos_g: 0.022
+      excessFructose_g: 1.505
+      lactose_g: 0
+      sorbitol_g: 0.013
+      mannitol_g: 0.18
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. In a small pan over medium heat, bring 250 ml water to the boil with the honey and cook until reduced by about a third. Take off the heat and add the other ingredients except the coriander (fish sauce, sriracha, grated ginger, chopped chilli, lime juice). Mix and leave to cool. Once cool, stir in the finely chopped coriander.
+2. Trim the cucumber and carrots and cut them into 8 cm lengths. Remove the seedy part of the cucumber and cut it into thin strips. Slice the carrots 3 mm thick, then into thin matchsticks. Seed the peppers and cut them into strips too. Wash and dry the lettuce and divide it into 12 portions. Peel the grapefruit and cut it into segments.
+3. Prepare a bowl of water at about 50 °C. Soak a tea towel in cold water, wring it out and spread it on the table. Dip a rice paper sheet into the warm water for about 10 seconds until soft, then lay it on the damp towel.
+4. On the lower third of the rice paper, place a piece of lettuce, the vegetable strips, a grapefruit segment and one basil and one mint leaf.
+5. Wet your hands with cold water. Fold the two sides of the rice paper over the filling, fold up the bottom and roll it tightly towards the top edge. Put the finished rolls on a tray. Repeat with the remaining ingredients. Serve the rolls with the chilled sauce.

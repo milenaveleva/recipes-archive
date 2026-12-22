@@ -1,0 +1,278 @@
+---
+title: Baked Quesadilla with Tomato Salsa
+description: A crisp oven-baked quesadilla filled with pepper, onion, spinach and mozzarella, served with a fresh herby tomato salsa.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12075_1777041816370_baked-spinach-and-mozzarella-quesadilla-with-tomato-salsa_530c7ff1.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12075-suelt-quesadilla-paradicsomsalsaval
+  kcalPerServing: 380
+author: Kifli Kukták
+servings: 2
+prepTime: PT15M
+cookTime: PT10M
+totalTime: PT25M
+cuisine: Mexican
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 50 g onion
+    group: Ingredients
+    quantity: 50
+    unit: g
+    item: onion
+    grams: 50
+    fdcId: 170000
+    matchConfidence: high
+    cooking: baked
+  - raw: 70 g red bell pepper
+    group: Ingredients
+    quantity: 70
+    unit: g
+    item: red bell pepper
+    grams: 70
+    fdcId: 2258590
+    matchConfidence: high
+    cooking: baked
+  - raw: 120 g mozzarella
+    group: Ingredients
+    quantity: 120
+    unit: g
+    item: mozzarella
+    grams: 120
+    fdcId: 96164820
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 large whole-wheat tortillas (25-27 cm)
+    group: Ingredients
+    quantity: 2
+    unit: large
+    item: whole-wheat tortillas
+    note: 25-27 cm
+    grams: 140
+    fdcId: 87007258
+    matchConfidence: high
+    cooking: baked
+  - raw: 30 g baby spinach
+    group: Ingredients
+    quantity: 30
+    unit: g
+    item: baby spinach
+    grams: 30
+    fdcId: 168462
+    matchConfidence: high
+    cooking: baked
+  - raw: 180 g tomatoes
+    group: Salsa
+    quantity: 180
+    unit: g
+    item: tomatoes
+    grams: 180
+    fdcId: 170457
+    matchConfidence: medium
+    cooking: raw
+  - raw: 15 g parsley, fresh
+    group: Salsa
+    quantity: 15
+    unit: g
+    item: parsley
+    note: fresh
+    grams: 15
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp chopped fresh mint
+    group: Salsa
+    quantity: 1
+    unit: tbsp
+    item: chopped fresh mint
+    grams: 3
+    milliliters: 14.7868
+    fdcId: 173475
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 clove garlic
+    group: Salsa
+    quantity: 1
+    unit: clove
+    item: garlic
+    grams: 3
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: zest of 1 lemon
+    group: Salsa
+    quantity: 1
+    item: zest of lemon
+    grams: 2
+    fdcId: 167746
+    matchConfidence: high
+    cooking: raw
+  - raw: 45 ml lemon juice
+    group: Salsa
+    quantity: 45
+    unit: ml
+    item: lemon juice
+    grams: 45
+    milliliters: 45
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 pinch chili powder
+    group: Salsa
+    quantity: 1
+    unit: pinch
+    item: chili powder
+    grams: 0.2
+    milliliters: 0.3080575
+    fdcId: 171319
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tbsp extra virgin olive oil
+    group: Salsa
+    quantity: 1
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 pinch salt
+    group: Pantry staples
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 pinch black pepper
+    group: Pantry staples
+    quantity: 1
+    unit: pinch
+    item: black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 479
+    energyKj: 2002
+    protein_g: 20.3
+    fat_g: 23.6
+    satFat_g: 2.4
+    carbs_g: 47.2
+    fiber_g: 7.7
+    sugar_g: 8.5
+    sodium_mg: 613
+    availableCarb_g: 39.2
+  glycemic:
+    gi: 52
+    gl: 20
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 0.82
+  inflammation:
+    score: -1.4
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.2
+  balance:
+    score: 7
+    band: high
+    nrf: 49.4
+    nr: 59.1
+    lim: 9.6
+    penalties:
+      satFat: 3
+      freeSugar: 1
+      sodium: 5.6
+    coverage: 0.82
+    energySources:
+      - name: "whole-wheat tortillas"
+        pct: 45
+      - name: "mozzarella"
+        pct: 32
+      - name: "extra virgin olive oil"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 174
+    vitC: 87
+    calcium: 25
+    magnesium: 23
+    vitA: 21
+    vitE: 21
+    iron: 20
+    folate: 18
+    potassium: 18
+    vitB6: 16
+    manganese: 16
+    copper: 14
+  processing:
+    minimallyProcessedPct: 22.9
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 7.633
+    ratios:
+      oligos: 6.907
+      fructose: 0.987
+      polyols: 0.064
+      lactose: 0.4
+    perServing:
+      fructan_g: 1.296
+      gos_g: 0.204
+      excessFructose_g: 0.148
+      lactose_g: 0.4
+      sorbitol_g: 0.013
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Preheat the oven to 180–185 °C and line a large baking tray with baking parchment.
+2. Peel the onion and slice it thinly. Wash and dice the pepper and slice the mozzarella thinly. Lay one tortilla on the tray and spread the pepper, onion, baby spinach and mozzarella evenly over it. Cover with the second tortilla and bake for 5–6 minutes until the cheese has melted and the tortilla is crisp.
+3. Meanwhile make the tomato salsa: dice the tomatoes finely, chop the parsley and mint finely and crush the garlic. Put them in a bowl, add the lemon zest and juice, the chili, the olive oil, salt and pepper, and mix well.
+4. Cut the baked quesadilla into 4 triangles and serve with the fresh tomato salsa.

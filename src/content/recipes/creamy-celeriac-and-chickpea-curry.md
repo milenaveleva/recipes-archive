@@ -1,0 +1,295 @@
+---
+title: Creamy Celeriac and Chickpea Curry
+description: Celeriac cubes and chickpeas simmered in a spiced coconut-tomato sauce until tender, finished with lime and coriander and served with brown basmati rice.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_14209_1790816656205_celeriac-chickpea-curry_1f5ee06f.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/14209-zelleres-csicseriborso-curry-kremes-indiai-oszi-egytal
+author: Kifli Kukták
+servings: 4
+prepTime: PT15M
+cookTime: PT25M
+totalTime: PT40M
+cuisine: Indian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 500 g celeriac
+    group: Main ingredients
+    quantity: 500
+    unit: g
+    item: celeriac
+    grams: 500
+    fdcId: 170400
+    matchConfidence: high
+    cooking: boiled
+  - raw: 144 g chickpeas, dry
+    group: Main ingredients
+    quantity: 144
+    unit: g
+    item: chickpeas
+    note: dry
+    grams: 144
+    fdcId: 173756
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 onion
+    group: Main ingredients
+    quantity: 1
+    item: onion
+    grams: 150
+    fdcId: 170000
+    matchConfidence: high
+    cooking: fried
+  - raw: 3 cloves garlic
+    group: Main ingredients
+    quantity: 3
+    unit: cloves
+    item: garlic
+    grams: 9
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 15 g fresh ginger
+    group: Main ingredients
+    quantity: 15
+    unit: g
+    item: fresh ginger
+    grams: 15
+    fdcId: 169231
+    matchConfidence: high
+    cooking: fried
+  - raw: 400 ml reduced-fat coconut milk
+    group: Main ingredients
+    quantity: 400
+    unit: ml
+    item: reduced-fat coconut milk
+    grams: 405.8
+    milliliters: 400
+    fdcId: 9000104
+    matchConfidence: high
+    cooking: boiled
+  - raw: 400 g canned chopped tomatoes
+    group: Main ingredients
+    quantity: 400
+    unit: g
+    item: canned chopped tomatoes
+    grams: 400
+    fdcId: 170501
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1½ tbsp extra virgin olive oil
+    group: Spices and fat
+    quantity: 1.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 19.5
+    milliliters: 22.1802
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tbsp garam masala
+    group: Spices and fat
+    quantity: 1
+    unit: tbsp
+    item: garam masala
+    grams: 6
+    milliliters: 14.7868
+    fdcId: 9000110
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tsp ground turmeric
+    group: Spices and fat
+    quantity: 1
+    unit: tsp
+    item: ground turmeric
+    grams: 3
+    milliliters: 4.92892
+    fdcId: 172231
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tsp ground cumin
+    group: Spices and fat
+    quantity: 1
+    unit: tsp
+    item: ground cumin
+    grams: 2
+    milliliters: 4.92892
+    fdcId: 170923
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tsp salt
+    group: Spices and fat
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 320 g brown basmati rice, dry
+    group: To serve
+    quantity: 320
+    unit: g
+    item: brown basmati rice
+    note: dry
+    grams: 320
+    fdcId: 83110866
+    matchConfidence: high
+    cooking: boiled
+  - raw: 15 g coriander, fresh
+    group: To serve
+    quantity: 15
+    unit: g
+    item: coriander
+    note: fresh
+    grams: 15
+    fdcId: 84003192
+    matchConfidence: high
+    cooking: raw
+  - raw: juice of 1 lime
+    group: To serve
+    quantity: 1
+    item: juice of lime
+    grams: 44
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 660
+    energyKj: 2761
+    protein_g: 19.9
+    fat_g: 19.2
+    satFat_g: 9.2
+    carbs_g: 109.3
+    fiber_g: 12.8
+    sugar_g: 13.8
+    sodium_mg: 897
+    availableCarb_g: 93.7
+  glycemic:
+    gi: 54
+    gl: 50
+    giBand: low
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 80
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.5
+  balance:
+    score: 4
+    band: low
+    nrf: 28
+    nr: 41
+    lim: 13
+    penalties:
+      satFat: 7
+      freeSugar: 0.1
+      sodium: 5.9
+    coverage: 1
+    energySources:
+      - name: "brown basmati rice"
+        pct: 43
+      - name: "chickpeas"
+        pct: 21
+      - name: "reduced-fat coconut milk"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 169
+    copper: 97
+    vitK: 63
+    niacin: 52
+    iron: 48
+    magnesium: 46
+    thiamin: 43
+    phosphorus: 43
+    vitB6: 39
+    folate: 36
+    pantothenicAcid: 34
+    zinc: 32
+    selenium: 29
+    vitC: 27
+    potassium: 26
+    vitE: 23
+    riboflavin: 15
+    choline: 12
+    calcium: 11
+  processing:
+    minimallyProcessedPct: 83
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 17.256
+    ratios:
+      oligos: 11.893
+      fructose: 2.972
+      polyols: 7.754
+      lactose: 0
+    perServing:
+      fructan_g: 2.136
+      gos_g: 0.573
+      excessFructose_g: 0.446
+      lactose_g: 0
+      sorbitol_g: 0.352
+      mannitol_g: 2.75
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
+2. Peel the celeriac and cut it into cubes of roughly 1.5–2 cm. Peel the onion, garlic and fresh ginger; finely dice the onion and finely grate the garlic and ginger. Rinse and drain the chickpeas well.
+3. Rinse the brown basmati rice under cold running water, then cook it in twice its volume of lightly salted water until tender. Turn off the heat and let it rest, covered.
+4. Heat the olive oil in a deep frying pan or saucepan. Add the chopped onion and cook over medium heat for 4–5 minutes until translucent and soft. Stir in the grated garlic and ginger and fry for another minute until intensely fragrant.
+5. Sprinkle in the garam masala, turmeric and cumin and fry for 30–40 seconds, stirring constantly so they do not burn.
+6. Add the celeriac cubes and drained chickpeas, then pour in the chopped tomatoes and the coconut milk. Season with salt and stir everything well into the spiced base.
+7. Bring to the boil, then lower the heat, cover and simmer gently for 18–20 minutes, until the celeriac is tender and the sauce has thickened and turned creamy.
+8. Take the curry off the heat and squeeze in the lime juice for freshness. Spoon the hot rice into bowls, ladle the spiced celeriac curry over it and scatter generously with roughly chopped coriander.
+
+## Tips
+
+- Cut the celeriac into even cubes so it softens quickly and evenly in the coconut sauce.
+- Leftovers are even better the next day, once the celeriac has soaked up the spices.

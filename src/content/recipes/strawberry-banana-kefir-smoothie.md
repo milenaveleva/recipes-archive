@@ -1,0 +1,181 @@
+---
+title: Strawberry Banana Kefir Smoothie
+description: A light blended smoothie of strawberries, banana and kefir with vanilla and cinnamon.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_11807_1777029107819_strawberry-banana-smoothie-with-kefir_8478ebfd.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/11807-epres-bananos-smoothie-kefirrel
+  kcalPerServing: 108
+author: Kifli Kukták
+servings: 2
+prepTime: PT5M
+totalTime: PT5M
+cuisine: International
+course: Drink
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 100 ml kefir
+    group: Main ingredients
+    quantity: 100
+    unit: ml
+    item: kefir
+    grams: 103
+    milliliters: 100
+    fdcId: 87006291
+    matchConfidence: high
+    cooking: raw
+  - raw: 80 g banana
+    group: Main ingredients
+    quantity: 80
+    unit: g
+    item: banana
+    grams: 80
+    fdcId: 173944
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 150 g strawberries
+    group: Main ingredients
+    quantity: 150
+    unit: g
+    item: strawberries
+    grams: 150
+    fdcId: 167762
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 1 tsp vanilla extract
+    group: Main ingredients
+    quantity: 1
+    unit: tsp
+    item: vanilla extract
+    grams: 4
+    milliliters: 4.92892
+    fdcId: 173471
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp ground cinnamon
+    group: Main ingredients
+    quantity: 1
+    unit: tsp
+    item: ground cinnamon
+    grams: 2.6
+    milliliters: 4.92892
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: raw
+  - raw: 130 ml water
+    group: Main ingredients
+    quantity: 130
+    unit: ml
+    item: water
+    grams: 130
+    milliliters: 130
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 101
+    energyKj: 423
+    protein_g: 2.8
+    fat_g: 2.2
+    satFat_g: 1.3
+    carbs_g: 18.4
+    fiber_g: 3.2
+    sugar_g: 10.9
+    sodium_mg: 25
+    availableCarb_g: 15.2
+  glycemic:
+    gi: 46
+    gl: 7
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 96
+  nutriScore:
+    grade: C
+    points: 4
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 9
+    band: excellent
+    nrf: 86.8
+    nr: 98.3
+    lim: 11.5
+    penalties:
+      satFat: 6.2
+      freeSugar: 4.2
+      sodium: 1.1
+    coverage: 1
+    energySources:
+      - name: "banana"
+        pct: 35
+      - name: "kefir"
+        pct: 32
+      - name: "strawberries"
+        pct: 24
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 53
+    manganese: 28
+    vitB6: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 3.569
+    ratios:
+      oligos: 0.678
+      fructose: 2.256
+      polyols: 0.001
+      lactose: 1.947
+    perServing:
+      fructan_g: 0.136
+      gos_g: 0
+      excessFructose_g: 0.338
+      lactose_g: 1.947
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Put all the ingredients in a blender and blend until smooth.
+2. The smoothie keeps in a sealed container in the fridge for up to 2 days.
+
+## Tips
+
+- For an even more refreshing drink, use about 8 ice cubes in place of the water.

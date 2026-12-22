@@ -1,0 +1,242 @@
+---
+title: Sun-Dried Tomato Orecchiette with Crispy Pangrattato
+description: Orecchiette tossed with sun-dried tomatoes, garlic and chilli in a glossy olive oil emulsion, finished with Parmesan and basil and showered with crisp garlic breadcrumbs.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_14555_1792062656071_orecchiette-with-sun-dried-tomatoes-and-crispy-breadcrumbs_806e544d.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/14555-aszalt-paradicsomos-orecchiette-ropogos-pangrattatoval
+author: Kifli Kukták
+servings: 4
+prepTime: PT5M
+cookTime: PT15M
+totalTime: PT20M
+cuisine: Italian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 320 g whole-wheat orecchiette, dry
+    group: Ingredients
+    quantity: 320
+    unit: g
+    item: whole-wheat orecchiette
+    note: dry
+    grams: 320
+    fdcId: 169738
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 150 g sun-dried tomatoes in oil, drained
+    group: Ingredients
+    quantity: 150
+    unit: g
+    item: sun-dried tomatoes in oil
+    note: drained
+    grams: 150
+    fdcId: 169384
+    matchConfidence: high
+    cooking: fried
+  - raw: 50 g whole-wheat breadcrumbs
+    group: Ingredients
+    quantity: 50
+    unit: g
+    item: whole-wheat breadcrumbs
+    grams: 50
+    fdcId: 9000124
+    matchConfidence: medium
+    cooking: fried
+  - raw: 4 cloves garlic
+    group: Ingredients
+    quantity: 4
+    unit: cloves
+    item: garlic
+    grams: 12
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 red chilli
+    group: Ingredients
+    quantity: 1
+    item: red chilli
+    grams: 15
+    fdcId: 88143836
+    matchConfidence: high
+    cooking: fried
+  - raw: 50 g Parmesan
+    group: Ingredients
+    quantity: 50
+    unit: g
+    item: Parmesan
+    grams: 50
+    fdcId: 173431
+    matchConfidence: medium
+    cooking: raw
+  - raw: 3 1/2 tbsp extra virgin olive oil
+    group: Ingredients
+    quantity: 3.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 47.3
+    milliliters: 51.7538
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 15 g basil, fresh
+    group: Ingredients
+    quantity: 15
+    unit: g
+    item: basil
+    note: fresh
+    grams: 15
+    fdcId: 172232
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp salt
+    group: Ingredients
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp ground black pepper
+    group: Ingredients
+    quantity: 1
+    unit: tsp
+    item: ground black pepper
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: fried
+nutrition:
+  perServing:
+    energyKcal: 606
+    energyKj: 2535
+    protein_g: 20.5
+    fat_g: 27.3
+    satFat_g: 5.6
+    carbs_g: 77.3
+    fiber_g: 11
+    sugar_g: 10.8
+    sodium_mg: 974
+    availableCarb_g: 66.3
+  glycemic:
+    gi: 54
+    gl: 36
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 88
+  nutriScore:
+    grade: C
+    points: 5
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.27
+  balance:
+    score: 4
+    band: low
+    nrf: 28.5
+    nr: 40.4
+    lim: 11.9
+    penalties:
+      satFat: 4.6
+      freeSugar: 0.2
+      sodium: 7
+    coverage: 1
+    energySources:
+      - name: "whole-wheat orecchiette"
+        pct: 46
+      - name: "extra virgin olive oil"
+        pct: 17
+      - name: "sun-dried tomatoes in oil"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 137
+    selenium: 130
+    copper: 69
+    niacin: 42
+    vitC: 41
+    magnesium: 34
+    phosphorus: 34
+    zinc: 32
+    thiamin: 31
+    riboflavin: 27
+    vitE: 25
+    vitB6: 23
+    vitK: 22
+    iron: 22
+    pantothenicAcid: 20
+    calcium: 18
+    potassium: 17
+    folate: 14
+  processing:
+    minimallyProcessedPct: 83.5
+    ultraProcessedPct: 8
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 7.372
+    ratios:
+      oligos: 3.617
+      fructose: 5.471
+      polyols: 0.083
+      lactose: 0.019
+    perServing:
+      fructan_g: 0.734
+      gos_g: 0.074
+      excessFructose_g: 0.821
+      lactose_g: 0.019
+      sorbitol_g: 0.017
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Bring a large pot of water to the boil and salt it well. Cook the orecchiette 1–2 minutes less than the packet says, so it stays firm and al dente. Before draining, scoop out a mugful (about 150 ml) of the starchy cooking water for the sauce.
+2. In a frying pan, heat 1 tbsp olive oil. Add the breadcrumbs and one finely grated garlic clove. Toast over medium heat, stirring constantly, for 2–3 minutes until golden and fragrant (this is the Italians' favourite crunchy topping, pangrattato). Tip into a small bowl to cool and toss with a pinch of salt.
+3. In the same pan, heat the remaining olive oil (you can use some of the flavoured oil from the sun-dried tomato jar too). Add the sliced chilli and the remaining 3 thinly sliced garlic cloves. Fry over low to medium heat for 1 minute, taking care they do not burn.
+4. Add the sun-dried tomatoes cut into strips and fry for 2 minutes so they release their deep, sweet flavour. Season with freshly ground black pepper.
+5. Tip the cooked pasta into the pan with the sun-dried tomato base. Add 4–5 tablespoons of the reserved cooking water and toss over high heat for 1 minute, until the oil and the starchy water form a glossy, creamy coating on the pasta.
+6. Take the pan off the heat and stir in half of the finely grated Parmesan and the torn basil leaves. Serve in warm deep plates, topped generously with the golden garlic crumbs and the remaining Parmesan.
+
+## Tips
+
+- The oil in the sun-dried tomato jar is full of flavour: use 1–2 tablespoons of it alongside the olive oil for frying.
+- Sprinkle the pangrattato over the pasta only just before serving, so it does not soak up the sauce and stays crisp in every bite.

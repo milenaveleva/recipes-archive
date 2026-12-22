@@ -1,0 +1,401 @@
+---
+title: Gluten- and Lactose-Free Somlói Galuska
+description: "The classic Hungarian layered sponge dessert in a gluten- and lactose-free version: three sponges, vanilla custard, walnuts, raisins, chocolate sauce and whipped cream."
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_10392_1775302724940_gluten-free-somloi-trifle_f574331b.png
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/10392-gluten-es-laktozmentes-somloi-galuska
+  kcalPerServing: 5850
+author: Kifli Kukták
+servings: 10
+prepTime: PT45M
+cookTime: PT1H
+totalTime: PT1H45M
+cuisine: Hungarian
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 4 eggs
+    group: Plain sponge
+    quantity: 4
+    item: eggs
+    grams: 200
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 100 g brown rice flour
+    group: Plain sponge
+    quantity: 100
+    unit: g
+    item: brown rice flour
+    grams: 100
+    fdcId: 2779261
+    matchConfidence: medium
+    cooking: baked
+  - raw: ½ packet baking powder
+    group: Plain sponge
+    quantity: 0.5
+    item: packet baking powder
+    grams: 6
+    fdcId: 83170355
+    matchConfidence: medium
+    cooking: baked
+  - raw: 120 g honey
+    group: Plain sponge
+    quantity: 120
+    unit: g
+    item: honey
+    grams: 120
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 4 eggs
+    group: Cocoa sponge
+    quantity: 4
+    item: eggs
+    grams: 200
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 90 g brown rice flour
+    group: Cocoa sponge
+    quantity: 90
+    unit: g
+    item: brown rice flour
+    grams: 90
+    fdcId: 2779261
+    matchConfidence: medium
+    cooking: baked
+  - raw: ½ packet baking powder
+    group: Cocoa sponge
+    quantity: 0.5
+    item: packet baking powder
+    grams: 6
+    fdcId: 83170355
+    matchConfidence: medium
+    cooking: baked
+  - raw: 120 g honey
+    group: Cocoa sponge
+    quantity: 120
+    unit: g
+    item: honey
+    grams: 120
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 3 tbsp cocoa powder
+    group: Cocoa sponge
+    quantity: 3
+    unit: tbsp
+    item: cocoa powder
+    grams: 15
+    milliliters: 44.3604
+    fdcId: 169593
+    matchConfidence: medium
+    cooking: baked
+  - raw: 4 eggs
+    group: Walnut sponge
+    quantity: 4
+    item: eggs
+    grams: 200
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 90 g brown rice flour
+    group: Walnut sponge
+    quantity: 90
+    unit: g
+    item: brown rice flour
+    grams: 90
+    fdcId: 2779261
+    matchConfidence: medium
+    cooking: baked
+  - raw: ½ packet baking powder
+    group: Walnut sponge
+    quantity: 0.5
+    item: packet baking powder
+    grams: 6
+    fdcId: 83170355
+    matchConfidence: medium
+    cooking: baked
+  - raw: 120 g honey
+    group: Walnut sponge
+    quantity: 120
+    unit: g
+    item: honey
+    grams: 120
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 40 g ground walnuts
+    group: Walnut sponge
+    quantity: 40
+    unit: g
+    item: ground walnuts
+    grams: 40
+    fdcId: 94413228
+    matchConfidence: high
+    cooking: baked
+  - raw: 4 egg yolks
+    group: Vanilla custard
+    quantity: 4
+    item: egg yolks
+    grams: 68
+    fdcId: 172184
+    matchConfidence: high
+    cooking: boiled
+  - raw: 500 ml almond milk, unsweetened
+    group: Vanilla custard
+    quantity: 500
+    unit: ml
+    item: almond milk
+    note: unsweetened
+    grams: 500
+    milliliters: 500
+    fdcId: 9000101
+    matchConfidence: high
+    cooking: boiled
+  - raw: 120 g honey
+    group: Vanilla custard
+    quantity: 120
+    unit: g
+    item: honey
+    grams: 120
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 vanilla pod
+    group: Vanilla custard
+    quantity: 1
+    item: vanilla pod
+    grams: 2
+    fdcId: 173471
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 2 tbsp tapioca starch
+    group: Vanilla custard
+    quantity: 2
+    unit: tbsp
+    item: tapioca starch
+    grams: 16
+    milliliters: 29.5736
+    fdcId: 9000149
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 150 g honey
+    group: Syrup
+    quantity: 150
+    unit: g
+    item: honey
+    grams: 150
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: zest of 1 orange
+    group: Syrup
+    quantity: 1
+    item: zest of orange
+    grams: 6
+    fdcId: 169103
+    matchConfidence: high
+    cooking: boiled
+  - raw: zest of 1 lemon
+    group: Syrup
+    quantity: 1
+    item: zest of lemon
+    grams: 3
+    fdcId: 167746
+    matchConfidence: high
+    cooking: boiled
+  - raw: 75 g honey
+    group: Chocolate sauce
+    quantity: 75
+    unit: g
+    item: honey
+    grams: 75
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: 3½ tbsp cocoa powder
+    group: Chocolate sauce
+    quantity: 3.5
+    unit: tbsp
+    item: cocoa powder
+    grams: 18
+    milliliters: 51.7538
+    fdcId: 169593
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 200 ml plant-based whipping cream
+    group: Whipped cream
+    quantity: 200
+    unit: ml
+    item: plant-based whipping cream
+    grams: 200
+    milliliters: 200
+    fdcId: 82011214
+    matchConfidence: medium
+    cooking: raw
+  - raw: 100 g raisins
+    group: Filling
+    quantity: 100
+    unit: g
+    item: raisins
+    grams: 100
+    fdcId: 168165
+    matchConfidence: high
+    cooking: raw
+  - raw: 50 g apricot spread, fruit-sweetened
+    group: Filling
+    quantity: 50
+    unit: g
+    item: apricot spread
+    note: fruit-sweetened
+    grams: 50
+    fdcId: 9000169
+    matchConfidence: medium
+    cooking: raw
+  - raw: 100 g ground walnuts
+    group: Filling
+    quantity: 100
+    unit: g
+    item: ground walnuts
+    grams: 100
+    fdcId: 94413228
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp cocoa powder
+    group: Filling
+    quantity: 1
+    unit: tbsp
+    item: cocoa powder
+    grams: 5
+    milliliters: 14.7868
+    fdcId: 169593
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 630
+    energyKj: 2638
+    protein_g: 15.2
+    fat_g: 22.5
+    satFat_g: 4.5
+    carbs_g: 97.6
+    fiber_g: 2.8
+    sugar_g: 67.9
+    sodium_mg: 349
+    availableCarb_g: 94.7
+  glycemic:
+    gi: 59
+    gl: 56
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 69
+  nutriScore:
+    grade: D
+    points: 11
+    category: general
+    version: "2023"
+    coverage: 0.89
+  inflammation:
+    score: 0.2
+    band: neutral
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -3.7
+    nr: 23.5
+    lim: 27.2
+    penalties:
+      satFat: 3.6
+      freeSugar: 21.3
+      sodium: 2.4
+    coverage: 0.87
+    energySources:
+      - name: "honey"
+        pct: 34
+      - name: "brown rice flour"
+        pct: 17
+      - name: "ground walnuts"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 43
+    choline: 35
+    copper: 31
+    phosphorus: 28
+    riboflavin: 27
+    vitB12: 22
+    magnesium: 22
+    pantothenicAcid: 20
+    iron: 20
+    vitC: 19
+    vitA: 15
+    vitE: 15
+    zinc: 14
+    manganese: 13
+    vitB6: 10
+  processing:
+    minimallyProcessedPct: 92.6
+    ultraProcessedPct: 6
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 27.641
+    ratios:
+      oligos: 0.915
+      fructose: 27.181
+      polyols: 0
+      lactose: 0.005
+    perServing:
+      fructan_g: 0.099
+      gos_g: 0.123
+      excessFructose_g: 4.077
+      lactose_g: 0.005
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. If you have a food intolerance or follow a special diet, check the ingredients of each product before you start.
+2. For the plain sponge, separate the eggs. Beat the yolks with the honey until fluffy, add the flour mixed with the baking powder, and finally 2 tbsp water. Whisk the whites with a pinch of salt to stiff peaks, then gently fold them into the batter with a wooden spoon.
+3. Pour the batter into a baking tin lined with baking paper and bake in an oven preheated to 180°C for 15 minutes.
+4. Make the other two sponges the same way, mixing the walnuts into the flour for one and the cocoa for the other.
+5. Bring the syrup ingredients to the boil with 200 ml water, then set aside.
+6. For the vanilla custard, beat the egg yolks with the honey, the vanilla seeds and the starch until fluffy. Add the yolk mixture to the almond milk and cook it into a thin custard.
+7. Assemble the dessert in a bowl: drizzle the first sponge with some of the syrup and half of the vanilla custard, then sprinkle with half of the raisins and ground walnuts.
+8. Repeat with the next sponge. Drizzle the top sponge with syrup, spread it with the apricot spread and dust with cocoa. Chill for at least 12 hours.
+9. Cook the chocolate sauce ingredients with 3 tbsp water over low heat until you have a smooth, glossy sauce.
+10. Whip the chilled plant-based whipping cream to stiff peaks.
+11. To serve, drizzle with the chocolate sauce and crown with whipped cream.

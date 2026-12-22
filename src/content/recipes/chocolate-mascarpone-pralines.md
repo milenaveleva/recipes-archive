@@ -1,0 +1,162 @@
+---
+title: Chocolate Mascarpone Pralines
+description: Silky dark chocolate and mascarpone truffles with a hint of coffee, dipped in chocolate or rolled in cocoa.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12516_1777217023625_chocolate-mascarpone-pralines_6245254d.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12516-csokolade-praline-mascarponeval-selymes-hazi-desszert
+author: Kifli Kukták
+servings: 8
+cuisine: Italian
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 125 g dark chocolate (at least 70 %)
+    quantity: 125
+    unit: g
+    item: dark chocolate
+    note: at least 70 %
+    grams: 125
+    fdcId: 170273
+    matchConfidence: high
+    cooking: raw
+  - raw: 125 g mascarpone
+    quantity: 125
+    unit: g
+    item: mascarpone
+    grams: 125
+    fdcId: 82019584
+    matchConfidence: high
+    cooking: raw
+  - raw: 100 g dark chocolate, for coating
+    quantity: 100
+    unit: g
+    item: dark chocolate
+    note: for coating
+    grams: 100
+    fdcId: 170273
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp strong lukewarm coffee
+    quantity: 1
+    unit: tsp
+    item: strong lukewarm coffee
+    grams: 5
+    milliliters: 4.92892
+    fdcId: 171890
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tbsp Dutch-process cocoa powder, for rolling
+    group: To finish
+    quantity: 1
+    unit: tbsp
+    item: Dutch-process cocoa powder
+    note: for rolling
+    grams: 5
+    milliliters: 14.7868
+    fdcId: 169593
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 228
+    energyKj: 955
+    protein_g: 3.3
+    fat_g: 17.9
+    satFat_g: 11
+    carbs_g: 13.7
+    fiber_g: 3.2
+    sugar_g: 7.2
+    sodium_mg: 11
+    availableCarb_g: 10.4
+  glycemic:
+    gi: 43
+    gl: 4
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 94
+  nutriScore:
+    grade: D
+    points: 16
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.6
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: 0.5
+    nr: 30.7
+    lim: 30.2
+    penalties:
+      satFat: 24.1
+      freeSugar: 5.9
+      sodium: 0.2
+    coverage: 1
+    energySources:
+      - name: "dark chocolate"
+        pct: 74
+      - name: "mascarpone"
+        pct: 25
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 58
+    manganese: 25
+    iron: 19
+    magnesium: 16
+    zinc: 10
+  processing:
+    minimallyProcessedPct: 1.1
+    ultraProcessedPct: 73.7
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.467
+    ratios:
+      oligos: 0
+      fructose: 0
+      polyols: 0
+      lactose: 0.467
+    perServing:
+      fructan_g: 0
+      gos_g: 0
+      excessFructose_g: 0
+      lactose_g: 0.467
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Leave the mascarpone at room temperature for about an hour, then beat it until fluffy, about 4 minutes. Meanwhile melt the 125 g dark chocolate over a pan of simmering water and let it cool slightly.
+2. Gently fold the lukewarm chocolate and the coffee into the whipped mascarpone with a spatula. Chill the mixture for at least 2 hours until firm.
+3. Scoop pieces of the cold mixture with a small spoon and quickly roll into balls; work fast, as the mixture softens from the warmth of your hands. Chill the balls for another 2 hours (or overnight).
+4. Coat the balls in melted dark chocolate or roll them in cocoa powder. For chocolate, melt it over simmering water, let it cool slightly, then dip the pralines and leave them on a rack so the excess can drip off. They keep in the fridge for 4–5 days.
+
+## Tips
+
+- Decorate the pralines with chopped hazelnuts or pieces of freeze-dried raspberry for an even more elegant finish.

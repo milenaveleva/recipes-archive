@@ -1,0 +1,163 @@
+---
+title: Frozen Melon Ice Cream
+description: Frozen watermelon and cantaloupe halves scraped together with cream into an instant soft-serve, drizzled with honey.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13098_1786016474262_watermelon-ice-cream_cf39b181.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13098-sargadinnye-fagyi-gyors-husito-nyari-desszert
+author: Kifli Kukták
+servings: 2
+prepTime: PT10M
+totalTime: PT10M
+cuisine: International
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 1 small watermelon, halved (about 200 g flesh scraped and eaten)
+    group: Ice cream
+    quantity: 1
+    unit: small
+    item: watermelon, halved
+    note: about 200 g flesh scraped and eaten
+    grams: 3000
+    fdcId: 167765
+    matchConfidence: high
+    eatenFraction: 0.07
+    cooking: raw
+  - raw: 1 cantaloupe, halved (about 200 g flesh scraped and eaten)
+    group: Ice cream
+    quantity: 1
+    item: cantaloupe, halved
+    note: about 200 g flesh scraped and eaten
+    grams: 1000
+    fdcId: 83140339
+    matchConfidence: medium
+    eatenFraction: 0.2
+    cooking: raw
+  - raw: 150 ml plant-based whipping cream
+    group: Cream and to serve
+    quantity: 150
+    unit: ml
+    item: plant-based whipping cream
+    grams: 150
+    milliliters: 150
+    fdcId: 82011214
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tbsp honey
+    group: Cream and to serve
+    quantity: 2
+    unit: tbsp
+    item: honey
+    grams: 42.4
+    milliliters: 29.5736
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 234
+    energyKj: 978
+    protein_g: 3.7
+    fat_g: 11.3
+    satFat_g: 1.3
+    carbs_g: 32.9
+    fiber_g: 2.3
+    sugar_g: 29.3
+    sodium_mg: 29
+    availableCarb_g: 30.4
+  glycemic:
+    gi: 50
+    gl: 15
+    giBand: low
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 81
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 5
+    band: moderate
+    nrf: 38.3
+    nr: 56.5
+    lim: 18.1
+    penalties:
+      satFat: 2.7
+      freeSugar: 14.9
+      sodium: 0.5
+    coverage: 0.67
+    energySources:
+      - name: "plant-based whipping cream"
+        pct: 49
+      - name: "honey"
+        pct: 28
+      - name: "watermelon, halved"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 38
+    vitE: 27
+    vitA: 24
+    copper: 15
+    vitB6: 12
+    pantothenicAcid: 10
+  processing:
+    minimallyProcessedPct: 51.2
+    ultraProcessedPct: 48.8
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 25.691
+    ratios:
+      oligos: 3.938
+      fructose: 22.462
+      polyols: 1.26
+      lactose: 0
+    perServing:
+      fructan_g: 0.533
+      gos_g: 0.255
+      excessFructose_g: 3.369
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0.252
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Halve the watermelon and the cantaloupe. Scoop a little flesh out of the middle of each half with a spoon to make a small hollow.
+2. Put the lightly hollowed melon halves in the freezer for a few hours, until frozen rock hard.
+3. Pour half the cream into the hollow of the frozen watermelon half. Keep stirring the cream with a spoon while scraping the frozen inner wall of the melon, to make a soft, creamy melon ice cream straight away.
+4. Repeat with the cantaloupe and the rest of the cream.
+5. Serve in small bowls or straight from the frozen melon shells, drizzled with a little honey.
+
+## Tips
+
+- Use a rich whipping cream: it freezes creamiest as you scrape the frozen melon flesh.

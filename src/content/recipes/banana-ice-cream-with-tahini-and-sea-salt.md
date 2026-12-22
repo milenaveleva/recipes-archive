@@ -1,0 +1,195 @@
+---
+title: Banana Ice Cream with Tahini and Sea Salt
+description: Creamy no-churn ice cream from caramelised banana, tahini and honey, rippled with pecans and dark chocolate and served in wafer cones.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_11696_1777022387198_banana-ice-cream-with-tahini-and-salt_ee417efe.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/11696-bananfagylalt-tahinivel-es-soval-kremes-hazi-desszert
+author: Kifli Kukták
+servings: 7
+prepTime: PT15M
+cookTime: PT10M
+totalTime: PT25M
+cuisine: International
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 470 g bananas
+    quantity: 470
+    unit: g
+    item: bananas
+    grams: 470
+    fdcId: 173944
+    matchConfidence: high
+    cooking: fried
+    prep: blended
+  - raw: 200 ml plant-based whipping cream
+    quantity: 200
+    unit: ml
+    item: plant-based whipping cream
+    grams: 200
+    milliliters: 200
+    fdcId: 82011214
+    matchConfidence: medium
+    cooking: raw
+  - raw: 30 g tahini
+    quantity: 30
+    unit: g
+    item: tahini
+    grams: 30
+    fdcId: 169410
+    matchConfidence: medium
+    cooking: raw
+  - raw: 30 g honey
+    quantity: 30
+    unit: g
+    item: honey
+    grams: 30
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp vanilla extract
+    quantity: 1
+    unit: tsp
+    item: vanilla extract
+    grams: 4.2
+    milliliters: 4.92892
+    fdcId: 173471
+    matchConfidence: high
+    cooking: raw
+  - raw: 8 wafer cones
+    quantity: 8
+    item: wafer cones
+    grams: 32
+    fdcId: 175000
+    matchConfidence: medium
+    cooking: raw
+  - raw: 30 g pecans
+    quantity: 30
+    unit: g
+    item: pecans
+    grams: 30
+    fdcId: 170182
+    matchConfidence: medium
+    cooking: raw
+  - raw: 30 g dark chocolate
+    quantity: 30
+    unit: g
+    item: dark chocolate
+    grams: 30
+    fdcId: 170273
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 pinch sea salt
+    quantity: 1
+    unit: pinch
+    item: sea salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 217
+    energyKj: 907
+    protein_g: 3.5
+    fat_g: 11.7
+    satFat_g: 2.2
+    carbs_g: 26.8
+    fiber_g: 3.2
+    sugar_g: 13.8
+    sodium_mg: 46
+    availableCarb_g: 23.6
+  glycemic:
+    gi: 50
+    gl: 12
+    giBand: low
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 79
+  nutriScore:
+    grade: C
+    points: 4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.2
+    band: neutral
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 16.9
+    nr: 29.2
+    lim: 12.3
+    penalties:
+      satFat: 5.1
+      freeSugar: 6.3
+      sodium: 0.9
+    coverage: 1
+    energySources:
+      - name: "bananas"
+        pct: 28
+      - name: "plant-based whipping cream"
+        pct: 20
+      - name: "pecans"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 32
+    manganese: 26
+    vitB6: 15
+    vitE: 11
+    thiamin: 10
+    magnesium: 10
+  processing:
+    minimallyProcessedPct: 59.3
+    ultraProcessedPct: 40.7
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 2.945
+    ratios:
+      oligos: 2.202
+      fructose: 1.486
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.328
+      gos_g: 0.159
+      excessFructose_g: 0.223
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Slice the bananas and toast them on both sides in a dry frying pan until golden (about 2–3 minutes). Let them cool, then freeze them.
+2. Once the bananas are frozen, put them in a blender with the cream, the tahini, the honey, the vanilla and the salt, and blend into a smooth cream.
+3. Finely chop the pecans and the dark chocolate and fold them into the cream (keep a little back for decoration).
+4. Pour the mixture into a container and freeze for at least 6 hours, ideally overnight. To serve, scoop into the wafer cones and sprinkle with the remaining nuts and chocolate.

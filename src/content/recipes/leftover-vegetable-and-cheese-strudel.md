@@ -1,0 +1,275 @@
+---
+title: Leftover Vegetable and Cheese Strudel
+description: A crisp savoury strudel that rescues leftover cooked vegetables, bound with grated cheese, egg and breadcrumbs and baked golden.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13992_1790042697257_hungarian-savory-vegetable-strudel_f2d811cd.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13992-maradekmento-sajtos-zoeldsegretes-ropogos-hazi-egytal
+author: Kifli Kukták
+servings: 4
+prepTime: PT15M
+cookTime: PT25M
+totalTime: PT40M
+cuisine: Hungarian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 400 g mixed cooked vegetables (carrot, parsley root, celeriac, peas)
+    group: Filling
+    quantity: 400
+    unit: g
+    item: mixed cooked vegetables
+    note: carrot, parsley root, celeriac, peas
+    grams: 400
+    fdcId: 94574587
+    matchConfidence: medium
+    cooking: boiled
+    proxyOk: true
+  - raw: 150 g trappista cheese, grated
+    group: Filling
+    quantity: 150
+    unit: g
+    item: trappista cheese
+    note: grated
+    grams: 150
+    fdcId: 87000109
+    matchConfidence: medium
+    cooking: baked
+    proxyOk: true
+  - raw: 2 eggs
+    group: Filling
+    quantity: 2
+    item: eggs
+    grams: 100
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 40 g whole-wheat breadcrumbs
+    group: Filling
+    quantity: 40
+    unit: g
+    item: whole-wheat breadcrumbs
+    grams: 40
+    fdcId: 9000124
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 onion
+    group: Filling
+    quantity: 1
+    item: onion
+    grams: 110
+    fdcId: 170000
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 cloves garlic
+    group: Filling
+    quantity: 2
+    unit: cloves
+    item: garlic
+    grams: 6
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 15 g parsley, fresh
+    group: Filling
+    quantity: 15
+    unit: g
+    item: parsley
+    note: fresh
+    grams: 15
+    fdcId: 170416
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp sweet paprika
+    group: Filling
+    quantity: 1
+    unit: tsp
+    item: sweet paprika
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 171329
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tsp salt
+    group: Filling
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 pinch ground black pepper
+    group: Filling
+    quantity: 1
+    unit: pinch
+    item: ground black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: baked
+  - raw: 4 sheets filo pastry (about 100 g)
+    group: Pastry and glaze
+    quantity: 4
+    item: sheets filo pastry
+    note: about 100 g
+    grams: 100
+    fdcId: 84006497
+    matchConfidence: medium
+    cooking: baked
+  - raw: 3⅓ tbsp extra virgin olive oil
+    group: Pastry and glaze
+    quantity: 3.333
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 45
+    milliliters: 49.2844044
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 150 g plant-based sour cream
+    group: Pastry and glaze
+    quantity: 150
+    unit: g
+    item: plant-based sour cream
+    grams: 150
+    fdcId: 82019693
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 487
+    energyKj: 2037
+    protein_g: 21.1
+    fat_g: 29.1
+    satFat_g: 11
+    carbs_g: 39.5
+    fiber_g: 8.1
+    sugar_g: 8
+    sodium_mg: 1158
+    availableCarb_g: 29.6
+  glycemic:
+    gi: 43
+    gl: 12
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 19
+  nutriScore:
+    grade: C
+    points: 9
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.6
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.21
+  balance:
+    score: 3
+    band: low
+    nrf: 25.5
+    nr: 47.4
+    lim: 21.9
+    penalties:
+      satFat: 11.3
+      freeSugar: 0.3
+      sodium: 10.3
+    coverage: 1
+    energySources:
+      - name: "trappista cheese"
+        pct: 30
+      - name: "extra virgin olive oil"
+        pct: 20
+      - name: "sheets filo pastry"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 61
+    vitA: 44
+    manganese: 42
+    selenium: 36
+    phosphorus: 32
+    copper: 29
+    vitE: 28
+    riboflavin: 28
+    calcium: 28
+    zinc: 26
+    vitB12: 21
+    thiamin: 20
+    vitC: 17
+    iron: 17
+    vitB6: 16
+    magnesium: 16
+    niacin: 14
+    pantothenicAcid: 14
+    folate: 14
+    choline: 13
+  processing:
+    minimallyProcessedPct: 58.3
+    ultraProcessedPct: 11.4
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 11.567
+    ratios:
+      oligos: 8.903
+      fructose: 0.861
+      polyols: 4.401
+      lactose: 0.068
+    perServing:
+      fructan_g: 1.626
+      gos_g: 0.259
+      excessFructose_g: 0.129
+      lactose_g: 0.068
+      sorbitol_g: 0.173
+      mannitol_g: 1.587
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Cut the leftover boiled or steamed mixed vegetables (such as carrot, parsley root, celeriac or peas) into small dice if needed, and drain them well.
+2. Heat a little of the olive oil in a frying pan and sweat the finely chopped onion and crushed garlic until translucent. Take off the heat, sprinkle with the sweet paprika and leave to cool slightly.
+3. In a large mixing bowl, toss together the vegetables, the onion mixture, the grated cheese, the breadcrumbs and the finely chopped parsley. Mix in 1 egg and 2 tablespoons of the plant-based sour cream, then season with salt and freshly ground black pepper.
+4. Preheat the oven to 190 °C and line a baking tray with baking paper. Mix the remaining olive oil with 2 tablespoons of the plant-based sour cream.
+5. Spread a clean tea towel on the work surface and lay the first filo sheet on it. Brush it thinly with the oil mixture, then lay the next sheet on top. Repeat the layering with 3–4 sheets so the pastry bakes crisp and flaky.
+6. Pile the vegetable and cheese filling onto the bottom third of the pastry, fold in the edges, then roll up the strudel tightly with the help of the tea towel. Place it on the tray seam side down.
+7. Beat the remaining egg with the rest of the plant-based sour cream and brush it generously over the top of the strudel. Bake for 25–30 minutes until golden brown and crisp. Rest for 10 minutes before slicing.
+
+## Tips
+
+- If the leftover vegetables are on the wet side (for example from a vegetable soup), add another tablespoon of breadcrumbs so the pastry stays crisp rather than soggy.
+- Any smoked cheese left in the fridge makes the filling even richer.

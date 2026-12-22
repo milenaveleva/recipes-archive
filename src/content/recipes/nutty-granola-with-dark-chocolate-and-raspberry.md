@@ -1,0 +1,248 @@
+---
+title: Nutty Granola with Dark Chocolate and Raspberry
+description: Grain-free granola of seeds, almonds and walnuts toasted in coconut oil and cinnamon, coated in dark chocolate and finished with freeze-dried raspberries.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12675_1777224591104_nutty-granola-with-raspberries-and-dark-chocolate_1ebc5fc5.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12675-mogyoros-granola-etcsokoladeval-es-malnaval
+  kcalPerServing: 315
+author: Kifli Kukták
+servings: 6
+prepTime: PT10M
+cookTime: PT20M
+totalTime: PT30M
+cuisine: International
+course: Snack
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 50 g sunflower seeds
+    quantity: 50
+    unit: g
+    item: sunflower seeds
+    grams: 50
+    fdcId: 84008215
+    matchConfidence: high
+    cooking: baked
+  - raw: 25 g pumpkin seeds
+    quantity: 25
+    unit: g
+    item: pumpkin seeds
+    grams: 25
+    fdcId: 170556
+    matchConfidence: high
+    cooking: baked
+  - raw: 25 g sesame seeds
+    quantity: 25
+    unit: g
+    item: sesame seeds
+    grams: 25
+    fdcId: 169412
+    matchConfidence: high
+    cooking: baked
+  - raw: 50 g almonds
+    quantity: 50
+    unit: g
+    item: almonds
+    grams: 50
+    fdcId: 88553650
+    matchConfidence: high
+    cooking: baked
+  - raw: 50 g walnuts
+    quantity: 50
+    unit: g
+    item: walnuts
+    grams: 50
+    fdcId: 170187
+    matchConfidence: medium
+    cooking: baked
+  - raw: 30 g freeze-dried raspberries
+    quantity: 30
+    unit: g
+    item: freeze-dried raspberries
+    grams: 30
+    fdcId: 9000175
+    matchConfidence: high
+    cooking: raw
+  - raw: 10 g desiccated coconut
+    quantity: 10
+    unit: g
+    item: desiccated coconut
+    grams: 10
+    fdcId: 170170
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tbsp extra virgin olive oil
+    quantity: 1
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp ground cinnamon
+    quantity: 1
+    unit: tsp
+    item: ground cinnamon
+    grams: 2.6
+    milliliters: 4.92892
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: baked
+  - raw: 50 g dark chocolate
+    quantity: 50
+    unit: g
+    item: dark chocolate
+    grams: 50
+    fdcId: 170273
+    matchConfidence: high
+    cooking: baked
+  - raw: 3 tbsp water
+    group: Pantry staples
+    quantity: 3
+    unit: tbsp
+    item: water
+    grams: 44.4
+    milliliters: 44.3604
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: baked
+  - raw: 150 g plain yogurt (optional, to serve)
+    group: To serve (optional)
+    quantity: 150
+    unit: g
+    item: plain yogurt
+    note: optional, to serve
+    grams: 150
+    fdcId: 81013025
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 100 g quark (optional, to serve)
+    group: To serve (optional)
+    quantity: 100
+    unit: g
+    item: quark
+    note: optional, to serve
+    grams: 100
+    fdcId: 91000076
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 302
+    energyKj: 1264
+    protein_g: 8.8
+    fat_g: 25.1
+    satFat_g: 5.2
+    carbs_g: 13.5
+    fiber_g: 5.8
+    sugar_g: 4.7
+    sodium_mg: 6
+    availableCarb_g: 7.7
+  glycemic:
+    gi: 37
+    gl: 3
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 38
+  nutriScore:
+    grade: D
+    points: 14
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 5
+    band: moderate
+    nrf: 36.4
+    nr: 46.5
+    lim: 10.1
+    penalties:
+      satFat: 8.7
+      freeSugar: 1.3
+      sodium: 0.1
+    coverage: 0.9
+    energySources:
+      - name: "walnuts"
+        pct: 19
+      - name: "sunflower seeds"
+        pct: 16
+      - name: "dark chocolate"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 62
+    manganese: 44
+    vitE: 38
+    magnesium: 30
+    iron: 16
+    zinc: 14
+    thiamin: 13
+    phosphorus: 13
+  processing:
+    minimallyProcessedPct: 83.5
+    ultraProcessedPct: 16.5
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.455
+    ratios:
+      oligos: 1.085
+      fructose: 0.684
+      polyols: 0.056
+      lactose: 0
+    perServing:
+      fructan_g: 0.216
+      gos_g: 0.11
+      excessFructose_g: 0.103
+      lactose_g: 0
+      sorbitol_g: 0.011
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Put the seeds (sunflower, pumpkin, sesame), the nuts (almonds, walnuts) and the coconut in a bowl and mix well. Roughly chop the walnuts or almonds if they are large. Add the olive oil and the cinnamon and mix again. Spread the mixture on a lined baking tray and bake at 160 °C for 15 minutes.
+2. Meanwhile, melt the dark chocolate with the water. After 15 minutes, take out the granola, pour the chocolate over it and toss well. Return it to the oven for another 3–4 minutes; watch it, as it burns easily. Take it out, leave to cool and stir in the freeze-dried raspberries.
+
+## Tips
+
+- Serve the granola with plain yogurt or quark, or on its own as a healthy snack.

@@ -1,0 +1,234 @@
+---
+title: Crispy Pattypan Fritters with Dill and Garlic Sour Cream
+description: Crisp fritters of grated pattypan squash with garlic and dill, served with a cold dill and garlic sour cream.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13113_1786374225946_pattypan-squash-fritters_4b74ccef.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13113-ropogos-patisszontocsni-kapros-fokhagymas-tejfoellel
+author: Kifli Kukták
+servings: 4
+prepTime: PT15M
+cookTime: PT15M
+totalTime: PT30M
+cuisine: Hungarian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 500 g pattypan squash
+    group: Fritters
+    quantity: 500
+    unit: g
+    item: pattypan squash
+    grams: 500
+    fdcId: 170487
+    matchConfidence: medium
+    cooking: fried
+  - raw: 100 g whole-wheat flour
+    group: Fritters
+    quantity: 100
+    unit: g
+    item: whole-wheat flour
+    grams: 100
+    fdcId: 790085
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 eggs
+    group: Fritters
+    quantity: 2
+    item: eggs
+    grams: 100
+    fdcId: 171287
+    matchConfidence: high
+    cooking: fried
+  - raw: 3 cloves garlic
+    group: Fritters
+    quantity: 3
+    unit: cloves
+    item: garlic
+    grams: 9
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tsp salt
+    group: Fritters
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tsp ground black pepper
+    group: Fritters
+    quantity: 1
+    unit: tsp
+    item: ground black pepper
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: fried
+  - raw: 100 ml sunflower oil, for shallow-frying
+    group: For frying
+    quantity: 100
+    unit: ml
+    item: sunflower oil
+    note: for shallow-frying
+    grams: 92.1
+    milliliters: 100
+    fdcId: 81014026
+    matchConfidence: high
+    eatenFraction: 0.5
+    cooking: fried
+  - raw: 250 g plant-based sour cream
+    group: Dill and garlic sour cream
+    quantity: 250
+    unit: g
+    item: plant-based sour cream
+    grams: 250
+    fdcId: 82019693
+    matchConfidence: medium
+    cooking: raw
+  - raw: 15 g dill, fresh
+    group: Dill and garlic sour cream
+    quantity: 15
+    unit: g
+    item: dill
+    note: fresh
+    grams: 15
+    fdcId: 172233
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 285
+    energyKj: 1191
+    protein_g: 11.1
+    fat_g: 16.1
+    satFat_g: 2.1
+    carbs_g: 25.2
+    fiber_g: 4.9
+    sugar_g: 3.6
+    sodium_mg: 635
+    availableCarb_g: 20.3
+  glycemic:
+    gi: 57
+    gl: 12
+    giBand: medium
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 75
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.22
+  balance:
+    score: 6
+    band: moderate
+    nrf: 42.3
+    nr: 55.7
+    lim: 13.4
+    penalties:
+      satFat: 3.7
+      freeSugar: 0
+      sodium: 9.7
+    coverage: 1
+    energySources:
+      - name: "sunflower oil"
+        pct: 36
+      - name: "whole-wheat flour"
+        pct: 32
+      - name: "eggs"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 62
+    vitE: 35
+    copper: 30
+    vitC: 29
+    selenium: 27
+    riboflavin: 25
+    vitB6: 23
+    phosphorus: 18
+    magnesium: 17
+    zinc: 16
+    folate: 15
+    thiamin: 14
+    choline: 14
+    pantothenicAcid: 13
+    iron: 13
+    niacin: 12
+    potassium: 12
+  processing:
+    minimallyProcessedPct: 90.2
+    ultraProcessedPct: 9.8
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 5.545
+    ratios:
+      oligos: 4.637
+      fructose: 1.703
+      polyols: 0
+      lactose: 0.112
+    perServing:
+      fructan_g: 0.843
+      gos_g: 0.26
+      excessFructose_g: 0.255
+      lactose_g: 0.112
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Wash the pattypan well, trim the ends and grate it coarsely into a bowl. Sprinkle with a pinch of salt, leave for 10 minutes, then squeeze out the excess liquid thoroughly.
+2. Peel and crush the garlic. Wash the dill and chop it finely.
+3. For the dip, mix the sour cream with half the dill and 1 crushed garlic clove. Season with a pinch of salt and pepper and chill.
+4. Add the eggs, the flour, the remaining 2 crushed garlic cloves, the rest of the dill, salt and black pepper to the squeezed pattypan. Mix well into a thick batter that holds its shape.
+5. Heat the sunflower oil in a frying pan over a medium heat. Drop spoonfuls of the batter into the pan and flatten them into rösti shapes.
+6. Fry for 3–4 minutes per side until golden and crisp. Drain on kitchen paper.
+7. Serve the warm, crisp fritters drizzled with the cold dill and garlic sour cream.
+
+## Tips
+
+- If the pattypan is very young, there is no need to peel it: just wash it well and grate it.
+- For an even crisper texture, swap part of the flour for rolled oats or breadcrumbs.

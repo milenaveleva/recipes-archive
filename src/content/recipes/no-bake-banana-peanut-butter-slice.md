@@ -1,0 +1,224 @@
+---
+title: No-Bake Banana Peanut Butter Slice
+description: "A layered no-bake slice: a buckwheat and coconut base, sliced banana, a banana peanut-butter cream and a chocolate avocado topping."
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12659_1777223845134_no-bake-banana-peanut-butter-cake-with-avocado-frosting_f78eb5b3.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12659-suetes-nelkueli-bananos-suetemeny-mogyorovajjal
+author: Kifli Kukták
+servings: 16
+cuisine: International
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 200 g buckwheat flakes
+    quantity: 200
+    unit: g
+    item: buckwheat flakes
+    grams: 200
+    fdcId: 94398708
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+  - raw: 50 g desiccated coconut
+    quantity: 50
+    unit: g
+    item: desiccated coconut
+    grams: 50
+    fdcId: 170170
+    matchConfidence: medium
+    cooking: raw
+  - raw: 360 g peanut butter
+    quantity: 360
+    unit: g
+    item: peanut butter
+    grams: 360
+    fdcId: 172470
+    matchConfidence: medium
+    cooking: raw
+  - raw: 235 g honey
+    quantity: 235
+    unit: g
+    item: honey
+    grams: 235
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 3 bananas
+    quantity: 3
+    item: bananas
+    grams: 354
+    fdcId: 173944
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 100 g coconut flour
+    quantity: 100
+    unit: g
+    item: coconut flour
+    grams: 100
+    fdcId: 9000151
+    matchConfidence: high
+    cooking: raw
+  - raw: 200 ml reduced-fat coconut milk
+    quantity: 200
+    unit: ml
+    item: reduced-fat coconut milk
+    grams: 200
+    milliliters: 200
+    fdcId: 9000104
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 avocado
+    quantity: 1
+    item: avocado
+    grams: 150
+    fdcId: 171705
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 1 tbsp Dutch-process cocoa powder
+    quantity: 1
+    unit: tbsp
+    item: Dutch-process cocoa powder
+    grams: 5
+    milliliters: 14.7868
+    fdcId: 169593
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp vanilla extract
+    quantity: 1
+    unit: tsp
+    item: vanilla extract
+    grams: 4.2
+    milliliters: 4.92892
+    fdcId: 173471
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 pinch salt
+    group: Pantry staples
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 314
+    energyKj: 1313
+    protein_g: 8.3
+    fat_g: 17.2
+    satFat_g: 6.3
+    carbs_g: 36.3
+    fiber_g: 5.7
+    sugar_g: 18.9
+    sodium_mg: 21
+    availableCarb_g: 30.6
+  glycemic:
+    gi: 57
+    gl: 17
+    giBand: medium
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 54
+  nutriScore:
+    grade: D
+    points: 11
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.3
+    band: neutral
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 12.1
+    nr: 30.5
+    lim: 18.4
+    penalties:
+      satFat: 10
+      freeSugar: 8.1
+      sodium: 0.3
+    coverage: 1
+    energySources:
+      - name: "peanut butter"
+        pct: 43
+      - name: "honey"
+        pct: 14
+      - name: "buckwheat flakes"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 40
+    copper: 35
+    niacin: 24
+    magnesium: 21
+    vitB6: 16
+    vitE: 15
+    pantothenicAcid: 14
+    zinc: 13
+    phosphorus: 12
+    selenium: 11
+  processing:
+    minimallyProcessedPct: 96.9
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 6.071
+    ratios:
+      oligos: 1.259
+      fructose: 5.082
+      polyols: 0.36
+      lactose: 0
+    perServing:
+      fructan_g: 0.304
+      gos_g: 0.036
+      excessFructose_g: 0.762
+      lactose_g: 0
+      sorbitol_g: 0.072
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Start with the base. In a bowl, mix the buckwheat flakes, desiccated coconut, 160 g of the peanut butter and 100 g of the honey. Add one banana mashed with a fork and work everything into an even mixture.
+2. Press the mixture evenly into a cake tin about 20 cm across. Slice the second banana and lay the slices on top.
+3. For the first layer, blend the remaining banana, 200 g peanut butter, 120 g honey, the coconut flour and the coconut milk. Pour it into the tin over the base.
+4. Finally, make the top cream: blend the avocado with the cocoa, the remaining 15 g honey, the pinch of salt and the vanilla until smooth. Spread it over the previous layer and smooth the top.
+5. Chill the slice for at least 2 hours before serving so the flavours meld and the layers set.
+
+## Tips
+
+- Use ripe bananas and a soft avocado for the best texture.

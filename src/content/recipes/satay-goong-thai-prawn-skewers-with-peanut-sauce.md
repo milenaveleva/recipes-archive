@@ -1,0 +1,296 @@
+---
+title: "Satay Goong: Thai Prawn Skewers with Peanut Sauce"
+description: Prawns marinated in coconut milk, curry paste, ginger and garlic, seared on skewers and served with a warm peanut sauce, brown jasmine rice and cucumber.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13880_1789657492580_thai-shrimp-satay-skewers_a0117b6b.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13880-satay-goong-thai-garnelanyars-mogyoromartassal
+author: Kifli Kukták
+servings: 2
+prepTime: PT15M
+cookTime: PT10M
+totalTime: PT25M
+cuisine: Thai
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 400 g prawns, peeled and deveined
+    group: Prawn skewers and marinade
+    quantity: 400
+    unit: g
+    item: prawns
+    note: peeled and deveined
+    grams: 400
+    fdcId: 96128100
+    matchConfidence: high
+    cooking: fried
+  - raw: 100 ml reduced-fat coconut milk, for the marinade
+    group: Prawn skewers and marinade
+    quantity: 100
+    unit: ml
+    item: reduced-fat coconut milk
+    note: for the marinade
+    grams: 100
+    milliliters: 100
+    fdcId: 9000104
+    matchConfidence: high
+    eatenFraction: 0.3
+    cooking: fried
+  - raw: 1 tbsp Thai red curry paste, for the marinade
+    group: Prawn skewers and marinade
+    quantity: 1
+    unit: tbsp
+    item: Thai red curry paste
+    note: for the marinade
+    grams: 16
+    milliliters: 14.7868
+    fdcId: 9000135
+    matchConfidence: high
+    eatenFraction: 0.3
+    cooking: fried
+  - raw: 2 tbsp low-sodium soy sauce
+    group: Prawn skewers and marinade
+    quantity: 2
+    unit: tbsp
+    item: low-sodium soy sauce
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 172473
+    matchConfidence: medium
+    eatenFraction: 0.3
+    cooking: fried
+  - raw: 15 g fresh ginger
+    group: Prawn skewers and marinade
+    quantity: 15
+    unit: g
+    item: fresh ginger
+    grams: 15
+    fdcId: 169231
+    matchConfidence: high
+    cooking: fried
+  - raw: 3 cloves garlic
+    group: Prawn skewers and marinade
+    quantity: 3
+    unit: cloves
+    item: garlic
+    grams: 9
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 tbsp sunflower oil
+    group: Prawn skewers and marinade
+    quantity: 2
+    unit: tbsp
+    item: sunflower oil
+    grams: 27.2
+    milliliters: 29.5736
+    fdcId: 81014026
+    matchConfidence: high
+    cooking: fried
+  - raw: 100 ml reduced-fat coconut milk, for the sauce
+    group: Peanut sauce
+    quantity: 100
+    unit: ml
+    item: reduced-fat coconut milk
+    note: for the sauce
+    grams: 100
+    milliliters: 100
+    fdcId: 9000104
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tbsp Thai red curry paste, for the sauce
+    group: Peanut sauce
+    quantity: 1
+    unit: tbsp
+    item: Thai red curry paste
+    note: for the sauce
+    grams: 16
+    milliliters: 14.7868
+    fdcId: 9000135
+    matchConfidence: high
+    cooking: boiled
+  - raw: 100 g smooth peanut butter
+    group: Peanut sauce
+    quantity: 100
+    unit: g
+    item: smooth peanut butter
+    grams: 100
+    fdcId: 174294
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 tbsp honey
+    group: Peanut sauce
+    quantity: 2
+    unit: tbsp
+    item: honey
+    grams: 42.4
+    milliliters: 29.5736
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: "30 ml lime juice (1 lime: half juiced, half in wedges)"
+    group: Peanut sauce
+    quantity: 30
+    unit: ml
+    item: lime juice
+    note: "1 lime: half juiced, half in wedges"
+    grams: 30.7
+    milliliters: 30
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+  - raw: 160 g brown jasmine rice, dry
+    group: To serve
+    quantity: 160
+    unit: g
+    item: brown jasmine rice
+    note: dry
+    grams: 160
+    fdcId: 169703
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 cucumber
+    group: To serve
+    quantity: 1
+    item: cucumber
+    grams: 300
+    fdcId: 168409
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 1021
+    energyKj: 4270
+    protein_g: 46.9
+    fat_g: 48.4
+    satFat_g: 12.1
+    carbs_g: 108.7
+    fiber_g: 7.2
+    sugar_g: 30.8
+    sodium_mg: 1030
+    availableCarb_g: 101.4
+  glycemic:
+    gi: 57
+    gl: 58
+    giBand: medium
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 75
+  nutriScore:
+    grade: B
+    points: 2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.6
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.43
+  balance:
+    score: 3
+    band: low
+    nrf: 22.6
+    nr: 37.5
+    lim: 14.9
+    penalties:
+      satFat: 5.9
+      freeSugar: 4.6
+      sodium: 4.4
+    coverage: 1
+    energySources:
+      - name: "smooth peanut butter"
+        pct: 29
+      - name: "brown jasmine rice"
+        pct: 29
+      - name: "prawns"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 149
+    vitE: 80
+    niacin: 75
+    copper: 75
+    magnesium: 72
+    selenium: 64
+    vitB6: 46
+    iron: 42
+    phosphorus: 39
+    thiamin: 38
+    pantothenicAcid: 33
+    zinc: 33
+    potassium: 30
+    calcium: 23
+    vitK: 21
+    vitC: 15
+    riboflavin: 15
+    choline: 12
+    folate: 11
+  processing:
+    minimallyProcessedPct: 64.6
+    ultraProcessedPct: 1.3
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 12.426
+    ratios:
+      oligos: 6.721
+      fructose: 8.568
+      polyols: 0.498
+      lactose: 0
+    perServing:
+      fructan_g: 1.348
+      gos_g: 0.125
+      excessFructose_g: 1.285
+      lactose_g: 0
+      sorbitol_g: 0.049
+      mannitol_g: 0.15
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. If you are using wooden skewers, soak them in cold water for at least 20 minutes so they do not burn. Rinse and drain the prawns. Finely grate the garlic and fresh ginger.
+2. In a bowl, mix 100 ml of the coconut milk with 1 tablespoon of curry paste, the soy sauce and the grated garlic and ginger. Toss the prawns in the marinade and leave them in the fridge for 15–20 minutes.
+3. Cook the brown jasmine rice in twice its volume of lightly salted water until tender, about 25–30 minutes, then keep warm under a lid. Slice the cucumber into thin rounds.
+4. For the peanut sauce, warm the remaining 100 ml of coconut milk with the remaining tablespoon of curry paste in a small pan over low heat. Stir in the peanut butter and the honey.
+5. Stir constantly for 2–3 minutes until the sauce is smooth and thick. Take off the heat and season with the juice of half the lime.
+6. Thread the marinated prawns onto the soaked skewers, 3–4 per skewer. Heat the sunflower oil in a grill pan or frying pan over high heat.
+7. Cook the skewers for 2 minutes on each side until pink and lightly caramelised at the edges.
+8. Serve the skewers straight away with the warm peanut sauce, the rice, the cucumber slices and the remaining lime wedges.
+
+## Tips
+
+- Soaking wooden skewers matters both in a pan and on a barbecue: it stops them catching fire on the hot surface.
+- If the peanut sauce gets too thick, loosen it with a tablespoon or two of warm water or coconut milk.

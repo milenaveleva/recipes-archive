@@ -1,0 +1,268 @@
+---
+title: Cabbage Lángos with Garlic Sour Cream and Cheese
+description: Hungarian fried flatbreads with caramelised grated cabbage worked into the yeast dough, spread with garlicky sour cream and showered with grated cheese.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_14415_1791511369906_hungarian-cabbage-langos-with-cheese-and-sour-cream_dfc031ac.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/14415-kaposztas-langos-fokhagymas-tejfoellel-es-sajttal-ropogos-magyar-klasszikus
+author: Kifli Kukták
+servings: 4
+prepTime: PT30M
+cookTime: PT30M
+totalTime: PT1H
+cuisine: Hungarian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 500 g whole-wheat flour
+    group: Ingredients
+    quantity: 500
+    unit: g
+    item: whole-wheat flour
+    grams: 500
+    fdcId: 89000111
+    matchConfidence: high
+    cooking: fried
+  - raw: 25 g fresh yeast
+    group: Ingredients
+    quantity: 25
+    unit: g
+    item: fresh yeast
+    grams: 25
+    fdcId: 83170379
+    matchConfidence: high
+    cooking: fried
+  - raw: 250 ml lukewarm water
+    group: Ingredients
+    quantity: 250
+    unit: ml
+    item: lukewarm water
+    grams: 250.4
+    milliliters: 250
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 400 g white cabbage
+    group: Ingredients
+    quantity: 400
+    unit: g
+    item: white cabbage
+    grams: 400
+    fdcId: 84002015
+    matchConfidence: high
+    cooking: fried
+  - raw: 150 g Trappista cheese, finely grated
+    group: Ingredients
+    quantity: 150
+    unit: g
+    item: Trappista cheese
+    note: finely grated
+    grams: 150
+    fdcId: 84002448
+    matchConfidence: high
+    cooking: raw
+  - raw: 200 g plant-based sour cream, 20 % fat
+    group: Ingredients
+    quantity: 200
+    unit: g
+    item: plant-based sour cream
+    note: 20 % fat
+    grams: 200
+    fdcId: 82019693
+    matchConfidence: medium
+    cooking: raw
+  - raw: 3 cloves garlic
+    group: Ingredients
+    quantity: 3
+    unit: cloves
+    item: garlic
+    grams: 9
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: ½ tsp honey
+    group: Ingredients
+    quantity: 0.5
+    unit: tsp
+    item: honey
+    grams: 3.1
+    milliliters: 2.46446
+    fdcId: 169640
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 tsp salt
+    group: Ingredients
+    quantity: 2
+    unit: tsp
+    item: salt
+    grams: 12
+    milliliters: 9.85784
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tsp ground black pepper
+    group: Ingredients
+    quantity: 1
+    unit: tsp
+    item: ground black pepper
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: fried
+  - raw: 2 tbsp sunflower oil, for the cabbage
+    group: Ingredients
+    quantity: 2
+    unit: tbsp
+    item: sunflower oil
+    note: for the cabbage
+    grams: 27.2
+    milliliters: 29.5736
+    fdcId: 81014026
+    matchConfidence: high
+    cooking: fried
+  - raw: 470 ml sunflower oil, for deep-frying
+    group: Ingredients
+    quantity: 470
+    unit: ml
+    item: sunflower oil
+    note: for deep-frying
+    grams: 433.1
+    milliliters: 470
+    fdcId: 81014026
+    matchConfidence: high
+    eatenFraction: 0.12
+    cooking: fried
+nutrition:
+  perServing:
+    energyKcal: 806
+    energyKj: 3371
+    protein_g: 31.9
+    fat_g: 34.1
+    satFat_g: 8.7
+    carbs_g: 98.7
+    fiber_g: 15.2
+    sugar_g: 6.7
+    sodium_mg: 1520
+    availableCarb_g: 83.4
+  glycemic:
+    gi: 67
+    gl: 56
+    giBand: medium
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 93
+  nutriScore:
+    grade: C
+    points: 4
+    category: general
+    version: "2023"
+    coverage: 0.98
+  inflammation:
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.22
+  balance:
+    score: 4
+    band: low
+    nrf: 31.6
+    nr: 45.5
+    lim: 13.9
+    penalties:
+      satFat: 5.5
+      freeSugar: 0.2
+      sodium: 8.2
+    coverage: 0.98
+    energySources:
+      - name: "whole-wheat flour"
+        pct: 53
+      - name: "sunflower oil"
+        pct: 22
+      - name: "Trappista cheese"
+        pct: 17
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitE: 62
+    vitK: 54
+    magnesium: 48
+    vitC: 41
+    iron: 38
+    calcium: 30
+    vitB12: 24
+    folate: 22
+    potassium: 21
+    phosphorus: 20
+    thiamin: 19
+    zinc: 16
+    manganese: 15
+    riboflavin: 13
+    selenium: 13
+    copper: 12
+    vitB6: 10
+  processing:
+    minimallyProcessedPct: 80.5
+    ultraProcessedPct: 2.8
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 9.028
+    ratios:
+      oligos: 8.479
+      fructose: 0.305
+      polyols: 0.703
+      lactose: 0.09
+    perServing:
+      fructan_g: 1.744
+      gos_g: 0.592
+      excessFructose_g: 0.046
+      lactose_g: 0.09
+      sorbitol_g: 0.141
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Grate the cabbage on the coarse side of a grater, sprinkle with 1 teaspoon salt and leave for 15 minutes to release its juices. Then squeeze out the excess liquid thoroughly.
+2. Heat 2 tablespoons sunflower oil in a frying pan, add the squeezed cabbage and sprinkle with 1 teaspoon honey and freshly ground black pepper. Fry over medium heat for about 15 minutes until golden and caramelised, then take off the heat and leave to cool completely.
+3. Warm 250 ml water until lukewarm, crumble in the fresh yeast with a pinch of honey and leave for 10 minutes to activate.
+4. Sift the flour and 1 teaspoon salt into a large bowl. Pour in the activated yeast, then add the cooled fried cabbage as well. Knead into a soft, elastic dough, cover with a tea towel and leave to rise in a warm place for 45–50 minutes, until doubled in size.
+5. Turn the risen dough out onto an oiled surface, divide into 4 equal parts, shape into balls and leave to rest for another 10 minutes.
+6. Heat plenty of sunflower oil in a deep frying pan to about 175–180 °C. With oiled hands, stretch the balls into discs so the middle is thinner and the edge slightly thicker. Fry the lángos for 1.5–2 minutes per side until crisp and golden, then drain on kitchen paper.
+7. Stir the crushed garlic and a pinch of salt into the sour cream. Spread it generously over the hot cabbage lángos and sprinkle richly with finely grated Trappista cheese. Serve immediately!
+
+## Tips
+
+- Let the grated cabbage cool completely before adding it, because warm cabbage can kill the yeast in the dough.
+- The lángos dough keeps in the fridge in an oiled bag for 1–2 days, so you can make it ahead and fry it fresh.

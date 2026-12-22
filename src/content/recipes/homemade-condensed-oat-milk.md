@@ -1,0 +1,153 @@
+---
+title: Homemade Condensed Oat Milk
+description: A thick, sweet homemade "condensed milk" of oat milk, honey and olive oil, slowly reduced on the stove, for desserts and coffee.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_11770_1777027846876_homemade-sweetened-condensed-milk_fb68b949.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/11770-hazi-suritett-tej
+  kcalPerServing: 1050
+author: Kifli Kukták
+servings: 1
+prepTime: PT5M
+cookTime: PT20M
+totalTime: PT25M
+cuisine: International
+course: Condiment
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 250 ml oat milk, unsweetened
+    quantity: 250
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 258
+    milliliters: 250
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: boiled
+  - raw: 200 g honey
+    quantity: 200
+    unit: g
+    item: honey
+    grams: 200
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2.5 tbsp extra virgin olive oil
+    quantity: 2.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 37.5
+    milliliters: 36.967
+    fdcId: 171413
+    matchConfidence: high
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 1053
+    energyKj: 4407
+    protein_g: 2.7
+    fat_g: 40.3
+    satFat_g: 5.6
+    carbs_g: 184.9
+    fiber_g: 0.4
+    sugar_g: 173.5
+    sodium_mg: 98
+    availableCarb_g: 184.5
+  glycemic:
+    gi: 62
+    gl: 114
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 100
+  nutriScore:
+    grade: D
+    points: 13
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.8
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -28
+    nr: 6.2
+    lim: 34.2
+    penalties:
+      satFat: 2.7
+      freeSugar: 31.2
+      sodium: 0.4
+    coverage: 1
+    energySources:
+      - name: "honey"
+        pct: 58
+      - name: "extra virgin olive oil"
+        pct: 31
+      - name: "oat milk"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitE: 42
+    manganese: 22
+    vitK: 20
+    copper: 17
+  processing:
+    minimallyProcessedPct: 89.2
+    ultraProcessedPct: 10.8
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 69.492
+    ratios:
+      oligos: 0.584
+      fructose: 69.2
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.093
+      gos_g: 0.083
+      excessFructose_g: 10.38
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Taiwan FDA Food Nutrition Database
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Pour the oat milk into a non-stick pan and add the honey and olive oil. The non-stick coating matters, so the mixture does not catch on the bottom.
+2. Heat the mixture over medium heat, stirring constantly, until everything is well combined.
+3. As soon as it starts to bubble, turn the heat down. Simmer over low heat, stirring constantly, for about 15–20 minutes, until it thickens. It thickens further as it cools.
+4. Pour the finished condensed milk into a clean jar and leave to cool completely. Keep in the fridge until needed.
+
+## Tips
+
+- For an even thicker result, cook it a few minutes longer, but take care: cooked too long, it caramelises.

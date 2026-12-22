@@ -1,0 +1,269 @@
+---
+title: Minestrone with Pasta Shells
+description: A vegetable minestrone with carrot, potato, zucchini, celery, tomato and whole-wheat pasta shells, seasoned with dried basil and oregano.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13013_1777239659574_italian-minestrone-soup-with-pasta-shells_a71d2c79.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13013-minestrone-leves-tesztaval
+  kcalPerServing: 185
+author: Kifli Kukták
+servings: 5
+prepTime: PT15M
+cookTime: PT25M
+totalTime: PT40M
+cuisine: Italian
+course: Soup
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 200 g carrots
+    quantity: 200
+    unit: g
+    item: carrots
+    grams: 200
+    fdcId: 170393
+    matchConfidence: high
+    cooking: boiled
+  - raw: 200 g waxy potatoes
+    quantity: 200
+    unit: g
+    item: waxy potatoes
+    grams: 200
+    fdcId: 170026
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 200 g zucchini
+    quantity: 200
+    unit: g
+    item: zucchini
+    grams: 200
+    fdcId: 169291
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 230 g tomatoes
+    quantity: 230
+    unit: g
+    item: tomatoes
+    grams: 230
+    fdcId: 170457
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 40 g onion
+    quantity: 40
+    unit: g
+    item: onion
+    grams: 40
+    fdcId: 170000
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 clove garlic
+    quantity: 1
+    unit: clove
+    item: garlic
+    grams: 4
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 100 g celery stalks
+    quantity: 100
+    unit: g
+    item: celery stalks
+    grams: 100
+    fdcId: 169988
+    matchConfidence: high
+    cooking: boiled
+  - raw: 30 g tomato paste
+    quantity: 30
+    unit: g
+    item: tomato paste
+    grams: 30
+    fdcId: 170459
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tbsp olive oil
+    quantity: 1
+    unit: tbsp
+    item: olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 l vegetable stock
+    quantity: 1
+    unit: l
+    item: vegetable stock
+    grams: 1000
+    milliliters: 1000
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 50 g whole-wheat pasta shells, dry
+    quantity: 50
+    unit: g
+    item: whole-wheat pasta shells
+    note: dry
+    grams: 50
+    fdcId: 169738
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tbsp dried basil
+    quantity: 1
+    unit: tbsp
+    item: dried basil
+    grams: 2.1
+    milliliters: 14.7868
+    fdcId: 171317
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tbsp dried oregano
+    quantity: 1
+    unit: tbsp
+    item: dried oregano
+    grams: 3
+    milliliters: 14.7868
+    fdcId: 171328
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 pinch black pepper
+    quantity: 1
+    unit: pinch
+    item: black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 pinch salt
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 146
+    energyKj: 610
+    protein_g: 4.6
+    fat_g: 3.6
+    satFat_g: 0.6
+    carbs_g: 26.4
+    fiber_g: 5
+    sugar_g: 7.2
+    sodium_mg: 676
+    availableCarb_g: 21.2
+  glycemic:
+    gi: 50
+    gl: 11
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 73
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.14
+  balance:
+    score: 8
+    band: high
+    nrf: 74.9
+    nr: 97.9
+    lim: 23
+    penalties:
+      satFat: 2
+      freeSugar: 0.9
+      sodium: 20.2
+    coverage: 1
+    energySources:
+      - name: "whole-wheat pasta shells"
+        pct: 24
+      - name: "waxy potatoes"
+        pct: 21
+      - name: "olive oil"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitA: 40
+    manganese: 29
+    vitK: 26
+    vitC: 25
+    copper: 25
+    vitB6: 21
+    selenium: 16
+    thiamin: 14
+    niacin: 14
+    potassium: 14
+    riboflavin: 13
+    magnesium: 12
+    iron: 11
+    vitE: 10
+    pantothenicAcid: 10
+  processing:
+    minimallyProcessedPct: 89.8
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 5.818
+    ratios:
+      oligos: 4.474
+      fructose: 1.288
+      polyols: 1.4
+      lactose: 0
+    perServing:
+      fructan_g: 0.859
+      gos_g: 0.043
+      excessFructose_g: 0.193
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0.28
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. First prepare the vegetables. Peel the carrots and potatoes, then cut them, with the celery and the tomatoes, into roughly 1 cm cubes. Peel and finely chop the onion and garlic. Wash the zucchini and dice it small too.
+2. Heat 1 tbsp olive oil in a large pot over medium heat. When the oil is hot, add the chopped celery, carrots, onion, garlic, potatoes and zucchini. Fry the vegetables over medium heat for 6–7 minutes, stirring now and then.
+3. Then add the diced tomatoes, the tomato paste, the pasta, 1 litre vegetable stock, the dried basil, the oregano, salt and pepper. Simmer over medium heat for 13–14 minutes from when it boils. As soon as the vegetables are tender, take off the heat.
+4. Ladle the soup into bowls and serve hot.
+
+## Tips
+
+- Before serving, sprinkle with finely grated Parmesan and garnish with fresh basil leaves.

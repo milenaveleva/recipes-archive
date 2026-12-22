@@ -1,0 +1,316 @@
+---
+title: Cauliflower and Brown Lentil Curry
+description: Brown lentils and cauliflower simmered in a spiced coconut and tomato sauce, finished with baby spinach and lime and served with brown basmati rice.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_14252_1790971513019_cauliflower-and-brown-lentil-curry_793e4046.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/14252-karfiolos-barna-lencse-curry-illatos-indiai-egytal
+author: Kifli Kukták
+servings: 4
+prepTime: PT15M
+cookTime: PT30M
+totalTime: PT45M
+cuisine: Indian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 250 g brown lentils, dry
+    group: Main ingredients
+    quantity: 250
+    unit: g
+    item: brown lentils
+    note: dry
+    grams: 250
+    fdcId: 172420
+    matchConfidence: high
+    cooking: boiled
+  - raw: 500 g cauliflower
+    group: Main ingredients
+    quantity: 500
+    unit: g
+    item: cauliflower
+    grams: 500
+    fdcId: 169986
+    matchConfidence: high
+    cooking: boiled
+  - raw: 100 g baby spinach
+    group: Main ingredients
+    quantity: 100
+    unit: g
+    item: baby spinach
+    grams: 100
+    fdcId: 168462
+    matchConfidence: high
+    cooking: boiled
+  - raw: 400 ml reduced-fat coconut milk
+    group: Main ingredients
+    quantity: 400
+    unit: ml
+    item: reduced-fat coconut milk
+    grams: 405.8
+    milliliters: 400
+    fdcId: 9000104
+    matchConfidence: high
+    cooking: boiled
+  - raw: 400 g canned chopped tomatoes
+    group: Main ingredients
+    quantity: 400
+    unit: g
+    item: canned chopped tomatoes
+    grams: 400
+    fdcId: 170501
+    matchConfidence: high
+    cooking: boiled
+  - raw: 150 ml water
+    group: Main ingredients
+    quantity: 150
+    unit: ml
+    item: water
+    grams: 150.3
+    milliliters: 150
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 1 onion
+    group: Spices and fat
+    quantity: 1
+    item: onion
+    grams: 150
+    fdcId: 170000
+    matchConfidence: high
+    cooking: fried
+  - raw: 3 cloves garlic
+    group: Spices and fat
+    quantity: 3
+    unit: cloves
+    item: garlic
+    grams: 9
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 20 g fresh ginger
+    group: Spices and fat
+    quantity: 20
+    unit: g
+    item: fresh ginger
+    grams: 20
+    fdcId: 169231
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 tbsp extra virgin olive oil
+    group: Spices and fat
+    quantity: 2
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tbsp curry powder
+    group: Spices and fat
+    quantity: 1
+    unit: tbsp
+    item: curry powder
+    grams: 6
+    milliliters: 14.7868
+    fdcId: 170924
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tsp ground cumin
+    group: Spices and fat
+    quantity: 1
+    unit: tsp
+    item: ground cumin
+    grams: 2.1
+    milliliters: 4.92892
+    fdcId: 170923
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tsp ground turmeric
+    group: Spices and fat
+    quantity: 1
+    unit: tsp
+    item: ground turmeric
+    grams: 3
+    milliliters: 4.92892
+    fdcId: 172231
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tsp salt
+    group: Spices and fat
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 320 g brown basmati rice, dry
+    group: To serve
+    quantity: 320
+    unit: g
+    item: brown basmati rice
+    note: dry
+    grams: 320
+    fdcId: 83110866
+    matchConfidence: high
+    cooking: boiled
+  - raw: 15 g coriander, fresh
+    group: To serve
+    quantity: 15
+    unit: g
+    item: coriander
+    note: fresh
+    grams: 15
+    fdcId: 84003192
+    matchConfidence: high
+    cooking: raw
+  - raw: juice of 1 lime
+    group: To serve
+    quantity: 1
+    item: juice of lime
+    grams: 30
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 743
+    energyKj: 3109
+    protein_g: 29.5
+    fat_g: 19.6
+    satFat_g: 9.4
+    carbs_g: 121.6
+    fiber_g: 16.4
+    sugar_g: 11.9
+    sodium_mg: 801
+    availableCarb_g: 103.4
+  glycemic:
+    gi: 51
+    gl: 53
+    giBand: low
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 87
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.3
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.5
+  balance:
+    score: 6
+    band: moderate
+    nrf: 41.5
+    nr: 52.5
+    lim: 11
+    penalties:
+      satFat: 6.3
+      freeSugar: 0
+      sodium: 4.7
+    coverage: 1
+    energySources:
+      - name: "brown basmati rice"
+        pct: 38
+      - name: "brown lentils"
+        pct: 30
+      - name: "reduced-fat coconut milk"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 148
+    vitK: 137
+    copper: 113
+    vitC: 78
+    folate: 66
+    thiamin: 63
+    iron: 59
+    niacin: 56
+    pantothenicAcid: 49
+    magnesium: 49
+    vitB6: 48
+    phosphorus: 44
+    zinc: 41
+    potassium: 31
+    selenium: 30
+    vitE: 28
+    choline: 26
+    riboflavin: 22
+    vitA: 15
+    calcium: 11
+  processing:
+    minimallyProcessedPct: 84.9
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 19.29
+    ratios:
+      oligos: 12.434
+      fructose: 4.078
+      polyols: 8.995
+      lactose: 0
+    perServing:
+      fructan_g: 2.106
+      gos_g: 0.709
+      excessFructose_g: 0.612
+      lactose_g: 0
+      sorbitol_g: 0.077
+      mannitol_g: 3.521
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Rinse the brown basmati rice well in cold water, then cook it covered in twice its volume of lightly salted water over low heat for 30–35 minutes until tender. Take off the heat and leave covered to rest.
+2. Rinse the brown lentils in a sieve under cold water. Break the cauliflower into small florets. Finely dice the onion and finely grate the garlic and fresh ginger.
+3. Heat the olive oil in a large pot or deep pan. Add the onion and cook over medium heat for 4–5 minutes until translucent. Add the garlic and ginger and fry for another minute until fragrant.
+4. Sprinkle in the curry powder, cumin and turmeric and fry for 30 seconds, stirring constantly, so the spices bloom in the warm oil.
+5. Add the lentils and cauliflower florets, then pour in the chopped tomatoes, two-thirds of the coconut milk and 150 ml water. Season with the salt, stir well and bring to the boil.
+6. Lower the heat, cover and simmer for about 25 minutes, until the lentils and cauliflower are tender but the cauliflower still holds its shape. Pour in the remaining coconut milk and simmer for 2 more minutes for a silky, creamy sauce.
+7. Turn off the heat and stir in the baby spinach, which wilts in the residual heat within a minute. Squeeze in the lime juice and stir gently.
+8. Divide the rice between plates, spoon the creamy cauliflower and lentil curry over it and scatter generously with fresh coriander.
+
+## Tips
+
+- Cut the cauliflower into small, even florets so it softens at the same time as the lentils without falling apart.
+- The curry keeps 3–4 days in a closed container in the fridge, and the flavours deepen overnight; loosen with a little water or coconut milk when reheating.

@@ -1,0 +1,268 @@
+---
+title: Honey-Roasted Root Vegetables with Sheep Curd and Walnuts
+description: Beetroot, carrot, parsley root and red onion roasted with olive oil, honey and thyme, finished with toasted walnuts and melting crumbled sheep curd cheese.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13570_1788631492874_roasted-autumn-root-vegetables-with-sheep-cheese-and-walnuts_c1ad8c85.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13570-tepsis-suelt-oszi-zoeldsegek-juhturoval-zamatos-foetel
+author: Kifli Kukták
+servings: 4
+prepTime: PT15M
+cookTime: PT35M
+totalTime: PT50M
+cuisine: Hungarian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 500 g beetroot
+    group: Seasonal vegetables
+    quantity: 500
+    unit: g
+    item: beetroot
+    grams: 500
+    fdcId: 169145
+    matchConfidence: high
+    cooking: baked
+  - raw: 300 g carrots
+    group: Seasonal vegetables
+    quantity: 300
+    unit: g
+    item: carrots
+    grams: 300
+    fdcId: 170393
+    matchConfidence: high
+    cooking: baked
+  - raw: 250 g parsley root
+    group: Seasonal vegetables
+    quantity: 250
+    unit: g
+    item: parsley root
+    grams: 250
+    fdcId: 84006328
+    matchConfidence: high
+    cooking: baked
+    proxyOk: true
+  - raw: 2 red onions
+    group: Seasonal vegetables
+    quantity: 2
+    item: red onions
+    grams: 200
+    fdcId: 170000
+    matchConfidence: high
+    cooking: baked
+  - raw: 4 cloves garlic
+    group: Seasonal vegetables
+    quantity: 4
+    unit: cloves
+    item: garlic
+    grams: 12
+    fdcId: 169230
+    matchConfidence: high
+    cooking: baked
+  - raw: 150 g sheep curd cheese (juhtúró)
+    group: Topping and seasoning
+    quantity: 150
+    unit: g
+    item: sheep curd cheese
+    note: juhtúró
+    grams: 150
+    fdcId: 87000108
+    matchConfidence: medium
+    cooking: baked
+    proxyOk: true
+  - raw: 50 g walnuts
+    group: Topping and seasoning
+    quantity: 50
+    unit: g
+    item: walnuts
+    grams: 50
+    fdcId: 170187
+    matchConfidence: medium
+    cooking: baked
+  - raw: 3 tbsp extra virgin olive oil
+    group: Topping and seasoning
+    quantity: 3
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 40.5
+    milliliters: 44.3604
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tbsp honey
+    group: Topping and seasoning
+    quantity: 1
+    unit: tbsp
+    item: honey
+    grams: 21.2
+    milliliters: 14.7868
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp dried thyme
+    group: Topping and seasoning
+    quantity: 1
+    unit: tsp
+    item: dried thyme
+    grams: 1
+    milliliters: 4.92892
+    fdcId: 170938
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp salt
+    group: Topping and seasoning
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp black pepper
+    group: Topping and seasoning
+    quantity: 1
+    unit: tsp
+    item: black pepper
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 443
+    energyKj: 1853
+    protein_g: 12.6
+    fat_g: 27.7
+    satFat_g: 7.7
+    carbs_g: 40.3
+    fiber_g: 10.2
+    sugar_g: 22.4
+    sodium_mg: 1426
+    availableCarb_g: 29.5
+  glycemic:
+    gi: 49
+    gl: 15
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 52
+  nutriScore:
+    grade: C
+    points: 6
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.7
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.45
+  balance:
+    score: 4
+    band: low
+    nrf: 30.2
+    nr: 54.9
+    lim: 24.7
+    penalties:
+      satFat: 8.7
+      freeSugar: 2
+      sodium: 14
+    coverage: 1
+    energySources:
+      - name: "sheep curd cheese"
+        pct: 23
+      - name: "walnuts"
+        pct: 20
+      - name: "extra virgin olive oil"
+        pct: 20
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitA: 72
+    manganese: 55
+    copper: 48
+    folate: 45
+    riboflavin: 37
+    vitK: 31
+    vitB6: 31
+    phosphorus: 24
+    potassium: 24
+    zinc: 22
+    magnesium: 20
+    thiamin: 19
+    pantothenicAcid: 19
+    calcium: 19
+    vitC: 18
+    niacin: 16
+    vitE: 15
+    vitB12: 15
+    iron: 14
+    selenium: 14
+  processing:
+    minimallyProcessedPct: 77.1
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 18.914
+    ratios:
+      oligos: 16.75
+      fructose: 3.566
+      polyols: 0.75
+      lactose: 0.011
+    perServing:
+      fructan_g: 3.143
+      gos_g: 0.228
+      excessFructose_g: 0.535
+      lactose_g: 0.011
+      sorbitol_g: 0
+      mannitol_g: 0.15
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Preheat the oven to 200 °C and line a baking tray with baking paper.
+2. Wash and peel the vegetables. Cut the beetroot, carrots and parsley root into evenly sized 2–3 cm batons or cubes so they roast evenly.
+3. Peel the red onions and cut them into wedges; leave the garlic cloves whole or crush them lightly with the flat of a knife.
+4. Put the vegetables in a large bowl or straight onto the tray. Drizzle with the olive oil and honey, sprinkle with the crumbled thyme, salt and black pepper, and toss well so everything is coated.
+5. Spread the vegetables in a single layer and roast for 30–35 minutes until caramelised outside and butter-soft inside, turning them once halfway through.
+6. In the last 5 minutes scatter the walnuts over the tray and crumble the sheep curd evenly on top, then return to the oven for 5 more minutes until the walnuts are toasted and the cheese softly melts.
+7. Take out of the oven, rest for 2–3 minutes and serve warm as a hearty vegetable main, or with crusty whole-grain bread.
+
+## Tips
+
+- Beetroot softens more slowly than carrot, so cut it slightly smaller for perfectly even cooking.
+- For a creamier plate, serve with a spoonful of cold herbed plant-based sour cream, which pairs beautifully with the salty sheep curd and honeyed vegetables.

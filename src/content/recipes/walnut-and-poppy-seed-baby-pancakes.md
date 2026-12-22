@@ -1,0 +1,148 @@
+---
+title: Walnut and Poppy Seed Baby Pancakes
+description: Tiny banana and egg pancakes with ground oats and walnut or poppy seed, sized for little hands.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_10247_1775301271157_banana-and-walnut-baby-pancakes_85e38d73.png
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/10247-dios-es-makos-babacsinta
+  kcalPerServing: 115
+author: ManóMenü
+servings: 4
+prepTime: PT5M
+cookTime: PT10M
+totalTime: PT15M
+cuisine: Hungarian
+course: Snack
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 1 banana
+    group: Main ingredients
+    quantity: 1
+    item: banana
+    grams: 81
+    fdcId: 173944
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 egg
+    group: Main ingredients
+    quantity: 1
+    item: egg
+    grams: 50
+    fdcId: 171287
+    matchConfidence: high
+    cooking: fried
+  - raw: 2-3 tbsp ground rolled oats
+    group: Main ingredients
+    quantity: 2
+    quantity2: 3
+    unit: tbsp
+    item: ground rolled oats
+    grams: 20
+    milliliters: 36.967
+    fdcId: 89000153
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tbsp ground poppy seeds or ground walnuts
+    group: Main ingredients
+    quantity: 1
+    unit: tbsp
+    item: ground poppy seeds or ground walnuts
+    grams: 8
+    milliliters: 14.7868
+    fdcId: 171330
+    matchConfidence: medium
+    cooking: fried
+nutrition:
+  perServing:
+    energyKcal: 66
+    energyKj: 274
+    protein_g: 2.8
+    fat_g: 2.4
+    satFat_g: 0.6
+    carbs_g: 8.8
+    fiber_g: 1.4
+    sugar_g: 2.6
+    sodium_mg: 19
+    availableCarb_g: 7.4
+  glycemic:
+    gi: 54
+    gl: 4
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 98
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.2
+    band: neutral
+    method: fii v5
+  balance:
+    score: 6
+    band: moderate
+    nrf: 40.5
+    nr: 46
+    lim: 5.6
+    penalties:
+      satFat: 4.3
+      freeSugar: 0
+      sodium: 1.2
+    coverage: 1
+    energySources:
+      - name: "ground rolled oats"
+        pct: 29
+      - name: "banana"
+        pct: 28
+      - name: "egg"
+        pct: 27
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.535
+    ratios:
+      oligos: 0.533
+      fructose: 0
+      polyols: 0.005
+      lactose: 0
+    perServing:
+      fructan_g: 0.101
+      gos_g: 0.025
+      excessFructose_g: 0
+      lactose_g: 0
+      sorbitol_g: 0.001
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Whisk the banana with the egg until frothy, then add the ground oats and the walnuts or poppy seeds.
+2. In a non-stick pan brushed with oil, spread out 1 tablespoon of batter at a time over low heat and cook little pancakes that fit in tiny hands.

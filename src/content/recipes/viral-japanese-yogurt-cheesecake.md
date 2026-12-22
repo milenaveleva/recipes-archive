@@ -1,0 +1,133 @@
+---
+title: Viral Japanese Yogurt 'Cheesecake'
+description: "A no-bake overnight dessert: biscuits pushed into a cup of yogurt soften into a cheesecake-like texture."
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_10698_1775305597910_viral-japanese-yogurt-cheesecake-with-biscuits_39009d6c.png
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/10698-viralis-japan-sajttorta
+  kcalPerServing: 160
+author: Kifli Kukták
+servings: 1
+prepTime: PT5M
+totalTime: PT5M
+cuisine: Japanese
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 150 g plain yogurt
+    quantity: 150
+    unit: g
+    item: plain yogurt
+    grams: 150
+    fdcId: 81013025
+    matchConfidence: high
+    cooking: raw
+  - raw: 4 sugar-free wholemeal biscuits
+    quantity: 4
+    item: sugar-free wholemeal biscuits
+    grams: 32
+    fdcId: 82007340
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+nutrition:
+  perServing:
+    energyKcal: 230
+    energyKj: 962
+    protein_g: 9.3
+    fat_g: 7.6
+    satFat_g: 3.7
+    carbs_g: 32.4
+    fiber_g: 3.5
+    sugar_g: 8
+    sodium_mg: 232
+    availableCarb_g: 28.9
+  glycemic:
+    gi: 48
+    gl: 14
+    giBand: low
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 27
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.1
+    band: neutral
+    method: fii v5
+  balance:
+    score: 3
+    band: low
+    nrf: 20.7
+    nr: 34.4
+    lim: 13.6
+    penalties:
+      satFat: 8.1
+      freeSugar: 1.1
+      sodium: 4.4
+    coverage: 0.82
+    energySources:
+      - name: "sugar-free wholemeal biscuits"
+        pct: 54
+      - name: "plain yogurt"
+        pct: 46
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB12: 23
+    riboflavin: 16
+    calcium: 16
+    pantothenicAcid: 12
+    magnesium: 11
+    phosphorus: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 5.354
+    ratios:
+      oligos: 0.755
+      fructose: 1.088
+      polyols: 0
+      lactose: 4.433
+    perServing:
+      fructan_g: 0.131
+      gos_g: 0.095
+      excessFructose_g: 0.163
+      lactose_g: 4.433
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Take a pot of plain yogurt. If it is completely full, remove 1–2 tablespoons so it does not overflow when you add the biscuits.
+2. Push as many biscuits as will fit vertically into the yogurt, leaving only minimal space between them. The more biscuits you add, the denser the dessert.
+3. Close the pot with its lid (or cover with cling film) and leave it in the fridge overnight, or for at least 4 hours. Serve the next day as a quick breakfast or dessert.

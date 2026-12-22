@@ -1,0 +1,212 @@
+---
+title: Banana Bread Latte
+description: "A spiced autumn latte: espresso and warm frothy oat milk over a homemade banana-cinnamon syrup that tastes like banana bread."
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_14748_1792999296261_banana-bread-latte_e6b03266.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/14748-trendrako-banan-mento-banana-bread-latte-ja-oszi-fuszeres-forro-kave-hazi-banansziruppal
+author: Bartus Marci (tRENDrakó)
+servings: 2
+prepTime: PT5M
+cookTime: PT10M
+totalTime: PT15M
+cuisine: International
+course: Drink
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 200 g honey
+    group: Banana syrup
+    quantity: 200
+    unit: g
+    item: honey
+    grams: 200
+    fdcId: 169640
+    matchConfidence: high
+    eatenFraction: 0.2
+    cooking: boiled
+  - raw: 240 ml water
+    group: Banana syrup
+    quantity: 240
+    unit: ml
+    item: water
+    grams: 240
+    milliliters: 240
+    fdcId: 174158
+    matchConfidence: medium
+    eatenFraction: 0.2
+    cooking: boiled
+  - raw: 1 ripe banana, mashed
+    group: Banana syrup
+    quantity: 1
+    item: ripe banana
+    note: mashed
+    grams: 118
+    fdcId: 173944
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 1 tsp ground cinnamon
+    group: Banana syrup
+    quantity: 1
+    unit: tsp
+    item: ground cinnamon
+    grams: 2.6
+    milliliters: 4.92892
+    fdcId: 171320
+    matchConfidence: medium
+    eatenFraction: 0.2
+    cooking: boiled
+  - raw: 1 pinch salt
+    group: Banana syrup
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    eatenFraction: 0.2
+    cooking: boiled
+  - raw: 60 ml espresso, brewed from coffee beans
+    group: For the latte
+    quantity: 60
+    unit: ml
+    item: espresso
+    note: brewed from coffee beans
+    grams: 60
+    milliliters: 60
+    fdcId: 82018071
+    matchConfidence: high
+    cooking: raw
+  - raw: 250 ml oat milk, unsweetened
+    group: For the latte
+    quantity: 250
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 258
+    milliliters: 250
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 pinch ground cinnamon, to garnish
+    group: For the latte
+    quantity: 1
+    unit: pinch
+    item: ground cinnamon
+    note: to garnish
+    grams: 0.2
+    milliliters: 0.3080575
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 121
+    energyKj: 504
+    protein_g: 1.2
+    fat_g: 1.5
+    satFat_g: 0.2
+    carbs_g: 27.2
+    fiber_g: 0.2
+    sugar_g: 21
+    sodium_mg: 62
+    availableCarb_g: 26.9
+  glycemic:
+    gi: 63
+    gl: 17
+    giBand: medium
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 99
+  nutriScore:
+    grade: E
+    points: 14
+    category: beverage
+    version: "2023"
+    coverage: 0.85
+  inflammation:
+    score: 0.9
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -19.9
+    nr: 10.5
+    lim: 30.5
+    penalties:
+      satFat: 1
+      freeSugar: 27.2
+      sodium: 2.2
+    coverage: 0.85
+    energySources:
+      - name: "honey"
+        pct: 50
+      - name: "oat milk"
+        pct: 47
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB6: 14
+    manganese: 11
+  processing:
+    minimallyProcessedPct: 51.2
+    ultraProcessedPct: 48.8
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 7.077
+    ratios:
+      oligos: 0.311
+      fructose: 6.922
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.049
+      gos_g: 0.042
+      excessFructose_g: 1.038
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. First make the banana syrup: in a saucepan combine the honey, the water, the mashed ripe banana, the cinnamon and a pinch of salt.
+2. Simmer for at least 10 minutes, until the honey has fully dissolved and the syrup has taken on the aromas.
+3. Strain the syrup through a fine sieve and leave it to cool to room temperature.
+4. Put as much syrup in the bottom of each glass as you like for sweetness (about 2 tablespoons).
+5. Brew 1 or 2 espressos into each glass, then pour over the warm, frothed oat milk.
+6. Garnish the foam with a little ground cinnamon. Enjoy a cosy coffee break!
+
+## Tips
+
+- The riper and browner the banana, the deeper and more caramel-like the syrup. The leftover syrup keeps for days in a sealed jar in the fridge and is great in porridge or bakes too.
+- The recipe makes about five times more syrup than two lattes need; only a fifth of it is counted in the nutrition.

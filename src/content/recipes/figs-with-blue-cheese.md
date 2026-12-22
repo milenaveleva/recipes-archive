@@ -1,0 +1,167 @@
+---
+title: Figs with Blue Cheese
+description: Halved fresh figs topped with finely grated frozen blue cheese, balsamic glaze, olive oil and black pepper. An elegant five-minute starter.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12294_1777207808385_figs-with-blue-cheese-and-balsamic-glaze_e527feaf.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12294-fuege-kek-sajttal
+  kcalPerServing: 285
+author: Kifli Kukták
+servings: 2
+cuisine: French
+course: Appetizer
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 100 g blue cheese
+    quantity: 100
+    unit: g
+    item: blue cheese
+    grams: 100
+    fdcId: 83120354
+    matchConfidence: high
+    cooking: raw
+  - raw: 8 fresh figs
+    quantity: 8
+    item: fresh figs
+    grams: 400
+    fdcId: 81007015
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp balsamic glaze
+    quantity: 1
+    unit: tbsp
+    item: balsamic glaze
+    grams: 20
+    milliliters: 14.7868
+    fdcId: 9000127
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tbsp extra virgin olive oil
+    quantity: 1
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 pinch black pepper
+    quantity: 1
+    unit: pinch
+    item: black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 366
+    energyKj: 1533
+    protein_g: 11.5
+    fat_g: 21.4
+    satFat_g: 10.5
+    carbs_g: 33.6
+    fiber_g: 3.8
+    sugar_g: 25.6
+    sodium_mg: 614
+    availableCarb_g: 29.8
+  glycemic:
+    gi: 57
+    gl: 17
+    giBand: medium
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 83
+  nutriScore:
+    grade: C
+    points: 5
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.1
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.01
+  balance:
+    score: 1
+    band: poor
+    nrf: 8.4
+    nr: 31.1
+    lim: 22.8
+    penalties:
+      satFat: 14.4
+      freeSugar: 1.1
+      sodium: 7.3
+    coverage: 1
+    energySources:
+      - name: "blue cheese"
+        pct: 47
+      - name: "fresh figs"
+        pct: 31
+      - name: "extra virgin olive oil"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB12: 27
+    riboflavin: 23
+    calcium: 23
+    pantothenicAcid: 17
+    vitB6: 16
+    phosphorus: 16
+    zinc: 16
+    copper: 16
+    vitA: 15
+    vitE: 14
+    vitK: 13
+    manganese: 12
+    thiamin: 11
+  processing:
+    minimallyProcessedPct: 47.4
+    ultraProcessedPct: 5.9
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.387
+    ratios:
+      oligos: 0.387
+      fructose: 0
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.054
+      gos_g: 0.024
+      excessFructose_g: 0
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Wrap the blue cheese in cling film and put it in the freezer for 10–15 minutes. This makes it easier to grate.
+2. Wash the fresh figs, pat them dry, halve them lengthways and arrange them on a serving plate.
+3. Take the cheese out of the freezer and grate it directly over the figs.
+4. Drizzle the figs with balsamic glaze and extra virgin olive oil, and finish with freshly ground black pepper.

@@ -1,0 +1,236 @@
+---
+title: Greek Piperopita (Roasted Pepper and Feta Pie)
+description: A crisp filo pie filled with roasted sweet peppers, crumbled feta, Greek yogurt, egg and oregano, topped with sesame seeds.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_14528_1791903954134_greek-piperopita-red-pepper-pie_c67374ba.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/14528-goeroeg-piperopita-suelt-paprikas-pite-fetaval
+author: Kifli Kukták
+servings: 4
+prepTime: PT30M
+cookTime: PT40M
+totalTime: PT1H10M
+cuisine: Greek
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 4 red kápia peppers (about 480 g)
+    group: For the pie
+    quantity: 4
+    item: red kápia peppers
+    note: about 480 g
+    grams: 480
+    fdcId: 2258590
+    matchConfidence: medium
+    cooking: baked
+  - raw: 200 g whole-wheat filo pastry
+    group: For the pie
+    quantity: 200
+    unit: g
+    item: whole-wheat filo pastry
+    grams: 200
+    fdcId: 84006497
+    matchConfidence: medium
+    cooking: baked
+  - raw: 200 g feta
+    group: For the pie
+    quantity: 200
+    unit: g
+    item: feta
+    grams: 200
+    fdcId: 87000108
+    matchConfidence: medium
+    cooking: baked
+  - raw: 150 g plain Greek yogurt
+    group: For the pie
+    quantity: 150
+    unit: g
+    item: plain Greek yogurt
+    grams: 150
+    fdcId: 171304
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 eggs
+    group: For the pie
+    quantity: 2
+    item: eggs
+    grams: 100
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 4 tbsp extra virgin olive oil
+    group: Seasoning
+    quantity: 4
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 54
+    milliliters: 59.1472
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp dried oregano
+    group: Seasoning
+    quantity: 1
+    unit: tsp
+    item: dried oregano
+    grams: 1
+    milliliters: 4.92892
+    fdcId: 171328
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 pinch salt
+    group: Seasoning
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 pinch ground black pepper
+    group: Seasoning
+    quantity: 1
+    unit: pinch
+    item: ground black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tbsp sesame seeds
+    group: For the top
+    quantity: 1
+    unit: tbsp
+    item: sesame seeds
+    grams: 9.4
+    milliliters: 14.7868
+    fdcId: 169412
+    matchConfidence: high
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 526
+    energyKj: 2201
+    protein_g: 21.6
+    fat_g: 32.5
+    satFat_g: 11.4
+    carbs_g: 39.5
+    fiber_g: 3
+    sugar_g: 7.4
+    sodium_mg: 1300
+    availableCarb_g: 35.2
+  glycemic:
+    gi: 44
+    gl: 16
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: C
+    points: 7
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.03
+  balance:
+    score: 6
+    band: moderate
+    nrf: 40.7
+    nr: 62.4
+    lim: 21.7
+    penalties:
+      satFat: 10.8
+      freeSugar: 0.1
+      sodium: 10.7
+    coverage: 1
+    energySources:
+      - name: "whole-wheat filo pastry"
+        pct: 29
+      - name: "feta"
+        pct: 26
+      - name: "extra virgin olive oil"
+        pct: 23
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 161
+    riboflavin: 62
+    selenium: 41
+    vitB12: 36
+    vitB6: 35
+    vitA: 32
+    manganese: 32
+    phosphorus: 30
+    vitE: 29
+    copper: 24
+    zinc: 23
+    pantothenicAcid: 22
+    calcium: 21
+    thiamin: 19
+    folate: 18
+    niacin: 15
+    vitK: 14
+    choline: 14
+    iron: 11
+    magnesium: 11
+  processing:
+    minimallyProcessedPct: 74.3
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.729
+    ratios:
+      oligos: 1.087
+      fructose: 0.078
+      polyols: 0.213
+      lactose: 0.993
+    perServing:
+      fructan_g: 0.183
+      gos_g: 0.143
+      excessFructose_g: 0.012
+      lactose_g: 0.993
+      sorbitol_g: 0.043
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Preheat the oven to 200 °C. Wash the peppers, place them on a baking tray and roast for about 25–30 minutes until the skins blacken and blister. Take them out, cover with foil for 10 minutes, then peel off the skins, remove the seeds and stems and cut the flesh into small dice or strips.
+2. In a bowl, crumble the feta. Add the Greek yogurt, the beaten eggs, the dried oregano, a pinch of salt and freshly ground black pepper. Finally fold in the roasted peppers.
+3. Lightly oil a medium pie dish or baking tin with olive oil. Lay in a sheet of filo with its edges slightly overhanging and brush it thinly with olive oil. Repeat with 4–5 more sheets, brushing each lightly with olive oil.
+4. Pour the pepper and feta filling onto the filo base and spread it evenly. Fold the overhanging edges over the filling, then cover with the remaining filo sheets, brushing each layer with olive oil.
+5. Brush the top generously with the remaining olive oil, score the portions with a sharp knife (without cutting all the way through) and sprinkle evenly with sesame seeds. Bake at 180 °C for 35–40 minutes until the pastry is golden and crisp. Let it cool for 10–15 minutes before serving so it slices neatly.
+
+## Tips
+
+- For a deeper flavour, char the peppers in a dry pan or on a grill before baking.
+- It is best lukewarm: rest it a little before slicing so the creamy feta filling sets.

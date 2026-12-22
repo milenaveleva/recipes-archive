@@ -1,0 +1,230 @@
+---
+title: Almond Loaf Cake with Raspberries and Lemon Glaze
+description: A spelt and ground-almond loaf with a layer of raspberries, topped with a honey-lemon glaze and flaked almonds.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_11863_1777031213935_almond-loaf-cake-with-raspberries_1d54bbb7.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/11863-mandulas-suetemeny-malnaval-es-citromos-mazzal
+author: Kifli Kukták
+servings: 10
+prepTime: PT20M
+cookTime: PT1H
+totalTime: PT1H20M
+cuisine: International
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 80 g honey
+    quantity: 80
+    unit: g
+    item: honey
+    grams: 80
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 4½ tbsp extra virgin olive oil
+    quantity: 4.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 60.7
+    milliliters: 66.5406
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 3 eggs
+    quantity: 3
+    item: eggs
+    grams: 150
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 100 g plain yogurt (3.5 % fat)
+    quantity: 100
+    unit: g
+    item: plain yogurt
+    note: 3.5 % fat
+    grams: 100
+    fdcId: 81013025
+    matchConfidence: medium
+    cooking: baked
+  - raw: 180 g whole-grain spelt flour
+    quantity: 180
+    unit: g
+    item: whole-grain spelt flour
+    grams: 180
+    fdcId: 91003786
+    matchConfidence: medium
+    cooking: baked
+  - raw: 80 g ground almonds
+    quantity: 80
+    unit: g
+    item: ground almonds
+    grams: 80
+    fdcId: 83140870
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tsp baking powder
+    quantity: 2
+    unit: tsp
+    item: baking powder
+    grams: 8
+    milliliters: 9.85784
+    fdcId: 172804
+    matchConfidence: medium
+    cooking: baked
+  - raw: 100 g fresh raspberries
+    quantity: 100
+    unit: g
+    item: fresh raspberries
+    grams: 100
+    fdcId: 167755
+    matchConfidence: high
+    cooking: baked
+  - raw: 100 g honey (for the glaze)
+    group: Glaze
+    quantity: 100
+    unit: g
+    item: honey
+    note: for the glaze
+    grams: 100
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 ml lemon juice (from 1 small lemon, for the glaze)
+    group: Glaze
+    quantity: 30
+    unit: ml
+    item: lemon juice
+    note: from 1 small lemon, for the glaze
+    grams: 30.9
+    milliliters: 30
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 20 g flaked almonds (to decorate)
+    group: Glaze
+    quantity: 20
+    unit: g
+    item: flaked almonds
+    note: to decorate
+    grams: 20
+    fdcId: 83140870
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 pinch salt
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 268
+    energyKj: 1121
+    protein_g: 6.7
+    fat_g: 14.1
+    satFat_g: 2.1
+    carbs_g: 30.8
+    fiber_g: 2.3
+    sugar_g: 16.3
+    sodium_mg: 107
+    availableCarb_g: 28.4
+  glycemic:
+    gi: 57
+    gl: 16
+    giBand: medium
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 54
+  nutriScore:
+    grade: D
+    points: 11
+    category: general
+    version: "2023"
+    coverage: 0.89
+  inflammation:
+    score: 0.2
+    band: neutral
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 15.8
+    nr: 32.5
+    lim: 16.7
+    penalties:
+      satFat: 3.8
+      freeSugar: 11.1
+      sodium: 1.7
+    coverage: 0.89
+    energySources:
+      - name: "whole-grain spelt flour"
+        pct: 24
+      - name: "honey"
+        pct: 20
+      - name: "extra virgin olive oil"
+        pct: 20
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitE: 24
+    copper: 14
+    riboflavin: 13
+    magnesium: 13
+    phosphorus: 13
+    manganese: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 7.323
+    ratios:
+      oligos: 1.079
+      fructose: 6.585
+      polyols: 0.05
+      lactose: 0.296
+    perServing:
+      fructan_g: 0.235
+      gos_g: 0.089
+      excessFructose_g: 0.988
+      lactose_g: 0.296
+      sorbitol_g: 0
+      mannitol_g: 0.01
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Preheat the oven to 180 °C and line a loaf tin of about 15 cm × 10 cm with baking paper.
+2. In a large bowl, beat the 80 g honey with the olive oil using an electric mixer for 1–2 minutes. Turn the speed down and add the eggs one at a time, then mix in the yogurt.
+3. Add the spelt flour, ground almonds, baking powder and a pinch of salt and work everything into a smooth batter.
+4. Pour half of the batter into the prepared tin and scatter over most of the raspberries. Cover with the rest of the batter and bake at 175–180 °C for about 55–60 minutes. Let the cake cool in the tin for at least 30 minutes.
+5. Make the glaze: gradually stir the lemon juice into the 100 g honey until thick but still runny. Drizzle it over the cooled cake and scatter with the flaked almonds and the remaining raspberries. Let the glaze set (about 30 minutes), then slice and serve.

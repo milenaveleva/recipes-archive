@@ -1,0 +1,195 @@
+---
+title: Overnight Cinnamon Rolls
+description: Soft cinnamon rolls with a honey-cinnamon filling; the secret is a slow overnight rise in the fridge.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_10931_1773326212070_fahejas-csigak_2be32f02.png
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/10931-fahejas-csigak
+author: Kifli Kukták
+servings: 24
+prepTime: PT30M
+cookTime: PT15M
+totalTime: PT45M
+cuisine: International
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 500 g whole-wheat flour
+    quantity: 500
+    unit: g
+    item: whole-wheat flour
+    grams: 500
+    fdcId: 790085
+    matchConfidence: high
+    cooking: baked
+  - raw: 4½ tbsp extra virgin olive oil
+    quantity: 4.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 60.8
+    milliliters: 66.5406
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 egg
+    quantity: 1
+    item: egg
+    grams: 50
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 21 g fresh yeast
+    quantity: 21
+    unit: g
+    item: fresh yeast
+    grams: 21
+    fdcId: 83170379
+    matchConfidence: high
+    cooking: baked
+  - raw: 50 g honey
+    quantity: 50
+    unit: g
+    item: honey
+    grams: 50
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tsp ground cinnamon
+    quantity: 2
+    unit: tsp
+    item: ground cinnamon
+    grams: 5.2
+    milliliters: 9.85784
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: baked
+  - raw: 200 ml cold oat milk, unsweetened
+    quantity: 200
+    unit: ml
+    item: cold oat milk
+    note: unsweetened
+    grams: 206
+    milliliters: 200
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 large pinch salt
+    group: Pantry staples
+    quantity: 1
+    unit: large
+    item: pinch salt
+    grams: 0.8
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 115
+    energyKj: 479
+    protein_g: 3.8
+    fat_g: 3.4
+    satFat_g: 0.5
+    carbs_g: 17.4
+    fiber_g: 2.3
+    sugar_g: 2.1
+    sodium_mg: 20
+    availableCarb_g: 15.1
+  glycemic:
+    gi: 69
+    gl: 10
+    giBand: medium
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 99
+  nutriScore:
+    grade: A
+    points: -2
+    category: general
+    version: "2023"
+    coverage: 0.98
+  inflammation:
+    score: 0
+    band: neutral
+    method: fii v5
+  balance:
+    score: 3
+    band: low
+    nrf: 25.9
+    nr: 31.9
+    lim: 6.1
+    penalties:
+      satFat: 2.3
+      freeSugar: 3
+      sodium: 0.8
+    coverage: 0.98
+    energySources:
+      - name: "whole-wheat flour"
+        pct: 67
+      - name: "extra virgin olive oil"
+        pct: 20
+      - name: "honey"
+        pct: 6
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 34
+    copper: 11
+    selenium: 10
+  processing:
+    minimallyProcessedPct: 96.7
+    ultraProcessedPct: 3.3
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.367
+    ratios:
+      oligos: 1.006
+      fructose: 0.722
+      polyols: 0.001
+      lactose: 0
+    perServing:
+      fructan_g: 0.226
+      gos_g: 0.076
+      excessFructose_g: 0.108
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Crumble the yeast into a mug of the cold oat milk and leave it for a minute.
+2. Weigh the flour and salt into a bowl and mix them with a hand whisk. Stir the yeasted oat milk (the yeast may have settled), pour it into the flour, add the egg and about half of the honey, and start working the dough. When the mixture looks like coarse crumbs, add two thirds of the olive oil in two or three additions. Knead by hand or with a mixer until the dough is silky, smooth and no longer sticky: about 5 minutes by machine or 10 minutes by hand.
+3. Make the filling: stir the remaining olive oil with the remaining honey and the cinnamon until well combined.
+4. Divide the dough in two. Roll each half into a rectangle of about 35 × 25 cm and spread it straight away with the cinnamon filling. Roll each one up from the long side. Lay the roll seam-side down, cut it in half, then into quarters, and finally cut each quarter into three equal pieces. Set the rolls cut-side up, evenly spaced, on a tray lined with baking paper (6 × 4 fit on a tray). Work quickly so the dough does not warm up too much.
+5. Cover the tray tightly with cling film and put it in the fridge overnight. The ideal temperature for the rise is about 5–6 °C, so the dough rises gently without over-proving. The timing is not critical: 8–12 hours is fine.
+6. The next day, preheat the oven to 210 °C (top and bottom heat, no fan). Take the tray out of the fridge, remove the film and let it stand at room temperature for 15–20 minutes while the oven heats.
+7. Beat a little egg with a tablespoon of cold water and brush the risen rolls with it just before baking.
+8. Place the tray in the middle of the oven and bake for about 15 minutes, until the rolls are puffed up and golden brown on top.

@@ -1,0 +1,217 @@
+---
+title: Potato Rösti with Smoked Salmon
+description: A crisp Swiss-style potato rösti topped with cool sour cream, smoked salmon, red onion and fresh dill.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_14655_1792401745664_crispy-potato-rosti-with-smoked-salmon_a140e25c.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/14655-burgonyaroesti-fuestoelt-lazaccal-ropogos-krumplilepeny-kremes-tejfoellel-es-kaporral
+author: Kifli Kukták
+servings: 1
+prepTime: PT15M
+cookTime: PT20M
+totalTime: PT35M
+cuisine: Swiss
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 4 potatoes (about 600 g)
+    quantity: 4
+    item: potatoes
+    note: about 600 g
+    grams: 600
+    fdcId: 170026
+    matchConfidence: high
+    cooking: fried
+  - raw: 4½ tbsp extra virgin olive oil
+    quantity: 4.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 60.8
+    milliliters: 66.5406
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 100 g smoked salmon
+    quantity: 100
+    unit: g
+    item: smoked salmon
+    grams: 100
+    fdcId: 96122410
+    matchConfidence: high
+    cooking: raw
+  - raw: 70 g plant-based sour cream
+    quantity: 70
+    unit: g
+    item: plant-based sour cream
+    grams: 70
+    fdcId: 82019693
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1/2 red onion
+    quantity: 0.5
+    item: red onion
+    grams: 50
+    fdcId: 170000
+    matchConfidence: high
+    cooking: raw
+  - raw: 10 g dill, fresh
+    quantity: 10
+    unit: g
+    item: dill
+    note: fresh
+    grams: 10
+    fdcId: 172233
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 lemon (juice)
+    quantity: 1
+    item: lemon
+    note: juice
+    grams: 30
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 pinch salt
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 pinch ground black pepper
+    quantity: 1
+    unit: pinch
+    item: ground black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 1209
+    energyKj: 5058
+    protein_g: 41.3
+    fat_g: 67.4
+    satFat_g: 9.6
+    carbs_g: 115.6
+    fiber_g: 14.3
+    sugar_g: 10
+    sodium_mg: 2102
+    availableCarb_g: 101.3
+  glycemic:
+    gi: 72
+    gl: 73
+    giBand: high
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 92
+  nutriScore:
+    grade: C
+    points: 4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.16
+  balance:
+    score: 4
+    band: low
+    nrf: 29
+    nr: 40.9
+    lim: 11.9
+    penalties:
+      satFat: 4
+      freeSugar: 0.3
+      sodium: 7.6
+    coverage: 0.85
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 44
+      - name: "potatoes"
+        pct: 38
+      - name: "smoked salmon"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 138
+    vitB6: 106
+    copper: 85
+    potassium: 69
+    vitE: 61
+    manganese: 55
+    vitK: 44
+    niacin: 39
+    iron: 38
+    magnesium: 38
+    pantothenicAcid: 36
+    thiamin: 35
+    phosphorus: 32
+    folate: 28
+    zinc: 20
+    riboflavin: 17
+    choline: 13
+    calcium: 10
+  processing:
+    minimallyProcessedPct: 85.3
+    ultraProcessedPct: 2.6
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 9.342
+    ratios:
+      oligos: 9.169
+      fructose: 0.22
+      polyols: 0.001
+      lactose: 0.126
+    perServing:
+      fructan_g: 1.617
+      gos_g: 0.281
+      excessFructose_g: 0.033
+      lactose_g: 0.126
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Coarsely grate the potatoes, put them in a clean tea towel and squeeze out as much liquid as you can.
+2. Put the squeezed potato in a bowl, pour over half of the olive oil (30 g), melted, season with salt and freshly ground black pepper and mix well.
+3. Heat the remaining olive oil (30 g) with the olive oil in a large frying pan. Add the grated potato and spread it into one large, even cake. Press it down gently with a spatula so it holds together, tidy the edges, then fry over medium heat for 8–10 minutes until the underside is golden and crisp.
+4. Carefully turn the rösti over (add a little more oil if needed) and fry the other side for another 8–10 minutes, so the potato cooks through and the cake stays in one piece.
+5. Slide the crisp rösti onto a plate, spread it generously with the cold sour cream and lay the smoked salmon slices on top. Garnish with thin half-rings of red onion and fresh dill, then serve warm, drizzled with fresh lemon juice.
+
+## Tips
+
+- The secret of a really crisp rösti is squeezing the potato thoroughly: the drier the grated potato, the crisper the crust.
+- To turn it, slide the rösti onto a large flat plate, put the pan upside down over it and flip it back in one confident move.

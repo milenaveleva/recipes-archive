@@ -1,0 +1,143 @@
+---
+title: Chocolate Meringue Kisses
+description: Crisp, light meringues swirled with 70 % dark chocolate, dried slowly in a low oven.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12476_1777215605080_chocolate-meringue-kisses_d87e5c54.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12476-csokolades-habcsok-koennyu-es-ropogos-desszert
+author: Kifli Kukták
+servings: 10
+prepTime: PT20M
+cookTime: PT1H30M
+totalTime: PT1H50M
+cuisine: French
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 200 g honey
+    quantity: 200
+    unit: g
+    item: honey
+    grams: 200
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 3 egg whites
+    quantity: 3
+    item: egg whites
+    grams: 100
+    fdcId: 172183
+    matchConfidence: high
+    cooking: baked
+  - raw: 50 g dark chocolate (at least 70 %)
+    quantity: 50
+    unit: g
+    item: dark chocolate
+    note: at least 70 %
+    grams: 50
+    fdcId: 170273
+    matchConfidence: high
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 96
+    energyKj: 401
+    protein_g: 1.5
+    fat_g: 2.1
+    satFat_g: 1.2
+    carbs_g: 18.8
+    fiber_g: 0.6
+    sugar_g: 17.7
+    sodium_mg: 18
+    availableCarb_g: 18.3
+  glycemic:
+    gi: 59
+    gl: 11
+    giBand: medium
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 100
+  nutriScore:
+    grade: E
+    points: 21
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 1
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -29.2
+    nr: 14.7
+    lim: 44
+    penalties:
+      satFat: 6.4
+      freeSugar: 36.8
+      sodium: 0.8
+    coverage: 1
+    energySources:
+      - name: "honey"
+        pct: 63
+      - name: "dark chocolate"
+        pct: 31
+      - name: "egg whites"
+        pct: 5
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 11
+  processing:
+    minimallyProcessedPct: 68.8
+    ultraProcessedPct: 31.2
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 2.598
+    ratios:
+      oligos: 0
+      fructose: 2.595
+      polyols: 0
+      lactose: 0.007
+    perServing:
+      fructan_g: 0
+      gos_g: 0
+      excessFructose_g: 1.038
+      lactose_g: 0.007
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Put the egg whites and honey in a heatproof glass or metal bowl. Set it over a pan of simmering water and warm over moderate heat, stirring constantly, until the mixture is smooth and warm.
+2. Take the bowl off the water bath and whisk the whites with an electric mixer for about 10 minutes, until you have a stiff, glossy, stable meringue.
+3. While whisking, melt the chocolate in another bowl over simmering water, then let it cool a little.
+4. Fill a piping bag fitted with a nozzle with the meringue, then drizzle the melted chocolate down one side of the bag. Pipe larger mounds (kisses) onto a baking sheet lined with baking paper, leaving a little space between them.
+5. Bake (dry) for 90 minutes in an oven preheated to 120 °C, without the fan. Leave them to cool completely on the tray, then carefully lift them off the paper.
+
+## Tips
+
+- Stored in an airtight container, they stay crisp for days.

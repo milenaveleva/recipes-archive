@@ -1,0 +1,177 @@
+---
+title: Sweet Folded Tortilla with Hazelnut Butter and Fruit
+description: A toasted folded tortilla filled with hazelnut butter, banana, crushed biscuits and fresh raspberries.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12547_1777218414393_sweet-toasted-tortilla-wraps-with-chocolate-and-fruit_fd743abb.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12547-edes-suelt-tortilla-csokoladeval-es-gyuemoelcsoekkel
+  kcalPerServing: 685
+author: Kifli Kukták
+servings: 4
+prepTime: PT10M
+cookTime: PT5M
+totalTime: PT15M
+cuisine: American
+course: Dessert
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 4 whole-wheat tortillas
+    quantity: 4
+    item: whole-wheat tortillas
+    grams: 200
+    fdcId: 174081
+    matchConfidence: high
+    cooking: grilled
+  - raw: 100 g plain hazelnut butter
+    quantity: 100
+    unit: g
+    item: plain hazelnut butter
+    grams: 100
+    fdcId: 170581
+    matchConfidence: medium
+    cooking: grilled
+    proxyOk: true
+  - raw: 2 bananas
+    quantity: 2
+    item: bananas
+    grams: 240
+    fdcId: 173944
+    matchConfidence: high
+    cooking: grilled
+  - raw: 250 g fresh raspberries
+    quantity: 250
+    unit: g
+    item: fresh raspberries
+    grams: 250
+    fdcId: 167755
+    matchConfidence: high
+    cooking: grilled
+  - raw: 100 g oat biscuits
+    quantity: 100
+    unit: g
+    item: oat biscuits
+    grams: 100
+    fdcId: 9000147
+    matchConfidence: medium
+    cooking: grilled
+    proxyOk: true
+nutrition:
+  perServing:
+    energyKcal: 523
+    energyKj: 2188
+    protein_g: 12.9
+    fat_g: 28.7
+    satFat_g: 5.4
+    carbs_g: 59.3
+    fiber_g: 15.4
+    sugar_g: 15.9
+    sodium_mg: 332
+    availableCarb_g: 43.8
+  glycemic:
+    gi: 54
+    gl: 24
+    giBand: low
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 28
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0
+    band: neutral
+    method: fii v5
+  balance:
+    score: 5
+    band: moderate
+    nrf: 32.8
+    nr: 42.4
+    lim: 9.6
+    penalties:
+      satFat: 5.2
+      freeSugar: 1.7
+      sodium: 2.8
+    coverage: 1
+    energySources:
+      - name: "whole-wheat tortillas"
+        pct: 30
+      - name: "plain hazelnut butter"
+        pct: 30
+      - name: "oat biscuits"
+        pct: 24
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 92
+    copper: 73
+    thiamin: 48
+    selenium: 36
+    magnesium: 35
+    vitE: 33
+    vitB6: 31
+    folate: 27
+    vitC: 22
+    niacin: 22
+    iron: 22
+    phosphorus: 22
+    riboflavin: 18
+    zinc: 18
+    calcium: 14
+    potassium: 14
+    pantothenicAcid: 13
+  processing:
+    minimallyProcessedPct: 46.5
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 3.973
+    ratios:
+      oligos: 2.796
+      fructose: 2.042
+      polyols: 0.313
+      lactose: 0
+    perServing:
+      fructan_g: 0.568
+      gos_g: 0.169
+      excessFructose_g: 0.306
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0.063
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Crush the biscuits into small pieces (use a chopper, or put them in a bag and crush them with a rolling pin). Slice the bananas into rounds.
+2. Lay a tortilla on a chopping board. With a knife, cut from the centre straight down to the edge.
+3. Imagine the tortilla divided into four quarters; each quarter gets a different filling.
+4. Spread hazelnut butter on the quarter to the left of the cut. Lay a quarter of the sliced banana on the next quarter, scatter the crushed biscuits over the third, and line up the fresh raspberries on the last.
+5. Fold the tortilla: first fold the hazelnut quarter over the banana, then fold these two over the biscuits, and finally fold everything onto the raspberry quarter.
+6. Toast the folded tortilla in a dry frying pan, contact grill or sandwich toaster on both sides until golden and crisp.
+
+## Tips
+
+- Serve with fresh mint or a spoonful of Greek yogurt for something extra special.

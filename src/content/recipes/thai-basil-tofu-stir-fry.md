@@ -1,0 +1,234 @@
+---
+title: Thai Basil Tofu Stir-Fry
+description: A 15-minute Thai-style stir-fry of crisp tofu and green beans with garlic, chilli, soy sauce and fresh basil, served with jasmine rice.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13780_1789319095456_thai-basil-tofu-wok_9325f867.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13780-thai-bazsalikomos-tofu-wokban-15-perces-vacsora
+author: Kifli Kukták
+servings: 2
+prepTime: PT5M
+cookTime: PT10M
+totalTime: PT15M
+cuisine: Thai
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 400 g firm tofu
+    quantity: 400
+    unit: g
+    item: firm tofu
+    grams: 400
+    fdcId: 172475
+    matchConfidence: high
+    cooking: fried
+  - raw: 160 g brown jasmine rice, dry
+    quantity: 160
+    unit: g
+    item: brown jasmine rice
+    note: dry
+    grams: 160
+    fdcId: 169706
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 150 g green beans
+    quantity: 150
+    unit: g
+    item: green beans
+    grams: 150
+    fdcId: 169961
+    matchConfidence: high
+    cooking: fried
+  - raw: 15 g Thai basil, fresh
+    quantity: 15
+    unit: g
+    item: Thai basil
+    note: fresh
+    grams: 15
+    fdcId: 172232
+    matchConfidence: high
+    cooking: raw
+  - raw: 4 cloves garlic
+    quantity: 4
+    unit: cloves
+    item: garlic
+    grams: 12
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 red chilli
+    quantity: 1
+    item: red chilli
+    grams: 15
+    fdcId: 88143836
+    matchConfidence: high
+    cooking: fried
+  - raw: 3 tbsp low-sodium soy sauce
+    quantity: 3
+    unit: tbsp
+    item: low-sodium soy sauce
+    grams: 40.5
+    milliliters: 44.3604
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tsp honey
+    quantity: 1
+    unit: tsp
+    item: honey
+    grams: 7.1
+    milliliters: 4.92892
+    fdcId: 169640
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 tbsp sunflower oil
+    quantity: 2
+    unit: tbsp
+    item: sunflower oil
+    grams: 27.2
+    milliliters: 29.5736
+    fdcId: 81014026
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tsp sesame oil
+    quantity: 1
+    unit: tsp
+    item: sesame oil
+    grams: 4.5
+    milliliters: 4.92892
+    fdcId: 83170043
+    matchConfidence: high
+    cooking: fried
+nutrition:
+  perServing:
+    energyKcal: 841
+    energyKj: 3520
+    protein_g: 44.4
+    fat_g: 43.2
+    satFat_g: 5.7
+    carbs_g: 77.6
+    fiber_g: 9.9
+    sugar_g: 8.7
+    sodium_mg: 765
+    availableCarb_g: 67.7
+  glycemic:
+    gi: 60
+    gl: 41
+    giBand: medium
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 90
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.7
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.21
+  balance:
+    score: 6
+    band: moderate
+    nrf: 43
+    nr: 51.1
+    lim: 8.1
+    penalties:
+      satFat: 3.4
+      freeSugar: 0.7
+      sodium: 4
+    coverage: 1
+    energySources:
+      - name: "firm tofu"
+        pct: 34
+      - name: "brown jasmine rice"
+        pct: 34
+      - name: "sunflower oil"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 257
+    copper: 120
+    calcium: 111
+    selenium: 66
+    magnesium: 64
+    vitK: 54
+    thiamin: 54
+    phosphorus: 53
+    vitE: 49
+    zinc: 48
+    vitB6: 46
+    iron: 45
+    niacin: 32
+    pantothenicAcid: 29
+    riboflavin: 28
+    folate: 25
+    potassium: 20
+    vitC: 11
+  processing:
+    minimallyProcessedPct: 64.4
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 8.255
+    ratios:
+      oligos: 7.312
+      fructose: 1.325
+      polyols: 0.56
+      lactose: 0
+    perServing:
+      fructan_g: 1.215
+      gos_g: 0.433
+      excessFructose_g: 0.199
+      lactose_g: 0
+      sorbitol_g: 0.148
+      mannitol_g: 0.076
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Cook the rice in twice its volume of lightly salted water, covered, over low heat until tender.
+2. Press the tofu thoroughly with a clean tea towel or kitchen paper, then cut it into small cubes of about 1–1.5 cm. Peel and finely chop the garlic. Slice the chilli thinly (remove the seeds for a milder dish). Trim the green beans and cut them into 3–4 cm pieces. Wash the basil and pick the leaves from the stalks.
+3. In a small bowl, whisk the stir-fry sauce until smooth: combine the 3 tablespoons of soy sauce, the teaspoon of honey and the teaspoon of sesame oil, and set aside.
+4. Heat a wok or deep frying pan over high heat, then add the 2 tablespoons of sunflower oil. Add the tofu cubes and fry, tossing constantly, for 4–5 minutes until golden and crisp on all sides. Lift the tofu onto a plate.
+5. Add the chopped garlic and chilli to the hot pan and fry for half a minute until fragrant. Add the green beans and stir-fry for 2–3 minutes, tossing, so they stay bright green and pleasantly crunchy.
+6. Return the tofu to the wok with the beans, then pour over the sauce. Toss over high heat for 1 minute so the silky glaze coats everything evenly. Turn off the heat, add the basil leaves and stir quickly: the residual heat wilts the basil and releases its aroma at once.
+7. Serve the hot, fragrant basil tofu with the freshly steamed jasmine rice. Add a squeeze of fresh lime juice if you like.
+
+## Tips
+
+- The tofu gets crispiest if you press out its moisture thoroughly before frying and do not crowd the cubes in the wok.
+- As in Thai street food, you can serve it with a crisp-edged fried egg on top of the rice.

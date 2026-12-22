@@ -1,0 +1,230 @@
+---
+title: Fattoush (Lebanese Vegetable Salad)
+description: A crunchy Lebanese salad of romaine, cucumber, radish and plenty of herbs, tossed in a lemon and honey dressing with oven-crisped whole-wheat pita.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12204_1777045731887_lebanese-fattoush-salad-with-crispy-pita_405d67a2.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12204-libanoni-zoeldsegsalata-fattoush
+  kcalPerServing: 185
+author: Kifli Kukták
+servings: 4
+prepTime: PT15M
+cookTime: PT10M
+totalTime: PT25M
+cuisine: Lebanese
+course: Side Dish
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 150 g romaine lettuce
+    group: Main ingredients
+    quantity: 150
+    unit: g
+    item: romaine lettuce
+    grams: 150
+    fdcId: 88493240
+    matchConfidence: medium
+    cooking: raw
+  - raw: 150 g cucumber
+    group: Main ingredients
+    quantity: 150
+    unit: g
+    item: cucumber
+    grams: 150
+    fdcId: 168409
+    matchConfidence: high
+    cooking: raw
+  - raw: 120 g radishes
+    group: Main ingredients
+    quantity: 120
+    unit: g
+    item: radishes
+    grams: 120
+    fdcId: 169276
+    matchConfidence: high
+    cooking: raw
+  - raw: 40 g spring onions
+    group: Main ingredients
+    quantity: 40
+    unit: g
+    item: spring onions
+    grams: 40
+    fdcId: 170005
+    matchConfidence: high
+    cooking: raw
+  - raw: 50 g parsley, fresh
+    group: Main ingredients
+    quantity: 50
+    unit: g
+    item: parsley
+    note: fresh
+    grams: 50
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+  - raw: 20 g mint, fresh
+    group: Main ingredients
+    quantity: 20
+    unit: g
+    item: mint
+    note: fresh
+    grams: 20
+    fdcId: 173475
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 whole-wheat pita
+    group: Main ingredients
+    quantity: 1
+    item: whole-wheat pita
+    grams: 64
+    fdcId: 87003709
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 tbsp extra virgin olive oil
+    group: Dressing
+    quantity: 2
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 15 ml lemon juice
+    group: Dressing
+    quantity: 15
+    unit: ml
+    item: lemon juice
+    grams: 15.5
+    milliliters: 15
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp honey
+    group: Dressing
+    quantity: 1
+    unit: tbsp
+    item: honey
+    grams: 21.2
+    milliliters: 14.7868
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 pinch salt
+    group: Pantry staples
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 146
+    energyKj: 610
+    protein_g: 3.4
+    fat_g: 7.3
+    satFat_g: 1.1
+    carbs_g: 19.2
+    fiber_g: 3.2
+    sugar_g: 7.3
+    sodium_mg: 121
+    availableCarb_g: 15.9
+  glycemic:
+    gi: 48
+    gl: 8
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 77
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1
+    band: anti-inflammatory
+    method: fii v5
+  balance:
+    score: 7
+    band: high
+    nrf: 56.6
+    nr: 70.7
+    lim: 14.1
+    penalties:
+      satFat: 3.7
+      freeSugar: 6.8
+      sodium: 3.6
+    coverage: 1
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 41
+      - name: "whole-wheat pita"
+        pct: 29
+      - name: "honey"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 197
+    vitC: 31
+    manganese: 19
+    iron: 14
+    selenium: 14
+    copper: 13
+    folate: 12
+  processing:
+    minimallyProcessedPct: 70.9
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 4.341
+    ratios:
+      oligos: 2.899
+      fructose: 2.608
+      polyols: 0.274
+      lactose: 0.002
+    perServing:
+      fructan_g: 0.538
+      gos_g: 0.069
+      excessFructose_g: 0.391
+      lactose_g: 0.002
+      sorbitol_g: 0.042
+      mannitol_g: 0.068
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Taiwan FDA Food Nutrition Database
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Cut the romaine into smaller pieces. Dice the cucumber and radishes finely. Finely chop the spring onions, parsley and mint. Put all the chopped ingredients into a large bowl.
+2. Preheat the oven to 200 °C and line a baking tray with baking paper. Split the pita in half horizontally, then cut it into small cubes of about 1 × 1 cm. Spread the pita cubes on the tray and bake for 4–5 minutes at 190–200 °C. Stir them, then bake for another 4–5 minutes until golden and crisp.
+3. While the pita bakes, make the dressing: shake the olive oil, lemon juice, honey and salt together in a jar with a tight lid until fully combined. Pour it over the vegetables and toss well.
+4. Finally, add the crisp pita cubes to the salad and toss once more. Serve at once so the pita stays crunchy.
+
+## Tips
+
+- You can also toast the pita in a frying pan with a little olive oil if you'd rather not turn on the oven.

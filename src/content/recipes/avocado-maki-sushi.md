@@ -1,0 +1,183 @@
+---
+title: Avocado Maki Sushi
+description: Simple hosomaki rolls of brown sushi rice and creamy avocado, with a line of wasabi.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12385_1777211842464_avocado-maki-sushi_84f891f7.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/12385-avokados-maki-sushi
+author: Kifli Kukták
+servings: 4
+prepTime: PT30M
+cookTime: PT15M
+totalTime: PT45M
+cuisine: Japanese
+course: Appetizer
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 2 nori sheets
+    quantity: 2
+    item: nori sheets
+    grams: 6
+    fdcId: 82020987
+    matchConfidence: medium
+    cooking: raw
+  - raw: 175 g short-grain brown rice, dry
+    quantity: 175
+    unit: g
+    item: short-grain brown rice
+    note: dry
+    grams: 175
+    fdcId: 86000076
+    matchConfidence: high
+    cooking: boiled
+  - raw: 170 g avocado (about 1)
+    quantity: 170
+    unit: g
+    item: avocado
+    note: about 1
+    grams: 170
+    fdcId: 171705
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp wasabi paste
+    quantity: 1
+    unit: tsp
+    item: wasabi paste
+    grams: 5
+    milliliters: 4.92892
+    fdcId: 171831
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tbsp low-sodium soy sauce
+    group: To serve
+    quantity: 1
+    unit: tbsp
+    item: low-sodium soy sauce
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: raw
+  - raw: 20 g pickled sushi ginger
+    group: To serve
+    quantity: 20
+    unit: g
+    item: pickled sushi ginger
+    grams: 20
+    fdcId: 89033024
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 239
+    energyKj: 998
+    protein_g: 4.6
+    fat_g: 7.9
+    satFat_g: 1.5
+    carbs_g: 39.1
+    fiber_g: 3.7
+    sugar_g: 0.7
+    sodium_mg: 253
+    availableCarb_g: 35.4
+  glycemic:
+    gi: 68
+    gl: 24
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 94
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.2
+    band: neutral
+    method: fii v5
+  balance:
+    score: 3
+    band: low
+    nrf: 23.9
+    nr: 31.6
+    lim: 7.7
+    penalties:
+      satFat: 3.1
+      freeSugar: 0
+      sodium: 4.6
+    coverage: 0.32
+    energySources:
+      - name: "short-grain brown rice"
+        pct: 66
+      - name: "avocado"
+        pct: 28
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB12: 24
+    magnesium: 20
+    phosphorus: 13
+    pantothenicAcid: 12
+    copper: 11
+  processing:
+    minimallyProcessedPct: 98.1
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.149
+    ratios:
+      oligos: 0.149
+      fructose: 0
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.011
+      gos_g: 0.033
+      excessFructose_g: 0
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Cook the rice and let it cool.
+2. Cut the avocado into thin strips.
+3. Halve a nori sheet and place it shiny side down on the bamboo mat. With wet fingers, spread about 75 g of cooked rice over it, leaving a 0.5 cm strip free along the top edge. Spread a thin line of wasabi along the middle of the rice.
+4. Lay the filling on the first third of the rice.
+5. Using the bamboo mat, start rolling the sushi up tightly, pressing gently so the roll stays even.
+6. Keep rolling until the rice edges meet and only the free strip of nori shows.
+7. Finish rolling with the mat: the free strip of nori seals the roll and holds it together.
+8. Cut the hosomaki roll into 6 equal pieces: first halve it, then put the halves side by side and cut each into three with a wet, sharp knife. Repeat with the remaining nori, rice and filling. Serve with soy sauce and pickled ginger.
+
+## Tips
+
+- Wasabi and pickled ginger are essential with sushi: the ginger cleanses the palate between bites.
+- Use a ripe but still firm avocado for the best result.

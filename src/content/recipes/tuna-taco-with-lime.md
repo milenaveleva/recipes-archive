@@ -1,0 +1,177 @@
+---
+title: Tuna Taco with Lime
+description: A crunchy taco shell filled with tuna salad, lettuce, a squeeze of lime and a spoonful of sour cream. Dinner in minutes.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_10532_1775304137276_tuna-salad-tacos-with-lime-and-sour-cream_7a1c3ac1.png
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/10532-tonhalas-taco-limeal
+  kcalPerServing: 350
+author: Kifli Kukták
+servings: 1
+prepTime: PT10M
+totalTime: PT10M
+cuisine: Mexican
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 120 g canned tuna in water, drained
+    group: Main ingredients
+    quantity: 120
+    unit: g
+    item: canned tuna in water
+    note: drained
+    grams: 120
+    fdcId: 173709
+    matchConfidence: medium
+    cooking: raw
+  - raw: 40 g Greek yogurt
+    group: Main ingredients
+    quantity: 40
+    unit: g
+    item: Greek yogurt
+    grams: 40
+    fdcId: 171304
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 corn taco shell
+    group: Main ingredients
+    quantity: 1
+    item: corn taco shell
+    grams: 13
+    fdcId: 84009073
+    matchConfidence: medium
+    cooking: baked
+  - raw: 20 g lettuce
+    group: Main ingredients
+    quantity: 20
+    unit: g
+    item: lettuce
+    grams: 20
+    fdcId: 169248
+    matchConfidence: high
+    cooking: raw
+  - raw: juice of ½ lime (20 ml)
+    group: Main ingredients
+    item: juice of ½ lime
+    note: 20 ml
+    grams: 20
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp plant-based sour cream
+    group: Main ingredients
+    quantity: 1
+    unit: tbsp
+    item: plant-based sour cream
+    grams: 15
+    milliliters: 14.7868
+    fdcId: 82019693
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 217
+    energyKj: 907
+    protein_g: 28.6
+    fat_g: 6.3
+    satFat_g: 1.5
+    carbs_g: 12.6
+    fiber_g: 1.4
+    sugar_g: 2.6
+    sodium_mg: 328
+    availableCarb_g: 11.2
+  glycemic:
+    gi: 24
+    gl: 3
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: A
+    points: -3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 6
+    band: moderate
+    nrf: 45.6
+    nr: 55.9
+    lim: 10.3
+    penalties:
+      satFat: 3.4
+      freeSugar: 0.3
+      sodium: 6.6
+    coverage: 1
+    energySources:
+      - name: "canned tuna in water"
+        pct: 48
+      - name: "corn taco shell"
+        pct: 28
+      - name: "Greek yogurt"
+        pct: 18
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 161
+    vitB12: 140
+    niacin: 77
+    vitB6: 25
+    phosphorus: 19
+    riboflavin: 17
+    iron: 13
+    magnesium: 11
+    vitE: 10
+    zinc: 10
+    copper: 10
+  processing:
+    minimallyProcessedPct: 49.3
+    ultraProcessedPct: 3.1
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 4
+    band: moderate
+    lowFodmap: false
+    load: 1.251
+    ratios:
+      oligos: 0.229
+      fructose: 0.133
+      polyols: 0
+      lactose: 1.07
+    perServing:
+      fructan_g: 0.01
+      gos_g: 0.049
+      excessFructose_g: 0.02
+      lactose_g: 1.07
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Mix the tuna with the Greek yogurt.
+2. Fill a crunchy taco shell with the tuna salad and add a little lettuce.
+3. Squeeze half a lime over it, top with a spoonful of plant-based sour cream, and serve.

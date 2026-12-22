@@ -1,0 +1,290 @@
+---
+title: Lentil and Chestnut Ragout
+description: A warming Hungarian-style brown lentil ragout with carrot, paprika and thyme, finished with roasted chestnuts, sour cream and parsley.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_14332_1791255770057_hungarian-braised-lentil-ragout-with-roasted-chestnuts_7e00eaf7.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/14332-gesztenyes-lencseragu-melengeto-oszi-egytaletel
+author: Kifli Kukták
+servings: 4
+prepTime: PT15M
+totalTime: PT15M
+cuisine: Hungarian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 350 g brown lentils, dry
+    group: Ragout
+    quantity: 350
+    unit: g
+    item: brown lentils
+    note: dry
+    grams: 350
+    fdcId: 172420
+    matchConfidence: high
+    cooking: boiled
+  - raw: 200 g roasted chestnuts, peeled
+    group: Ragout
+    quantity: 200
+    unit: g
+    item: roasted chestnuts
+    note: peeled
+    grams: 200
+    fdcId: 82015021
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 onions
+    group: Ragout
+    quantity: 2
+    item: onions
+    grams: 300
+    fdcId: 170000
+    matchConfidence: high
+    cooking: fried
+  - raw: 3 cloves garlic
+    group: Ragout
+    quantity: 3
+    unit: cloves
+    item: garlic
+    grams: 9
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 carrots
+    group: Ragout
+    quantity: 2
+    item: carrots
+    grams: 120
+    fdcId: 170393
+    matchConfidence: high
+    cooking: boiled
+  - raw: 750 ml vegetable broth
+    group: Ragout
+    quantity: 750
+    unit: ml
+    item: vegetable broth
+    grams: 700.6
+    milliliters: 750
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 tbsp extra virgin olive oil
+    group: Spices and fat
+    quantity: 2
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tbsp sweet paprika
+    group: Spices and fat
+    quantity: 1
+    unit: tbsp
+    item: sweet paprika
+    grams: 7
+    milliliters: 14.7868
+    fdcId: 171329
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 bay leaves
+    group: Spices and fat
+    quantity: 2
+    item: bay leaves
+    grams: 0.5
+    fdcId: 170917
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 1 tsp dried thyme
+    group: Spices and fat
+    quantity: 1
+    unit: tsp
+    item: dried thyme
+    grams: 1
+    milliliters: 4.92892
+    fdcId: 81017071
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tsp salt
+    group: Spices and fat
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp ground black pepper
+    group: Spices and fat
+    quantity: 1
+    unit: tsp
+    item: ground black pepper
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 4 tbsp plant-based sour cream
+    group: To serve
+    quantity: 4
+    unit: tbsp
+    item: plant-based sour cream
+    grams: 60
+    milliliters: 59.1472
+    fdcId: 82019693
+    matchConfidence: medium
+    cooking: raw
+  - raw: 20 g parsley, fresh
+    group: To serve
+    quantity: 20
+    unit: g
+    item: parsley
+    note: fresh
+    grams: 20
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+  - raw: 4 slices crusty whole-wheat bread
+    group: To serve
+    quantity: 4
+    item: slices crusty whole-wheat bread
+    grams: 160
+    fdcId: 172688
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 644
+    energyKj: 2693
+    protein_g: 30.9
+    fat_g: 10.8
+    satFat_g: 1.7
+    carbs_g: 110.9
+    fiber_g: 18.7
+    sugar_g: 15.1
+    sodium_mg: 1310
+    availableCarb_g: 92.3
+  glycemic:
+    gi: 37
+    gl: 34
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 68
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 0.92
+  inflammation:
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.37
+  balance:
+    score: 5
+    band: moderate
+    nrf: 38.7
+    nr: 50.2
+    lim: 11.5
+    penalties:
+      satFat: 1.3
+      freeSugar: 0.6
+      sodium: 9.6
+    coverage: 0.92
+    energySources:
+      - name: "brown lentils"
+        pct: 48
+      - name: "roasted chestnuts"
+        pct: 16
+      - name: "slices crusty whole-wheat bread"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 131
+    copper: 98
+    vitK: 88
+    thiamin: 69
+    folate: 66
+    vitB6: 50
+    iron: 42
+    pantothenicAcid: 38
+    vitA: 35
+    zinc: 35
+    vitC: 34
+    phosphorus: 32
+    riboflavin: 30
+    niacin: 30
+    magnesium: 25
+    potassium: 25
+    vitE: 22
+    selenium: 21
+    choline: 19
+    calcium: 12
+  processing:
+    minimallyProcessedPct: 81.9
+    ultraProcessedPct: 16.7
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 24.911
+    ratios:
+      oligos: 22.164
+      fructose: 5.127
+      polyols: 0.334
+      lactose: 0.031
+    perServing:
+      fructan_g: 3.83
+      gos_g: 1.175
+      excessFructose_g: 0.769
+      lactose_g: 0.031
+      sorbitol_g: 0.007
+      mannitol_g: 0.06
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Rinse the lentils well under cold water and drain. Finely chop the onion and crush the garlic. Peel the carrots and slice them into thin rounds. Halve the roasted chestnuts if needed, or leave them whole.
+2. Heat the olive oil in a deep pot. Add the chopped onion and cook over medium heat for 5–6 minutes until translucent. Add the garlic and sliced carrot and fry for another 2 minutes.
+3. Take the pot off the heat, sprinkle in the paprika, stir quickly, then immediately add the rinsed lentils and pour in the warm vegetable broth so the paprika does not turn bitter.
+4. Return the pot to the heat, add the bay leaves and thyme and season with salt and pepper. Cover and simmer gently over low heat for about 25–30 minutes, until the lentils and carrots are tender but not falling apart.
+5. When the lentils are almost tender, gently fold in the whole or halved chestnuts. Simmer together for another 6–8 minutes so the sweet, nutty chestnuts take on the spiced flavours and the ragout thickens. Adjust the seasoning with salt and freshly ground black pepper if needed.
+6. Ladle the ragout into deep bowls, crown each with a spoonful of cool sour cream and scatter generously with finely chopped parsley. Serve with crusty whole-wheat bread.
+
+## Tips
+
+- For an even richer flavour, fry 1 tablespoon of tomato purée or a little Dijon mustard with the onion base: it brings out the sweetness of the chestnuts.

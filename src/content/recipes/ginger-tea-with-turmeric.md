@@ -1,0 +1,173 @@
+---
+title: Ginger Tea with Turmeric
+description: Freshly grated ginger and ground turmeric simmered in water, strained and finished with honey, lemon juice and a pinch of black pepper.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_11765_1777027719048_ginger-turmeric-tea-with-honey-and-lemon_8a34d42d.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/11765-gyoembertea-kurkumaval
+  kcalPerServing: 65
+author: Kifli Kukták
+servings: 1
+prepTime: PT5M
+cookTime: PT10M
+totalTime: PT15M
+cuisine: International
+course: Drink
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 5 g freshly grated ginger
+    quantity: 5
+    unit: g
+    item: freshly grated ginger
+    grams: 5
+    fdcId: 169231
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: ½ tsp ground turmeric
+    quantity: 0.5
+    unit: tsp
+    item: ground turmeric
+    grams: 1.5
+    milliliters: 2.46446
+    fdcId: 172231
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tbsp lemon juice
+    quantity: 1
+    unit: tbsp
+    item: lemon juice
+    grams: 15.3
+    milliliters: 14.7868
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp honey
+    quantity: 1
+    unit: tbsp
+    item: honey
+    grams: 21
+    milliliters: 14.7868
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 pinch ground black pepper
+    quantity: 1
+    unit: pinch
+    item: ground black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+  - raw: 250 ml water
+    quantity: 250
+    unit: ml
+    item: water
+    grams: 250
+    milliliters: 250
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 72
+    energyKj: 302
+    protein_g: 0.3
+    fat_g: 0.1
+    satFat_g: 0
+    carbs_g: 19.4
+    fiber_g: 0.5
+    sugar_g: 17.7
+    sodium_mg: 6
+    availableCarb_g: 19
+  glycemic:
+    gi: 58
+    gl: 11
+    giBand: medium
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 91
+  nutriScore:
+    grade: D
+    points: 7
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.4
+    band: mildly-pro-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.41
+  balance:
+    score: 1
+    band: poor
+    nrf: -21
+    nr: 28.5
+    lim: 49.5
+    penalties:
+      satFat: 0.2
+      freeSugar: 48.9
+      sodium: 0.4
+    coverage: 1
+    energySources:
+      - name: "honey"
+        pct: 88
+      - name: "ground turmeric"
+        pct: 6
+      - name: "lemon juice"
+        pct: 5
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 14
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 2.784
+    ratios:
+      oligos: 0.027
+      fructose: 2.769
+      polyols: 0.001
+      lactose: 0
+    perServing:
+      fructan_g: 0.005
+      gos_g: 0
+      excessFructose_g: 1.108
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Bring 250 ml water to the boil in a small pan. When it starts to boil, add the freshly grated ginger and the ground turmeric.
+2. Lower the heat and let the tea simmer gently for about 5–10 minutes so the flavours develop.
+3. Strain the tea into a mug to remove the pieces of ginger.
+4. Season with honey and lemon juice to taste. Add a pinch of ground black pepper to help the turmeric absorb better.
+
+## Tips
+
+- If you use fresh turmeric, it can stain your hands and utensils, so wear gloves when grating it.

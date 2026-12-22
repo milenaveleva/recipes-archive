@@ -1,0 +1,295 @@
+---
+title: Green Bean and Red Lentil Curry
+description: A creamy Indian one-pot of red lentils and green beans simmered in tomato and coconut milk with garam masala, turmeric and cumin, served over basmati rice.
+imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13500_1788397461291_green-bean-and-red-lentil-curry_30b18904.jpg
+source:
+  name: kifli.hu
+  url: https://www.kifli.hu/sef/13500-zoeldbabos-voeroeslencse-curry-kremes-indiai-egytal
+author: Kifli Kukták
+servings: 4
+prepTime: PT10M
+cookTime: PT20M
+totalTime: PT30M
+cuisine: Indian
+course: Main Course
+lists:
+  - Kifli favourites
+ingredients:
+  - raw: 200 g red lentils, dry
+    group: Main ingredients
+    quantity: 200
+    unit: g
+    item: red lentils
+    note: dry
+    grams: 200
+    fdcId: 174284
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 250 g green beans
+    group: Main ingredients
+    quantity: 250
+    unit: g
+    item: green beans
+    grams: 250
+    fdcId: 81006010
+    matchConfidence: high
+    cooking: boiled
+  - raw: 400 g canned chopped tomatoes
+    group: Main ingredients
+    quantity: 400
+    unit: g
+    item: canned chopped tomatoes
+    grams: 400
+    fdcId: 170501
+    matchConfidence: high
+    cooking: boiled
+  - raw: 400 ml reduced-fat coconut milk
+    group: Main ingredients
+    quantity: 400
+    unit: ml
+    item: reduced-fat coconut milk
+    grams: 405.8
+    milliliters: 400
+    fdcId: 9000104
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 onion
+    group: Main ingredients
+    quantity: 1
+    item: onion
+    grams: 110
+    fdcId: 170000
+    matchConfidence: high
+    cooking: fried
+  - raw: 3 cloves garlic
+    group: Main ingredients
+    quantity: 3
+    unit: cloves
+    item: garlic
+    grams: 9
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 15 g fresh ginger, about 15 g
+    group: Main ingredients
+    quantity: 15
+    unit: g
+    item: fresh ginger
+    note: about 15 g
+    grams: 15
+    fdcId: 169231
+    matchConfidence: high
+    cooking: fried
+  - raw: 320 g brown basmati rice, dry
+    group: Main ingredients
+    quantity: 320
+    unit: g
+    item: brown basmati rice
+    note: dry
+    grams: 320
+    fdcId: 83110866
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 tbsp extra virgin olive oil
+    group: Spices and base
+    quantity: 2
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tsp garam masala
+    group: Spices and base
+    quantity: 1
+    unit: tsp
+    item: garam masala
+    grams: 2
+    milliliters: 4.92892
+    fdcId: 9000110
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tsp ground turmeric
+    group: Spices and base
+    quantity: 1
+    unit: tsp
+    item: ground turmeric
+    grams: 3
+    milliliters: 4.92892
+    fdcId: 172231
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tsp ground cumin
+    group: Spices and base
+    quantity: 1
+    unit: tsp
+    item: ground cumin
+    grams: 2.1
+    milliliters: 4.92892
+    fdcId: 170923
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tsp salt
+    group: Spices and base
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 10 g coriander leaves, fresh
+    group: To garnish and serve
+    quantity: 10
+    unit: g
+    item: coriander leaves
+    note: fresh
+    grams: 10
+    fdcId: 84003192
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 ml lime juice (from 1 lime)
+    group: To garnish and serve
+    quantity: 30
+    unit: ml
+    item: lime juice
+    note: from 1 lime
+    grams: 30.7
+    milliliters: 30
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 673
+    energyKj: 2815
+    protein_g: 23.5
+    fat_g: 19.6
+    satFat_g: 9.4
+    carbs_g: 107.9
+    fiber_g: 12.6
+    sugar_g: 9.1
+    sodium_mg: 773
+    availableCarb_g: 95.4
+  glycemic:
+    gi: 53
+    gl: 51
+    giBand: low
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 87
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.5
+  balance:
+    score: 4
+    band: low
+    nrf: 27.7
+    nr: 39.7
+    lim: 12
+    penalties:
+      satFat: 7
+      freeSugar: 0
+      sodium: 5
+    coverage: 1
+    energySources:
+      - name: "brown basmati rice"
+        pct: 42
+      - name: "red lentils"
+        pct: 27
+      - name: "reduced-fat coconut milk"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 127
+    copper: 115
+    iron: 53
+    niacin: 48
+    magnesium: 43
+    thiamin: 42
+    phosphorus: 36
+    zinc: 34
+    vitB6: 27
+    selenium: 27
+    pantothenicAcid: 24
+    folate: 22
+    potassium: 22
+    vitC: 21
+    vitE: 21
+    vitK: 18
+  processing:
+    minimallyProcessedPct: 83.4
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 11.835
+    ratios:
+      oligos: 9.545
+      fructose: 4.068
+      polyols: 0.512
+      lactose: 0
+    perServing:
+      fructan_g: 1.613
+      gos_g: 0.569
+      excessFructose_g: 0.61
+      lactose_g: 0
+      sorbitol_g: 0.154
+      mannitol_g: 0.051
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Finely chop the onion and garlic and grate the ginger. Trim both ends of the green beans and cut them into 3–4 cm pieces. Rinse the red lentils well in cold water and drain.
+2. Heat the olive oil in a deep frying pan or saucepan, add the onion and cook over medium heat for 3–4 minutes until translucent. Add the grated ginger and chopped garlic and cook for 1 more minute until fragrant.
+3. Add the garam masala, turmeric and cumin and toast over low heat for 30 seconds, stirring constantly, to release their aroma.
+4. Pour in the chopped tomatoes and coconut milk, then stir in the rinsed lentils and the salt. Bring to the boil, then cover and simmer gently over low heat for 10 minutes.
+5. Add the green beans and simmer, covered, for another 10–12 minutes until the lentils are soft and thickened and the beans are tender but still have a bite. If it gets too thick, loosen with a little water.
+6. Meanwhile, cook the brown basmati rice in twice its volume of lightly salted water until tender, then fluff with a fork.
+7. Season the curry with freshly squeezed lime juice, taste and add more salt if needed. Serve with the warm rice, scattered generously with chopped coriander.
+
+## Tips
+
+- For extra heat, fry a finely chopped fresh chilli with the onion.
+- Frozen green beans work too: add them straight from frozen to the hot curry for the last 8–10 minutes.
