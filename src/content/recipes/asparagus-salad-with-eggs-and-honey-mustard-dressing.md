@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: green asparagus
     grams: 500
-    fdcId: 88571982
+    fdcId: 84000155
     matchConfidence: high
     cooking: boiled
   - raw: 320 g couscous, dry
@@ -131,24 +131,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 559
-    energyKj: 2340
-    protein_g: 24.1
+    energyKcal: 562
+    energyKj: 2350
+    protein_g: 22.9
     fat_g: 19.4
-    satFat_g: 3.5
-    carbs_g: 77.4
-    fiber_g: 7.4
-    sugar_g: 14
-    sodium_mg: 588
-    availableCarb_g: 69.9
+    satFat_g: 3.4
+    carbs_g: 78.2
+    fiber_g: 8.9
+    sugar_g: 13.8
+    sodium_mg: 584
+    availableCarb_g: 69.2
   glycemic:
-    gi: 61
+    gi: 62
     gl: 43
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 94
   nutriScore:
     grade: B
     points: 1
@@ -156,20 +156,20 @@ nutrition:
     version: "2023"
     coverage: 0.98
   inflammation:
-    score: -0.1
-    band: neutral
+    score: -0.4
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 31.7
-    nr: 42.3
-    lim: 10.6
+    score: 5
+    band: moderate
+    nrf: 32.9
+    nr: 43.4
+    lim: 10.5
     penalties:
-      satFat: 3.1
+      satFat: 3
       freeSugar: 2.9
-      sodium: 4.6
-    coverage: 0.78
+      sodium: 4.5
+    coverage: 0.98
     energySources:
       - name: "couscous"
         pct: 51
@@ -180,25 +180,27 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 45
-    manganese: 44
+    copper: 54
+    manganese: 54
+    vitK: 45
+    riboflavin: 38
     selenium: 37
-    vitE: 35
-    pantothenicAcid: 31
-    vitC: 29
-    magnesium: 29
-    riboflavin: 27
-    iron: 26
-    phosphorus: 25
-    choline: 23
-    niacin: 20
-    potassium: 19
-    zinc: 19
-    folate: 18
-    thiamin: 17
+    pantothenicAcid: 34
+    vitE: 33
+    vitC: 30
+    thiamin: 30
+    folate: 30
+    magnesium: 30
+    phosphorus: 29
+    niacin: 27
+    iron: 27
+    choline: 26
+    vitB6: 22
+    potassium: 21
+    zinc: 21
     vitA: 16
     vitB12: 16
-    vitB6: 15
+    calcium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -208,16 +210,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.304
+    load: 19.721
     ratios:
       oligos: 16.361
-      fructose: 5.127
+      fructose: 5.96
       polyols: 0.759
       lactose: 0
     perServing:
       fructan_g: 3.375
       gos_g: 0.29
-      excessFructose_g: 0.769
+      excessFructose_g: 0.894
       lactose_g: 0
       sorbitol_g: 0.105
       mannitol_g: 0.198
@@ -233,7 +235,6 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
-    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

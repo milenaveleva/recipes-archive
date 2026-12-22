@@ -1,0 +1,202 @@
+---
+title: Roasted Zucchini with Haloumi and Tomato
+description: Halved zucchini roasted until deeply golden, then topped with grated haloumi, cherry tomatoes and paprika and finished with basil and lemon.
+imageUrl: https://fodmap-publicsite-us-east-2.s3.amazonaws.com/production/media/images/Roasted_Zucchinis_with_Haloumi__To.2e16d0ba.fill-720x400.png
+imageAlt: Roasted Zucchini with Haloumi and Tomato
+source:
+  name: monashfodmap.com
+  url: https://www.monashfodmap.com/recipe/roasted-zucchinis-haloumi-tomatoes/
+  kcalPerServing: 158
+servings: 4
+prepTime: PT5M
+cookTime: PT40M
+totalTime: PT45M
+cuisine: Mediterranean
+course: Side Dish
+lists:
+  - Monash FODMAP
+ingredients:
+  - raw: 400 g zucchini, halved lengthwise
+    quantity: 400
+    unit: g
+    item: zucchini
+    note: halved lengthwise
+    grams: 400
+    fdcId: 169291
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp olive oil
+    quantity: 1
+    unit: tsp
+    item: olive oil
+    grams: 4.5
+    milliliters: 4.92892
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: black pepper, to taste
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: baked
+  - raw: 150 g haloumi, grated
+    quantity: 150
+    unit: g
+    item: haloumi
+    note: grated
+    grams: 150
+    fdcId: 84002466
+    matchConfidence: medium
+    cooking: baked
+  - raw: 100 g cherry tomatoes, quartered
+    quantity: 100
+    unit: g
+    item: cherry tomatoes
+    note: quartered
+    grams: 100
+    fdcId: 84009190
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 pinch paprika
+    quantity: 1
+    unit: pinch
+    item: paprika
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 171329
+    matchConfidence: medium
+    cooking: baked
+  - raw: 5 g basil leaves, fresh
+    quantity: 5
+    unit: g
+    item: basil leaves
+    note: fresh
+    grams: 5
+    fdcId: 172232
+    matchConfidence: high
+    cooking: raw
+  - raw: 15 ml lemon juice
+    quantity: 15
+    unit: ml
+    item: lemon juice
+    grams: 15.5
+    milliliters: 15
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 149
+    energyKj: 625
+    protein_g: 9.2
+    fat_g: 10.7
+    satFat_g: 6.7
+    carbs_g: 5.2
+    fiber_g: 1.5
+    sugar_g: 3.9
+    sodium_mg: 422
+    availableCarb_g: 3.7
+  glycemic:
+    gi: 10
+    gl: 0
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: C
+    points: 4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.02
+  balance:
+    score: 5
+    band: moderate
+    nrf: 34
+    nr: 68.7
+    lim: 34.7
+    penalties:
+      satFat: 22.3
+      freeSugar: 0.1
+      sodium: 12.3
+    coverage: 1
+    energySources:
+      - name: "haloumi"
+        pct: 77
+      - name: "zucchini"
+        pct: 11
+      - name: "olive oil"
+        pct: 7
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 26
+    calcium: 22
+    phosphorus: 20
+    selenium: 15
+    riboflavin: 13
+    zinc: 12
+    manganese: 11
+    vitA: 10
+    vitB6: 10
+  processing:
+    minimallyProcessedPct: 22.8
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 3.133
+    ratios:
+      oligos: 0.687
+      fructose: 2.602
+      polyols: 0.001
+      lactose: 0.375
+    perServing:
+      fructan_g: 0.137
+      gos_g: 0
+      excessFructose_g: 0.39
+      lactose_g: 0.375
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Heat the oven to 240 °C and line a baking tray with baking paper brushed with a little of the oil.
+2. Lay the zucchini halves cut side up on the tray, brush with the rest of the oil and season with pepper.
+3. Roast for 25–35 minutes, until deeply golden.
+4. Pile the grated haloumi along each half, press the tomato pieces into it, dust with paprika and return to the oven for 2–3 minutes, until the cheese softens.
+5. Top with basil, squeeze over the lemon juice and serve straight away.
+
+## Tips
+
+- Haloumi is salty, so no extra salt is needed.
+- Kabocha squash, carrots and potatoes roast well the same way.

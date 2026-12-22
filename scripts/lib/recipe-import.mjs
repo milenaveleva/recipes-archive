@@ -1,15 +1,16 @@
 /**
  * Shared plumbing for the recipe importers (scripts/kifli/build.mjs,
- * scripts/medicalmedium/build.mjs): compile the /add authoring engine to CommonJS, scan the
- * archive, run a translated recipe through the house rules, build engine rows from its
- * ingredient entries and print the per-recipe check report.
+ * scripts/medicalmedium/build.mjs, scripts/monash/build.mjs): compile the /add authoring
+ * engine to CommonJS, scan the archive, run a translated recipe through the house rules,
+ * build engine rows from its ingredient entries, print the per-recipe check report, and the
+ * check/write driver of the page-source importers (`runImportBuild`).
  *
  * An importer's translated recipe (`en`) has the shape documented in scripts/kifli/README.md:
  * `{ title, description, cuisine, course, servings, nutriCategory, ingredients: [{ en, group,
  * food, fdcId, grams, forceGrams, cooking, exclude, proxyOk, ...original-line field }], steps,
  * tips }`.
  */
-import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync, rmSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { randomBytes } from 'node:crypto';
 import { createRequire } from 'node:module';
@@ -272,6 +273,121 @@ export function compileRecipe(enIn, form, engine, foodById, { createdAt, replace
   const tips = (en.tips ?? []).map((t) => t.trim()).filter(Boolean);
   if (tips.length) draft.bodyAfter = `## Tips\n\n${tips.map((t) => `- ${t}`).join('\n')}`;
   return { en, rows, macro, validation, houseErrors, fixes: fixed.changes, draft, form: fullForm };
+}
+
+/* ---- the build driver shared by the page-source importers ---- */
+
+/** `--check` (default) / `--write` and `--ids a,b` of a build script; ids must match `idRe`. */
+export function parseBuildArgs(argv, idRe) {
+  const write = argv.includes('--write');
+  if (write && argv.includes('--check')) throw new Error('pass --check or --write, not both');
+  const i = argv.indexOf('--ids');
+  let ids = null;
+  if (i !== -1) {
+    if (!argv[i + 1]) throw new Error('--ids needs a comma-separated list');
+    ids = [...new Set(argv[i + 1].split(',').map((s) => s.trim()).filter(Boolean))];
+    const bad = ids.filter((s) => !idRe.test(s));
+    if (bad.length) throw new Error(`bad --ids: ${bad.join(', ')}`);
+  }
+  return { write, ids };
+}
+
+/**
+ * Check or write every `<dataDir>/en/<id>.json` of an importer whose recipes come from fetched
+ * pages (Medical Medium, Monash FODMAP). `buildOne(id, engine, foodById, existing, claimed,
+ * today)` compiles one recipe (compileRecipe plus the importer's form fields) and returns it
+ * with `id` and `pick` (chooseSlug). `rawPathOf(id)` names the raw page the id needs;
+ * `excludedPath` is the importer's excluded-ids.json. Exits non-zero when a recipe fails or
+ * is refused.
+ */
+export async function runImportBuild({ tag, dataDir, idRe, rawPathOf, excludedPath, sourceIdOf, buildOne, argv }) {
+  const { write, ids: only } = parseBuildArgs(argv, idRe);
+  const enDir = path.join(dataDir, 'en');
+  const available = existsSync(enDir)
+    ? readdirSync(enDir).filter((f) => f.endsWith('.json')).map((f) => f.slice(0, -5)).filter((s) => idRe.test(s)).sort()
+    : [];
+  const ids = only ?? available;
+  const missing = ids.filter((id) => !available.includes(id) || !existsSync(rawPathOf(id)));
+  if (missing.length) throw new Error(`no en/raw JSON for: ${missing.join(', ')}`);
+  if (!ids.length) throw new Error(`nothing to build: ${path.relative(ROOT, enDir)}/ has no <id>.json`);
+
+  const engine = compileEngine(tag);
+  try {
+    const foodById = primeFoods(engine);
+    const foodDesc = (fdcId) => foodById.get(fdcId)?.description ?? '?';
+    const existing = scanRecipes(sourceIdOf);
+    const today = new Date().toLocaleDateString('en-CA'); // YYYY-MM-DD, local
+    // Recipes the owner removed are never rebuilt (excluded-ids.json).
+    const excluded = new Set(Object.keys(readJson(excludedPath).ids));
+    const targets = write && !only ? ids.filter((id) => !existing.byId.has(id) && !excluded.has(id)) : ids;
+    if (write && !only) {
+      const imported = ids.filter((id) => existing.byId.has(id)).length;
+      const removed = ids.filter((id) => !existing.byId.has(id) && excluded.has(id)).length;
+      if (imported) log(`→ ${imported} id(s) already imported — skipped (pass --ids to rebuild them)`);
+      if (removed) log(`→ ${removed} id(s) listed in excluded-ids.json (removed) — skipped`);
+    }
+    log(`→ ${write ? 'writing' : 'checking'} ${targets.length} recipe(s)…`);
+
+    const claimed = new Set();
+    const summary = { built: 0, written: 0, refused: [], failed: [] };
+    for (const [n, id] of targets.entries()) {
+      const label = `[${n + 1}/${targets.length}] ${id}`;
+      let r;
+      try {
+        r = buildOne(id, engine, foodById, existing, claimed, today);
+      } catch (err) {
+        log(`\n■ ${id} FAILED: ${err.message}`);
+        summary.failed.push(id);
+        continue;
+      }
+      summary.built++;
+      if (!write) {
+        report(r, foodDesc, 'source');
+        if (r.houseErrors.length) {
+          log('  WOULD BE REFUSED: breaks the house rules after auto-fix');
+          summary.refused.push(id);
+        } else if (r.pick.slug) claimed.add(r.pick.slug);
+        continue;
+      }
+      for (const f of r.fixes) log(`${label} fixed: ${f}`);
+      if (r.houseErrors.length) {
+        log(`${label} REFUSED: breaks the house rules after auto-fix`);
+        for (const e of r.houseErrors) log(`    ${e.code}: ${e.message}`);
+        summary.refused.push(id);
+        continue;
+      }
+      if (!r.pick.slug) {
+        log(`${label} REFUSED: ${r.pick.reason}`);
+        summary.refused.push(id);
+        continue;
+      }
+      const mdPath = path.join(RECIPES, `${r.pick.slug}.md`);
+      if (!r.pick.replaces && existsSync(mdPath)) {
+        log(`${label} REFUSED: ${path.relative(ROOT, mdPath)} exists`);
+        summary.refused.push(id);
+        continue;
+      }
+      claimed.add(r.pick.slug);
+      writeFileSync(mdPath, engine.markdown.toRecipeMarkdown(r.draft));
+      summary.written++;
+      log(`${label} wrote ${path.relative(ROOT, mdPath)}`);
+    }
+    log(
+      `\ndone: ${summary.built} built${write ? `, ${summary.written} written` : ''}, ${summary.refused.length} ${write ? 'refused' : 'would be refused'}, ${summary.failed.length} failed`,
+    );
+    process.stdout.write(JSON.stringify(summary) + '\n');
+    if (summary.failed.length || summary.refused.length) process.exitCode = 1;
+  } finally {
+    rmSync(engine.outDir, { recursive: true, force: true });
+  }
+}
+
+/** Fold an importer's near-duplicate findings for a built recipe into its validation warnings. */
+export function addDuplicateWarnings(r, engine, existing, pick, fallbackSlug) {
+  const duplicates = engine.house
+    .findDuplicateRecipes([{ slug: pick.slug ?? fallbackSlug, kifliId: null, ingredients: r.draft.ingredients }], existing.corpus.filter((c) => c.slug !== pick.slug))
+    .map((d) => d.issue);
+  r.validation.warnings.push(...duplicates.map(({ severity, ...issue }) => issue));
 }
 
 /* ---- reporting ---- */

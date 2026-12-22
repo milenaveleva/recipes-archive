@@ -90,7 +90,7 @@ ingredients:
     item: peanut butter
     grams: 32
     milliliters: 29.5736
-    fdcId: 2758989
+    fdcId: 172470
     matchConfidence: medium
     cooking: boiled
   - raw: ¼ tsp ground cardamom
@@ -325,24 +325,24 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 615
-    energyKj: 2571
-    protein_g: 14.9
+    energyKcal: 611
+    energyKj: 2558
+    protein_g: 14.6
     fat_g: 17.7
     satFat_g: 8.5
-    carbs_g: 104
+    carbs_g: 104.2
     fiber_g: 9.8
-    sugar_g: 19.1
-    sodium_mg: 566
-    availableCarb_g: 93.2
+    sugar_g: 19.5
+    sodium_mg: 550
+    availableCarb_g: 93.4
   glycemic:
-    gi: 63
+    gi: 64
     gl: 59
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 78
   nutriScore:
     grade: B
     points: 2
@@ -357,13 +357,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.6
+    nrf: 37.7
     nr: 50.5
     lim: 12.8
     penalties:
-      satFat: 6.9
+      satFat: 7
       freeSugar: 1.9
-      sodium: 4
+      sodium: 3.9
     coverage: 1
     energySources:
       - name: "brown rice"
@@ -377,26 +377,26 @@ nutrition:
   micronutrients:
     manganese: 175
     vitC: 88
-    copper: 74
+    copper: 73
     vitB6: 58
-    niacin: 54
+    niacin: 52
     thiamin: 45
-    magnesium: 45
+    magnesium: 44
     iron: 35
     phosphorus: 35
     pantothenicAcid: 34
-    selenium: 33
-    zinc: 31
+    selenium: 31
+    zinc: 30
     vitA: 26
     vitK: 25
     potassium: 24
-    folate: 22
-    riboflavin: 20
+    folate: 23
+    riboflavin: 21
     vitE: 18
     choline: 12
     calcium: 10
   processing:
-    minimallyProcessedPct: 77.3
+    minimallyProcessedPct: 85.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -406,7 +406,7 @@ nutrition:
     lowFodmap: false
     load: 32.551
     ratios:
-      oligos: 29.033
+      oligos: 29.032
       fructose: 3.261
       polyols: 3.776
       lactose: 0

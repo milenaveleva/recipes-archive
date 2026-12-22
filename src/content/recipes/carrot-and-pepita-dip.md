@@ -1,0 +1,221 @@
+---
+title: Carrot and Pepita Dip
+description: Balsamic-roasted carrots blitzed with toasted pumpkin seeds, feta, curry powder and garlic-infused oil into a thick, golden dip.
+imageUrl: https://fodmap-publicsite-us-east-2.s3.amazonaws.com/production/media/images/Carrot_and_Pepita_Dip.2e16d0ba.fill-720x400.jpg
+imageAlt: Carrot and Pepita Dip
+source:
+  name: monashfodmap.com
+  url: https://www.monashfodmap.com/recipe/carrot-pepita-dip/
+  kcalPerServing: 107
+servings: 14
+prepTime: PT10M
+cookTime: PT40M
+totalTime: PT50M
+cuisine: Australian
+course: Appetizer
+lists:
+  - Monash FODMAP
+ingredients:
+  - raw: 660 g carrots, cut into 1.5 cm pieces
+    quantity: 660
+    unit: g
+    item: carrots
+    note: cut into 1.5 cm pieces
+    grams: 660
+    fdcId: 170393
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp extra virgin olive oil
+    quantity: 1
+    unit: tsp
+    item: extra virgin olive oil
+    grams: 4.5
+    milliliters: 4.92892
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tbsp balsamic vinegar
+    quantity: 2
+    unit: tbsp
+    item: balsamic vinegar
+    grams: 32
+    milliliters: 29.5736
+    fdcId: 94975471
+    matchConfidence: high
+    cooking: baked
+  - raw: 68 g feta, crumbled
+    quantity: 68
+    unit: g
+    item: feta
+    note: crumbled
+    grams: 68
+    fdcId: 87000108
+    matchConfidence: medium
+    cooking: raw
+  - raw: 3 tsp curry powder
+    quantity: 3
+    unit: tsp
+    item: curry powder
+    grams: 6
+    milliliters: 14.78676
+    fdcId: 170924
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2½ tbsp extra virgin olive oil
+    quantity: 2.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 33.8
+    milliliters: 36.967
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 2½ tbsp garlic-infused olive oil
+    quantity: 2.5
+    unit: tbsp
+    item: garlic-infused olive oil
+    grams: 33.8
+    milliliters: 36.967
+    fdcId: 171413
+    matchConfidence: medium
+    cooking: raw
+  - raw: 92 g pumpkin seeds
+    quantity: 92
+    unit: g
+    item: pumpkin seeds
+    grams: 92
+    fdcId: 170556
+    matchConfidence: high
+    cooking: baked
+  - raw: 125 ml water
+    quantity: 125
+    unit: ml
+    item: water
+    grams: 125.2
+    milliliters: 125
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: salt, to taste
+    item: salt
+    note: to taste
+    grams: 1
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: raw
+  - raw: black pepper, to taste
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 118
+    energyKj: 495
+    protein_g: 3.3
+    fat_g: 9.6
+    satFat_g: 2
+    carbs_g: 6
+    fiber_g: 2
+    sugar_g: 2.8
+    sodium_mg: 151
+    availableCarb_g: 4
+  glycemic:
+    gi: 35
+    gl: 1
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 81
+  nutriScore:
+    grade: C
+    points: 4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 7
+    band: high
+    nrf: 62.5
+    nr: 76.5
+    lim: 14
+    penalties:
+      satFat: 8.5
+      freeSugar: 0
+      sodium: 5.5
+    coverage: 1
+    energySources:
+      - name: "pumpkin seeds"
+        pct: 31
+      - name: "extra virgin olive oil"
+        pct: 20
+      - name: "garlic-infused olive oil"
+        pct: 18
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitA: 42
+    manganese: 18
+    copper: 13
+    magnesium: 11
+  processing:
+    minimallyProcessedPct: 88.9
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 4
+    band: moderate
+    lowFodmap: false
+    load: 1.246
+    ratios:
+      oligos: 0.932
+      fructose: 0.155
+      polyols: 0.472
+      lactose: 0.001
+    perServing:
+      fructan_g: 0.159
+      gos_g: 0.063
+      excessFructose_g: 0.023
+      lactose_g: 0.001
+      sorbitol_g: 0
+      mannitol_g: 0.094
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Heat the oven to 200 °C. Spread the carrot pieces on a baking tray, coat them lightly with oil and the balsamic vinegar, and toss well.
+2. Roast for about 30 minutes, until soft and caramelised at the edges.
+3. Toast the pumpkin seeds on a separate tray at 180 °C for about 8 minutes. Once cool, grind them to a fine meal in a food processor.
+4. Add the roasted carrot, feta, curry powder, both oils, salt and pepper and process until smooth, pouring in the water gradually until the dip is firm but spreadable. It thickens further as it stands.
+
+## Tips
+
+- Kabocha or Kent pumpkin can be roasted in the same way.
+- Chilli, turmeric, cumin or coriander can take the place of some or all of the curry powder.
+- It freezes well in small tubs, which are handy for lunch boxes.
+- Serve with cucumber, capsicum and carrot sticks or rice crackers, or sprinkle with dukkah.

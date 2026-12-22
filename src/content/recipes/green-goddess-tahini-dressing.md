@@ -1,0 +1,195 @@
+---
+title: Green Goddess Tahini Dressing
+description: A thick, herby dressing of tahini and Greek yogurt blended with dill, chives, lemon juice and a touch of honey.
+imageUrl: https://desireerd.com/wp-content/uploads/2026/06/GreenGoddessDressing-2518.jpg
+imageAlt: Green Goddess Tahini Dressing
+source:
+  name: desireerd.com
+  url: https://desireerd.com/thick-creamy-vegan-green-goddess-dressing/
+servings: 4
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Sauce
+lists:
+  - Desiree Nielsen
+ingredients:
+  - raw: 60 g tahini
+    quantity: 60
+    unit: g
+    item: tahini
+    grams: 60
+    fdcId: 169410
+    matchConfidence: medium
+    cooking: raw
+  - raw: 75 g Greek yogurt
+    quantity: 75
+    unit: g
+    item: Greek yogurt
+    grams: 75
+    fdcId: 171304
+    matchConfidence: medium
+    cooking: raw
+  - raw: 10 g dill, fresh
+    quantity: 10
+    unit: g
+    item: dill
+    note: fresh
+    grams: 10
+    fdcId: 172233
+    matchConfidence: high
+    cooking: raw
+  - raw: 12 g chives, fresh
+    quantity: 12
+    unit: g
+    item: chives
+    note: fresh
+    grams: 12
+    fdcId: 169994
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 ml lemon juice
+    quantity: 30
+    unit: ml
+    item: lemon juice
+    grams: 30.9
+    milliliters: 30
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp honey
+    quantity: 1
+    unit: tsp
+    item: honey
+    grams: 7.1
+    milliliters: 4.92892
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: ½ tsp salt
+    quantity: 0.5
+    unit: tsp
+    item: salt
+    grams: 3
+    milliliters: 2.46446
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: raw
+  - raw: black pepper, to taste
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 113
+    energyKj: 473
+    protein_g: 4.6
+    fat_g: 8.2
+    satFat_g: 1.5
+    carbs_g: 7.1
+    fiber_g: 1.6
+    sugar_g: 2.7
+    sodium_mg: 306
+    availableCarb_g: 5.5
+  glycemic:
+    gi: 26
+    gl: 1
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 28
+  nutriScore:
+    grade: D
+    points: 11
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.2
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.02
+  balance:
+    score: 2
+    band: poor
+    nrf: 16
+    nr: 37.1
+    lim: 21.2
+    penalties:
+      satFat: 6.5
+      freeSugar: 2.9
+      sodium: 11.8
+    coverage: 1
+    energySources:
+      - name: "tahini"
+        pct: 76
+      - name: "Greek yogurt"
+        pct: 16
+      - name: "honey"
+        pct: 5
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 29
+    thiamin: 17
+    manganese: 12
+    riboflavin: 11
+    phosphorus: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 6
+    band: moderate
+    lowFodmap: false
+    load: 2.378
+    ratios:
+      oligos: 1.757
+      fructose: 0.752
+      polyols: 0
+      lactose: 0.489
+    perServing:
+      fructan_g: 0.29
+      gos_g: 0.15
+      excessFructose_g: 0.113
+      lactose_g: 0.489
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Put everything in a small blender, or a tall cup for a stick blender, and blend for about a minute until thick and creamy.
+2. Check the consistency and blend in water a tablespoon at a time if you want it thinner.
+
+## Tips
+
+- A clove of garlic can be blended in where FODMAPs are not a concern; its flavour strengthens as the dressing sits.

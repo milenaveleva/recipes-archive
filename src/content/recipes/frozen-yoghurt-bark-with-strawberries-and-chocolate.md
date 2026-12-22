@@ -1,0 +1,163 @@
+---
+title: Frozen Yoghurt Bark with Strawberries and Chocolate
+description: A thin sheet of frozen yoghurt scattered with strawberries, dark chocolate and pumpkin seeds, snapped into shards.
+imageUrl: https://fodmap-publicsite-us-east-2.s3.amazonaws.com/production/media/images/AdobeStock_117111704.2e16d0ba.fill-720x400.jpg
+imageAlt: Frozen Yoghurt Bark with Strawberries and Chocolate
+source:
+  name: monashfodmap.com
+  url: https://www.monashfodmap.com/recipe/christmas-yoghurt-bark/
+  kcalPerServing: 155
+servings: 5
+prepTime: PT10M
+cookTime: PT1H30M
+totalTime: PT1H40M
+cuisine: Australian
+course: Dessert
+lists:
+  - Monash FODMAP
+ingredients:
+  - raw: 520 g plain yoghurt
+    quantity: 520
+    unit: g
+    item: plain yoghurt
+    grams: 520
+    fdcId: 81013025
+    matchConfidence: high
+    cooking: raw
+  - raw: 90 g strawberries, chopped
+    quantity: 90
+    unit: g
+    item: strawberries
+    note: chopped
+    grams: 90
+    fdcId: 167762
+    matchConfidence: high
+    cooking: raw
+  - raw: 23 g pumpkin seeds
+    quantity: 23
+    unit: g
+    item: pumpkin seeds
+    grams: 23
+    fdcId: 170556
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 g dark chocolate, grated
+    quantity: 30
+    unit: g
+    item: dark chocolate
+    note: grated
+    grams: 30
+    fdcId: 170273
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 140
+    energyKj: 588
+    protein_g: 5.9
+    fat_g: 8.8
+    satFat_g: 4.2
+    carbs_g: 10
+    fiber_g: 1.3
+    sugar_g: 6.9
+    sodium_mg: 53
+    availableCarb_g: 8.7
+  glycemic:
+    gi: 32
+    gl: 3
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 98
+  nutriScore:
+    grade: C
+    points: 4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 5
+    band: moderate
+    nrf: 32.5
+    nr: 51.2
+    lim: 18.7
+    penalties:
+      satFat: 15
+      freeSugar: 2
+      sodium: 1.7
+    coverage: 1
+    energySources:
+      - name: "plain yoghurt"
+        pct: 52
+      - name: "dark chocolate"
+        pct: 26
+      - name: "pumpkin seeds"
+        pct: 18
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 21
+    vitB12: 17
+    manganese: 17
+    phosphorus: 14
+    vitC: 13
+    magnesium: 13
+    riboflavin: 12
+    calcium: 11
+    zinc: 11
+    pantothenicAcid: 10
+  processing:
+    minimallyProcessedPct: 74.5
+    ultraProcessedPct: 25.5
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 3.473
+    ratios:
+      oligos: 0.253
+      fructose: 0.546
+      polyols: 0
+      lactose: 3.073
+    perServing:
+      fructan_g: 0.034
+      gos_g: 0.042
+      excessFructose_g: 0.082
+      lactose_g: 3.073
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Line a baking tray with baking paper.
+2. Spread the yoghurt over the paper in an even layer as thick as you want the bark.
+3. Scatter the strawberries, chocolate and pumpkin seeds over the top.
+4. Freeze until solid, at least 90 minutes or overnight for a thick layer.
+5. Break or cut into pieces and keep them in a sealed container in the freezer for up to a week.
+
+## Tips
+
+- Kiwi, coconut and goji berries make another good topping.

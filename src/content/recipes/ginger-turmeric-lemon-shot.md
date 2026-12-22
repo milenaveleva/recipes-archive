@@ -1,0 +1,163 @@
+---
+title: Ginger Turmeric Lemon Shot
+description: A punchy blend of fresh ginger, lemon juice, honey and turmeric, taken as a small shot or stirred into hot or sparkling water.
+imageUrl: https://desireerd.com/wp-content/uploads/2015/10/high-res-0006.jpg
+imageAlt: Ginger Turmeric Lemon Shot
+source:
+  name: desireerd.com
+  url: https://desireerd.com/ginger-turmeric-wellness-tonic/
+servings: 4
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Drink
+lists:
+  - Desiree Nielsen
+ingredients:
+  - raw: 30 g fresh ginger, peeled
+    quantity: 30
+    unit: g
+    item: fresh ginger
+    note: peeled
+    grams: 30
+    fdcId: 169231
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: ¼ cup honey
+    quantity: 0.25
+    unit: cup
+    item: honey
+    grams: 84.8
+    milliliters: 59.147
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 60 ml lemon juice
+    quantity: 60
+    unit: ml
+    item: lemon juice
+    grams: 61.9
+    milliliters: 60
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 60 ml water
+    quantity: 60
+    unit: ml
+    item: water
+    grams: 60
+    milliliters: 60
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tbsp ground turmeric
+    quantity: 1
+    unit: tbsp
+    item: ground turmeric
+    grams: 9
+    milliliters: 14.7868
+    fdcId: 172231
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 81
+    energyKj: 338
+    protein_g: 0.5
+    fat_g: 0.2
+    satFat_g: 0.1
+    carbs_g: 21.4
+    fiber_g: 0.7
+    sugar_g: 18
+    sodium_mg: 3
+    availableCarb_g: 20.6
+  glycemic:
+    gi: 59
+    gl: 12
+    giBand: medium
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 84
+  nutriScore:
+    grade: C
+    points: 9
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.2
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.5
+  balance:
+    score: 1
+    band: poor
+    nrf: -14.2
+    nr: 30.5
+    lim: 44.6
+    penalties:
+      satFat: 0.4
+      freeSugar: 44.1
+      sodium: 0.2
+    coverage: 1
+    energySources:
+      - name: "honey"
+        pct: 80
+      - name: "ground turmeric"
+        pct: 9
+      - name: "fresh ginger"
+        pct: 7
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 21
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 2.832
+    ratios:
+      oligos: 0.03
+      fructose: 2.816
+      polyols: 0.001
+      lactose: 0
+    perServing:
+      fructan_g: 0.005
+      gos_g: 0.001
+      excessFructose_g: 1.126
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Put the ginger, honey, lemon juice, water and turmeric into a small blender and blend on high for about 45 seconds until completely liquid.
+2. Drink it as it is, or for a smoother result pour it through a nut-milk bag or very fine sieve and squeeze out the pulp.
+3. Keep it in a sealed jar in the fridge for up to a week and stir before each use. Have about 60 ml as a shot, or top it up with boiling or sparkling water.
+
+## Tips
+
+- Freeze any extra in an ice-cube tray.

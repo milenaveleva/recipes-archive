@@ -1,0 +1,232 @@
+---
+title: Cold Soba Noodle Salad with Sesame Ginger Dressing
+description: Chilled soba noodles tossed with shredded red cabbage and lots of coriander in a tangy lime, sesame and ginger dressing, finished with salted peanuts.
+imageUrl: https://desireerd.com/wp-content/uploads/2019/08/ColdSobaSalad2-1.jpg
+imageAlt: Cold Soba Noodle Salad with Sesame Ginger Dressing
+source:
+  name: desireerd.com
+  url: https://desireerd.com/vegan-cold-soba-noodle-salad/
+servings: 4
+prepTime: PT15M
+cookTime: PT5M
+totalTime: PT20M
+cuisine: Japanese
+course: Main Course
+lists:
+  - Desiree Nielsen
+ingredients:
+  - raw: 320 g soba noodles, dry
+    quantity: 320
+    unit: g
+    item: soba noodles
+    note: dry
+    grams: 320
+    fdcId: 168906
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tsp avocado oil
+    quantity: 1
+    unit: tsp
+    item: avocado oil
+    grams: 4.5
+    milliliters: 4.92892
+    fdcId: 173573
+    matchConfidence: high
+    cooking: raw
+  - raw: 140 g red cabbage, shredded
+    quantity: 140
+    unit: g
+    item: red cabbage
+    note: shredded
+    grams: 140
+    fdcId: 169977
+    matchConfidence: high
+    cooking: raw
+  - raw: 32 g coriander, fresh, chopped
+    quantity: 32
+    unit: g
+    item: coriander
+    note: fresh, chopped
+    grams: 32
+    fdcId: 84003192
+    matchConfidence: high
+    cooking: raw
+  - raw: 73 g salted roasted peanuts
+    quantity: 73
+    unit: g
+    item: salted roasted peanuts
+    grams: 73
+    fdcId: 88494786
+    matchConfidence: high
+    cooking: raw
+  - raw: 90 ml lime juice
+    group: Dressing
+    quantity: 90
+    unit: ml
+    item: lime juice
+    grams: 92.1
+    milliliters: 90
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+  - raw: 4 tbsp toasted sesame oil
+    group: Dressing
+    quantity: 4
+    unit: tbsp
+    item: toasted sesame oil
+    grams: 54.4
+    milliliters: 59.1472
+    fdcId: 171016
+    matchConfidence: high
+    cooking: raw
+  - raw: 3 tbsp low-sodium soy sauce
+    group: Dressing
+    quantity: 3
+    unit: tbsp
+    item: low-sodium soy sauce
+    grams: 40.5
+    milliliters: 44.3604
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: raw
+  - raw: 40 g honey
+    group: Dressing
+    quantity: 40
+    unit: g
+    item: honey
+    grams: 40
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 12 g fresh ginger, grated
+    group: Dressing
+    quantity: 12
+    unit: g
+    item: fresh ginger
+    note: grated
+    grams: 12
+    fdcId: 169231
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 555
+    energyKj: 2321
+    protein_g: 18.6
+    fat_g: 22
+    satFat_g: 3.6
+    carbs_g: 79.4
+    fiber_g: 3
+    sugar_g: 11.4
+    sodium_mg: 778
+    availableCarb_g: 76.3
+  glycemic:
+    gi: 50
+    gl: 38
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 11
+  nutriScore:
+    grade: C
+    points: 5
+    category: general
+    version: "2023"
+    coverage: 0.42
+  inflammation:
+    score: -0.2
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.14
+  balance:
+    score: 2
+    band: poor
+    nrf: 13.1
+    nr: 29.8
+    lim: 16.7
+    penalties:
+      satFat: 3.2
+      freeSugar: 7.4
+      sodium: 6.1
+    coverage: 0.42
+    energySources:
+      - name: "soba noodles"
+        pct: 48
+      - name: "toasted sesame oil"
+        pct: 22
+      - name: "salted roasted peanuts"
+        pct: 18
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 55
+    vitC: 33
+    vitK: 33
+    magnesium: 31
+    thiamin: 24
+    copper: 23
+    iron: 20
+    pantothenicAcid: 17
+    phosphorus: 17
+    vitE: 16
+    vitB6: 16
+    zinc: 15
+    folate: 14
+    niacin: 13
+    riboflavin: 12
+  processing:
+    minimallyProcessedPct: 81.3
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 4.395
+    ratios:
+      oligos: 1.125
+      fructose: 3.495
+      polyols: 0.337
+      lactose: 0
+    perServing:
+      fructan_g: 0.293
+      gos_g: 0.038
+      excessFructose_g: 0.524
+      lactose_g: 0
+      sorbitol_g: 0.054
+      mannitol_g: 0.081
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Cook the soba in boiling water as the packet directs. Drain, then rinse under cold running water, lifting and turning the noodles until they are cool. Toss them with the oil so they do not stick.
+2. Shake the lime juice, sesame oil, soy sauce, honey and ginger together in a jar.
+3. Put the noodles, cabbage and coriander in a large serving dish, pour over the dressing and toss.
+4. Scatter with the peanuts and serve.
+
+## Tips
+
+- Cubed smoked tofu or shelled edamame turn it into a heartier meal.
+- Any crunchy, crisp and green vegetables work here, so it is a good way to use up what is in the fridge.

@@ -138,7 +138,7 @@ ingredients:
     item: creamy peanut butter
     grams: 85.2
     milliliters: 78.783804
-    fdcId: 2758989
+    fdcId: 172470
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp low-sodium soy sauce
@@ -213,24 +213,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 135
-    energyKj: 565
-    protein_g: 5.1
-    fat_g: 6.1
+    energyKcal: 133
+    energyKj: 556
+    protein_g: 4.9
+    fat_g: 6.2
     satFat_g: 1.1
-    carbs_g: 16.7
+    carbs_g: 16.8
     fiber_g: 1.7
-    sugar_g: 6.2
-    sodium_mg: 161
-    availableCarb_g: 15
+    sugar_g: 6.5
+    sodium_mg: 150
+    availableCarb_g: 15.1
   glycemic:
-    gi: 46
+    gi: 48
     gl: 7
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 35
+    measuredGiPct: 29
   nutriScore:
     grade: A
     points: -3
@@ -245,33 +245,32 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 57.8
-    nr: 68.7
-    lim: 11
+    nrf: 58.3
+    nr: 69.2
+    lim: 10.9
     penalties:
-      satFat: 4
+      satFat: 4.1
       freeSugar: 1.8
-      sodium: 5.2
+      sodium: 4.9
     coverage: 1
     energySources:
       - name: "creamy peanut butter"
-        pct: 25
+        pct: 24
       - name: "rice paper wrappers"
         pct: 23
       - name: "extra-firm tofu"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 32
     manganese: 18
-    copper: 16
     vitK: 15
-    selenium: 10
+    copper: 15
   processing:
-    minimallyProcessedPct: 56.4
+    minimallyProcessedPct: 81.3
     ultraProcessedPct: 0.6
-    band: moderately-processed
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

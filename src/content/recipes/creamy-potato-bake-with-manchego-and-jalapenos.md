@@ -1,0 +1,266 @@
+---
+title: Creamy Potato Bake with Manchego and Jalapeños
+description: Thinly sliced potatoes slow-baked in a mustardy cream with smoked paprika, spring onion greens and pickled jalapeños under a crust of Manchego.
+imageUrl: https://fodmap-publicsite-us-east-2.s3.amazonaws.com/production/media/images/Potato_bake.2e16d0ba.fill-720x400.jpg
+imageAlt: Creamy Potato Bake with Manchego and Jalapeños
+source:
+  name: monashfodmap.com
+  url: https://www.monashfodmap.com/recipe/creamy-potato-bake-manchego-cheese-jalape%C3%B1os/
+  kcalPerServing: 289
+servings: 6
+prepTime: PT20M
+cookTime: PT2H
+totalTime: PT2H20M
+cuisine: Spanish
+course: Side Dish
+lists:
+  - Monash FODMAP
+ingredients:
+  - raw: 900 g potatoes, sliced 3 mm thick
+    quantity: 900
+    unit: g
+    item: potatoes
+    note: sliced 3 mm thick
+    grams: 900
+    fdcId: 170026
+    matchConfidence: high
+    cooking: baked
+  - raw: 185 ml oat milk, unsweetened
+    quantity: 185
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 190.6
+    milliliters: 185
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: baked
+  - raw: 160 ml plant-based cooking cream
+    quantity: 160
+    unit: ml
+    item: plant-based cooking cream
+    grams: 160
+    milliliters: 160
+    fdcId: 82011214
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tbsp Dijon mustard
+    quantity: 1
+    unit: tbsp
+    item: Dijon mustard
+    grams: 15
+    milliliters: 14.7868
+    fdcId: 82011013
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tsp garlic-infused olive oil
+    quantity: 2
+    unit: tsp
+    item: garlic-infused olive oil
+    grams: 9
+    milliliters: 9.85784
+    fdcId: 171413
+    matchConfidence: medium
+    cooking: baked
+  - raw: salt, to taste
+    item: salt
+    note: to taste
+    grams: 1
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+  - raw: ½ tsp black pepper
+    quantity: 0.5
+    unit: tsp
+    item: black pepper
+    grams: 1.1
+    milliliters: 2.46446
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: baked
+  - raw: 25 g spring onion greens, finely sliced
+    quantity: 25
+    unit: g
+    item: spring onion greens
+    note: finely sliced
+    grams: 25
+    fdcId: 170006
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp smoked paprika
+    quantity: 1
+    unit: tsp
+    item: smoked paprika
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 9000108
+    matchConfidence: medium
+    cooking: baked
+  - raw: ½ tsp dried oregano
+    quantity: 0.5
+    unit: tsp
+    item: dried oregano
+    grams: 0.5
+    milliliters: 2.46446
+    fdcId: 171328
+    matchConfidence: medium
+    cooking: baked
+  - raw: 35 g pickled jalapeños, finely sliced (optional)
+    quantity: 35
+    unit: g
+    item: pickled jalapeños, finely sliced
+    note: optional
+    grams: 35
+    fdcId: 170080
+    matchConfidence: medium
+    cooking: baked
+  - raw: 50 g Manchego cheese, grated
+    quantity: 50
+    unit: g
+    item: Manchego cheese
+    note: grated
+    grams: 50
+    fdcId: 92001300
+    matchConfidence: high
+    cooking: baked
+  - raw: 33 g Manchego cheese, grated, for the top
+    quantity: 33
+    unit: g
+    item: Manchego cheese
+    note: grated, for the top
+    grams: 33
+    fdcId: 92001300
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp olive oil
+    quantity: 1
+    unit: tsp
+    item: olive oil
+    grams: 4.5
+    milliliters: 4.92892
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 252
+    energyKj: 1055
+    protein_g: 8.5
+    fat_g: 11.3
+    satFat_g: 3.5
+    carbs_g: 30.3
+    fiber_g: 3.7
+    sugar_g: 3.2
+    sodium_mg: 339
+    availableCarb_g: 26.6
+  glycemic:
+    gi: 75
+    gl: 20
+    giBand: high
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 97
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.03
+  balance:
+    score: 5
+    band: moderate
+    nrf: 36.5
+    nr: 49.2
+    lim: 12.8
+    penalties:
+      satFat: 6.9
+      freeSugar: 0
+      sodium: 5.8
+    coverage: 0.93
+    energySources:
+      - name: "potatoes"
+        pct: 46
+      - name: "Manchego cheese"
+        pct: 21
+      - name: "plant-based cooking cream"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB6: 28
+    vitC: 27
+    copper: 25
+    potassium: 16
+    manganese: 16
+    vitE: 14
+    vitK: 12
+    magnesium: 12
+    thiamin: 11
+    calcium: 11
+    niacin: 10
+    pantothenicAcid: 10
+    iron: 10
+  processing:
+    minimallyProcessedPct: 56.3
+    ultraProcessedPct: 21.6
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 4
+    band: moderate
+    lowFodmap: false
+    load: 1.253
+    ratios:
+      oligos: 1.137
+      fructose: 0.141
+      polyols: 0.022
+      lactose: 0.069
+    perServing:
+      fructan_g: 0.128
+      gos_g: 0.107
+      excessFructose_g: 0.021
+      lactose_g: 0.069
+      sorbitol_g: 0.004
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Heat the oven to 170 °C and brush a large baking dish with the olive oil.
+2. In a large bowl, mix the oat milk, cream, mustard, garlic-infused oil, pepper, spring onion greens, paprika, oregano, jalapeños and the first 50 g of Manchego. Taste before adding salt, as the cheese and jalapeños are already salty.
+3. Add the potato slices and turn them until every slice is coated.
+4. Pack the potatoes into the dish, pressing the top layer flat so it sits almost under the cream. Cover with baking paper, then foil, sealing the edges.
+5. Bake for 1 hour 20 minutes, then uncover and scatter the remaining Manchego over the top.
+6. Turn the oven down to 160 °C and bake uncovered for about 30 minutes more, until the top is golden and a skewer slides easily through the potatoes.
+7. Rest for 5 minutes, then cut into portions and serve hot.
+
+## Tips
+
+- You can bake it covered the day before, chill it, then warm it through covered at 170 °C for 30 minutes before the uncovered stage.

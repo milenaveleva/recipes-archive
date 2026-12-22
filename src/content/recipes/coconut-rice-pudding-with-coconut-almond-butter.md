@@ -41,7 +41,7 @@ ingredients:
     item: coconut almond butter
     grams: 64
     milliliters: 59.1472
-    fdcId: 2262074
+    fdcId: 168588
     matchConfidence: medium
     cooking: raw
   - raw: 60 g fresh blueberries
@@ -80,24 +80,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 710
-    energyKj: 2970
-    protein_g: 15
-    fat_g: 41.4
+    energyKcal: 713
+    energyKj: 2985
+    protein_g: 15.1
+    fat_g: 42.1
     satFat_g: 21.2
-    carbs_g: 76.5
-    fiber_g: 8.1
+    carbs_g: 75.8
+    fiber_g: 8.3
     sugar_g: 9.8
-    sodium_mg: 27
-    availableCarb_g: 68.4
+    sodium_mg: 29
+    availableCarb_g: 67.5
   glycemic:
-    gi: 65
-    gl: 44
+    gi: 64
+    gl: 43
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 92
   nutriScore:
     grade: C
     points: 4
@@ -105,17 +105,17 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 18.6
-    nr: 33.8
-    lim: 15.1
+    score: 3
+    band: low
+    nrf: 21.2
+    nr: 36.2
+    lim: 15
     penalties:
-      satFat: 15
+      satFat: 14.9
       freeSugar: 0
       sodium: 0.2
     coverage: 1
@@ -123,40 +123,40 @@ nutrition:
       - name: "short-grain brown rice"
         pct: 38
       - name: "coconut almond butter"
-        pct: 27
+        pct: 28
       - name: "reduced-fat coconut milk"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 198
-    copper: 88
-    magnesium: 58
-    vitE: 45
+    copper: 86
+    vitE: 61
+    magnesium: 59
     phosphorus: 37
-    niacin: 33
-    iron: 32
-    zinc: 29
-    thiamin: 27
+    niacin: 32
+    iron: 31
+    zinc: 30
+    vitB6: 28
     riboflavin: 27
-    vitB6: 27
+    thiamin: 26
     pantothenicAcid: 24
     vitC: 21
     potassium: 15
     folate: 12
-    calcium: 10
+    calcium: 12
   processing:
-    minimallyProcessedPct: 48.8
+    minimallyProcessedPct: 76.1
     ultraProcessedPct: 1.9
-    band: moderately-processed
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.809
+    load: 2.81
     ratios:
-      oligos: 1.745
+      oligos: 1.746
       fructose: 0.93
       polyols: 1.007
       lactose: 0

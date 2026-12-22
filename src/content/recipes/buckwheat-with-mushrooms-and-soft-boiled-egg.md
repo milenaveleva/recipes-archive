@@ -17,7 +17,7 @@ ingredients:
     item: hulled buckwheat
     note: dry
     grams: 320
-    fdcId: 94398708
+    fdcId: 170685
     matchConfidence: medium
     cooking: boiled
   - raw: 1 tbsp extra virgin olive oil
@@ -102,49 +102,49 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 378
-    energyKj: 1583
-    protein_g: 12.7
-    fat_g: 9.9
-    satFat_g: 1.8
-    carbs_g: 62
-    fiber_g: 4
-    sugar_g: 2.7
-    sodium_mg: 402
-    availableCarb_g: 58
+    energyKcal: 396
+    energyKj: 1656
+    protein_g: 14.4
+    fat_g: 11
+    satFat_g: 2.1
+    carbs_g: 65.8
+    fiber_g: 9.3
+    sugar_g: 5.1
+    sodium_mg: 410
+    availableCarb_g: 56.5
   glycemic:
     gi: 55
-    gl: 32
+    gl: 31
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.4
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 3
-    band: low
-    nrf: 25.8
-    nr: 32.9
-    lim: 7.1
+    score: 5
+    band: moderate
+    nrf: 35.3
+    nr: 42.4
+    lim: 7.2
     penalties:
-      satFat: 2.4
+      satFat: 2.6
       freeSugar: 0
-      sodium: 4.6
+      sodium: 4.5
     coverage: 1
     energySources:
       - name: "hulled buckwheat"
-        pct: 69
+        pct: 70
       - name: "eggs"
         pct: 9
       - name: "extra virgin olive oil"
@@ -152,24 +152,25 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 67
-    pantothenicAcid: 38
-    copper: 35
-    riboflavin: 34
-    magnesium: 32
-    zinc: 30
-    niacin: 29
-    thiamin: 26
-    vitB6: 25
-    phosphorus: 20
-    vitE: 15
-    choline: 13
-    iron: 11
-    potassium: 11
-    folate: 10
+    copper: 90
+    manganese: 65
+    selenium: 50
+    magnesium: 46
+    riboflavin: 45
+    pantothenicAcid: 40
+    niacin: 37
+    phosphorus: 31
+    zinc: 27
+    vitB6: 24
+    choline: 21
+    thiamin: 20
+    vitE: 16
+    iron: 16
+    folate: 15
+    potassium: 12
     vitB12: 10
   processing:
-    minimallyProcessedPct: 92
+    minimallyProcessedPct: 92.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -177,29 +178,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.589
+    load: 6.658
     ratios:
-      oligos: 5.412
+      oligos: 5.344
       fructose: 0.05
-      polyols: 2.214
+      polyols: 2.488
       lactose: 0.09
     perServing:
-      fructan_g: 1.078
+      fructan_g: 1.057
       gos_g: 0.06
       excessFructose_g: 0.007
       lactose_g: 0.09
-      sorbitol_g: 0.046
-      mannitol_g: 0.84
+      sorbitol_g: 0.076
+      mannitol_g: 0.919
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

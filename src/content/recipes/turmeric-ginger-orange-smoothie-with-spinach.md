@@ -1,0 +1,200 @@
+---
+title: Turmeric Ginger Orange Smoothie with Spinach
+description: A bright orange and spinach smoothie with fresh ginger, turmeric, a little banana and light coconut milk.
+imageUrl: https://desireerd.com/wp-content/uploads/2019/09/Turmeric-Smoothies-5.jpg
+imageAlt: Turmeric Ginger Orange Smoothie with Spinach
+source:
+  name: desireerd.com
+  url: https://desireerd.com/turmeric-ginger-smoothie-with-greens/
+servings: 1
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Drink
+lists:
+  - Desiree Nielsen
+ingredients:
+  - raw: 30 g baby spinach
+    quantity: 30
+    unit: g
+    item: baby spinach
+    grams: 30
+    fdcId: 168462
+    matchConfidence: medium
+    cooking: raw
+    prep: blended
+  - raw: 130 g orange, peeled
+    quantity: 130
+    unit: g
+    item: orange
+    note: peeled
+    grams: 130
+    fdcId: 169097
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 240 ml water
+    quantity: 240
+    unit: ml
+    item: water
+    grams: 240
+    milliliters: 240
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+  - raw: 40 g frozen banana
+    quantity: 40
+    unit: g
+    item: frozen banana
+    grams: 40
+    fdcId: 173944
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 60 ml reduced-fat coconut milk
+    quantity: 60
+    unit: ml
+    item: reduced-fat coconut milk
+    grams: 60.9
+    milliliters: 60
+    fdcId: 9000104
+    matchConfidence: high
+    cooking: raw
+  - raw: 6 g fresh ginger, chopped
+    quantity: 6
+    unit: g
+    item: fresh ginger
+    note: chopped
+    grams: 6
+    fdcId: 169231
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: ¼ tsp ground turmeric
+    quantity: 0.25
+    unit: tsp
+    item: ground turmeric
+    grams: 0.8
+    milliliters: 1.23223
+    fdcId: 172231
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 pinch ground black pepper
+    quantity: 1
+    unit: pinch
+    item: ground black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 159
+    energyKj: 666
+    protein_g: 3.2
+    fat_g: 5.7
+    satFat_g: 4.7
+    carbs_g: 27.9
+    fiber_g: 5.1
+    sugar_g: 17.9
+    sodium_mg: 33
+    availableCarb_g: 22.7
+  glycemic:
+    gi: 49
+    gl: 11
+    giBand: low
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 93
+  nutriScore:
+    grade: C
+    points: 3
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.6
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.5
+  balance:
+    score: 9
+    band: excellent
+    nrf: 99
+    nr: 120.1
+    lim: 21.1
+    penalties:
+      satFat: 14.8
+      freeSugar: 5.4
+      sodium: 0.9
+    coverage: 1
+    energySources:
+      - name: "orange"
+        pct: 38
+      - name: "reduced-fat coconut milk"
+        pct: 30
+      - name: "frozen banana"
+        pct: 22
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 121
+    vitC: 91
+    manganese: 34
+    folate: 27
+    copper: 27
+    vitB6: 18
+    vitA: 17
+    magnesium: 16
+    potassium: 14
+    thiamin: 13
+    iron: 13
+    riboflavin: 11
+    pantothenicAcid: 11
+  processing:
+    minimallyProcessedPct: 69.8
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 2.766
+    ratios:
+      oligos: 1.358
+      fructose: 1.857
+      polyols: 0.23
+      lactose: 0
+    perServing:
+      fructan_g: 0.279
+      gos_g: 0.009
+      excessFructose_g: 0.279
+      lactose_g: 0
+      sorbitol_g: 0.046
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Put everything in a blender and blend on high for about 30 seconds until completely smooth.
+
+## Tips
+
+- If you add a scoop of protein powder, add a splash more water to keep it drinkable.

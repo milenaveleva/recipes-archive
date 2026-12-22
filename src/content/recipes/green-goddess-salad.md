@@ -49,7 +49,7 @@ ingredients:
     unit: g
     item: nutritional yeast flakes
     grams: 50
-    fdcId: 91006998
+    fdcId: 82011009
     matchConfidence: medium
     cooking: raw
   - raw: 3½ tbsp extra virgin olive oil
@@ -131,19 +131,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 264
-    energyKj: 1103
-    protein_g: 10.3
+    energyKcal: 266
+    energyKj: 1114
+    protein_g: 9.5
     fat_g: 15.9
-    satFat_g: 3.2
-    carbs_g: 23.5
-    fiber_g: 8.2
-    sugar_g: 4.5
-    sodium_mg: 226
-    availableCarb_g: 15.3
+    satFat_g: 3.1
+    carbs_g: 25.1
+    fiber_g: 8.1
+    sugar_g: 4.8
+    sodium_mg: 237
+    availableCarb_g: 17
   glycemic:
-    gi: 41
-    gl: 6
+    gi: 46
+    gl: 8
     giBand: low
     glBand: low
     glBasis: meal
@@ -151,7 +151,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -163,13 +163,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 54.9
-    nr: 65.1
+    nrf: 53.7
+    nr: 63.8
     lim: 10.2
     penalties:
-      satFat: 6
+      satFat: 5.8
       freeSugar: 0.4
-      sodium: 3.7
+      sodium: 3.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -177,47 +177,49 @@ nutrition:
       - name: "whole-wheat tortillas"
         pct: 29
       - name: "nutritional yeast flakes"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    thiamin: 145
     vitK: 133
+    folate: 48
     vitC: 45
-    folate: 26
-    thiamin: 24
+    niacin: 24
+    riboflavin: 21
+    vitB6: 21
+    phosphorus: 21
+    copper: 21
+    pantothenicAcid: 20
+    manganese: 20
     selenium: 18
     vitE: 17
-    magnesium: 16
-    copper: 16
-    manganese: 15
-    vitB6: 14
+    magnesium: 17
+    zinc: 17
+    iron: 13
     potassium: 13
-    riboflavin: 12
-    iron: 12
     calcium: 11
-    niacin: 10
-    phosphorus: 10
   processing:
-    minimallyProcessedPct: 70.6
+    minimallyProcessedPct: 70.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
+    rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.555
+    load: 2.03
     ratios:
-      oligos: 1.202
-      fructose: 0.458
-      polyols: 0.247
+      oligos: 1.261
+      fructose: 1.155
+      polyols: 0.245
       lactose: 0
     perServing:
-      fructan_g: 0.218
+      fructan_g: 0.23
       gos_g: 0.065
-      excessFructose_g: 0.069
+      excessFructose_g: 0.173
       lactose_g: 0
-      sorbitol_g: 0.049
+      sorbitol_g: 0.048
       mannitol_g: 0.05
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -228,7 +230,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

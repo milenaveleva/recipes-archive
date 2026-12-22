@@ -1,0 +1,255 @@
+---
+title: Roasted Pumpkin and Carrot Soup
+description: Roasted pumpkin and carrot simmered in stock with toasted mustard seeds, coriander, cumin, turmeric and cardamom, then blended smooth.
+imageUrl: https://fodmap-publicsite-us-east-2.s3.amazonaws.com/production/media/images/161.2e16d0ba.fill-720x400.png
+imageAlt: Roasted Pumpkin and Carrot Soup
+source:
+  name: monashfodmap.com
+  url: https://www.monashfodmap.com/recipe/roasted-pumpkin-carrot-soup/
+  kcalPerServing: 245
+servings: 6
+prepTime: PT15M
+cookTime: PT55M
+totalTime: PT1H10M
+cuisine: Indian
+course: Soup
+lists:
+  - Monash FODMAP
+ingredients:
+  - raw: 1000 g pumpkin, peeled and cut into 1 cm pieces
+    quantity: 1000
+    unit: g
+    item: pumpkin
+    note: peeled and cut into 1 cm pieces
+    grams: 1000
+    fdcId: 168448
+    matchConfidence: high
+    cooking: baked
+  - raw: 800 g carrots, peeled and cut into 1 cm pieces
+    quantity: 800
+    unit: g
+    item: carrots
+    note: peeled and cut into 1 cm pieces
+    grams: 800
+    fdcId: 170393
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tbsp extra virgin olive oil
+    quantity: 2
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tbsp garlic-infused olive oil
+    quantity: 2
+    unit: tbsp
+    item: garlic-infused olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tbsp mustard seeds
+    quantity: 1
+    unit: tbsp
+    item: mustard seeds
+    grams: 8
+    milliliters: 14.7868
+    fdcId: 170929
+    matchConfidence: medium
+    cooking: fried
+  - raw: 2 tsp ground coriander
+    quantity: 2
+    unit: tsp
+    item: ground coriander
+    grams: 3.6
+    milliliters: 9.85784
+    fdcId: 92006194
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tsp ground cumin
+    quantity: 1
+    unit: tsp
+    item: ground cumin
+    grams: 2.1
+    milliliters: 4.92892
+    fdcId: 170923
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tsp ground turmeric
+    quantity: 1
+    unit: tsp
+    item: ground turmeric
+    grams: 3
+    milliliters: 4.92892
+    fdcId: 172231
+    matchConfidence: medium
+    cooking: fried
+  - raw: ½ tsp ground cardamom
+    quantity: 0.5
+    unit: tsp
+    item: ground cardamom
+    grams: 1
+    milliliters: 2.46446
+    fdcId: 170919
+    matchConfidence: medium
+    cooking: fried
+  - raw: ¼ tsp chilli powder (optional)
+    quantity: 0.25
+    unit: tsp
+    item: chilli powder
+    note: optional
+    grams: 0.7
+    milliliters: 1.23223
+    fdcId: 171319
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 l vegetable stock
+    quantity: 1
+    unit: l
+    item: vegetable stock
+    grams: 934.1
+    milliliters: 1000
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 500 ml water
+    quantity: 500
+    unit: ml
+    item: water
+    grams: 500.9
+    milliliters: 500
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 198
+    energyKj: 829
+    protein_g: 3.8
+    fat_g: 10.3
+    satFat_g: 1.5
+    carbs_g: 26.4
+    fiber_g: 5.2
+    sugar_g: 11.9
+    sodium_mg: 559
+    availableCarb_g: 21.2
+  glycemic:
+    gi: 47
+    gl: 10
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 90
+  nutriScore:
+    grade: A
+    points: -1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.2
+  balance:
+    score: 10
+    band: excellent
+    nrf: 148.3
+    nr: 164.6
+    lim: 16.3
+    penalties:
+      satFat: 3.7
+      freeSugar: 0.4
+      sodium: 12.3
+    coverage: 1
+    energySources:
+      - name: "carrots"
+        pct: 28
+      - name: "pumpkin"
+        pct: 22
+      - name: "extra virgin olive oil"
+        pct: 20
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitA: 195
+    copper: 36
+    vitE: 27
+    manganese: 27
+    potassium: 23
+    vitC: 22
+    vitK: 22
+    riboflavin: 22
+    pantothenicAcid: 18
+    vitB6: 18
+    thiamin: 17
+    niacin: 15
+    iron: 15
+    folate: 11
+    magnesium: 11
+    phosphorus: 11
+    zinc: 10
+  processing:
+    minimallyProcessedPct: 96.1
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 9.914
+    ratios:
+      oligos: 3.852
+      fructose: 0.019
+      polyols: 7.969
+      lactose: 0
+    perServing:
+      fructan_g: 0.715
+      gos_g: 0.056
+      excessFructose_g: 0.003
+      lactose_g: 0
+      sorbitol_g: 0.001
+      mannitol_g: 1.593
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Heat the oven to 210 °C. Spread the pumpkin and carrot on a lined tray, drizzle with 1 tablespoon each of the olive oil and garlic-infused oil, toss and roast for 30–35 minutes.
+2. Shortly before the vegetables are done, warm the rest of both oils in a large pot over a medium heat. Add the mustard seeds and ground spices and stir for a couple of minutes, until fragrant and the seeds start to pop.
+3. Add the roasted vegetables, stock and water, cover and bring to the boil, then turn the heat down and simmer, covered, for 15 minutes.
+4. Take the lid off and let the soup cool for about 15 minutes.
+5. Blend in batches, or with a stick blender, until smooth, and reheat to serve.
+
+## Tips
+
+- It freezes well, so a double batch is worth making.
+- A spoonful of plain yoghurt on top is a good finish.

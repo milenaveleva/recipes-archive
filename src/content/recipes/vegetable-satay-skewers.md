@@ -100,7 +100,7 @@ ingredients:
     note: unsweetened
     grams: 128
     milliliters: 118.294
-    fdcId: 2758989
+    fdcId: 172470
     matchConfidence: medium
     cooking: raw
   - raw: 80 ml water
@@ -195,27 +195,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 297
-    energyKj: 1244
-    protein_g: 11.4
-    fat_g: 16.9
-    satFat_g: 3.3
-    carbs_g: 28.1
-    fiber_g: 6.7
-    sugar_g: 15.9
-    sodium_mg: 482
-    availableCarb_g: 20.7
+    energyKcal: 284
+    energyKj: 1190
+    protein_g: 10.4
+    fat_g: 17
+    satFat_g: 3.4
+    carbs_g: 29
+    fiber_g: 6.6
+    sugar_g: 17.2
+    sodium_mg: 417
+    availableCarb_g: 21.6
   glycemic:
-    gi: 35
-    gl: 7
+    gi: 43
+    gl: 9
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 44
+    measuredGiPct: 20
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -227,58 +227,57 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 63.6
-    nr: 79.7
+    nrf: 65.4
+    nr: 81.4
     lim: 16.1
     penalties:
-      satFat: 5.6
-      freeSugar: 3.5
-      sodium: 7
+      satFat: 6
+      freeSugar: 3.7
+      sodium: 6.4
     coverage: 1
     energySources:
       - name: "smooth peanut butter"
-        pct: 69
+        pct: 67
       - name: "eggplant"
-        pct: 6
+        pct: 7
       - name: "red onions"
-        pct: 6
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 95
-    niacin: 47
-    copper: 44
     manganese: 42
+    niacin: 39
+    copper: 39
     vitE: 29
-    vitB6: 27
-    magnesium: 23
+    vitB6: 28
     pantothenicAcid: 22
-    selenium: 20
-    riboflavin: 19
-    potassium: 18
-    phosphorus: 17
-    folate: 16
-    zinc: 14
-    thiamin: 12
+    riboflavin: 21
+    magnesium: 21
+    folate: 20
+    potassium: 17
+    phosphorus: 16
+    thiamin: 13
+    zinc: 13
     vitA: 11
-    iron: 10
+    selenium: 10
   processing:
-    minimallyProcessedPct: 28.8
+    minimallyProcessedPct: 97.4
     ultraProcessedPct: 0
-    band: moderately-processed
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.717
+    load: 14.715
     ratios:
-      oligos: 13.014
+      oligos: 13.013
       fructose: 2.525
       polyols: 0.881
       lactose: 0
     perServing:
-      fructan_g: 2.515
+      fructan_g: 2.514
       gos_g: 0.167
       excessFructose_g: 0.379
       lactose_g: 0

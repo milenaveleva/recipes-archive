@@ -1,0 +1,228 @@
+---
+title: Microwave Chocolate Pudding
+description: A quick stovetop-free chocolate pudding thickened with cornstarch, spiced with a little coffee and cinnamon, and served with banana and crushed raspberries.
+imageUrl: https://fodmap-publicsite-us-east-2.s3.amazonaws.com/production/media/images/Low_FODMAP_Chocolate_Pudding.2e16d0ba.fill-720x400.png
+imageAlt: Microwave Chocolate Pudding
+source:
+  name: monashfodmap.com
+  url: https://www.monashfodmap.com/recipe/chocolate-pudding/
+  kcalPerServing: 194
+servings: 4
+prepTime: PT5M
+cookTime: PT10M
+totalTime: PT15M
+cuisine: American
+course: Dessert
+lists:
+  - Monash FODMAP
+ingredients:
+  - raw: 70 g dark chocolate, chopped
+    quantity: 70
+    unit: g
+    item: dark chocolate
+    note: chopped
+    grams: 70
+    fdcId: 170273
+    matchConfidence: high
+    cooking: microwaved
+  - raw: 40 g honey
+    quantity: 40
+    unit: g
+    item: honey
+    grams: 40
+    fdcId: 169640
+    matchConfidence: high
+    cooking: microwaved
+  - raw: 30 g cornstarch
+    quantity: 30
+    unit: g
+    item: cornstarch
+    grams: 30
+    fdcId: 169698
+    matchConfidence: high
+    cooking: microwaved
+  - raw: 750 ml soy milk, unsweetened
+    quantity: 750
+    unit: ml
+    item: soy milk
+    note: unsweetened
+    grams: 772.5
+    milliliters: 750
+    fdcId: 9000102
+    matchConfidence: high
+    cooking: microwaved
+  - raw: 1 tbsp cocoa powder, unsweetened
+    quantity: 1
+    unit: tbsp
+    item: cocoa powder
+    note: unsweetened
+    grams: 5.4
+    milliliters: 14.7868
+    fdcId: 169593
+    matchConfidence: medium
+    cooking: microwaved
+  - raw: ¼ tsp instant coffee powder
+    quantity: 0.25
+    unit: tsp
+    item: instant coffee powder
+    grams: 0.2
+    milliliters: 1.23223
+    fdcId: 171893
+    matchConfidence: medium
+    cooking: microwaved
+  - raw: ⅛ tsp ground cinnamon
+    quantity: 0.125
+    unit: tsp
+    item: ground cinnamon
+    grams: 0.3
+    milliliters: 0.616115
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: microwaved
+  - raw: 40 g frozen raspberries, crushed
+    quantity: 40
+    unit: g
+    item: frozen raspberries
+    note: crushed
+    grams: 40
+    fdcId: 167755
+    matchConfidence: high
+    cooking: raw
+  - raw: 120 g banana, sliced
+    quantity: 120
+    unit: g
+    item: banana
+    note: sliced
+    grams: 120
+    fdcId: 173944
+    matchConfidence: high
+    cooking: raw
+  - raw: 10 g dark chocolate, grated
+    quantity: 10
+    unit: g
+    item: dark chocolate
+    note: grated
+    grams: 10
+    fdcId: 170273
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 291
+    energyKj: 1216
+    protein_g: 9.2
+    fat_g: 13.1
+    satFat_g: 5.7
+    carbs_g: 35.5
+    fiber_g: 4.1
+    sugar_g: 18.2
+    sodium_mg: 72
+    availableCarb_g: 31.4
+  glycemic:
+    gi: 50
+    gl: 16
+    giBand: low
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 68
+  nutriScore:
+    grade: A
+    points: -3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.4
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 16.7
+    nr: 36.5
+    lim: 19.9
+    penalties:
+      satFat: 9.8
+      freeSugar: 9
+      sodium: 1.1
+    coverage: 1
+    energySources:
+      - name: "dark chocolate"
+        pct: 41
+      - name: "soy milk"
+        pct: 26
+      - name: "honey"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 73
+    manganese: 44
+    magnesium: 25
+    iron: 21
+    phosphorus: 17
+    riboflavin: 16
+    vitB6: 14
+    potassium: 13
+    zinc: 13
+    folate: 12
+    thiamin: 11
+    selenium: 11
+    vitK: 10
+  processing:
+    minimallyProcessedPct: 33.2
+    ultraProcessedPct: 66.8
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 6.821
+    ratios:
+      oligos: 4.903
+      fructose: 3.787
+      polyols: 0.05
+      lactose: 0
+    perServing:
+      fructan_g: 0.397
+      gos_g: 1.023
+      excessFructose_g: 0.568
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0.01
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Put the chopped chocolate in a mug with ½ cup of the soy milk and microwave on high for 20 seconds. Stir, then keep heating in 10-second bursts, stirring each time, until smooth.
+2. In a large microwave-safe bowl, whisk the cornstarch, cocoa, coffee (crushed to a fine powder first) and cinnamon with 1 cup of soy milk until there are no lumps, then whisk in the honey, the rest of the milk and the melted chocolate.
+3. Microwave on high for 2 minutes and whisk. Continue in 1-minute bursts, whisking after each, for 6–8 minutes in all, until the pudding is thick enough to coat a spoon.
+4. Let it stand for a few minutes, whisk once more until smooth and divide between four cups.
+5. Top with the banana, crushed raspberries and grated chocolate.
+
+## Tips
+
+- Check the chocolate label for added inulin, sorbitol or other sugar alcohols.

@@ -54,7 +54,7 @@ ingredients:
     unit: g
     item: green asparagus
     grams: 150
-    fdcId: 88571982
+    fdcId: 84000155
     matchConfidence: high
     cooking: fried
   - raw: 10 cherry tomatoes
@@ -115,16 +115,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 431
-    energyKj: 1804
-    protein_g: 27
+    energyKcal: 432
+    energyKj: 1807
+    protein_g: 26.7
     fat_g: 17.5
     satFat_g: 2.9
-    carbs_g: 44
-    fiber_g: 6.9
-    sugar_g: 7.4
-    sodium_mg: 415
-    availableCarb_g: 37.1
+    carbs_g: 44.3
+    fiber_g: 7.4
+    sugar_g: 7.3
+    sodium_mg: 414
+    availableCarb_g: 36.9
   glycemic:
     gi: 55
     gl: 20
@@ -140,16 +140,16 @@ nutrition:
     version: "2023"
     coverage: 0.9
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
     score: 7
     band: high
-    nrf: 55
-    nr: 63.4
-    lim: 8.4
+    nrf: 55.5
+    nr: 63.8
+    lim: 8.3
     penalties:
       satFat: 3.3
       freeSugar: 0.8
@@ -166,42 +166,43 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitB12: 95
+    vitK: 91
     vitC: 89
-    vitK: 78
-    niacin: 54
-    manganese: 52
-    vitB6: 49
-    copper: 30
-    phosphorus: 29
-    thiamin: 28
-    potassium: 26
+    niacin: 56
+    manganese: 55
+    vitB6: 51
+    copper: 33
+    thiamin: 32
+    phosphorus: 31
+    potassium: 27
     vitE: 25
     selenium: 25
     magnesium: 24
-    pantothenicAcid: 19
+    riboflavin: 21
+    pantothenicAcid: 20
+    folate: 18
     iron: 18
-    riboflavin: 17
-    zinc: 15
-    folate: 14
+    zinc: 16
+    calcium: 10
   processing:
     minimallyProcessedPct: 76.1
-    ultraProcessedPct: 23.4
+    ultraProcessedPct: 23.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.304
+    load: 17.429
     ratios:
       oligos: 14.971
-      fructose: 4.414
+      fructose: 4.664
       polyols: 0.25
       lactose: 0.004
     perServing:
       fructan_g: 2.857
       gos_g: 0.197
-      excessFructose_g: 0.662
+      excessFructose_g: 0.7
       lactose_g: 0.004
       sorbitol_g: 0.013
       mannitol_g: 0.037
@@ -215,7 +216,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
-    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -1,0 +1,157 @@
+---
+title: Sesame, Ginger and Lime Dressing
+description: A sharp, tangy shake-in-a-jar dressing of lime juice, toasted sesame oil, soy sauce, honey and fresh ginger for salads, noodles and bowls.
+imageUrl: https://desireerd.com/wp-content/uploads/2023/01/ginger-dressing-4.jpg
+imageAlt: Sesame, Ginger and Lime Dressing
+source:
+  name: desireerd.com
+  url: https://desireerd.com/sesame-dressing-with-ginger-and-lime/
+servings: 8
+prepTime: PT5M
+totalTime: PT5M
+cuisine: Asian
+course: Sauce
+lists:
+  - Desiree Nielsen
+ingredients:
+  - raw: 90 ml lime juice
+    quantity: 90
+    unit: ml
+    item: lime juice
+    grams: 92.1
+    milliliters: 90
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+  - raw: 4 tbsp toasted sesame oil
+    quantity: 4
+    unit: tbsp
+    item: toasted sesame oil
+    grams: 54.4
+    milliliters: 59.1472
+    fdcId: 171016
+    matchConfidence: high
+    cooking: raw
+  - raw: 3 tbsp low-sodium soy sauce
+    quantity: 3
+    unit: tbsp
+    item: low-sodium soy sauce
+    grams: 40.5
+    milliliters: 44.3604
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: raw
+  - raw: 40 g honey
+    quantity: 40
+    unit: g
+    item: honey
+    grams: 40
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 12 g fresh ginger, grated
+    quantity: 12
+    unit: g
+    item: fresh ginger
+    note: grated
+    grams: 12
+    fdcId: 169231
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 82
+    energyKj: 344
+    protein_g: 0.5
+    fat_g: 6.8
+    satFat_g: 1
+    carbs_g: 5.6
+    fiber_g: 0.1
+    sugar_g: 4.4
+    sodium_mg: 183
+    availableCarb_g: 5.5
+  glycemic:
+    gi: 52
+    gl: 3
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 74
+  nutriScore:
+    grade: D
+    points: 16
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.9
+    band: mildly-pro-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.07
+  balance:
+    score: 1
+    band: poor
+    nrf: -14.5
+    nr: 11.5
+    lim: 26
+    penalties:
+      satFat: 5.9
+      freeSugar: 10.5
+      sodium: 9.7
+    coverage: 1
+    energySources:
+      - name: "toasted sesame oil"
+        pct: 73
+      - name: "honey"
+        pct: 18
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  processing:
+    minimallyProcessedPct: 96.5
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.701
+    ratios:
+      oligos: 0.091
+      fructose: 0.655
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.02
+      gos_g: 0.005
+      excessFructose_g: 0.262
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Put the lime juice, sesame oil, soy sauce, honey and ginger in a jar of about 250 ml.
+2. Close the lid tightly and shake hard until combined.
+
+## Tips
+
+- It keeps for up to a week in the fridge.
+- For a milder, more classic vinaigrette, shake in a neutral oil a tablespoon at a time until it tastes right to you.
+- Add a pinch of chilli flakes for heat.

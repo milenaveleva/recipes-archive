@@ -94,7 +94,8 @@ ingredients:
     note: kasuri methi
     grams: 1
     milliliters: 4.92892
-    matchConfidence: none
+    fdcId: 83130243
+    matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
   - raw: ⅓ tsp chilli powder

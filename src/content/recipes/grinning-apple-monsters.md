@@ -29,7 +29,7 @@ ingredients:
     item: peanut butter
     grams: 32
     milliliters: 29.5736
-    fdcId: 2758989
+    fdcId: 172470
     matchConfidence: medium
     cooking: raw
   - raw: 30 g unsalted peanuts
@@ -59,27 +59,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 125
-    energyKj: 524
-    protein_g: 3.6
+    energyKcal: 122
+    energyKj: 510
+    protein_g: 3.3
     fat_g: 7.2
     satFat_g: 1.9
-    carbs_g: 12.7
+    carbs_g: 12.9
     fiber_g: 2.5
-    sugar_g: 7.2
-    sodium_mg: 20
-    availableCarb_g: 9.9
+    sugar_g: 7.5
+    sodium_mg: 4
+    availableCarb_g: 10.1
   glycemic:
-    gi: 37
+    gi: 42
     gl: 4
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 76
   nutriScore:
-    grade: B
-    points: 1
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -91,29 +91,29 @@ nutrition:
     score: 3
     band: low
     nrf: 25.9
-    nr: 35.2
-    lim: 9.3
+    nr: 35
+    lim: 9
     penalties:
-      satFat: 7.6
+      satFat: 7.9
       freeSugar: 1
-      sodium: 0.7
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "peanut butter"
-        pct: 41
+        pct: 39
       - name: "unsalted peanuts"
-        pct: 21
+        pct: 22
       - name: "apple"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 12
+    copper: 11
     manganese: 10
   processing:
-    minimallyProcessedPct: 47.2
-    ultraProcessedPct: 11.9
-    band: moderately-processed
+    minimallyProcessedPct: 87.7
+    ultraProcessedPct: 12.3
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
@@ -126,7 +126,7 @@ nutrition:
       polyols: 0.675
       lactose: 0
     perServing:
-      fructan_g: 0.113
+      fructan_g: 0.112
       gos_g: 0.012
       excessFructose_g: 1.57
       lactose_g: 0

@@ -20,7 +20,7 @@ ingredients:
     unit: g
     item: raw hulled buckwheat groats
     grams: 170
-    fdcId: 94398708
+    fdcId: 170685
     matchConfidence: medium
     cooking: fried
   - raw: 240 ml water
@@ -62,16 +62,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 120
-    energyKj: 501
-    protein_g: 3.4
-    fat_g: 1.4
-    satFat_g: 0.2
-    carbs_g: 24.1
-    fiber_g: 1.4
-    sugar_g: 0.1
-    sodium_mg: 120
-    availableCarb_g: 22.7
+    energyKcal: 127
+    energyKj: 531
+    protein_g: 4.2
+    fat_g: 1.8
+    satFat_g: 0.3
+    carbs_g: 25.7
+    fiber_g: 3.6
+    sugar_g: 1.2
+    sodium_mg: 123
+    availableCarb_g: 22.1
   glycemic:
     gi: 59
     gl: 13
@@ -81,37 +81,39 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 26.8
-    nr: 32.1
-    lim: 5.3
+    score: 5
+    band: moderate
+    nrf: 39.3
+    nr: 44.8
+    lim: 5.5
     penalties:
-      satFat: 0.9
+      satFat: 1.3
       freeSugar: 0
-      sodium: 4.3
+      sodium: 4.2
     coverage: 1
     energySources:
       - name: "raw hulled buckwheat groats"
-        pct: 92
+        pct: 93
       - name: "extra virgin olive oil"
-        pct: 7
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    manganese: 26
     vitK: 25
-    magnesium: 13
-    selenium: 12
+    copper: 24
+    magnesium: 19
+    niacin: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -121,27 +123,25 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.266
+    load: 0.363
     ratios:
-      oligos: 0.258
+      oligos: 0.229
       fructose: 0.016
-      polyols: 0
+      polyols: 0.233
       lactose: 0
     perServing:
-      fructan_g: 0.073
+      fructan_g: 0.064
       gos_g: 0.002
       excessFructose_g: 0.002
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0
+      sorbitol_g: 0.013
+      mannitol_g: 0.034
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

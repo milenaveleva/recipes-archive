@@ -1,0 +1,290 @@
+---
+title: Crispy Lemongrass Tempeh with Rice
+description: Slices of tempeh dredged, battered and crumbed in panko, then fried in a ginger, lemongrass and spring onion oil and served with rice.
+imageUrl: https://fodmap-publicsite-us-east-2.s3.amazonaws.com/production/media/images/Sprout_Nutrition_Tempeh_landscape.2e16d0ba.fill-720x400.png
+imageAlt: Crispy Lemongrass Tempeh with Rice
+source:
+  name: monashfodmap.com
+  url: https://www.monashfodmap.com/recipe/vegan-crispy-tempeh/
+  kcalPerServing: 767
+servings: 2
+prepTime: PT20M
+cookTime: PT10M
+totalTime: PT30M
+cuisine: Vietnamese
+course: Main Course
+lists:
+  - Monash FODMAP
+ingredients:
+  - raw: 200 g tempeh, sliced
+    quantity: 200
+    unit: g
+    item: tempeh
+    note: sliced
+    grams: 200
+    fdcId: 81004063
+    matchConfidence: high
+    cooking: fried
+  - raw: 160 g brown basmati rice
+    quantity: 160
+    unit: g
+    item: brown basmati rice
+    grams: 160
+    fdcId: 83110866
+    matchConfidence: high
+    cooking: boiled
+  - raw: 75 g cornstarch
+    group: Flour mix
+    quantity: 75
+    unit: g
+    item: cornstarch
+    grams: 75
+    fdcId: 169698
+    matchConfidence: high
+    eatenFraction: 0.5
+    cooking: fried
+  - raw: salt, to taste
+    group: Flour mix
+    item: salt
+    note: to taste
+    grams: 1
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: fried
+  - raw: black pepper, to taste
+    group: Flour mix
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: fried
+  - raw: 15 g brown rice flour
+    group: Batter
+    quantity: 15
+    unit: g
+    item: brown rice flour
+    grams: 15
+    fdcId: 81001157
+    matchConfidence: medium
+    cooking: fried
+  - raw: 80 ml water
+    group: Batter
+    quantity: 80
+    unit: ml
+    item: water
+    grams: 80.1
+    milliliters: 80
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 1 tsp vegetable stock powder
+    group: Batter
+    quantity: 1
+    unit: tsp
+    item: vegetable stock powder
+    grams: 1.3
+    milliliters: 4.92892
+    fdcId: 82011041
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tbsp lemongrass, minced
+    group: Batter
+    quantity: 1
+    unit: tbsp
+    item: lemongrass
+    note: minced
+    grams: 6
+    milliliters: 14.7868
+    fdcId: 168573
+    matchConfidence: medium
+    cooking: fried
+  - raw: 75 g whole-wheat panko breadcrumbs
+    group: Coating
+    quantity: 75
+    unit: g
+    item: whole-wheat panko breadcrumbs
+    grams: 75
+    fdcId: 9000124
+    matchConfidence: medium
+    cooking: fried
+  - raw: 5 g fresh ginger, minced
+    group: Lemongrass oil
+    quantity: 5
+    unit: g
+    item: fresh ginger
+    note: minced
+    grams: 5
+    fdcId: 169231
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tsp garlic replacer
+    group: Lemongrass oil
+    quantity: 1
+    unit: tsp
+    item: garlic replacer
+    grams: 0.3
+    milliliters: 4.92892
+    matchConfidence: none
+    excludeFromNutrition: true
+    cooking: fried
+  - raw: ½ tbsp lemongrass, minced
+    group: Lemongrass oil
+    quantity: 0.5
+    unit: tbsp
+    item: lemongrass
+    note: minced
+    grams: 3
+    milliliters: 7.3934
+    fdcId: 168573
+    matchConfidence: medium
+    cooking: fried
+  - raw: 10 g spring onion greens, sliced
+    group: Lemongrass oil
+    quantity: 10
+    unit: g
+    item: spring onion greens
+    note: sliced
+    grams: 10
+    fdcId: 170005
+    matchConfidence: medium
+    cooking: fried
+  - raw: 4 tbsp rice bran oil
+    group: Lemongrass oil
+    quantity: 4
+    unit: tbsp
+    item: rice bran oil
+    grams: 54.4
+    milliliters: 59.1472
+    fdcId: 84006185
+    matchConfidence: high
+    cooking: fried
+nutrition:
+  perServing:
+    energyKcal: 958
+    energyKj: 4009
+    protein_g: 33.7
+    fat_g: 40.7
+    satFat_g: 8.4
+    carbs_g: 118.9
+    fiber_g: 13.8
+    sugar_g: 4.3
+    sodium_mg: 588
+    availableCarb_g: 105
+  glycemic:
+    gi: 66
+    gl: 69
+    giBand: medium
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 80
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.15
+  balance:
+    score: 4
+    band: low
+    nrf: 26.3
+    nr: 33.8
+    lim: 7.5
+    penalties:
+      satFat: 4.4
+      freeSugar: 0.4
+      sodium: 2.7
+    coverage: 1
+    energySources:
+      - name: "brown basmati rice"
+        pct: 29
+      - name: "rice bran oil"
+        pct: 26
+      - name: "tempeh"
+        pct: 18
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 190
+    copper: 116
+    vitE: 81
+    niacin: 70
+    magnesium: 55
+    phosphorus: 53
+    selenium: 53
+    thiamin: 48
+    iron: 37
+    riboflavin: 36
+    zinc: 36
+    vitK: 35
+    pantothenicAcid: 29
+    vitB6: 29
+    folate: 17
+    calcium: 16
+    potassium: 16
+  processing:
+    minimallyProcessedPct: 66.2
+    ultraProcessedPct: 15.3
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 2.931
+    ratios:
+      oligos: 2.921
+      fructose: 0.02
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.528
+      gos_g: 0.217
+      excessFructose_g: 0.003
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Cook the rice in plenty of boiling water until tender, drain and keep covered.
+2. Whisk the rice flour, water, stock powder and 1 tbsp lemongrass into a smooth batter.
+3. In a separate bowl, mix the ginger, garlic replacer, remaining lemongrass and spring onion greens into the rice bran oil.
+4. Season the cornstarch with salt and pepper in a shallow dish. Coat each tempeh slice in it, dip it in the batter so it is well covered, then press it into the panko.
+5. Heat the lemongrass oil in a frying pan and fry the tempeh in batches, turning, until golden and crisp on all sides.
+6. Serve on the rice, scattered with extra spring onion greens, with a sweet chilli sauce for dipping if you like.
+
+## Tips
+
+- Firm tofu can be crumbed and fried the same way.

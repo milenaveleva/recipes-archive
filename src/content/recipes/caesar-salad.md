@@ -1,0 +1,234 @@
+---
+title: Caesar Salad
+description: Crisp cos lettuce, croutons and shaved pecorino tossed in a creamy yoghurt, mustard and anchovy dressing and studded with soft-boiled eggs.
+imageUrl: https://fodmap-publicsite-us-east-2.s3.amazonaws.com/production/media/images/Caesar_salad_web.2e16d0ba.fill-720x400.jpg
+imageAlt: Caesar Salad
+source:
+  name: monashfodmap.com
+  url: https://www.monashfodmap.com/recipe/caesar-salad/
+  kcalPerServing: 364
+servings: 4
+prepTime: PT10M
+cookTime: PT20M
+totalTime: PT30M
+cuisine: American
+course: Main Course
+lists:
+  - Monash FODMAP
+ingredients:
+  - raw: 4 eggs
+    group: Salad
+    quantity: 4
+    item: eggs
+    grams: 200
+    fdcId: 171287
+    matchConfidence: high
+    cooking: boiled
+  - raw: 262 g romaine lettuce, cut into 3 cm lengths
+    group: Salad
+    quantity: 262
+    unit: g
+    item: romaine lettuce
+    note: cut into 3 cm lengths
+    grams: 262
+    fdcId: 169247
+    matchConfidence: high
+    cooking: raw
+  - raw: 32 g pecorino, shaved
+    group: Salad
+    quantity: 32
+    unit: g
+    item: pecorino
+    note: shaved
+    grams: 32
+    fdcId: 9000139
+    matchConfidence: medium
+    cooking: raw
+  - raw: 43 g whole-wheat croutons
+    group: Salad
+    quantity: 43
+    unit: g
+    item: whole-wheat croutons
+    grams: 43
+    fdcId: 172751
+    matchConfidence: medium
+    cooking: raw
+  - raw: 79 g Greek yogurt
+    group: Dressing
+    quantity: 79
+    unit: g
+    item: Greek yogurt
+    grams: 79
+    fdcId: 171304
+    matchConfidence: medium
+    cooking: raw
+  - raw: 94 g plain low-fat yoghurt
+    group: Dressing
+    quantity: 94
+    unit: g
+    item: plain low-fat yoghurt
+    grams: 94
+    fdcId: 170886
+    matchConfidence: high
+    cooking: raw
+  - raw: 23 g pecorino, finely grated
+    group: Dressing
+    quantity: 23
+    unit: g
+    item: pecorino
+    note: finely grated
+    grams: 23
+    fdcId: 9000139
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1½ tbsp wholegrain Dijon mustard
+    group: Dressing
+    quantity: 1.5
+    unit: tbsp
+    item: wholegrain Dijon mustard
+    grams: 24
+    milliliters: 22.1802
+    fdcId: 82011013
+    matchConfidence: medium
+    cooking: raw
+  - raw: 15 g anchovy fillets, finely chopped (optional)
+    group: Dressing
+    quantity: 15
+    unit: g
+    item: anchovy fillets, finely chopped
+    note: optional
+    grams: 15
+    fdcId: 174183
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tbsp water (optional)
+    group: Dressing
+    quantity: 1
+    unit: tbsp
+    item: water
+    note: optional
+    grams: 14.8
+    milliliters: 14.7868
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 231
+    energyKj: 968
+    protein_g: 16.1
+    fat_g: 12.5
+    satFat_g: 5.2
+    carbs_g: 13.1
+    fiber_g: 2.2
+    sugar_g: 3.8
+    sodium_mg: 753
+    availableCarb_g: 10.9
+  glycemic:
+    gi: 45
+    gl: 5
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 67
+  nutriScore:
+    grade: C
+    points: 4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.7
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 5
+    band: moderate
+    nrf: 36.3
+    nr: 61.7
+    lim: 25.4
+    penalties:
+      satFat: 11.3
+      freeSugar: 0
+      sodium: 14.1
+    coverage: 1
+    energySources:
+      - name: "eggs"
+        pct: 31
+      - name: "pecorino"
+        pct: 23
+      - name: "whole-wheat croutons"
+        pct: 19
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 56
+    selenium: 46
+    vitA: 43
+    folate: 33
+    riboflavin: 32
+    vitB12: 29
+    choline: 24
+    calcium: 21
+    pantothenicAcid: 20
+    phosphorus: 17
+    thiamin: 13
+    iron: 13
+    zinc: 12
+    copper: 12
+    niacin: 10
+    vitB6: 10
+  processing:
+    minimallyProcessedPct: 73.2
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 2.784
+    ratios:
+      oligos: 0.44
+      fructose: 1.79
+      polyols: 0.001
+      lactose: 1.545
+    perServing:
+      fructan_g: 0.043
+      gos_g: 0.07
+      excessFructose_g: 0.269
+      lactose_g: 1.545
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Lower the eggs into boiling water and cook for 7 minutes, so the yolks are just set but still soft (or poach them for about 4 minutes). Cool, peel and cut into halves or quarters.
+2. Stir together the Greek yogurt, yoghurt, grated pecorino, mustard and anchovies, loosening with a splash of water if the dressing is too thick.
+3. Toss the lettuce, croutons and most of the shaved pecorino with the dressing and spread over a platter.
+4. Tuck the egg pieces into the salad and scatter the remaining pecorino over the top.
+
+## Tips
+
+- Iceberg lettuce works too.
+- For a different crunch, scatter toasted walnuts, pecans or pumpkin seeds over the top.
+- Flaked cooked salmon or firm tofu makes it more filling. Leftovers keep in the fridge for up to 4 days.

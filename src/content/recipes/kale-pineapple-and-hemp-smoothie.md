@@ -1,0 +1,190 @@
+---
+title: Kale, Pineapple and Hemp Smoothie
+description: A green smoothie of raw kale and frozen pineapple blended with almond milk, hemp seeds, almond butter and a slice of whole lemon.
+imageUrl: https://desireerd.com/wp-content/uploads/2025/01/Kale-Lemon-Smoothie-6932.jpg
+imageAlt: Kale, Pineapple and Hemp Smoothie
+source:
+  name: desireerd.com
+  url: https://desireerd.com/protein-power-kale-smoothie-21g/
+servings: 1
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Drink
+lists:
+  - Desiree Nielsen
+ingredients:
+  - raw: 240 ml almond milk, unsweetened
+    quantity: 240
+    unit: ml
+    item: almond milk
+    note: unsweetened
+    grams: 265.8
+    milliliters: 240
+    fdcId: 9000101
+    matchConfidence: high
+    cooking: raw
+  - raw: 25 g kale
+    quantity: 25
+    unit: g
+    item: kale
+    grams: 25
+    fdcId: 168421
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 165 g frozen pineapple
+    quantity: 165
+    unit: g
+    item: frozen pineapple
+    grams: 165
+    fdcId: 169124
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 40 g hulled hemp seeds
+    quantity: 40
+    unit: g
+    item: hulled hemp seeds
+    grams: 40
+    fdcId: 170148
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp almond butter
+    quantity: 1
+    unit: tbsp
+    item: almond butter
+    grams: 16
+    milliliters: 14.7868
+    fdcId: 168588
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 thin slice lemon, with peel
+    quantity: 1
+    item: thin slice lemon
+    note: with peel
+    grams: 15
+    fdcId: 167746
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+nutrition:
+  perServing:
+    energyKcal: 454
+    energyKj: 1900
+    protein_g: 18.9
+    fat_g: 31.3
+    satFat_g: 2.8
+    carbs_g: 34.4
+    fiber_g: 7.7
+    sugar_g: 20.4
+    sodium_mg: 207
+    availableCarb_g: 26.8
+  glycemic:
+    gi: 41
+    gl: 11
+    giBand: low
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 73
+  nutriScore:
+    grade: C
+    points: 5
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.7
+    band: anti-inflammatory
+    method: fii v5
+  balance:
+    score: 8
+    band: high
+    nrf: 76.2
+    nr: 83
+    lim: 6.9
+    penalties:
+      satFat: 3
+      freeSugar: 1.9
+      sodium: 2
+    coverage: 1
+    energySources:
+      - name: "hulled hemp seeds"
+        pct: 49
+      - name: "almond butter"
+        pct: 22
+      - name: "frozen pineapple"
+        pct: 18
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 229
+    vitC: 116
+    copper: 116
+    magnesium: 88
+    vitK: 82
+    phosphorus: 64
+    thiamin: 57
+    zinc: 45
+    vitE: 38
+    niacin: 34
+    riboflavin: 33
+    iron: 30
+    vitB6: 29
+    folate: 25
+    potassium: 20
+    calcium: 13
+    pantothenicAcid: 11
+  processing:
+    minimallyProcessedPct: 91.2
+    ultraProcessedPct: 8.8
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 6.193
+    ratios:
+      oligos: 2.985
+      fructose: 4.583
+      polyols: 0.103
+      lactose: 0.028
+    perServing:
+      fructan_g: 0.464
+      gos_g: 0.426
+      excessFructose_g: 0.688
+      lactose_g: 0.028
+      sorbitol_g: 0.021
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Taiwan FDA Food Nutrition Database
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Put the almond milk, kale, pineapple, hemp seeds, almond butter and lemon slice in a blender and blend on high for about a minute until smooth. For a colder drink, add a couple of ice cubes and blend briefly again.
+
+## Tips
+
+- Measure the almond butter exactly: a level tablespoon keeps the smoothie low in FODMAPs.

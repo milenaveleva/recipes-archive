@@ -1,0 +1,132 @@
+---
+title: Croutons
+description: Small cubes of bread baked with a light coat of olive oil until crisp and golden, for salads and soups.
+imageUrl: https://fodmap-publicsite-us-east-2.s3.amazonaws.com/production/media/images/Low_FODMAP_Croutons.2e16d0ba.fill-720x400.png
+imageAlt: Croutons
+source:
+  name: monashfodmap.com
+  url: https://www.monashfodmap.com/recipe/croutons/
+  kcalPerServing: 33
+servings: 25
+prepTime: PT5M
+cookTime: PT10M
+totalTime: PT15M
+cuisine: Australian
+course: Side Dish
+lists:
+  - Monash FODMAP
+ingredients:
+  - raw: 335 g whole-wheat bread, crusts removed, cut into 1 cm cubes
+    quantity: 335
+    unit: g
+    item: whole-wheat bread
+    note: crusts removed, cut into 1 cm cubes
+    grams: 335
+    fdcId: 172688
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tbsp extra virgin olive oil
+    quantity: 2
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 43
+    energyKj: 181
+    protein_g: 1.7
+    fat_g: 1.5
+    satFat_g: 0.2
+    carbs_g: 5.7
+    fiber_g: 0.8
+    sugar_g: 0.6
+    sodium_mg: 61
+    availableCarb_g: 4.9
+  glycemic:
+    gi: 70
+    gl: 3
+    giBand: high
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 100
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.2
+    band: neutral
+    method: fii v5
+  balance:
+    score: 4
+    band: low
+    nrf: 26.3
+    nr: 37.6
+    lim: 11.3
+    penalties:
+      satFat: 2.8
+      freeSugar: 2.3
+      sodium: 6.1
+    coverage: 1
+    energySources:
+      - name: "whole-wheat bread"
+        pct: 78
+      - name: "extra virgin olive oil"
+        pct: 22
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 13
+  processing:
+    minimallyProcessedPct: 22
+    ultraProcessedPct: 78
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 4
+    band: moderate
+    lowFodmap: false
+    load: 1.119
+    ratios:
+      oligos: 0.2
+      fructose: 1.018
+      polyols: 0
+      lactose: 0.001
+    perServing:
+      fructan_g: 0.035
+      gos_g: 0.025
+      excessFructose_g: 0.153
+      lactose_g: 0.001
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Heat the oven to 170 °C and line a baking tray with baking paper.
+2. Spread the bread cubes over the tray in one layer, drizzle with the oil and turn them so every side is lightly coated.
+3. Bake for about 10 minutes, stirring them around halfway, until evenly golden and crisp.
+
+## Tips
+
+- Bread a few days old is easier to cut neatly; use a very sharp knife.
+- For pan-fried croutons, fry them a handful at a time in hot oil for about 3 minutes, turning constantly, then drain well on paper towel.
+- Once completely cold they keep in an airtight jar lined with paper towel. Herbs or spices can be sprinkled over before baking.

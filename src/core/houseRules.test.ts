@@ -101,6 +101,17 @@ describe('house rules: each mistake the owner caught is flagged and auto-fixed',
     expect(fixed.value.ingredients[0].raw).toBe('320 g brown rice');
   });
 
+  it('long-grain white rice → long-grain brown rice', () => {
+    const fixed = flagsAndFixes(main([{ raw: '320 g long-grain rice, dry', fdcId: 169756 }]), 'FORBIDDEN_INGREDIENT');
+    expect(fixed.value.ingredients[0].raw).toMatch(/^320 g long-grain brown rice\b/);
+  });
+
+  it('bread is not a portion grain, even when named after its grain', () => {
+    expect(isPortionGrain('wholemeal spelt sourdough bread')).toBe(false);
+    expect(isPortionGrain('rye bread')).toBe(false);
+    expect(isPortionGrain('spelt')).toBe(true);
+  });
+
   it('sugar → honey, by weight', () => {
     const fixed = flagsAndFixes(main([{ raw: '2 tbsp caster sugar' }]), 'FORBIDDEN_INGREDIENT');
     expect(fixed.value.ingredients[0]).toMatchObject({ raw: '1 tbsp honey', fdcId: HOUSE_FOODS.honey });

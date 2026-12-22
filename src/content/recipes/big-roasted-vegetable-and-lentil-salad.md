@@ -102,7 +102,7 @@ ingredients:
     unit: g
     item: plant-based feta
     grams: 30
-    fdcId: 82001028
+    fdcId: 9000003
     matchConfidence: medium
     cooking: raw
     proxyOk: true
@@ -168,16 +168,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 470
-    energyKj: 1965
-    protein_g: 19.8
-    fat_g: 18.3
-    satFat_g: 2.7
-    carbs_g: 66.2
-    fiber_g: 16.8
+    energyKcal: 438
+    energyKj: 1834
+    protein_g: 17.7
+    fat_g: 16.1
+    satFat_g: 4.7
+    carbs_g: 65.3
+    fiber_g: 16.5
     sugar_g: 13.4
-    sodium_mg: 305
-    availableCarb_g: 48
+    sodium_mg: 358
+    availableCarb_g: 47.6
   glycemic:
     gi: 39
     gl: 19
@@ -193,68 +193,68 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 8
     band: high
-    nrf: 78.8
-    nr: 84.6
-    lim: 5.8
+    nrf: 77.5
+    nr: 86.6
+    lim: 9
     penalties:
-      satFat: 2.9
+      satFat: 5.3
       freeSugar: 0.1
-      sodium: 2.8
+      sodium: 3.5
     coverage: 1
     energySources:
       - name: "sweet potatoes"
-        pct: 24
+        pct: 26
       - name: "beluga lentils"
-        pct: 22
-      - name: "plant-based feta"
+        pct: 24
+      - name: "extra virgin olive oil"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 114
-    vitK: 101
-    copper: 95
-    manganese: 67
+    vitK: 99
+    copper: 74
+    manganese: 60
     vitA: 58
-    riboflavin: 51
-    vitB6: 51
+    riboflavin: 50
+    vitB6: 49
     selenium: 47
-    pantothenicAcid: 45
-    folate: 38
-    thiamin: 34
-    magnesium: 33
-    potassium: 29
-    iron: 28
-    phosphorus: 28
-    zinc: 28
-    vitE: 21
+    pantothenicAcid: 44
+    folate: 37
+    thiamin: 30
+    magnesium: 29
+    potassium: 28
+    iron: 25
+    phosphorus: 25
+    zinc: 23
+    vitE: 17
     niacin: 15
     calcium: 14
     choline: 13
   processing:
-    minimallyProcessedPct: 85.9
-    ultraProcessedPct: 14.1
+    minimallyProcessedPct: 92.1
+    ultraProcessedPct: 7.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.639
+    load: 10.441
     ratios:
-      oligos: 5.391
+      oligos: 4.994
       fructose: 1.491
       polyols: 6.406
       lactose: 0.095
     perServing:
-      fructan_g: 0.487
-      gos_g: 0.856
+      fructan_g: 0.472
+      gos_g: 0.792
       excessFructose_g: 0.224
       lactose_g: 0.095
       sorbitol_g: 0.258

@@ -1,0 +1,290 @@
+---
+title: Hot and Sour Mushroom Soup
+description: A tangy, peppery broth with stir-fried mushrooms, bamboo shoots, edamame and soft tofu, sharpened with rice vinegar and chilli.
+imageUrl: https://fodmap-publicsite-us-east-2.s3.amazonaws.com/production/media/images/Hot_and_Sour_Soup.2e16d0ba.fill-720x400.png
+imageAlt: Hot and Sour Mushroom Soup
+source:
+  name: monashfodmap.com
+  url: https://www.monashfodmap.com/recipe/hot-sour-asian-soup/
+  kcalPerServing: 256
+servings: 4
+prepTime: PT10M
+cookTime: PT15M
+totalTime: PT25M
+cuisine: Chinese
+course: Soup
+lists:
+  - Monash FODMAP
+ingredients:
+  - raw: 28 g red chilli
+    quantity: 28
+    unit: g
+    item: red chilli
+    grams: 28
+    fdcId: 170106
+    matchConfidence: medium
+    cooking: fried
+  - raw: 12 g fresh ginger, crushed
+    quantity: 12
+    unit: g
+    item: fresh ginger
+    note: crushed
+    grams: 12
+    fdcId: 169231
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tbsp garlic-infused olive oil
+    quantity: 1
+    unit: tbsp
+    item: garlic-infused olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: medium
+    cooking: fried
+  - raw: 425 g canned button mushrooms
+    quantity: 425
+    unit: g
+    item: canned button mushrooms
+    grams: 425
+    fdcId: 81008033
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 tsp toasted sesame oil
+    quantity: 2
+    unit: tsp
+    item: toasted sesame oil
+    grams: 9.1
+    milliliters: 9.85784
+    fdcId: 171016
+    matchConfidence: high
+    cooking: fried
+  - raw: 430 g canned bamboo shoots
+    quantity: 430
+    unit: g
+    item: canned bamboo shoots
+    grams: 430
+    fdcId: 169212
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 3 tbsp low-sodium soy sauce
+    quantity: 3
+    unit: tbsp
+    item: low-sodium soy sauce
+    grams: 40.5
+    milliliters: 44.3604
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 3 tbsp rice vinegar
+    quantity: 3
+    unit: tbsp
+    item: rice vinegar
+    grams: 60
+    milliliters: 44.3604
+    fdcId: 81017016
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 tsp balsamic vinegar
+    quantity: 2
+    unit: tsp
+    item: balsamic vinegar
+    grams: 10.7
+    milliliters: 9.85784
+    fdcId: 94975471
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 tsp honey
+    quantity: 2
+    unit: tsp
+    item: honey
+    grams: 14.1
+    milliliters: 9.85784
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1000 ml vegetable stock
+    quantity: 1000
+    unit: ml
+    item: vegetable stock
+    grams: 934.1
+    milliliters: 1000
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 25 g cornstarch
+    quantity: 25
+    unit: g
+    item: cornstarch
+    grams: 25
+    fdcId: 169698
+    matchConfidence: high
+    cooking: boiled
+  - raw: 3 tbsp warm water
+    quantity: 3
+    unit: tbsp
+    item: warm water
+    grams: 44.4
+    milliliters: 44.3604
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 120 g edamame
+    quantity: 120
+    unit: g
+    item: edamame
+    grams: 120
+    fdcId: 81006017
+    matchConfidence: high
+    cooking: boiled
+  - raw: 150 g firm tofu, cubed
+    quantity: 150
+    unit: g
+    item: firm tofu
+    note: cubed
+    grams: 150
+    fdcId: 172475
+    matchConfidence: high
+    cooking: boiled
+  - raw: salt, to taste
+    item: salt
+    note: to taste
+    grams: 1
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: black pepper, to taste
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 248
+    energyKj: 1040
+    protein_g: 17.6
+    fat_g: 11.5
+    satFat_g: 1.7
+    carbs_g: 25
+    fiber_g: 7.8
+    sugar_g: 8.8
+    sodium_mg: 1542
+    availableCarb_g: 17.1
+  glycemic:
+    gi: 34
+    gl: 6
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 17
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.15
+  balance:
+    score: 4
+    band: low
+    nrf: 31.9
+    nr: 65
+    lim: 33.1
+    penalties:
+      satFat: 3.4
+      freeSugar: 2.8
+      sodium: 27
+    coverage: 1
+    energySources:
+      - name: "firm tofu"
+        pct: 22
+      - name: "edamame"
+        pct: 15
+      - name: "garlic-infused olive oil"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 46
+    copper: 45
+    calcium: 24
+    folate: 21
+    vitB6: 20
+    iron: 19
+    riboflavin: 18
+    zinc: 17
+    thiamin: 16
+    magnesium: 16
+    vitC: 15
+    phosphorus: 14
+    selenium: 13
+    vitK: 11
+    potassium: 11
+    vitE: 10
+    pantothenicAcid: 10
+  processing:
+    minimallyProcessedPct: 55.3
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 8.689
+    ratios:
+      oligos: 2.603
+      fructose: 2.614
+      polyols: 4.773
+      lactose: 0
+    perServing:
+      fructan_g: 0.416
+      gos_g: 0.184
+      excessFructose_g: 0.392
+      lactose_g: 0
+      sorbitol_g: 0.103
+      mannitol_g: 1.806
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Seed and finely chop the chilli, keeping a few slices back for the top. Pound it with a pinch of salt in a mortar to a rough paste, then stir in the garlic-infused oil and ginger.
+2. Drain the mushrooms, rinse them well, drain again and slice thinly. Drain and rinse the bamboo shoots and cut them into strips if they are large.
+3. Heat the sesame oil in a wok or large heavy pan over a medium-high heat and stir-fry the mushrooms for 4–5 minutes until lightly browned.
+4. Add the chilli paste and bamboo shoots and stir-fry for 1–2 minutes more.
+5. Whisk the soy sauce, both vinegars and the honey together, pour into the pan and let it bubble for a minute, then add the stock and some black pepper.
+6. Turn the heat down. Mix the cornstarch with the warm water, stir it into the soup and simmer for 3 minutes, then add the edamame and simmer for 6 minutes more.
+7. Add the tofu cubes for the last minute to warm through. Taste, adding more soy sauce, vinegar or chilli if needed, and serve topped with the reserved chilli slices.
+
+## Tips
+
+- Canned button mushrooms and bamboo shoots are easiest to find in Asian grocers.
+- Choose a vegetable stock made without onion or garlic.

@@ -1,0 +1,176 @@
+---
+title: Summer Berry Smoothie
+description: A chilled blend of banana, blueberries, soy milk and vanilla-scented yoghurt over plenty of ice.
+imageUrl: https://fodmap-publicsite-us-east-2.s3.amazonaws.com/production/media/images/summer_berry_smoothie.2e16d0ba.fill-720x400.jpg
+imageAlt: Summer Berry Smoothie
+source:
+  name: monashfodmap.com
+  url: https://www.monashfodmap.com/recipe/summer-berry-smoothie/
+  kcalPerServing: 97
+servings: 4
+prepTime: PT5M
+totalTime: PT5M
+cuisine: Australian
+course: Drink
+lists:
+  - Monash FODMAP
+ingredients:
+  - raw: 100 g ripe banana
+    quantity: 100
+    unit: g
+    item: ripe banana
+    grams: 100
+    fdcId: 173944
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 40 g blueberries
+    quantity: 40
+    unit: g
+    item: blueberries
+    grams: 40
+    fdcId: 171711
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 300 ml soy milk, unsweetened
+    quantity: 300
+    unit: ml
+    item: soy milk
+    note: unsweetened
+    grams: 309
+    milliliters: 300
+    fdcId: 9000102
+    matchConfidence: high
+    cooking: raw
+  - raw: 250 g plain yoghurt
+    quantity: 250
+    unit: g
+    item: plain yoghurt
+    grams: 250
+    fdcId: 81013025
+    matchConfidence: high
+    cooking: raw
+  - raw: ¼ tsp vanilla extract
+    quantity: 0.25
+    unit: tsp
+    item: vanilla extract
+    grams: 1.1
+    milliliters: 1.23223
+    fdcId: 173471
+    matchConfidence: high
+    cooking: raw
+  - raw: 200 g ice cubes
+    quantity: 200
+    unit: g
+    item: ice cubes
+    grams: 200
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 102
+    energyKj: 429
+    protein_g: 5.5
+    fat_g: 4.1
+    satFat_g: 1.7
+    carbs_g: 11.4
+    fiber_g: 0.9
+    sugar_g: 7.2
+    sodium_mg: 59
+    availableCarb_g: 10.5
+  glycemic:
+    gi: 40
+    gl: 4
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 91
+  nutriScore:
+    grade: B
+    points: -2
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.7
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 5
+    band: moderate
+    nrf: 33.9
+    nr: 46.6
+    lim: 12.7
+    penalties:
+      satFat: 8.2
+      freeSugar: 2
+      sodium: 2.5
+    coverage: 1
+    energySources:
+      - name: "plain yoghurt"
+        pct: 43
+      - name: "soy milk"
+        pct: 29
+      - name: "ripe banana"
+        pct: 22
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 14
+    riboflavin: 13
+    manganese: 11
+    vitB6: 10
+    vitB12: 10
+    phosphorus: 10
+  processing:
+    minimallyProcessedPct: 71
+    ultraProcessedPct: 29
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 3.093
+    ratios:
+      oligos: 2.139
+      fructose: 0.06
+      polyols: 0
+      lactose: 1.847
+    perServing:
+      fructan_g: 0.192
+      gos_g: 0.407
+      excessFructose_g: 0.009
+      lactose_g: 1.847
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Blend everything until smooth and frothy, then pour into glasses and serve at once.
+
+## Tips
+
+- A teaspoon of oat bran or flaxseed oil can be blended in too.
+- Any plant milk works, each giving a slightly different flavour.

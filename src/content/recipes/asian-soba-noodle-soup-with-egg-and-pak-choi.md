@@ -22,7 +22,7 @@ ingredients:
     item: soba noodles
     note: dry
     grams: 120
-    fdcId: 84006043
+    fdcId: 168906
     matchConfidence: high
     cooking: boiled
   - raw: 450 ml vegetable broth
@@ -104,17 +104,17 @@ nutrition:
   perServing:
     energyKcal: 468
     energyKj: 1958
-    protein_g: 24.4
-    fat_g: 19.4
-    satFat_g: 4
-    carbs_g: 51.1
-    fiber_g: 5.2
-    sugar_g: 3.3
-    sodium_mg: 1272
-    availableCarb_g: 45.8
+    protein_g: 24.6
+    fat_g: 18.4
+    satFat_g: 3.9
+    carbs_g: 55.8
+    fiber_g: 3
+    sugar_g: 3.1
+    sodium_mg: 1254
+    availableCarb_g: 52.8
   glycemic:
-    gi: 47
-    gl: 21
+    gi: 48
+    gl: 25
     giBand: low
     glBand: medium
     glBasis: meal
@@ -125,23 +125,23 @@ nutrition:
     points: 2
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.77
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.43
   balance:
     score: 4
     band: low
-    nrf: 28.7
-    nr: 45
-    lim: 16.3
+    nrf: 27.1
+    nr: 43.2
+    lim: 16.1
     penalties:
-      satFat: 4.3
-      freeSugar: 0.2
-      sodium: 11.8
-    coverage: 1
+      satFat: 4.2
+      freeSugar: 0.3
+      sodium: 11.7
+    coverage: 0.77
     energySources:
       - name: "soba noodles"
         pct: 43
@@ -153,23 +153,23 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 59
+    riboflavin: 51
+    pantothenicAcid: 51
+    manganese: 49
     choline: 48
-    riboflavin: 46
-    pantothenicAcid: 41
+    copper: 36
     vitA: 34
+    phosphorus: 34
     vitB12: 32
+    thiamin: 31
+    niacin: 31
+    folate: 28
+    zinc: 27
     vitC: 26
-    niacin: 23
+    vitB6: 26
     iron: 23
-    phosphorus: 23
-    copper: 22
-    folate: 21
     magnesium: 21
-    vitE: 19
-    vitB6: 19
-    zinc: 18
-    thiamin: 16
-    manganese: 15
+    vitE: 17
     potassium: 13
     vitD: 10
   processing:
@@ -181,19 +181,19 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.481
+    load: 5.495
     ratios:
-      oligos: 5.212
+      oligos: 5.224
       fructose: 0.097
-      polyols: 0.439
+      polyols: 0.446
       lactose: 0
     perServing:
-      fructan_g: 1.046
+      fructan_g: 1.05
       gos_g: 0.041
       excessFructose_g: 0.015
       lactose_g: 0
-      sorbitol_g: 0.067
-      mannitol_g: 0.109
+      sorbitol_g: 0.068
+      mannitol_g: 0.11
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

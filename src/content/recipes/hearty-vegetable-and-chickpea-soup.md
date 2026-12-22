@@ -1,0 +1,287 @@
+---
+title: Hearty Vegetable and Chickpea Soup
+description: A big pot of tomato-based soup loaded with swede, potato, pumpkin, carrot, eggplant, red pepper, cabbage, silverbeet and chickpeas, flavoured with caramelised leek greens.
+imageUrl: https://fodmap-publicsite-us-east-2.s3.amazonaws.com/production/media/images/Low_FODMAP_Vegetable_and_Chickpea_.2e16d0ba.fill-720x400.png
+imageAlt: Hearty Vegetable and Chickpea Soup
+source:
+  name: monashfodmap.com
+  url: https://www.monashfodmap.com/recipe/vegetable-chickpea-soup/
+  kcalPerServing: 186
+servings: 10
+prepTime: PT15M
+cookTime: PT35M
+totalTime: PT50M
+cuisine: Australian
+course: Soup
+lists:
+  - Monash FODMAP
+ingredients:
+  - raw: 4.5 tbsp garlic-infused olive oil
+    quantity: 4.5
+    unit: tbsp
+    item: garlic-infused olive oil
+    grams: 60.7
+    milliliters: 66.5406
+    fdcId: 171413
+    matchConfidence: medium
+    cooking: fried
+  - raw: 220 g leek greens, diced
+    quantity: 220
+    unit: g
+    item: leek greens
+    note: diced
+    grams: 220
+    fdcId: 81006308
+    matchConfidence: medium
+    cooking: fried
+    proxyOk: true
+  - raw: 1500 ml water
+    quantity: 1500
+    unit: ml
+    item: water
+    grams: 1502.6
+    milliliters: 1500
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 800 g canned diced tomatoes
+    quantity: 800
+    unit: g
+    item: canned diced tomatoes
+    grams: 800
+    fdcId: 170501
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 tsp black pepper
+    quantity: 2
+    unit: tsp
+    item: black pepper
+    grams: 4.6
+    milliliters: 9.85784
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 168 g swede, peeled and diced
+    quantity: 168
+    unit: g
+    item: swede
+    note: peeled and diced
+    grams: 168
+    fdcId: 168454
+    matchConfidence: high
+    cooking: boiled
+  - raw: 300 g waxy potatoes, peeled and diced
+    quantity: 300
+    unit: g
+    item: waxy potatoes
+    note: peeled and diced
+    grams: 300
+    fdcId: 170026
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 550 g kabocha squash, peeled and diced
+    quantity: 550
+    unit: g
+    item: kabocha squash
+    note: peeled and diced
+    grams: 550
+    fdcId: 81006048
+    matchConfidence: high
+    cooking: boiled
+  - raw: 150 g carrots, peeled and diced
+    quantity: 150
+    unit: g
+    item: carrots
+    note: peeled and diced
+    grams: 150
+    fdcId: 170393
+    matchConfidence: high
+    cooking: boiled
+  - raw: 163 g eggplant, diced
+    quantity: 163
+    unit: g
+    item: eggplant
+    note: diced
+    grams: 163
+    fdcId: 169228
+    matchConfidence: high
+    cooking: boiled
+  - raw: 300 g red bell pepper, diced
+    quantity: 300
+    unit: g
+    item: red bell pepper
+    note: diced
+    grams: 300
+    fdcId: 2258590
+    matchConfidence: high
+    cooking: boiled
+  - raw: 86 g chickpeas, dry
+    quantity: 86
+    unit: g
+    item: chickpeas
+    note: dry
+    grams: 86
+    fdcId: 173756
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 150 g silverbeet, chopped
+    quantity: 150
+    unit: g
+    item: silverbeet
+    note: chopped
+    grams: 150
+    fdcId: 84008267
+    matchConfidence: high
+    cooking: boiled
+  - raw: 115 g cabbage, shredded
+    quantity: 115
+    unit: g
+    item: cabbage
+    note: shredded
+    grams: 115
+    fdcId: 169975
+    matchConfidence: high
+    cooking: boiled
+  - raw: 90 g parsley, fresh, chopped
+    quantity: 90
+    unit: g
+    item: parsley
+    note: fresh, chopped
+    grams: 90
+    fdcId: 170416
+    matchConfidence: high
+    cooking: boiled
+  - raw: salt, to taste
+    item: salt
+    note: to taste
+    grams: 1
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 219
+    energyKj: 918
+    protein_g: 6.6
+    fat_g: 7.3
+    satFat_g: 1
+    carbs_g: 37.3
+    fiber_g: 8.4
+    sugar_g: 13.5
+    sodium_mg: 233
+    availableCarb_g: 28.5
+  glycemic:
+    gi: 48
+    gl: 14
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 35
+  nutriScore:
+    grade: A
+    points: -4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.9
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.06
+  balance:
+    score: 9
+    band: excellent
+    nrf: 114.3
+    nr: 121.3
+    lim: 6.9
+    penalties:
+      satFat: 2.3
+      freeSugar: 0
+      sodium: 4.6
+    coverage: 1
+    energySources:
+      - name: "garlic-infused olive oil"
+        pct: 24
+      - name: "kabocha squash"
+        pct: 20
+      - name: "chickpeas"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 129
+    vitC: 94
+    manganese: 38
+    vitA: 36
+    vitE: 33
+    copper: 32
+    vitB6: 26
+    folate: 20
+    potassium: 20
+    iron: 17
+    magnesium: 15
+    thiamin: 14
+    niacin: 13
+    riboflavin: 12
+    pantothenicAcid: 11
+  processing:
+    minimallyProcessedPct: 88.3
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 8.258
+    ratios:
+      oligos: 5.288
+      fructose: 2.26
+      polyols: 3.355
+      lactose: 0
+    perServing:
+      fructan_g: 0.985
+      gos_g: 0.141
+      excessFructose_g: 0.339
+      lactose_g: 0
+      sorbitol_g: 0.072
+      mannitol_g: 1.27
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
+2. Heat the oil in a large stockpot and fry the leek greens until they begin to colour.
+3. Pour in the water, add the tomatoes and pepper and bring to the boil.
+4. Add the swede and simmer for 5 minutes, then add the potatoes, carrot and pumpkin and cook for 10 minutes more.
+5. Stir in the eggplant, cabbage, red pepper and chickpeas and simmer for about 5 minutes.
+6. Finally add the silverbeet and parsley, simmer for 2 minutes and season with salt.
+
+## Tips
+
+- Parsnip, turnip, spinach, kale or zucchini can stand in for some of the vegetables.
+- Chilli, paprika, cumin, turmeric or garam masala give it a different character; a dash of soy sauce can do the job of the salt.
+- It freezes well in portions.

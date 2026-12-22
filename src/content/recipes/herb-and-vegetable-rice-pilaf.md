@@ -1,0 +1,278 @@
+---
+title: Herb and Vegetable Rice Pilaf
+description: Curry-spiced rice cooked with browned eggplant, zucchini and red pepper, finished with a generous handful of basil and chives.
+imageUrl: https://fodmap-publicsite-us-east-2.s3.amazonaws.com/production/media/images/ROAST_VEG_jpeg.2e16d0ba.fill-720x400.jpg
+imageAlt: Herb and Vegetable Rice Pilaf
+source:
+  name: monashfodmap.com
+  url: https://www.monashfodmap.com/recipe/herb-vegetable-rice-pilaf/
+  kcalPerServing: 190
+servings: 4
+prepTime: PT20M
+cookTime: PT50M
+totalTime: PT1H10M
+cuisine: Indian
+course: Main Course
+lists:
+  - Monash FODMAP
+ingredients:
+  - raw: 2 tbsp extra virgin olive oil
+    quantity: 2
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tbsp garlic-infused olive oil
+    quantity: 1
+    unit: tbsp
+    item: garlic-infused olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: medium
+    cooking: fried
+  - raw: 160 g eggplant, finely diced
+    quantity: 160
+    unit: g
+    item: eggplant
+    note: finely diced
+    grams: 160
+    fdcId: 169228
+    matchConfidence: high
+    cooking: fried
+  - raw: 110 g zucchini, finely diced
+    quantity: 110
+    unit: g
+    item: zucchini
+    note: finely diced
+    grams: 110
+    fdcId: 169291
+    matchConfidence: medium
+    cooking: fried
+  - raw: 100 g red bell pepper, finely diced
+    quantity: 100
+    unit: g
+    item: red bell pepper
+    note: finely diced
+    grams: 100
+    fdcId: 2258590
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tsp ground turmeric
+    quantity: 1
+    unit: tsp
+    item: ground turmeric
+    grams: 3
+    milliliters: 4.92892
+    fdcId: 172231
+    matchConfidence: medium
+    cooking: fried
+  - raw: 3 tsp curry powder
+    quantity: 3
+    unit: tsp
+    item: curry powder
+    grams: 6
+    milliliters: 14.78676
+    fdcId: 170924
+    matchConfidence: medium
+    cooking: fried
+  - raw: 320 g brown basmati rice
+    quantity: 320
+    unit: g
+    item: brown basmati rice
+    grams: 320
+    fdcId: 83110866
+    matchConfidence: high
+    cooking: boiled
+  - raw: 690 ml vegetable stock
+    quantity: 690
+    unit: ml
+    item: vegetable stock
+    grams: 644.5
+    milliliters: 690
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1½ tsp cracked black pepper
+    quantity: 1.5
+    unit: tsp
+    item: cracked black pepper
+    grams: 3.4
+    milliliters: 7.39338
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 20 g chives, fresh, finely chopped
+    quantity: 20
+    unit: g
+    item: chives
+    note: fresh, finely chopped
+    grams: 20
+    fdcId: 169994
+    matchConfidence: high
+    cooking: raw
+  - raw: 20 g basil, fresh, roughly chopped
+    quantity: 20
+    unit: g
+    item: basil
+    note: fresh, roughly chopped
+    grams: 20
+    fdcId: 172232
+    matchConfidence: high
+    cooking: raw
+  - raw: salt, to taste
+    item: salt
+    note: to taste
+    grams: 1
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 30 ml lemon juice
+    quantity: 30
+    unit: ml
+    item: lemon juice
+    grams: 30.9
+    milliliters: 30
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 120 g Greek yoghurt
+    quantity: 120
+    unit: g
+    item: Greek yoghurt
+    grams: 120
+    fdcId: 171304
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 444
+    energyKj: 1856
+    protein_g: 11.9
+    fat_g: 14.7
+    satFat_g: 2.7
+    carbs_g: 69.4
+    fiber_g: 5.8
+    sugar_g: 6.2
+    sodium_mg: 588
+    availableCarb_g: 63.3
+  glycemic:
+    gi: 65
+    gl: 41
+    giBand: medium
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 89
+  nutriScore:
+    grade: B
+    points: 2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.36
+  balance:
+    score: 5
+    band: moderate
+    nrf: 33.1
+    nr: 42.2
+    lim: 9.1
+    penalties:
+      satFat: 3.1
+      freeSugar: 0.3
+      sodium: 5.8
+    coverage: 1
+    energySources:
+      - name: "brown basmati rice"
+        pct: 64
+      - name: "extra virgin olive oil"
+        pct: 13
+      - name: "garlic-infused olive oil"
+        pct: 7
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 82
+    copper: 49
+    vitC: 46
+    niacin: 41
+    vitK: 38
+    selenium: 32
+    magnesium: 30
+    thiamin: 28
+    phosphorus: 26
+    pantothenicAcid: 23
+    iron: 21
+    vitE: 19
+    zinc: 19
+    vitB6: 17
+    riboflavin: 16
+    folate: 12
+    potassium: 12
+  processing:
+    minimallyProcessedPct: 98.2
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 3.945
+    ratios:
+      oligos: 3.039
+      fructose: 0.764
+      polyols: 0.266
+      lactose: 0.782
+    perServing:
+      fructan_g: 0.563
+      gos_g: 0.062
+      excessFructose_g: 0.115
+      lactose_g: 0.782
+      sorbitol_g: 0.053
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Heat both oils in a heavy saucepan with a tight-fitting lid. Add the eggplant, zucchini and pepper and fry over a high heat for about 5 minutes, until they start to colour.
+2. Stir in the turmeric and curry powder and cook for another couple of minutes; add a little chopped chilli too if you like heat.
+3. Add the rice and stir to coat it in the spiced oil, then pour in the stock, bring to the boil and add the pepper and some salt.
+4. Cover tightly and either bake at 180 °C (160 °C fan) or cook on the lowest heat on the hob for about 40 minutes, until the rice is tender and the liquid absorbed.
+5. Leave the pan covered off the heat for 15 minutes.
+6. Fluff the rice with a fork and fold through the basil and chives. Serve with a spoonful of yoghurt and a squeeze of lemon.
+
+## Tips
+
+- Check the curry powder contains no onion or garlic.
+- Any other vegetables you have, such as carrot or leek greens, can go in with the eggplant.

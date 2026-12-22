@@ -56,7 +56,7 @@ ingredients:
     unit: g
     item: creamy peanut butter
     grams: 340
-    fdcId: 2758989
+    fdcId: 172470
     matchConfidence: high
     cooking: raw
   - raw: 120 ml low-sodium soy sauce
@@ -125,27 +125,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 779
-    energyKj: 3257
-    protein_g: 24
-    fat_g: 39.5
-    satFat_g: 7
-    carbs_g: 84.7
-    fiber_g: 6.6
-    sugar_g: 10.8
-    sodium_mg: 926
-    availableCarb_g: 78.1
+    energyKcal: 755
+    energyKj: 3161
+    protein_g: 22
+    fat_g: 39.8
+    satFat_g: 7.2
+    carbs_g: 86.2
+    fiber_g: 6.5
+    sugar_g: 13
+    sodium_mg: 810
+    availableCarb_g: 79.7
   glycemic:
-    gi: 48
-    gl: 37
+    gi: 52
+    gl: 42
     giBand: low
-    glBand: medium
+    glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 18
+    measuredGiPct: 7
   nutriScore:
     grade: C
-    points: 7
+    points: 6
     category: general
     version: "2023"
     coverage: 1
@@ -157,54 +157,54 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14.3
-    nr: 25.7
-    lim: 11.3
+    nrf: 14
+    nr: 25.2
+    lim: 11.1
     penalties:
-      satFat: 4.5
+      satFat: 4.7
       freeSugar: 1.7
-      sodium: 5.2
+      sodium: 4.7
     coverage: 1
     energySources:
       - name: "creamy peanut butter"
-        pct: 46
+        pct: 45
       - name: "brown rice noodles"
-        pct: 37
+        pct: 38
       - name: "extra virgin olive oil"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    niacin: 64
-    manganese: 56
-    magnesium: 49
+    manganese: 55
+    niacin: 49
     vitE: 45
-    copper: 38
-    selenium: 23
-    vitB6: 22
-    phosphorus: 22
-    zinc: 18
-    pantothenicAcid: 15
-    iron: 15
-    potassium: 11
-    riboflavin: 10
+    magnesium: 45
+    copper: 31
+    vitB6: 24
+    phosphorus: 19
+    pantothenicAcid: 16
+    folate: 15
+    zinc: 15
+    riboflavin: 14
+    iron: 14
+    potassium: 10
   processing:
-    minimallyProcessedPct: 51.4
+    minimallyProcessedPct: 97.8
     ultraProcessedPct: 0.8
-    band: moderately-processed
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.579
+    load: 9.576
     ratios:
-      oligos: 7.968
+      oligos: 7.966
       fructose: 3.209
       polyols: 0.012
       lactose: 0
     perServing:
-      fructan_g: 1.623
+      fructan_g: 1.622
       gos_g: 0.147
       excessFructose_g: 0.481
       lactose_g: 0

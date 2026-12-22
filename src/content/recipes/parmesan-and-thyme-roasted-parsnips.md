@@ -1,0 +1,191 @@
+---
+title: Parmesan and Thyme Roasted Parsnips
+description: Par-boiled parsnips rolled in a polenta, parmesan and thyme crust and roasted in hot olive oil until crisp.
+imageUrl: https://fodmap-publicsite-us-east-2.s3.amazonaws.com/production/media/images/Screen_Shot_2021-11-29_at_12.00.30.2e16d0ba.fill-720x400.png
+imageAlt: Parmesan and Thyme Roasted Parsnips
+source:
+  name: monashfodmap.com
+  url: https://www.monashfodmap.com/recipe/parmesan-thyme-roasted-parsnips/
+  kcalPerServing: 340
+servings: 8
+prepTime: PT20M
+cookTime: PT40M
+totalTime: PT1H
+cuisine: British
+course: Side Dish
+lists:
+  - Monash FODMAP
+ingredients:
+  - raw: 90 g polenta
+    quantity: 90
+    unit: g
+    item: polenta
+    grams: 90
+    fdcId: 91006872
+    matchConfidence: high
+    cooking: baked
+  - raw: 100 g parmesan, grated
+    quantity: 100
+    unit: g
+    item: parmesan
+    note: grated
+    grams: 100
+    fdcId: 173431
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tbsp thyme leaves, fresh
+    quantity: 1
+    unit: tbsp
+    item: thyme leaves
+    note: fresh
+    grams: 2.4
+    milliliters: 14.7868
+    fdcId: 173470
+    matchConfidence: high
+    cooking: baked
+  - raw: 2000 g parsnips, quartered and cored
+    quantity: 2000
+    unit: g
+    item: parsnips
+    note: quartered and cored
+    grams: 2000
+    fdcId: 84006328
+    matchConfidence: high
+    cooking: baked
+  - raw: 6 tbsp olive oil
+    quantity: 6
+    unit: tbsp
+    item: olive oil
+    grams: 81
+    milliliters: 88.7208
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 10 g parsley, fresh, roughly chopped
+    quantity: 10
+    unit: g
+    item: parsley
+    note: fresh, roughly chopped
+    grams: 10
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 331
+    energyKj: 1387
+    protein_g: 9.8
+    fat_g: 14.8
+    satFat_g: 3.6
+    carbs_g: 44.8
+    fiber_g: 11.1
+    sugar_g: 14.2
+    sodium_mg: 255
+    availableCarb_g: 31.7
+  glycemic:
+    gi: 53
+    gl: 17
+    giBand: low
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 74
+  nutriScore:
+    grade: A
+    points: -1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.01
+  balance:
+    score: 6
+    band: moderate
+    nrf: 41.8
+    nr: 50.6
+    lim: 8.8
+    penalties:
+      satFat: 5.4
+      freeSugar: 0
+      sodium: 3.4
+    coverage: 1
+    energySources:
+      - name: "parsnips"
+        pct: 45
+      - name: "olive oil"
+        pct: 27
+      - name: "parmesan"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 69
+    folate: 34
+    potassium: 26
+    vitC: 23
+    niacin: 23
+    copper: 22
+    calcium: 19
+    phosphorus: 19
+    magnesium: 18
+    manganese: 17
+    riboflavin: 16
+    pantothenicAcid: 15
+    vitB6: 15
+    thiamin: 13
+    vitE: 12
+    zinc: 11
+  processing:
+    minimallyProcessedPct: 84.4
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 3.402
+    ratios:
+      oligos: 3.393
+      fructose: 0
+      polyols: 0
+      lactose: 0.019
+    perServing:
+      fructan_g: 0.647
+      gos_g: 0.031
+      excessFructose_g: 0
+      lactose_g: 0.019
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Heat the oven to 220 °C. Mix the polenta, parmesan and thyme in a large bowl.
+2. Boil the parsnips in salted water for about 6 minutes, until just tender, and drain well.
+3. While they are still hot, toss them in the polenta mixture until coated.
+4. Warm the olive oil in a roasting tin on the hob, add the parsnips and turn them in the oil.
+5. Roast for about 30 minutes, turning them halfway, until golden and crisp.
+6. Scatter with parsley and serve.

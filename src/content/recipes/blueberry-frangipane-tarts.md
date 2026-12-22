@@ -1,0 +1,189 @@
+---
+title: Blueberry Frangipane Tarts
+description: Small crustless almond tarts baked with blueberries pressed into the top, finished with a thin drizzle of honey.
+imageUrl: https://fodmap-publicsite-us-east-2.s3.amazonaws.com/production/media/images/berry_franjipane_small.2e16d0ba.fill-720x400.png
+imageAlt: Blueberry Frangipane Tarts
+source:
+  name: monashfodmap.com
+  url: https://www.monashfodmap.com/recipe/berry-frangipane-tart/
+  kcalPerServing: 274
+servings: 6
+prepTime: PT10M
+cookTime: PT30M
+totalTime: PT40M
+cuisine: French
+course: Dessert
+lists:
+  - Monash FODMAP
+ingredients:
+  - raw: 4 tbsp extra virgin olive oil
+    quantity: 4
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 54
+    milliliters: 59.1472
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: ½ tsp vanilla extract
+    quantity: 0.5
+    unit: tsp
+    item: vanilla extract
+    grams: 2.1
+    milliliters: 2.46446
+    fdcId: 173471
+    matchConfidence: high
+    cooking: baked
+  - raw: 68 g honey
+    quantity: 68
+    unit: g
+    item: honey
+    grams: 68
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 egg
+    quantity: 1
+    item: egg
+    grams: 50
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 72 g almond flour
+    quantity: 72
+    unit: g
+    item: almond flour
+    grams: 72
+    fdcId: 91006087
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tbsp cornstarch
+    quantity: 1
+    unit: tbsp
+    item: cornstarch
+    grams: 9.4
+    milliliters: 14.7868
+    fdcId: 169698
+    matchConfidence: high
+    cooking: baked
+  - raw: 150 g blueberries
+    quantity: 150
+    unit: g
+    item: blueberries
+    grams: 150
+    fdcId: 171711
+    matchConfidence: high
+    cooking: baked
+  - raw: 32 g honey, to drizzle
+    quantity: 32
+    unit: g
+    item: honey
+    note: to drizzle
+    grams: 32
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 237
+    energyKj: 990
+    protein_g: 4
+    fat_g: 16.2
+    satFat_g: 2
+    carbs_g: 21
+    fiber_g: 1.8
+    sugar_g: 16.7
+    sodium_mg: 14
+    availableCarb_g: 19.1
+  glycemic:
+    gi: 57
+    gl: 11
+    giBand: medium
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 88
+  nutriScore:
+    grade: D
+    points: 12
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0
+    band: neutral
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 12.4
+    nr: 28.5
+    lim: 16.1
+    penalties:
+      satFat: 4.3
+      freeSugar: 11.6
+      sodium: 0.3
+    coverage: 1
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 34
+      - name: "almond flour"
+        pct: 31
+      - name: "honey"
+        pct: 21
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitE: 30
+    copper: 16
+    manganese: 14
+    riboflavin: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 6.072
+    ratios:
+      oligos: 0.31
+      fructose: 5.917
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.077
+      gos_g: 0.015
+      excessFructose_g: 0.887
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Livsmedelsverket Swedish food composition database
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Heat the oven to 180 °C. Oil six small loose-bottomed tart tins (or one large shallow one) and set them on a baking tray.
+2. Beat the olive oil, vanilla and 68 g of honey together with an electric mixer until smooth, then beat in the egg.
+3. Fold in the almond flour and cornstarch until the batter is even.
+4. Divide the batter between the tins, level the tops with the back of a warm spoon and scatter the blueberries over, pressing them in lightly.
+5. Bake for about 30 minutes, until golden on top and springy when touched. Leave to settle for a few minutes before lifting the tarts out of the tins.
+6. Serve with a thin drizzle of the remaining honey.

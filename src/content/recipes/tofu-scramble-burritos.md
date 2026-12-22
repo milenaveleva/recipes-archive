@@ -1,0 +1,295 @@
+---
+title: Tofu Scramble Burritos
+description: Whole-wheat wraps filled with a golden turmeric tofu scramble with pepper and spinach, seasoned pinto beans, cheese, avocado and salsa.
+imageUrl: https://desireerd.com/wp-content/uploads/2026/08/Tofu-Breakfast-BurritoSept2026-4567.jpg
+imageAlt: Tofu Scramble Burritos
+source:
+  name: desireerd.com
+  url: https://desireerd.com/protein-packed-crumbled-tofu-breakfast-burrito-25g/
+servings: 4
+prepTime: PT18M
+cookTime: PT12M
+totalTime: PT30M
+cuisine: Tex-Mex
+course: Main Course
+lists:
+  - Desiree Nielsen
+ingredients:
+  - raw: 1 tbsp garlic-infused olive oil
+    group: Tofu scramble
+    quantity: 1
+    unit: tbsp
+    item: garlic-infused olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: medium
+    cooking: fried
+  - raw: 340 g extra-firm tofu
+    group: Tofu scramble
+    quantity: 340
+    unit: g
+    item: extra-firm tofu
+    grams: 340
+    fdcId: 172475
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 medium green bell pepper, diced
+    group: Tofu scramble
+    quantity: 1
+    unit: medium
+    item: green bell pepper
+    note: diced
+    grams: 120
+    fdcId: 2258588
+    matchConfidence: high
+    cooking: fried
+  - raw: 60 ml almond milk, unsweetened
+    group: Tofu scramble
+    quantity: 60
+    unit: ml
+    item: almond milk
+    note: unsweetened
+    grams: 66.4
+    milliliters: 60
+    fdcId: 9000101
+    matchConfidence: high
+    cooking: fried
+  - raw: 3 tbsp nutritional yeast
+    group: Tofu scramble
+    quantity: 3
+    unit: tbsp
+    item: nutritional yeast
+    grams: 12
+    milliliters: 44.3604
+    fdcId: 82011009
+    matchConfidence: high
+    cooking: fried
+  - raw: ½ tsp salt
+    group: Tofu scramble
+    quantity: 0.5
+    unit: tsp
+    item: salt
+    grams: 3
+    milliliters: 2.46446
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: fried
+  - raw: ¼ tsp ground turmeric
+    group: Tofu scramble
+    quantity: 0.25
+    unit: tsp
+    item: ground turmeric
+    grams: 0.8
+    milliliters: 1.23223
+    fdcId: 172231
+    matchConfidence: medium
+    cooking: fried
+  - raw: 120 g baby spinach
+    group: Tofu scramble
+    quantity: 120
+    unit: g
+    item: baby spinach
+    grams: 120
+    fdcId: 168462
+    matchConfidence: medium
+    cooking: fried
+  - raw: 80 g pinto beans, dry
+    group: Beans
+    quantity: 80
+    unit: g
+    item: pinto beans
+    note: dry
+    grams: 80
+    fdcId: 175199
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tsp taco seasoning
+    group: Beans
+    quantity: 1
+    unit: tsp
+    item: taco seasoning
+    grams: 3
+    milliliters: 4.92892
+    fdcId: 84009072
+    matchConfidence: medium
+    cooking: raw
+  - raw: 4 large whole-wheat tortillas
+    group: To assemble
+    quantity: 4
+    unit: large
+    item: whole-wheat tortillas
+    grams: 280
+    fdcId: 174081
+    matchConfidence: high
+    cooking: fried
+  - raw: 100 g plant-based cheese, grated
+    group: To assemble
+    quantity: 100
+    unit: g
+    item: plant-based cheese
+    note: grated
+    grams: 100
+    fdcId: 94635766
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 medium avocado, sliced
+    group: To assemble
+    quantity: 1
+    unit: medium
+    item: avocado
+    note: sliced
+    grams: 150
+    fdcId: 171705
+    matchConfidence: high
+    cooking: raw
+  - raw: 4 tbsp tomato salsa
+    group: To assemble
+    quantity: 4
+    unit: tbsp
+    item: tomato salsa
+    grams: 72
+    milliliters: 59.1472
+    fdcId: 174524
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tbsp pickled jalapeño slices
+    group: To assemble
+    quantity: 2
+    unit: tbsp
+    item: pickled jalapeño slices
+    grams: 20
+    milliliters: 29.5736
+    fdcId: 170080
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 607
+    energyKj: 2539
+    protein_g: 29.2
+    fat_g: 29.9
+    satFat_g: 11.2
+    carbs_g: 60.8
+    fiber_g: 15.9
+    sugar_g: 4.8
+    sodium_mg: 1247
+    availableCarb_g: 44.9
+  glycemic:
+    gi: 49
+    gl: 22
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: B
+    points: 2
+    category: general
+    version: "2023"
+    coverage: 0.94
+  inflammation:
+    score: -0.7
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.08
+  balance:
+    score: 6
+    band: moderate
+    nrf: 40.6
+    nr: 59.3
+    lim: 18.7
+    penalties:
+      satFat: 9.2
+      freeSugar: 0.6
+      sodium: 8.9
+    coverage: 0.94
+    energySources:
+      - name: "whole-wheat tortillas"
+        pct: 36
+      - name: "extra-firm tofu"
+        pct: 20
+      - name: "plant-based cheese"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 134
+    thiamin: 101
+    copper: 88
+    selenium: 85
+    manganese: 73
+    folate: 69
+    calcium: 63
+    phosphorus: 44
+    magnesium: 43
+    vitC: 42
+    vitB6: 38
+    riboflavin: 37
+    iron: 37
+    niacin: 36
+    zinc: 35
+    potassium: 24
+    vitE: 20
+    pantothenicAcid: 20
+    vitA: 15
+  processing:
+    minimallyProcessedPct: 30.5
+    ultraProcessedPct: 12.5
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 4.682
+    ratios:
+      oligos: 4.16
+      fructose: 0.901
+      polyols: 0.067
+      lactose: 0.076
+    perServing:
+      fructan_g: 0.645
+      gos_g: 0.524
+      excessFructose_g: 0.135
+      lactose_g: 0.076
+      sorbitol_g: 0.013
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Soak the pinto beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
+2. Stir the almond milk, nutritional yeast, salt and turmeric together in a small bowl and set aside.
+3. Crumble the tofu into a large non-stick frying pan, add the oil and diced pepper, set the pan over a medium heat and cook for 3–5 minutes a side until golden.
+4. Take the pan off the heat, stir in the spinach until it wilts, then pour in the sauce and stir until the tofu is evenly yellow.
+5. In another bowl, mix the beans with the taco seasoning.
+6. For each burrito, scatter some cheese down the middle of a tortilla, add a quarter of the beans and a quarter of the scramble, then the salsa, jalapeños and avocado. Fold in the sides and roll up tightly.
+7. To serve hot, toast the burritos seam-side down in a dry non-stick pan over a medium heat for about a minute, then turn and toast the other side.
+
+## Tips
+
+- To freeze, leave out the avocado, wrap each burrito tightly in foil and freeze; reheat from frozen in a 200 °C oven for about 45 minutes.
+- Wrapped in baking paper, they keep a few days in the fridge for reheating.

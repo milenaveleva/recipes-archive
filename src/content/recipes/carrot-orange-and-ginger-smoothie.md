@@ -1,0 +1,194 @@
+---
+title: Carrot, Orange and Ginger Smoothie
+description: A bright orange smoothie of raw carrot, a whole orange and fresh ginger blended with almond milk and warm spices.
+imageUrl: https://desireerd.com/wp-content/uploads/2024/01/Carrot-Smoothie-7773-Edit-e1704235218688.jpg
+imageAlt: Carrot, Orange and Ginger Smoothie
+source:
+  name: desireerd.com
+  url: https://desireerd.com/5-minute-raw-carrot-and-fresh-ginger-smoothie/
+servings: 1
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Drink
+lists:
+  - Desiree Nielsen
+ingredients:
+  - raw: 240 ml almond milk, unsweetened
+    quantity: 240
+    unit: ml
+    item: almond milk
+    note: unsweetened
+    grams: 265.8
+    milliliters: 240
+    fdcId: 9000101
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 medium carrot, scrubbed and chopped
+    quantity: 1
+    unit: medium
+    item: carrot
+    note: scrubbed and chopped
+    grams: 61
+    fdcId: 170393
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 1 orange, peeled
+    quantity: 1
+    item: orange
+    note: peeled
+    grams: 130
+    fdcId: 169097
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 2 strips orange peel
+    quantity: 2
+    item: strips orange peel
+    grams: 4
+    fdcId: 169103
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+    prep: blended
+  - raw: 4 g chopped fresh ginger
+    quantity: 4
+    unit: g
+    item: chopped fresh ginger
+    grams: 4
+    fdcId: 169231
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: ¼ tsp ground cinnamon
+    quantity: 0.25
+    unit: tsp
+    item: ground cinnamon
+    grams: 0.7
+    milliliters: 1.23223
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 pinch ground nutmeg
+    quantity: 1
+    unit: pinch
+    item: ground nutmeg
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 171326
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 135
+    energyKj: 566
+    protein_g: 3
+    fat_g: 2.9
+    satFat_g: 0.3
+    carbs_g: 26.9
+    fiber_g: 6.3
+    sugar_g: 17.9
+    sodium_mg: 234
+    availableCarb_g: 20.7
+  glycemic:
+    gi: 42
+    gl: 9
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 82
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.6
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.18
+  balance:
+    score: 10
+    band: excellent
+    nrf: 149
+    nr: 163.4
+    lim: 14.4
+    penalties:
+      satFat: 1.1
+      freeSugar: 5.8
+      sodium: 7.5
+    coverage: 1
+    energySources:
+      - name: "orange"
+        pct: 45
+      - name: "almond milk"
+        pct: 29
+      - name: "carrot"
+        pct: 18
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 87
+    vitA: 58
+    copper: 18
+    manganese: 16
+    thiamin: 14
+    folate: 14
+    vitE: 13
+    pantothenicAcid: 11
+    potassium: 11
+    vitB6: 10
+  processing:
+    minimallyProcessedPct: 70.5
+    ultraProcessedPct: 29.5
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 3.214
+    ratios:
+      oligos: 1.484
+      fructose: 1.861
+      polyols: 0.61
+      lactose: 0
+    perServing:
+      fructan_g: 0.284
+      gos_g: 0.045
+      excessFructose_g: 0.279
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0.122
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Put the almond milk, carrot, orange, orange peel, ginger, cinnamon and nutmeg in a high-speed blender.
+2. Blend on high for about a minute until as smooth as it will go; with a whole raw carrot the texture stays slightly grainy.
+
+## Tips
+
+- Add a little honey if your orange is on the tart side.

@@ -1,0 +1,225 @@
+---
+title: Blueberry Almond Muffins
+description: Egg-free muffins bound with a chia gel, made with brown rice flour and almond flour and studded with blueberries.
+imageUrl: https://fodmap-publicsite-us-east-2.s3.amazonaws.com/production/media/images/158.2e16d0ba.fill-720x400.png
+imageAlt: Blueberry Almond Muffins
+source:
+  name: monashfodmap.com
+  url: https://www.monashfodmap.com/recipe/blueberry-almond-muffins/
+  kcalPerServing: 276
+servings: 12
+prepTime: PT25M
+cookTime: PT30M
+totalTime: PT55M
+cuisine: Australian
+course: Dessert
+lists:
+  - Monash FODMAP
+ingredients:
+  - raw: 12 g chia seeds
+    quantity: 12
+    unit: g
+    item: chia seeds
+    grams: 12
+    fdcId: 84008209
+    matchConfidence: high
+    cooking: baked
+  - raw: 3 tbsp boiling water
+    quantity: 3
+    unit: tbsp
+    item: boiling water
+    grams: 44.4
+    milliliters: 44.3604
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 300 g brown rice flour
+    quantity: 300
+    unit: g
+    item: brown rice flour
+    grams: 300
+    fdcId: 81001157
+    matchConfidence: medium
+    cooking: baked
+  - raw: 60 g almond flour
+    quantity: 60
+    unit: g
+    item: almond flour
+    grams: 60
+    fdcId: 91006087
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp baking powder
+    quantity: 1
+    unit: tsp
+    item: baking powder
+    grams: 4.6
+    milliliters: 4.92892
+    fdcId: 172804
+    matchConfidence: medium
+    cooking: baked
+  - raw: 100 g honey
+    quantity: 100
+    unit: g
+    item: honey
+    grams: 100
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp vanilla extract
+    quantity: 1
+    unit: tsp
+    item: vanilla extract
+    grams: 4.2
+    milliliters: 4.92892
+    fdcId: 173471
+    matchConfidence: high
+    cooking: baked
+  - raw: 158 g sunflower oil
+    quantity: 158
+    unit: g
+    item: sunflower oil
+    grams: 158
+    fdcId: 171017
+    matchConfidence: high
+    cooking: baked
+  - raw: 180 ml almond milk, unsweetened
+    quantity: 180
+    unit: ml
+    item: almond milk
+    note: unsweetened
+    grams: 199.3
+    milliliters: 180
+    fdcId: 9000101
+    matchConfidence: high
+    cooking: baked
+  - raw: 94 g blueberries
+    quantity: 94
+    unit: g
+    item: blueberries
+    grams: 94
+    fdcId: 171711
+    matchConfidence: high
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 277
+    energyKj: 1158
+    protein_g: 3.3
+    fat_g: 17.1
+    satFat_g: 1.7
+    carbs_g: 29.7
+    fiber_g: 2.1
+    sugar_g: 8
+    sodium_mg: 44
+    availableCarb_g: 27.6
+  glycemic:
+    gi: 63
+    gl: 17
+    giBand: medium
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 97
+  nutriScore:
+    grade: C
+    points: 8
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 3
+    band: low
+    nrf: 21.7
+    nr: 30.5
+    lim: 8.8
+    penalties:
+      satFat: 3.1
+      freeSugar: 4.9
+      sodium: 0.7
+    coverage: 1
+    energySources:
+      - name: "sunflower oil"
+        pct: 42
+      - name: "brown rice flour"
+        pct: 33
+      - name: "almond flour"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 51
+    vitE: 47
+    copper: 15
+    phosphorus: 12
+    niacin: 11
+    magnesium: 11
+    vitB6: 10
+  processing:
+    minimallyProcessedPct: 99.1
+    ultraProcessedPct: 0.9
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 3.059
+    ratios:
+      oligos: 0.256
+      fructose: 2.93
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.043
+      gos_g: 0.034
+      excessFructose_g: 0.44
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Heat the oven to 180 °C and set paper cases in a 12-hole muffin tin.
+2. Stir the chia seeds into the boiling water and leave for 10–15 minutes until they set into a thick gel.
+3. Combine the rice flour, almond flour and baking powder in a large bowl.
+4. Add the honey, vanilla, oil, almond milk and chia gel and stir only until no dry flour remains; splash in a little more almond milk if the batter is very stiff.
+5. Gently fold in the blueberries.
+6. Spoon the batter into the cases until each is about two-thirds full and scatter a pinch of almond flour over each one.
+7. Bake for 25–30 minutes, until golden and a skewer pushed into the centre comes out clean. Cool on a rack.
+
+## Tips
+
+- For a nut-free batch, use oat bran and oat milk and leave out the almond flour and almond milk.
+- They keep for a few days in an airtight tin and freeze well.
+- A few tablespoons of chopped dark chocolate stirred into the dry ingredients turns them into a treat.

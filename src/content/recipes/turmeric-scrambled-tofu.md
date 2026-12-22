@@ -1,0 +1,193 @@
+---
+title: Turmeric Scrambled Tofu
+description: Crumbled firm tofu pan-fried with grated carrot and zucchini in a little soy sauce and turmeric until golden.
+imageUrl: https://fodmap-publicsite-us-east-2.s3.amazonaws.com/production/media/images/Scrambled_Tofu.2e16d0ba.fill-720x400.png
+imageAlt: Turmeric Scrambled Tofu
+source:
+  name: monashfodmap.com
+  url: https://www.monashfodmap.com/recipe/scrambled-tofu/
+  kcalPerServing: 229
+servings: 1
+prepTime: PT5M
+cookTime: PT5M
+totalTime: PT10M
+cuisine: Australian
+course: Main Course
+lists:
+  - Monash FODMAP
+ingredients:
+  - raw: 100 g firm tofu
+    quantity: 100
+    unit: g
+    item: firm tofu
+    grams: 100
+    fdcId: 84009176
+    matchConfidence: high
+    cooking: fried
+  - raw: 60 ml water
+    quantity: 60
+    unit: ml
+    item: water
+    grams: 60.1
+    milliliters: 60
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: fried
+  - raw: 1 tsp low-sodium soy sauce
+    quantity: 1
+    unit: tsp
+    item: low-sodium soy sauce
+    grams: 4.5
+    milliliters: 4.92892
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: fried
+  - raw: ¼ tsp ground turmeric
+    quantity: 0.25
+    unit: tsp
+    item: ground turmeric
+    grams: 0.8
+    milliliters: 1.23223
+    fdcId: 172231
+    matchConfidence: medium
+    cooking: fried
+  - raw: 38 g carrot, grated
+    quantity: 38
+    unit: g
+    item: carrot
+    note: grated
+    grams: 38
+    fdcId: 170393
+    matchConfidence: high
+    cooking: fried
+  - raw: 37 g zucchini, grated
+    quantity: 37
+    unit: g
+    item: zucchini
+    note: grated
+    grams: 37
+    fdcId: 169291
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tsp olive oil
+    quantity: 1
+    unit: tsp
+    item: olive oil
+    grams: 4.5
+    milliliters: 4.92892
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+nutrition:
+  perServing:
+    energyKcal: 196
+    energyKj: 821
+    protein_g: 14.1
+    fat_g: 13
+    satFat_g: 1.8
+    carbs_g: 6.6
+    fiber_g: 2.6
+    sugar_g: 2.8
+    sodium_mg: 213
+    availableCarb_g: 3.9
+  glycemic:
+    gi: 23
+    gl: 1
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 77
+  nutriScore:
+    grade: A
+    points: -5
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.4
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.31
+  balance:
+    score: 8
+    band: high
+    nrf: 69.2
+    nr: 78.6
+    lim: 9.4
+    penalties:
+      satFat: 4.7
+      freeSugar: 0
+      sodium: 4.7
+    coverage: 1
+    energySources:
+      - name: "firm tofu"
+        pct: 66
+      - name: "olive oil"
+        pct: 20
+      - name: "carrot"
+        pct: 8
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 59
+    copper: 38
+    vitA: 30
+    magnesium: 27
+    phosphorus: 19
+    calcium: 17
+    iron: 17
+    zinc: 16
+    thiamin: 12
+    vitB6: 10
+  processing:
+    minimallyProcessedPct: 32.7
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 6
+    band: moderate
+    lowFodmap: false
+    load: 1.942
+    ratios:
+      oligos: 1.368
+      fructose: 0.768
+      polyols: 0.38
+      lactose: 0
+    perServing:
+      fructan_g: 0.188
+      gos_g: 0.151
+      excessFructose_g: 0.115
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0.076
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Mix the water, soy sauce and turmeric in a bowl.
+2. Crumble the tofu into the bowl with your fingers and add the carrot and zucchini.
+3. Heat the oil in a small frying pan over a medium heat, tip in the tofu mixture and fry gently for about 5 minutes, until the liquid has gone and the tofu is golden.
+4. Serve with rice or toast.
+
+## Tips
+
+- The turmeric turns the tofu yellow, so it looks like scrambled eggs.

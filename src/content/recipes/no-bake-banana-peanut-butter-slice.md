@@ -17,7 +17,7 @@ ingredients:
     unit: g
     item: buckwheat flakes
     grams: 200
-    fdcId: 94398708
+    fdcId: 170685
     matchConfidence: medium
     cooking: raw
     proxyOk: true
@@ -108,16 +108,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 314
-    energyKj: 1313
-    protein_g: 8.3
-    fat_g: 17.2
+    energyKcal: 317
+    energyKj: 1324
+    protein_g: 8.5
+    fat_g: 17.4
     satFat_g: 6.3
-    carbs_g: 36.3
-    fiber_g: 5.7
-    sugar_g: 18.9
-    sodium_mg: 21
-    availableCarb_g: 30.6
+    carbs_g: 36.9
+    fiber_g: 6.5
+    sugar_g: 19.2
+    sodium_mg: 22
+    availableCarb_g: 30.4
   glycemic:
     gi: 57
     gl: 17
@@ -139,34 +139,35 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 12.1
-    nr: 30.5
-    lim: 18.4
+    nrf: 14
+    nr: 32.3
+    lim: 18.3
     penalties:
-      satFat: 10
+      satFat: 9.9
       freeSugar: 8.1
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "peanut butter"
         pct: 43
+      - name: "buckwheat flakes"
+        pct: 14
       - name: "honey"
         pct: 14
-      - name: "buckwheat flakes"
-        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 40
-    copper: 35
-    niacin: 24
-    magnesium: 21
-    vitB6: 16
-    vitE: 15
-    pantothenicAcid: 14
-    zinc: 13
-    phosphorus: 12
-    selenium: 11
+    manganese: 49
+    copper: 43
+    niacin: 25
+    magnesium: 23
+    vitE: 16
+    vitB6: 15
+    phosphorus: 14
+    pantothenicAcid: 13
+    zinc: 12
+    folate: 10
+    iron: 10
   processing:
     minimallyProcessedPct: 96.9
     ultraProcessedPct: 0
@@ -176,25 +177,25 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.071
+    load: 6.151
     ratios:
-      oligos: 1.259
+      oligos: 1.248
       fructose: 5.082
-      polyols: 0.36
+      polyols: 0.445
       lactose: 0
     perServing:
-      fructan_g: 0.304
+      fructan_g: 0.301
       gos_g: 0.036
       excessFructose_g: 0.762
       lactose_g: 0
-      sorbitol_g: 0.072
-      mannitol_g: 0
+      sorbitol_g: 0.077
+      mannitol_g: 0.012
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

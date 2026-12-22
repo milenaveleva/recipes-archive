@@ -1,0 +1,215 @@
+---
+title: Salmon, Potato and Ricotta Frittata
+description: A baked frittata of diced fresh salmon, ricotta, peas and parsley poured over a layer of sliced baby potatoes.
+imageUrl: https://fodmap-publicsite-us-east-2.s3.amazonaws.com/production/media/images/224.2e16d0ba.fill-720x400.png
+imageAlt: Salmon, Potato and Ricotta Frittata
+source:
+  name: monashfodmap.com
+  url: https://www.monashfodmap.com/recipe/salmon-ricotta-frittata/
+  kcalPerServing: 330
+servings: 6
+prepTime: PT5M
+cookTime: PT1H5M
+totalTime: PT1H10M
+cuisine: Italian
+course: Main Course
+lists:
+  - Monash FODMAP
+ingredients:
+  - raw: 450 g baby potatoes
+    quantity: 450
+    unit: g
+    item: baby potatoes
+    grams: 450
+    fdcId: 170026
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp olive oil
+    quantity: 1
+    unit: tsp
+    item: olive oil
+    grams: 4.5
+    milliliters: 4.92892
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 8 eggs, lightly beaten
+    quantity: 8
+    item: eggs
+    note: lightly beaten
+    grams: 400
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 300 g ricotta
+    quantity: 300
+    unit: g
+    item: ricotta
+    grams: 300
+    fdcId: 170851
+    matchConfidence: medium
+    cooking: baked
+  - raw: 5 g parsley, fresh, finely chopped
+    quantity: 5
+    unit: g
+    item: parsley
+    note: fresh, finely chopped
+    grams: 5
+    fdcId: 170416
+    matchConfidence: high
+    cooking: baked
+  - raw: 230 g salmon fillets, diced
+    quantity: 230
+    unit: g
+    item: salmon fillets
+    note: diced
+    grams: 230
+    fdcId: 175167
+    matchConfidence: medium
+    cooking: baked
+  - raw: 75 g green peas
+    quantity: 75
+    unit: g
+    item: green peas
+    grams: 75
+    fdcId: 170419
+    matchConfidence: high
+    cooking: baked
+  - raw: salt, to taste
+    item: salt
+    note: to taste
+    grams: 1
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+  - raw: black pepper, to taste
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 325
+    energyKj: 1360
+    protein_g: 22.2
+    fat_g: 17.5
+    satFat_g: 6.6
+    carbs_g: 19.1
+    fiber_g: 2.3
+    sugar_g: 1.7
+    sodium_mg: 241
+    availableCarb_g: 16.8
+  glycemic:
+    gi: 44
+    gl: 7
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 75
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.01
+  balance:
+    score: 5
+    band: moderate
+    nrf: 34.8
+    nr: 48.2
+    lim: 13.4
+    penalties:
+      satFat: 10.1
+      freeSugar: 0
+      sodium: 3.2
+    coverage: 1
+    energySources:
+      - name: "eggs"
+        pct: 29
+      - name: "salmon fillets"
+        pct: 25
+      - name: "ricotta"
+        pct: 23
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB12: 73
+    selenium: 60
+    riboflavin: 42
+    choline: 37
+    vitB6: 35
+    pantothenicAcid: 33
+    niacin: 28
+    phosphorus: 28
+    vitD: 23
+    vitA: 21
+    copper: 20
+    vitC: 19
+    vitK: 16
+    thiamin: 15
+    zinc: 15
+    potassium: 14
+    vitE: 13
+    folate: 13
+    calcium: 12
+    iron: 12
+    magnesium: 12
+  processing:
+    minimallyProcessedPct: 76.9
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.652
+    ratios:
+      oligos: 0.472
+      fructose: 0.225
+      polyols: 0
+      lactose: 0.135
+    perServing:
+      fructan_g: 0.088
+      gos_g: 0.007
+      excessFructose_g: 0.034
+      lactose_g: 0.135
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Heat the oven to 180 °C.
+2. Cover the potatoes with cold water, bring to the boil and cook for about 15 minutes, until just tender. Cool under cold water, drain and cut into 1 cm rounds.
+3. Oil a round baking dish about 27 cm across and lay the potato slices over the base in a single layer. Season with salt and pepper.
+4. Stir the eggs, ricotta, parsley, salmon and peas together in a bowl and pour over the potatoes.
+5. Bake for about 40 minutes, until set in the centre.

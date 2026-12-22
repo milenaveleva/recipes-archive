@@ -1,0 +1,170 @@
+---
+title: Creamy Cucumber, Chive and Dill Salad
+description: Thin cucumber slices in a tangy yoghurt dressing with plenty of chives and dill.
+imageUrl: https://fodmap-publicsite-us-east-2.s3.amazonaws.com/production/media/images/Low_FODMAP_German_recipe_Cucumber_.2e16d0ba.fill-720x400.png
+imageAlt: Creamy Cucumber, Chive and Dill Salad
+source:
+  name: monashfodmap.com
+  url: https://www.monashfodmap.com/recipe/cucumber-salad/
+  kcalPerServing: 40
+servings: 4
+prepTime: PT45M
+totalTime: PT45M
+cuisine: European
+course: Side Dish
+lists:
+  - Monash FODMAP
+ingredients:
+  - raw: 175 g cucumber, thinly sliced
+    quantity: 175
+    unit: g
+    item: cucumber
+    note: thinly sliced
+    grams: 175
+    fdcId: 168409
+    matchConfidence: high
+    cooking: raw
+  - raw: 25 g chives, fresh, finely chopped
+    quantity: 25
+    unit: g
+    item: chives
+    note: fresh, finely chopped
+    grams: 25
+    fdcId: 169994
+    matchConfidence: high
+    cooking: raw
+  - raw: 5 g dill, fresh, finely chopped
+    quantity: 5
+    unit: g
+    item: dill
+    note: fresh, finely chopped
+    grams: 5
+    fdcId: 172233
+    matchConfidence: high
+    cooking: raw
+  - raw: 125 g plain yoghurt
+    quantity: 125
+    unit: g
+    item: plain yoghurt
+    grams: 125
+    fdcId: 81013025
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp white vinegar
+    quantity: 2
+    unit: tbsp
+    item: white vinegar
+    grams: 29.8
+    milliliters: 29.5736
+    fdcId: 172237
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 32
+    energyKj: 135
+    protein_g: 1.7
+    fat_g: 1.3
+    satFat_g: 0.7
+    carbs_g: 3.6
+    fiber_g: 0.4
+    sugar_g: 2.3
+    sodium_mg: 18
+    availableCarb_g: 3.1
+  glycemic:
+    gi: 22
+    gl: 1
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 54
+  nutriScore:
+    grade: A
+    points: -1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.3
+    band: anti-inflammatory
+    method: fii v5
+  balance:
+    score: 7
+    band: high
+    nrf: 66.9
+    nr: 80.5
+    lim: 13.7
+    penalties:
+      satFat: 11.3
+      freeSugar: 0
+      sodium: 2.4
+    coverage: 1
+    energySources:
+      - name: "plain yoghurt"
+        pct: 68
+      - name: "cucumber"
+        pct: 20
+      - name: "chives"
+        pct: 6
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 17
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 2.6
+    ratios:
+      oligos: 1.794
+      fructose: 0.47
+      polyols: 0.219
+      lactose: 0.923
+    perServing:
+      fructan_g: 0.359
+      gos_g: 0
+      excessFructose_g: 0.07
+      lactose_g: 0.923
+      sorbitol_g: 0
+      mannitol_g: 0.044
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Slice the cucumber thinly and put it in a serving bowl.
+2. Add the yoghurt, chives and dill and stir, then mix in the vinegar.
+3. Chill until it is time to eat.
+
+## Tips
+
+- For a less watery salad, salt the cucumber slices on a tray, leave for 20 minutes, repeat once, then pour off the liquid and pat the slices dry before dressing them.

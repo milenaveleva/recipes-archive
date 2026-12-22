@@ -257,7 +257,7 @@ const GRAIN =
 const LEGUME =
   /\b(chickpeas?|garbanzos?|lentils?|(kidney|black|white|cannellini|borlotti|pinto|navy|haricot|butter|adzuki|aduki|mung|cranberry|black-eyed|flageolet|great northern|black turtle) beans?|split peas|black-eyed peas|dal|dhal)\b/;
 const NOT_STAPLE =
-  /\b(broad beans?|fava beans?|lima beans?|edamame|soy ?beans?|wax beans?|yellow beans?|rice (paper|vinegar|wine|flour|milk|drink|cakes?|crackers?|syrup|bran)|(cauliflower|broccoli|puffed) rice|riced|flour|pasta sauce|noodle soup|bean sprouts?|bean paste|baked beans|green beans|runner beans|french beans|string beans|vanilla|coffee|cocoa|jelly|sauce|hummus|crisps|chips|flakes|crackers|tortillas?|lentil pasta|chickpea pasta|bean pasta|spaghetti squash|zoodles|(kelp|seaweed|zucchini|courgette|sweet potato|konjac|shirataki|cucumber|daikon|carrot|squash|butternut|beet|beetroot|vegetable|veggie|spiralized|spiralised|palm|hearts of palm|tofu) (noodles?|spaghetti|pasta|linguine|fettuccine|ribbons))\b/;
+  /\b(broad beans?|fava beans?|lima beans?|edamame|soy ?beans?|wax beans?|yellow beans?|rice (paper|vinegar|wine|flour|milk|drink|cakes?|crackers?|syrup|bran)|(cauliflower|broccoli|puffed) rice|riced|flour|pasta sauce|noodle soup|bean sprouts?|bean paste|baked beans|green beans|runner beans|french beans|string beans|vanilla|coffee|cocoa|jelly|sauce|hummus|crisps|chips|flakes|crackers|tortillas?|breads?|sourdough|rolls?|buns?|breadcrumbs?|croutons?|pita|focaccia|ciabatta|baguettes?|lentil pasta|chickpea pasta|bean pasta|spaghetti squash|zoodles|(kelp|seaweed|zucchini|courgette|sweet potato|konjac|shirataki|cucumber|daikon|carrot|squash|butternut|beet|beetroot|vegetable|veggie|spiralized|spiralised|palm|hearts of palm|tofu) (noodles?|spaghetti|pasta|linguine|fettuccine|ribbons))\b/;
 
 /** Whether a line's item is a staple (grain, pasta, rice or dried pulse). */
 export function isStaple(item: string): boolean {
@@ -836,6 +836,13 @@ export const VARIANT_RECORDS: Readonly<Record<number, readonly { to: number; whe
   169703: [{ to: 88889317, when: /\btteok|\btopokki\b/i }], // brown rice → non-glutinous rice cake (tteok)
   171597: [{ to: 82011132, when: /\bcurry sauce\b/i }], // marinara sauce → ready curry sauce
   82011214: [{ to: 82011132, when: /\bcurry sauce\b/i }], // soy cream → ready curry sauce
+  81006046: [{ to: 81006048, when: /\bkabocha\b/i }], // Japanese pumpkin (nihon kabocha) → kabocha (seiyo kabocha)
+  89029499: [{ to: 168446, when: /\bpotato flour\b/i }], // gluten-free flour mixture → potato flour
+  169884: [{ to: 81001115, when: /\brice\b/i }], // soy vermicelli → rice vermicelli
+  81017027: [{ to: 82011041, when: /\bvegetable\b/i }], // Bouillon cube → dehydrated vegetable broth
+  92010100: [{ to: 82011041, when: /\bvegetable\b/i }], // Bouillon powder → dehydrated vegetable broth
+  95497299: [{ to: 82013131, when: /\bkalamata\b/i }], // Olives → black Greek olives in oil (kalamata)
+  82001028: [{ to: 9000003, when: /\bfeta\b/i }], // cashew cheese → plant-based feta
 };
 
 /**
@@ -979,6 +986,29 @@ export const SAME_FOOD_RECORDS: Readonly<Record<number, number>> = {
   84008212: 170556, // Seed, pumpkin, hulled & dried → Seeds, pumpkin seed kernels, dried
   81017077: 171317, // Basil, dried, ground → Spices, basil, dried
   94181361: 174290, // Tofu (DE) → Tofu, extra firm
+  81006228: 170006, // Welsh onion, small green, leaves → Onions, young green, tops only
+  2758989: 172470, // Peanut butter, Creamy → Peanut butter, smooth style, without salt
+  1105314: 173944, // Bananas, ripe and slightly ripe → Bananas, raw
+  93000065: 81006048, // Squash, kabocha (cabotiá) → Squash, kabocha (seiyo kabocha)
+  91006998: 82011009, // Nutritional yeast → Yeast, flakes
+  83140178: 88023229, // Passion fruit, flesh and pips → Passion fruit
+  93000233: 88023229, // Passion fruit pulp, frozen → Passion fruit
+  88571982: 84000155, // Asparagus, green, short spears → Asparagus, green, raw
+  84003331: 171724, // Currant, dried → Currants, zante, dried
+  81017018: 173469, // Vinegar, apple (cider vinegar) → Vinegar, cider
+  84006043: 168906, // Noodle, soba, dry → Noodles, japanese, soba, dry
+  89035220: 170148, // Hemp seed, without hull → Seeds, hemp seed, hulled
+  91006159: 170148, // Hemp seeds w/o husk → Seeds, hemp seed, hulled
+  91006154: 84007502, // Psyllium husk → Psyllium, uncooked
+  2346394: 170187, // Nuts, walnuts, English, halves, raw → Nuts, walnuts, english
+  2346395: 170182, // Nuts, pecans, halves, raw → Nuts, pecans
+  89034245: 169412, // Sesame seed, white, without hull → Seeds, sesame seed kernels, dried (decorticated)
+  86001806: 81006017, // Edamame, shelled, frozen → Edamame (green soybeans), frozen
+  169917: 169097, // Oranges, raw, navels → Oranges, raw, all commercial varieties
+  2710822: 169387, // Arugula, baby, raw → Arugula, raw
+  170179: 84006099, // Nuts, macadamia nuts, dry roasted, without salt → Nut, macadamia, raw, unsalted
+  2262074: 168588, // Almond butter, creamy → Nuts, almond butter, plain, without salt added
+  94398708: 170685, // Buckwheat groats → Buckwheat groats, roasted, dry
 };
 
 /** Dry/raw record and its cooked or canned counterpart, for converting a cooked staple to dry by dry matter. */
@@ -1502,7 +1532,7 @@ function swapForbidden(
     if (!WHITE_RICE_WORD.test(g)) return null;
     // A rice named only by its variety ("300 g basmati") gains the word "rice".
     const item = /\brice\b/i.test(p.item)
-      ? p.item.replace(/\b(white\s+)?((?:\w+\s+)?rice)\b/i, (_m, _w, r) => `brown ${r}`)
+      ? p.item.replace(/\b(white\s+)?((?:[\w-]+\s+)?rice)\b/i, (_m, _w, r) => `brown ${r}`)
       : p.item.replace(/\b(white\s+)?(basmati|jasmine|arborio|carnaroli|risotto)\b/i, (_m, _w, v) => `brown ${v} rice`);
     return { raw: lineText(amount, item.replace(/\bbrown (long-grain|short-grain)\b/i, '$1 brown'), note), fdcId: null };
   }

@@ -1,0 +1,245 @@
+---
+title: Tuna and Sweet Potato Patties
+description: Mashed sweet potato and pumpkin patties with tuna, cheese and grated carrot, coated in sesame seeds, pan-browned and finished in the oven.
+imageUrl: https://fodmap-publicsite-us-east-2.s3.amazonaws.com/production/media/images/AdobeStock_289711988.2e16d0ba.fill-720x400.jpg
+imageAlt: Tuna and Sweet Potato Patties
+source:
+  name: monashfodmap.com
+  url: https://www.monashfodmap.com/recipe/tuna-sweet-potato-patties/
+  kcalPerServing: 376
+servings: 4
+prepTime: PT15M
+cookTime: PT40M
+totalTime: PT55M
+cuisine: Australian
+course: Main Course
+lists:
+  - Monash FODMAP
+ingredients:
+  - raw: 250 g sweet potato, peeled and diced
+    quantity: 250
+    unit: g
+    item: sweet potato
+    note: peeled and diced
+    grams: 250
+    fdcId: 168482
+    matchConfidence: medium
+    cooking: steamed
+  - raw: 250 g kabocha squash, peeled and diced
+    quantity: 250
+    unit: g
+    item: kabocha squash
+    note: peeled and diced
+    grams: 250
+    fdcId: 81006048
+    matchConfidence: high
+    cooking: steamed
+  - raw: 425 g canned tuna, drained
+    quantity: 425
+    unit: g
+    item: canned tuna
+    note: drained
+    grams: 425
+    fdcId: 173709
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 egg, lightly beaten
+    quantity: 1
+    item: egg
+    note: lightly beaten
+    grams: 50
+    fdcId: 171287
+    matchConfidence: high
+    cooking: fried
+  - raw: 125 g whole-wheat breadcrumbs
+    quantity: 125
+    unit: g
+    item: whole-wheat breadcrumbs
+    grams: 125
+    fdcId: 9000124
+    matchConfidence: medium
+    cooking: fried
+  - raw: 50 g reduced-fat cheddar, grated
+    quantity: 50
+    unit: g
+    item: reduced-fat cheddar
+    note: grated
+    grams: 50
+    fdcId: 171292
+    matchConfidence: medium
+    cooking: fried
+  - raw: 75 g carrot, grated
+    quantity: 75
+    unit: g
+    item: carrot
+    note: grated
+    grams: 75
+    fdcId: 170393
+    matchConfidence: high
+    cooking: fried
+  - raw: 10 g spring onion greens, finely sliced
+    quantity: 10
+    unit: g
+    item: spring onion greens
+    note: finely sliced
+    grams: 10
+    fdcId: 170006
+    matchConfidence: medium
+    cooking: fried
+  - raw: 18 g brown rice flour
+    quantity: 18
+    unit: g
+    item: brown rice flour
+    grams: 18
+    fdcId: 81001157
+    matchConfidence: medium
+    cooking: fried
+  - raw: 40 g sesame seeds
+    quantity: 40
+    unit: g
+    item: sesame seeds
+    grams: 40
+    fdcId: 169412
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tbsp olive oil
+    quantity: 1
+    unit: tbsp
+    item: olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+nutrition:
+  perServing:
+    energyKcal: 490
+    energyKj: 2049
+    protein_g: 36.2
+    fat_g: 16.4
+    satFat_g: 4
+    carbs_g: 53.5
+    fiber_g: 8.2
+    sugar_g: 10.6
+    sodium_mg: 616
+    availableCarb_g: 45.3
+  glycemic:
+    gi: 55
+    gl: 25
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 76
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 7
+    band: high
+    nrf: 55.9
+    nr: 66.2
+    lim: 10.3
+    penalties:
+      satFat: 4.1
+      freeSugar: 0.7
+      sodium: 5.5
+    coverage: 1
+    energySources:
+      - name: "whole-wheat breadcrumbs"
+        pct: 25
+      - name: "canned tuna"
+        pct: 19
+      - name: "sesame seeds"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 181
+    vitB12: 121
+    niacin: 89
+    manganese: 69
+    vitA: 57
+    copper: 47
+    vitB6: 41
+    vitC: 37
+    vitE: 35
+    phosphorus: 35
+    magnesium: 32
+    zinc: 30
+    thiamin: 29
+    riboflavin: 25
+    iron: 25
+    pantothenicAcid: 24
+    potassium: 19
+    calcium: 18
+    choline: 16
+    folate: 12
+    vitK: 11
+  processing:
+    minimallyProcessedPct: 48.6
+    ultraProcessedPct: 24.6
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 8.942
+    ratios:
+      oligos: 3.234
+      fructose: 0.08
+      polyols: 7.233
+      lactose: 0.023
+    perServing:
+      fructan_g: 0.555
+      gos_g: 0.222
+      excessFructose_g: 0.012
+      lactose_g: 0.023
+      sorbitol_g: 0
+      mannitol_g: 1.447
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Steam or boil the sweet potato and pumpkin until just tender, then mash them roughly in a large bowl.
+2. Heat the oven to 180 °C and line a large baking tray with baking paper.
+3. Mix the rice flour and sesame seeds on a plate.
+4. Add the tuna, egg, breadcrumbs, cheese, carrot and spring onion greens to the mash and stir together.
+5. Shape into 12 patties about 1.5 cm thick and press each one into the sesame mixture to coat.
+6. Brush the patties with the oil and brown them in a large non-stick frying pan over a medium heat in batches, 4–5 minutes a side.
+7. Move them to the tray and bake for 10–15 minutes, until hot through. Serve with vegetables or a salad.
+
+## Tips
+
+- Cooked patties freeze well; reheat them in the microwave for a quick lunch.
+- Shaped smaller, they make good finger food.

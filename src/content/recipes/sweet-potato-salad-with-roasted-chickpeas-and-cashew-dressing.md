@@ -90,7 +90,7 @@ ingredients:
     item: nutritional yeast flakes
     grams: 5
     milliliters: 14.7868
-    fdcId: 91006998
+    fdcId: 82011009
     matchConfidence: medium
     cooking: raw
   - raw: zest of ½ organic lemon
@@ -163,16 +163,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 378
-    energyKj: 1583
-    protein_g: 11.6
+    energyKcal: 379
+    energyKj: 1584
+    protein_g: 11.5
     fat_g: 20
     satFat_g: 3.1
-    carbs_g: 43
+    carbs_g: 43.2
     fiber_g: 6.8
-    sugar_g: 8.6
-    sodium_mg: 202
-    availableCarb_g: 36.2
+    sugar_g: 8.7
+    sodium_mg: 203
+    availableCarb_g: 36.4
   glycemic:
     gi: 39
     gl: 14
@@ -180,7 +180,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 96
   nutriScore:
     grade: C
     points: 3
@@ -195,8 +195,8 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 51.8
-    nr: 58.3
+    nrf: 51.7
+    nr: 58.2
     lim: 6.5
     penalties:
       satFat: 4.1
@@ -214,22 +214,23 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 96
-    copper: 92
+    copper: 93
     manganese: 73
     vitA: 53
+    thiamin: 33
     magnesium: 30
+    folate: 28
     vitB6: 27
     vitC: 26
-    folate: 26
-    pantothenicAcid: 23
+    pantothenicAcid: 25
+    zinc: 23
     iron: 22
-    zinc: 22
-    thiamin: 21
-    phosphorus: 21
+    phosphorus: 22
     vitE: 18
     potassium: 16
-    riboflavin: 13
+    riboflavin: 14
     selenium: 11
+    niacin: 10
   processing:
     minimallyProcessedPct: 99
     ultraProcessedPct: 1
@@ -239,16 +240,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.279
+    load: 5.32
     ratios:
-      oligos: 4.978
-      fructose: 0.567
-      polyols: 0.036
+      oligos: 4.984
+      fructose: 0.637
+      polyols: 0.035
       lactose: 0
     perServing:
-      fructan_g: 0.516
+      fructan_g: 0.517
       gos_g: 0.91
-      excessFructose_g: 0.085
+      excessFructose_g: 0.096
       lactose_g: 0
       sorbitol_g: 0.007
       mannitol_g: 0
@@ -262,7 +263,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

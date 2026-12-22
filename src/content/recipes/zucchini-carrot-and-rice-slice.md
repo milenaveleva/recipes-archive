@@ -1,0 +1,182 @@
+---
+title: Zucchini, Carrot and Rice Slice
+description: A sliceable bake of rice, grated zucchini and carrot bound with egg and cheddar and topped with a golden cheese crust.
+imageUrl: https://fodmap-publicsite-us-east-2.s3.amazonaws.com/production/media/images/Low_FODMAP_zucchini_and_rice_slice.2e16d0ba.fill-720x400.png
+imageAlt: Zucchini, Carrot and Rice Slice
+source:
+  name: monashfodmap.com
+  url: https://www.monashfodmap.com/recipe/zucchini-rice-slice/
+  kcalPerServing: 295
+servings: 4
+prepTime: PT5M
+cookTime: PT55M
+totalTime: PT1H
+cuisine: Australian
+course: Snack
+lists:
+  - Monash FODMAP
+ingredients:
+  - raw: 67 g brown rice, dry
+    quantity: 67
+    unit: g
+    item: brown rice
+    note: dry
+    grams: 67
+    fdcId: 9000172
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 160 ml water
+    quantity: 160
+    unit: ml
+    item: water
+    grams: 160.3
+    milliliters: 160
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 250 g zucchini, grated
+    quantity: 250
+    unit: g
+    item: zucchini
+    note: grated
+    grams: 250
+    fdcId: 169291
+    matchConfidence: medium
+    cooking: baked
+  - raw: 100 g carrot, grated
+    quantity: 100
+    unit: g
+    item: carrot
+    note: grated
+    grams: 100
+    fdcId: 170393
+    matchConfidence: high
+    cooking: baked
+  - raw: 3 eggs, lightly beaten
+    quantity: 3
+    item: eggs
+    note: lightly beaten
+    grams: 150
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 150 g cheddar, grated
+    quantity: 150
+    unit: g
+    item: cheddar
+    note: grated
+    grams: 150
+    fdcId: 173414
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 287
+    energyKj: 1202
+    protein_g: 15.5
+    fat_g: 16.9
+    satFat_g: 8.3
+    carbs_g: 19
+    fiber_g: 1.6
+    sugar_g: 3.1
+    sodium_mg: 321
+    availableCarb_g: 17.4
+  glycemic:
+    gi: 38
+    gl: 7
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 10
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 4
+    band: low
+    nrf: 30.1
+    nr: 49.4
+    lim: 19.3
+    penalties:
+      satFat: 14.5
+      freeSugar: 0
+      sodium: 4.9
+    coverage: 0.81
+    energySources:
+      - name: "cheddar"
+        pct: 53
+      - name: "brown rice"
+        pct: 21
+      - name: "eggs"
+        pct: 19
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitA: 43
+    selenium: 41
+    riboflavin: 30
+    calcium: 24
+    phosphorus: 22
+    vitB12: 21
+    zinc: 19
+    choline: 18
+    pantothenicAcid: 15
+    vitC: 12
+    vitB6: 12
+  processing:
+    minimallyProcessedPct: 47.4
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 6
+    band: moderate
+    lowFodmap: false
+    load: 1.942
+    ratios:
+      oligos: 0.757
+      fructose: 1.292
+      polyols: 0.25
+      lactose: 0.045
+    perServing:
+      fructan_g: 0.142
+      gos_g: 0.013
+      excessFructose_g: 0.194
+      lactose_g: 0.045
+      sorbitol_g: 0
+      mannitol_g: 0.05
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Heat the oven to 180 °C. Line the base and sides of a 9 × 19 cm loaf tin with baking paper, leaving a 2 cm overhang.
+2. Put the rice and water in a small saucepan, bring to the boil, then cover and simmer gently until the rice is tender and the water absorbed; add a splash more water if it dries out first. Leave it covered off the heat for a few minutes.
+3. Mix the zucchini, carrot, eggs, cooked rice and two-thirds of the cheddar in a large bowl.
+4. Spread the mixture in the tin and scatter the rest of the cheese on top.
+5. Bake for 30–35 minutes, until golden and just set, then leave to cool.
+6. Cut into quarters. Refrigerate any you are not eating straight away within two hours of baking, in a sealed container.

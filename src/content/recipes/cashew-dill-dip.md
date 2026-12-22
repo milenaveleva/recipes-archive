@@ -1,0 +1,180 @@
+---
+title: Cashew Dill Dip
+description: A thick, creamy dip of raw cashews blended with plenty of fresh dill, cider vinegar and garlic powder.
+imageUrl: https://desireerd.com/wp-content/uploads/2023/09/Dill-Cashew_Hero_LR.jpg
+imageAlt: Cashew Dill Dip
+source:
+  name: desireerd.com
+  url: https://desireerd.com/5-minute-vegan-dill-dip-with-cashew-cream/
+servings: 8
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Appetizer
+lists:
+  - Desiree Nielsen
+ingredients:
+  - raw: 160 g raw cashews
+    quantity: 160
+    unit: g
+    item: raw cashews
+    grams: 160
+    fdcId: 170162
+    matchConfidence: medium
+    cooking: raw
+  - raw: 240 ml water
+    quantity: 240
+    unit: ml
+    item: water
+    grams: 240.4
+    milliliters: 240
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 15 g dill, fresh
+    quantity: 15
+    unit: g
+    item: dill
+    note: fresh
+    grams: 15
+    fdcId: 172233
+    matchConfidence: high
+    cooking: raw
+  - raw: 4 tsp apple cider vinegar
+    quantity: 4
+    unit: tsp
+    item: apple cider vinegar
+    grams: 20
+    milliliters: 19.71568
+    fdcId: 173469
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp garlic powder
+    quantity: 1
+    unit: tsp
+    item: garlic powder
+    grams: 3.2
+    milliliters: 4.92892
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp salt
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: raw
+  - raw: black pepper, to taste
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 113
+    energyKj: 475
+    protein_g: 3.8
+    fat_g: 8.8
+    satFat_g: 1.6
+    carbs_g: 6.5
+    fiber_g: 0.8
+    sugar_g: 1.3
+    sodium_mg: 290
+    availableCarb_g: 5.8
+  glycemic:
+    gi: 23
+    gl: 1
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 94
+  nutriScore:
+    grade: E
+    points: 26
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.2
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.07
+  balance:
+    score: 2
+    band: poor
+    nrf: 18.3
+    nr: 36.3
+    lim: 18
+    penalties:
+      satFat: 6.9
+      freeSugar: 0
+      sodium: 11.1
+    coverage: 1
+    energySources:
+      - name: "raw cashews"
+        pct: 98
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 50
+    manganese: 16
+    magnesium: 14
+    zinc: 11
+    phosphorus: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 3.24
+    ratios:
+      oligos: 3.22
+      fructose: 0.04
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.304
+      gos_g: 0.567
+      excessFructose_g: 0.006
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Put all the ingredients into a blender.
+2. Start on low to break up the cashews, then raise the speed step by step to medium-high and blend for 1–2 minutes until the dip is completely smooth.
+3. Serve with raw vegetables or crackers, or spoon it over grain bowls, pasta or baked tofu.
+
+## Tips
+
+- Garnish with a little extra chopped dill and finely diced cucumber.

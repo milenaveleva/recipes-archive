@@ -1,0 +1,191 @@
+---
+title: Grilled Salmon with Thick-Cut Potato Chips
+description: Lemon-basted salmon fillets cooked on a hot grill, served with chunky waxy-potato chips that are par-boiled, roughed up and roasted until crisp.
+imageUrl: https://fodmap-publicsite-us-east-2.s3.amazonaws.com/production/media/images/Atlantic_Salmon_and_Thick_Cut_Pota.2e16d0ba.fill-720x400.png
+imageAlt: Grilled Salmon with Thick-Cut Potato Chips
+source:
+  name: monashfodmap.com
+  url: https://www.monashfodmap.com/recipe/atlantic-salmon-thick-cut-potato-chips/
+  kcalPerServing: 575
+servings: 4
+prepTime: PT10M
+cookTime: PT1H
+totalTime: PT1H10M
+cuisine: Australian
+course: Main Course
+lists:
+  - Monash FODMAP
+ingredients:
+  - raw: 680 g skin-on salmon fillets
+    quantity: 680
+    unit: g
+    item: skin-on salmon fillets
+    grams: 680
+    fdcId: 175167
+    matchConfidence: medium
+    cooking: grilled
+  - raw: 60 ml lemon juice
+    quantity: 60
+    unit: ml
+    item: lemon juice
+    grams: 61.9
+    milliliters: 60
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: salt, to taste
+    item: salt
+    note: to taste
+    grams: 1
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: raw
+  - raw: 600 g waxy potatoes
+    quantity: 600
+    unit: g
+    item: waxy potatoes
+    grams: 600
+    fdcId: 170026
+    matchConfidence: medium
+    cooking: baked
+  - raw: 3 tbsp extra virgin olive oil
+    quantity: 3
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 40.5
+    milliliters: 44.3604
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp paprika (optional)
+    quantity: 1
+    unit: tsp
+    item: paprika
+    note: optional
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 171329
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 564
+    energyKj: 2358
+    protein_g: 37.9
+    fat_g: 33.2
+    satFat_g: 6.6
+    carbs_g: 27.6
+    fiber_g: 3.4
+    sugar_g: 1.7
+    sodium_mg: 205
+    availableCarb_g: 24.2
+  glycemic:
+    gi: 52
+    gl: 13
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 96
+  nutriScore:
+    grade: A
+    points: -1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 5
+    band: moderate
+    nrf: 35.3
+    nr: 42.9
+    lim: 7.6
+    penalties:
+      satFat: 5.9
+      freeSugar: 0.1
+      sodium: 1.6
+    coverage: 1
+    energySources:
+      - name: "skin-on salmon fillets"
+        pct: 63
+      - name: "waxy potatoes"
+        pct: 20
+      - name: "extra virgin olive oil"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB12: 172
+    niacin: 102
+    vitB6: 84
+    vitD: 75
+    selenium: 75
+    pantothenicAcid: 51
+    vitE: 43
+    phosphorus: 40
+    vitC: 39
+    thiamin: 37
+    copper: 29
+    choline: 28
+    potassium: 27
+    riboflavin: 25
+    magnesium: 20
+    folate: 16
+    vitA: 11
+    iron: 11
+    manganese: 11
+    zinc: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.126
+    ratios:
+      oligos: 0.027
+      fructose: 0.101
+      polyols: 0.011
+      lactose: 0
+    perServing:
+      fructan_g: 0.005
+      gos_g: 0
+      excessFructose_g: 0.04
+      lactose_g: 0
+      sorbitol_g: 0.002
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Scrub the potatoes clean, then cook them whole in a pan of salted boiling water for about 20 minutes.
+2. Heat the oven to 220 °C (200 °C fan) and line a baking tray with baking paper.
+3. Drain the potatoes and let them steam for a few minutes. Peel them if you like, then cut each lengthways into about six thick wedges.
+4. Drag a fork down the cut sides of each wedge to rough up the surface so it crisps in the oven.
+5. Toss the wedges with 2 tbsp of the olive oil, a good pinch of salt and the paprika, spread them on the tray and roast for 20–30 minutes until golden and crunchy.
+6. While the chips roast, heat a barbecue grill or ridged grill pan to high. Score the salmon skin twice at the thickest part.
+7. Rub the salmon with the remaining oil, season with salt and lay it skin side down on the grill. Spoon over some lemon juice.
+8. Cook for 10–15 minutes in total, turning once halfway and basting with more lemon juice, until the flesh just flakes.
+9. Serve the salmon with the chips and a simple green salad.

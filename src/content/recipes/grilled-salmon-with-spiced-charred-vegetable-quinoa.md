@@ -1,0 +1,314 @@
+---
+title: Grilled Salmon with Spiced Charred Vegetable Quinoa
+description: Grilled salmon fillets on a herby quinoa salad of charred eggplant, green pepper and zucchini, warmed with toasted cumin, coriander seed and turmeric.
+imageUrl: https://fodmap-publicsite-us-east-2.s3.amazonaws.com/production/media/images/Fresh_salmon_fillet_with_middle_ea.fee8a94e.fill-720x400.jpg
+imageAlt: Grilled Salmon with Spiced Charred Vegetable Quinoa
+source:
+  name: monashfodmap.com
+  url: https://www.monashfodmap.com/recipe/fresh-salmon-fillet-middle-eastern-vegetable-quinoa/
+  kcalPerServing: 792
+servings: 2
+prepTime: PT10M
+cookTime: PT35M
+totalTime: PT45M
+cuisine: Middle Eastern
+course: Main Course
+lists:
+  - Monash FODMAP
+ingredients:
+  - raw: 300 g salmon fillets
+    quantity: 300
+    unit: g
+    item: salmon fillets
+    grams: 300
+    fdcId: 175167
+    matchConfidence: medium
+    cooking: grilled
+  - raw: 1 tbsp olive oil
+    quantity: 1
+    unit: tbsp
+    item: olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: grilled
+  - raw: 40 ml lemon juice
+    quantity: 40
+    unit: ml
+    item: lemon juice
+    grams: 41.3
+    milliliters: 40
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 160 g white quinoa, dry
+    quantity: 160
+    unit: g
+    item: white quinoa
+    note: dry
+    grams: 160
+    fdcId: 86001724
+    matchConfidence: high
+    cooking: boiled
+  - raw: 250 ml vegetable stock
+    quantity: 250
+    unit: ml
+    item: vegetable stock
+    grams: 233.5
+    milliliters: 250
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 tsp ground cumin
+    quantity: 2
+    unit: tsp
+    item: ground cumin
+    grams: 4.2
+    milliliters: 9.85784
+    fdcId: 170923
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp coriander seeds
+    quantity: 1
+    unit: tsp
+    item: coriander seeds
+    grams: 1.8
+    milliliters: 4.92892
+    fdcId: 92006194
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp ground turmeric
+    quantity: 1
+    unit: tsp
+    item: ground turmeric
+    grams: 3
+    milliliters: 4.92892
+    fdcId: 172231
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 tbsp olive oil
+    quantity: 2
+    unit: tbsp
+    item: olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 150 g eggplant, diced
+    quantity: 150
+    unit: g
+    item: eggplant
+    note: diced
+    grams: 150
+    fdcId: 169228
+    matchConfidence: high
+    cooking: grilled
+  - raw: 200 g green bell pepper, diced
+    quantity: 200
+    unit: g
+    item: green bell pepper
+    note: diced
+    grams: 200
+    fdcId: 2258588
+    matchConfidence: high
+    cooking: grilled
+  - raw: 100 g zucchini, diced
+    quantity: 100
+    unit: g
+    item: zucchini
+    note: diced
+    grams: 100
+    fdcId: 169291
+    matchConfidence: medium
+    cooking: grilled
+  - raw: 5 g fresh ginger, finely grated
+    quantity: 5
+    unit: g
+    item: fresh ginger
+    note: finely grated
+    grams: 5
+    fdcId: 169231
+    matchConfidence: high
+    cooking: raw
+  - raw: 16 g coriander, fresh, chopped
+    quantity: 16
+    unit: g
+    item: coriander
+    note: fresh, chopped
+    grams: 16
+    fdcId: 84003192
+    matchConfidence: high
+    cooking: raw
+  - raw: 16 g chives, fresh, chopped
+    quantity: 16
+    unit: g
+    item: chives
+    note: fresh, chopped
+    grams: 16
+    fdcId: 169994
+    matchConfidence: high
+    cooking: raw
+  - raw: 16 g spring onion greens, sliced
+    quantity: 16
+    unit: g
+    item: spring onion greens
+    note: sliced
+    grams: 16
+    fdcId: 170006
+    matchConfidence: medium
+    cooking: raw
+  - raw: 80 ml lemon juice
+    quantity: 80
+    unit: ml
+    item: lemon juice
+    grams: 82.5
+    milliliters: 80
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: salt, to taste
+    item: salt
+    note: to taste
+    grams: 1
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: raw
+  - raw: black pepper, to taste
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 873
+    energyKj: 3651
+    protein_g: 44.5
+    fat_g: 47
+    satFat_g: 8.1
+    carbs_g: 74.1
+    fiber_g: 11.9
+    sugar_g: 9.2
+    sodium_mg: 642
+    availableCarb_g: 62.1
+  glycemic:
+    gi: 42
+    gl: 26
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 77
+  nutriScore:
+    grade: A
+    points: -1
+    category: general
+    version: "2023"
+    coverage: 0.89
+  inflammation:
+    score: -1.6
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.5
+  balance:
+    score: 7
+    band: high
+    nrf: 49.5
+    nr: 57.8
+    lim: 8.3
+    penalties:
+      satFat: 4.6
+      freeSugar: 0.5
+      sodium: 3.2
+    coverage: 0.89
+    energySources:
+      - name: "salmon fillets"
+        pct: 36
+      - name: "white quinoa"
+        pct: 33
+      - name: "olive oil"
+        pct: 21
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 156
+    vitB12: 151
+    vitC: 144
+    niacin: 97
+    vitB6: 87
+    copper: 75
+    selenium: 69
+    vitE: 68
+    vitD: 66
+    pantothenicAcid: 65
+    folate: 62
+    phosphorus: 62
+    vitK: 61
+    magnesium: 58
+    thiamin: 57
+    riboflavin: 57
+    iron: 39
+    potassium: 38
+    zinc: 33
+    choline: 24
+    vitA: 16
+    calcium: 10
+  processing:
+    minimallyProcessedPct: 99.3
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 6.618
+    ratios:
+      oligos: 5.344
+      fructose: 2.005
+      polyols: 0.544
+      lactose: 0
+    perServing:
+      fructan_g: 1.062
+      gos_g: 0.074
+      excessFructose_g: 0.301
+      lactose_g: 0
+      sorbitol_g: 0.109
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Put the quinoa in a saucepan with just enough stock to cover it, bring to the boil, then simmer gently until the grains are tender and the liquid is absorbed. Spread it out in a large bowl to cool completely.
+2. Toast the cumin, coriander seeds and turmeric in a dry pan over a medium heat until they just begin to smoke, then tip them out.
+3. Heat a grill pan or barbecue and char the eggplant, green pepper and zucchini until soft and marked, then dice them.
+4. Add the charred vegetables, toasted spices, 2 tbsp olive oil, ginger, coriander, chives, spring onion greens and 80 ml lemon juice to the quinoa, season with salt and pepper and toss gently.
+5. Brush the salmon with the remaining 1 tbsp olive oil and grill over a medium heat for about 3 minutes a side.
+6. Divide the quinoa between two plates, set the salmon on top and squeeze over the remaining lemon juice.

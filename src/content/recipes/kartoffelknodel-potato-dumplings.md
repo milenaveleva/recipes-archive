@@ -1,0 +1,209 @@
+---
+title: Kartoffelknödel (Potato Dumplings)
+description: Fluffy mashed-potato dumplings seasoned with nutmeg, simmered until tender and spooned over with golden olive oil breadcrumbs.
+imageUrl: https://fodmap-publicsite-us-east-2.s3.amazonaws.com/production/media/images/Low_FODMAP_Kartoffelknodel_-_Potat.2e16d0ba.fill-720x400.jpg
+imageAlt: Kartoffelknödel (Potato Dumplings)
+source:
+  name: monashfodmap.com
+  url: https://www.monashfodmap.com/recipe/kartoffelkn%C3%B6del-potato-dumplings/
+  kcalPerServing: 397
+servings: 8
+prepTime: PT10M
+cookTime: PT1H
+totalTime: PT1H10M
+cuisine: German
+course: Side Dish
+lists:
+  - Monash FODMAP
+ingredients:
+  - raw: 1500 g potatoes
+    quantity: 1500
+    unit: g
+    item: potatoes
+    grams: 1500
+    fdcId: 170026
+    matchConfidence: high
+    cooking: boiled
+  - raw: 150 g brown rice flour
+    quantity: 150
+    unit: g
+    item: brown rice flour
+    grams: 150
+    fdcId: 81001157
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 3 eggs
+    quantity: 3
+    item: eggs
+    grams: 150
+    fdcId: 171287
+    matchConfidence: high
+    cooking: boiled
+  - raw: 60 g whole-wheat breadcrumbs
+    quantity: 60
+    unit: g
+    item: whole-wheat breadcrumbs
+    grams: 60
+    fdcId: 9000124
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp salt
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: ½ tsp ground nutmeg
+    quantity: 0.5
+    unit: tsp
+    item: ground nutmeg
+    grams: 1.2
+    milliliters: 2.46446
+    fdcId: 171326
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 3 l water
+    quantity: 3
+    unit: l
+    item: water
+    grams: 3005.2
+    milliliters: 3000
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 6 tbsp extra virgin olive oil
+    quantity: 6
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 81
+    milliliters: 88.7208
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 23 g whole-wheat breadcrumbs
+    quantity: 23
+    unit: g
+    item: whole-wheat breadcrumbs
+    grams: 23
+    fdcId: 9000124
+    matchConfidence: medium
+    cooking: fried
+nutrition:
+  perServing:
+    energyKcal: 370
+    energyKj: 1550
+    protein_g: 9.5
+    fat_g: 13.2
+    satFat_g: 2.3
+    carbs_g: 54.8
+    fiber_g: 5.7
+    sugar_g: 2.3
+    sodium_mg: 397
+    availableCarb_g: 49.2
+  glycemic:
+    gi: 73
+    gl: 36
+    giBand: high
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 100
+  nutriScore:
+    grade: B
+    points: 2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0
+    band: neutral
+    method: fii v5
+  balance:
+    score: 4
+    band: low
+    nrf: 30.7
+    nr: 38.8
+    lim: 8.1
+    penalties:
+      satFat: 3.1
+      freeSugar: 0.3
+      sodium: 4.7
+    coverage: 1
+    energySources:
+      - name: "potatoes"
+        pct: 39
+      - name: "extra virgin olive oil"
+        pct: 24
+      - name: "brown rice flour"
+        pct: 19
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 59
+    vitB6: 43
+    copper: 32
+    vitC: 31
+    niacin: 23
+    thiamin: 21
+    pantothenicAcid: 20
+    phosphorus: 19
+    selenium: 19
+    magnesium: 18
+    potassium: 18
+    vitE: 15
+    riboflavin: 14
+    iron: 14
+    zinc: 14
+    choline: 13
+  processing:
+    minimallyProcessedPct: 89.2
+    ultraProcessedPct: 10.8
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.277
+    ratios:
+      oligos: 0.277
+      fructose: 0
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.041
+      gos_g: 0.042
+      excessFructose_g: 0
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Cover the potatoes with salted water in a large pot, bring to the boil and simmer uncovered for about 20 minutes, until tender. Drain and peel them.
+2. Mash the potatoes until smooth, then mix in the rice flour, eggs, 60 g breadcrumbs, salt and nutmeg. Shape into 8 balls.
+3. Bring the 3 litres of water to the boil, lower in the dumplings, then reduce to a gentle simmer and cook uncovered for 15–20 minutes, until cooked through.
+4. Meanwhile warm the olive oil in a small pan over a medium heat, add the remaining breadcrumbs and stir until golden and crisp.
+5. Lift the dumplings into a serving dish and spoon the crumbs and oil over the top.

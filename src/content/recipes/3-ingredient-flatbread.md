@@ -1,0 +1,159 @@
+---
+title: 3-Ingredient Flatbread
+description: Soft pan-cooked flatbreads made from a yoghurt and rice flour dough, with no yeast and no resting time.
+imageUrl: https://fodmap-publicsite-us-east-2.s3.amazonaws.com/production/media/images/Flatbread.2e16d0ba.fill-720x400.png
+imageAlt: 3-Ingredient Flatbread
+source:
+  name: monashfodmap.com
+  url: https://www.monashfodmap.com/recipe/3-ingredient-flatbread/
+  kcalPerServing: 124
+servings: 12
+prepTime: PT20M
+cookTime: PT15M
+totalTime: PT35M
+cuisine: Australian
+course: Bread
+lists:
+  - Monash FODMAP
+ingredients:
+  - raw: 350 g brown rice flour
+    quantity: 350
+    unit: g
+    item: brown rice flour
+    grams: 350
+    fdcId: 81001157
+    matchConfidence: medium
+    cooking: fried
+  - raw: 350 g plain yoghurt
+    quantity: 350
+    unit: g
+    item: plain yoghurt
+    grams: 350
+    fdcId: 81013025
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tsp baking powder
+    quantity: 1
+    unit: tsp
+    item: baking powder
+    grams: 4.6
+    milliliters: 4.92892
+    fdcId: 172804
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tbsp extra virgin olive oil
+    quantity: 1
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+nutrition:
+  perServing:
+    energyKcal: 138
+    energyKj: 576
+    protein_g: 3.2
+    fat_g: 3.1
+    satFat_g: 1
+    carbs_g: 25
+    fiber_g: 1.2
+    sugar_g: 1.3
+    sodium_mg: 46
+    availableCarb_g: 23.8
+  glycemic:
+    gi: 63
+    gl: 15
+    giBand: medium
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 100
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0
+    band: neutral
+    method: fii v5
+  balance:
+    score: 3
+    band: low
+    nrf: 20.4
+    nr: 25.4
+    lim: 5.1
+    penalties:
+      satFat: 3.6
+      freeSugar: 0
+      sodium: 1.5
+    coverage: 1
+    energySources:
+      - name: "brown rice flour"
+        pct: 78
+      - name: "plain yoghurt"
+        pct: 15
+      - name: "extra virgin olive oil"
+        pct: 7
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 51
+    phosphorus: 13
+    vitB6: 12
+    niacin: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.897
+    ratios:
+      oligos: 0.07
+      fructose: 0
+      polyols: 0
+      lactose: 0.862
+    perServing:
+      fructan_g: 0.002
+      gos_g: 0.02
+      excessFructose_g: 0
+      lactose_g: 0.862
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Stir the flour, yoghurt and baking powder together in a large bowl with a wooden spoon, then press the mixture into a ball with your hands.
+2. Turn the dough out onto a lightly floured surface and knead it for a minute or two until smooth.
+3. Shape it into a long log and cut it into 12 even pieces.
+4. Press each piece flat with your palm, then roll it out into a thin round.
+5. Warm a little oil in a frying pan over a medium heat and cook the rounds one or two at a time for 1–2 minutes a side, until browned in spots.
+
+## Tips
+
+- Brush the hot breads with garlic-infused olive oil or scatter over chopped fresh herbs for extra flavour.

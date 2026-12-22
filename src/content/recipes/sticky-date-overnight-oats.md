@@ -1,0 +1,207 @@
+---
+title: Sticky Date Overnight Oats
+description: Overnight oats and chia soaked in a blended date, almond butter and vanilla milk, with chopped Medjool date stirred through.
+imageUrl: https://desireerd.com/wp-content/uploads/2025/09/Sticky-Date-Overnight-Oats-7249.jpg
+imageAlt: Sticky Date Overnight Oats
+source:
+  name: desireerd.com
+  url: https://desireerd.com/sticky-date-overnight-oats-18g-protein/
+servings: 1
+prepTime: PT5M
+totalTime: PT5M
+cuisine: British
+course: Main Course
+lists:
+  - Desiree Nielsen
+ingredients:
+  - raw: 180 ml almond milk, unsweetened
+    quantity: 180
+    unit: ml
+    item: almond milk
+    note: unsweetened
+    grams: 199.3
+    milliliters: 180
+    fdcId: 9000101
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 Medjool dates, pitted
+    quantity: 2
+    item: Medjool dates
+    note: pitted
+    grams: 48
+    fdcId: 168191
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp almond butter
+    quantity: 1
+    unit: tbsp
+    item: almond butter
+    grams: 16
+    milliliters: 14.7868
+    fdcId: 168588
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tsp vanilla extract
+    quantity: 2
+    unit: tsp
+    item: vanilla extract
+    grams: 8.4
+    milliliters: 9.85784
+    fdcId: 173471
+    matchConfidence: high
+    cooking: raw
+  - raw: ¼ tsp ground cinnamon
+    quantity: 0.25
+    unit: tsp
+    item: ground cinnamon
+    grams: 0.7
+    milliliters: 1.23223
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: raw
+  - raw: ⅛ tsp salt
+    quantity: 0.125
+    unit: tsp
+    item: salt
+    grams: 0.8
+    milliliters: 0.616115
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: raw
+  - raw: 27 g rolled oats
+    quantity: 27
+    unit: g
+    item: rolled oats
+    grams: 27
+    fdcId: 89000153
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp chia seeds
+    quantity: 2
+    unit: tbsp
+    item: chia seeds
+    grams: 24
+    milliliters: 29.5736
+    fdcId: 84008209
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 500
+    energyKj: 2094
+    protein_g: 13.4
+    fat_g: 21
+    satFat_g: 1.9
+    carbs_g: 71.1
+    fiber_g: 17
+    sugar_g: 35.8
+    sodium_mg: 451
+    availableCarb_g: 54
+  glycemic:
+    gi: 50
+    gl: 27
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 91
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.2
+    band: anti-inflammatory
+    method: fii v5
+  balance:
+    score: 6
+    band: moderate
+    nrf: 40.7
+    nr: 46.5
+    lim: 5.8
+    penalties:
+      satFat: 1.9
+      freeSugar: 0
+      sodium: 3.9
+    coverage: 1
+    energySources:
+      - name: "Medjool dates"
+        pct: 27
+      - name: "chia seeds"
+        pct: 22
+      - name: "rolled oats"
+        pct: 21
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 86
+    manganese: 76
+    magnesium: 47
+    vitE: 35
+    iron: 26
+    phosphorus: 26
+    niacin: 21
+    calcium: 20
+    zinc: 20
+    riboflavin: 17
+    potassium: 17
+    pantothenicAcid: 11
+    vitB6: 10
+  processing:
+    minimallyProcessedPct: 94
+    ultraProcessedPct: 6
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 3.415
+    ratios:
+      oligos: 2.961
+      fructose: 0.003
+      polyols: 0.904
+      lactose: 0
+    perServing:
+      fructan_g: 0.474
+      gos_g: 0.373
+      excessFructose_g: 0
+      lactose_g: 0
+      sorbitol_g: 0.181
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Blend the almond milk with one of the dates, the almond butter, vanilla, cinnamon and salt until mostly smooth; a few flecks of date are fine.
+2. Chop the second date. Pour the date milk into a jar, add the chopped date, oats and chia seeds, stir well, close the lid and refrigerate for at least 4 hours.
+3. Eat cold, or warm it in a small pan over a medium heat, or in the microwave in short bursts, until steaming.
+
+## Tips
+
+- Use 240 ml milk if you plan to heat it in the morning.
+- The oats keep in the fridge for up to 4 days.
