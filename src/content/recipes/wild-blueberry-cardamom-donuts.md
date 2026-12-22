@@ -62,7 +62,7 @@ ingredients:
     item: baking powder
     grams: 4
     milliliters: 4.92892
-    fdcId: 172805
+    fdcId: 172804
     matchConfidence: medium
     cooking: baked
   - raw: ¼ tsp ground cardamom
@@ -85,15 +85,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 278
-    energyKj: 1165
+    energyKj: 1164
     protein_g: 3.9
     fat_g: 2.1
     satFat_g: 0.4
-    carbs_g: 64.7
+    carbs_g: 64.5
     fiber_g: 3.3
     sugar_g: 29.4
-    sodium_mg: 6
-    availableCarb_g: 61.4
+    sodium_mg: 58
+    availableCarb_g: 61.2
   glycemic:
     gi: 60
     gl: 37
@@ -115,13 +115,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 2.2
-    nr: 19.7
-    lim: 17.5
+    nrf: 1.4
+    nr: 19.8
+    lim: 18.4
     penalties:
       satFat: 0.7
       freeSugar: 16.7
-      sodium: 0.1
+      sodium: 0.9
     coverage: 0.91
     energySources:
       - name: "raw honey"
@@ -134,9 +134,9 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 75
+    phosphorus: 16
     copper: 16
     vitB6: 15
-    phosphorus: 14
     thiamin: 13
     magnesium: 12
     selenium: 11
@@ -179,6 +179,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

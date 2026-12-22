@@ -31,7 +31,7 @@ ingredients:
     item: baking powder
     grams: 8
     milliliters: 9.85784
-    fdcId: 172805
+    fdcId: 172804
     matchConfidence: medium
     cooking: fried
   - raw: 5 ml lemon juice
@@ -126,68 +126,68 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 701
-    energyKj: 2932
+    energyKcal: 697
+    energyKj: 2917
     protein_g: 12.1
     fat_g: 5.9
     satFat_g: 1.1
-    carbs_g: 159.6
-    fiber_g: 15.1
+    carbs_g: 157.8
+    fiber_g: 14.9
     sugar_g: 87.1
-    sodium_mg: 73
-    availableCarb_g: 144.6
+    sodium_mg: 697
+    availableCarb_g: 142.9
   glycemic:
     gi: 59
-    gl: 85
+    gl: 84
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 89
   nutriScore:
     grade: C
-    points: 6
+    points: 8
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.7
+    score: 0.8
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 9.9
-    nr: 30.9
-    lim: 21
+    nrf: 6.5
+    nr: 31.4
+    lim: 25
     penalties:
       satFat: 0.8
-      freeSugar: 19.7
-      sodium: 0.4
+      freeSugar: 19.8
+      sodium: 4.3
     coverage: 1
     energySources:
       - name: "gluten-free rolled oats"
         pct: 43
       - name: "raw honey"
-        pct: 36
+        pct: 37
       - name: "wild blueberries"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 255
-    phosphorus: 71
+    manganese: 254
+    phosphorus: 90
+    calcium: 50
     copper: 47
     selenium: 39
-    calcium: 32
     magnesium: 32
-    potassium: 30
-    zinc: 30
-    iron: 29
+    iron: 31
+    zinc: 29
     thiamin: 25
     pantothenicAcid: 22
     vitB6: 20
     riboflavin: 15
+    potassium: 12
     niacin: 11
     folate: 10
   processing:
@@ -199,9 +199,9 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 33.256
+    load: 33.258
     ratios:
-      oligos: 3.041
+      oligos: 3.045
       fructose: 31.735
       polyols: 0
       lactose: 0
@@ -218,7 +218,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
@@ -228,6 +227,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

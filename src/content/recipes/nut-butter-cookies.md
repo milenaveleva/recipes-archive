@@ -48,7 +48,7 @@ ingredients:
     item: baking powder
     grams: 2
     milliliters: 2.46446
-    fdcId: 172805
+    fdcId: 172804
     matchConfidence: medium
     cooking: baked
   - raw: 25 g gluten-free oat flour
@@ -71,14 +71,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 175
-    energyKj: 732
+    energyKj: 731
     protein_g: 5.2
     fat_g: 10.4
     satFat_g: 0.8
     carbs_g: 17.5
     fiber_g: 2.5
     sugar_g: 11.4
-    sodium_mg: 5
+    sodium_mg: 17
     availableCarb_g: 15
   glycemic:
     gi: 53
@@ -87,7 +87,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 66
+    measuredGiPct: 67
   nutriScore:
     grade: D
     points: 11
@@ -101,13 +101,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 31.1
-    nr: 44.9
-    lim: 13.8
+    nrf: 30.9
+    nr: 45
+    lim: 14.1
     penalties:
       satFat: 2.3
       freeSugar: 11.4
-      sodium: 0.1
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "almond butter"
@@ -161,6 +161,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

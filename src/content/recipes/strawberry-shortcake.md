@@ -42,7 +42,7 @@ ingredients:
     item: baking powder
     grams: 9.2
     milliliters: 9.85784
-    fdcId: 172805
+    fdcId: 172804
     matchConfidence: medium
     cooking: baked
   - raw: 4 tbsp extra virgin olive oil
@@ -118,16 +118,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 724
-    energyKj: 3030
+    energyKcal: 723
+    energyKj: 3027
     protein_g: 13.5
     fat_g: 57.3
     satFat_g: 23.7
-    carbs_g: 48.2
+    carbs_g: 47.8
     fiber_g: 7.6
     sugar_g: 20.5
-    sodium_mg: 25
-    availableCarb_g: 40.5
+    sodium_mg: 145
+    availableCarb_g: 40.2
   glycemic:
     gi: 50
     gl: 20
@@ -138,7 +138,7 @@ nutrition:
     measuredGiPct: 39
   nutriScore:
     grade: D
-    points: 13
+    points: 14
     category: general
     version: "2023"
     coverage: 1
@@ -147,15 +147,15 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 3
-    band: low
-    nrf: 20.6
-    nr: 40.3
-    lim: 19.7
+    score: 2
+    band: poor
+    nrf: 20
+    nr: 40.4
+    lim: 20.5
     penalties:
       satFat: 16.4
       freeSugar: 3.2
-      sodium: 0.2
+      sodium: 0.9
     coverage: 0.92
     energySources:
       - name: "almond flour"
@@ -172,16 +172,16 @@ nutrition:
     copper: 84
     vitC: 51
     magnesium: 38
-    phosphorus: 32
+    phosphorus: 36
     riboflavin: 27
     iron: 21
+    calcium: 20
     zinc: 19
     niacin: 17
-    potassium: 17
-    calcium: 16
+    potassium: 14
     folate: 12
   processing:
-    minimallyProcessedPct: 69.2
+    minimallyProcessedPct: 69.1
     ultraProcessedPct: 0.5
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -189,15 +189,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.142
+    load: 9.143
     ratios:
       oligos: 1.96
       fructose: 7.094
       polyols: 1.068
       lactose: 0
     perServing:
-      fructan_g: 0.483
-      gos_g: 0.104
+      fructan_g: 0.484
+      gos_g: 0.105
       excessFructose_g: 1.064
       lactose_g: 0
       sorbitol_g: 0.214
@@ -218,6 +218,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

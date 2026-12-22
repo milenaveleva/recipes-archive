@@ -59,7 +59,7 @@ ingredients:
     unit: g
     item: leafy greens
     grams: 15
-    fdcId: 88857634
+    fdcId: 84009788
     matchConfidence: medium
     cooking: raw
   - raw: 80 g rolled oats
@@ -220,16 +220,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 470
-    energyKj: 1965
+    energyKcal: 469
+    energyKj: 1961
     protein_g: 19.3
     fat_g: 4
     satFat_g: 0.8
-    carbs_g: 95.2
-    fiber_g: 16.3
-    sugar_g: 19.3
-    sodium_mg: 854
-    availableCarb_g: 78.7
+    carbs_g: 94.9
+    fiber_g: 16.2
+    sugar_g: 19
+    sodium_mg: 860
+    availableCarb_g: 78.5
   glycemic:
     gi: 47
     gl: 37
@@ -250,15 +250,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.19
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 67.2
-    nr: 76.6
-    lim: 9.4
+    nrf: 67.3
+    nr: 76.8
+    lim: 9.5
     penalties:
       satFat: 0.8
       freeSugar: 0.7
-      sodium: 7.9
+      sodium: 8
     coverage: 1
     energySources:
       - name: "black beans"
@@ -270,14 +270,14 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 104
+    vitC: 102
     vitK: 75
     copper: 56
-    folate: 46
-    magnesium: 36
-    vitA: 35
-    iron: 35
-    manganese: 35
+    folate: 47
+    magnesium: 37
+    vitA: 36
+    iron: 36
+    manganese: 36
     thiamin: 31
     potassium: 27
     vitB6: 24
@@ -297,15 +297,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 21.919
+    load: 21.045
     ratios:
-      oligos: 11.78
+      oligos: 10.032
       fructose: 15.321
       polyols: 0.66
       lactose: 0.095
     perServing:
-      fructan_g: 2.059
-      gos_g: 0.779
+      fructan_g: 1.717
+      gos_g: 0.772
       excessFructose_g: 2.298
       lactose_g: 0.095
       sorbitol_g: 0.209
@@ -335,6 +335,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

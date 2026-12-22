@@ -29,7 +29,7 @@ ingredients:
     item: aluminum-free baking powder
     grams: 4.6
     milliliters: 4.92892
-    fdcId: 172803
+    fdcId: 172804
     matchConfidence: medium
     cooking: baked
   - raw: 2 tsp onion powder
@@ -142,7 +142,7 @@ nutrition:
     carbs_g: 11
     fiber_g: 2.1
     sugar_g: 2.5
-    sodium_mg: 54
+    sodium_mg: 44
     availableCarb_g: 8.8
   glycemic:
     gi: 40
@@ -166,13 +166,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 71.3
-    nr: 75.7
-    lim: 4.4
+    nrf: 72.6
+    nr: 76.4
+    lim: 3.7
     penalties:
       satFat: 0.9
       freeSugar: 0
-      sodium: 3.5
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "chickpea flour"
@@ -223,6 +223,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

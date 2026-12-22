@@ -30,7 +30,7 @@ ingredients:
     item: baking powder
     grams: 2.3
     milliliters: 2.46446
-    fdcId: 172805
+    fdcId: 172804
     matchConfidence: medium
     cooking: baked
   - raw: 2 tbsp chaga powder
@@ -119,10 +119,10 @@ nutrition:
     protein_g: 5.4
     fat_g: 1.7
     satFat_g: 0.3
-    carbs_g: 76.5
-    fiber_g: 8
+    carbs_g: 76.4
+    fiber_g: 7.9
     sugar_g: 51.1
-    sodium_mg: 23
+    sodium_mg: 53
     availableCarb_g: 68.5
   glycemic:
     gi: 54
@@ -145,13 +145,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.2
-    nr: 29.4
-    lim: 14.2
+    nrf: 14.9
+    nr: 29.5
+    lim: 14.6
     penalties:
       satFat: 0.5
-      freeSugar: 13.3
-      sodium: 0.3
+      freeSugar: 13.4
+      sodium: 0.7
     coverage: 0.99
     energySources:
       - name: "Medjool dates"
@@ -168,8 +168,8 @@ nutrition:
     vitB6: 21
     pantothenicAcid: 16
     magnesium: 16
-    potassium: 14
-    phosphorus: 12
+    phosphorus: 13
+    potassium: 13
     iron: 11
     selenium: 11
   processing:
@@ -209,6 +209,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

@@ -122,7 +122,7 @@ ingredients:
     item: baking powder
     grams: 4.6
     milliliters: 4.92892
-    fdcId: 172805
+    fdcId: 172804
     matchConfidence: medium
     cooking: baked
   - raw: ½ tsp baking soda
@@ -142,10 +142,10 @@ nutrition:
     protein_g: 1.4
     fat_g: 4.1
     satFat_g: 0.5
-    carbs_g: 14.2
+    carbs_g: 14.1
     fiber_g: 1.2
     sugar_g: 7.2
-    sodium_mg: 1
+    sodium_mg: 24
     availableCarb_g: 13
   glycemic:
     gi: 61
@@ -156,8 +156,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 65
   nutriScore:
-    grade: C
-    points: 10
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
@@ -166,15 +166,15 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 9.1
-    nr: 26
-    lim: 16.8
+    nrf: 8.2
+    nr: 26.1
+    lim: 17.9
     penalties:
       satFat: 2.8
       freeSugar: 14
-      sodium: 0.1
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "raw honey"
@@ -231,6 +231,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

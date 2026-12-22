@@ -24,14 +24,14 @@ ingredients:
     fdcId: 168482
     matchConfidence: medium
     cooking: baked
-  - raw: ½ cup + 2 tbsp potato flour, plus extra for dusting
+  - raw: 0.625 cup potato flour, plus extra for dusting
     group: Gnocchi
     quantity: 0.625
     unit: cup
     item: potato flour
     note: plus extra for dusting
     grams: 100
-    milliliters: 147.868
+    milliliters: 147.8675
     fdcId: 168446
     matchConfidence: high
     cooking: boiled
@@ -220,6 +220,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

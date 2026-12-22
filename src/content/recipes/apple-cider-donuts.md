@@ -94,7 +94,7 @@ ingredients:
     item: baking powder
     grams: 8
     milliliters: 9.85784
-    fdcId: 172805
+    fdcId: 172804
     matchConfidence: medium
     cooking: baked
   - raw: 1 tsp ground cinnamon
@@ -157,15 +157,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 377
-    energyKj: 1579
+    energyKj: 1578
     protein_g: 5.1
     fat_g: 10.8
     satFat_g: 2.2
-    carbs_g: 69.3
+    carbs_g: 69.2
     fiber_g: 3.1
     sugar_g: 40.5
-    sodium_mg: 10
-    availableCarb_g: 66.2
+    sodium_mg: 62
+    availableCarb_g: 66
   glycemic:
     gi: 61
     gl: 40
@@ -187,13 +187,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -6.3
-    nr: 17.5
-    lim: 23.8
+    nrf: -6.8
+    nr: 17.6
+    lim: 24.4
     penalties:
       satFat: 2.9
-      freeSugar: 20.7
-      sodium: 0.1
+      freeSugar: 20.8
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "raw honey"
@@ -207,9 +207,9 @@ nutrition:
   micronutrients:
     manganese: 80
     copper: 21
+    phosphorus: 19
     selenium: 19
     thiamin: 17
-    phosphorus: 17
     magnesium: 14
     zinc: 12
     iron: 10
@@ -253,6 +253,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

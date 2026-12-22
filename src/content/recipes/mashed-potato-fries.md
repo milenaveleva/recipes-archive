@@ -66,7 +66,7 @@ ingredients:
     item: tomato paste
     grams: 170
     fdcId: 170459
-    matchConfidence: high
+    matchConfidence: medium
     cooking: raw
   - raw: 80 ml apple juice
     group: Barbecue sauce (optional)

@@ -18,10 +18,10 @@ ingredients:
     quantity: 720
     unit: ml
     item: vegetable broth
-    grams: 730.4
+    grams: 672.6
     milliliters: 720
     fdcId: 171583
-    matchConfidence: high
+    matchConfidence: medium
     cooking: boiled
     proxyOk: true
   - raw: 2 stalks lemongrass, halved and bruised
@@ -167,21 +167,21 @@ ingredients:
     item: sea salt, to taste
     note: optional
     fdcId: 94402918
-    matchConfidence: high
+    matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 188
-    energyKj: 786
-    protein_g: 2.4
+    energyKcal: 186
+    energyKj: 780
+    protein_g: 2.3
     fat_g: 4.1
     satFat_g: 3.2
-    carbs_g: 36.4
+    carbs_g: 36.2
     fiber_g: 1.6
-    sugar_g: 26.1
-    sodium_mg: 2409
-    availableCarb_g: 34.9
+    sugar_g: 26
+    sodium_mg: 2323
+    availableCarb_g: 34.6
   glycemic:
     gi: 50
     gl: 17
@@ -189,7 +189,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 28
+    measuredGiPct: 29
   nutriScore:
     grade: C
     points: 6
@@ -204,13 +204,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -37.4
-    nr: 43.8
-    lim: 81.2
+    nrf: -36.1
+    nr: 43.6
+    lim: 79.8
     penalties:
-      satFat: 8.5
+      satFat: 8.6
       freeSugar: 17
-      sodium: 55.7
+      sodium: 54.2
     coverage: 1
     energySources:
       - name: "coconut aminos"
@@ -222,32 +222,31 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitA: 21
     vitK: 21
+    vitA: 20
     vitC: 16
     copper: 16
     riboflavin: 11
     manganese: 11
-    thiamin: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 31.8
-    ultraProcessedPct: 3.7
+    minimallyProcessedPct: 32
+    ultraProcessedPct: 3.8
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.358
+    load: 11.134
     ratios:
-      oligos: 9.033
+      oligos: 8.809
       fructose: 3.938
       polyols: 0.712
       lactose: 0
     perServing:
-      fructan_g: 1.744
-      gos_g: 0.1
+      fructan_g: 1.701
+      gos_g: 0.098
       excessFructose_g: 0.591
       lactose_g: 0
       sorbitol_g: 0.112
@@ -270,6 +269,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

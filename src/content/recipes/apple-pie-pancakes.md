@@ -93,7 +93,7 @@ ingredients:
     item: baking powder
     grams: 4.6
     milliliters: 4.92892
-    fdcId: 172805
+    fdcId: 172804
     matchConfidence: medium
     cooking: fried
   - raw: 2 tbsp raw honey, for drizzling
@@ -169,16 +169,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 524
-    energyKj: 2192
+    energyKcal: 523
+    energyKj: 2188
     protein_g: 8.5
     fat_g: 5.7
     satFat_g: 1
-    carbs_g: 118.2
+    carbs_g: 117.7
     fiber_g: 9.2
     sugar_g: 75.5
-    sodium_mg: 66
-    availableCarb_g: 107.6
+    sodium_mg: 245
+    availableCarb_g: 107.1
   glycemic:
     gi: 55
     gl: 59
@@ -186,7 +186,7 @@ nutrition:
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 66
+    measuredGiPct: 67
   nutriScore:
     grade: C
     points: 5
@@ -200,13 +200,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 4.1
-    nr: 25.7
-    lim: 21.7
+    nrf: 2.7
+    nr: 25.9
+    lim: 23.2
     penalties:
       satFat: 0.9
       freeSugar: 20.2
-      sodium: 0.5
+      sodium: 2
     coverage: 1
     energySources:
       - name: "whole-grain gluten-free oat flour"
@@ -219,17 +219,17 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 111
+    phosphorus: 39
     copper: 37
-    phosphorus: 33
     selenium: 32
     thiamin: 25
     magnesium: 22
+    calcium: 18
+    iron: 18
     zinc: 18
-    iron: 17
-    potassium: 15
-    calcium: 13
     riboflavin: 12
     vitC: 11
+    potassium: 10
   processing:
     minimallyProcessedPct: 94.8
     ultraProcessedPct: 1.9
@@ -239,9 +239,9 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 76.625
+    load: 76.626
     ratios:
-      oligos: 1.276
+      oligos: 1.278
       fructose: 73.286
       polyols: 2.701
       lactose: 0
@@ -271,6 +271,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

@@ -738,6 +738,8 @@ export const VARIANT_RECORDS: Readonly<Record<number, readonly { to: number; whe
   89035555: [{ to: 94402918 }],
   89000036: [{ to: 94402918, unless: /\blow[- ]sodium\b|\breduced[- ]salt\b/i }],
   9000159: [{ to: 94402918, unless: /\bblack salt\b|\bkala namak\b/i }],
+  172805: [{ to: 172804, unless: /\blow[- ]sodium\b/i }], // low-sodium baking powder only when named
+  87006616: [{ to: 84009788, unless: /\bmesclun\b|\bspring mix\b/i }], // mixed salad leaves
   // Spoon-measured spices, salts, oils and vinegars: the record with a volume density over a
   // same-food record listed per 100 g only, so a "1 tsp" or "1 pinch" line gets a weight.
   81017063: [{ to: 170931 }], // Pepper, black, ground → Spices, pepper, black

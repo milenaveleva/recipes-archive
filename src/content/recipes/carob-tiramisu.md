@@ -52,7 +52,7 @@ ingredients:
     item: baking powder
     grams: 4.6
     milliliters: 4.92892
-    fdcId: 172805
+    fdcId: 172804
     matchConfidence: medium
     cooking: baked
   - raw: 1 tsp baking soda
@@ -192,15 +192,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 977
-    energyKj: 4087
+    energyKj: 4086
     protein_g: 21.5
     fat_g: 51.7
     satFat_g: 18.1
-    carbs_g: 120.9
-    fiber_g: 8.1
+    carbs_g: 120.8
+    fiber_g: 8
     sugar_g: 79
-    sodium_mg: 64
-    availableCarb_g: 112.9
+    sodium_mg: 123
+    availableCarb_g: 112.7
   glycemic:
     gi: 54
     gl: 60
@@ -222,13 +222,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 2
-    nr: 25.9
-    lim: 23.9
+    nrf: 1.8
+    nr: 26
+    lim: 24.2
     penalties:
       satFat: 9.3
       freeSugar: 14.4
-      sodium: 0.3
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "raw cashews"
@@ -243,19 +243,19 @@ nutrition:
     copper: 201
     manganese: 143
     magnesium: 68
-    phosphorus: 54
+    phosphorus: 56
     zinc: 51
     selenium: 44
     iron: 42
     thiamin: 39
     vitE: 36
     vitB6: 21
-    potassium: 20
     riboflavin: 19
     vitK: 18
+    potassium: 18
     pantothenicAcid: 15
     niacin: 14
-    calcium: 11
+    calcium: 12
     folate: 10
   processing:
     minimallyProcessedPct: 98.5
@@ -296,6 +296,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

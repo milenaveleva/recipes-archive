@@ -68,7 +68,7 @@ ingredients:
     note: chopped
     grams: 65
     fdcId: 168464
-    matchConfidence: high
+    matchConfidence: medium
     cooking: raw
     prep: juiced
   - raw: ¼ tsp spirulina powder
@@ -170,6 +170,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

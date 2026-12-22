@@ -102,7 +102,7 @@ ingredients:
     item: baking powder
     grams: 11.5
     milliliters: 12.322299999999998
-    fdcId: 172805
+    fdcId: 172804
     matchConfidence: medium
     cooking: baked
   - raw: 100 ml water
@@ -125,19 +125,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 667
-    energyKj: 2791
+    energyKcal: 666
+    energyKj: 2787
     protein_g: 7.5
     fat_g: 27
     satFat_g: 6.3
-    carbs_g: 104.9
+    carbs_g: 104.4
     fiber_g: 15.2
     sugar_g: 24.2
-    sodium_mg: 26
-    availableCarb_g: 89.7
+    sodium_mg: 205
+    availableCarb_g: 89.2
   glycemic:
     gi: 64
-    gl: 58
+    gl: 57
     giBand: medium
     glBand: high
     glBasis: meal
@@ -145,24 +145,24 @@ nutrition:
     measuredGiPct: 37
   nutriScore:
     grade: C
-    points: 8
+    points: 9
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 18.1
-    nr: 26.1
-    lim: 8
+    nrf: 17.1
+    nr: 26.3
+    lim: 9.2
     penalties:
       satFat: 4.7
       freeSugar: 3.1
-      sodium: 0.2
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -174,18 +174,18 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 110
+    manganese: 109
     copper: 72
-    phosphorus: 29
+    phosphorus: 34
     magnesium: 28
     vitE: 24
-    iron: 21
-    potassium: 17
+    iron: 22
+    calcium: 19
     zinc: 16
-    calcium: 14
     thiamin: 13
     selenium: 13
     vitK: 12
+    potassium: 12
     vitB6: 10
   processing:
     minimallyProcessedPct: 100
@@ -198,12 +198,12 @@ nutrition:
     lowFodmap: false
     load: 11.366
     ratios:
-      oligos: 4.664
+      oligos: 4.665
       fructose: 8.291
       polyols: 0.743
       lactose: 0
     perServing:
-      fructan_g: 0.912
+      fructan_g: 0.913
       gos_g: 0.116
       excessFructose_g: 1.244
       lactose_g: 0
@@ -231,6 +231,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

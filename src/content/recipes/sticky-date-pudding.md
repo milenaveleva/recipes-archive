@@ -95,7 +95,7 @@ ingredients:
     item: baking powder
     grams: 4.6
     milliliters: 4.92892
-    fdcId: 172805
+    fdcId: 172804
     matchConfidence: medium
     cooking: baked
   - raw: 5 tbsp raw honey
@@ -194,16 +194,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 319
-    energyKj: 1333
+    energyKcal: 318
+    energyKj: 1332
     protein_g: 3.9
     fat_g: 2
     satFat_g: 0.3
-    carbs_g: 77.4
+    carbs_g: 77.2
     fiber_g: 5.6
     sugar_g: 48.6
-    sodium_mg: 35
-    availableCarb_g: 71.8
+    sodium_mg: 80
+    availableCarb_g: 71.7
   glycemic:
     gi: 55
     gl: 40
@@ -225,13 +225,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 10.3
-    nr: 24.8
-    lim: 14.5
+    nrf: 9.7
+    nr: 24.9
+    lim: 15.2
     penalties:
       satFat: 0.5
       freeSugar: 13.5
-      sodium: 0.5
+      sodium: 1.1
     coverage: 0.98
     energySources:
       - name: "deglet noor dates"
@@ -247,9 +247,9 @@ nutrition:
     copper: 30
     vitB6: 23
     magnesium: 16
+    phosphorus: 15
     pantothenicAcid: 13
-    phosphorus: 13
-    potassium: 13
+    potassium: 12
     thiamin: 11
     niacin: 11
   processing:
@@ -263,7 +263,7 @@ nutrition:
     lowFodmap: false
     load: 7.922
     ratios:
-      oligos: 1.669
+      oligos: 1.67
       fructose: 6.359
       polyols: 0.728
       lactose: 0
@@ -293,6 +293,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

@@ -45,8 +45,9 @@ ingredients:
   - raw: 2 lemon slices
     quantity: 2
     item: lemon slices
+    grams: 116
     fdcId: 167746
-    matchConfidence: high
+    matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
   - raw: 140 g ice
@@ -144,6 +145,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

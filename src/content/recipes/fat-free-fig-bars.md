@@ -137,20 +137,20 @@ ingredients:
     item: baking powder
     grams: 1.2
     milliliters: 1.23223
-    fdcId: 172805
+    fdcId: 172804
     matchConfidence: medium
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 611
-    energyKj: 2555
+    energyKcal: 610
+    energyKj: 2554
     protein_g: 9.1
     fat_g: 4.7
     satFat_g: 0.8
-    carbs_g: 140.8
+    carbs_g: 140.7
     fiber_g: 11
     sugar_g: 84.3
-    sodium_mg: 78
+    sodium_mg: 101
     availableCarb_g: 129.7
   glycemic:
     gi: 60
@@ -173,13 +173,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 4.4
+    nrf: 4.3
     nr: 23.2
-    lim: 18.8
+    lim: 18.9
     penalties:
       satFat: 0.6
       freeSugar: 17.6
-      sodium: 0.6
+      sodium: 0.7
     coverage: 0.97
     energySources:
       - name: "dried figs"
@@ -195,14 +195,14 @@ nutrition:
     copper: 47
     magnesium: 30
     thiamin: 27
-    phosphorus: 24
+    phosphorus: 25
     selenium: 23
     zinc: 19
     iron: 17
-    potassium: 17
     vitB6: 16
+    potassium: 16
+    calcium: 14
     niacin: 13
-    calcium: 13
     pantothenicAcid: 12
     vitK: 11
     riboflavin: 11
@@ -250,6 +250,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

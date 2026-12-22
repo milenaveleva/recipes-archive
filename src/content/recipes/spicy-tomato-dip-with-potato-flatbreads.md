@@ -133,7 +133,7 @@ ingredients:
     item: aluminium-free baking powder
     grams: 1.2
     milliliters: 1.23223
-    fdcId: 83170355
+    fdcId: 172804
     matchConfidence: medium
     cooking: fried
   - raw: ½ cup cassava flour, plus extra as needed
@@ -160,15 +160,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 131
-    energyKj: 549
+    energyKj: 548
     protein_g: 3.2
     fat_g: 0.5
     satFat_g: 0.1
     carbs_g: 31.3
     fiber_g: 4.1
     sugar_g: 7.9
-    sodium_mg: 151
-    availableCarb_g: 27.3
+    sodium_mg: 139
+    availableCarb_g: 27.2
   glycemic:
     gi: 61
     gl: 16
@@ -191,13 +191,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 76.5
-    nr: 85.1
-    lim: 8.6
+    nrf: 78.3
+    nr: 86.5
+    lim: 8.2
     penalties:
       satFat: 0.4
       freeSugar: 3.2
-      sodium: 5
+      sodium: 4.6
     coverage: 1
     energySources:
       - name: "cassava flour"

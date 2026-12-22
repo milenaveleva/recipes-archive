@@ -48,7 +48,7 @@ ingredients:
     item: baking powder
     grams: 9.2
     milliliters: 9.85784
-    fdcId: 172805
+    fdcId: 172804
     matchConfidence: medium
     cooking: baked
   - raw: ⅔ cup almond milk, unsweetened
@@ -105,16 +105,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 211
-    energyKj: 881
+    energyKcal: 210
+    energyKj: 879
     protein_g: 2.2
     fat_g: 7.9
     satFat_g: 1.1
-    carbs_g: 35
+    carbs_g: 34.9
     fiber_g: 1.8
     sugar_g: 16.3
-    sodium_mg: 13
-    availableCarb_g: 33.2
+    sodium_mg: 73
+    availableCarb_g: 33
   glycemic:
     gi: 61
     gl: 20
@@ -124,8 +124,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 67
   nutriScore:
-    grade: C
-    points: 9
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
@@ -136,13 +136,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 6.6
-    nr: 21.1
-    lim: 14.5
+    nrf: 5.4
+    nr: 21.2
+    lim: 15.8
     penalties:
       satFat: 2.7
       freeSugar: 11.6
-      sodium: 0.3
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -155,8 +155,8 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 40
+    phosphorus: 13
     vitE: 11
-    phosphorus: 11
     copper: 11
   processing:
     minimallyProcessedPct: 97.6
@@ -200,6 +200,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

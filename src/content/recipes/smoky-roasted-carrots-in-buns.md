@@ -133,7 +133,7 @@ ingredients:
     grams: 60
     milliliters: 59.1472
     fdcId: 9000121
-    matchConfidence: medium
+    matchConfidence: high
     cooking: raw
   - raw: 40 g red onion, diced
     group: Toppings

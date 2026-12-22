@@ -76,7 +76,7 @@ ingredients:
     item: baking powder
     grams: 9
     milliliters: 9.85784
-    fdcId: 172805
+    fdcId: 172804
     matchConfidence: medium
     cooking: baked
   - raw: 1 tbsp pumpkin pie spice
@@ -108,16 +108,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 362
-    energyKj: 1514
+    energyKcal: 361
+    energyKj: 1511
     protein_g: 6.2
     fat_g: 3.3
     satFat_g: 0.7
-    carbs_g: 81.3
+    carbs_g: 81
     fiber_g: 4.6
     sugar_g: 45.4
-    sodium_mg: 14
-    availableCarb_g: 76.7
+    sodium_mg: 131
+    availableCarb_g: 76.4
   glycemic:
     gi: 60
     gl: 46
@@ -128,7 +128,7 @@ nutrition:
     measuredGiPct: 70
   nutriScore:
     grade: D
-    points: 11
+    points: 12
     category: general
     version: "2023"
     coverage: 1
@@ -139,13 +139,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14
-    nr: 34.4
-    lim: 20.4
+    nrf: 12.8
+    nr: 34.6
+    lim: 21.9
     penalties:
       satFat: 0.9
       freeSugar: 19.3
-      sodium: 0.2
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "raw honey"
@@ -160,15 +160,15 @@ nutrition:
     manganese: 91
     vitA: 35
     copper: 30
-    phosphorus: 25
+    phosphorus: 28
     thiamin: 19
     selenium: 19
     magnesium: 17
     iron: 15
     zinc: 14
+    calcium: 12
     pantothenicAcid: 11
     vitB6: 11
-    potassium: 10
   processing:
     minimallyProcessedPct: 96.2
     ultraProcessedPct: 0
@@ -180,12 +180,12 @@ nutrition:
     lowFodmap: false
     load: 19.488
     ratios:
-      oligos: 1.062
+      oligos: 1.063
       fructose: 17.016
       polyols: 1.941
       lactose: 0
     perServing:
-      fructan_g: 0.168
+      fructan_g: 0.169
       gos_g: 0.114
       excessFructose_g: 2.552
       lactose_g: 0
@@ -207,6 +207,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

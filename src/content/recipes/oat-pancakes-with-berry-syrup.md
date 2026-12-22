@@ -31,7 +31,7 @@ ingredients:
     item: baking powder
     grams: 4
     milliliters: 4.92892
-    fdcId: 172805
+    fdcId: 172804
     matchConfidence: medium
     cooking: fried
   - raw: ¼ cup applesauce, unsweetened
@@ -129,27 +129,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 761
-    energyKj: 3183
+    energyKcal: 759
+    energyKj: 3175
     protein_g: 15.3
     fat_g: 9.3
     satFat_g: 1.5
-    carbs_g: 160.6
-    fiber_g: 12.9
+    carbs_g: 159.7
+    fiber_g: 12.8
     sugar_g: 87.7
-    sodium_mg: 27
-    availableCarb_g: 147.7
+    sodium_mg: 339
+    availableCarb_g: 146.9
   glycemic:
     gi: 60
-    gl: 89
+    gl: 88
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 47
+    measuredGiPct: 48
   nutriScore:
     grade: C
-    points: 5
+    points: 6
     category: general
     version: "2023"
     coverage: 1
@@ -158,19 +158,19 @@ nutrition:
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 9.6
-    nr: 29.5
-    lim: 19.9
+    nrf: 8
+    nr: 29.7
+    lim: 21.7
     penalties:
       satFat: 1
       freeSugar: 18.7
-      sodium: 0.2
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "gluten-free oat flour"
-        pct: 50
+        pct: 51
       - name: "raw honey"
         pct: 34
       - name: "mixed frozen berries"
@@ -178,19 +178,19 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 230
+    manganese: 229
+    phosphorus: 69
     copper: 61
     selenium: 60
-    phosphorus: 59
     thiamin: 44
     magnesium: 39
-    zinc: 32
     iron: 31
-    potassium: 22
-    calcium: 21
+    zinc: 31
+    calcium: 30
     vitC: 20
     vitE: 16
     riboflavin: 14
+    potassium: 13
     niacin: 11
     vitB6: 11
     folate: 11
@@ -204,9 +204,9 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 47.896
+    load: 47.897
     ratios:
-      oligos: 2.378
+      oligos: 2.38
       fructose: 46.706
       polyols: 0.002
       lactose: 0
@@ -237,6 +237,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

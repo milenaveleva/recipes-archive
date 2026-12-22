@@ -47,7 +47,7 @@ ingredients:
     item: baking powder
     grams: 2.3
     milliliters: 2.46446
-    fdcId: 172805
+    fdcId: 172804
     matchConfidence: medium
     cooking: baked
   - raw: ½ tsp baking soda
@@ -105,8 +105,8 @@ nutrition:
     carbs_g: 22.3
     fiber_g: 1.5
     sugar_g: 11.6
-    sodium_mg: 4
-    availableCarb_g: 20.8
+    sodium_mg: 15
+    availableCarb_g: 20.7
   glycemic:
     gi: 59
     gl: 12
@@ -128,13 +128,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 6.7
+    nrf: 6.3
     nr: 23.4
-    lim: 16.7
+    lim: 17.2
     penalties:
       satFat: 1.1
       freeSugar: 15.5
-      sodium: 0.2
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "gluten-free oat flour"
@@ -187,6 +187,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

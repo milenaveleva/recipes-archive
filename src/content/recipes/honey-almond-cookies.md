@@ -38,7 +38,7 @@ ingredients:
     item: baking powder
     grams: 2.3
     milliliters: 2.46446
-    fdcId: 172805
+    fdcId: 172804
     matchConfidence: medium
     cooking: baked
   - raw: 1 tbsp extra virgin olive oil
@@ -88,7 +88,7 @@ nutrition:
     carbs_g: 12.1
     fiber_g: 0.9
     sugar_g: 9.1
-    sodium_mg: 1
+    sodium_mg: 13
     availableCarb_g: 11.1
   glycemic:
     gi: 58
@@ -97,7 +97,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 79
   nutriScore:
     grade: D
     points: 16
@@ -111,13 +111,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.5
+    nrf: 16.1
     nr: 35.8
-    lim: 19.3
+    lim: 19.8
     penalties:
       satFat: 2.5
       freeSugar: 16.8
-      sodium: 0.1
+      sodium: 0.5
     coverage: 0.92
     energySources:
       - name: "almond flour"
@@ -158,7 +158,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Canadian Nutrient File 2026 (Health Canada)
     - Livsmedelsverket Swedish food composition database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
@@ -168,6 +167,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

@@ -53,7 +53,7 @@ ingredients:
     note: sliced
     grams: 200
     fdcId: 168464
-    matchConfidence: high
+    matchConfidence: medium
     cooking: fried
   - raw: 2 cloves garlic, minced
     group: Stir fry
@@ -222,6 +222,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

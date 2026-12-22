@@ -85,10 +85,10 @@ ingredients:
     unit: ml
     item: vegetable broth
     note: plus more as needed
-    grams: 730.4
+    grams: 672.6
     milliliters: 720
     fdcId: 171583
-    matchConfidence: high
+    matchConfidence: medium
     cooking: boiled
     proxyOk: true
   - raw: 30 g parsley, fresh, finely chopped
@@ -112,16 +112,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 348
-    energyKj: 1457
-    protein_g: 13.2
+    energyKcal: 347
+    energyKj: 1451
+    protein_g: 13.1
     fat_g: 3.2
     satFat_g: 0.7
-    carbs_g: 69.7
+    carbs_g: 69.5
     fiber_g: 5.4
-    sugar_g: 5.3
-    sodium_mg: 1382
-    availableCarb_g: 64.4
+    sugar_g: 5.1
+    sodium_mg: 1296
+    availableCarb_g: 64.1
   glycemic:
     gi: 71
     gl: 45
@@ -144,13 +144,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.4
-    nr: 46.1
-    lim: 18.7
+    nrf: 28.4
+    nr: 46
+    lim: 17.7
     penalties:
       satFat: 1
-      freeSugar: 0.5
-      sodium: 17.3
+      freeSugar: 0.4
+      sodium: 16.3
     coverage: 1
     energySources:
       - name: "millet"
@@ -168,9 +168,9 @@ nutrition:
     niacin: 41
     pantothenicAcid: 32
     vitC: 31
-    thiamin: 30
+    thiamin: 29
     selenium: 29
-    riboflavin: 27
+    riboflavin: 26
     zinc: 26
     magnesium: 24
     vitB6: 22
@@ -180,7 +180,7 @@ nutrition:
     vitA: 15
     potassium: 13
   processing:
-    minimallyProcessedPct: 94.8
+    minimallyProcessedPct: 95.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -188,15 +188,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.896
+    load: 17.671
     ratios:
-      oligos: 16.412
+      oligos: 16.187
       fructose: 0.795
       polyols: 2.173
       lactose: 0
     perServing:
-      fructan_g: 3.28
-      gos_g: 0.159
+      fructan_g: 3.237
+      gos_g: 0.157
       excessFructose_g: 0.119
       lactose_g: 0
       sorbitol_g: 0.049

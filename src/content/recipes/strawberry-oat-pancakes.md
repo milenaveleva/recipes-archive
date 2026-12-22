@@ -31,7 +31,7 @@ ingredients:
     item: baking powder
     grams: 9.2
     milliliters: 9.85784
-    fdcId: 172805
+    fdcId: 172804
     matchConfidence: medium
     cooking: fried
   - raw: 80 ml almond milk, unsweetened
@@ -127,27 +127,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 670
-    energyKj: 2804
+    energyKcal: 666
+    energyKj: 2786
     protein_g: 13.6
     fat_g: 7.5
     satFat_g: 1.2
-    carbs_g: 148.4
-    fiber_g: 14.6
+    carbs_g: 146.3
+    fiber_g: 14.4
     sugar_g: 71.9
-    sodium_mg: 79
-    availableCarb_g: 133.7
+    sodium_mg: 797
+    availableCarb_g: 131.8
   glycemic:
     gi: 57
-    gl: 76
+    gl: 75
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 94
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -156,15 +156,15 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 5
-    band: moderate
-    nrf: 34.6
-    nr: 51.4
-    lim: 16.8
+    score: 4
+    band: low
+    nrf: 30.6
+    nr: 52.2
+    lim: 21.6
     penalties:
       satFat: 0.9
-      freeSugar: 15.4
-      sodium: 0.5
+      freeSugar: 15.5
+      sodium: 5.2
     coverage: 1
     energySources:
       - name: "rolled oats"
@@ -177,14 +177,14 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 105
-    phosphorus: 57
-    manganese: 51
+    phosphorus: 79
+    calcium: 59
+    manganese: 49
     magnesium: 40
-    potassium: 38
-    calcium: 37
-    iron: 33
+    iron: 34
     copper: 21
     vitB6: 18
+    potassium: 18
     vitE: 12
     pantothenicAcid: 10
   processing:
@@ -196,15 +196,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 29.971
+    load: 29.973
     ratios:
-      oligos: 3.143
+      oligos: 3.148
       fructose: 28.398
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 0.552
-      gos_g: 0.291
+      fructan_g: 0.553
+      gos_g: 0.292
       excessFructose_g: 4.26
       lactose_g: 0
       sorbitol_g: 0
@@ -215,7 +215,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

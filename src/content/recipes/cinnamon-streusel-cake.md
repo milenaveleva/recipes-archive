@@ -122,7 +122,7 @@ ingredients:
     item: baking powder
     grams: 9.2
     milliliters: 9.85784
-    fdcId: 172805
+    fdcId: 172804
     matchConfidence: medium
     cooking: baked
   - raw: ½ tsp baking soda
@@ -181,15 +181,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 489
-    energyKj: 2047
+    energyKj: 2044
     protein_g: 5.5
     fat_g: 16.4
     satFat_g: 2.4
-    carbs_g: 85.3
-    fiber_g: 4.3
+    carbs_g: 85
+    fiber_g: 4.2
     sugar_g: 37.4
-    sodium_mg: 38
-    availableCarb_g: 81.1
+    sodium_mg: 157
+    availableCarb_g: 80.7
   glycemic:
     gi: 62
     gl: 50
@@ -199,8 +199,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 76
   nutriScore:
-    grade: C
-    points: 9
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
@@ -211,13 +211,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 1.8
-    nr: 19
-    lim: 17.2
+    nrf: 0.8
+    nr: 19.1
+    lim: 18.3
     penalties:
       satFat: 2.4
       freeSugar: 14.4
-      sodium: 0.3
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "brown rice flour"
@@ -230,7 +230,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 101
-    phosphorus: 25
+    phosphorus: 28
     copper: 23
     vitE: 19
     magnesium: 18
@@ -240,6 +240,7 @@ nutrition:
     selenium: 15
     zinc: 14
     iron: 13
+    calcium: 11
   processing:
     minimallyProcessedPct: 96.9
     ultraProcessedPct: 1.3
@@ -249,15 +250,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.834
+    load: 19.835
     ratios:
-      oligos: 0.622
+      oligos: 0.623
       fructose: 19.523
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 0.089
-      gos_g: 0.095
+      fructan_g: 0.09
+      gos_g: 0.096
       excessFructose_g: 2.928
       lactose_g: 0
       sorbitol_g: 0
@@ -284,6 +285,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

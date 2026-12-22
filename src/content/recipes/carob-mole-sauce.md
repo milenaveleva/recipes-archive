@@ -119,10 +119,10 @@ ingredients:
     quantity: 240
     unit: ml
     item: vegetable broth
-    grams: 243.5
+    grams: 224.2
     milliliters: 240
     fdcId: 171583
-    matchConfidence: high
+    matchConfidence: medium
     cooking: boiled
     proxyOk: true
   - raw: 1 cup almond milk, unsweetened
@@ -146,16 +146,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 199
-    energyKj: 832
-    protein_g: 7
+    energyKcal: 198
+    energyKj: 830
+    protein_g: 6.9
     fat_g: 10.2
     satFat_g: 1.9
-    carbs_g: 26.1
+    carbs_g: 26
     fiber_g: 7.3
-    sugar_g: 12.3
-    sodium_mg: 1048
-    availableCarb_g: 18.9
+    sugar_g: 12.2
+    sodium_mg: 1020
+    availableCarb_g: 18.8
   glycemic:
     gi: 40
     gl: 7
@@ -166,7 +166,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -178,13 +178,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 38.3
+    nrf: 38.9
     nr: 66.8
-    lim: 28.5
+    lim: 27.9
     penalties:
       satFat: 4.8
-      freeSugar: 0.8
-      sodium: 22.9
+      freeSugar: 0.7
+      sodium: 22.4
     coverage: 1
     energySources:
       - name: "peanut butter"
@@ -208,7 +208,7 @@ nutrition:
     potassium: 12
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 80.5
+    minimallyProcessedPct: 80.6
     ultraProcessedPct: 9.9
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -216,15 +216,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.505
+    load: 18.43
     ratios:
-      oligos: 18.177
+      oligos: 18.102
       fructose: 0.627
       polyols: 0.028
       lactose: 0
     perServing:
-      fructan_g: 3.449
-      gos_g: 0.281
+      fructan_g: 3.434
+      gos_g: 0.28
       excessFructose_g: 0.094
       lactose_g: 0
       sorbitol_g: 0.006
@@ -255,6 +255,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

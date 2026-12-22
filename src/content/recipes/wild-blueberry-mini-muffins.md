@@ -46,7 +46,7 @@ ingredients:
     item: baking powder
     grams: 2
     milliliters: 2.46446
-    fdcId: 172805
+    fdcId: 172804
     matchConfidence: medium
     cooking: baked
   - raw: ¼ tsp sea salt
@@ -92,11 +92,11 @@ nutrition:
     protein_g: 1.1
     fat_g: 1.2
     satFat_g: 0.1
-    carbs_g: 11.4
+    carbs_g: 11.3
     fiber_g: 1.7
     sugar_g: 6.6
-    sodium_mg: 37
-    availableCarb_g: 9.7
+    sodium_mg: 47
+    availableCarb_g: 9.6
   glycemic:
     gi: 57
     gl: 6
@@ -118,13 +118,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.2
-    nr: 36.6
-    lim: 21.4
+    nrf: 14.5
+    nr: 36.7
+    lim: 22.2
     penalties:
       satFat: 1.3
-      freeSugar: 17.2
-      sodium: 2.9
+      freeSugar: 17.3
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "raw honey"
@@ -183,6 +183,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

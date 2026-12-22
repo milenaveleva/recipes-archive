@@ -48,7 +48,7 @@ ingredients:
     item: baking powder
     grams: 12
     milliliters: 12.322299999999998
-    fdcId: 172805
+    fdcId: 172804
     matchConfidence: high
     excludeFromNutrition: true
     cooking: baked

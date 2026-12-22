@@ -75,7 +75,7 @@ ingredients:
     item: baking powder
     grams: 9
     milliliters: 9.85784
-    fdcId: 172805
+    fdcId: 172804
     matchConfidence: medium
     cooking: baked
   - raw: 1 tbsp pumpkin pie spice
@@ -99,16 +99,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 502
-    energyKj: 2101
+    energyKcal: 501
+    energyKj: 2096
     protein_g: 9.6
     fat_g: 7.7
     satFat_g: 2.7
-    carbs_g: 104.7
+    carbs_g: 104.2
     fiber_g: 5.9
     sugar_g: 55.2
-    sodium_mg: 19
-    availableCarb_g: 98.8
+    sodium_mg: 195
+    availableCarb_g: 98.3
   glycemic:
     gi: 61
     gl: 60
@@ -118,8 +118,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 72
   nutriScore:
-    grade: C
-    points: 9
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
@@ -130,13 +130,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 12.7
-    nr: 36.4
-    lim: 23.7
+    nrf: 11.4
+    nr: 36.7
+    lim: 25.3
     penalties:
       satFat: 2.7
       freeSugar: 20.9
-      sodium: 0.2
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "raw honey"
@@ -150,18 +150,17 @@ nutrition:
   micronutrients:
     manganese: 134
     vitA: 53
+    phosphorus: 43
     copper: 43
-    phosphorus: 38
     magnesium: 29
     selenium: 29
     thiamin: 28
     iron: 23
     zinc: 22
+    calcium: 17
     niacin: 14
     vitB6: 14
-    potassium: 14
     pantothenicAcid: 12
-    calcium: 12
     vitK: 10
     riboflavin: 10
   processing:
@@ -173,14 +172,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 25.874
+    load: 25.875
     ratios:
-      oligos: 1.654
+      oligos: 1.656
       fructose: 22.06
       polyols: 2.986
       lactose: 0
     perServing:
-      fructan_g: 0.266
+      fructan_g: 0.267
       gos_g: 0.187
       excessFructose_g: 3.309
       lactose_g: 0
@@ -201,6 +200,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

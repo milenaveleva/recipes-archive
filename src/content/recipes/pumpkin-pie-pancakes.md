@@ -83,7 +83,7 @@ ingredients:
     item: baking powder
     grams: 4.6
     milliliters: 4.92892
-    fdcId: 172805
+    fdcId: 172804
     matchConfidence: medium
     cooking: fried
   - raw: 27 g pecans, roughly chopped, to serve (optional)
@@ -129,16 +129,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 857
-    energyKj: 3587
+    energyKcal: 856
+    energyKj: 3582
     protein_g: 12.4
     fat_g: 49.3
     satFat_g: 32.5
-    carbs_g: 104.5
+    carbs_g: 104
     fiber_g: 8.3
     sugar_g: 67.9
-    sodium_mg: 68
-    availableCarb_g: 96.2
+    sodium_mg: 248
+    availableCarb_g: 95.7
   glycemic:
     gi: 58
     gl: 55
@@ -160,17 +160,17 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -9.6
-    nr: 23.7
-    lim: 33.4
+    nrf: -10.5
+    nr: 23.9
+    lim: 34.3
     penalties:
-      satFat: 18.9
+      satFat: 19
       freeSugar: 14.1
-      sodium: 0.3
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "coconut cream"
-        pct: 38
+        pct: 39
       - name: "raw honey"
         pct: 26
       - name: "whole-grain gluten-free oat flour"
@@ -178,19 +178,19 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 174
+    manganese: 173
     copper: 92
-    phosphorus: 44
+    phosphorus: 49
     vitA: 35
     iron: 32
     thiamin: 30
     magnesium: 30
     zinc: 30
     selenium: 30
-    potassium: 19
+    calcium: 19
+    potassium: 15
     vitE: 13
     pantothenicAcid: 13
-    calcium: 13
     niacin: 12
     folate: 11
     riboflavin: 10
@@ -204,9 +204,9 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 28.659
+    load: 28.66
     ratios:
-      oligos: 2.899
+      oligos: 2.901
       fructose: 25.434
       polyols: 1.775
       lactose: 0

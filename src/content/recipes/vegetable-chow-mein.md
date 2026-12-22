@@ -168,7 +168,7 @@ ingredients:
     quantity: 80
     unit: ml
     item: cold vegetable broth
-    grams: 81.2
+    grams: 74.7
     milliliters: 80
     fdcId: 171583
     matchConfidence: medium
@@ -184,7 +184,7 @@ nutrition:
     carbs_g: 88.5
     fiber_g: 6.5
     sugar_g: 15
-    sodium_mg: 435
+    sodium_mg: 430
     availableCarb_g: 81.8
   glycemic:
     gi: 50
@@ -214,7 +214,7 @@ nutrition:
     penalties:
       satFat: 0.6
       freeSugar: 2.8
-      sodium: 4.4
+      sodium: 4.3
     coverage: 0.53
     energySources:
       - name: "brown rice spaghetti"
@@ -246,14 +246,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.282
+    load: 17.27
     ratios:
-      oligos: 15.952
+      oligos: 15.939
       fructose: 2.381
       polyols: 0.279
       lactose: 0
     perServing:
-      fructan_g: 3.064
+      fructan_g: 3.061
       gos_g: 0.175
       excessFructose_g: 0.357
       lactose_g: 0
@@ -284,6 +284,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

@@ -96,7 +96,7 @@ ingredients:
     item: baking powder
     grams: 20.7
     milliliters: 22.1802
-    fdcId: 172805
+    fdcId: 172804
     matchConfidence: medium
     cooking: baked
   - raw: 1 tbsp ground cinnamon
@@ -118,16 +118,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 269
-    energyKj: 1126
+    energyKcal: 268
+    energyKj: 1122
     protein_g: 5.1
     fat_g: 3.3
     satFat_g: 0.5
-    carbs_g: 58.6
+    carbs_g: 58.1
     fiber_g: 4.3
     sugar_g: 13.1
-    sodium_mg: 6
-    availableCarb_g: 54.3
+    sodium_mg: 167
+    availableCarb_g: 53.9
   glycemic:
     gi: 61
     gl: 33
@@ -135,10 +135,10 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 34
+    measuredGiPct: 35
   nutriScore:
     grade: C
-    points: 3
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -147,15 +147,15 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 3
-    band: low
-    nrf: 22
-    nr: 28.4
-    lim: 6.4
+    score: 2
+    band: poor
+    nrf: 19.7
+    nr: 28.7
+    lim: 9
     penalties:
       satFat: 0.9
       freeSugar: 5.4
-      sodium: 0.1
+      sodium: 2.7
     coverage: 0.79
     energySources:
       - name: "oat flour"
@@ -168,14 +168,14 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 53
+    phosphorus: 28
     selenium: 26
     copper: 25
-    phosphorus: 23
     magnesium: 16
+    calcium: 15
+    iron: 14
     thiamin: 13
-    iron: 13
-    zinc: 11
-    calcium: 10
+    zinc: 10
   processing:
     minimallyProcessedPct: 98.1
     ultraProcessedPct: 0
@@ -185,14 +185,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.284
+    load: 8.285
     ratios:
-      oligos: 0.986
+      oligos: 0.987
       fructose: 7.791
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.183
+      fructan_g: 0.184
       gos_g: 0.105
       excessFructose_g: 1.169
       lactose_g: 0
@@ -220,6 +220,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

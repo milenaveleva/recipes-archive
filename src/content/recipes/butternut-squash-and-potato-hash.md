@@ -82,10 +82,10 @@ ingredients:
     quantity: 120
     unit: ml
     item: vegetable broth
-    grams: 121.7
+    grams: 112.1
     milliliters: 120
     fdcId: 171583
-    matchConfidence: high
+    matchConfidence: medium
     cooking: fried
     proxyOk: true
   - raw: 15 ml fresh lemon juice
@@ -109,15 +109,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 311
-    energyKj: 1301
+    energyKj: 1300
     protein_g: 8.4
     fat_g: 1
     satFat_g: 0.2
     carbs_g: 73.4
     fiber_g: 11.3
     sugar_g: 9.1
-    sodium_mg: 209
-    availableCarb_g: 62.1
+    sodium_mg: 195
+    availableCarb_g: 62
   glycemic:
     gi: 64
     gl: 39
@@ -140,13 +140,13 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 126.5
+    nrf: 126.8
     nr: 130.1
-    lim: 3.5
+    lim: 3.3
     penalties:
       satFat: 0.4
       freeSugar: 0.2
-      sodium: 2.9
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -161,12 +161,12 @@ nutrition:
     vitA: 114
     vitC: 95
     vitB6: 65
-    copper: 53
+    copper: 52
     manganese: 41
     potassium: 40
     vitK: 35
     magnesium: 33
-    thiamin: 32
+    thiamin: 31
     niacin: 31
     pantothenicAcid: 31
     vitE: 26
@@ -177,7 +177,7 @@ nutrition:
     calcium: 13
     zinc: 12
   processing:
-    minimallyProcessedPct: 99
+    minimallyProcessedPct: 99.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -185,14 +185,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.217
+    load: 23.18
     ratios:
-      oligos: 16.075
+      oligos: 16.038
       fructose: 0.721
       polyols: 13.563
       lactose: 0
     perServing:
-      fructan_g: 3.067
+      fructan_g: 3.06
       gos_g: 0.148
       excessFructose_g: 0.108
       lactose_g: 0
@@ -220,6 +220,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

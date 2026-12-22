@@ -49,7 +49,7 @@ ingredients:
     item: baking powder
     grams: 9
     milliliters: 9.85784
-    fdcId: 172805
+    fdcId: 172804
     matchConfidence: medium
     cooking: baked
   - raw: ⅓ cup + 2 tbsp raw honey, plus more to serve
@@ -99,16 +99,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 240
-    energyKj: 1003
+    energyKcal: 239
+    energyKj: 1000
     protein_g: 6.4
     fat_g: 5.3
     satFat_g: 3.2
-    carbs_g: 43.2
-    fiber_g: 4.6
+    carbs_g: 42.8
+    fiber_g: 4.5
     sugar_g: 27.9
-    sodium_mg: 23
-    availableCarb_g: 38.6
+    sodium_mg: 140
+    availableCarb_g: 38.3
   glycemic:
     gi: 54
     gl: 21
@@ -116,10 +116,10 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 55
+    measuredGiPct: 56
   nutriScore:
     grade: C
-    points: 6
+    points: 9
     category: general
     version: "2023"
     coverage: 1
@@ -130,13 +130,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 6.8
-    nr: 31.7
-    lim: 24.9
+    nrf: 4.9
+    nr: 32
+    lim: 27.1
     penalties:
       satFat: 6.7
-      freeSugar: 17.7
-      sodium: 0.4
+      freeSugar: 17.8
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "chickpea flour"
@@ -151,14 +151,14 @@ nutrition:
     manganese: 71
     copper: 32
     folate: 30
-    phosphorus: 17
+    phosphorus: 20
     iron: 13
     magnesium: 13
     thiamin: 12
-    zinc: 11
-    potassium: 10
+    calcium: 10
+    zinc: 10
   processing:
-    minimallyProcessedPct: 86.9
+    minimallyProcessedPct: 86.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -166,14 +166,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.465
+    load: 11.466
     ratios:
       oligos: 2.941
       fructose: 9.844
       polyols: 0.151
       lactose: 0
     perServing:
-      fructan_g: 0.487
+      fructan_g: 0.488
       gos_g: 0.394
       excessFructose_g: 1.477
       lactose_g: 0
@@ -185,7 +185,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
@@ -195,6 +194,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

@@ -94,27 +94,28 @@ ingredients:
     item: baking powder
     grams: 3
     milliliters: 4.92892
-    fdcId: 172805
+    fdcId: 172804
     matchConfidence: medium
     cooking: baked
   - raw: lemon slices, to serve (optional)
     item: lemon slices, to serve
     note: optional
-    matchConfidence: none
+    fdcId: 167746
+    matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 498
-    energyKj: 2083
+    energyKcal: 497
+    energyKj: 2081
     protein_g: 5.9
     fat_g: 3.1
     satFat_g: 0.6
-    carbs_g: 118.2
+    carbs_g: 118.1
     fiber_g: 3
     sugar_g: 70.7
-    sodium_mg: 11
-    availableCarb_g: 115.2
+    sodium_mg: 69
+    availableCarb_g: 115.1
   glycemic:
     gi: 61
     gl: 70
@@ -136,13 +137,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -14.2
-    nr: 14.7
-    lim: 28.9
+    nrf: -14.7
+    nr: 14.8
+    lim: 29.5
     penalties:
       satFat: 0.6
       freeSugar: 28.3
-      sodium: 0.1
+      sodium: 0.6
     coverage: 0.94
     energySources:
       - name: "raw honey"
@@ -156,15 +157,15 @@ nutrition:
   micronutrients:
     manganese: 93
     copper: 23
-    phosphorus: 21
+    phosphorus: 22
     thiamin: 20
     selenium: 17
     magnesium: 16
     zinc: 15
     vitB6: 14
     niacin: 12
+    iron: 11
     vitC: 10
-    iron: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -176,7 +177,7 @@ nutrition:
     lowFodmap: false
     load: 29.902
     ratios:
-      oligos: 0.656
+      oligos: 0.657
       fructose: 29.573
       polyols: 0
       lactose: 0
@@ -204,6 +205,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

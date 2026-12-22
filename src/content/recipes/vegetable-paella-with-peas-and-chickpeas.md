@@ -117,10 +117,10 @@ ingredients:
     unit: ml
     item: vegetable broth
     note: plus more as needed
-    grams: 730.4
+    grams: 672.6
     milliliters: 720
     fdcId: 171583
-    matchConfidence: high
+    matchConfidence: medium
     cooking: boiled
     proxyOk: true
   - raw: 30 ml lemon juice
@@ -170,16 +170,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 409
-    energyKj: 1711
-    protein_g: 10.6
+    energyKcal: 408
+    energyKj: 1708
+    protein_g: 10.5
     fat_g: 5
     satFat_g: 0.9
-    carbs_g: 83.7
+    carbs_g: 83.5
     fiber_g: 6.5
-    sugar_g: 8.1
-    sodium_mg: 891
-    availableCarb_g: 76.8
+    sugar_g: 8
+    sodium_mg: 848
+    availableCarb_g: 76.7
   glycemic:
     gi: 61
     gl: 47
@@ -202,14 +202,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.2
+    nrf: 40.6
     nr: 51
-    lim: 10.8
+    lim: 10.4
     penalties:
       satFat: 1.1
       freeSugar: 0.3
-      sodium: 9.5
-    coverage: 0.61
+      sodium: 9
+    coverage: 0.6
     energySources:
       - name: "short-grain brown rice"
         pct: 71
@@ -235,7 +235,7 @@ nutrition:
     niacin: 10
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 95.4
+    minimallyProcessedPct: 95.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -243,15 +243,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.53
+    load: 14.418
     ratios:
-      oligos: 13.784
+      oligos: 13.672
       fructose: 1.402
       polyols: 0.089
       lactose: 0
     perServing:
-      fructan_g: 2.577
-      gos_g: 0.266
+      fructan_g: 2.556
+      gos_g: 0.265
       excessFructose_g: 0.21
       lactose_g: 0
       sorbitol_g: 0.018
@@ -280,6 +280,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

@@ -92,7 +92,7 @@ ingredients:
     item: baking powder
     grams: 4.6
     milliliters: 4.92892
-    fdcId: 172805
+    fdcId: 172804
     matchConfidence: medium
     cooking: baked
   - raw: ¼ tsp baking soda
@@ -169,15 +169,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 680
-    energyKj: 2847
+    energyKj: 2844
     protein_g: 10
     fat_g: 5.7
     satFat_g: 1
-    carbs_g: 156.1
+    carbs_g: 155.8
     fiber_g: 6.2
     sugar_g: 89.3
-    sodium_mg: 18
-    availableCarb_g: 149.7
+    sodium_mg: 108
+    availableCarb_g: 149.4
   glycemic:
     gi: 60
     gl: 90
@@ -185,7 +185,7 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 66
+    measuredGiPct: 67
   nutriScore:
     grade: D
     points: 13
@@ -199,13 +199,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -9.1
+    nrf: -9.7
     nr: 16.3
-    lim: 25.4
+    lim: 26
     penalties:
       satFat: 0.8
-      freeSugar: 24.5
-      sodium: 0.1
+      freeSugar: 24.6
+      sodium: 0.7
     coverage: 0.94
     energySources:
       - name: "raw honey"
@@ -220,15 +220,15 @@ nutrition:
     manganese: 141
     copper: 39
     selenium: 36
+    phosphorus: 35
     thiamin: 32
-    phosphorus: 32
     magnesium: 25
     zinc: 23
     iron: 18
     vitB6: 13
     niacin: 12
     riboflavin: 11
-    potassium: 10
+    calcium: 11
   processing:
     minimallyProcessedPct: 98.1
     ultraProcessedPct: 0
@@ -240,7 +240,7 @@ nutrition:
     lowFodmap: false
     load: 50.5
     ratios:
-      oligos: 1.316
+      oligos: 1.317
       fructose: 49.373
       polyols: 0.469
       lactose: 0
@@ -270,6 +270,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

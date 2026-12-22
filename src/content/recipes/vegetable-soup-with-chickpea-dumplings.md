@@ -53,7 +53,7 @@ ingredients:
     grams: 1900
     milliliters: 1900
     fdcId: 171583
-    matchConfidence: high
+    matchConfidence: medium
     cooking: boiled
     proxyOk: true
   - raw: ½ tbsp onion powder
@@ -134,7 +134,7 @@ ingredients:
     item: baking powder
     grams: 1.2
     milliliters: 1.23223
-    fdcId: 172805
+    fdcId: 172804
     matchConfidence: medium
     cooking: boiled
   - raw: ½ tsp paprika
@@ -171,15 +171,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 312
-    energyKj: 1307
+    energyKj: 1306
     protein_g: 15.4
     fat_g: 4.3
     satFat_g: 0.7
-    carbs_g: 55.3
+    carbs_g: 55.2
     fiber_g: 10.3
     sugar_g: 17.7
-    sodium_mg: 3221
-    availableCarb_g: 44.5
+    sodium_mg: 3268
+    availableCarb_g: 44.4
   glycemic:
     gi: 34
     gl: 15
@@ -202,13 +202,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.4
-    nr: 87.7
-    lim: 47.4
+    nrf: 39.8
+    nr: 87.9
+    lim: 48
     penalties:
       satFat: 1.1
       freeSugar: 1.4
-      sodium: 44.8
+      sodium: 45.5
     coverage: 1
     energySources:
       - name: "chickpea flour"
@@ -231,12 +231,12 @@ nutrition:
     magnesium: 28
     riboflavin: 27
     iron: 27
-    potassium: 25
+    phosphorus: 25
     pantothenicAcid: 24
-    phosphorus: 23
+    potassium: 24
     zinc: 20
     niacin: 18
-    calcium: 13
+    calcium: 14
   processing:
     minimallyProcessedPct: 84.8
     ultraProcessedPct: 0
@@ -277,6 +277,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

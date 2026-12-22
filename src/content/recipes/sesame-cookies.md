@@ -49,7 +49,7 @@ ingredients:
     item: baking powder
     grams: 1
     milliliters: 1.23223
-    fdcId: 172805
+    fdcId: 172804
     matchConfidence: medium
     cooking: baked
   - raw: 2 tbsp gluten-free oat flour
@@ -88,10 +88,10 @@ nutrition:
     protein_g: 3
     fat_g: 6
     satFat_g: 0.8
-    carbs_g: 12.7
+    carbs_g: 12.6
     fiber_g: 1.5
     sugar_g: 7.9
-    sodium_mg: 10
+    sodium_mg: 15
     availableCarb_g: 11.1
   glycemic:
     gi: 53
@@ -103,7 +103,7 @@ nutrition:
     measuredGiPct: 67
   nutriScore:
     grade: D
-    points: 13
+    points: 14
     category: general
     version: "2023"
     coverage: 1
@@ -114,13 +114,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 6.4
+    nrf: 6.2
     nr: 24.3
-    lim: 17.8
+    lim: 18.1
     penalties:
       satFat: 3.9
       freeSugar: 13.6
-      sodium: 0.4
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "tahini"
@@ -172,6 +172,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

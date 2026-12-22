@@ -94,7 +94,7 @@ ingredients:
     grams: 480
     milliliters: 480
     fdcId: 171583
-    matchConfidence: high
+    matchConfidence: medium
     cooking: boiled
     proxyOk: true
   - raw: 15 ml fresh lime juice

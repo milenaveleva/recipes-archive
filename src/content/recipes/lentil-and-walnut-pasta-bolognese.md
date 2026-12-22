@@ -76,16 +76,16 @@ ingredients:
     note: dry, rinsed
     grams: 145
     fdcId: 172420
-    matchConfidence: high
+    matchConfidence: medium
     cooking: boiled
   - raw: 720 ml vegetable broth
     quantity: 720
     unit: ml
     item: vegetable broth
-    grams: 730.4
+    grams: 672.6
     milliliters: 720
     fdcId: 171583
-    matchConfidence: high
+    matchConfidence: medium
     cooking: boiled
     proxyOk: true
   - raw: 360 g jarred diced tomatoes
@@ -160,15 +160,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 573
-    energyKj: 2398
+    energyKj: 2396
     protein_g: 17.3
     fat_g: 16.6
     satFat_g: 1.3
-    carbs_g: 93
+    carbs_g: 92.9
     fiber_g: 7.6
-    sugar_g: 7.2
-    sodium_mg: 598
-    availableCarb_g: 85.2
+    sugar_g: 7.1
+    sodium_mg: 570
+    availableCarb_g: 85.1
   glycemic:
     gi: 47
     gl: 40
@@ -182,7 +182,7 @@ nutrition:
     points: 0
     category: general
     version: "2023"
-    coverage: 0.89
+    coverage: 0.88
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
@@ -191,14 +191,14 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 20.9
+    nrf: 21.1
     nr: 26.9
-    lim: 6
+    lim: 5.8
     penalties:
       satFat: 1.3
       freeSugar: 0.2
-      sodium: 4.5
-    coverage: 0.57
+      sodium: 4.3
+    coverage: 0.56
     energySources:
       - name: "brown rice penne"
         pct: 51
@@ -225,7 +225,7 @@ nutrition:
     phosphorus: 15
     niacin: 13
   processing:
-    minimallyProcessedPct: 95.5
+    minimallyProcessedPct: 95.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -233,15 +233,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.722
+    load: 12.647
     ratios:
-      oligos: 11.665
+      oligos: 11.59
       fructose: 0.75
       polyols: 1.365
       lactose: 0
     perServing:
-      fructan_g: 2.124
-      gos_g: 0.368
+      fructan_g: 2.11
+      gos_g: 0.367
       excessFructose_g: 0.112
       lactose_g: 0
       sorbitol_g: 0.02
@@ -272,6 +272,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

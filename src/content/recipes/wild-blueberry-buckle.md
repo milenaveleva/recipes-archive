@@ -108,7 +108,7 @@ ingredients:
     item: baking powder
     grams: 8
     milliliters: 9.85784
-    fdcId: 172805
+    fdcId: 172804
     matchConfidence: medium
     cooking: baked
   - raw: ½ tsp baking soda
@@ -176,15 +176,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 490
-    energyKj: 2052
+    energyKj: 2049
     protein_g: 5.8
     fat_g: 14.5
     satFat_g: 2.1
-    carbs_g: 88.5
-    fiber_g: 4.3
+    carbs_g: 88.2
+    fiber_g: 4.2
     sugar_g: 43.2
-    sodium_mg: 144
-    availableCarb_g: 84.3
+    sodium_mg: 248
+    availableCarb_g: 84
   glycemic:
     gi: 62
     gl: 52
@@ -192,10 +192,10 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 76
   nutriScore:
-    grade: C
-    points: 9
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
@@ -206,13 +206,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -1.5
-    nr: 17.7
-    lim: 19.3
+    nrf: -2.4
+    nr: 17.8
+    lim: 20.2
     penalties:
       satFat: 2.2
       freeSugar: 15.8
-      sodium: 1.3
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "raw honey"
@@ -225,7 +225,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 129
-    phosphorus: 25
+    phosphorus: 28
     copper: 23
     thiamin: 20
     magnesium: 17
@@ -235,6 +235,7 @@ nutrition:
     niacin: 15
     selenium: 14
     iron: 12
+    calcium: 10
   processing:
     minimallyProcessedPct: 97
     ultraProcessedPct: 1.2
@@ -246,7 +247,7 @@ nutrition:
     lowFodmap: false
     load: 21.97
     ratios:
-      oligos: 0.631
+      oligos: 0.632
       fructose: 21.654
       polyols: 0
       lactose: 0
@@ -276,6 +277,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

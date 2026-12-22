@@ -75,10 +75,10 @@ ingredients:
     unit: ml
     item: vegetable broth
     note: plus more as needed
-    grams: 973.8
+    grams: 896.7
     milliliters: 960
     fdcId: 171583
-    matchConfidence: high
+    matchConfidence: medium
     cooking: boiled
     proxyOk: true
   - raw: 1 tsp raw honey
@@ -131,19 +131,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 324
-    energyKj: 1356
-    protein_g: 13.7
+    energyKcal: 323
+    energyKj: 1352
+    protein_g: 13.6
     fat_g: 4.2
     satFat_g: 0.4
-    carbs_g: 60.6
+    carbs_g: 60.5
     fiber_g: 7.8
-    sugar_g: 10.9
-    sodium_mg: 933
-    availableCarb_g: 52.8
+    sugar_g: 10.8
+    sodium_mg: 876
+    availableCarb_g: 52.7
   glycemic:
     gi: 43
-    gl: 23
+    gl: 22
     giBand: low
     glBand: medium
     glBasis: meal
@@ -163,14 +163,14 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.5
-    nr: 36.1
-    lim: 14.6
+    nrf: 22.2
+    nr: 36
+    lim: 13.9
     penalties:
       satFat: 0.6
-      freeSugar: 1.5
-      sodium: 12.5
-    coverage: 0.89
+      freeSugar: 1.4
+      sodium: 11.8
+    coverage: 0.88
     energySources:
       - name: "chickpeas"
         pct: 58
@@ -190,12 +190,12 @@ nutrition:
     zinc: 13
     riboflavin: 12
     phosphorus: 11
-    potassium: 11
     vitC: 10
     choline: 10
     magnesium: 10
+    potassium: 10
   processing:
-    minimallyProcessedPct: 93.2
+    minimallyProcessedPct: 93.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -203,15 +203,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.979
+    load: 12.829
     ratios:
-      oligos: 12.612
+      oligos: 12.462
       fructose: 0.731
       polyols: 0.002
       lactose: 0
     perServing:
-      fructan_g: 2.273
-      gos_g: 0.653
+      fructan_g: 2.244
+      gos_g: 0.651
       excessFructose_g: 0.11
       lactose_g: 0
       sorbitol_g: 0
@@ -242,6 +242,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

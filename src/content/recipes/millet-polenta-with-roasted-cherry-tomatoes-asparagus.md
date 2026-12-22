@@ -106,10 +106,10 @@ ingredients:
     quantity: 800
     unit: ml
     item: vegetable broth
-    grams: 811.5
+    grams: 747.3
     milliliters: 800
     fdcId: 171583
-    matchConfidence: high
+    matchConfidence: medium
     cooking: boiled
     proxyOk: true
   - raw: ½ tsp sea salt (optional)
@@ -125,16 +125,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 400
-    energyKj: 1673
-    protein_g: 15.7
+    energyKcal: 398
+    energyKj: 1667
+    protein_g: 15.6
     fat_g: 3.5
-    satFat_g: 0.8
-    carbs_g: 82.2
+    satFat_g: 0.7
+    carbs_g: 81.9
     fiber_g: 8.8
-    sugar_g: 15.6
-    sodium_mg: 1789
-    availableCarb_g: 73.2
+    sugar_g: 15.4
+    sodium_mg: 1694
+    availableCarb_g: 72.9
   glycemic:
     gi: 66
     gl: 48
@@ -157,17 +157,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 38.2
+    nrf: 39.2
     nr: 60.6
-    lim: 22.4
+    lim: 21.4
     penalties:
       satFat: 0.9
       freeSugar: 2
-      sodium: 19.5
+      sodium: 18.5
     coverage: 1
     energySources:
       - name: "millet"
-        pct: 70
+        pct: 71
       - name: "cherry tomatoes"
         pct: 10
       - name: "asparagus"
@@ -175,26 +175,26 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 111
-    manganese: 83
+    copper: 110
+    manganese: 82
     vitK: 53
     vitC: 49
     thiamin: 44
-    niacin: 44
-    vitB6: 33
+    niacin: 43
+    vitB6: 32
     folate: 32
     iron: 32
     zinc: 31
     magnesium: 30
     phosphorus: 26
-    riboflavin: 25
     pantothenicAcid: 25
     selenium: 25
+    riboflavin: 24
     potassium: 23
     vitA: 21
     vitE: 18
   processing:
-    minimallyProcessedPct: 94.9
+    minimallyProcessedPct: 95.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -202,15 +202,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 27.916
+    load: 27.667
     ratios:
-      oligos: 24.777
+      oligos: 24.528
       fructose: 5.762
       polyols: 0.516
       lactose: 0
     perServing:
-      fructan_g: 4.979
-      gos_g: 0.133
+      fructan_g: 4.932
+      gos_g: 0.13
       excessFructose_g: 0.864
       lactose_g: 0
       sorbitol_g: 0.002

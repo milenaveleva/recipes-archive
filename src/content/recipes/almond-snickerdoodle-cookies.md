@@ -43,7 +43,7 @@ ingredients:
     note: aluminium-free
     grams: 4.6
     milliliters: 4.92892
-    fdcId: 172805
+    fdcId: 172804
     matchConfidence: medium
     cooking: baked
   - raw: ¼ tsp sea salt
@@ -129,15 +129,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 242
-    energyKj: 1013
+    energyKj: 1012
     protein_g: 5.1
     fat_g: 15.2
     satFat_g: 2.3
-    carbs_g: 23.9
+    carbs_g: 23.8
     fiber_g: 4.6
     sugar_g: 18.3
-    sodium_mg: 64
-    availableCarb_g: 19.3
+    sodium_mg: 100
+    availableCarb_g: 19.2
   glycemic:
     gi: 56
     gl: 11
@@ -159,13 +159,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.9
-    nr: 39.2
-    lim: 19.3
+    nrf: 19.3
+    nr: 39.3
+    lim: 20
     penalties:
       satFat: 4.7
-      freeSugar: 13.4
-      sodium: 1.2
+      freeSugar: 13.5
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "almond flour"
@@ -179,10 +179,10 @@ nutrition:
   micronutrients:
     vitE: 34
     copper: 34
-    manganese: 34
+    manganese: 33
     magnesium: 15
+    phosphorus: 11
     riboflavin: 10
-    phosphorus: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -194,7 +194,7 @@ nutrition:
     lowFodmap: false
     load: 7.35
     ratios:
-      oligos: 0.566
+      oligos: 0.567
       fructose: 6.858
       polyols: 0.209
       lactose: 0
@@ -211,7 +211,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
@@ -225,6 +224,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

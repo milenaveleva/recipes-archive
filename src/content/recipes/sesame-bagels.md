@@ -94,7 +94,7 @@ ingredients:
     item: baking powder
     grams: 10
     milliliters: 12.322299999999998
-    fdcId: 172805
+    fdcId: 172804
     matchConfidence: medium
     cooking: baked
   - raw: ⅓ cup water, plus 1–2 tbsp as needed
@@ -119,16 +119,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 698
-    energyKj: 2919
+    energyKcal: 697
+    energyKj: 2915
     protein_g: 9.8
     fat_g: 35.6
     satFat_g: 7.6
-    carbs_g: 90.9
-    fiber_g: 15.1
+    carbs_g: 90.5
+    fiber_g: 15
     sugar_g: 15
-    sodium_mg: 28
-    availableCarb_g: 75.9
+    sodium_mg: 184
+    availableCarb_g: 75.5
   glycemic:
     gi: 65
     gl: 49
@@ -139,7 +139,7 @@ nutrition:
     measuredGiPct: 30
   nutriScore:
     grade: C
-    points: 9
+    points: 10
     category: general
     version: "2023"
     coverage: 1
@@ -150,13 +150,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.2
-    nr: 26.8
-    lim: 8.6
+    nrf: 17.4
+    nr: 26.9
+    lim: 9.5
     penalties:
       satFat: 5.4
       freeSugar: 3
-      sodium: 0.2
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -170,18 +170,18 @@ nutrition:
   micronutrients:
     manganese: 104
     copper: 90
-    magnesium: 37
-    phosphorus: 32
+    magnesium: 38
+    phosphorus: 37
     selenium: 30
     vitE: 25
     iron: 24
     zinc: 24
+    calcium: 16
     thiamin: 15
-    potassium: 15
     niacin: 13
     vitB6: 12
     vitK: 11
-    calcium: 11
+    potassium: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -191,15 +191,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.647
+    load: 7.648
     ratios:
-      oligos: 5.091
+      oligos: 5.092
       fructose: 4.36
       polyols: 0.742
       lactose: 0
     perServing:
       fructan_g: 0.95
-      gos_g: 0.247
+      gos_g: 0.248
       excessFructose_g: 0.654
       lactose_g: 0
       sorbitol_g: 0.148
@@ -223,6 +223,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

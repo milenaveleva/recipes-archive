@@ -52,7 +52,7 @@ ingredients:
     item: baking powder
     grams: 3
     milliliters: 2.46446
-    fdcId: 172805
+    fdcId: 172804
     matchConfidence: medium
     cooking: baked
   - raw: ¼ tsp sea salt (optional)
@@ -139,15 +139,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 525
-    energyKj: 2197
+    energyKj: 2195
     protein_g: 8.4
-    fat_g: 17.7
+    fat_g: 17.6
     satFat_g: 2.7
-    carbs_g: 87.6
+    carbs_g: 87.5
     fiber_g: 6.8
     sugar_g: 43.4
-    sodium_mg: 152
-    availableCarb_g: 80.8
+    sodium_mg: 210
+    availableCarb_g: 80.7
   glycemic:
     gi: 58
     gl: 47
@@ -158,7 +158,7 @@ nutrition:
     measuredGiPct: 81
   nutriScore:
     grade: C
-    points: 7
+    points: 9
     category: general
     version: "2023"
     coverage: 1
@@ -169,19 +169,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 6
-    nr: 23
-    lim: 17
+    nrf: 5.6
+    nr: 23.1
+    lim: 17.5
     penalties:
       satFat: 2.6
       freeSugar: 13.2
-      sodium: 1.3
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 23
       - name: "raw honey"
-        pct: 22
+        pct: 23
       - name: "gluten-free rolled oats"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
@@ -190,16 +190,16 @@ nutrition:
     manganese: 93
     copper: 34
     selenium: 30
+    phosphorus: 25
     vitB6: 23
     magnesium: 23
-    phosphorus: 23
     thiamin: 21
     vitE: 16
     zinc: 16
     iron: 15
     pantothenicAcid: 13
-    potassium: 13
     riboflavin: 11
+    potassium: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -211,7 +211,7 @@ nutrition:
     lowFodmap: false
     load: 14.759
     ratios:
-      oligos: 2.633
+      oligos: 2.634
       fructose: 13.442
       polyols: 0
       lactose: 0
@@ -237,6 +237,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

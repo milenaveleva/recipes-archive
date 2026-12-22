@@ -154,7 +154,7 @@ ingredients:
     item: baking powder
     grams: 9.2
     milliliters: 9.85784
-    fdcId: 172805
+    fdcId: 172804
     matchConfidence: medium
     cooking: baked
   - raw: 1 tbsp pumpkin pie spice
@@ -169,16 +169,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 287
-    energyKj: 1199
+    energyKcal: 286
+    energyKj: 1198
     protein_g: 4.1
     fat_g: 7.7
     satFat_g: 1.2
-    carbs_g: 52.8
+    carbs_g: 52.6
     fiber_g: 2.6
     sugar_g: 22.7
-    sodium_mg: 11
-    availableCarb_g: 50.1
+    sodium_mg: 71
+    availableCarb_g: 50
   glycemic:
     gi: 62
     gl: 31
@@ -186,7 +186,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 83
   nutriScore:
     grade: C
     points: 9
@@ -198,15 +198,15 @@ nutrition:
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 9.3
-    nr: 26.8
-    lim: 17.5
+    nrf: 8.5
+    nr: 26.9
+    lim: 18.4
     penalties:
       satFat: 2.1
       freeSugar: 15.2
-      sodium: 0.2
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "brown rice flour"
@@ -220,8 +220,8 @@ nutrition:
   micronutrients:
     manganese: 72
     vitA: 18
+    phosphorus: 18
     copper: 17
-    phosphorus: 16
     thiamin: 14
     magnesium: 13
     vitB6: 12
@@ -239,7 +239,7 @@ nutrition:
     lowFodmap: false
     load: 10.398
     ratios:
-      oligos: 0.517
+      oligos: 0.518
       fructose: 9.169
       polyols: 0.97
       lactose: 0
@@ -265,6 +265,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

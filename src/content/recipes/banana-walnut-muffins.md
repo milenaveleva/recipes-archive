@@ -122,21 +122,21 @@ ingredients:
     item: baking powder
     grams: 9
     milliliters: 9.85784
-    fdcId: 172805
+    fdcId: 172804
     matchConfidence: medium
     cooking: baked
 nutrition:
   perServing:
     energyKcal: 177
-    energyKj: 741
+    energyKj: 739
     protein_g: 3.6
     fat_g: 6.9
     satFat_g: 2.1
-    carbs_g: 26.4
+    carbs_g: 26.3
     fiber_g: 2.3
     sugar_g: 8.7
-    sodium_mg: 5
-    availableCarb_g: 24.2
+    sodium_mg: 64
+    availableCarb_g: 24
   glycemic:
     gi: 59
     gl: 14
@@ -144,10 +144,10 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 67
+    measuredGiPct: 68
   nutriScore:
     grade: C
-    points: 5
+    points: 6
     category: general
     version: "2023"
     coverage: 1
@@ -158,13 +158,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13.7
-    nr: 26.4
-    lim: 12.7
+    nrf: 12.4
+    nr: 26.6
+    lim: 14.2
     penalties:
       satFat: 6
       freeSugar: 6.6
-      sodium: 0.1
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "gluten-free oat flour"
@@ -178,7 +178,7 @@ nutrition:
   micronutrients:
     manganese: 49
     copper: 23
-    phosphorus: 13
+    phosphorus: 15
     magnesium: 11
     selenium: 11
     thiamin: 10
@@ -194,7 +194,7 @@ nutrition:
     lowFodmap: false
     load: 2.929
     ratios:
-      oligos: 0.792
+      oligos: 0.793
       fructose: 2.457
       polyols: 0.076
       lactose: 0
@@ -228,6 +228,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

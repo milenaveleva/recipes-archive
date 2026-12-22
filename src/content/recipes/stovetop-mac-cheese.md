@@ -91,10 +91,10 @@ ingredients:
     quantity: 80
     unit: ml
     item: vegetable broth
-    grams: 81.2
+    grams: 74.7
     milliliters: 80
     fdcId: 171583
-    matchConfidence: high
+    matchConfidence: medium
     cooking: raw
     proxyOk: true
   - raw: 320 g brown rice elbow pasta, dry
@@ -132,10 +132,10 @@ nutrition:
     protein_g: 8.2
     fat_g: 3.1
     satFat_g: 0.1
-    carbs_g: 82.6
+    carbs_g: 82.5
     fiber_g: 4.5
     sugar_g: 1.9
-    sodium_mg: 82
+    sodium_mg: 78
     availableCarb_g: 78.1
   glycemic:
     gi: 55
@@ -184,7 +184,7 @@ nutrition:
     manganese: 12
     potassium: 10
   processing:
-    minimallyProcessedPct: 99.7
+    minimallyProcessedPct: 99.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -192,14 +192,14 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.147
+    load: 5.134
     ratios:
-      oligos: 4.948
+      oligos: 4.936
       fructose: 0.229
       polyols: 0.167
       lactose: 0
     perServing:
-      fructan_g: 0.916
+      fructan_g: 0.914
       gos_g: 0.09
       excessFructose_g: 0.034
       lactose_g: 0
@@ -223,6 +223,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

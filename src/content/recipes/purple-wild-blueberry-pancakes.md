@@ -32,7 +32,7 @@ ingredients:
     item: baking powder
     grams: 6.9
     milliliters: 7.39338
-    fdcId: 172805
+    fdcId: 172804
     matchConfidence: medium
     cooking: fried
   - raw: 2 tbsp wild blueberry powder
@@ -112,48 +112,48 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 828
-    energyKj: 3465
+    energyKcal: 825
+    energyKj: 3452
     protein_g: 17.2
     fat_g: 9.7
     satFat_g: 1.6
-    carbs_g: 177
-    fiber_g: 20.1
+    carbs_g: 175.4
+    fiber_g: 19.9
     sugar_g: 87.7
-    sodium_mg: 243
-    availableCarb_g: 156.9
+    sodium_mg: 782
+    availableCarb_g: 155.5
   glycemic:
     gi: 59
-    gl: 92
+    gl: 91
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 86
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.6
+    score: 0.7
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 14.3
-    nr: 33.6
-    lim: 19.3
+    nrf: 11.8
+    nr: 34
+    lim: 22.2
     penalties:
       satFat: 1
-      freeSugar: 17
-      sodium: 1.3
+      freeSugar: 17.1
+      sodium: 4.1
     coverage: 0.98
     energySources:
       - name: "gluten-free rolled oats"
-        pct: 50
+        pct: 51
       - name: "raw honey"
         pct: 31
       - name: "wild blueberry powder"
@@ -161,19 +161,19 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 219
-    phosphorus: 74
+    manganese: 217
+    phosphorus: 90
     copper: 63
     selenium: 53
-    iron: 41
+    calcium: 49
+    iron: 42
     magnesium: 40
-    zinc: 34
+    zinc: 33
     thiamin: 32
-    calcium: 32
-    potassium: 30
     pantothenicAcid: 25
     riboflavin: 17
     vitE: 16
+    potassium: 15
     vitC: 13
     folate: 12
     vitB6: 11
@@ -187,15 +187,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 47.889
+    load: 47.891
     ratios:
-      oligos: 2.96
+      oligos: 2.963
       fructose: 46.408
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 0.482
-      gos_g: 0.4
+      fructan_g: 0.483
+      gos_g: 0.401
       excessFructose_g: 6.961
       lactose_g: 0
       sorbitol_g: 0
@@ -206,7 +206,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

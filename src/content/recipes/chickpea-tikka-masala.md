@@ -98,10 +98,10 @@ ingredients:
     quantity: 240
     unit: ml
     item: vegetable broth
-    grams: 243.5
+    grams: 224.2
     milliliters: 240
     fdcId: 171583
-    matchConfidence: high
+    matchConfidence: medium
     cooking: boiled
     proxyOk: true
   - raw: 110 g chickpeas, dry
@@ -144,7 +144,7 @@ ingredients:
     item: sea salt, to taste
     note: optional
     fdcId: 94402918
-    matchConfidence: high
+    matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
   - raw: 8 g cilantro, fresh, roughly chopped
@@ -168,15 +168,15 @@ ingredients:
     cooking: steamed
 nutrition:
   perServing:
-    energyKcal: 247
-    energyKj: 1032
+    energyKcal: 246
+    energyKj: 1031
     protein_g: 10.7
     fat_g: 9.3
     satFat_g: 6.1
     carbs_g: 35.2
     fiber_g: 7.6
     sugar_g: 11.6
-    sodium_mg: 330
+    sodium_mg: 316
     availableCarb_g: 26.1
   glycemic:
     gi: 32
@@ -200,13 +200,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 52
+    nrf: 52.2
     nr: 73.7
-    lim: 21.8
+    lim: 21.6
     penalties:
-      satFat: 15.7
+      satFat: 15.8
       freeSugar: 0.2
-      sodium: 5.8
+      sodium: 5.6
     coverage: 0.78
     energySources:
       - name: "chickpeas"
@@ -234,7 +234,7 @@ nutrition:
     zinc: 14
     riboflavin: 11
   processing:
-    minimallyProcessedPct: 65.8
+    minimallyProcessedPct: 65.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -242,15 +242,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.798
+    load: 17.761
     ratios:
-      oligos: 13.567
+      oligos: 13.53
       fructose: 0.746
       polyols: 7.716
       lactose: 0
     perServing:
-      fructan_g: 2.524
-      gos_g: 0.43
+      fructan_g: 2.516
+      gos_g: 0.429
       excessFructose_g: 0.112
       lactose_g: 0
       sorbitol_g: 0.058
@@ -282,6 +282,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

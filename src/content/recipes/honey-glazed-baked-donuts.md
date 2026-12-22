@@ -83,7 +83,7 @@ ingredients:
     item: baking powder
     grams: 3
     milliliters: 4.92892
-    fdcId: 172805
+    fdcId: 172804
     matchConfidence: medium
     cooking: baked
   - raw: 5 tbsp raw honey
@@ -130,15 +130,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 243
-    energyKj: 1018
+    energyKj: 1017
     protein_g: 2.7
-    fat_g: 8.7
+    fat_g: 8.6
     satFat_g: 1.2
-    carbs_g: 41.5
+    carbs_g: 41.4
     fiber_g: 1.5
     sugar_g: 26.3
-    sodium_mg: 19
-    availableCarb_g: 40
+    sodium_mg: 58
+    availableCarb_g: 39.9
   glycemic:
     gi: 61
     gl: 24
@@ -160,13 +160,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -8.6
-    nr: 15.6
-    lim: 24.2
+    nrf: -9.2
+    nr: 15.7
+    lim: 25
     penalties:
       satFat: 2.5
       freeSugar: 21.4
-      sodium: 0.3
+      sodium: 1
     coverage: 1
     energySources:
       - name: "raw honey"
@@ -178,9 +178,9 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 39
+    manganese: 38
+    phosphorus: 11
     copper: 11
-    phosphorus: 10
     selenium: 10
   processing:
     minimallyProcessedPct: 98.8
@@ -191,9 +191,9 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.128
+    load: 11.129
     ratios:
-      oligos: 0.342
+      oligos: 0.343
       fructose: 10.957
       polyols: 0
       lactose: 0
@@ -222,6 +222,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

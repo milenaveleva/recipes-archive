@@ -62,7 +62,7 @@ ingredients:
     item: baking powder
     grams: 6
     milliliters: 7.39338
-    fdcId: 172805
+    fdcId: 172804
     matchConfidence: medium
     cooking: baked
   - raw: ½ cup ripe pineapple, finely chopped
@@ -142,15 +142,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 398
-    energyKj: 1666
+    energyKj: 1664
     protein_g: 5.1
     fat_g: 17.9
     satFat_g: 11.1
-    carbs_g: 59.8
+    carbs_g: 59.6
     fiber_g: 4.8
     sugar_g: 40.4
-    sodium_mg: 13
-    availableCarb_g: 55
+    sodium_mg: 91
+    availableCarb_g: 54.8
   glycemic:
     gi: 60
     gl: 33
@@ -172,13 +172,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -12.1
-    nr: 20.3
-    lim: 32.5
+    nrf: -12.9
+    nr: 20.4
+    lim: 33.4
     penalties:
-      satFat: 13.9
+      satFat: 14
       freeSugar: 18.4
-      sodium: 0.1
+      sodium: 1
     coverage: 1
     energySources:
       - name: "raw honey"
@@ -192,7 +192,7 @@ nutrition:
   micronutrients:
     manganese: 75
     copper: 38
-    phosphorus: 18
+    phosphorus: 20
     selenium: 17
     magnesium: 14
     iron: 13
@@ -236,6 +236,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

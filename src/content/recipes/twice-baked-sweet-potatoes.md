@@ -55,7 +55,7 @@ ingredients:
     unit: ml
     item: lemon juice
     note: from 1 lemon
-    grams: 45.6
+    grams: 46.4
     milliliters: 45
     fdcId: 167747
     matchConfidence: medium
@@ -172,10 +172,10 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.009
+    load: 6.01
     ratios:
       oligos: 4.11
-      fructose: 3.762
+      fructose: 3.763
       polyols: 0.038
       lactose: 0
     perServing:
@@ -212,6 +212,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

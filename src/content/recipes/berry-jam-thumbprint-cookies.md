@@ -65,7 +65,7 @@ ingredients:
     item: baking powder
     grams: 1.2
     milliliters: 1.23223
-    fdcId: 172805
+    fdcId: 172804
     matchConfidence: medium
     cooking: baked
   - raw: ¼ tsp ground cinnamon (optional)
@@ -95,11 +95,11 @@ nutrition:
     protein_g: 1.3
     fat_g: 0.8
     satFat_g: 0.1
-    carbs_g: 17.9
+    carbs_g: 17.8
     fiber_g: 0.8
     sugar_g: 9
-    sodium_mg: 2
-    availableCarb_g: 17.1
+    sodium_mg: 10
+    availableCarb_g: 17
   glycemic:
     gi: 61
     gl: 10
@@ -121,13 +121,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.3
+    nrf: 22.9
     nr: 45.5
-    lim: 22.2
+    lim: 22.7
     penalties:
       satFat: 0.9
       freeSugar: 21.2
-      sodium: 0.1
+      sodium: 0.5
     coverage: 0.7
     energySources:
       - name: "oat flour"
@@ -183,6 +183,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

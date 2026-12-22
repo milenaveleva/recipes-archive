@@ -20,7 +20,7 @@ ingredients:
     unit: small
     item: corn tortillas
     grams: 100
-    fdcId: 175036
+    fdcId: 2758997
     matchConfidence: high
     cooking: baked
   - raw: 80 g onion, diced
@@ -223,24 +223,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 411
-    energyKj: 1720
-    protein_g: 10.3
-    fat_g: 8.1
-    satFat_g: 1.5
-    carbs_g: 79.9
-    fiber_g: 12.8
-    sugar_g: 10
-    sodium_mg: 348
-    availableCarb_g: 66.7
+    energyKcal: 409
+    energyKj: 1713
+    protein_g: 9.6
+    fat_g: 7.9
+    satFat_g: 1.4
+    carbs_g: 79.7
+    fiber_g: 11.9
+    sugar_g: 11.6
+    sodium_mg: 343
+    availableCarb_g: 67.4
   glycemic:
-    gi: 62
-    gl: 41
+    gi: 65
+    gl: 43
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 56
   nutriScore:
     grade: B
     points: 1
@@ -253,46 +253,45 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
-    score: 8
+    score: 7
     band: high
-    nrf: 68.5
-    nr: 75.6
-    lim: 7.1
+    nrf: 65.5
+    nr: 73.3
+    lim: 7.8
     penalties:
       satFat: 1.8
-      freeSugar: 1.6
-      sodium: 3.7
-    coverage: 1
+      freeSugar: 2.4
+      sodium: 3.6
+    coverage: 0.89
     energySources:
       - name: "potatoes"
         pct: 42
       - name: "corn tortillas"
-        pct: 27
+        pct: 26
       - name: "avocado"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 122
-    vitB6: 70
-    copper: 54
-    manganese: 37
+    vitB6: 63
+    copper: 46
     potassium: 31
     vitK: 30
-    niacin: 29
-    magnesium: 28
-    phosphorus: 28
-    pantothenicAcid: 27
-    thiamin: 25
+    manganese: 30
+    pantothenicAcid: 26
+    magnesium: 25
+    niacin: 24
     folate: 22
-    iron: 22
-    riboflavin: 21
-    zinc: 18
+    thiamin: 21
+    iron: 21
+    riboflavin: 18
     vitE: 17
+    phosphorus: 16
     vitA: 15
-    selenium: 11
+    zinc: 12
   processing:
-    minimallyProcessedPct: 73.5
+    minimallyProcessedPct: 73.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -341,6 +340,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

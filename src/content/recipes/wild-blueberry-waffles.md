@@ -29,7 +29,7 @@ ingredients:
     item: baking powder
     grams: 14
     milliliters: 14.7868
-    fdcId: 172805
+    fdcId: 172804
     matchConfidence: medium
     cooking: baked
   - raw: 183 g applesauce, unsweetened
@@ -98,44 +98,44 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 551
-    energyKj: 2304
+    energyKcal: 548
+    energyKj: 2291
     protein_g: 11.6
     fat_g: 7.8
     satFat_g: 1.3
-    carbs_g: 113.5
-    fiber_g: 8.1
+    carbs_g: 111.9
+    fiber_g: 8
     sugar_g: 57.3
-    sodium_mg: 84
-    availableCarb_g: 105.4
+    sodium_mg: 630
+    availableCarb_g: 104
   glycemic:
     gi: 60
-    gl: 63
+    gl: 62
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 41
+    measuredGiPct: 42
   nutriScore:
     grade: C
-    points: 4
+    points: 6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
+    score: 0.6
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 12
-    nr: 30.5
-    lim: 18.4
+    nrf: 8.2
+    nr: 31
+    lim: 22.9
     penalties:
       satFat: 1.2
-      freeSugar: 16.6
-      sodium: 0.7
+      freeSugar: 16.7
+      sodium: 5
     coverage: 1
     energySources:
       - name: "oat flour"
@@ -147,16 +147,15 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 188
-    phosphorus: 67
+    manganese: 187
+    phosphorus: 84
     selenium: 48
+    calcium: 44
     copper: 44
     thiamin: 38
     magnesium: 29
-    calcium: 28
-    zinc: 27
-    iron: 25
-    potassium: 24
+    iron: 26
+    zinc: 26
     riboflavin: 12
   processing:
     minimallyProcessedPct: 90.8
@@ -167,9 +166,9 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 42.204
+    load: 42.206
     ratios:
-      oligos: 1.977
+      oligos: 1.981
       fructose: 41.215
       polyols: 0.001
       lactose: 0
@@ -194,6 +193,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

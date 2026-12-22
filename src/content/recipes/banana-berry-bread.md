@@ -72,7 +72,7 @@ ingredients:
     item: baking powder
     grams: 4.6
     milliliters: 4.92892
-    fdcId: 172805
+    fdcId: 172804
     matchConfidence: medium
     cooking: baked
   - raw: ¼ tsp baking soda
@@ -96,16 +96,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 431
-    energyKj: 1801
+    energyKcal: 430
+    energyKj: 1799
     protein_g: 9.6
     fat_g: 5.5
     satFat_g: 0.9
-    carbs_g: 89.8
+    carbs_g: 89.5
     fiber_g: 7.2
     sugar_g: 37.9
-    sodium_mg: 34
-    availableCarb_g: 82.6
+    sodium_mg: 124
+    availableCarb_g: 82.3
   glycemic:
     gi: 60
     gl: 50
@@ -127,13 +127,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18
-    nr: 30.2
-    lim: 12.2
+    nrf: 17.2
+    nr: 30.3
+    lim: 13.1
     penalties:
       satFat: 1.1
       freeSugar: 10.8
-      sodium: 0.3
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "oat flour"
@@ -148,17 +148,18 @@ nutrition:
     manganese: 110
     copper: 42
     selenium: 39
-    phosphorus: 29
+    phosphorus: 31
     thiamin: 27
     magnesium: 27
     vitB6: 25
     zinc: 19
-    iron: 17
-    potassium: 14
+    iron: 18
     vitC: 13
     niacin: 13
     pantothenicAcid: 12
+    potassium: 12
     riboflavin: 11
+    calcium: 10
   processing:
     minimallyProcessedPct: 99
     ultraProcessedPct: 1
@@ -168,9 +169,9 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.942
+    load: 11.943
     ratios:
-      oligos: 2.885
+      oligos: 2.886
       fructose: 10.499
       polyols: 0
       lactose: 0
@@ -199,6 +200,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

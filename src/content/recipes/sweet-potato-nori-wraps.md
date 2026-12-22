@@ -45,7 +45,7 @@ ingredients:
     unit: g
     item: leafy greens
     grams: 120
-    fdcId: 88857634
+    fdcId: 84009788
     matchConfidence: medium
     cooking: raw
   - raw: 110 g red bell pepper, julienned
@@ -84,24 +84,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 511
-    energyKj: 2139
-    protein_g: 15.7
-    fat_g: 1.7
-    satFat_g: 0.4
-    carbs_g: 121.2
-    fiber_g: 19.2
-    sugar_g: 31.7
-    sodium_mg: 353
-    availableCarb_g: 100.8
+    energyKcal: 495
+    energyKj: 2070
+    protein_g: 15.8
+    fat_g: 1.3
+    satFat_g: 0.3
+    carbs_g: 115.9
+    fiber_g: 17.8
+    sugar_g: 28.1
+    sodium_mg: 459
+    availableCarb_g: 97
   glycemic:
-    gi: 42
-    gl: 42
+    gi: 43
+    gl: 41
     giBand: low
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 88
   nutriScore:
     grade: A
     points: -1
@@ -109,49 +109,49 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 10
     band: excellent
-    nrf: 154.7
-    nr: 158.4
-    lim: 3.7
+    nrf: 159.1
+    nr: 163.8
+    lim: 4.6
     penalties:
-      satFat: 0.4
+      satFat: 0.3
       freeSugar: 0.3
-      sodium: 3
+      sodium: 4
     coverage: 1
     energySources:
       - name: "sweet potatoes"
-        pct: 76
-      - name: "leafy greens"
-        pct: 6
+        pct: 78
       - name: "red bell pepper"
         pct: 6
+      - name: "nori sheets"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 315
-    vitA: 210
+    vitC: 280
+    vitA: 224
     vitB12: 162
-    copper: 104
-    manganese: 82
-    pantothenicAcid: 81
-    vitB6: 81
+    copper: 114
+    manganese: 104
+    pantothenicAcid: 85
+    vitB6: 85
     vitK: 78
-    riboflavin: 55
-    potassium: 50
-    iron: 45
-    thiamin: 41
-    magnesium: 41
-    folate: 34
+    riboflavin: 63
+    magnesium: 59
+    potassium: 53
+    iron: 48
+    folate: 47
+    thiamin: 43
+    phosphorus: 32
     niacin: 29
+    zinc: 29
     vitE: 28
-    phosphorus: 28
-    zinc: 24
-    calcium: 21
+    calcium: 24
     selenium: 15
     choline: 14
   processing:
@@ -160,18 +160,18 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 8
     band: high
     lowFodmap: false
-    load: 31.459
+    load: 3.498
     ratios:
-      oligos: 30.625
+      oligos: 2.664
       fructose: 1.272
       polyols: 0.398
       lactose: 0
     perServing:
-      fructan_g: 6.006
-      gos_g: 0.119
+      fructan_g: 0.525
+      gos_g: 0.008
       excessFructose_g: 0.191
       lactose_g: 0
       sorbitol_g: 0.039
@@ -182,6 +182,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
@@ -198,6 +199,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

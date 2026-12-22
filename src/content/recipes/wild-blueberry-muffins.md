@@ -46,7 +46,7 @@ ingredients:
     item: baking powder
     grams: 8
     milliliters: 9.85784
-    fdcId: 172805
+    fdcId: 172804
     matchConfidence: medium
     cooking: baked
   - raw: 240 ml almond milk, unsweetened
@@ -98,15 +98,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 193
-    energyKj: 808
+    energyKj: 807
     protein_g: 2.3
     fat_g: 5.9
     satFat_g: 0.9
-    carbs_g: 34.6
-    fiber_g: 1.7
+    carbs_g: 34.4
+    fiber_g: 1.6
     sugar_g: 17.5
-    sodium_mg: 19
-    availableCarb_g: 32.9
+    sodium_mg: 71
+    availableCarb_g: 32.8
   glycemic:
     gi: 62
     gl: 20
@@ -117,7 +117,7 @@ nutrition:
     measuredGiPct: 78
   nutriScore:
     grade: C
-    points: 8
+    points: 9
     category: general
     version: "2023"
     coverage: 1
@@ -128,13 +128,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -0.5
-    nr: 18.5
-    lim: 19
+    nrf: -1.6
+    nr: 18.6
+    lim: 20.2
     penalties:
       satFat: 2.2
-      freeSugar: 16.3
-      sodium: 0.4
+      freeSugar: 16.4
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "raw honey"
@@ -146,8 +146,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 50
-    phosphorus: 11
+    manganese: 49
+    phosphorus: 12
   processing:
     minimallyProcessedPct: 96.2
     ultraProcessedPct: 1.6
@@ -157,7 +157,7 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.318
+    load: 9.319
     ratios:
       oligos: 0.259
       fructose: 9.189
@@ -185,6 +185,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

@@ -50,7 +50,7 @@ ingredients:
     item: baking powder
     grams: 6
     milliliters: 7.39338
-    fdcId: 172805
+    fdcId: 172804
     matchConfidence: medium
     cooking: baked
   - raw: 120 ml almond milk, unsweetened
@@ -168,16 +168,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 525
-    energyKj: 2195
+    energyKcal: 524
+    energyKj: 2193
     protein_g: 7
     fat_g: 23.8
     satFat_g: 3.6
-    carbs_g: 75.9
+    carbs_g: 75.6
     fiber_g: 3.8
     sugar_g: 44.1
-    sodium_mg: 25
-    availableCarb_g: 72
+    sodium_mg: 103
+    availableCarb_g: 71.8
   glycemic:
     gi: 59
     gl: 43
@@ -185,7 +185,7 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 73
+    measuredGiPct: 74
   nutriScore:
     grade: D
     points: 12
@@ -199,13 +199,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -0.3
-    nr: 18.6
-    lim: 18.9
+    nrf: -0.9
+    nr: 18.7
+    lim: 19.6
     penalties:
       satFat: 3.4
       freeSugar: 15.3
-      sodium: 0.2
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "raw honey"
@@ -217,15 +217,15 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 105
+    manganese: 104
     copper: 47
-    phosphorus: 24
+    phosphorus: 27
     magnesium: 21
     thiamin: 20
     selenium: 20
     vitE: 19
     zinc: 19
-    iron: 14
+    iron: 15
     vitK: 12
     vitB6: 11
   processing:
@@ -237,14 +237,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 21.494
+    load: 21.495
     ratios:
-      oligos: 1.963
+      oligos: 1.964
       fructose: 20.513
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.167
+      fructan_g: 0.168
       gos_g: 0.42
       excessFructose_g: 3.077
       lactose_g: 0
@@ -267,6 +267,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

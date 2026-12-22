@@ -61,7 +61,7 @@ ingredients:
     item: baking powder
     grams: 14
     milliliters: 14.7868
-    fdcId: 172805
+    fdcId: 172804
     matchConfidence: medium
     cooking: baked
   - raw: 1 cup applesauce, unsweetened
@@ -199,16 +199,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 475
-    energyKj: 1985
+    energyKcal: 474
+    energyKj: 1983
     protein_g: 8.4
     fat_g: 23.3
     satFat_g: 7.1
-    carbs_g: 63.5
-    fiber_g: 4.9
+    carbs_g: 63.2
+    fiber_g: 4.8
     sugar_g: 38.4
-    sodium_mg: 23
-    availableCarb_g: 58.6
+    sodium_mg: 114
+    availableCarb_g: 58.4
   glycemic:
     gi: 56
     gl: 33
@@ -230,13 +230,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 0.9
-    nr: 22.9
-    lim: 21.9
+    nrf: 0.2
+    nr: 23
+    lim: 22.8
     penalties:
       satFat: 7.5
       freeSugar: 14.3
-      sodium: 0.2
+      sodium: 1
     coverage: 1
     energySources:
       - name: "raw honey"
@@ -250,7 +250,7 @@ nutrition:
   micronutrients:
     copper: 79
     manganese: 77
-    phosphorus: 27
+    phosphorus: 30
     magnesium: 26
     selenium: 22
     zinc: 21
@@ -259,7 +259,6 @@ nutrition:
     vitE: 11
     vitK: 10
     vitB6: 10
-    potassium: 10
   processing:
     minimallyProcessedPct: 97.8
     ultraProcessedPct: 0.4
@@ -271,7 +270,7 @@ nutrition:
     lowFodmap: false
     load: 20.847
     ratios:
-      oligos: 2.996
+      oligos: 2.997
       fructose: 18.999
       polyols: 0.35
       lactose: 0
@@ -299,6 +298,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

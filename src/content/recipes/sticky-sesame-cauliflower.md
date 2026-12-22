@@ -33,7 +33,7 @@ ingredients:
     grams: 175
     milliliters: 315.371804
     fdcId: 87006184
-    matchConfidence: high
+    matchConfidence: medium
     cooking: baked
   - raw: 360 ml water
     group: Cauliflower

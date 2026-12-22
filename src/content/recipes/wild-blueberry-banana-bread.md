@@ -74,7 +74,7 @@ ingredients:
     item: baking powder
     grams: 4.6
     milliliters: 4.92892
-    fdcId: 172805
+    fdcId: 172804
     matchConfidence: medium
     cooking: baked
   - raw: 1/2 tsp baking soda
@@ -107,16 +107,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 489
-    energyKj: 2045
+    energyKcal: 488
+    energyKj: 2042
     protein_g: 9.9
     fat_g: 10.4
     satFat_g: 1.4
-    carbs_g: 93.6
+    carbs_g: 93.4
     fiber_g: 7.1
     sugar_g: 48.1
-    sodium_mg: 324
-    availableCarb_g: 86.5
+    sodium_mg: 414
+    availableCarb_g: 86.3
   glycemic:
     gi: 58
     gl: 50
@@ -127,7 +127,7 @@ nutrition:
     measuredGiPct: 61
   nutriScore:
     grade: C
-    points: 6
+    points: 7
     category: general
     version: "2023"
     coverage: 1
@@ -138,13 +138,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 6.6
-    nr: 25.2
-    lim: 18.6
+    nrf: 5.9
+    nr: 25.3
+    lim: 19.4
     penalties:
       satFat: 1.5
-      freeSugar: 14.2
-      sodium: 2.9
+      freeSugar: 14.3
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "gluten-free oat flour"
@@ -156,17 +156,18 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 137
+    manganese: 136
     copper: 48
     selenium: 35
-    phosphorus: 29
+    phosphorus: 32
     thiamin: 28
     magnesium: 27
     vitB6: 25
     zinc: 21
     iron: 17
-    potassium: 14
     riboflavin: 12
+    potassium: 12
+    calcium: 10
   processing:
     minimallyProcessedPct: 99
     ultraProcessedPct: 1
@@ -176,9 +177,9 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.509
+    load: 16.51
     ratios:
-      oligos: 2.808
+      oligos: 2.809
       fructose: 15.105
       polyols: 0
       lactose: 0
@@ -211,6 +212,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

@@ -135,7 +135,7 @@ ingredients:
     note: finely chopped
     grams: 50
     fdcId: 170010
-    matchConfidence: high
+    matchConfidence: medium
     cooking: boiled
   - raw: 3½ tbsp raw honey
     group: Sauce

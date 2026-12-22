@@ -91,10 +91,10 @@ ingredients:
     quantity: 360
     unit: ml
     item: vegetable broth
-    grams: 365.2
+    grams: 336.3
     milliliters: 360
     fdcId: 171583
-    matchConfidence: high
+    matchConfidence: medium
     cooking: boiled
     proxyOk: true
   - raw: 2 tsp ground cumin
@@ -196,16 +196,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 271
-    energyKj: 1133
+    energyKcal: 270
+    energyKj: 1131
     protein_g: 15.6
     fat_g: 1.5
     satFat_g: 0.2
-    carbs_g: 52.9
+    carbs_g: 52.8
     fiber_g: 12.5
-    sugar_g: 12
-    sodium_mg: 683
-    availableCarb_g: 40.2
+    sugar_g: 11.9
+    sodium_mg: 662
+    availableCarb_g: 40.1
   glycemic:
     gi: 35
     gl: 14
@@ -228,13 +228,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 74.8
+    nrf: 75.2
     nr: 87.3
-    lim: 12.4
+    lim: 12.1
     penalties:
       satFat: 0.4
       freeSugar: 1
-      sodium: 11
+      sodium: 10.6
     coverage: 1
     energySources:
       - name: "kidney beans"
@@ -265,7 +265,7 @@ nutrition:
     pantothenicAcid: 14
     choline: 11
   processing:
-    minimallyProcessedPct: 79.9
+    minimallyProcessedPct: 80
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -273,15 +273,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.85
+    load: 15.794
     ratios:
-      oligos: 14.499
+      oligos: 14.443
       fructose: 2.202
       polyols: 0.499
       lactose: 0
     perServing:
-      fructan_g: 2.625
-      gos_g: 0.683
+      fructan_g: 2.614
+      gos_g: 0.682
       excessFructose_g: 0.33
       lactose_g: 0
       sorbitol_g: 0.015
@@ -313,6 +313,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

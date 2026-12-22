@@ -37,7 +37,7 @@ ingredients:
     unit: g
     item: mixed baby salad leaves
     grams: 240
-    fdcId: 88897310
+    fdcId: 84009788
     matchConfidence: medium
     cooking: raw
   - raw: 17 g pine nuts
@@ -87,71 +87,74 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 900
-    energyKj: 3765
-    protein_g: 8.6
-    fat_g: 82.7
-    satFat_g: 11.2
-    carbs_g: 35.5
-    fiber_g: 5.8
-    sugar_g: 16.9
-    sodium_mg: 1122
-    availableCarb_g: 29.5
+    energyKcal: 160
+    energyKj: 668
+    protein_g: 9
+    fat_g: 8.6
+    satFat_g: 0.8
+    carbs_g: 17.7
+    fiber_g: 8.2
+    sugar_g: 8
+    sodium_mg: 407
+    availableCarb_g: 9.3
   glycemic:
-    gi: 43
-    gl: 13
+    gi: 14
+    gl: 1
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 6
+    grade: A
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
-    band: mildly-anti-inflammatory
+    score: -2
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
-    score: 2
-    band: poor
-    nrf: 16.2
-    nr: 27.9
-    lim: 11.8
+    score: 10
+    band: excellent
+    nrf: 153.5
+    nr: 168
+    lim: 14.5
     penalties:
-      satFat: 6.2
-      freeSugar: 0.1
-      sodium: 5.4
+      satFat: 2.7
+      freeSugar: 0.7
+      sodium: 11.1
     coverage: 1
     energySources:
-      - name: "mixed baby salad leaves"
-        pct: 84
       - name: "pine nuts"
-        pct: 6
+        pct: 36
+      - name: "asparagus (1 bunch)"
+        pct: 21
+      - name: "cherry tomatoes"
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 86
+    manganese: 75
     vitK: 74
-    copper: 59
-    manganese: 53
-    vitC: 41
-    iron: 29
-    thiamin: 26
-    folate: 25
-    riboflavin: 21
-    vitA: 19
+    copper: 69
+    vitC: 43
+    folate: 38
+    vitA: 36
+    iron: 36
+    magnesium: 36
+    riboflavin: 30
+    vitE: 29
+    thiamin: 28
+    potassium: 27
+    zinc: 21
+    vitB6: 20
     niacin: 18
-    potassium: 17
-    vitB6: 16
-    magnesium: 16
-    zinc: 16
-    phosphorus: 14
-    pantothenicAcid: 12
+    phosphorus: 18
+    pantothenicAcid: 15
+    calcium: 13
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -161,15 +164,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.086
+    load: 19.256
     ratios:
-      oligos: 17.035
+      oligos: 16.205
       fructose: 5.337
       polyols: 0.765
       lactose: 0
     perServing:
-      fructan_g: 3.346
-      gos_g: 0.082
+      fructan_g: 3.248
+      gos_g: 0.014
       excessFructose_g: 0.801
       lactose_g: 0
       sorbitol_g: 0
@@ -179,9 +182,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
-    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -191,6 +194,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

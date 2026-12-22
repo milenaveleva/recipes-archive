@@ -76,7 +76,7 @@ ingredients:
     item: baking powder
     grams: 4.6
     milliliters: 4.92892
-    fdcId: 172805
+    fdcId: 172804
     matchConfidence: medium
     cooking: fried
   - raw: 30 g zucchini, grated (optional)
@@ -90,19 +90,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 375
-    energyKj: 1568
+    energyKcal: 373
+    energyKj: 1560
     protein_g: 2.3
     fat_g: 0.4
     satFat_g: 0.1
-    carbs_g: 98.4
-    fiber_g: 6.2
+    carbs_g: 97.4
+    fiber_g: 6.1
     sugar_g: 38.7
-    sodium_mg: 16
-    availableCarb_g: 92.2
+    sodium_mg: 375
+    availableCarb_g: 91.3
   glycemic:
     gi: 62
-    gl: 57
+    gl: 56
     giBand: medium
     glBand: high
     glBasis: meal
@@ -110,28 +110,28 @@ nutrition:
     measuredGiPct: 53
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 42.6
-    nr: 61.5
-    lim: 18.9
+    nrf: 39
+    nr: 62.2
+    lim: 23.2
     penalties:
       satFat: 0.1
-      freeSugar: 18.6
-      sodium: 0.2
+      freeSugar: 18.7
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 34
+        pct: 35
       - name: "cassava flour"
         pct: 28
       - name: "butternut squash"
@@ -140,19 +140,19 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitA: 79
-    manganese: 36
+    phosphorus: 42
+    calcium: 35
+    manganese: 35
     vitC: 33
-    phosphorus: 31
-    calcium: 24
-    potassium: 24
     copper: 19
     magnesium: 16
     vitE: 15
     vitB6: 15
+    potassium: 14
     thiamin: 13
+    iron: 13
     niacin: 12
     pantothenicAcid: 12
-    iron: 12
     folate: 10
   processing:
     minimallyProcessedPct: 100
@@ -163,9 +163,9 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 26.072
+    load: 26.073
     ratios:
-      oligos: 3.525
+      oligos: 3.527
       fructose: 15.296
       polyols: 9.013
       lactose: 0
@@ -197,6 +197,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

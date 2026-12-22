@@ -55,10 +55,10 @@ ingredients:
     quantity: 800
     unit: ml
     item: vegetable broth
-    grams: 811.5
+    grams: 747.3
     milliliters: 800
     fdcId: 171583
-    matchConfidence: high
+    matchConfidence: medium
     cooking: boiled
     proxyOk: true
   - raw: 1 tsp dried Italian herbs
@@ -125,16 +125,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 352
-    energyKj: 1472
+    energyKcal: 351
+    energyKj: 1468
     protein_g: 11.5
     fat_g: 3
     satFat_g: 0.6
-    carbs_g: 72
+    carbs_g: 71.9
     fiber_g: 4.7
-    sugar_g: 6.7
-    sodium_mg: 718
-    availableCarb_g: 67.3
+    sugar_g: 6.6
+    sodium_mg: 671
+    availableCarb_g: 67.2
   glycemic:
     gi: 73
     gl: 49
@@ -142,7 +142,7 @@ nutrition:
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 81
   nutriScore:
     grade: B
     points: 1
@@ -150,20 +150,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
     score: 3
     band: low
-    nrf: 23.4
-    nr: 33.5
-    lim: 10.1
+    nrf: 23.9
+    nr: 33.4
+    lim: 9.5
     penalties:
       satFat: 0.8
       freeSugar: 0.3
-      sodium: 8.9
+      sodium: 8.3
     coverage: 1
     energySources:
       - name: "millet"
@@ -176,7 +176,7 @@ nutrition:
     copper: 78
     manganese: 67
     niacin: 31
-    thiamin: 26
+    thiamin: 25
     magnesium: 23
     zinc: 23
     selenium: 20
@@ -186,11 +186,10 @@ nutrition:
     vitB6: 17
     iron: 17
     pantothenicAcid: 16
-    potassium: 12
     vitC: 11
-    riboflavin: 10
+    potassium: 11
   processing:
-    minimallyProcessedPct: 94.3
+    minimallyProcessedPct: 94.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -198,15 +197,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.145
+    load: 9.021
     ratios:
-      oligos: 7.954
+      oligos: 7.829
       fructose: 2.377
       polyols: 0.006
       lactose: 0
     perServing:
-      fructan_g: 1.64
-      gos_g: 0.108
+      fructan_g: 1.616
+      gos_g: 0.106
       excessFructose_g: 0.357
       lactose_g: 0
       sorbitol_g: 0.001

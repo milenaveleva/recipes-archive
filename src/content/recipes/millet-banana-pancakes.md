@@ -29,7 +29,7 @@ ingredients:
     item: aluminum-free baking powder
     grams: 6.9
     milliliters: 7.39338
-    fdcId: 172803
+    fdcId: 172804
     matchConfidence: medium
     cooking: fried
   - raw: 1 banana, mashed
@@ -111,14 +111,14 @@ nutrition:
     protein_g: 16.1
     fat_g: 6.8
     satFat_g: 1
-    carbs_g: 201.3
+    carbs_g: 201
     fiber_g: 11.4
     sugar_g: 84.4
-    sodium_mg: 806
-    availableCarb_g: 189.9
+    sodium_mg: 619
+    availableCarb_g: 189.7
   glycemic:
     gi: 67
-    gl: 127
+    gl: 126
     giBand: medium
     glBand: high
     glBasis: meal
@@ -137,13 +137,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 11.6
-    nr: 27.7
-    lim: 16.2
+    nrf: 13.4
+    nr: 28.7
+    lim: 15.3
     penalties:
       satFat: 0.6
       freeSugar: 11.7
-      sodium: 3.9
+      sodium: 3
     coverage: 1
     energySources:
       - name: "millet flour"
@@ -157,15 +157,15 @@ nutrition:
   micronutrients:
     copper: 98
     manganese: 94
+    phosphorus: 87
     selenium: 77
     vitB6: 73
     magnesium: 52
     niacin: 51
-    phosphorus: 45
+    calcium: 43
     pantothenicAcid: 41
     iron: 37
     thiamin: 36
-    calcium: 35
     zinc: 34
     potassium: 24
     vitC: 21
@@ -180,9 +180,9 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 25.389
+    load: 25.39
     ratios:
-      oligos: 6.714
+      oligos: 6.716
       fructose: 22.031
       polyols: 0.002
       lactose: 0
@@ -213,6 +213,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

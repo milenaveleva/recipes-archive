@@ -30,7 +30,7 @@ ingredients:
     grams: 120
     milliliters: 120
     fdcId: 171583
-    matchConfidence: high
+    matchConfidence: medium
     cooking: fried
   - raw: 70 g mushrooms, diced (optional)
     quantity: 70
@@ -258,6 +258,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

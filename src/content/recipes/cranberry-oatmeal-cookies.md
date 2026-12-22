@@ -48,7 +48,7 @@ ingredients:
     item: baking powder
     grams: 2.3
     milliliters: 2.46446
-    fdcId: 172805
+    fdcId: 172804
     matchConfidence: medium
     cooking: baked
   - raw: ½ tsp baking soda
@@ -117,8 +117,8 @@ nutrition:
     carbs_g: 19.6
     fiber_g: 1.7
     sugar_g: 9.1
-    sodium_mg: 1
-    availableCarb_g: 18
+    sodium_mg: 12
+    availableCarb_g: 17.9
   glycemic:
     gi: 59
     gl: 11
@@ -140,13 +140,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 10.6
-    nr: 26.3
-    lim: 15.8
+    nrf: 10.1
+    nr: 26.4
+    lim: 16.3
     penalties:
       satFat: 0.9
       freeSugar: 14.8
-      sodium: 0
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "rolled oats"
@@ -203,6 +203,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method

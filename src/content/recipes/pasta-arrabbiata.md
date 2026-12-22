@@ -79,10 +79,10 @@ ingredients:
     quantity: 120
     unit: ml
     item: vegetable broth
-    grams: 121.7
+    grams: 112.1
     milliliters: 120
     fdcId: 171583
-    matchConfidence: high
+    matchConfidence: medium
     cooking: boiled
     proxyOk: true
   - raw: 2 tsp garlic, minced
@@ -239,14 +239,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 460
-    energyKj: 1927
+    energyKj: 1926
     protein_g: 13.3
     fat_g: 4.4
     satFat_g: 0.3
     carbs_g: 100.1
     fiber_g: 11.1
     sugar_g: 19.4
-    sodium_mg: 1051
+    sodium_mg: 1044
     availableCarb_g: 88.5
   glycemic:
     gi: 47
@@ -270,7 +270,7 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 59.1
+    nrf: 59.2
     nr: 70.4
     lim: 11.3
     penalties:
@@ -315,14 +315,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 26.724
+    load: 26.705
     ratios:
-      oligos: 23.925
+      oligos: 23.906
       fructose: 4.793
       polyols: 0.806
       lactose: 0
     perServing:
-      fructan_g: 4.516
+      fructan_g: 4.512
       gos_g: 0.286
       excessFructose_g: 0.719
       lactose_g: 0
@@ -355,6 +355,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method
