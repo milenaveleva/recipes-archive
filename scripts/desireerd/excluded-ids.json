@@ -1,4 +1,6 @@
 {
   "description": "desireerd.com recipe ids the import must never (re)build: recipes removed by the owner (value = \"removed: <reason>\").",
-  "ids": {}
+  "ids": {
+    "coconut-lime-cilantro-paletas-the-sweet-tart-treat-youve-been-waiting-for": "removed: deleted by the owner, pro-inflammatory (Coconut Lime Coriander Ice Pops)"
+  }
 }
