@@ -1,0 +1,190 @@
+/**
+ * Plans a kifli.hu basket for one recipe: each ingredient line, scaled to the chosen servings,
+ * is matched to one of the owner's kifli favourites and turned into a whole number of packs.
+ *
+ * Matching runs on `src/data/kifli-terms.json`, which maps each food record the recipes use to
+ * the Hungarian words kifli product names use for it (`any`, plus an optional AND-group `also`
+ * and disqualifying `not` words, all accent-folded). The favourites themselves are fetched live
+ * and never stored. Amounts are metric: a line's stored grams (or millilitres, read as grams)
+ * times servings ÷ the recipe's servings, divided by the product's pack weight and rounded up.
+ */
+
+export interface KifliTerms {
+  any: string[];
+  also?: string[];
+  not?: string[];
+  /** Never bought (water, ice). */
+  skip?: boolean;
+}
+
+export interface KifliFavourite {
+  productId: number;
+  productName: string;
+  inStock: boolean;
+}
+
+export interface BasketLine {
+  /** Display name of the ingredient line. */
+  name: string;
+  fdcId?: number | null;
+  grams?: number | null;
+  milliliters?: number | null;
+}
+
+export interface PlannedItem {
+  productId: number;
+  productName: string;
+  /** Metric amount the matched lines need, or null when no line gives one. */
+  needGrams: number | null;
+  /** Packs to add; filled in by `withPacks` once pack sizes are known. */
+  quantity: number;
+  packGrams: number | null;
+  lines: string[];
+}
+
+export interface BasketPlan {
+  items: PlannedItem[];
+  /** Lines with no favourite match. */
+  missing: string[];
+  /** Lines whose only matching favourites are sold out (name of the best one). */
+  soldOut: { line: string; productName: string }[];
+  /** Lines never bought (water, ice) or switched off. */
+  skipped: string[];
+}
+
+/** Lowercase and strip accents, so "Vöröshagyma" reads as "voroshagyma". */
+export function fold(s: string): string {
+  return s
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '');
+}
+
+const hits = (name: string, words: string[] | undefined) => (words ?? []).filter((w) => w && name.includes(w));
+
+/**
+ * Hungarian endings that make the food a part of another product: "with" (sóval, olajjal),
+ * "in" (olívaolajban), "from" (-ból) and the "-flavoured" adjective (fokhagymás).
+ */
+const PART_OF = /^(?:val|vel|jal|jel|ban|ben|bol|rol|os|es|as|s )/;
+
+/** Terms found as the product itself: at least one occurrence not followed by a PART_OF ending. */
+const standalone = (name: string, words: string[]) =>
+  words.filter((w) => {
+    for (let i = name.indexOf(w); i >= 0; i = name.indexOf(w, i + 1)) {
+      if (w.endsWith(' ') || !PART_OF.test(name.slice(i + w.length))) return true;
+    }
+    return false;
+  });
+
+/**
+ * Words that mark a product as a snack, a flavoured product or something packed IN the food
+ * ("tuna in olive oil", "sea-salt protein chips"). A product carrying one is skipped unless the
+ * food's own `any` terms contain that word too (so a chips record can still match chips).
+ */
+const PRODUCT_NOT = [' chips', ' izesites', ' izesitesu', ' izu ', ' protein', ' snack', ' szelet ', ' tonhal', ' szardinia', ' makrela', ' cukorka', ' nyalóka'].map(
+  (w) => w.normalize('NFD').replace(/[\u0300-\u036f]/g, ''),
+);
+
+/**
+ * The best favourite for one food, or null. A product qualifies when its folded name contains
+ * one of `any`, one of `also` (when given) and none of `not`. In-stock products come first, then
+ * the longest matched word (the most specific match), then the shorter name (fewer extras).
+ */
+export function matchFavourite(terms: KifliTerms, favourites: KifliFavourite[]): KifliFavourite | null {
+  let best: { f: KifliFavourite; key: [number, number, number] } | null = null;
+  for (const f of favourites) {
+    // Punctuation reads as a space and the name is space-padded, so whole-word terms written
+    // with a space ("tok ", " iro") also match at the start or end of a name.
+    const name = ` ${fold(f.productName).replace(/[^a-z0-9%]+/g, ' ').trim()} `;
+    const anyHits = standalone(name, hits(name, terms.any));
+    if (!anyHits.length) continue;
+    if (terms.also?.length && !hits(name, terms.also).length) continue;
+    if (hits(name, terms.not).length) continue;
+    if (PRODUCT_NOT.some((w) => name.includes(w) && !terms.any.some((t) => t.includes(w.trim())))) continue;
+    const key: [number, number, number] = [f.inStock ? 1 : 0, Math.max(...anyHits.map((w) => w.length)), -name.length];
+    if (!best || key[0] > best.key[0] || (key[0] === best.key[0] && (key[1] > best.key[1] || (key[1] === best.key[1] && key[2] > best.key[2])))) {
+      best = { f, key };
+    }
+  }
+  return best?.f ?? null;
+}
+
+/** A line's metric amount at `factor` × the recipe's servings (millilitres read as grams). */
+export function needGrams(line: BasketLine, factor: number): number | null {
+  const g = line.grams ?? line.milliliters ?? null;
+  return g != null && g > 0 ? g * factor : null;
+}
+
+/**
+ * Pack weight in grams from kifli's `textualAmount` ("500 g", "kb. 120 g", "1 kg", "330 ml",
+ * "1,5 l"; millilitres read as grams). Null for counts ("6 db") or anything else.
+ */
+export function packGrams(textualAmount: string | null | undefined): number | null {
+  if (!textualAmount) return null;
+  const m = /(\d+(?:[.,]\d+)?)\s*(kg|g|l|ml|dl|cl)\b/i.exec(textualAmount);
+  if (!m) return null;
+  const n = Number(m[1].replace(',', '.'));
+  const per = { kg: 1000, g: 1, l: 1000, ml: 1, dl: 100, cl: 10 }[m[2].toLowerCase() as 'kg'];
+  const g = n * per;
+  return g > 0 ? g : null;
+}
+
+/** Packs covering `need` grams: rounded up, at least one; one when either amount is unknown. */
+export function packsFor(need: number | null, pack: number | null): number {
+  if (need == null || pack == null) return 1;
+  return Math.max(1, Math.ceil(need / pack - 1e-9));
+}
+
+/**
+ * Match every line that is on to a favourite. Lines matching the same product are merged and
+ * their amounts summed. Quantities stay 1 until `withPacks` reads the pack sizes.
+ */
+export function planBasket(
+  lines: BasketLine[],
+  factor: number,
+  favourites: KifliFavourite[],
+  terms: Record<string, KifliTerms>,
+  off: boolean[] = [],
+): BasketPlan {
+  const plan: BasketPlan = { items: [], missing: [], soldOut: [], skipped: [] };
+  const byProduct = new Map<number, PlannedItem>();
+  lines.forEach((line, i) => {
+    const t = line.fdcId != null ? terms[String(line.fdcId)] : undefined;
+    if (off[i] || t?.skip) {
+      plan.skipped.push(line.name);
+      return;
+    }
+    const f = t && t.any.length ? matchFavourite(t, favourites) : null;
+    if (!f) {
+      plan.missing.push(line.name);
+      return;
+    }
+    if (!f.inStock) {
+      plan.soldOut.push({ line: line.name, productName: f.productName });
+      return;
+    }
+    const need = needGrams(line, factor);
+    const item = byProduct.get(f.productId);
+    if (item) {
+      item.lines.push(line.name);
+      item.needGrams = item.needGrams == null ? need : need == null ? item.needGrams : item.needGrams + need;
+    } else {
+      const fresh: PlannedItem = { productId: f.productId, productName: f.productName, needGrams: need, quantity: 1, packGrams: null, lines: [line.name] };
+      byProduct.set(f.productId, fresh);
+      plan.items.push(fresh);
+    }
+  });
+  return plan;
+}
+
+/** Fill in pack sizes and pack counts from product details (productId → textualAmount). */
+export function withPacks(plan: BasketPlan, amounts: Record<string, string | null | undefined>): BasketPlan {
+  return {
+    ...plan,
+    items: plan.items.map((it) => {
+      const pack = packGrams(amounts[String(it.productId)]);
+      return { ...it, packGrams: pack, quantity: packsFor(it.needGrams, pack) };
+    }),
+  };
+}

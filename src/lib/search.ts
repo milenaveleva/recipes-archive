@@ -76,6 +76,8 @@ export const FUSE_OPTIONS = {
   // contain it; looser thresholds match stray fragments in the long method text.
   threshold: 0.2,
   ignoreLocation: true,
+  // Accents never matter: "creme brulee" finds "Crème Brûlée", "porkolt" finds "Pörkölt".
+  ignoreDiacritics: true,
   minMatchCharLength: MIN_QUERY,
 };
 

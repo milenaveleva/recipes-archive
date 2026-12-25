@@ -1,0 +1,24 @@
+---
+/**
+ * Return page for kifli's sign-in: swaps the authorization code for a token
+ * (src/lib/kifliMcp.ts) and sends the reader back to the recipe they started from.
+ */
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="Connecting kifli">
+  <main class="mx-auto max-w-xl px-5 py-16 font-ui text-sm text-ink">
+    <p id="kifli-status">Connecting your kifli account…</p>
+  </main>
+</BaseLayout>
+
+<script>
+  import { completeConnect } from '../../lib/kifliMcp';
+
+  const status = document.getElementById('kifli-status')!;
+  completeConnect(new URLSearchParams(location.search))
+    .then((next) => location.replace(next))
+    .catch((e: Error) => {
+      status.textContent = `kifli sign-in failed: ${e.message}`;
+    });
+</script>

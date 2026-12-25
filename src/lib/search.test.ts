@@ -169,6 +169,8 @@ describe('Fuse integration (the client search seam)', () => {
     doc('lentil-dahl', { title: 'Red Lentil & Spinach Dahl', ingredients: ['red lentils', 'spinach'] }),
     doc('oats', { title: 'Berry Chia Overnight Oats', ingredients: ['rolled oats', 'chia seeds', 'blueberries'] }),
     doc('chicken', { title: 'Sheet-Pan Lemon Chicken', steps: ['Roast the chicken thighs until golden.'] }),
+    doc('brulee', { title: 'Dairy-Free Crème Brûlée', ingredients: ['oat milk'] }),
+    doc('porkolt', { title: 'Mushroom Porkolt', ingredients: ['mushrooms'] }),
   ];
   const fuse = new Fuse(docs, FUSE_OPTIONS); // exact config the island ships
   const textSlugs = (q: string) => new Set(fuse.search(q).map((r) => r.item.slug));
@@ -184,6 +186,11 @@ describe('Fuse integration (the client search seam)', () => {
 
   it('matches on method/step text', () => {
     expect([...textSlugs('roast')]).toContain('chicken');
+  });
+
+  it('ignores accents in both directions', () => {
+    expect([...textSlugs('creme brulee')]).toContain('brulee');
+    expect([...textSlugs('pörkölt')]).toContain('porkolt');
   });
 
   it('feeds visibleSlugs so search ∩ facets works end to end', () => {

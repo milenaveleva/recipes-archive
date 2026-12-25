@@ -4,6 +4,8 @@ import { Image } from 'astro:assets';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import IngredientPanel from '../../components/recipe/IngredientPanel.tsx';
 import LiveScores from '../../components/recipe/LiveScores.tsx';
+import KifliBasket from '../../components/recipe/KifliBasket.tsx';
+import { kifliTermsFor } from '../../lib/kifliTermsData';
 import JsonLd from '../../components/JsonLd.astro';
 import RecipeActions from '../../components/RecipeActions.astro';
 import PendingDetailView from '../../components/add/PendingDetailView.tsx';
@@ -62,6 +64,8 @@ const panelIngredients = data.ingredients.map((ing) => {
   const pic = ingredientImage(ing);
   return { ...ing, pic: pic ? { src: pic.src, credit: `Photo: ${pic.credit.author}, ${pic.credit.licence}` } : null };
 });
+const basketLines = data.ingredients.map((ing) => ({ name: ing.item, fdcId: ing.fdcId ?? null, grams: ing.grams ?? null, milliliters: ing.milliliters ?? null }));
+const kifliTerms = kifliTermsFor(data.ingredients.map((ing) => ing.fdcId));
 const lab = labDataFor({ ...data, ingredients: data.ingredients as unknown as Record<string, unknown>[] });
 ---
 
@@ -216,6 +220,7 @@ const lab = labDataFor({ ...data, ingredients: data.ingredients as unknown as Re
           <aside class="lg:col-span-5 lg:sticky lg:top-24 lg:self-start">
             <h2 class="font-display text-2xl text-ink mb-4">Ingredients</h2>
             <IngredientPanel ingredients={panelIngredients} servings={servings} lab={lab} client:load />
+            <KifliBasket slug={slug} servings={servings} lines={basketLines} terms={kifliTerms} client:load />
           </aside>
 
           <section class="lg:col-span-7">
