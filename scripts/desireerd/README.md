@@ -41,7 +41,7 @@ The kifli ingredient rules apply unchanged (`scripts/kifli/README.md` § Ingredi
 
 - **Weights**: the cards give US cups, spoons and ounces only. Spices and salt stay in tsp/tbsp/pinch, juices in ml, olive oil in tablespoons; liquids stay in ml or spoons and are weighed by the engine. A solid given in cups is written in grams (USDA household weights), or keeps its cup line with the weight as `grams` when the cup reads better; ounces become grams (a 14 oz / 398 ml can is 400 g).
 - **Servings** are never changed from the source; a range takes the lower end. A whole cake, tray bake or batch the card gives as 1 gets a sensible slice count; a dressing, sauce or spice blend given as one batch is counted in 2-tbsp servings.
-- **Course**: there is no Salad or Breakfast course; those dishes are `Main Course`.
+- **Course**: a salad is `Salad`; there is no Breakfast course, so a sweet breakfast (pancakes, waffles, sweet porridge) is `Dessert` and a savoury one `Main Course`; a small plate or tapa is `Appetizer`.
 - **Grain portions**: the 80 g dry pasta / grain per serving rule applies only when the grain or pasta is the base of the dish (the gate decides this with `grainIsBase`).
 - **Canned and cooked staples** ("1 can chickpeas", "2 cups cooked quinoa") are written as the source gives them; the build converts them to the dry record and prepends the soak / cook step, so the rewrite's method starts from the cooked staple.
 - **Low-FODMAP alternatives**: where the card offers a regular and a low-FODMAP option, the rewrite keeps the low-FODMAP one (garlic-infused oil for garlic, spring onion greens for onion, firm tofu, canned and rinsed pulses).

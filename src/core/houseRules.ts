@@ -1644,12 +1644,10 @@ export function normalizeRecipe(
   foodById?: Map<number, FoodRecord>,
 ): NormalizeResult<NormalizableRecipe> {
   const changes: string[] = [];
-  // The archive has no Salad or Breakfast course: either is filed as a main course (an
-  // appetizer or dessert is the author's call on review), so the main-course portion rule
-  // applies to it.
-  const retired = normalizeCourse(recipe.course);
-  if (retired === 'salad' || retired === 'breakfast') {
-    changes.push(`course "${recipe.course}" → "Main Course" (no ${retired === 'salad' ? 'Salad' : 'Breakfast'} course)`);
+  // The archive has no Breakfast course: a breakfast is filed as a main course (a sweet one is
+  // the author's call on review, as a dessert), so the main-course portion rule applies to it.
+  if (normalizeCourse(recipe.course) === 'breakfast') {
+    changes.push(`course "${recipe.course}" → "Main Course" (no Breakfast course)`);
     recipe = { ...recipe, course: 'Main Course' };
   }
   const course = normalizeCourse(recipe.course);

@@ -464,14 +464,14 @@ describe('generic lines get the record they mean', () => {
   });
 });
 
-describe('there is no Salad or Breakfast course', () => {
-  it('files an imported salad as a main course, so the grain portion rule applies', async () => {
+describe('there is no Breakfast course', () => {
+  it('files an imported breakfast as a main course and keeps a salad a salad', async () => {
     const { normalizeRecipe } = await import('./houseRules');
-    const r = normalizeRecipe({ title: 'Farro salad', course: 'Salad', servings: 4, ingredients: [{ raw: '200 g farro, dry', grams: 200 }], steps: [] });
-    expect(r.value.course).toBe('Main Course');
-    expect(r.changes.some((c) => /no Salad course/.test(c))).toBe(true);
     const b = normalizeRecipe({ title: 'Porridge', course: 'Breakfast', servings: 2, ingredients: [], steps: [] });
     expect(b.value.course).toBe('Main Course');
+    expect(b.changes.some((c) => /no Breakfast course/.test(c))).toBe(true);
+    const s = normalizeRecipe({ title: 'Farro salad', course: 'Salad', servings: 4, ingredients: [{ raw: '200 g farro, dry', grams: 200 }], steps: [] });
+    expect(s.value.course).toBe('Salad');
   });
 });
 

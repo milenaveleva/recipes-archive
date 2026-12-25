@@ -492,7 +492,7 @@ export function unitRange(ing: ValidatableIngredient, food?: FoodRecord): { rang
 const COURSE_KCAL: Record<CourseKey, Range> = {
   main: [150, 1200],
   soup: [150, 1200],
-  salad: [150, 1200],
+  salad: [40, 1200],
   breakfast: [150, 1200],
   appetizer: [40, 800],
   side: [40, 800],
