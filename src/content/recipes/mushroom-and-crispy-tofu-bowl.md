@@ -311,8 +311,10 @@ createdAt: "2026-12-25"
 
 1. Cook the quinoa in plenty of boiling water until tender; drain.
 2. Heat the oven to 200°C and line two large baking trays with baking paper or silicone mats.
-3. Grate the tofu on the coarse side of a box grater onto one tray. Drizzle with a little of the oil, sprinkle over the tamari, nutritional yeast, garlic powder and chipotle and toss to coat. Bake for about 25 minutes, turning halfway, until crisp and golden.
-4. Slice the mushrooms, spread them on the second tray with the rest of the oil and roast alongside the tofu until browned; they cook faster than the tofu, so check them early.
-5. Whisk the miso, tamari and vinegar together until smooth, then stir in the garlic, ginger and honey.
-6. Put the tofu, mushrooms, cabbage, carrot and quinoa in a big bowl, add dressing to taste and toss. Finish with sesame seeds.
-7. Eat warm, cold or at room temperature; leftovers reheat in the oven or microwave.
+3. Grate the tofu on the coarse side of a box grater and spread it out on one tray. Drizzle with a little of the oil, sprinkle over the soy sauce, nutritional yeast, garlic powder and chipotle and toss to coat. Bake for about 25 minutes, tossing halfway, until crisp and golden.
+4. Cut the caps off the king oyster mushrooms, trim any tough ends and slice the caps thinly. Shred the stems into long thin strands by dragging a fork down their length with firm pressure, or pull them apart with two forks. Other mushrooms just need trimming and thin slicing.
+5. Spread the mushrooms on the second tray with the rest of the oil and bake them alongside the tofu for about 15 minutes, tossing halfway, until lightly browned and just crisp. They cook faster than the tofu, so check them early.
+6. For the dressing, whisk the miso, soy sauce and vinegar in a medium bowl until the miso has dissolved, then stir in the garlic, ginger and honey.
+7. Put the tofu, mushrooms, cabbage, carrot and quinoa in a big bowl, add dressing to taste and toss. Finish with sesame seeds and serve warm or at room temperature.
+8. A little oil goes a long way towards crisping the tofu and mushrooms; for no oil at all, use good nonstick trays or lined ones.
+9. Leftovers are good cold or at room temperature, or reheated in the oven or microwave.

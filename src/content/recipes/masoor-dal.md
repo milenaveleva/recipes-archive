@@ -315,9 +315,9 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Wash the lentils in a sieve or bowl, changing the water until it stays clear.
-2. Simmer the lentils in about 720 ml of water, or low-sodium vegetable broth for more flavour, for about 20 minutes, until completely soft. Do not drain.
+2. Put the lentils in a medium saucepan, cover them with about 5 cm of water (or low-sodium vegetable broth for more flavour) and bring to a gentle boil. Turn down to a simmer and cook, partly covered, for about 25 minutes, until they fall apart. Skim off the foam, stir now and then and top up the water to keep them covered. Do not drain. In an Instant Pot, cook them with 360 ml water for 7 minutes at low pressure and release the pressure by hand.
 3. While they cook, toast the cumin seeds in a dry medium-large pan over medium heat for about 30 seconds, stirring so they do not scorch.
-4. Add the broth and onion and cook for about 7 minutes until golden, adding a splash more broth if the pan dries out. Stir in the garlic, ginger, ground spices and green chili for a minute.
+4. Add the broth and onion and cook for about 7 minutes until golden, adding a splash more broth if the pan dries out. Stir in the garlic, ginger, ground spices and green chili for about 30 seconds.
 5. Add the tomatoes and stir for 2 minutes. Tip in the lentils with their liquid, then add about 240 ml water, or as much as you need for the thickness you like, and the olive oil. Simmer for about 5 minutes.
 6. Stir in the lemon juice, cashew yogurt and garam masala, and scatter over the cilantro and hemp seeds.
 7. For a milder dal, leave out the green chili and cayenne. For a smoother texture, blanch and peel the tomatoes before chopping.

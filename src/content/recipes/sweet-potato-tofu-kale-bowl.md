@@ -320,12 +320,12 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Cook the quinoa in plenty of boiling water until tender; drain.
-2. Shave the tofu into thin sheets with a Y-peeler, or crumble it by hand into small bits.
+2. Shave the tofu into thin sheets with a Y-peeler, or crumble it by hand into small bits. Stir the low-sodium soy sauce, coconut aminos, chipotle powder and garlic powder together in a medium bowl, add the tofu and toss gently until coated.
 3. Set racks in the top, middle and bottom of the oven and heat it to 220°C.
-4. Toss the tofu with the tamari, coconut aminos, chipotle powder and garlic powder and spread it thinly on a large tray. Toss the sweet potato wedges with the olive oil and Aleppo pepper on a second tray, and the shallots on a third.
-5. Roast everything, stirring the tofu often so it browns evenly without burning, until the tofu is crisp, the shallots soft and the sweet potato tender and caramelised at the edges.
+4. Toss the sweet potato wedges with half the olive oil and the Aleppo pepper on one large tray, and the shallots with the rest of the oil on a second. Spread the tofu thinly on a third, rimmed tray.
+5. Roast for about 20 minutes, with the sweet potato on the top shelf, the shallots in the middle and the tofu at the bottom, until caramelised and tender. Toss the vegetables after 10 minutes and stir the tofu every 5 minutes so it browns without burning.
 6. While they roast, put the kale in a large bowl with the 3 tbsp olive oil and the lemon juice, grate the garlic over it and rub the leaves with your hands until they turn glossy and bright green.
-7. Add the tofu, quinoa, pepitas and shallots to the kale and toss, then top with the sweet potato.
+7. Add the tofu, quinoa, pumpkin seeds and shallots to the kale and toss, then top with the sweet potato.
 8. Sprinkle with za'atar and Aleppo pepper, and spoon over herb tahini dressing if you want something creamy.
-9. About ⅓ cup dry quinoa gives the cup of cooked; cooking it in vegetable broth adds flavour.
+9. Cooking the quinoa in vegetable broth adds flavour.
 10. Leftovers keep in a sealed container in the fridge for up to 4 days.

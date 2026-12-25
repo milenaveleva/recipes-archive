@@ -300,10 +300,10 @@ createdAt: "2026-12-25"
 1. Soak the cannellini beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Simmer the green lentils in plenty of water until tender, about 20–30 minutes; drain.
 3. Heat the oven to 200°C.
-4. Lay the squash halves cut side down in a large baking dish with the garlic head, cherry tomatoes and onion around them, and tuck the thyme and sage underneath so they do not scorch. Pour in the broth to a depth of about 6 mm.
-5. Roast for about 40 minutes, until the squash is soft right through. Look in after 15 minutes and add a little more broth if the dish has dried out.
-6. Scoop the squash flesh away from the skin and squeeze the soft garlic cloves out of their papery skins. Pick out the woody herb stems.
-7. Put the squash, garlic, tomatoes, onion and herb leaves in a blender with the beans, nutritional yeast, miso, paprika, chilli flakes, broth and vinegar, and blend to a smooth sauce, adding more broth if it is too thick. Taste and add a little more miso or vinegar if it needs it.
-8. Cook the pasta in boiling water until al dente, drain, and toss it with the warm sauce. Serve with the lentils spooned on top.
+4. Pour the 80 ml broth into a ceramic or glass baking dish so it covers the base to about 6 mm. Lay the squash halves in it cut side down. Slice the top off the garlic head to expose the cloves, leaving the skin on, and set it cut side down in the dish with the cherry tomatoes and onion. Tuck the thyme and sage underneath the vegetables so they do not scorch, and grind over some pepper.
+5. Roast for 40–50 minutes, until the squash is soft right through and the garlic is very tender. Look in after 15 minutes and add a little more broth if the dish has dried out.
+6. Let everything cool a little. Scoop the squash flesh into a blender and squeeze in the soft garlic cloves, then add the tomatoes, onion, sage and any loose thyme leaves, discarding the woody stems. Splash a little hot broth into the dish, scrape up the browned bits and tip them into the blender.
+7. Add the beans, nutritional yeast, miso, paprika, chilli flakes, the rest of the broth and the vinegar, and blend to a smooth sauce, adding more broth if it is too thick. Taste and add a little more miso or vinegar if it needs it.
+8. Cook the pasta in boiling water until al dente and drain. Warm the sauce in a large frying pan, then stir in the lentils and the pasta until everything is coated and hot. The lentils can also go on top instead.
 9. The garlic can be wrapped in baking paper for roasting. A few sun-dried tomatoes or a splash of balsamic vinegar in the broth deepen the sauce, and warming it with a little unsweetened plant milk makes it richer.
-10. The lentils can go on plain, or be roasted first for a crisp topping.
+10. The lentils can go in plain, or be roasted first for a crisp topping.

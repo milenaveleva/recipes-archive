@@ -326,12 +326,13 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Heat the oven to 220°C, or an air fryer to 200°C.
-2. Toss the tofu cubes with the tamari in a bowl until coated, then add the nutritional yeast, poultry seasoning and olive oil and toss again.
-3. Spread the tofu in a single layer on a baking sheet or in the air fryer basket and cook for about 20 minutes, turning halfway, until golden and crisp.
-4. Meanwhile, warm the olive oil in a large pan over medium-high heat and cook the onion for 3 minutes. Add the carrots and celery and cook about 4 minutes more, stirring, until they begin to soften.
-5. Stir in the garlic, poultry seasoning, thyme and Italian seasoning for a minute.
-6. Pour in the broth and bring it to a simmer, then add the nutritional yeast and pasta. Cover and simmer for about 8 minutes, stirring often, until the pasta is al dente, adding broth if it gets too thick. Season with lemon juice and pepper.
+2. Put the tofu cubes in a bowl and toss them with the low-sodium soy sauce until coated, then add the nutritional yeast, poultry seasoning and the 2 tsp olive oil and toss again.
+3. To bake, spread the tofu in one layer on a large nonstick tray and bake for 10 minutes, turn the cubes, then bake about 10 minutes more until crisp. In the air fryer, give it 5 minutes, shake the basket and cook 5 minutes more, adding a few minutes if you want it crisper.
+4. Meanwhile, warm the 1 tbsp olive oil in a large pan over medium-high heat and cook the onion for 3 minutes, stirring. Add the carrots and celery and cook about 4 minutes more, until they just begin to soften.
+5. Stir in the garlic, poultry seasoning, thyme and Italian seasoning and keep stirring for a minute.
+6. Pour in the broth and bring it to a simmer, then add the nutritional yeast and pasta. Cover and simmer for about 8 minutes, stirring often, until the pasta is al dente, adding a little more broth if it gets too thick. Finish with the lemon juice and black pepper.
 7. Stir in the baked tofu and serve sprinkled with parsley.
-8. Leave space between the tofu cubes so they brown rather than steam.
-9. A tablespoon of miso stirred into a little water can stand in for the salt for a deeper savoury flavour.
-10. To make ahead, keep the soup, the tofu and the noodles in separate containers in the fridge for up to 5 days; combined with the noodles, the soup keeps for about 4 days.
+8. Give the tofu cubes room on the tray or in the basket and turn them halfway, so they brown rather than steam.
+9. For a deeper savoury flavour, stir in 1 tbsp miso loosened with a little water.
+10. Take the pasta off while it still has some bite, as it keeps softening in the hot broth.
+11. To make ahead, keep the soup, the tofu and the noodles in separate containers in the fridge for up to 5 days; with the noodles in, the soup keeps for about 4 days.

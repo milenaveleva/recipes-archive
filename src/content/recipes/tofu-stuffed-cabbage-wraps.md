@@ -226,11 +226,11 @@ createdAt: "2026-12-25"
 
 ## Method
 
-1. Wash the whole cabbage, dry it and pull off any torn outer leaves.
-2. Cut out the core, lower the head into a large pan of boiling water for 2–3 minutes and peel away the outer leaves as they soften; repeat until you have about 7 large pliable leaves. Shave down the thick rib on the back of each leaf so it rolls easily.
-3. For the filling, break the tofu into the food processor with the green onions, tamari, olive oil, nutritional yeast, chilli powder, garlic and onion powders, smoked paprika and chipotle. Pulse until it is smooth and clumps when squeezed.
-4. Put about 1/3 cup (roughly 80 g) of filling in the middle of each leaf, fold the sides in and roll it up tightly.
-5. Set the rolls seam side down in a steamer basket over simmering water, cover and steam for about 10 minutes, until the leaves are tender and the filling is hot.
-6. Serve warm with tomato sauce.
-7. The rest of the cabbage can be shredded into stir-fries, soups or grain bowls.
+1. Wash the whole cabbage, dry it and pull off any damaged outer leaves.
+2. Soften 7 large leaves in one of three ways. Freeze the whole cabbage for at least 24 hours and let it thaw (6 hours at room temperature or overnight in the fridge), then cut out the core and peel off the leaves, which come away pliable with no cooking. Or cut out the core, peel off the leaves and simmer them in a large pan of water for 2–4 minutes. Or steam the loose leaves over boiling water for 5–7 minutes, or microwave them stacked on a plate with a splash of water under a damp paper towel for 2–3 minutes. Pat the leaves dry.
+3. For the filling, break the tofu into the food processor with the green onions, soy sauce, olive oil, nutritional yeast, chilli powder, garlic and onion powders, smoked paprika and chipotle. Process until it is smooth and clumps when squeezed.
+4. Put about 80 g of filling in the middle of each leaf, fold the sides in and roll it up tightly.
+5. Sit the rolls, folds underneath, in a large steamer basket set over roughly 4 cm of water. Bring it to a gentle simmer, cover tightly and steam for 7 minutes, then turn the rolls with tongs and steam about 3 minutes more until hot through. Alternatively, brown them seam side down in a nonstick pan over medium heat for 3 minutes, then turn them, pour in a little water and steam them under a lid for about 5 minutes.
+6. Serve warm with tomato or pasta sauce.
+7. The rest of the cabbage can be chopped into stir-fries, soups or grain bowls.
 8. Cooled cooked rolls keep 4 days in a shallow sealed container in the fridge; reheat them in the oven or microwave. Uncooked rolls freeze well in a single layer and can be steamed straight from the freezer, allowing 5 minutes longer.

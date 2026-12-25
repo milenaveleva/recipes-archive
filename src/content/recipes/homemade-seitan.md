@@ -184,9 +184,9 @@ createdAt: "2026-12-25"
 
 ## Method
 
-1. Mix the vital wheat gluten, nutritional yeast, garlic powder, onion powder and poultry seasoning in a bowl.
-2. Whisk the tamari and honey into the broth, pour it into the dry mix and stir until a firm dough forms, adding a little more broth if dry flour remains.
-3. Knead for a minute or two, only until it feels firm and springy, then shape it into small cutlets or pieces.
-4. Steam the pieces for about 10 minutes until firm. Cook them longer for a firmer, meatier chew, less for a softer one.
-5. Overworking the dough makes it tough, and boiling hard makes it spongy; if you cook it in broth, keep it at a gentle simmer and season the broth well, since the seitan soaks up its flavour.
-6. For a crisp crust, fry the steamed pieces in a little olive oil or broth before serving, or cut them into cubes to add to soups, salads and pasta.
+1. Mix the vital wheat gluten with the poultry seasoning, nutritional yeast and the garlic and onion powders in a medium bowl.
+2. Make a hollow in the middle, pour in the soy sauce, honey and broth and stir with a fork until the dough comes together, springy and a little lumpy. Add 1–2 tbsp more broth if dry flour remains. Knead only until it feels firm.
+3. For small tender pieces: pull off walnut-sized bits of dough, about 5 cm, roll them into balls and set them in a steamer basket without touching, in batches if needed. Bring 240 ml water to a strong simmer under the basket, then lower the heat, put the lid on and steam for 10 minutes. Uncover and let them cool for a few minutes; they are ready to eat. For colour and chew, fry them in a little olive oil over medium-high heat for about 7 minutes, until golden.
+4. For a firm, chewy log: shape the dough into one log, or two thinner logs to cook faster. Wrap them in foil or parchment, or brush lightly with olive oil, and steam over 720 ml water: bring it to a strong simmer, lower the heat, put the lid on and steam for about an hour, until firm. Rest for 10 minutes before slicing, then eat as it is or sear it in a hot pan.
+5. Cook it longer for a firmer, meatier chew, less for a softer one. Overworking the dough makes it tough, and boiling hard makes it spongy; if you cook it in broth, keep it at a gentle simmer and season the broth well, since the seitan soaks up its flavour.
+6. Cut it into cubes to add to soups, salads and pasta.

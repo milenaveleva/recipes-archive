@@ -325,10 +325,10 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Soak the black beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
-2. Wrap the tofu in a clean towel and squeeze gently to get rid of excess water, then shred it on the coarse side of a box grater.
-3. For crisp crumbles, heat the oven to 200°C. Toss the shredded tofu with the tamari, nutritional yeast and olive oil, spread it thinly on a lined tray and bake for about 20 minutes, stirring halfway, until golden and chewy at the edges. Plain shredded tofu can also go straight into the chili.
-4. While it bakes, warm the broth in a large pot over medium heat and cook the onion, garlic, poblano and jalapeño with the chilli powder and cumin for about 5 minutes, until soft and fragrant.
-5. Stir in the tomatoes with their juice, the tomato sauce and oregano, lower the heat and simmer gently for 10 minutes.
-6. Add the beans and the tofu and simmer, partly covered, for 10 minutes more, pouring in broth to get the thickness you like.
+2. Pat the tofu dry in a clean towel, squeezing gently to get rid of excess water, then shred it on the coarse side of a box grater.
+3. For crisp crumbles, heat the oven to 200°C. Spread the shredded tofu on a large rimmed nonstick tray, toss it with the soy sauce, nutritional yeast and olive oil and bake for about 20 minutes, tossing halfway, until golden.
+4. Meanwhile, warm the 2 tbsp broth in a large pot or casserole over medium heat and cook the onion, garlic, poblano and jalapeño with 1 tbsp of the chili powder and the cumin for about 5 minutes, stirring now and then, until the onion has just softened. If you are not baking the tofu, add the shredded tofu now and cook it with the vegetables, stirring often.
+5. Stir in the tomatoes with their juice, the tomato sauce, oregano and the rest of the chili powder, lower the heat and simmer gently for 10 minutes.
+6. Add the beans and the baked tofu, stir and simmer, partly covered, for 10 minutes more, pouring in broth to get the thickness you like.
 7. Finish with lime juice and pepper, scatter over the cilantro, and serve with a whole grain such as brown rice.
-8. Without oil, cook the vegetables in broth only and bake the tofu on a non-stick tray.
+8. Without oil, cook the vegetables in broth only and bake the tofu on a nonstick tray.

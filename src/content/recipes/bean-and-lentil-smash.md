@@ -255,7 +255,8 @@ createdAt: "2026-12-25"
 
 1. Soak the pinto beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Simmer the brown lentils in plenty of water until tender, about 20–30 minutes; drain.
-3. Rinse and drain the beans and lentils well. Shred the cabbage and onion finely and chop the basil and chilies.
-4. In a wide bowl, crush the beans and lentils with a fork or masher, leaving some whole, then fold in the yogurt, onion, capers, mustard, lemon juice, chilies, nutritional yeast, paprika, cumin, cabbage and basil.
-5. Taste and adjust with more lemon, chili or pepper before serving.
-6. Rinsing the capers first tones down their saltiness while keeping their tang.
+3. Slice the cabbage and onion thinly, chop the basil and chilies finely, and rinse and drain the beans and lentils well. For a gentler onion, soak the slices in cold water for 5–10 minutes and drain.
+4. Put the beans, lentils, yogurt, mustard, nutritional yeast, lemon juice, onion, cabbage, chilies, capers, basil, paprika, cumin and pepper in a large wooden or steel bowl. Roll a pizza cutter back and forth through it until the beans are partly crushed and everything is mixed, leaving plenty of bite.
+5. For a chunkier smash, chop everything together on a big board with a chef's knife instead; for a creamier one, use a potato masher or pulse it briefly in a food processor.
+6. Taste and adjust with more lemon, chili or pepper. Spread it on sourdough toast or baked sweet potatoes, or spoon it into wraps and grain bowls; a cookie scoop gives neat portions on toast.
+7. Rinsing the capers first tones down their saltiness while keeping their tang.

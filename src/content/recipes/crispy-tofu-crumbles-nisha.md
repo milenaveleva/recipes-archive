@@ -233,9 +233,11 @@ createdAt: "2026-12-25"
 
 ## Method
 
-1. Stir the soy sauce, rice vinegar, sriracha, sesame oil, honey and chilli garlic sauce together in a medium bowl and set aside.
+1. Stir the soy sauce, rice vinegar, sriracha, sesame oil, honey and chili garlic sauce together in a medium bowl and set aside.
 2. Toss the crumbled tofu with the cornstarch until every piece is lightly coated.
-3. Spread the tofu in a single layer on a lined baking tray and bake at 200°C for 25 to 30 minutes, turning it halfway, until golden and crisp at the edges. (An air fryer at about 190°C for 12 to 15 minutes, shaken once or twice, also works.)
-4. Tip the crisp tofu into a large non-stick frying pan over medium heat with the garlic and scallions and stir for a minute, then pour in the sauce and keep tossing for 2 to 3 minutes until it has been absorbed and the crumbles are glazed.
-5. Super-firm tofu needs no pressing; press extra-firm briefly between paper towels and firm tofu well before crumbling it.
-6. For a mild version, leave out the sriracha and chilli garlic sauce.
+3. On the stove, heat a large nonstick or well-seasoned cast-iron pan over medium heat, add a splash of water or soy sauce and spread the tofu out in it. Cook uncovered, stirring now and then, for 8–10 minutes, until the liquid has gone and the tofu has firmed up; loosen the pan with small splashes of water or vinegar as it cooks. With a little oil instead, cook it for about 7 minutes, stirring often, until deep golden. Push the tofu to one side of the pan.
+4. Add the garlic and scallions to the empty side of the pan with a splash of water if it is dry and cook for 1 minute. Pour in the sauce, toss it through the tofu and cook, stirring often, until hot.
+5. In the oven, spread the coated crumbles in a single layer on a large lined tray without crowding them (a drizzle of oil makes them crisper) and bake at 200°C for about 20 minutes, tossing halfway, until golden. Then cook the garlic and scallions in a pan over medium-low heat for 1 minute, add the sauce and the tofu and stir until hot.
+6. In an air fryer, cook the coated crumbles at 190°C for about 15 minutes, shaking the basket halfway and keeping them in a loose layer, until golden. Finish them with the garlic, scallions and sauce in a pan as for the oven method.
+7. Super-firm tofu needs no pressing; press extra-firm briefly between paper towels and firm tofu well before crumbling it.
+8. For a mild version, leave out the sriracha and chili garlic sauce.

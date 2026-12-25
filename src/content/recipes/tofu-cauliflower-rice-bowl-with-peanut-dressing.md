@@ -318,10 +318,10 @@ createdAt: "2026-12-25"
 
 ## Method
 
-1. Toss the tofu cubes with the tamari, then the garlic and onion powders. If using oil, add it now and toss again, then dust with the cornstarch so the outside crisps.
-2. Cook the tofu in a nonstick skillet over medium-high heat, turning the cubes, until golden and crisp on all sides, then set aside.
-3. Tip the frozen cauliflower rice straight into a large nonstick skillet over medium-high heat and cook for about 6 minutes, until it begins to colour. Stir in the garlic and cilantro and give it 2 more minutes.
-4. For the dressing, stir the tamari, rice vinegar, honey, sriracha, peanut butter and lime juice together in a medium bowl, then press or grate in the garlic.
+1. Toss the tofu cubes with the low-sodium soy sauce, then the garlic and onion powders. Add the oil and toss again, then dust with the cornstarch so the outside crisps.
+2. Air fry the tofu at 200°C for about 10 minutes, shaking the basket halfway, until as crisp as you like, or bake it on a nonstick tray at 200°C for about 20 minutes.
+3. Meanwhile, tip the frozen cauliflower rice straight into a large nonstick skillet over medium-high heat and cook for about 6 minutes, until it begins to colour. Stir in the garlic and cilantro and give it 2 more minutes.
+4. For the dressing, stir the soy sauce, rice vinegar, honey, sriracha, peanut butter and lime juice together in a medium bowl, then press or grate in the garlic.
 5. Put the tofu, cauliflower rice, edamame and carrots in a large bowl, pour over the dressing and mix well. Add more lime juice if you like. Eat warm or cold, or rewarm briefly in a skillet.
 6. Thaw frozen edamame by soaking it in warm water for a few minutes or running warm water over it in a sieve, then drain well.
 7. Grate the carrots on the coarsest side of the grater; finer shreds clump together.

@@ -230,8 +230,8 @@ createdAt: "2026-12-25"
 
 ## Method
 
-1. Cover the dates with hot water and leave them for about 10 minutes to soften. Drain, keeping a little of the water.
-2. Blend the dates with the protein powder, cinnamon, vanilla and a spoonful or two of the soaking water into a thick, smooth caramel.
+1. For the date caramel, cover the dates with hot water and leave them for 10–15 minutes until soft.
+2. Lift the dates into a blender with about 80 ml of their soaking water, the protein powder, cinnamon and vanilla, and blend to a smooth, thick caramel, scraping down the sides now and then. Loosen it a tablespoon of soaking water at a time until it drizzles off a spoon.
 3. Share the yogurt between four bowls.
 4. Top each bowl with a chopped apple, 1 tbsp tahini, 1 tbsp walnuts, 1 tsp chocolate chips and 1 tbsp of the date caramel.
 5. Finish with a dusting of cinnamon or a few hemp seeds.

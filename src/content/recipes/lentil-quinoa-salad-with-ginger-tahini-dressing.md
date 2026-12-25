@@ -298,8 +298,9 @@ createdAt: "2026-12-25"
 
 1. Cook the quinoa in plenty of boiling water until tender; drain.
 2. Simmer the black lentils in plenty of water until tender, about 20–30 minutes; drain.
-3. Simmer the edamame as the packet directs and drain. To cook the quinoa and lentils from scratch, use about 60 g dry quinoa and 95 g dry black lentils, simmered (with a bay leaf, in broth if you like) until tender and drained in a fine sieve.
-4. Put the kale, cabbage, quinoa, lentils, edamame, pumpkin seeds, hemp seeds, spring onion and herbs in a large bowl. Pulsing the kale and cabbage in a food processor saves chopping time.
-5. Whisk the tahini, water, lime juice, tamari, rice vinegar, ginger, chili flakes and honey until smooth, adding more tahini or honey to taste.
+3. Simmer the edamame as the packet directs and drain.
+4. Put the kale, cabbage, quinoa, lentils, edamame, pumpkin seeds, hemp seeds, green onions and herbs in a large bowl. Pulsing the kale and cabbage in a food processor saves chopping time.
+5. For the dressing, stir the tahini, water, lime juice, soy sauce, rice vinegar, ginger, chili flakes and honey together in a medium bowl. Adjust to taste, loosen it with more water a little at a time, or stir in extra tahini a tablespoon at a time for a creamier dressing.
 6. Toss the salad with the dressing just before serving.
-7. For crunchy edamame, toss them with a little tamari or olive oil and spices and roast at 200°C for 15–20 minutes until lightly browned. The salad also packs well into four jars for lunches.
+7. The quinoa and lentils taste even better cooked in vegetable broth with a bay leaf; drain them in a fine sieve once tender.
+8. For crunchy edamame, toss them with a little soy sauce or olive oil and spices and roast them on a large tray at 200°C for 15–20 minutes until lightly browned. The salad also packs well into four jars for lunches.

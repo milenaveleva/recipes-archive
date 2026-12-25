@@ -238,9 +238,9 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
-2. To roast the chickpeas, heat the oven to 220°C. Pat them dry between towels, toss with the paprika, garlic powder, a pinch of salt and a little of the olive oil, and spread them in a single layer on a rimmed tray. Roast for 15 minutes, then switch to the grill for about 3 minutes until crisp.
-3. Cook the quinoa as the packet directs (broth adds flavour), let it stand 5 minutes, fluff it and spread it out to cool.
-4. Toss the diced tomatoes with a pinch of salt in a sieve and leave them to drain, shaking now and then.
+2. To roast the chickpeas, heat the oven to 220°C. Pat them dry between towels, toss them in a large bowl with the paprika, garlic powder and a little of the olive oil, and spread them in a single layer on a large rimmed tray. Roast for 15 minutes, then switch to the grill for about 3 minutes until crisp. Roasting is optional but deepens the flavour.
+3. Cook the quinoa as the packet directs (broth adds flavour), let it stand 5 minutes, fluff it and spread it out in a wide dish to cool.
+4. Toss the diced tomatoes with the salt in a sieve and leave them to drain, shaking now and then, so they give up their juice; drain them well before they go into the jars.
 5. Line up five 700 ml jars. Into each, spoon 2 tsp olive oil, 1 tbsp plus 1 tsp lemon juice and a little black pepper, then layer in a fifth of the cucumber, tomatoes, onion, chickpeas and quinoa, and top with 1 tbsp plus 1 tsp hemp seeds and some cilantro.
-6. Close the jars and store them upright in the fridge for up to 5 days. To eat, shake the jar or tip it into a bowl and toss.
+6. Close the jars and store them upright in the fridge for up to 5 days. To eat, tip a jar into a bowl, toss, and add more lemon and pepper to taste.
 7. Without jars, mix everything in one large bowl; it keeps 4 days in a sealed container.

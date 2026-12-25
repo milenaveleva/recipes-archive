@@ -268,10 +268,10 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
-2. Put about a third of the shredded carrot (roughly 110 g) in a blender with the olive oil, rice vinegar, ginger, lemon zest and juice, sesame oil and honey and blend on high until smooth. Taste and add more lemon if needed.
-3. Line up three 1-litre jars and spoon a third of the dressing into the bottom of each, so the rest of the salad stays crisp above it.
-4. Divide the remaining ingredients between the jars in layers: carrot, red pepper, chickpeas, kale, cranberries, pumpkin seeds and finally hemp seeds. Close the lids and refrigerate.
-5. To serve, shake the jar well, tip it into a bowl and scrape out any dressing that has settled at the bottom. Each jar is two servings.
-6. The dressing can also be packed separately in small containers. Any jars will do as long as they hold about 2.8 litres between them.
+2. For the dressing, put about 110 g of the shredded carrot in a blender with the olive oil, rice vinegar, ginger, lemon zest and juice, honey and sesame oil, and blend on high until smooth. Add more lemon juice if it needs it.
+3. To pack jars, line up three 1-litre jars and spoon a third of the dressing into the bottom of each, so the rest of the salad stays crisp above it.
+4. Divide the remaining ingredients between the jars in layers: the rest of the carrot, the red pepper, chickpeas, kale, cranberries, pumpkin seeds and finally the hemp seeds. Close the lids and refrigerate for up to 4 days.
+5. To serve, shake the jar well, tip it upside down over a bowl and scrape out any dressing that has settled at the bottom with a spoon. Toss, then finish with black pepper and extra lemon juice. Without jars, simply toss the salad and dressing together in a large bowl. Each jar is two servings.
+6. The dressing tends to cling to the bottom of the jar after a while; it can also be packed on the side in small single-serve containers. Any jars will do as long as they hold about 2.8 litres between them.
 7. For extra crunch, toss the chickpeas with a little olive oil, paprika and garlic powder and roast them at 220°C for about 15 minutes until golden before packing.
 8. Keep the jars upright in the fridge for 4–5 days.

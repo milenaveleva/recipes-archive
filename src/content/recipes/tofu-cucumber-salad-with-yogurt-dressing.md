@@ -326,10 +326,10 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Cook the quinoa in plenty of boiling water until tender; drain.
-2. Press the tofu and cut it into bite-sized cubes. Toss the cubes with the tamari, lime juice, smoked paprika, garlic powder and hot sauce and leave them for 15 minutes.
-3. Heat the oven to 200°C. Spread the tofu on a lined baking sheet and bake for about 25 minutes, turning once, until golden and firm at the edges.
-4. Cook the quinoa as the packet directs if starting from dry, and let it cool.
-5. Whisk the yogurt, flaxseed meal, tamari, lime juice, honey and hot sauce into a dressing. Taste for lime and sweetness, thin with water if needed, or add a little more flaxseed if it is too runny.
-6. Put the tofu, quinoa, edamame, cucumber, carrot, red and green onions and sesame seeds in a large bowl and toss with the dressing. To keep the tofu crisp, add it on top just before serving.
+2. Heat an air fryer to 190°C or the oven to 200°C. Tear the tofu into bite-sized chunks or cut it into 2–3 cm cubes.
+3. Whisk the soy sauce, lime juice, smoked paprika, garlic powder and hot sauce for the tofu, and toss the tofu in it.
+4. Air fry the tofu for 12–15 minutes, shaking the basket halfway, or bake it on a lined tray for 20–25 minutes, turning once, until golden and lightly crisp.
+5. Whisk the yogurt, flaxseed meal, soy sauce, lime juice, honey and hot sauce into a dressing. Taste for lime and sweetness, thin with water if needed, or add a little more flaxseed if it is too runny.
+6. Put the quinoa, edamame, cucumber, carrot, both onions, sesame seeds and tofu in a large bowl and toss with the dressing. To keep the tofu crisp, add it on top just before serving.
 7. Thaw the edamame by running it under water in a sieve.
 8. The flaxseed or tahini thickens the dressing; a thin yogurt may need a little more of it.

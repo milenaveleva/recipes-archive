@@ -234,10 +234,10 @@ createdAt: "2026-12-25"
 
 1. Tip the frozen edamame into a fine sieve and run warm water over them until thawed, then drain thoroughly.
 2. Squeeze the limes into a medium bowl, add the miso and whisk hard until it has dissolved into a smooth liquid.
-3. If raw onion is too sharp for you, start with half the onion and add more to taste, or soak it in cold water for 10 to 15 minutes, then drain and pat dry.
+3. If raw onion is too sharp for you, start with half the onion and add more to taste, or soak it in iced water for 10–15 minutes, drain it and pat it dry.
 4. Whisk the vinegar and honey into the lime and miso.
 5. Add the edamame, onion, garlic, jalapeño and cilantro to the bowl and toss well.
 6. For a creamier version, fold in some mashed ripe avocado with a squeeze of lime just before serving.
-7. Halve the cucumber lengthways and scoop out the seeds with a teaspoon to make two boats.
-8. Pile the edamame salad into the cucumber boats. Sprinkle with sesame seeds, za'atar, dukkah, furikake, nori flakes or a few sprouts if you like.
-9. The salad keeps for up to 4 days in a sealed container in the fridge; fill the cucumber only just before serving so it stays crisp.
+7. For boats, wash and trim the cucumber, halve it lengthways and scoop out the seeds with a teaspoon or melon baller, leaving a rim about 5 mm thick; pat the inside dry. Or simply dice the cucumber and stir it through the salad at the last moment.
+8. Pile the edamame salad into the cucumber boats. Sprinkle with sesame seeds, za'atar, dukkah, furikake, nori flakes, microgreens or a few sprouts if you like.
+9. The salad keeps for up to 4 days in a sealed container in the fridge; add the cucumber only just before serving so it stays crisp.

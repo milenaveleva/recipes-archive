@@ -223,10 +223,11 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Cut the tofu into cubes, slices or triangles.
-2. In a large bowl, stir together the curry paste, honey, tamari, rice vinegar, sesame oil, garlic and ginger.
+2. In a large bowl, stir together the curry paste, honey, soy sauce, rice vinegar, sesame oil, garlic and ginger.
 3. Turn the tofu in the mixture until coated, then pack it into a container and pour the rest of the marinade over it.
 4. Leave it for at least 15 minutes, or refrigerate for up to 4 days. It also freezes for up to 3 months; thaw it in the fridge.
 5. Lift the tofu out of the marinade and fry it in a large nonstick pan over medium-high heat for about 8 minutes in all, turning every couple of minutes, until browned and crisp on every side. For an extra-crisp crust, roll the pieces in a little cornstarch or rice flour first.
-6. Mix the cornstarch with 1 tablespoon water. Pour the leftover marinade, the coconut milk and the slurry into the pan and stir for about 2 minutes until the sauce is hot and lightly thickened. Serve over rice.
-7. For a lighter sauce, use unsweetened cashew, pea or soy milk in place of coconut milk.
-8. Cooked leftovers keep in a sealed container in the fridge for 3 to 4 days.
+6. The tofu can also be baked at 220°C for about 15 minutes, turning after 10, or air fried at 200°C for about 10 minutes, shaking the basket halfway.
+7. Mix the cornstarch with 1 tablespoon water. Pour the leftover marinade, the coconut milk and the slurry into the pan (or a small pan over medium-low heat if the tofu was baked) and stir for about 2 minutes until the sauce is hot and lightly thickened. Serve over rice.
+8. For a lighter sauce, use unsweetened cashew, pea or soy milk in place of coconut milk.
+9. Cooked leftovers keep in a sealed container in the fridge for 3 to 4 days.

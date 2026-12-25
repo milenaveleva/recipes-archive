@@ -343,11 +343,11 @@ createdAt: "2026-12-25"
 
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Heat the oven to 200°C and line two baking trays with baking paper.
-3. Toss the sweet potato with the olive oil, smoked paprika, garlic powder and chipotle powder and spread it out on one tray.
-4. Rinse the chickpeas and rub them dry between two layers of a clean tea towel, which is what makes them crunchy. Toss them with the cumin, garlic powder, marjoram and allspice and spread them on the second tray.
-5. Roast both trays for 25 to 30 minutes, stirring halfway, until the sweet potato is soft and browned and the chickpeas are crisp. If the chickpeas are still not crunchy, put them under the grill for about 2 minutes more.
-6. While they roast, whisk the balsamic vinegar, mustard, honey, shallot, chili, water and tahini together, adding more water or tahini to taste.
-7. Put the kale in a large bowl, pour over a little of the dressing and rub it in with your hands for a minute or two until the leaves soften.
-8. Top the kale with the sweet potato and chickpeas, scatter over the walnuts and hemp hearts and add the rest of the dressing to taste. Serve warm or cold.
+3. Toss the sweet potato with most of the olive oil, the smoked paprika, garlic powder and chipotle powder, spread it out on one tray and roast for about 25 minutes, until golden and tender.
+4. Rinse the chickpeas and rub them dry between two layers of a clean tea towel, which is what makes them crunchy. Toss them with the last of the olive oil, the cumin, garlic powder, marjoram and allspice, spread them on the second tray and roast them with the sweet potato for about 20 minutes, until crisp. If they are not crunchy yet, put them under the grill for about 2 minutes more.
+5. Instead of roasting, the sweet potato can be simmered in a pan of water for about 15 minutes until just tender, drained, cooled and tossed with the spices and the oil.
+6. For the dressing, put the balsamic vinegar, mustard, honey, shallot and chili in a small pan over medium-low heat, let it bubble gently for about 5 minutes, stirring all the time, until slightly thickened. Stir in the water until it is the consistency of a sauce.
+7. Put the kale in a large bowl, pour over about half of the hot dressing and massage it in with your hands until the leaves are tender.
+8. Off the heat, stir the tahini into the rest of the dressing, adding a little warm water until creamy. Add the sweet potato, chickpeas and this dressing to the kale and toss, then scatter over the walnuts and hemp hearts. Serve warm or cold.
 9. A good, well-aged balsamic vinegar makes the best dressing.
 10. Leftovers keep in the fridge for up to 5 days; for the freshest result, store the parts in separate containers.

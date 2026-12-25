@@ -319,10 +319,10 @@ createdAt: "2026-12-25"
 
 ## Method
 
-1. Toss the tofu cubes with the tamari until coated, then with the garlic and onion powders, pepper, cornstarch and sesame oil.
-2. Air-fry the tofu at about 200°C for 12–15 minutes, shaking the basket halfway, until golden and crisp.
-3. Put the vermicelli in a large heatproof bowl and cover with boiling water, stirring every minute to separate the strands. Soak for the time on the packet, tasting often so they stay springy, then drain and rinse well in cool water. If they wait, cover with a damp cloth.
+1. Toss the tofu cubes with the soy sauce until coated, then with the garlic and onion powders, white pepper, cornstarch and sesame oil.
+2. Air-fry the tofu in one layer at 200°C for about 10 minutes, shaking the basket halfway, and give it a few minutes more if you want it crisper. Or bake it on a nonstick tray at 220°C for about 20 minutes, tossing after 10, until golden.
+3. Put the vermicelli in a large heatproof bowl and cover with boiling water, stirring every minute to separate the strands. Soak for the time on the packet, tasting often so they stay springy, then drain and rinse well in cool water. If they wait, toss them with a few drops of sesame oil and cover with a damp cloth.
 4. Mix the noodles with the cabbage, carrot, cilantro and peanuts in a large bowl.
-5. Shake the tamari, rice vinegar, tahini, honey and chili crisp in a jar with the garlic grated in, thinning with water if needed.
+5. Shake the soy sauce, rice vinegar, tahini, honey and chili crisp in a lidded jar with the garlic grated in, thinning with water if needed.
 6. Pour the dressing over the noodles and toss thoroughly, then add the tofu and toss again.
-7. The oil can be left out entirely: the tamari alone helps the starch cling to the tofu.
+7. The oil can be left out entirely: the soy sauce alone helps the starch cling to the tofu, and the tahini keeps the dressing creamy.

@@ -199,8 +199,8 @@ createdAt: "2026-12-25"
 
 ## Method
 
-1. Cut the watermelon into cubes, discarding the rind; freeze the cubes first if you want a colder, thicker drink.
-2. Put the watermelon, oat milk, yogurt, hemp hearts, flaxseed, chia seeds, mint and date in a blender and blend on high for 30 to 45 seconds, until creamy. Add more watermelon to thin it.
-3. Drink it straight away, or keep it in a sealed jar in the fridge for up to 2 days and shake before serving.
-4. For a frosty texture without ice, start with cold milk, cold yogurt and frozen watermelon.
+1. Halve the watermelon and set one half cut side down. Score the rind in a criss-cross grid, pull out the long strips, then lay them down and dice them. Freeze the cubes first if you want a colder, thicker drink.
+2. Put the watermelon, oat milk, yogurt, hemp hearts, flaxseed, chia seeds, mint and date in a blender and blend on high for 30 to 45 seconds, until creamy. Add a few ice cubes to thicken it or more watermelon to thin it.
+3. Drink it straight away, or store it in a closed jar in the fridge for up to 2 days and shake before serving.
+4. For a frosty texture without much ice, start with cold milk, cold yogurt and frozen watermelon.
 5. Letting it stand for 5 minutes after blending gives the chia seeds time to thicken it.

@@ -276,11 +276,11 @@ createdAt: "2026-12-25"
 
 ## Method
 
-1. In an Instant Pot: put the kale in a steamer basket, pour the water into the inner pot and set the basket in. Lock the lid with the valve on sealing and pressure cook on medium for 0 minutes. As soon as it beeps, switch it off, release the steam and open the lid away from you once the pressure has dropped.
-2. On the stove: put the freshly rinsed, still-wet kale in a large pan with a splash of the water, cover and steam over medium heat for 3 to 5 minutes, stirring once, until just tender.
-3. Take out the kale, let it cool a little and toss it with the mustard powder.
-4. For the dressing, blend the hemp hearts, miso, nutritional yeast, lemon juice, vinegar, mustard, capers, garlic and honey with the water until smooth, adding more water if it is too thick.
-5. Dress the kale and scatter over the pumpkin seeds.
+1. In an Instant Pot: put the kale in a steamer basket, pour the water into the inner pot and set the basket in. Lock the lid with the valve on sealing and pressure cook on medium for 0 minutes. As soon as it beeps, switch it off, release the steam and open the lid away from you once the pressure has dropped. Lift the basket out with oven gloves and let the kale cool.
+2. On the stove: chop the kale and then rinse it, so the leaves stay wet, and put it in a large pan. Cover and cook over low heat for about 3 minutes, until it starts to steam, then uncover and keep stirring for about 2 minutes more, until just tender. Take it off the heat and let it cool.
+3. Toss the cooled kale with the mustard powder.
+4. For the dressing, blend the miso, hemp hearts, garlic, capers, nutritional yeast, mustard, honey, vinegar and lemon juice with the water until smooth, adding more water if it is too thick.
+5. Dress the kale (now, or before you store it) and scatter over the pumpkin seeds.
 6. Steamed kale keeps in airtight containers in the fridge for up to a week, so you can cook two bunches at once; any spare dressing suits salads and steamed vegetables.
-7. Garlic powder or other spices can go in while it steams, or soften fresh garlic in the pan before adding the kale.
+7. Garlic powder or other spices can go in while it steams, or soften fresh garlic in the pan before adding the kale. A drizzle of olive oil in the pan is a good addition.
 8. When using the Instant Pot, keep it clear of cupboards and keep your hands and face away from the valve as it vents.

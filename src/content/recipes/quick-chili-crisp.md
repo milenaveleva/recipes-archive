@@ -189,6 +189,6 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Cut the shallots and garlic into slices of the same thickness so they crisp at the same rate.
-2. Put the oil, shallots and garlic in a saucepan over medium heat and fry, stirring, until the slices are golden and crisp. Watch them closely: pull the pan off the heat as soon as they colour, before they turn dark.
-3. With the pan off the heat, stir in the cinnamon stick, honey, tamari, ginger and chili flakes and mix well. Leave to cool before spooning into a jar.
+2. Cook the shallots and garlic in the oil until golden and crisp, watching closely so they do not burn. In the microwave, put them in a heatproof dish uncovered for about 7 minutes, then in 30-second bursts as needed. On the hob, bring the oil to a simmer in a small saucepan and keep it at a gentle bubble over medium-low heat for about 25 minutes.
+3. Let the oil stand for 1 minute, then stir in the cinnamon stick, honey, soy sauce, ginger and chili flakes and mix well. Leave to cool before spooning into a jar.
 4. The batch makes about 480 ml, roughly 25 portions of a heaped tablespoon each, to spoon over noodles, rice, tofu or eggs.

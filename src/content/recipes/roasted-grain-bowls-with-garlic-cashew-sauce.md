@@ -273,8 +273,8 @@ createdAt: "2026-12-25"
 2. Simmer the Puy lentils in plenty of water until tender, about 20–30 minutes; drain.
 3. Heat the oven to 220°C. Cover the cashews with just-boiled water for 10 minutes (or soak them overnight) and drain.
 4. Cook the quinoa and the brown rice separately, following their packets.
-5. Spread the sweet potato and chickpeas on one large rimmed tray and the carrots and lentils on another, keeping everything in a single layer. Toss both with the olive oil, garlic and onion powders, and roast until tender and browned at the edges, about 25–30 minutes. A few minutes under the grill at the end crisps the chickpeas further.
-6. For the sauce, blend the drained cashews with the garlic, chives, lemon juice and about 120 ml water until smooth, adding more water until it pours. Season with extra lemon.
+5. Spread the sweet potato and chickpeas on one large rimmed tray and the carrots and lentils on another, keeping everything in a single layer. Toss both with the olive oil and the garlic and onion powders and roast for 20 minutes, tossing halfway. Finish under a hot grill for about 3 minutes, until the chickpeas are crisp and the carrots tender.
+6. For the sauce, blend the drained cashews with the garlic, chives, lemon juice and about 120 ml water until smooth, adding more water until it pours. Add extra lemon to taste.
 7. Build one bowl from the quinoa, sweet potato and chickpeas and the other from the rice, carrots and lentils, and drizzle both generously with the sauce. Snip a few extra chives on top.
 8. A mix of quinoa and rice cooked together works as the base for either bowl.
 9. Store the sauce and the bowl components in separate sealed containers in the fridge for up to 5 days; eat warm or cold.

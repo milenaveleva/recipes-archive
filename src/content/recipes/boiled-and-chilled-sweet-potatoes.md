@@ -123,6 +123,7 @@ createdAt: "2026-12-25"
 1. Scrub the sweet potatoes under cool running water with a brush or your hands to clean the skins.
 2. Put them in a large saucepan, cover with water by about 7–8 cm and bring to a simmer. Cook on low for about 25 minutes, until a knife slides into the thickest part.
 3. Drain and leave them to cool completely at room temperature, so no condensation forms and makes them soggy.
-4. Pack them into an airtight container and refrigerate for 8–12 hours. Eat them cold or reheat them as you like.
-5. Cooking time depends on size: small sweet potatoes take 20–30 minutes, large ones 45 minutes or more. The thin ends cook first, so test the thickest part and keep checking every few minutes rather than letting them turn mushy.
-6. Peeled, portioned and frozen, the cooked sweet potatoes are handy for smoothies.
+4. Pack them into an airtight container and refrigerate for 8–12 hours. Eat them cold or reheat them.
+5. To reheat in the oven, heat it to 180°C and warm the potatoes on the rack or a baking tray for 20–25 minutes, checking that they do not dry out. To reheat in the microwave, wrap each one in a damp paper towel and cook on high for 3–5 minutes, turning halfway, then in 30-second bursts until hot.
+6. Cooking time depends on size: small sweet potatoes take 20–30 minutes, large ones 45 minutes or more. The thin ends cook first, so test the thickest part and keep checking every few minutes rather than letting them turn mushy.
+7. Peeled, portioned and frozen, the cooked sweet potatoes are handy for smoothies.

@@ -298,8 +298,9 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Soak the white beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
-2. Start the whole potatoes in a pan of cold water so they cook evenly, bring to a gentle boil and cook for about 10 minutes, until a fork goes in easily. Drain well and let them cool a little.
-3. For the tofu crumbles, heat the oven to 200°C. Crumble the tofu onto a lined baking tray, toss it with the coconut aminos, nutritional yeast and garlic powder, spread it out and bake for about 20–25 minutes, stirring once, until golden and firm. You can roast the garlic for the sauce on the same tray for a mellower flavour.
-4. For the sauce, rinse the red peppers to take off some of the brine, then blend them with the white beans, miso, nutritional yeast, lemon juice, garlic and smoked paprika, adding water slowly until creamy. Blend in the tahini and the date for a richer, slightly sweeter sauce.
-5. Toss the potatoes and kale with the sauce until well coated, and pile the tofu crumbles on top.
-6. The kale can be softened first by rubbing it with a little olive oil or steaming it briefly.
+2. Put the whole potatoes in a pan of cold water so they cook evenly, bring to a gentle boil and cook for about 10 minutes, until a fork slides in easily. Drain well. If you like, spread them on a tray, chill them in the freezer for 30 minutes and then keep them in the fridge until needed. Cut them into quarters.
+3. For the tofu crumbles on the stove, grate or crumble the tofu into small pieces and cook it in a nonstick pan over medium heat with the coconut aminos, nutritional yeast and garlic powder for 5–7 minutes, stirring now and then, until golden and a little crisp.
+4. For the tofu crumbles in the oven, heat it to 200°C and line a tray with baking paper. Pat the tofu dry, crumble or grate it, toss it in a bowl with the coconut aminos, nutritional yeast and garlic powder, spread it out in one layer and roast it for 20–25 minutes, giving it a stir halfway, until browned and crisp at the edges. The garlic for the sauce can roast on the same tray for a milder, sweeter flavour. A drizzle of oil makes the crumbles crisper.
+5. For the sauce, rinse the red peppers to take off some of the brine, then blend them with the white beans, miso, nutritional yeast, lemon juice, garlic and smoked paprika with a blender or stick blender, adding the water slowly until creamy. Blend in the tahini for richness and the date for a touch of sweetness.
+6. Toss the cooled potatoes and the kale with the sauce until well coated, and pile the tofu crumbles on top.
+7. The kale can be softened first by rubbing it with a little olive oil or steaming it briefly.

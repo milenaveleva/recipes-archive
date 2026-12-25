@@ -143,10 +143,14 @@ createdAt: "2026-12-25"
 
 ## Method
 
-1. Rinse the brown rice and the quinoa in a fine sieve until the water runs clear, keeping them separate.
-2. Bring the water to the boil in a medium pan, add the rice, cover and simmer over low heat for 20 minutes.
-3. Stir in the quinoa, cover again and simmer for about 15 minutes more, until both grains are tender and the water is absorbed; add a splash more water if the pan dries out before the rice is done.
-4. Take the pan off the heat and leave it covered for 5 to 10 minutes, then fluff the grains with a fork. It makes about 720 ml of cooked grain, roughly 120 ml per serving.
-5. For a nuttier taste, toast the quinoa in a dry pan over medium-high heat for 5 to 8 minutes, until golden and starting to pop, before adding it.
-6. The recipe scales up or down: use a little under twice as much water as rice and quinoa together.
-7. Cool leftovers quickly, keep them in the fridge and use them within a few days.
+1. Rinse the brown rice and the quinoa together in a fine sieve under running water until it runs clear.
+2. Bring the water to a gentle simmer in a small, preferably wide pan over medium-high heat. Brown rice takes longer than quinoa, so add the rice first, turn the heat to low, cover and cook for 20 minutes.
+3. Stir in the quinoa, cover again quickly and cook for 15 minutes more, stirring briefly halfway, until both grains are tender and the water is absorbed; add a splash of water if the pan dries out first.
+4. Take the pan off the heat and leave it covered for 5 minutes, then fluff the grains with a fork.
+5. In a rice cooker, rinse equal measures of quinoa and rice together, tip them into the cooker, add the water given here and switch it on.
+6. In a pressure cooker, put the rinsed quinoa and rice in the inner pot with 360 ml water and a little oil, seal, cook for 1 minute at high pressure and let the pressure drop on its own for 10 minutes before releasing the rest. Fluff with a fork.
+7. In the microwave, put the rinsed grains and the water in a microwave-safe bowl and cook uncovered on full power, starting with 15 minutes for a 1000–1200 W oven or 20 minutes for a 700–900 W one. Keep going in 1–2 minute bursts until the grains are tender and the water is gone, then leave it closed in the microwave for 5 minutes and fluff.
+8. It makes about 720 ml of cooked grain, roughly 120 ml per serving. The recipe scales up or down: use a little under twice as much water as rice and quinoa together.
+9. For a nuttier taste, toast the quinoa in a dry pan over medium-high heat for 5 to 8 minutes, until golden and starting to pop, before cooking.
+10. A stainless steel cooker insert needs a little oil in the water or a spray of oil; a nonstick ceramic one does not.
+11. Cool leftovers quickly, keep them in a cold fridge and use them within a few days.

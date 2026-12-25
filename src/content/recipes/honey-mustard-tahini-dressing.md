@@ -178,7 +178,8 @@ createdAt: "2026-12-25"
 
 ## Method
 
-1. Squeeze the lemon and put the juice in a bowl or jar with the minced garlic, tahini, mustard and honey.
-2. Whisk or blend, adding the water a little at a time until the dressing is smooth and pourable.
-3. Season with pepper and add more honey or lemon to taste.
-4. For a mellower, nuttier dressing, roast 2–3 unpeeled garlic cloves and the halved lemon until soft and caramelised, then squeeze them in instead of the raw garlic and fresh juice. Meyer lemons are especially good here.
+1. For the roasted garlic version, heat the oven to 200°C. Lightly crush 3 unpeeled garlic cloves and roast them with the halved lemon for about 20 minutes, until the garlic is soft.
+2. Squeeze 2 of the roasted cloves out of their skins into a small bowl with the juice of half the roasted lemon and mash the garlic smooth. Stir in the tahini, honey, mustard and water until combined, then adjust with pepper, more lemon, garlic, honey or water.
+3. For the raw garlic version, simply stir the minced garlic, lemon juice, tahini, honey, mustard and water together in a bowl until smooth, then add pepper and more lemon, honey or water to taste.
+4. Roasting the lemon sweetens its juice, and Meyer lemons are especially good here.
+5. Roasted garlic gives a milder, nuttier and creamier dressing; with raw garlic, use only half as much.

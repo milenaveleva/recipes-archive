@@ -176,10 +176,12 @@ createdAt: "2026-12-25"
 
 ## Method
 
-1. Heat the oven to 175°C and line a baking sheet with parchment or a silicone mat.
+1. Heat the oven to 180°C and line a baking sheet with parchment or a silicone mat, or grease a nonstick one lightly.
 2. Blend the tofu, yogurt and oat milk until perfectly smooth, adding a tablespoon more oat milk at a time if the blender struggles. A thick yogurt keeps the dough from getting sticky.
 3. Whisk the flour and baking powder in a large bowl, pour in the tofu mixture and stir just until no dry flour is left; do not overwork it.
 4. Bring the dough together into one smooth ball in the bowl so the moisture spreads evenly, then cut it into 8 equal pieces with a bench scraper.
-5. Roll each piece into a smooth ball between your palms, set them on the tray and brush with the olive oil.
-6. Bake for about 20–25 minutes, until lightly golden on top, crisp and golden underneath and firm when pressed; a skewer pushed into the middle should come out nearly clean. Take them out promptly so the crumb stays soft.
-7. For a larger batch with 400–450 g tofu, use 245 g yogurt, 120 ml oat milk, 240 g flour and 1 tbsp baking powder, and give the rolls a few extra minutes.
+5. Roll each piece into a smooth ball between your palms and set them on the tray with space between them.
+6. Bake for about 25 minutes, brushing the tops with the olive oil every 10 minutes for a softer, more golden crust, and turning the rolls over halfway so the bases crisp evenly.
+7. Or air fry them at 160°C, in batches if needed, turning halfway, until golden on both sides and cooked through.
+8. They are done when lightly golden, firm when pressed and crisp underneath, and a skewer pushed into the middle comes out nearly clean. Take them out promptly so the crumb stays soft.
+9. For a larger batch with 400–450 g tofu, use 245 g yogurt, 120 ml oat milk, 240 g flour and 1 tbsp baking powder, and give the rolls a few extra minutes.

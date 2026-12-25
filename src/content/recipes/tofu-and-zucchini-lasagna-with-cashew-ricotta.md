@@ -309,15 +309,16 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Simmer the brown lentils in plenty of water until tender, about 20–30 minutes; drain.
-2. Cut the tofu into about 16 thin rectangles, roughly 5 mm thick. Stir the tamari, nutritional yeast, garlic powder and water together in a large rimmed dish, lay the tofu in it in one layer and leave for at least 20 minutes (or overnight in the fridge), turning the slices after 10 minutes.
+2. Cut the tofu into about 16 thin rectangles, roughly 5 mm thick. Stir the low-sodium soy sauce, nutritional yeast, garlic powder and water together in a large rimmed dish, lay the tofu in it in one layer and leave for at least 20 minutes (or overnight in the fridge), turning the slices after 10 minutes.
 3. Bring the cashews to the boil in a pan with water to cover, then take them off the heat and let them sit for 15 minutes.
 4. Heat the oven to 190°C.
 5. Drain the cashews and blend them on high with the vinegar, nutritional yeast, onion powder, garlic, parsley and water until smooth and spreadable, adding a little more water if needed. Season with pepper.
 6. Stir the lentils and spinach into the marinara sauce.
-7. Spread about a third of the lentil sauce over the base of a 23 × 33 cm baking dish. Cover it with a layer of tofu slices, then a layer of zucchini, then dollops of ricotta. Repeat the layers, finishing with sauce and a final layer of ricotta.
-8. Bake for about 25 minutes, until hot all the way through, and slip it under the grill for 2 minutes at the end if you want a browned top. Scatter with hemp hearts to serve.
-9. The layering is flexible: any size of dish works, cut the tofu and zucchini to fit, and keep the zucchini directly over the tofu so it soaks up its juices.
-10. For a nut-free ricotta, use the same amount of raw unsalted sunflower seeds, or blanched almonds soaked overnight in cold water or for an hour in very hot water.
-11. To get ahead, soak the cashews the night before, or make the ricotta and lentil sauce in advance and chill them; assembly then takes about 10 minutes.
-12. Whole-wheat lasagna sheets can be layered between the sauce and the tofu for a more traditional lasagna.
-13. Leftovers keep for 5 days in the fridge. The lasagna, baked or unbaked, freezes for up to 3 months; thaw it in the fridge or microwave, then bake until hot.
+7. Spread a third of the lentil sauce over the base of a 23 × 33 cm baking dish. Lay a third of the tofu over it in one layer, cover with zucchini slices, then dot over a third of the ricotta and spread it out.
+8. Repeat with another third of the sauce, tofu, zucchini and ricotta, then finish with the rest of the sauce, tofu and zucchini and a final even layer of ricotta. Scatter with the hemp hearts.
+9. Bake for about 25 minutes, until hot all the way through, and slip it under the grill for 2 minutes at the end if you want a browned top.
+10. The layering is flexible: any size of dish works, cut the tofu and zucchini to fit, and keep the zucchini directly over the tofu so it soaks up its juices.
+11. For a nut-free ricotta, use the same amount of raw unsalted sunflower seeds, or blanched almonds soaked overnight in cold water or for an hour in very hot water.
+12. To get ahead, soak the cashews the night before, or make the ricotta and lentil sauce in advance and chill them; assembly then takes about 10 minutes.
+13. Whole-wheat lasagna sheets can be layered between the sauce and the tofu for a more traditional lasagna.
+14. Leftovers keep for 5 days in the fridge. The lasagna, baked or unbaked, freezes for up to 3 months; thaw it in the fridge or microwave, then bake until hot.

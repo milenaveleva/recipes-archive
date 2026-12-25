@@ -310,12 +310,12 @@ createdAt: "2026-12-25"
 
 ## Method
 
-1. Bring the water to a simmer in a medium pan, lower the heat and add the lentils. Cook for about 15 minutes, stirring often, until they turn from orange to yellow and most of the water has been absorbed.
+1. Bring the water to a simmer in a medium pan, lower the heat and tip in the lentils. Let them cook for about 15 minutes, stirring often, until they turn from orange to yellow and most of the water has been absorbed.
 2. Stir in the onion, garlic, tomato paste, cumin, curry powder, chilli powder and garam masala. Keep cooking and stirring for about 5 minutes, adding up to 3 tbsp water if it catches, until the lentils are fully tender and the mixture is thick enough to hold together.
-3. Move the mixture to a large bowl and mix in the lemon juice, cilantro and spring onions, then season with more lemon juice.
+3. Move the mixture to a large bowl and mix in the lemon juice, cilantro and spring onions, then add more lemon juice if you like.
 4. Work in the wheat germ, adding a little more if needed, until the mixture holds its shape.
 5. Roll into balls with your hands, using about 60 ml of mixture for large ones or 2 tbsp for small ones. They can be eaten as they are, or baked on a lined tray at 190°C for about 25 minutes until golden; let baked ones firm up for 5 minutes.
-6. For the chutney, cover the dates and raisins with about 180 ml just-boiled water and leave for 15 minutes to soften, then drain, keeping the soaking water.
-7. Blend the dates and raisins with the green peppers, lime juice, kala namak and sunflower seeds, adding a little of the soaking water until it reaches a spoonable consistency.
+6. For the chutney, cover the dates and raisins with about 180 ml just-boiled water and leave for 15 minutes to soften, then drain, keeping the soaking water, and pit the dates.
+7. Blend the dates and raisins with the green peppers, lime juice, kala namak and 1 tbsp of the soaking water until smooth. For a creamier chutney, blend in the sunflower seeds as well, adding more soaking water a spoonful at a time until it is spoonable.
 8. For a gluten-free version, bind the mixture with about 90 g cooked quinoa or 35 g ground flaxseed in place of the wheat germ; cooked fine bulgur also works.
 9. Serve with brown rice or farro and a tahini sauce alongside the chutney.

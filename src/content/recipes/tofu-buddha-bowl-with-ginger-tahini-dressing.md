@@ -1,6 +1,6 @@
 ---
 title: Tofu Buddha Bowl with Ginger Tahini Dressing
-description: Bowls of crisp baked tofu, roasted sweet potato, broccoli, cabbage and carrot under a tangy ginger and tahini dressing.
+description: Bowls of crisp baked tofu, boiled sweet potato, broccoli, cabbage and carrot under a tangy ginger and tahini dressing.
 imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2025/10/tofu-buddha-bowl-featured.jpg
 imageAlt: Tofu Buddha Bowl with Ginger Tahini Dressing
 source:
@@ -56,7 +56,7 @@ ingredients:
     grams: 260
     fdcId: 168482
     matchConfidence: medium
-    cooking: baked
+    cooking: boiled
   - raw: 91 g broccoli florets
     group: For the Buddha Bowl
     quantity: 91
@@ -204,7 +204,7 @@ nutrition:
     carbs_g: 32.2
     fiber_g: 7.9
     sugar_g: 9.5
-    sodium_mg: 389
+    sodium_mg: 388
     availableCarb_g: 24.3
   glycemic:
     gi: 32
@@ -228,8 +228,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 76.9
-    nr: 86.4
+    nrf: 76.2
+    nr: 85.7
     lim: 9.5
     penalties:
       satFat: 3.6
@@ -246,14 +246,14 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 110
-    copper: 102
+    manganese: 109
+    copper: 101
     calcium: 62
     vitC: 56
     thiamin: 47
     phosphorus: 42
-    vitA: 41
     magnesium: 41
+    vitA: 39
     vitK: 36
     zinc: 33
     selenium: 33
@@ -263,7 +263,7 @@ nutrition:
     folate: 21
     potassium: 19
     niacin: 18
-    pantothenicAcid: 17
+    pantothenicAcid: 15
   processing:
     minimallyProcessedPct: 61.8
     ultraProcessedPct: 0
@@ -316,8 +316,8 @@ createdAt: "2026-12-25"
 
 ## Method
 
-1. Heat the oven or an air fryer to 200°C. Coat the tofu cubes in the arrowroot and the 2 tsp tamari, then bake or air-fry them for 15 to 20 minutes, turning them once, until the edges are golden and crisp.
-2. At the same time, roast the sweet potato cubes on a lined tray at 200°C for about 25 minutes until soft and browned, and steam the broccoli for 3 to 4 minutes so it stays bright and slightly firm.
-3. For the dressing, whisk the tahini with the lime juice, the remaining tamari, honey, ginger, garlic and red pepper flakes, loosening it with the warm water until it is smooth and pourable.
+1. Heat the oven or an air fryer to 200°C. Coat the tofu cubes in the arrowroot and the 2 tsp soy sauce, then bake or air-fry them for 15 to 20 minutes, turning them halfway, until the edges are golden and crisp.
+2. Meanwhile, boil the sweet potatoes until tender, then chill them so they firm up before you cube them. Steam the broccoli just until bright green and tender, then rinse it under cold water so it stops cooking.
+3. For the dressing, whisk the tahini with the lime juice, the remaining soy sauce, honey, ginger, garlic and red pepper flakes, loosening it with the warm water until it is smooth and pourable.
 4. Share the tofu, sweet potato, broccoli, cabbage and carrot between four bowls and scatter over the hemp hearts, cilantro and green onions.
 5. Spoon the dressing over, toss lightly and add an extra squeeze of lime if you like.

@@ -339,10 +339,11 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Halve the tofu block lengthwise and lay it in a lidded container.
-2. Blend the broth, tamari, miso, vinegar, mustard, black pepper, coriander, paprika, garlic powder and onion powder until smooth, warm it gently, and pour it over the tofu. Chill for at least 6 hours, ideally overnight, turning the tofu after about 4 hours.
-3. Lift out the tofu, wiping the marinade back into the container, and cut it into bite-size cubes. Keep the marinade: it is the base of the broth.
-4. Boil the pasta until al dente, saving 2 cups of the cooking water, then drain.
-5. Halve the leeks lengthwise, slice the white and pale green parts into half-moons, and swish them in a bowl of water to wash out any grit before draining.
-6. Soften the leeks with the ½ tsp paprika and a splash of the pasta water in a large pot for about 5 minutes. Add the reserved marinade, the rest of the pasta water, the kale, peas, nutritional yeast, mustard powder and tofu, and simmer for about 5 minutes until the greens are tender.
-7. To thicken, stir the cornstarch into 4 tsp water and add it to the pot, simmering a minute or two more.
-8. Divide the pasta between bowls and ladle the soup over just before serving.
+2. Blend the broth, soy sauce, miso, vinegar, Dijon mustard, black pepper, coriander, 1 tsp paprika, garlic powder and onion powder until smooth, warm it gently in a pan, and pour it over the tofu. Chill for at least 6 hours, ideally overnight, turning the tofu after about 4 hours.
+3. Lift out the tofu, wiping the marinade back into the container with your fingers, and cut it into bite-size cubes. Keep the marinade: it is the base of the broth.
+4. Boil the pasta until al dente, keeping 480 ml of the cooking water, then drain.
+5. Halve the leeks lengthwise, slice the white and pale green parts into half-moons (the dark tops are good for stock), and swish them in a bowl of water to wash out any grit, then drain in a sieve and rinse.
+6. In a large pot over medium heat, soften the leeks in a splash of the pasta water for about 4 minutes. Add the tofu cubes and the ½ tsp paprika and cook for about 3 minutes, until the tofu is warm.
+7. Add the kale, peas, nutritional yeast, the reserved marinade and the pasta water, stir and cook for about 5 minutes, until everything is hot.
+8. To thicken, stir the cornstarch into 4 tsp water and add it to the pot, cooking a minute or two more. Take the pot off the heat and stir in the mustard powder.
+9. Divide the pasta between bowls and ladle the soup over just before serving.

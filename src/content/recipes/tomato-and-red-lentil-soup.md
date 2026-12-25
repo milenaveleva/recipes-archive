@@ -366,9 +366,9 @@ createdAt: "2026-12-25"
 
 ## Method
 
-1. Heat a splash of broth in a soup pot and cook the onion for about 5 minutes, stirring often, until soft.
-2. Add the garlic for a minute, then stir in the tomato paste, chopped sun-dried tomatoes, smoked paprika, cumin, turmeric and pepper and cook for 2 minutes.
+1. Heat the 2 tbsp broth in a soup pot and cook the onion for about 5 minutes, stirring often, until soft.
+2. Add the garlic for a minute, then stir in the tomato paste, finely chopped sun-dried tomatoes, smoked paprika, cumin, turmeric and pepper and cook for 2 minutes.
 3. Add the lentils, carrots and the 1.2 litres of broth. Bring to the boil, lower to a simmer and cook for about 20 minutes, until the lentils are soft and the carrots tender, skimming off any foam.
-4. While the soup simmers, heat the olive oil in a frying pan, crumble in the tofu and fry it until lightly golden, then season with the garlic powder, nutritional yeast, tamari and sriracha and cook a minute or two more.
-5. For the cream, blend the water, hemp seeds, miso and garlic until smooth.
+4. While the soup simmers, make the tofu crumbles: heat the oven to 190°C, grate the tofu on the coarse side of a box grater (pat super-firm tofu dry; press extra-firm first) and toss it with the garlic powder, nutritional yeast, low-sodium soy sauce, sriracha and olive oil. Spread it on a lined tray and bake for about 25 minutes, tossing every 10 minutes, until golden and a little crisp.
+5. For the cream, blend the water, hemp seeds, miso and garlic in a high-speed blender for about a minute until silky, adding more water if it is too thick.
 6. Ladle the soup into bowls and top with the tofu crumbles, a swirl of the cream and the cilantro.

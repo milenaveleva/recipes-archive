@@ -365,8 +365,9 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Simmer the lentils in plenty of water until just al dente, then drain well; overcooked lentils will not crisp.
-2. Heat the oven to 200°C. Toss the lentils with the olive oil, paprika and garlic powder, spread them thinly on one or two lined trays and roast for about 25–30 minutes, stirring once, until crunchy.
+2. Heat the oven to 200°C. Spread the drained lentils on a large rimmed tray (use two if they crowd), drizzle with the olive oil, add the paprika and garlic powder and toss until coated. Spread them out evenly and roast for about 20 minutes, tossing after 10, until crunchy.
 3. Cook the quinoa in broth or water on the stove, in a rice cooker or an Instant Pot, then fluff it with a fork.
-4. For the chutney, warm the oil in a medium frying pan over medium heat and toast the mustard seeds for about a minute, until they pop, then add the cumin seeds for 30 seconds. Stir in the chilies, ginger and garlic, then the tomatoes, turmeric, chili powder and pepper, and simmer for about 15 minutes, until jammy. Finish with the lemon juice and honey. Stirring the turmeric in at the end instead gives a stronger flavour.
-5. For the sauce, whisk the yogurt, tahini, lemon zest and juice, dill, grated garlic and honey, thinning with a little water.
-6. Serve the quinoa topped with the lentils, chutney and a spoonful of the sauce. Pickled carrots or red onions make a good tangy addition; plain cashew yogurt can stand in for the sauce.
+4. For the chutney, warm the oil in a medium frying pan over medium heat and toast the mustard seeds for about a minute, until they pop, then add the cumin seeds for 30 seconds. (Without oil, toast the seeds dry and add a splash of broth with the aromatics.) Stir in the garlic, ginger and chilies over a higher heat for about a minute, until fragrant.
+5. Tip in the tomatoes, put a lid on and let them soften over low heat, about 10 minutes, then crush them with the back of a spoon to the texture you like. Off the heat, stir in the turmeric, chili powder and pepper, then the lemon juice and honey. Cooking the turmeric with the aromatics instead gives a milder taste.
+6. For the sauce, mix the yogurt, tahini, lemon juice and dill in a bowl, press in the garlic and sweeten with the honey.
+7. Serve the quinoa topped with the lentils, chutney and a spoonful of the sauce. Pickled carrots or red onions make a good tangy addition; plain cashew yogurt can stand in for the sauce.

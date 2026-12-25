@@ -238,11 +238,12 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Heat the oven to 190°C.
-2. Cut the pressed tofu into long rectangles about 1 cm thick. Stir the cornstarch, garlic powder and pepper together on a plate.
-3. Toss the tofu pieces with the coconut aminos, then press each one into the seasoned starch until every side is coated.
-4. Warm the olive oil in a large frying pan over medium-high heat and fry the tofu until golden on both sides, adding a splash of coconut aminos near the end to help it brown.
-5. Tip the quinoa into a 2-litre casserole dish with the red onion, kale, sun-dried tomatoes and broth. Stir, then push everything down with the back of a spoon so it sits under the liquid.
-6. Lay the tofu over the top in an even layer, keeping it above the broth.
-7. Cover the dish with foil, parchment or an ovenproof plate and bake for 30 minutes, then uncover and bake for another 20 minutes.
-8. Super-firm tofu only needs patting dry; firm or extra-firm tofu should be pressed for 15–30 minutes first so it soaks up flavour and crisps.
-9. For crisper tofu, bake the quinoa and vegetables on their own and cook the tofu separately in the oven, a pan or an air fryer, then lay it on top just before serving.
+2. Cut the pressed tofu into long rectangles about 1 cm thick. Stir the cornstarch, garlic powder and pepper together in a wide, shallow dish.
+3. Toss the tofu pieces with the coconut aminos in a bowl, then press each one into the seasoned starch until every side is coated.
+4. To pan-sear the tofu, heat the olive oil in a large frying pan over medium-high heat until it shimmers and fry the tofu for about 4 minutes a side, until crisp and golden. Add a small splash of coconut aminos to the pan and cook the tofu on both sides until deep brown.
+5. For oil-free tofu, bake the coated pieces in one layer on a large nonstick tray at 200°C for 7 minutes, turn them and bake about 7 minutes more until crisp, drizzling with a little more coconut aminos if you like.
+6. Tip the quinoa into a 2-litre casserole dish with the red onion, kale, sun-dried tomatoes and broth. Stir, then push everything down with the back of a spoon so it sits under the liquid.
+7. Lay the tofu over the top in an even layer, keeping it above the broth.
+8. Cover the dish with baking paper, foil or an ovenproof plate and bake at 190°C for 30 minutes, then uncover and bake for another 20 minutes.
+9. Super-firm tofu only needs patting dry; firm or extra-firm tofu should be pressed for 15–30 minutes first so it soaks up flavour and crisps.
+10. For crisper tofu, bake the quinoa and vegetables on their own and cook the tofu separately in the oven, a pan or an air fryer, then lay it on top just before serving.

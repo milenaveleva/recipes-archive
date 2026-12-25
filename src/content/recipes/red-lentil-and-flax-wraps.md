@@ -186,6 +186,7 @@ createdAt: "2026-12-25"
 1. Grind the flaxseed to a fine powder in a high-speed blender.
 2. Add the lentils and the room-temperature water to the blender jar and leave to soak for 4 hours. Do not drain.
 3. Blend until completely smooth, with the seasonings if using. The batter should pour easily, a little thicker than crêpe batter but not runny. It thickens as it stands, so stir in more water as needed.
-4. Get a large nonstick or seasoned cast-iron pan hot over medium-high heat, with a thin film of olive oil if you like. Pour in a ladle of batter and swirl it out thinly. Cook until the top looks dry and the edges lift, then flip and cook the other side briefly. Repeat with the rest of the batter.
-5. For a flax-free version, soak 1 cup (192 g) red lentils in 480 ml water for at least 6 hours and blend the same way; cook these with a little oil so they do not stick.
-6. Once cool, the wraps keep in a sealed container for 2 days somewhere cool, 4 days in the fridge or 3 to 4 months frozen.
+4. Get a large nonstick or seasoned cast-iron pan hot over medium-high heat, with a thin film of olive oil if you like. Pour about 120 ml batter into the centre, swirl it out thinly at once and turn the heat down to medium.
+5. Cook for about 5 minutes, until bubbles show on top, the edges lift and the wrap slides freely. Flip and cook about 4 minutes more until golden, pressing the top now and then with a spatula so the middle cooks through. Repeat with the rest of the batter.
+6. For a flax-free version, soak 192 g red lentils in 480 ml water for at least 6 hours and blend the same way; cook these with a little oil so they do not stick.
+7. Once cool, the wraps keep in a sealed container for 2 days somewhere cool, 4 days in the fridge or 3 to 4 months frozen.
