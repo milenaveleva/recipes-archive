@@ -1,0 +1,181 @@
+---
+title: Lemon Herb Tahini Sauce
+description: A bright green sauce of tahini blended with parsley, garlic, lemon juice and zest and a little olive oil.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2023/10/green-tahini-sauce-featured.jpg
+imageAlt: Lemon Herb Tahini Sauce
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/lemon-herb-tahini-recipe/
+  kcalPerServing: 145
+author: Nisha Melvani
+servings: 6
+cookTime: PT5M
+totalTime: PT5M
+cuisine: Middle Eastern
+course: Sauce
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 60 g tahini
+    quantity: 60
+    unit: g
+    item: tahini
+    grams: 60
+    fdcId: 169410
+    matchConfidence: medium
+    cooking: raw
+  - raw: 4 tbsp olive oil
+    quantity: 4
+    unit: tbsp
+    item: olive oil
+    grams: 54
+    milliliters: 59.1472
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 g parsley, fresh
+    quantity: 30
+    unit: g
+    item: parsley
+    note: fresh
+    grams: 30
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 large clove garlic
+    quantity: 1
+    unit: large
+    item: clove garlic
+    grams: 3
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 ml lemon juice
+    quantity: 30
+    unit: ml
+    item: lemon juice
+    grams: 30.9
+    milliliters: 30
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: zest of ½ lemon
+    item: zest of ½ lemon
+    grams: 1
+    fdcId: 83140130
+    matchConfidence: high
+    cooking: raw
+  - raw: honey to taste
+    item: honey to taste
+    grams: 5
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 143
+    energyKj: 597
+    protein_g: 2
+    fat_g: 13.9
+    satFat_g: 1.9
+    carbs_g: 4.1
+    fiber_g: 1.1
+    sugar_g: 0.9
+    sodium_mg: 11
+    availableCarb_g: 3
+  glycemic:
+    gi: 29
+    gl: 1
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 23
+  nutriScore:
+    grade: C
+    points: 10
+    category: general
+    version: "2023"
+    coverage: 0.99
+  inflammation:
+    score: -0.7
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.03
+  balance:
+    score: 3
+    band: low
+    nrf: 20.6
+    nr: 28.8
+    lim: 8.2
+    penalties:
+      satFat: 6.7
+      freeSugar: 1.1
+      sodium: 0.3
+    coverage: 0.99
+    energySources:
+      - name: "olive oil"
+        pct: 56
+      - name: "tahini"
+        pct: 40
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 73
+    copper: 19
+    thiamin: 11
+    vitC: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 4
+    band: moderate
+    lowFodmap: false
+    load: 1.218
+    ratios:
+      oligos: 1.048
+      fructose: 0.341
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.167
+      gos_g: 0.102
+      excessFructose_g: 0.051
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Put the tahini, parsley, garlic, lemon zest and juice and olive oil in a food processor or blender with 2 tbsp water.
+2. Blend until smooth, trickling in more water until it is as thick or as runny as you want.
+3. Season with a little honey, tasting as you go.
+4. Without the oil, simply use extra water and lemon juice to reach the right consistency.
+5. Keeps for up to a week in a sealed container in the fridge.

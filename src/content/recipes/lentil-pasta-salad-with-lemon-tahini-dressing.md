@@ -1,0 +1,276 @@
+---
+title: Lentil Pasta Salad with Lemon Tahini Dressing
+description: Red lentil pasta tossed with cherry tomatoes, Puy lentils, kalamata olives, pepperoncini, red onion and parsley in a sharp lemon, tahini and red wine vinegar dressing.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2023/12/lentil-pasta-salad-featured-2.jpg
+imageAlt: Lentil Pasta Salad with Lemon Tahini Dressing
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/lentil-pasta-salad-with-lemon-tahini/
+  kcalPerServing: 589
+author: Nisha Melvani
+servings: 6
+prepTime: PT10M
+cookTime: PT10M
+totalTime: PT20M
+cuisine: Mediterranean
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 454 g red lentil pasta, dry
+    quantity: 454
+    unit: g
+    item: red lentil pasta
+    note: dry
+    grams: 454
+    fdcId: 9000134
+    matchConfidence: high
+    cooking: boiled
+  - raw: 447 g grape tomatoes, halved
+    quantity: 447
+    unit: g
+    item: grape tomatoes
+    note: halved
+    grams: 447
+    fdcId: 321360
+    matchConfidence: high
+    cooking: raw
+  - raw: 98 g Puy lentils, dry
+    quantity: 98
+    unit: g
+    item: Puy lentils
+    note: dry
+    grams: 98
+    fdcId: 172420
+    matchConfidence: high
+    cooking: boiled
+  - raw: 100 g kalamata olives, sliced
+    quantity: 100
+    unit: g
+    item: kalamata olives
+    note: sliced
+    grams: 100
+    fdcId: 82013131
+    matchConfidence: medium
+    cooking: raw
+  - raw: 100 g pepperoncini, thinly sliced
+    quantity: 100
+    unit: g
+    item: pepperoncini
+    note: thinly sliced
+    grams: 100
+    fdcId: 169766
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 small red onion, thinly sliced
+    quantity: 1
+    unit: small
+    item: red onion
+    note: thinly sliced
+    grams: 70
+    fdcId: 89034234
+    matchConfidence: high
+    cooking: raw
+  - raw: 20 g parsley, fresh, chopped
+    quantity: 20
+    unit: g
+    item: parsley
+    note: fresh, chopped
+    grams: 20
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+  - raw: 90 ml lemon juice
+    group: For the Lemon Tahini Dressing*
+    quantity: 90
+    unit: ml
+    item: lemon juice
+    grams: 92.8
+    milliliters: 90
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: zest of 1 lemon
+    group: For the Lemon Tahini Dressing*
+    quantity: 1
+    item: zest of lemon
+    grams: 2
+    fdcId: 167746
+    matchConfidence: high
+    cooking: raw
+  - raw: 90 ml red wine vinegar
+    group: For the Lemon Tahini Dressing*
+    quantity: 90
+    unit: ml
+    item: red wine vinegar
+    grams: 90.7
+    milliliters: 90
+    fdcId: 82011220
+    matchConfidence: high
+    cooking: raw
+  - raw: 60 g tahini
+    group: For the Lemon Tahini Dressing*
+    quantity: 60
+    unit: g
+    item: tahini
+    grams: 60
+    fdcId: 169410
+    matchConfidence: medium
+    cooking: raw
+  - raw: 4 tsp Dijon mustard
+    group: For the Lemon Tahini Dressing*
+    quantity: 4
+    unit: tsp
+    item: Dijon mustard
+    grams: 20
+    milliliters: 19.71568
+    fdcId: 82011013
+    matchConfidence: high
+    cooking: raw
+  - raw: 4 tsp honey
+    group: For the Lemon Tahini Dressing*
+    quantity: 4
+    unit: tsp
+    item: honey
+    grams: 28.3
+    milliliters: 19.71568
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 5⅓ tbsp olive oil
+    group: For the Lemon Tahini Dressing*
+    quantity: 5.333
+    unit: tbsp
+    item: olive oil
+    grams: 72
+    milliliters: 78.8580044
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: black pepper to taste
+    group: For the Lemon Tahini Dressing*
+    item: black pepper to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 590
+    energyKj: 2470
+    protein_g: 26.5
+    fat_g: 24.9
+    satFat_g: 3.2
+    carbs_g: 74
+    fiber_g: 15.3
+    sugar_g: 10.4
+    sodium_mg: 895
+    availableCarb_g: 58.8
+  glycemic:
+    gi: 43
+    gl: 25
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 92
+  nutriScore:
+    grade: A
+    points: -1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.1
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.05
+  balance:
+    score: 5
+    band: moderate
+    nrf: 32.3
+    nr: 43
+    lim: 10.7
+    penalties:
+      satFat: 2.7
+      freeSugar: 1.4
+      sodium: 6.6
+    coverage: 1
+    energySources:
+      - name: "red lentil pasta"
+        pct: 43
+      - name: "olive oil"
+        pct: 18
+      - name: "Puy lentils"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 58
+    copper: 40
+    vitC: 39
+    iron: 30
+    thiamin: 25
+    manganese: 25
+    vitE: 23
+    magnesium: 18
+    folate: 16
+    potassium: 14
+    phosphorus: 13
+    vitA: 12
+    zinc: 12
+    riboflavin: 11
+    niacin: 10
+    vitB6: 10
+    calcium: 10
+  processing:
+    minimallyProcessedPct: 89.5
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 9.338
+    ratios:
+      oligos: 7.205
+      fructose: 4.231
+      polyols: 0.036
+      lactose: 0
+    perServing:
+      fructan_g: 0.998
+      gos_g: 0.911
+      excessFructose_g: 0.635
+      lactose_g: 0
+      sorbitol_g: 0.007
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Simmer the Puy lentils in plenty of water until tender, about 20–30 minutes; drain.
+2. Boil the pasta until just al dente, drain it and cool it under cold running water.
+3. Whisk the lemon juice and zest, vinegar, tahini, mustard and honey in a bowl, or shake them in a lidded jar, then work in the olive oil a little at a time until it tastes right to you. Season with pepper.
+4. Put the pasta in a large bowl with the tomatoes, lentils, olives, pepperoncini, onion and parsley, pour over as much dressing as you want and toss well.
+5. To cook the lentils yourself, use about 145 g dry. Cover them with water by about 5 cm, add a bay leaf, bring to a gentle boil and simmer on low for about 15 minutes until just tender, without letting them go soft.
+6. Any leftover dressing keeps in the fridge for up to a week; the salad keeps for up to 4 days in a sealed container.

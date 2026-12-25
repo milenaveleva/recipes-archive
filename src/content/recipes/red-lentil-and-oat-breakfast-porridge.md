@@ -1,0 +1,234 @@
+---
+title: Red Lentil and Oat Breakfast Porridge
+description: A warm breakfast porridge of soaked red lentils and oats simmered with grated apple, vanilla and cinnamon, finished with cocoa and peanut butter.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2025/05/breakfast-lentils-vegan-porridge-featured.jpg
+imageAlt: Red Lentil and Oat Breakfast Porridge
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/breakfast-lentils-vegan-porridge/
+  kcalPerServing: 567
+author: Nisha Melvani
+servings: 1
+prepTime: PT5M
+cookTime: PT5M
+totalTime: PT10M
+cuisine: American
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 64 g split red lentils, dry
+    quantity: 64
+    unit: g
+    item: split red lentils
+    note: dry
+    grams: 64
+    fdcId: 174284
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 27 g rolled oats
+    quantity: 27
+    unit: g
+    item: rolled oats
+    grams: 27
+    fdcId: 89000153
+    matchConfidence: high
+    cooking: boiled
+  - raw: 80 ml water
+    quantity: 80
+    unit: ml
+    item: water
+    grams: 80.1
+    milliliters: 80
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 1 apple, grated
+    quantity: 1
+    item: apple
+    note: grated
+    grams: 223
+    fdcId: 171688
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tbsp honey
+    quantity: 1
+    unit: tbsp
+    item: honey
+    grams: 21.2
+    milliliters: 14.7868
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1/4 tsp ground cinnamon (Ceylon)
+    quantity: 0.25
+    unit: tsp
+    item: ground cinnamon
+    note: Ceylon
+    grams: 0.7
+    milliliters: 1.23223
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 3/4 tsp vanilla extract
+    quantity: 0.75
+    unit: tsp
+    item: vanilla extract
+    grams: 3.2
+    milliliters: 3.69669
+    fdcId: 173471
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tsp peanut butter, unsweetened
+    quantity: 1
+    unit: tsp
+    item: peanut butter
+    note: unsweetened
+    grams: 5.4
+    milliliters: 4.92892
+    fdcId: 172470
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tbsp cocoa powder, unsweetened
+    quantity: 1
+    unit: tbsp
+    item: cocoa powder
+    note: unsweetened
+    grams: 5.4
+    milliliters: 14.7868
+    fdcId: 169593
+    matchConfidence: medium
+    cooking: raw
+  - raw: 60 g plain Greek yogurt, unsweetened
+    group: For serving
+    quantity: 60
+    unit: g
+    item: plain Greek yogurt
+    note: unsweetened
+    grams: 60
+    fdcId: 171304
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 635
+    energyKj: 2659
+    protein_g: 27.3
+    fat_g: 10.7
+    satFat_g: 3.3
+    carbs_g: 114.4
+    fiber_g: 16.9
+    sugar_g: 45.2
+    sodium_mg: 32
+    availableCarb_g: 95.7
+  glycemic:
+    gi: 43
+    gl: 41
+    giBand: low
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 95
+  nutriScore:
+    grade: A
+    points: -2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.1
+    band: neutral
+    method: fii v5
+  balance:
+    score: 4
+    band: low
+    nrf: 27
+    nr: 35.3
+    lim: 8.3
+    penalties:
+      satFat: 2.6
+      freeSugar: 5.5
+      sodium: 0.2
+    coverage: 1
+    energySources:
+      - name: "split red lentils"
+        pct: 36
+      - name: "apple"
+        pct: 18
+      - name: "rolled oats"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 95
+    manganese: 71
+    iron: 34
+    magnesium: 29
+    zinc: 27
+    phosphorus: 26
+    riboflavin: 24
+    thiamin: 21
+    vitB6: 19
+    vitB12: 19
+    folate: 18
+    potassium: 18
+    selenium: 13
+    niacin: 11
+    pantothenicAcid: 10
+    calcium: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 65.216
+    ratios:
+      oligos: 3.645
+      fructose: 59.265
+      polyols: 3.346
+      lactose: 1.565
+    perServing:
+      fructan_g: 0.444
+      gos_g: 0.649
+      excessFructose_g: 8.89
+      lactose_g: 1.565
+      sorbitol_g: 0.669
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Put the lentils and oats in a bowl, cover them by about 2.5 cm of water and leave them in the fridge for at least 4 hours or overnight.
+2. Tip them into a fine sieve and rinse well under the tap.
+3. Move them to a small pan, add just enough water to cover and simmer over medium-low heat for about 3 minutes, stirring now and then.
+4. Add the grated apple, vanilla, cinnamon and honey and cook 2 minutes more, until the lentils and oats are soft, loosening with a splash of water if it gets too thick.
+5. Take the pan off the heat and let it cool a little, then stir in the cocoa and the peanut butter.
+6. Serve in a bowl with the yogurt spooned on top.
+7. The soak is optional; without it the porridge needs a few more minutes on the stove. A splash of plant milk thins it, and other spices or toppings work just as well.

@@ -1,0 +1,205 @@
+---
+title: Miso Sweet Potato Flatbreads with Za'atar Chickpeas
+description: Warm flatbreads spread with a smooth miso and sweet potato purée, topped with za'atar-roasted chickpeas, grated cabbage and a drizzle of dairy-free tzatziki.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2023/06/vegan-wrap-roasted-chickpeas-featured.jpg
+imageAlt: Miso Sweet Potato Flatbreads with Za'atar Chickpeas
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/vegan-wraps-with-roasted-chickpeas/
+  kcalPerServing: 340
+author: Nisha Melvani
+servings: 4
+prepTime: PT10M
+cookTime: PT15M
+totalTime: PT25M
+cuisine: Middle Eastern
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 1 medium-large sweet potato, peeled and cut into 4 cm pieces
+    quantity: 1
+    item: medium-large sweet potato
+    note: peeled and cut into 4 cm pieces
+    grams: 500
+    fdcId: 168482
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 86 g chickpeas, dry
+    quantity: 86
+    unit: g
+    item: chickpeas
+    note: dry
+    grams: 86
+    fdcId: 173756
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 tsp za'atar
+    quantity: 2
+    unit: tsp
+    item: za'atar
+    grams: 6
+    milliliters: 9.85784
+    fdcId: 9000115
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 tbsp white miso
+    quantity: 2
+    unit: tbsp
+    item: white miso
+    grams: 34
+    milliliters: 29.5736
+    fdcId: 81017044
+    matchConfidence: high
+    cooking: raw
+  - raw: Vegan Tzatziki, to serve
+    item: Vegan Tzatziki
+    note: to serve
+    matchConfidence: none
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 4 whole-wheat flatbreads
+    group: Optional for serving
+    quantity: 4
+    item: whole-wheat flatbreads
+    grams: 240
+    fdcId: 87003709
+    matchConfidence: medium
+    cooking: baked
+  - raw: 105 g cabbage, grated
+    group: Optional for serving
+    quantity: 105
+    unit: g
+    item: cabbage
+    note: grated
+    grams: 105
+    fdcId: 169975
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 379
+    energyKj: 1584
+    protein_g: 14.4
+    fat_g: 3.3
+    satFat_g: 0.6
+    carbs_g: 77.7
+    fiber_g: 10.1
+    sugar_g: 11.6
+    sodium_mg: 493
+    availableCarb_g: 67.6
+  glycemic:
+    gi: 49
+    gl: 33
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 95
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0
+    band: neutral
+    method: fii v5
+  balance:
+    score: 7
+    band: high
+    nrf: 48.7
+    nr: 56.1
+    lim: 7.4
+    penalties:
+      satFat: 0.7
+      freeSugar: 1
+      sodium: 5.7
+    coverage: 1
+    energySources:
+      - name: "whole-wheat flatbreads"
+        pct: 42
+      - name: "medium-large sweet potato"
+        pct: 28
+      - name: "chickpeas"
+        pct: 21
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 99
+    copper: 52
+    selenium: 50
+    vitA: 45
+    vitC: 31
+    vitB6: 31
+    thiamin: 30
+    pantothenicAcid: 29
+    folate: 25
+    iron: 22
+    vitK: 21
+    magnesium: 19
+    phosphorus: 18
+    niacin: 17
+    zinc: 17
+    potassium: 14
+    riboflavin: 13
+    choline: 10
+  processing:
+    minimallyProcessedPct: 53.4
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 4.428
+    ratios:
+      oligos: 3.518
+      fructose: 1.741
+      polyols: 0.072
+      lactose: 0.008
+    perServing:
+      fructan_g: 0.602
+      gos_g: 0.38
+      excessFructose_g: 0.261
+      lactose_g: 0.008
+      sorbitol_g: 0.014
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
+2. Heat the oven to 220°C.
+3. Put the sweet potato in a large saucepan, cover with about 5 cm of water and bring to a gentle boil. Cook on low for about 10 minutes, just until a fork slides in; it should still hold its shape.
+4. Meanwhile, pat the chickpeas dry, toss them with the za'atar, spread them in one layer on a baking tray and roast for 20 to 25 minutes, shaking the tray halfway, until crisp.
+5. Drain the sweet potato and blitz it with the miso in a food processor until smooth and creamy, scraping down the bowl as you go.
+6. Have the tzatziki ready.
+7. Warm the flatbreads in the oven, spread each thickly with the miso sweet potato, then pile on the chickpeas and cabbage and finish with plenty of tzatziki.
+8. Take care not to overcook the sweet potato, or it turns watery and loses flavour.
+9. Drying the chickpeas well and spacing them out helps them crisp; a minute or two under the grill at the end crisps them further.
+10. The purée, chickpeas and tzatziki each keep 4 to 5 days in separate sealed containers in the fridge.

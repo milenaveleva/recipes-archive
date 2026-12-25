@@ -1,0 +1,179 @@
+---
+title: Turmeric Tahini Dressing
+description: A golden tahini and lemon dressing sharpened with fresh ginger, turmeric, garlic and black pepper, sweetened lightly with honey.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2024/01/glow-dressing-featured.jpg
+imageAlt: Turmeric Tahini Dressing
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/anti-inflammatory-salad-dressing/
+  kcalPerServing: 134
+author: Nisha Melvani
+servings: 5
+prepTime: PT5M
+totalTime: PT5M
+cuisine: Middle Eastern
+course: Sauce
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 90 g tahini
+    quantity: 90
+    unit: g
+    item: tahini
+    grams: 90
+    fdcId: 169410
+    matchConfidence: medium
+    cooking: raw
+  - raw: 60 ml lemon juice
+    quantity: 60
+    unit: ml
+    item: lemon juice
+    grams: 61.9
+    milliliters: 60
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp honey
+    quantity: 2
+    unit: tbsp
+    item: honey
+    grams: 42.4
+    milliliters: 29.5736
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 3 g fresh ginger, grated
+    quantity: 3
+    unit: g
+    item: fresh ginger
+    note: grated
+    grams: 3
+    fdcId: 169231
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp ground turmeric
+    quantity: 1
+    unit: tsp
+    item: ground turmeric
+    grams: 3
+    milliliters: 4.92892
+    fdcId: 172231
+    matchConfidence: medium
+    cooking: raw
+  - raw: ½ tsp garlic powder
+    quantity: 0.5
+    unit: tsp
+    item: garlic powder
+    grams: 1.6
+    milliliters: 2.46446
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: raw
+  - raw: ⅛ tsp black pepper
+    quantity: 0.125
+    unit: tsp
+    item: black pepper
+    grams: 0.3
+    milliliters: 0.616115
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 135
+    energyKj: 563
+    protein_g: 3.4
+    fat_g: 8.7
+    satFat_g: 1.2
+    carbs_g: 13.3
+    fiber_g: 1.9
+    sugar_g: 7.4
+    sodium_mg: 14
+    availableCarb_g: 11.4
+  glycemic:
+    gi: 47
+    gl: 5
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 62
+  nutriScore:
+    grade: C
+    points: 10
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.3
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.32
+  balance:
+    score: 2
+    band: poor
+    nrf: 12.1
+    nr: 28
+    lim: 15.8
+    penalties:
+      satFat: 4.6
+      freeSugar: 10.8
+      sodium: 0.5
+    coverage: 1
+    energySources:
+      - name: "tahini"
+        pct: 76
+      - name: "honey"
+        pct: 19
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 34
+    thiamin: 20
+    manganese: 17
+    phosphorus: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 3.967
+    ratios:
+      oligos: 1.837
+      fructose: 3.049
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.29
+      gos_g: 0.183
+      excessFructose_g: 0.457
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Put the tahini, lemon juice, honey, ginger, turmeric, garlic powder and pepper in a blender or a bowl (grate the ginger first if whisking by hand).
+2. Add 2 tbsp warm water and blend or whisk until smooth, adding a little more water for a thinner dressing.
+3. If you have no fresh ginger, ⅛ tsp ground ginger works.
+4. It keeps for up to 4 days in a sealed jar in the fridge.

@@ -1,0 +1,226 @@
+---
+title: Crispy Tofu Crumbles
+description: Hand-crumbled tofu browned in one pan in a sweet-savoury soy, rice vinegar and sriracha sauce, then finished with garlic, ginger and scallions.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2026/01/pan-fried-tofu-crumbles-featured.jpg
+imageAlt: Crispy Tofu Crumbles
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/easy-one-pan-tofu-crumbles/
+  kcalPerServing: 201
+author: Nisha Melvani
+servings: 4
+prepTime: PT5M
+cookTime: PT10M
+totalTime: PT15M
+cuisine: Chinese
+course: Side Dish
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 454 g super-firm tofu
+    quantity: 454
+    unit: g
+    item: super-firm tofu
+    grams: 454
+    fdcId: 174290
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tsp olive oil
+    quantity: 1
+    unit: tsp
+    item: olive oil
+    grams: 4.5
+    milliliters: 4.92892
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 60 ml low-sodium soy sauce
+    quantity: 60
+    unit: ml
+    item: low-sodium soy sauce
+    grams: 54.8
+    milliliters: 60
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: fried
+  - raw: 60 ml rice vinegar
+    quantity: 60
+    unit: ml
+    item: rice vinegar
+    grams: 60
+    milliliters: 60
+    fdcId: 81017016
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 tsp sriracha
+    quantity: 2
+    unit: tsp
+    item: sriracha
+    grams: 13
+    milliliters: 9.85784
+    fdcId: 171186
+    matchConfidence: medium
+    cooking: fried
+  - raw: 4 tsp honey
+    quantity: 4
+    unit: tsp
+    item: honey
+    grams: 28.3
+    milliliters: 19.71568
+    fdcId: 169640
+    matchConfidence: high
+    cooking: fried
+  - raw: ½ tsp ground black pepper
+    quantity: 0.5
+    unit: tsp
+    item: ground black pepper
+    grams: 1.1
+    milliliters: 2.46446
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: fried
+  - raw: 50 g scallions, chopped, whites and greens kept apart
+    quantity: 50
+    unit: g
+    item: scallions
+    note: chopped, whites and greens kept apart
+    grams: 50
+    fdcId: 170005
+    matchConfidence: medium
+    cooking: fried
+  - raw: 3 cloves garlic, minced
+    quantity: 3
+    unit: cloves
+    item: garlic
+    note: minced
+    grams: 9
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 10 g fresh ginger, minced
+    quantity: 10
+    unit: g
+    item: fresh ginger
+    note: minced
+    grams: 10
+    fdcId: 169231
+    matchConfidence: high
+    cooking: fried
+nutrition:
+  perServing:
+    energyKcal: 153
+    energyKj: 640
+    protein_g: 13.1
+    fat_g: 7.2
+    satFat_g: 1.2
+    carbs_g: 11.8
+    fiber_g: 1.9
+    sugar_g: 7.7
+    sodium_mg: 571
+    availableCarb_g: 9.9
+  glycemic:
+    gi: 35
+    gl: 3
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 59
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.3
+  balance:
+    score: 5
+    band: moderate
+    nrf: 37.7
+    nr: 66.1
+    lim: 28.3
+    penalties:
+      satFat: 4
+      freeSugar: 8.1
+      sodium: 16.2
+    coverage: 1
+    energySources:
+      - name: "super-firm tofu"
+        pct: 62
+      - name: "honey"
+        pct: 14
+      - name: "olive oil"
+        pct: 7
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 44
+    copper: 29
+    selenium: 28
+    calcium: 26
+    vitK: 25
+    pantothenicAcid: 21
+    iron: 16
+    magnesium: 13
+    phosphorus: 13
+    zinc: 13
+    vitB6: 10
+  processing:
+    minimallyProcessedPct: 31.3
+    ultraProcessedPct: 2
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 7.345
+    ratios:
+      oligos: 5.884
+      fructose: 2.922
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 1.094
+      gos_g: 0.149
+      excessFructose_g: 0.438
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Break the tofu with your fingers straight into a large nonstick or cast-iron pan, leaving small, irregular pieces.
+2. Pour in the soy sauce, rice vinegar, sriracha, honey and pepper, stir to coat and spread the tofu out flat. Mist or drizzle with a little olive oil if your pan is not nonstick.
+3. Set the pan over medium-high heat and leave the tofu untouched for about 7 minutes, until the liquid has cooked away and the edges begin to brown.
+4. Clear a space in the middle of the pan and drop in the garlic, ginger and scallion whites. Let them sizzle for about 30 seconds until fragrant.
+5. Stir everything together and cook for another minute or so until browned, adjusting the seasoning to taste. Off the heat, stir in the scallion greens.
+6. Other pantry spices such as chili powder, five-spice, ground coriander, cumin or a little garlic chili paste are good additions.

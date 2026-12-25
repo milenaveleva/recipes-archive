@@ -1,0 +1,316 @@
+---
+title: Crunch Salad with Baked Tempeh and Peanut Dressing
+description: Crisp baked tempeh cubes and quinoa over red cabbage, carrot ribbons, edamame and scallions, dressed with a tamari, lime and ginger peanut dressing; it packs well in jars.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2023/07/asian-crunch-salad-high-protein-featured.jpg
+imageAlt: Crunch Salad with Baked Tempeh and Peanut Dressing
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/asian-crunch-salad-with-tempeh/
+  kcalPerServing: 551
+author: Nisha Melvani
+servings: 4
+prepTime: PT15M
+cookTime: PT15M
+totalTime: PT30M
+cuisine: Asian
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 454 g tempeh, cut into 1 cm cubes
+    group: Tempeh and quinoa
+    quantity: 454
+    unit: g
+    item: tempeh
+    note: cut into 1 cm cubes
+    grams: 454
+    fdcId: 81004063
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tbsp olive oil
+    group: Tempeh and quinoa
+    quantity: 1
+    unit: tbsp
+    item: olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: ¼ tsp garlic powder
+    group: Tempeh and quinoa
+    quantity: 0.25
+    unit: tsp
+    item: garlic powder
+    grams: 0.8
+    milliliters: 1.23223
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: baked
+  - raw: 113 g quinoa, dry
+    group: Tempeh and quinoa
+    quantity: 113
+    unit: g
+    item: quinoa
+    note: dry
+    grams: 113
+    fdcId: 81001167
+    matchConfidence: high
+    cooking: boiled
+  - raw: 86 g smooth peanut butter
+    group: Peanut dressing
+    quantity: 86
+    unit: g
+    item: smooth peanut butter
+    grams: 86
+    fdcId: 172470
+    matchConfidence: medium
+    cooking: raw
+  - raw: 60 ml low-sodium soy sauce
+    group: Peanut dressing
+    quantity: 60
+    unit: ml
+    item: low-sodium soy sauce
+    grams: 54.8
+    milliliters: 60
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: raw
+  - raw: 4 tsp honey
+    group: Peanut dressing
+    quantity: 4
+    unit: tsp
+    item: honey
+    grams: 28.3
+    milliliters: 19.71568
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 4 tsp rice vinegar
+    group: Peanut dressing
+    quantity: 4
+    unit: tsp
+    item: rice vinegar
+    grams: 20
+    milliliters: 19.71568
+    fdcId: 81017016
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tsp toasted sesame oil
+    group: Peanut dressing
+    quantity: 2
+    unit: tsp
+    item: toasted sesame oil
+    grams: 9.1
+    milliliters: 9.85784
+    fdcId: 171016
+    matchConfidence: high
+    cooking: raw
+  - raw: 4 g fresh ginger, grated
+    group: Peanut dressing
+    quantity: 4
+    unit: g
+    item: fresh ginger
+    note: grated
+    grams: 4
+    fdcId: 169231
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 ml lime juice
+    group: Peanut dressing
+    quantity: 30
+    unit: ml
+    item: lime juice
+    grams: 30.7
+    milliliters: 30
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+  - raw: 140 g red cabbage, shredded
+    group: Salad
+    quantity: 140
+    unit: g
+    item: red cabbage
+    note: shredded
+    grams: 140
+    fdcId: 169977
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 medium-large carrots, ribboned with a peeler
+    group: Salad
+    quantity: 2
+    item: medium-large carrots
+    note: ribboned with a peeler
+    grams: 144
+    fdcId: 170393
+    matchConfidence: high
+    cooking: raw
+  - raw: 120 g frozen shelled edamame, thawed
+    group: Salad
+    quantity: 120
+    unit: g
+    item: frozen shelled edamame
+    note: thawed
+    grams: 120
+    fdcId: 81006017
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 bunch scallions, thinly sliced
+    group: Salad
+    quantity: 1
+    unit: bunch
+    item: scallions
+    note: thinly sliced
+    grams: 100
+    fdcId: 170005
+    matchConfidence: medium
+    cooking: raw
+  - raw: 8 g cilantro, fresh, chopped
+    group: Salad
+    quantity: 8
+    unit: g
+    item: cilantro
+    note: fresh, chopped
+    grams: 8
+    fdcId: 169997
+    matchConfidence: medium
+    cooking: raw
+  - raw: 73 g peanuts, chopped
+    group: Salad
+    quantity: 73
+    unit: g
+    item: peanuts
+    note: chopped
+    grams: 73
+    fdcId: 172430
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 691
+    energyKj: 2890
+    protein_g: 41.1
+    fat_g: 39.1
+    satFat_g: 5.9
+    carbs_g: 55.8
+    fiber_g: 16.7
+    sugar_g: 15.6
+    sodium_mg: 551
+    availableCarb_g: 39.1
+  glycemic:
+    gi: 36
+    gl: 14
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 63
+  nutriScore:
+    grade: A
+    points: -1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.6
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.07
+  balance:
+    score: 7
+    band: high
+    nrf: 49.2
+    nr: 58.7
+    lim: 9.5
+    penalties:
+      satFat: 4.3
+      freeSugar: 1.7
+      sodium: 3.5
+    coverage: 1
+    energySources:
+      - name: "tempeh"
+        pct: 29
+      - name: "smooth peanut butter"
+        pct: 19
+      - name: "quinoa"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 146
+    copper: 139
+    vitK: 92
+    niacin: 60
+    magnesium: 60
+    riboflavin: 57
+    folate: 57
+    phosphorus: 53
+    vitE: 46
+    vitB6: 44
+    vitA: 38
+    iron: 37
+    zinc: 37
+    vitC: 36
+    thiamin: 36
+    potassium: 29
+    pantothenicAcid: 28
+    calcium: 17
+    choline: 14
+  processing:
+    minimallyProcessedPct: 69.8
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 11.078
+    ratios:
+      oligos: 9.339
+      fructose: 3.148
+      polyols: 0.33
+      lactose: 0
+    perServing:
+      fructan_g: 1.783
+      gos_g: 0.307
+      excessFructose_g: 0.472
+      lactose_g: 0
+      sorbitol_g: 0.034
+      mannitol_g: 0.098
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Heat the oven to 220°C.
+2. If you find tempeh strong-tasting, first simmer the blocks in water for 5 minutes (or microwave them covered in water), then drain and cool before cubing.
+3. Spread the tempeh cubes on a large nonstick baking tray, toss with the olive oil and garlic powder and bake for about 15 minutes until golden. Keep them in one layer so they crisp evenly, and watch small cubes, which brown faster.
+4. Cook the quinoa as the packet directs, fluff it and let it cool.
+5. Shake or whisk the peanut butter, tamari, honey, vinegar, sesame oil, ginger and lime juice together in a jar until smooth.
+6. To pack jars, share the dressing between four 700 ml jars, then layer in the carrot ribbons, red cabbage, quinoa, edamame, green onions, cilantro and peanuts. They keep 5 days in the fridge.
+7. To eat, tip a jar into a bowl and toss, or toss everything in a large bowl with the dressing and top with the tempeh. It is also good warm as a grain bowl: heat it in the microwave or a pan.
+8. Use between 340 g and 454 g tempeh, as you like, and season it with extra paprika, smoked paprika, chipotle, chili or onion powder if you want.

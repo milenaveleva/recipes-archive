@@ -1,0 +1,180 @@
+---
+title: Crispy Grated Tofu
+description: Extra-firm tofu grated into shreds, seasoned with tamari, nutritional yeast and chipotle, and baked until golden and crunchy.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2024/11/grated-tofu-featured.jpg
+imageAlt: Crispy Grated Tofu
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/grated-tofu/
+  kcalPerServing: 176
+author: Nisha Melvani
+servings: 4
+prepTime: PT10M
+cookTime: PT25M
+totalTime: PT35M
+cuisine: American
+course: Side Dish
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 400 g tofu, extra firm
+    quantity: 400
+    unit: g
+    item: tofu
+    note: extra firm
+    grams: 400
+    fdcId: 172475
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tbsp olive oil
+    quantity: 1
+    unit: tbsp
+    item: olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 1½ tbsp low-sodium soy sauce
+    quantity: 1.5
+    unit: tbsp
+    item: low-sodium soy sauce
+    grams: 20.3
+    milliliters: 22.1802
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tbsp nutritional yeast
+    quantity: 1
+    unit: tbsp
+    item: nutritional yeast
+    grams: 5
+    milliliters: 14.7868
+    fdcId: 82011009
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp garlic powder
+    quantity: 1
+    unit: tsp
+    item: garlic powder
+    grams: 3.2
+    milliliters: 4.92892
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: baked
+  - raw: ¾ tsp chipotle powder
+    quantity: 0.75
+    unit: tsp
+    item: chipotle powder
+    grams: 2
+    milliliters: 3.69669
+    fdcId: 9000109
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 185
+    energyKj: 775
+    protein_g: 18.4
+    fat_g: 12.2
+    satFat_g: 1.7
+    carbs_g: 4.5
+    fiber_g: 2.8
+    sugar_g: 1.5
+    sodium_mg: 199
+    availableCarb_g: 1.7
+  glycemic:
+    gi: 26
+    gl: 0
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: A
+    points: -6
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.6
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.12
+  balance:
+    score: 8
+    band: high
+    nrf: 67.4
+    nr: 76.8
+    lim: 9.4
+    penalties:
+      satFat: 4.7
+      freeSugar: 0
+      sodium: 4.7
+    coverage: 1
+    energySources:
+      - name: "tofu"
+        pct: 78
+      - name: "olive oil"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 55
+    calcium: 53
+    copper: 44
+    selenium: 32
+    thiamin: 26
+    phosphorus: 17
+    iron: 16
+    zinc: 16
+    magnesium: 15
+    riboflavin: 10
+    folate: 10
+  processing:
+    minimallyProcessedPct: 20.7
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 2.721
+    ratios:
+      oligos: 2.675
+      fructose: 0.091
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.431
+      gos_g: 0.182
+      excessFructose_g: 0.014
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Heat the oven to 175°C and line one or two baking trays with silicone mats or baking paper.
+2. Grate the whole block of tofu on the coarse holes of a box grater straight onto a tray.
+3. Drizzle over the olive oil, add the tamari, nutritional yeast, garlic powder and chipotle powder, and toss with your hands until every shred is seasoned. Spread it out thinly so it crisps rather than steams.
+4. Bake for about 30 minutes, turning it over halfway, until golden and crunchy. At 200°C it takes about 25 minutes, but stir it often so the edges do not scorch.
+5. Only extra-firm or super-firm tofu holds its shape on the grater; softer blocks turn mushy.
+6. Without the oil, a good non-stick tray or a silicone mat keeps the shreds from sticking.

@@ -1,0 +1,185 @@
+---
+title: Carrot Ginger Dressing
+description: A bright, Japanese-style salad dressing of raw carrot blended with fresh ginger, rice vinegar, lemon and toasted sesame oil.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2024/01/carrot-ginger-salad-dressing-featured.jpg
+imageAlt: Carrot Ginger Dressing
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/carrot-ginger-dressing/
+  kcalPerServing: 57
+author: Nisha Melvani
+servings: 4
+prepTime: PT10M
+totalTime: PT10M
+cuisine: Japanese
+course: Sauce
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 110 g carrots, grated
+    quantity: 110
+    unit: g
+    item: carrots
+    note: grated
+    grams: 110
+    fdcId: 170393
+    matchConfidence: high
+    cooking: raw
+  - raw: 5 tbsp extra-virgin olive oil
+    quantity: 5
+    unit: tbsp
+    item: extra-virgin olive oil
+    grams: 67.5
+    milliliters: 73.934
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 80 ml rice vinegar
+    quantity: 80
+    unit: ml
+    item: rice vinegar
+    grams: 80
+    milliliters: 80
+    fdcId: 81017016
+    matchConfidence: high
+    cooking: raw
+  - raw: 10 g fresh ginger, roughly chopped
+    quantity: 10
+    unit: g
+    item: fresh ginger
+    note: roughly chopped
+    grams: 10
+    fdcId: 169231
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 ml lemon juice, plus the zest of 1 lemon
+    quantity: 30
+    unit: ml
+    item: lemon juice
+    note: plus the zest of 1 lemon
+    grams: 30.9
+    milliliters: 30
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp honey
+    quantity: 1
+    unit: tbsp
+    item: honey
+    grams: 21.2
+    milliliters: 14.7868
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tsp toasted sesame oil
+    quantity: 2
+    unit: tsp
+    item: toasted sesame oil
+    grams: 9.1
+    milliliters: 9.85784
+    fdcId: 171016
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 210
+    energyKj: 877
+    protein_g: 0.4
+    fat_g: 19.3
+    satFat_g: 2.7
+    carbs_g: 9.5
+    fiber_g: 0.9
+    sugar_g: 6
+    sodium_mg: 22
+    availableCarb_g: 8.6
+  glycemic:
+    gi: 46
+    gl: 4
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 72
+  nutriScore:
+    grade: C
+    points: 7
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.1
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.11
+  balance:
+    score: 2
+    band: poor
+    nrf: 16.7
+    nr: 27.8
+    lim: 11.2
+    penalties:
+      satFat: 6.4
+      freeSugar: 4.3
+      sodium: 0.5
+    coverage: 1
+    energySources:
+      - name: "extra-virgin olive oil"
+        pct: 71
+      - name: "toasted sesame oil"
+        pct: 10
+      - name: "honey"
+        pct: 8
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitA: 26
+    vitE: 18
+    vitK: 12
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 6
+    band: moderate
+    lowFodmap: false
+    load: 2.359
+    ratios:
+      oligos: 0.353
+      fructose: 1.907
+      polyols: 0.275
+      lactose: 0
+    perServing:
+      fructan_g: 0.067
+      gos_g: 0.004
+      excessFructose_g: 0.286
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0.055
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Put the carrot, olive oil, rice vinegar, ginger, lemon zest, 30 ml lemon juice, honey and sesame oil in a high-speed blender.
+2. Blend on high until smooth, then taste and add more lemon juice if it needs brightening.
+3. For a thicker, creamier dressing, cut the carrots into 2–3 cm pieces, toss them with a little olive oil and roast at 200°C for about 20 minutes until soft before blending.
+4. To use less oil, replace a tablespoon of the olive oil with reduced-sodium tamari.
+5. It keeps 5 days in a sealed jar in the fridge, or 3 months frozen.

@@ -1,0 +1,215 @@
+---
+title: Hemp, Miso and Caper Salad Dressing
+description: A pourable blender dressing of hemp hearts, white miso, capers, mustard and vinegar, creamy without any oil and lightly sweetened.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2024/11/diabetic-friendly-dressing-featured.jpg
+imageAlt: Hemp, Miso and Caper Salad Dressing
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/salad-dressing-for-diabetics/
+  kcalPerServing: 52
+author: Nisha Melvani
+servings: 6
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Sauce
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 2 tbsp hemp hearts
+    quantity: 2
+    unit: tbsp
+    item: hemp hearts
+    grams: 20
+    milliliters: 29.5736
+    fdcId: 170148
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tbsp white miso
+    quantity: 1
+    unit: tbsp
+    item: white miso
+    grams: 17
+    milliliters: 14.7868
+    fdcId: 81017044
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp nutritional yeast
+    quantity: 1
+    unit: tbsp
+    item: nutritional yeast
+    grams: 4
+    milliliters: 14.7868
+    fdcId: 82011009
+    matchConfidence: medium
+    cooking: raw
+  - raw: 15 ml lemon juice
+    quantity: 15
+    unit: ml
+    item: lemon juice
+    grams: 15.5
+    milliliters: 15
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp apple cider vinegar
+    quantity: 1
+    unit: tbsp
+    item: apple cider vinegar
+    grams: 15
+    milliliters: 14.7868
+    fdcId: 173469
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tbsp whole grain mustard
+    quantity: 1
+    unit: tbsp
+    item: whole grain mustard
+    grams: 15
+    milliliters: 14.7868
+    fdcId: 172234
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp capers, rinsed
+    quantity: 1
+    unit: tbsp
+    item: capers
+    note: rinsed
+    grams: 9
+    milliliters: 14.7868
+    fdcId: 172238
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 clove garlic
+    quantity: 1
+    unit: clove
+    item: garlic
+    grams: 3
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp honey
+    quantity: 1
+    unit: tbsp
+    item: honey
+    grams: 21.2
+    milliliters: 14.7868
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 180 ml water
+    quantity: 180
+    unit: ml
+    item: water
+    grams: 180.3
+    milliliters: 180
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 41
+    energyKj: 171
+    protein_g: 1.8
+    fat_g: 1.8
+    satFat_g: 0.2
+    carbs_g: 5.1
+    fiber_g: 0.6
+    sugar_g: 3.3
+    sodium_mg: 132
+    availableCarb_g: 4.5
+  glycemic:
+    gi: 55
+    gl: 2
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 66
+  nutriScore:
+    grade: D
+    points: 13
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.7
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.03
+  balance:
+    score: 2
+    band: poor
+    nrf: 15.5
+    nr: 46.4
+    lim: 30.9
+    penalties:
+      satFat: 2.2
+      freeSugar: 14.5
+      sodium: 14.1
+    coverage: 1
+    energySources:
+      - name: "hemp hearts"
+        pct: 45
+      - name: "honey"
+        pct: 26
+      - name: "white miso"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 13
+    thiamin: 11
+  processing:
+    minimallyProcessedPct: 81.2
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.671
+    ratios:
+      oligos: 0.641
+      fructose: 1.349
+      polyols: 0
+      lactose: 0.002
+    perServing:
+      fructan_g: 0.114
+      gos_g: 0.032
+      excessFructose_g: 0.202
+      lactose_g: 0.002
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Put the hemp hearts, miso, nutritional yeast, lemon juice, vinegar, mustard, capers, garlic and honey into a blender jar.
+2. Pour in the water and run the blender on high until the dressing is completely smooth. Taste, and loosen with more water or sharpen with more lemon until it is how you like it.
+3. The honey is optional and only adds a faint sweetness; leave it out for a sharper dressing.

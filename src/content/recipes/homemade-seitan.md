@@ -1,0 +1,192 @@
+---
+title: Homemade Seitan
+description: A quick seitan dough of vital wheat gluten, nutritional yeast, tamari and broth, kneaded, shaped and steamed into firm, chewy pieces.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2025/03/seitan-chicken-featured-1.jpg
+imageAlt: Homemade Seitan
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/how-to-make-seitan/
+  kcalPerServing: 142
+author: Nisha Melvani
+servings: 4
+prepTime: PT10M
+cookTime: PT10M
+totalTime: PT20M
+cuisine: International
+course: Side Dish
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 120 g vital wheat gluten
+    quantity: 120
+    unit: g
+    item: vital wheat gluten
+    grams: 120
+    fdcId: 168147
+    matchConfidence: high
+    cooking: steamed
+  - raw: 15 g nutritional yeast
+    quantity: 15
+    unit: g
+    item: nutritional yeast
+    grams: 15
+    fdcId: 82011009
+    matchConfidence: medium
+    cooking: steamed
+  - raw: 2 tsp garlic powder
+    quantity: 2
+    unit: tsp
+    item: garlic powder
+    grams: 6.5
+    milliliters: 9.85784
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: steamed
+  - raw: 1 tsp onion powder
+    quantity: 1
+    unit: tsp
+    item: onion powder
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 171327
+    matchConfidence: medium
+    cooking: steamed
+  - raw: 1 tsp poultry seasoning
+    quantity: 1
+    unit: tsp
+    item: poultry seasoning
+    grams: 1.5
+    milliliters: 4.92892
+    fdcId: 171331
+    matchConfidence: medium
+    cooking: steamed
+  - raw: 2 tbsp low-sodium soy sauce
+    quantity: 2
+    unit: tbsp
+    item: low-sodium soy sauce
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: steamed
+  - raw: 1 tsp honey
+    quantity: 1
+    unit: tsp
+    item: honey
+    grams: 7.1
+    milliliters: 4.92892
+    fdcId: 169640
+    matchConfidence: high
+    cooking: steamed
+  - raw: 180 ml vegetable broth
+    quantity: 180
+    unit: ml
+    item: vegetable broth
+    grams: 168.1
+    milliliters: 180
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: steamed
+nutrition:
+  perServing:
+    energyKcal: 143
+    energyKj: 600
+    protein_g: 25.1
+    fat_g: 0.8
+    satFat_g: 0.1
+    carbs_g: 9.9
+    fiber_g: 1.4
+    sugar_g: 1.9
+    sodium_mg: 383
+    availableCarb_g: 8.6
+  glycemic:
+    gi: 37
+    gl: 3
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 17
+  nutriScore:
+    grade: A
+    points: -2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.3
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.22
+  balance:
+    score: 6
+    band: moderate
+    nrf: 41.8
+    nr: 56
+    lim: 14.3
+    penalties:
+      satFat: 0.5
+      freeSugar: 2.2
+      sodium: 11.6
+    coverage: 1
+    energySources:
+      - name: "vital wheat gluten"
+        pct: 77
+      - name: "nutritional yeast"
+        pct: 9
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    thiamin: 38
+    selenium: 23
+    iron: 11
+    phosphorus: 11
+    copper: 10
+  processing:
+    minimallyProcessedPct: 95.9
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 6.814
+    ratios:
+      oligos: 6.358
+      fructose: 0.91
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 1.292
+      gos_g: 0.11
+      excessFructose_g: 0.137
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Mix the vital wheat gluten, nutritional yeast, garlic powder, onion powder and poultry seasoning in a bowl.
+2. Whisk the tamari and honey into the broth, pour it into the dry mix and stir until a firm dough forms, adding a little more broth if dry flour remains.
+3. Knead for a minute or two, only until it feels firm and springy, then shape it into small cutlets or pieces.
+4. Steam the pieces for about 10 minutes until firm. Cook them longer for a firmer, meatier chew, less for a softer one.
+5. Overworking the dough makes it tough, and boiling hard makes it spongy; if you cook it in broth, keep it at a gentle simmer and season the broth well, since the seitan soaks up its flavour.
+6. For a crisp crust, fry the steamed pieces in a little olive oil or broth before serving, or cut them into cubes to add to soups, salads and pasta.

@@ -1,0 +1,226 @@
+---
+title: Chia Pudding with Yogurt, Seeds and Blueberries
+description: An overnight chia pudding stirred with Greek yogurt, chopped dates, pistachios, pumpkin and hemp seeds, cinnamon and blueberries.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2025/06/chia-breakfast-pudding-featured.jpg
+imageAlt: Chia Pudding with Yogurt, Seeds and Blueberries
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/chia-breakfast-pudding/
+  kcalPerServing: 482
+author: Nisha Melvani
+servings: 4
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 110 g chia seeds
+    quantity: 110
+    unit: g
+    item: chia seeds
+    grams: 110
+    fdcId: 84008209
+    matchConfidence: high
+    cooking: raw
+  - raw: 480 ml oat milk, unsweetened
+    quantity: 480
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 494.4
+    milliliters: 480
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: raw
+  - raw: 300 g plain Greek yogurt, unsweetened
+    quantity: 300
+    unit: g
+    item: plain Greek yogurt
+    note: unsweetened
+    grams: 300
+    fdcId: 171304
+    matchConfidence: high
+    cooking: raw
+  - raw: 3 Medjool dates, pitted
+    quantity: 3
+    item: Medjool dates
+    note: pitted
+    grams: 72
+    fdcId: 168191
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 g pistachios
+    quantity: 30
+    unit: g
+    item: pistachios
+    grams: 30
+    fdcId: 170184
+    matchConfidence: high
+    cooking: raw
+  - raw: 45 g pumpkin seeds
+    quantity: 45
+    unit: g
+    item: pumpkin seeds
+    grams: 45
+    fdcId: 170556
+    matchConfidence: high
+    cooking: raw
+  - raw: 53 g hemp seeds, hulled
+    quantity: 53
+    unit: g
+    item: hemp seeds
+    note: hulled
+    grams: 53
+    fdcId: 170148
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 1/2 tsp vanilla extract
+    quantity: 1.5
+    unit: tsp
+    item: vanilla extract
+    grams: 6.3
+    milliliters: 7.39338
+    fdcId: 173471
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 1/2 tsp ground cinnamon
+    quantity: 1.5
+    unit: tsp
+    item: ground cinnamon
+    grams: 3.9
+    milliliters: 7.39338
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: raw
+  - raw: 140 g frozen blueberries
+    quantity: 140
+    unit: g
+    item: frozen blueberries
+    grams: 140
+    fdcId: 171711
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 511
+    energyKj: 2137
+    protein_g: 22.8
+    fat_g: 30.3
+    satFat_g: 4.9
+    carbs_g: 46.1
+    fiber_g: 14.4
+    sugar_g: 24.2
+    sodium_mg: 71
+    availableCarb_g: 31.7
+  glycemic:
+    gi: 45
+    gl: 14
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 82
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.2
+    band: anti-inflammatory
+    method: fii v5
+  balance:
+    score: 6
+    band: moderate
+    nrf: 42.3
+    nr: 47.7
+    lim: 5.4
+    penalties:
+      satFat: 4.8
+      freeSugar: 0
+      sodium: 0.6
+    coverage: 1
+    energySources:
+      - name: "chia seeds"
+        pct: 25
+      - name: "plain Greek yogurt"
+        pct: 14
+      - name: "hemp seeds"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 144
+    copper: 119
+    magnesium: 67
+    phosphorus: 62
+    zinc: 41
+    thiamin: 35
+    niacin: 29
+    iron: 27
+    riboflavin: 25
+    vitB12: 23
+    vitB6: 22
+    calcium: 22
+    selenium: 22
+    potassium: 17
+    pantothenicAcid: 14
+    folate: 13
+  processing:
+    minimallyProcessedPct: 89.3
+    ultraProcessedPct: 10.7
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 5.868
+    ratios:
+      oligos: 4.528
+      fructose: 0.367
+      polyols: 0.347
+      lactose: 1.965
+    perServing:
+      fructan_g: 0.499
+      gos_g: 0.844
+      excessFructose_g: 0.055
+      lactose_g: 1.965
+      sorbitol_g: 0.069
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Stir the chia seeds into the oat milk in a large bowl or jar, wait 5 minutes and stir again so no clumps form. Cover and chill for at least 2 hours, or overnight, until thick.
+2. Finely chop the dates, pistachios and pumpkin seeds.
+3. Stir them into the set chia with the yogurt, hemp seeds, vanilla, cinnamon and blueberries, adding more oat milk until it is as loose as you like.
+4. Taste and add a little more vanilla or chopped date if needed.
+5. For a smoother texture, blend the soaked chia before stirring in everything else. Portioned into jars it keeps up to 4 days in the fridge, a little longer with fresh rather than frozen berries.

@@ -1,0 +1,181 @@
+---
+title: Coffee Walnut Protein Shake
+description: Cold brewed coffee blended with softened dates and walnuts, a splash of oat milk and a scoop of protein powder.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2026/12/coffee-protein-shake-featured.jpg
+imageAlt: Coffee Walnut Protein Shake
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/coffee-protein-shake/
+  kcalPerServing: 401
+author: Nisha Melvani
+servings: 1
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Drink
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 360 ml brewed coffee, chilled
+    quantity: 360
+    unit: ml
+    item: brewed coffee
+    note: chilled
+    grams: 360.6
+    milliliters: 360
+    fdcId: 171890
+    matchConfidence: medium
+    cooking: raw
+  - raw: 30 g walnuts, raw
+    quantity: 30
+    unit: g
+    item: walnuts
+    note: raw
+    grams: 30
+    fdcId: 170187
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 Medjool date, pitted
+    quantity: 1
+    item: Medjool date
+    note: pitted
+    grams: 24
+    fdcId: 168191
+    matchConfidence: high
+    cooking: boiled
+    prep: blended
+  - raw: 30 ml oat milk, unsweetened
+    quantity: 30
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 30.9
+    milliliters: 30
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 g pea protein powder
+    quantity: 30
+    unit: g
+    item: pea protein powder
+    grams: 30
+    fdcId: 9000117
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 406
+    energyKj: 1699
+    protein_g: 28.8
+    fat_g: 22.5
+    satFat_g: 1.9
+    carbs_g: 25.8
+    fiber_g: 3.6
+    sugar_g: 17.8
+    sodium_mg: 309
+    availableCarb_g: 22.2
+  glycemic:
+    gi: 34
+    gl: 8
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 85
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 4
+    band: low
+    nrf: 31.3
+    nr: 38.9
+    lim: 7.6
+    penalties:
+      satFat: 2.3
+      freeSugar: 2
+      sodium: 3.3
+    coverage: 1
+    energySources:
+      - name: "walnuts"
+        pct: 52
+      - name: "pea protein powder"
+        pct: 27
+      - name: "Medjool date"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 63
+    manganese: 52
+    iron: 45
+    riboflavin: 27
+    pantothenicAcid: 25
+    magnesium: 21
+    thiamin: 12
+    vitB6: 12
+    phosphorus: 11
+    potassium: 11
+    zinc: 10
+  processing:
+    minimallyProcessedPct: 69.3
+    ultraProcessedPct: 30.7
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 1.072
+    ratios:
+      oligos: 0.847
+      fructose: 0
+      polyols: 0.451
+      lactose: 0
+    perServing:
+      fructan_g: 0.162
+      gos_g: 0.065
+      excessFructose_g: 0
+      lactose_g: 0
+      sorbitol_g: 0.09
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Brew the coffee a little stronger than you would drink it, so it still tastes of coffee after blending, and chill it in the fridge.
+2. Put the date and walnuts in a small pan, cover with water and bring to the boil. Turn off the heat, leave them for 5 to 10 minutes, then drain them very well so the water does not dilute the shake.
+3. Blend the cold coffee with the drained date and walnuts and the oat milk until smooth, then add the protein powder and blend just long enough to mix it in.
+4. Let it stand for a minute and stir gently before drinking to settle the foam.
+5. For a richer shake, use 2 tbsp unsweetened plant-based creamer in place of the oat milk.

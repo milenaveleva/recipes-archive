@@ -1,0 +1,335 @@
+---
+title: Tofu Cucumber Salad with Yogurt Dressing
+description: Marinated baked tofu, quinoa, edamame and thinly sliced cucumber with carrot and onions, tossed in a tangy yogurt and tamari dressing.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2025/07/high-protein-tofu-salad-featured.jpg
+imageAlt: Tofu Cucumber Salad with Yogurt Dressing
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/creamy-cucumber-tofu-salad/
+  kcalPerServing: 333
+author: Nisha Melvani
+servings: 5
+prepTime: PT10M
+cookTime: PT25M
+totalTime: PT35M
+cuisine: International
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 454 g extra-firm tofu
+    group: For the tofu
+    quantity: 454
+    unit: g
+    item: extra-firm tofu
+    grams: 454
+    fdcId: 172475
+    matchConfidence: high
+    cooking: baked
+  - raw: 22 ml low-sodium soy sauce
+    group: For the tofu
+    quantity: 22
+    unit: ml
+    item: low-sodium soy sauce
+    grams: 20.1
+    milliliters: 22
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: baked
+  - raw: 22 ml lime juice
+    group: For the tofu
+    quantity: 22
+    unit: ml
+    item: lime juice
+    grams: 22.5
+    milliliters: 22
+    fdcId: 168156
+    matchConfidence: high
+    cooking: baked
+  - raw: ¾ tsp smoked paprika
+    group: For the tofu
+    quantity: 0.75
+    unit: tsp
+    item: smoked paprika
+    grams: 1.7
+    milliliters: 3.69669
+    fdcId: 9000108
+    matchConfidence: medium
+    cooking: baked
+  - raw: ¾ tsp garlic powder
+    group: For the tofu
+    quantity: 0.75
+    unit: tsp
+    item: garlic powder
+    grams: 2.4
+    milliliters: 3.69669
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 ½ tsp hot sauce
+    group: For the tofu
+    quantity: 1.5
+    unit: tsp
+    item: hot sauce
+    grams: 7
+    milliliters: 7.39338
+    fdcId: 88454512
+    matchConfidence: medium
+    cooking: baked
+  - raw: 245 g plant-based Greek-style yogurt, unsweetened
+    group: For the dressing
+    quantity: 245
+    unit: g
+    item: plant-based Greek-style yogurt
+    note: unsweetened
+    grams: 245
+    fdcId: 87006987
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp flaxseed meal
+    group: For the dressing
+    quantity: 1
+    unit: tsp
+    item: flaxseed meal
+    grams: 3
+    milliliters: 4.92892
+    fdcId: 2262075
+    matchConfidence: medium
+    cooking: raw
+  - raw: 22 ml low-sodium soy sauce
+    group: For the dressing
+    quantity: 22
+    unit: ml
+    item: low-sodium soy sauce
+    grams: 20.1
+    milliliters: 22
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: raw
+  - raw: 15 ml lime juice
+    group: For the dressing
+    quantity: 15
+    unit: ml
+    item: lime juice
+    grams: 15.3
+    milliliters: 15
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp honey
+    group: For the dressing
+    quantity: 1
+    unit: tsp
+    item: honey
+    grams: 7.1
+    milliliters: 4.92892
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: ½ tsp hot sauce
+    group: For the dressing
+    quantity: 0.5
+    unit: tsp
+    item: hot sauce
+    grams: 3
+    milliliters: 2.46446
+    fdcId: 88454512
+    matchConfidence: medium
+    cooking: raw
+  - raw: 61 g quinoa, dry
+    group: Salad ingredients
+    quantity: 61
+    unit: g
+    item: quinoa
+    note: dry
+    grams: 61
+    fdcId: 81001167
+    matchConfidence: high
+    cooking: boiled
+  - raw: 300 g frozen shelled edamame, thawed
+    group: Salad ingredients
+    quantity: 300
+    unit: g
+    item: frozen shelled edamame
+    note: thawed
+    grams: 300
+    fdcId: 81006017
+    matchConfidence: high
+    cooking: blanched
+  - raw: 1 large English cucumber, thinly sliced
+    group: Salad ingredients
+    quantity: 1
+    unit: large
+    item: English cucumber
+    note: thinly sliced
+    grams: 280
+    fdcId: 168409
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 medium carrot, grated
+    group: Salad ingredients
+    quantity: 1
+    unit: medium
+    item: carrot
+    note: grated
+    grams: 61
+    fdcId: 170393
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 small red onion, quartered and thinly sliced
+    group: Salad ingredients
+    quantity: 1
+    unit: small
+    item: red onion
+    note: quartered and thinly sliced
+    grams: 70
+    fdcId: 89034234
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 large green onions, thinly sliced
+    group: Salad ingredients
+    quantity: 2
+    unit: large
+    item: green onions
+    note: thinly sliced
+    grams: 50
+    fdcId: 170005
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tbsp sesame seeds
+    group: Salad ingredients
+    quantity: 1
+    unit: tbsp
+    item: sesame seeds
+    grams: 9
+    milliliters: 14.7868
+    fdcId: 169412
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 334
+    energyKj: 1398
+    protein_g: 28.9
+    fat_g: 14.2
+    satFat_g: 2
+    carbs_g: 29.8
+    fiber_g: 8.6
+    sugar_g: 8.7
+    sodium_mg: 422
+    availableCarb_g: 21.3
+  glycemic:
+    gi: 30
+    gl: 6
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 43
+  nutriScore:
+    grade: A
+    points: -3
+    category: general
+    version: "2023"
+    coverage: 0.99
+  inflammation:
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.12
+  balance:
+    score: 8
+    band: high
+    nrf: 70.2
+    nr: 79.5
+    lim: 9.3
+    penalties:
+      satFat: 3.1
+      freeSugar: 0.8
+      sodium: 5.5
+    coverage: 0.99
+    energySources:
+      - name: "extra-firm tofu"
+        pct: 39
+      - name: "frozen shelled edamame"
+        pct: 23
+      - name: "quinoa"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 91
+    copper: 76
+    calcium: 55
+    folate: 48
+    vitK: 41
+    magnesium: 37
+    selenium: 34
+    phosphorus: 30
+    iron: 29
+    zinc: 27
+    thiamin: 26
+    riboflavin: 26
+    potassium: 19
+    vitB6: 18
+    vitA: 14
+    vitC: 14
+    pantothenicAcid: 14
+    niacin: 10
+  processing:
+    minimallyProcessedPct: 59.1
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 9.679
+    ratios:
+      oligos: 8.445
+      fructose: 1.98
+      polyols: 0.488
+      lactose: 0
+    perServing:
+      fructan_g: 1.398
+      gos_g: 0.471
+      excessFructose_g: 0.297
+      lactose_g: 0
+      sorbitol_g: 0.006
+      mannitol_g: 0.092
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Cook the quinoa in plenty of boiling water until tender; drain.
+2. Press the tofu and cut it into bite-sized cubes. Toss the cubes with the tamari, lime juice, smoked paprika, garlic powder and hot sauce and leave them for 15 minutes.
+3. Heat the oven to 200°C. Spread the tofu on a lined baking sheet and bake for about 25 minutes, turning once, until golden and firm at the edges.
+4. Cook the quinoa as the packet directs if starting from dry, and let it cool.
+5. Whisk the yogurt, flaxseed meal, tamari, lime juice, honey and hot sauce into a dressing. Taste for lime and sweetness, thin with water if needed, or add a little more flaxseed if it is too runny.
+6. Put the tofu, quinoa, edamame, cucumber, carrot, red and green onions and sesame seeds in a large bowl and toss with the dressing. To keep the tofu crisp, add it on top just before serving.
+7. Thaw the edamame by running it under water in a sieve.
+8. The flaxseed or tahini thickens the dressing; a thin yogurt may need a little more of it.

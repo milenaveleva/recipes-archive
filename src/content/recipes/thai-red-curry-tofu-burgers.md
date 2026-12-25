@@ -1,0 +1,214 @@
+---
+title: Thai Red Curry Tofu Burgers
+description: Small baked tofu patties bound with chickpea flour and flavoured with Thai red curry paste, basil, cilantro, shallots and tomato paste.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2021/05/Thai-Tofu-Burgers.jpg
+imageAlt: Thai Red Curry Tofu Burgers
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/thai-tofu-burgers-with-thai-red-curry-dressing/
+  kcalPerServing: 299
+author: Nisha Melvani
+servings: 3
+prepTime: PT15M
+cookTime: PT15M
+totalTime: PT30M
+cuisine: Thai
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 400 g super-firm tofu
+    quantity: 400
+    unit: g
+    item: super-firm tofu
+    grams: 400
+    fdcId: 172475
+    matchConfidence: medium
+    cooking: baked
+  - raw: 5 ½ tbsp chickpea flour
+    quantity: 5.5
+    unit: tbsp
+    item: chickpea flour
+    grams: 42
+    milliliters: 81.3274
+    fdcId: 174288
+    matchConfidence: medium
+    cooking: baked
+  - raw: 21 g basil leaves, fresh, chopped
+    quantity: 21
+    unit: g
+    item: basil leaves
+    note: fresh, chopped
+    grams: 21
+    fdcId: 172232
+    matchConfidence: high
+    cooking: baked
+  - raw: 80 g shallots, diced
+    quantity: 80
+    unit: g
+    item: shallots
+    note: diced
+    grams: 80
+    fdcId: 170499
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tbsp plus 1 tsp Thai red curry paste
+    quantity: 1
+    unit: tbsp
+    item: plus 1 tsp Thai red curry paste
+    grams: 20
+    milliliters: 14.7868
+    fdcId: 9000135
+    matchConfidence: medium
+    cooking: baked
+  - raw: 8 g cilantro, fresh, chopped
+    quantity: 8
+    unit: g
+    item: cilantro
+    note: fresh, chopped
+    grams: 8
+    fdcId: 169997
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 ½ tbsp tomato paste
+    quantity: 2.5
+    unit: tbsp
+    item: tomato paste
+    grams: 40
+    milliliters: 36.967
+    fdcId: 170459
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 tsp sriracha
+    quantity: 2
+    unit: tsp
+    item: sriracha
+    grams: 13
+    milliliters: 9.85784
+    fdcId: 171186
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tbsp coconut aminos
+    quantity: 1
+    unit: tbsp
+    item: coconut aminos
+    grams: 18
+    milliliters: 14.7868
+    fdcId: 9000122
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 303
+    energyKj: 1268
+    protein_g: 27.9
+    fat_g: 13.1
+    satFat_g: 1.8
+    carbs_g: 24
+    fiber_g: 6.4
+    sugar_g: 9.7
+    sodium_mg: 538
+    availableCarb_g: 17.6
+  glycemic:
+    gi: 37
+    gl: 7
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: A
+    points: -6
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.7
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.1
+  balance:
+    score: 8
+    band: high
+    nrf: 70.2
+    nr: 82.2
+    lim: 12
+    penalties:
+      satFat: 3
+      freeSugar: 1.3
+      sodium: 7.7
+    coverage: 1
+    energySources:
+      - name: "super-firm tofu"
+        pct: 63
+      - name: "chickpea flour"
+        pct: 18
+      - name: "shallots"
+        pct: 6
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 88
+    copper: 83
+    calcium: 74
+    selenium: 46
+    vitK: 34
+    iron: 31
+    folate: 29
+    magnesium: 29
+    phosphorus: 27
+    thiamin: 26
+    zinc: 25
+    vitB6: 20
+    potassium: 16
+    riboflavin: 15
+  processing:
+    minimallyProcessedPct: 25
+    ultraProcessedPct: 4.2
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 16.718
+    ratios:
+      oligos: 16.192
+      fructose: 1.053
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 2.995
+      gos_g: 0.489
+      excessFructose_g: 0.158
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Heat the oven to 200°C.
+2. Break the tofu in a large bowl into small crumbles like mince; a few pulses in a food processor gives a finer, better-binding crumb. Extra-firm tofu should be pressed briefly first; super-firm needs no pressing.
+3. Add the chickpea flour, basil, shallots, curry paste, cilantro, tomato paste, sriracha and coconut aminos and knead with your hands until it comes together like a dough.
+4. Shape into about 10 small palm-sized patties. For a crisper outside, brown them in a little olive oil in a large pan for about 3 minutes a side first.
+5. Bake on a lined or non-stick tray for about 7 minutes, turn and bake another 7 minutes until golden on both sides.
+6. Whole-wheat or almond flour work in place of chickpea flour.
+7. Once cooled, the patties freeze well layered between parchment in a bag or box.

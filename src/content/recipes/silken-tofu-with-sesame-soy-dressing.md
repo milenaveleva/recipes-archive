@@ -1,0 +1,203 @@
+---
+title: Silken Tofu with Sesame Soy Dressing
+description: A whole block of chilled silken tofu drenched in a tamari, rice vinegar, chilli garlic and sesame dressing and topped with sliced scallions; no cooking needed.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2023/04/sesame-soy-silken-tofu-featured.jpg
+imageAlt: Silken Tofu with Sesame Soy Dressing
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/sesame-soy-silken-tofu/
+  kcalPerServing: 186
+author: Nisha Melvani
+servings: 2
+prepTime: PT10M
+totalTime: PT10M
+cuisine: Chinese
+course: Side Dish
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 400 g silken tofu
+    quantity: 400
+    unit: g
+    item: silken tofu
+    grams: 400
+    fdcId: 82020906
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tbsp low-sodium soy sauce
+    quantity: 2
+    unit: tbsp
+    item: low-sodium soy sauce
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tbsp rice vinegar
+    quantity: 2
+    unit: tbsp
+    item: rice vinegar
+    grams: 30
+    milliliters: 29.5736
+    fdcId: 81017016
+    matchConfidence: high
+    cooking: raw
+  - raw: 1/2 tbsp chili garlic sauce
+    quantity: 0.5
+    unit: tbsp
+    item: chili garlic sauce
+    grams: 8
+    milliliters: 7.3934
+    fdcId: 94553401
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1/2 tbsp toasted sesame oil
+    quantity: 0.5
+    unit: tbsp
+    item: toasted sesame oil
+    grams: 6.8
+    milliliters: 7.3934
+    fdcId: 171016
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tsp honey
+    quantity: 2
+    unit: tsp
+    item: honey
+    grams: 14.1
+    milliliters: 9.85784
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 1/2 tbsp sesame seeds, toasted
+    quantity: 0.5
+    unit: tbsp
+    item: sesame seeds
+    note: toasted
+    grams: 4
+    milliliters: 7.3934
+    fdcId: 169412
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 scallions, thinly sliced
+    quantity: 2
+    item: scallions
+    note: thinly sliced
+    grams: 50
+    fdcId: 170005
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 198
+    energyKj: 826
+    protein_g: 11.3
+    fat_g: 10.5
+    satFat_g: 1.6
+    carbs_g: 14.4
+    fiber_g: 2.2
+    sugar_g: 9.2
+    sodium_mg: 580
+    availableCarb_g: 12.2
+  glycemic:
+    gi: 31
+    gl: 4
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 48
+  nutriScore:
+    grade: A
+    points: -3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.6
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 5
+    band: moderate
+    nrf: 35.8
+    nr: 58.8
+    lim: 23
+    penalties:
+      satFat: 4.1
+      freeSugar: 6.1
+      sodium: 12.8
+    coverage: 1
+    energySources:
+      - name: "silken tofu"
+        pct: 55
+      - name: "toasted sesame oil"
+        pct: 15
+      - name: "honey"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 53
+    copper: 49
+    magnesium: 36
+    manganese: 33
+    folate: 18
+    phosphorus: 13
+    vitC: 12
+    potassium: 12
+    zinc: 12
+    iron: 11
+    pantothenicAcid: 10
+  processing:
+    minimallyProcessedPct: 40
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 9.883
+    ratios:
+      oligos: 8.565
+      fructose: 2.636
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 1.294
+      gos_g: 0.658
+      excessFructose_g: 0.395
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Open the tofu packet and pour away the liquid, then ease the block out onto a clean towel. It may break; that is fine.
+2. Blot it as dry as you can and move it to a serving plate, or to a lidded container if it is for later.
+3. In a small bowl, stir together the tamari, rice vinegar, chilli garlic sauce, sesame oil, honey, sesame seeds and half of the scallions.
+4. Spoon the dressing over the tofu so it is completely coated and finish with the rest of the scallions. Eat it with rice or noodles.
+5. For tofu in a sealed plastic tub, turn it upside down, snip two opposite corners and blow into one of the holes; the block then slides out cleanly once the lid is peeled off.
+6. To serve it warm, microwave the tofu on its plate for about 3 minutes or steam it in a basket before dressing it.
+7. Slice the block into pieces on the plate rather than moving it, so it holds together.
+8. Some of the dressing stays on the plate; save it for another block of tofu or spoon it over rice.
+9. Covered in the fridge, it keeps for 4 to 5 days.

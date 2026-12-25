@@ -1,0 +1,194 @@
+---
+title: Artichoke Hummus
+description: A quick chickpea hummus blended with marinated artichoke hearts, Calabrian chillies, garlic, lemon and hemp seeds, topped with capers.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2024/07/artichoke-hummus-featured.jpg
+imageAlt: Artichoke Hummus
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/artichoke-hummus-recipe/
+  kcalPerServing: 167
+author: Nisha Melvani
+servings: 4
+prepTime: PT5M
+totalTime: PT5M
+cuisine: Mediterranean
+course: Appetizer
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 86 g chickpeas, dry
+    quantity: 86
+    unit: g
+    item: chickpeas
+    note: dry
+    grams: 86
+    fdcId: 173756
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 170 g marinated artichoke hearts, drained
+    quantity: 170
+    unit: g
+    item: marinated artichoke hearts
+    note: drained
+    grams: 170
+    fdcId: 87006298
+    matchConfidence: medium
+    cooking: raw
+  - raw: 3 Calabrian chili peppers, jarred
+    quantity: 3
+    item: Calabrian chili peppers
+    note: jarred
+    grams: 15
+    fdcId: 170497
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 large clove garlic
+    quantity: 1
+    unit: large
+    item: clove garlic
+    grams: 3
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: 20 g hemp seeds, hulled
+    quantity: 20
+    unit: g
+    item: hemp seeds
+    note: hulled
+    grams: 20
+    fdcId: 170148
+    matchConfidence: high
+    cooking: raw
+  - raw: 15 ml lemon juice, plus the zest of 1 lemon
+    quantity: 15
+    unit: ml
+    item: lemon juice
+    note: plus the zest of 1 lemon
+    grams: 15.5
+    milliliters: 15
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 17 g capers, drained
+    quantity: 17
+    unit: g
+    item: capers
+    note: drained
+    grams: 17
+    fdcId: 172238
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 164
+    energyKj: 685
+    protein_g: 7.6
+    fat_g: 7.4
+    satFat_g: 0.6
+    carbs_g: 19.4
+    fiber_g: 4.6
+    sugar_g: 2.7
+    sodium_mg: 142
+    availableCarb_g: 14.8
+  glycemic:
+    gi: 33
+    gl: 5
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 74
+  nutriScore:
+    grade: A
+    points: -6
+    category: general
+    version: "2023"
+    coverage: 0.63
+  inflammation:
+    score: -1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.05
+  balance:
+    score: 7
+    band: high
+    nrf: 51.2
+    nr: 57.1
+    lim: 5.9
+    penalties:
+      satFat: 1.9
+      freeSugar: 0.2
+      sodium: 3.8
+    coverage: 1
+    energySources:
+      - name: "chickpeas"
+        pct: 50
+      - name: "marinated artichoke hearts"
+        pct: 31
+      - name: "hemp seeds"
+        pct: 17
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 56
+    copper: 22
+    magnesium: 18
+    vitC: 17
+    folate: 16
+    thiamin: 11
+    phosphorus: 11
+    iron: 10
+  processing:
+    minimallyProcessedPct: 99.4
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 41.207
+    ratios:
+      oligos: 41.153
+      fructose: 0.093
+      polyols: 0.01
+      lactose: 0.004
+    perServing:
+      fructan_g: 6.477
+      gos_g: 1.953
+      excessFructose_g: 0.014
+      lactose_g: 0.004
+      sorbitol_g: 0.002
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
+2. Put the chickpeas, artichoke hearts, chillies, garlic and hemp seeds in a food processor or a stick-blender beaker. Add 2 tbsp of the artichoke marinade, the lemon zest and the lemon juice.
+3. Blend until nearly smooth, loosening with a little olive oil, more lemon juice or more marinade until it tastes and feels right.
+4. Serve with the capers scattered on top.
+5. For a version with almost no oil, use artichokes packed in brine and swap the chillies for crushed red pepper flakes.

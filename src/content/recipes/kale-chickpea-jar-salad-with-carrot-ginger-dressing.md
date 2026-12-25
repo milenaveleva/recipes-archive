@@ -1,0 +1,277 @@
+---
+title: Kale Chickpea Jar Salad with Carrot Ginger Dressing
+description: "A make-ahead salad layered in jars: a blended carrot, ginger and sesame dressing at the bottom, then shredded carrot, red pepper, chickpeas, kale, cranberries and seeds."
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2024/01/kale-salad-carrot-featured.jpg
+imageAlt: Kale Chickpea Jar Salad with Carrot Ginger Dressing
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/kale-salad-with-chickpeas-mason-jar/
+  kcalPerServing: 450
+author: Nisha Melvani
+servings: 6
+prepTime: PT15M
+cookTime: PT10M
+totalTime: PT25M
+cuisine: American
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 358 g carrots, shredded
+    quantity: 358
+    unit: g
+    item: carrots
+    note: shredded
+    grams: 358
+    fdcId: 170393
+    matchConfidence: high
+    cooking: raw
+  - raw: 5⅓ tbsp extra virgin olive oil
+    group: For the ginger carrot dressing
+    quantity: 5.333
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 72
+    milliliters: 78.8580044
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 80 ml rice vinegar
+    group: For the ginger carrot dressing
+    quantity: 80
+    unit: ml
+    item: rice vinegar
+    grams: 80
+    milliliters: 80
+    fdcId: 81017016
+    matchConfidence: high
+    cooking: raw
+  - raw: 10 g fresh ginger, peeled and roughly chopped
+    group: For the ginger carrot dressing
+    quantity: 10
+    unit: g
+    item: fresh ginger
+    note: peeled and roughly chopped
+    grams: 10
+    fdcId: 169231
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 ml lemon juice, plus the zest of 1 lemon
+    group: For the ginger carrot dressing
+    quantity: 30
+    unit: ml
+    item: lemon juice
+    note: plus the zest of 1 lemon
+    grams: 30.9
+    milliliters: 30
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tsp toasted sesame oil
+    group: For the ginger carrot dressing
+    quantity: 2
+    unit: tsp
+    item: toasted sesame oil
+    grams: 9.1
+    milliliters: 9.85784
+    fdcId: 171016
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp honey
+    group: For the ginger carrot dressing
+    quantity: 1
+    unit: tbsp
+    item: honey
+    grams: 21.2
+    milliliters: 14.7868
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 447 g red bell peppers, chopped
+    group: For the salad
+    quantity: 447
+    unit: g
+    item: red bell peppers
+    note: chopped
+    grams: 447
+    fdcId: 2258590
+    matchConfidence: high
+    cooking: raw
+  - raw: 172 g chickpeas, dry
+    group: For the salad
+    quantity: 172
+    unit: g
+    item: chickpeas
+    note: dry
+    grams: 172
+    fdcId: 173756
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 120 g curly kale, chopped
+    group: For the salad
+    quantity: 120
+    unit: g
+    item: curly kale
+    note: chopped
+    grams: 120
+    fdcId: 168421
+    matchConfidence: medium
+    cooking: raw
+  - raw: 120 g dried cranberries
+    group: For the salad
+    quantity: 120
+    unit: g
+    item: dried cranberries
+    grams: 120
+    fdcId: 9000120
+    matchConfidence: high
+    cooking: raw
+  - raw: 129 g pumpkin seeds, raw
+    group: For the salad
+    quantity: 129
+    unit: g
+    item: pumpkin seeds
+    note: raw
+    grams: 129
+    fdcId: 170556
+    matchConfidence: high
+    cooking: raw
+  - raw: 45 g hemp seeds, hulled
+    group: For the salad
+    quantity: 45
+    unit: g
+    item: hemp seeds
+    note: hulled
+    grams: 45
+    fdcId: 170148
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 523
+    energyKj: 2187
+    protein_g: 17
+    fat_g: 30
+    satFat_g: 4.4
+    carbs_g: 53.1
+    fiber_g: 9.8
+    sugar_g: 22.9
+    sodium_mg: 60
+    availableCarb_g: 42.6
+  glycemic:
+    gi: 43
+    gl: 18
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 50
+  nutriScore:
+    grade: A
+    points: -3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.2
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.08
+  balance:
+    score: 8
+    band: high
+    nrf: 74.6
+    nr: 80.4
+    lim: 5.8
+    penalties:
+      satFat: 4.2
+      freeSugar: 1.2
+      sodium: 0.5
+    coverage: 1
+    energySources:
+      - name: "pumpkin seeds"
+        pct: 23
+      - name: "chickpeas"
+        pct: 21
+      - name: "extra virgin olive oil"
+        pct: 20
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 151
+    vitC: 140
+    vitK: 90
+    copper: 76
+    vitA: 74
+    magnesium: 52
+    phosphorus: 42
+    folate: 38
+    vitE: 35
+    vitB6: 33
+    zinc: 33
+    thiamin: 30
+    riboflavin: 26
+    pantothenicAcid: 26
+    niacin: 24
+    iron: 24
+    potassium: 18
+    choline: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 5.617
+    ratios:
+      oligos: 4.628
+      fructose: 1.567
+      polyols: 0.406
+      lactose: 0.005
+    perServing:
+      fructan_g: 0.724
+      gos_g: 0.59
+      excessFructose_g: 0.235
+      lactose_g: 0.005
+      sorbitol_g: 0.043
+      mannitol_g: 0.119
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
+2. Put about a third of the shredded carrot (roughly 110 g) in a blender with the olive oil, rice vinegar, ginger, lemon zest and juice, sesame oil and honey and blend on high until smooth. Taste and add more lemon if needed.
+3. Line up three 1-litre jars and spoon a third of the dressing into the bottom of each, so the rest of the salad stays crisp above it.
+4. Divide the remaining ingredients between the jars in layers: carrot, red pepper, chickpeas, kale, cranberries, pumpkin seeds and finally hemp seeds. Close the lids and refrigerate.
+5. To serve, shake the jar well, tip it into a bowl and scrape out any dressing that has settled at the bottom. Each jar is two servings.
+6. The dressing can also be packed separately in small containers. Any jars will do as long as they hold about 2.8 litres between them.
+7. For extra crunch, toss the chickpeas with a little olive oil, paprika and garlic powder and roast them at 220°C for about 15 minutes until golden before packing.
+8. Keep the jars upright in the fridge for 4–5 days.

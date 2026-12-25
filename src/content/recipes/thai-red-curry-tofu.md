@@ -1,0 +1,232 @@
+---
+title: Thai Red Curry Tofu
+description: Tofu marinated in red curry paste, tamari, rice vinegar, garlic and ginger, pan-fried until crisp and finished in a creamy coconut curry sauce made from the marinade.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2023/05/Thai-red-curry-tofu-featured.jpg
+imageAlt: Thai Red Curry Tofu
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/easy-thai-red-curry-with-tofu/
+  kcalPerServing: 285
+author: Nisha Melvani
+servings: 3
+prepTime: PT5M
+cookTime: PT10M
+totalTime: PT15M
+cuisine: Thai
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 400 g extra-firm tofu, pressed
+    quantity: 400
+    unit: g
+    item: extra-firm tofu
+    note: pressed
+    grams: 400
+    fdcId: 172475
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 tbsp Thai red curry paste
+    quantity: 2
+    unit: tbsp
+    item: Thai red curry paste
+    grams: 32
+    milliliters: 29.5736
+    fdcId: 9000135
+    matchConfidence: high
+    cooking: fried
+  - raw: 1½ tbsp honey
+    quantity: 1.5
+    unit: tbsp
+    item: honey
+    grams: 31.8
+    milliliters: 22.1802
+    fdcId: 169640
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tbsp low-sodium soy sauce
+    quantity: 1
+    unit: tbsp
+    item: low-sodium soy sauce
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tbsp rice vinegar
+    quantity: 1
+    unit: tbsp
+    item: rice vinegar
+    grams: 15
+    milliliters: 14.7868
+    fdcId: 81017016
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tsp toasted sesame oil
+    quantity: 1
+    unit: tsp
+    item: toasted sesame oil
+    grams: 4.5
+    milliliters: 4.92892
+    fdcId: 171016
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 large cloves garlic, minced
+    quantity: 2
+    unit: large
+    item: cloves garlic
+    note: minced
+    grams: 6
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 15 g fresh ginger, grated
+    quantity: 15
+    unit: g
+    item: fresh ginger
+    note: grated
+    grams: 15
+    fdcId: 169231
+    matchConfidence: high
+    cooking: fried
+  - raw: 60 ml reduced-fat coconut milk
+    quantity: 60
+    unit: ml
+    item: reduced-fat coconut milk
+    grams: 60.9
+    milliliters: 60
+    fdcId: 9000104
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tsp cornstarch
+    quantity: 1
+    unit: tsp
+    item: cornstarch
+    grams: 3
+    milliliters: 4.92892
+    fdcId: 169698
+    matchConfidence: high
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 283
+    energyKj: 1183
+    protein_g: 24.1
+    fat_g: 15.4
+    satFat_g: 3.4
+    carbs_g: 17.9
+    fiber_g: 3.6
+    sugar_g: 10.9
+    sodium_mg: 534
+    availableCarb_g: 14.3
+  glycemic:
+    gi: 38
+    gl: 5
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 61
+  nutriScore:
+    grade: A
+    points: -1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.36
+  balance:
+    score: 6
+    band: moderate
+    nrf: 46.2
+    nr: 66.8
+    lim: 20.5
+    penalties:
+      satFat: 6.1
+      freeSugar: 6.2
+      sodium: 8.2
+    coverage: 1
+    energySources:
+      - name: "extra-firm tofu"
+        pct: 68
+      - name: "honey"
+        pct: 11
+      - name: "reduced-fat coconut milk"
+        pct: 6
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 75
+    calcium: 71
+    copper: 61
+    selenium: 43
+    iron: 24
+    phosphorus: 22
+    magnesium: 21
+    zinc: 20
+    thiamin: 18
+    riboflavin: 12
+    folate: 11
+    vitB6: 10
+  processing:
+    minimallyProcessedPct: 20.6
+    ultraProcessedPct: 5
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 6.173
+    ratios:
+      oligos: 4.307
+      fructose: 3.733
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.72
+      gos_g: 0.249
+      excessFructose_g: 0.56
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Cut the tofu into cubes, slices or triangles.
+2. In a large bowl, stir together the curry paste, honey, tamari, rice vinegar, sesame oil, garlic and ginger.
+3. Turn the tofu in the mixture until coated, then pack it into a container and pour the rest of the marinade over it.
+4. Leave it for at least 15 minutes, or refrigerate for up to 4 days. It also freezes for up to 3 months; thaw it in the fridge.
+5. Lift the tofu out of the marinade and fry it in a large nonstick pan over medium-high heat for about 8 minutes in all, turning every couple of minutes, until browned and crisp on every side. For an extra-crisp crust, roll the pieces in a little cornstarch or rice flour first.
+6. Mix the cornstarch with 1 tablespoon water. Pour the leftover marinade, the coconut milk and the slurry into the pan and stir for about 2 minutes until the sauce is hot and lightly thickened. Serve over rice.
+7. For a lighter sauce, use unsweetened cashew, pea or soy milk in place of coconut milk.
+8. Cooked leftovers keep in a sealed container in the fridge for 3 to 4 days.

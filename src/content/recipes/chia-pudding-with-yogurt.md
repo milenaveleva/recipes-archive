@@ -1,0 +1,178 @@
+---
+title: Chia Pudding with Yogurt
+description: A single-serve overnight chia pudding made with Greek yogurt and oat milk, layered with mashed berries.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2025/06/chia-pudding-yogurt-featured.jpg
+imageAlt: Chia Pudding with Yogurt
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/chia-pudding-yogurt/
+  kcalPerServing: 404
+author: Nisha Melvani
+servings: 1
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 180 g plain Greek yogurt, unsweetened
+    quantity: 180
+    unit: g
+    item: plain Greek yogurt
+    note: unsweetened
+    grams: 180
+    fdcId: 171304
+    matchConfidence: high
+    cooking: raw
+  - raw: 180 ml oat milk, unsweetened
+    quantity: 180
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 185.4
+    milliliters: 180
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: raw
+  - raw: 3 tbsp chia seeds
+    quantity: 3
+    unit: tbsp
+    item: chia seeds
+    grams: 32
+    milliliters: 44.3604
+    fdcId: 84008209
+    matchConfidence: high
+    cooking: raw
+  - raw: 62 g raspberries
+    group: Optional
+    quantity: 62
+    unit: g
+    item: raspberries
+    grams: 62
+    fdcId: 167755
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 436
+    energyKj: 1822
+    protein_g: 24.6
+    fat_g: 22.3
+    satFat_g: 5.6
+    carbs_g: 40.9
+    fiber_g: 15.6
+    sugar_g: 16.8
+    sodium_mg: 128
+    availableCarb_g: 25.2
+  glycemic:
+    gi: 38
+    gl: 9
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 58
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.3
+    band: anti-inflammatory
+    method: fii v5
+  balance:
+    score: 6
+    band: moderate
+    nrf: 44.3
+    nr: 52
+    lim: 7.7
+    penalties:
+      satFat: 6.4
+      freeSugar: 0
+      sodium: 1.3
+    coverage: 1
+    energySources:
+      - name: "plain Greek yogurt"
+        pct: 40
+      - name: "chia seeds"
+        pct: 34
+      - name: "oat milk"
+        pct: 19
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 89
+    copper: 77
+    vitB12: 56
+    phosphorus: 46
+    riboflavin: 43
+    selenium: 39
+    magnesium: 34
+    calcium: 30
+    zinc: 28
+    niacin: 21
+    pantothenicAcid: 20
+    vitC: 18
+    thiamin: 17
+    iron: 16
+    potassium: 13
+    vitB6: 12
+    folate: 11
+  processing:
+    minimallyProcessedPct: 81.2
+    ultraProcessedPct: 18.8
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 6.944
+    ratios:
+      oligos: 2.164
+      fructose: 2.025
+      polyols: 0.31
+      lactose: 4.694
+    perServing:
+      fructan_g: 0.304
+      gos_g: 0.346
+      excessFructose_g: 0.304
+      lactose_g: 4.694
+      sorbitol_g: 0
+      mannitol_g: 0.062
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Mix the yogurt and oat milk in a bowl or jar.
+2. Add the chia seeds and stir thoroughly, breaking up any clumps.
+3. Wait 5 minutes and stir again to catch the seeds that have sunk.
+4. Cover and refrigerate for at least 2 hours, ideally overnight, until thick.
+5. Mash the berries in a small container and keep them chilled separately.
+6. To serve, spoon the berries over the pudding and add hemp hearts, pumpkin seeds or nut butter if you like.
+7. Ground chia sets in about 20 minutes. Without the berries, the pudding keeps 5 days in the fridge; mixed in one container with the berries, eat it within 3 days.

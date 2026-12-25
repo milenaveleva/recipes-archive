@@ -1,0 +1,170 @@
+---
+title: Chocolate Hazelnut Spread
+description: A homemade chocolate hazelnut spread of roasted, skinned hazelnuts ground to butter and blended with dates, cocoa and vanilla.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2023/12/healthy-nutella-recipe-featured.jpg
+imageAlt: Chocolate Hazelnut Spread
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/healthy-nutella-recipe/
+  kcalPerServing: 96
+author: Nisha Melvani
+servings: 20
+prepTime: PT10M
+cookTime: PT10M
+totalTime: PT20M
+cuisine: Italian
+course: Condiment
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 270 g hazelnuts
+    quantity: 270
+    unit: g
+    item: hazelnuts
+    grams: 270
+    fdcId: 170581
+    matchConfidence: medium
+    cooking: baked
+  - raw: 18 Deglet Noor dates, pitted
+    quantity: 18
+    item: Deglet Noor dates
+    note: pitted
+    grams: 126
+    fdcId: 168191
+    matchConfidence: medium
+    cooking: raw
+  - raw: 22 g cocoa powder, unsweetened
+    quantity: 22
+    unit: g
+    item: cocoa powder
+    note: unsweetened
+    grams: 22
+    fdcId: 169593
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp vanilla extract
+    quantity: 1
+    unit: tsp
+    item: vanilla extract
+    grams: 4.2
+    milliliters: 4.92892
+    fdcId: 173471
+    matchConfidence: high
+    cooking: raw
+  - raw: 240 ml oat milk, unsweetened
+    quantity: 240
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 247.2
+    milliliters: 240
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 113
+    energyKj: 471
+    protein_g: 2.4
+    fat_g: 8.6
+    satFat_g: 0.8
+    carbs_g: 8.4
+    fiber_g: 2
+    sugar_g: 5.3
+    sodium_mg: 5
+    availableCarb_g: 6.4
+  glycemic:
+    gi: 49
+    gl: 3
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 82
+  nutriScore:
+    grade: C
+    points: 4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 5
+    band: moderate
+    nrf: 35.2
+    nr: 38.8
+    lim: 3.6
+    penalties:
+      satFat: 3.4
+      freeSugar: 0
+      sodium: 0.2
+    coverage: 1
+    energySources:
+      - name: "hazelnuts"
+        pct: 75
+      - name: "Deglet Noor dates"
+        pct: 15
+      - name: "oat milk"
+        pct: 5
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 40
+    copper: 33
+    vitE: 14
+  processing:
+    minimallyProcessedPct: 95.2
+    ultraProcessedPct: 4.8
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.528
+    ratios:
+      oligos: 0.469
+      fructose: 0
+      polyols: 0.118
+      lactose: 0
+    perServing:
+      fructan_g: 0.111
+      gos_g: 0.024
+      excessFructose_g: 0
+      lactose_g: 0
+      sorbitol_g: 0.024
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Put the dates in a heatproof bowl, cover them with just-boiled water and leave them to soften.
+2. If the hazelnuts still have their skins, heat the oven to 200°C, spread the nuts on a rimmed tray and roast for about 10 minutes, until the skins darken. Tip them into a clean tea towel and rub until most of the skins flake off; a few stubborn bits are fine.
+3. Grind the hazelnuts in a high-speed blender or food processor, scraping down often. They pass through crumbs and a thick paste before turning into a runny nut butter, so be patient.
+4. Drain the dates and add them with the cocoa, vanilla and about 60 ml of water. Blend until glossy and spreadable, scraping the sides and adding oat milk or water a spoonful at a time.
+5. Buying blanched hazelnuts lets you skip the roasting and skinning.
+6. A high-speed blender gives the smoothest spread; a food processor is easier to scrape out.
+7. Kept in a sealed jar in the fridge, the spread lasts up to a month when made with water only; with oat milk, use it within the milk's own shelf life.

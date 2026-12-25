@@ -1,0 +1,221 @@
+---
+title: Hummus Pasta with Roasted Tomatoes and Chickpeas
+description: Pasta tossed with blistered cherry tomatoes, roasted chickpeas, soft garlic and basil, made creamy with a few spoonfuls of hummus.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2022/04/Easy-Roasted-Chickpeas-Hummus-Pasta-Featured.jpg
+imageAlt: Hummus Pasta with Roasted Tomatoes and Chickpeas
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/easy-roasted-chickpeas-hummus-pasta/
+  kcalPerServing: 521
+author: Nisha Melvani
+servings: 4
+cookTime: PT25M
+totalTime: PT25M
+cuisine: Mediterranean
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 320 g whole-wheat pasta, dry
+    quantity: 320
+    unit: g
+    item: whole-wheat pasta
+    note: dry
+    grams: 320
+    fdcId: 169738
+    matchConfidence: high
+    cooking: boiled
+  - raw: 600 g cherry tomatoes
+    quantity: 600
+    unit: g
+    item: cherry tomatoes
+    grams: 600
+    fdcId: 84009190
+    matchConfidence: high
+    cooking: baked
+  - raw: 86 g chickpeas, dry
+    quantity: 86
+    unit: g
+    item: chickpeas
+    note: dry
+    grams: 86
+    fdcId: 173756
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 6 cloves garlic
+    quantity: 6
+    unit: cloves
+    item: garlic
+    grams: 18
+    fdcId: 169230
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 ½ tsp Italian seasoning
+    quantity: 1.5
+    unit: tsp
+    item: Italian seasoning
+    grams: 1.7
+    milliliters: 7.39338
+    fdcId: 9000107
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 tbsp olive oil
+    quantity: 2
+    unit: tbsp
+    item: olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 48 g basil leaves, fresh
+    quantity: 48
+    unit: g
+    item: basil leaves
+    note: fresh
+    grams: 48
+    fdcId: 172232
+    matchConfidence: high
+    cooking: baked
+  - raw: 123 g hummus
+    quantity: 123
+    unit: g
+    item: hummus
+    grams: 123
+    fdcId: 321358
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 pinch crushed red pepper flakes
+    quantity: 1
+    unit: pinch
+    item: crushed red pepper flakes
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170932
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 537
+    energyKj: 2245
+    protein_g: 19.8
+    fat_g: 15.8
+    satFat_g: 2.1
+    carbs_g: 86.4
+    fiber_g: 14.8
+    sugar_g: 10
+    sodium_mg: 152
+    availableCarb_g: 71.6
+  glycemic:
+    gi: 44
+    gl: 32
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 87
+  nutriScore:
+    grade: A
+    points: -2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.7
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.21
+  balance:
+    score: 6
+    band: moderate
+    nrf: 43.5
+    nr: 46.7
+    lim: 3.2
+    penalties:
+      satFat: 2
+      freeSugar: 0
+      sodium: 1.2
+    coverage: 1
+    energySources:
+      - name: "whole-wheat pasta"
+        pct: 52
+      - name: "chickpeas"
+        pct: 15
+      - name: "hummus"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 174
+    selenium: 123
+    copper: 77
+    vitK: 52
+    vitC: 45
+    niacin: 36
+    magnesium: 36
+    folate: 35
+    thiamin: 34
+    zinc: 34
+    phosphorus: 31
+    iron: 30
+    vitB6: 27
+    pantothenicAcid: 24
+    riboflavin: 19
+    vitE: 17
+    potassium: 16
+  processing:
+    minimallyProcessedPct: 86.9
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 9.954
+    ratios:
+      oligos: 8.103
+      fructose: 3.701
+      polyols: 0.001
+      lactose: 0
+    perServing:
+      fructan_g: 1.535
+      gos_g: 0.487
+      excessFructose_g: 0.555
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
+2. Heat the oven to 200°C and boil the pasta until al dente as the packet directs.
+3. In a large roasting dish, mix the tomatoes, chickpeas, whole garlic cloves and Italian seasoning with the olive oil. Tear most of the basil over the top, keeping about a quarter back, and stir until everything glistens. Use a dish big enough to hold it all in one layer, or it will steam instead of roasting.
+4. Roast for about 25 minutes, stirring once after 10 minutes, until the tomatoes split and the chickpeas are golden.
+5. Slice the soft garlic if you like, then stir the hummus and as much pasta as you want straight into the dish.
+6. Finish with the remaining basil, chopped, and a pinch of chili flakes. Plain, roasted red pepper or herb hummus all work, shop-bought or homemade.

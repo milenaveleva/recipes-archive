@@ -1,0 +1,185 @@
+---
+title: Ranch Dressing
+description: A thick, herby ranch-style dressing stirred together from a creamy base, soy milk, cider vinegar, parsley, dill, onion powder and paprika, with no blender needed.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2022/01/Creamy-Dairy-Free-Ranch-Dressing.jpg
+imageAlt: Ranch Dressing
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/creamy-dairy-free-ranch-dressing/
+  kcalPerServing: 139
+author: Nisha Melvani
+servings: 8
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Condiment
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 170 g Greek yogurt
+    quantity: 170
+    unit: g
+    item: Greek yogurt
+    grams: 170
+    fdcId: 171304
+    matchConfidence: medium
+    cooking: raw
+  - raw: 60 ml soy milk, unsweetened
+    quantity: 60
+    unit: ml
+    item: soy milk
+    note: unsweetened
+    grams: 61.8
+    milliliters: 60
+    fdcId: 9000102
+    matchConfidence: high
+    cooking: raw
+  - raw: ¾ tsp apple cider vinegar
+    quantity: 0.75
+    unit: tsp
+    item: apple cider vinegar
+    grams: 3.8
+    milliliters: 3.69669
+    fdcId: 173469
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tbsp parsley, fresh, chopped
+    quantity: 1
+    unit: tbsp
+    item: parsley
+    note: fresh, chopped
+    grams: 4
+    milliliters: 14.7868
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp dill, fresh, chopped
+    quantity: 1
+    unit: tbsp
+    item: dill
+    note: fresh, chopped
+    grams: 1
+    milliliters: 14.7868
+    fdcId: 172233
+    matchConfidence: high
+    cooking: raw
+  - raw: ½ tsp onion powder
+    quantity: 0.5
+    unit: tsp
+    item: onion powder
+    grams: 1.1
+    milliliters: 2.46446
+    fdcId: 171327
+    matchConfidence: medium
+    cooking: raw
+  - raw: ¼ tsp paprika
+    quantity: 0.25
+    unit: tsp
+    item: paprika
+    grams: 0.6
+    milliliters: 1.23223
+    fdcId: 171329
+    matchConfidence: medium
+    cooking: raw
+  - raw: black pepper to taste
+    item: black pepper to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 25
+    energyKj: 104
+    protein_g: 2.2
+    fat_g: 1.2
+    satFat_g: 0.5
+    carbs_g: 1.2
+    fiber_g: 0.1
+    sugar_g: 0.9
+    sodium_mg: 11
+    availableCarb_g: 1.1
+  glycemic:
+    gi: 13
+    gl: 0
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: A
+    points: -1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.2
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.01
+  balance:
+    score: 5
+    band: moderate
+    nrf: 32.5
+    nr: 45.2
+    lim: 12.7
+    penalties:
+      satFat: 10.8
+      freeSugar: 0
+      sodium: 1.9
+    coverage: 1
+    energySources:
+      - name: "Greek yogurt"
+        pct: 83
+      - name: "soy milk"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  processing:
+    minimallyProcessedPct: 88
+    ultraProcessedPct: 12
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.761
+    ratios:
+      oligos: 0.376
+      fructose: 0.035
+      polyols: 0.001
+      lactose: 0.554
+    perServing:
+      fructan_g: 0.049
+      gos_g: 0.043
+      excessFructose_g: 0.005
+      lactose_g: 0.554
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Put the Greek yogurt, soy milk, vinegar, parsley, dill, onion powder and paprika in a bowl and whisk until evenly mixed.
+2. Add black pepper to taste and chill until needed.
+3. Almond, cashew or oat milk can stand in for the soy milk, as long as it is unsweetened.

@@ -1,0 +1,122 @@
+---
+title: Cranberry Water
+description: A plain glass of cool water stirred with a spoonful of cranberry powder.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2024/07/cranberry-water-feature.jpg
+imageAlt: Cranberry Water
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/cranberry-water-recipe/
+  kcalPerServing: 1
+author: Nisha Melvani
+servings: 1
+prepTime: PT3M
+totalTime: PT3M
+cuisine: American
+course: Drink
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 2 tsp cranberry powder
+    quantity: 2
+    unit: tsp
+    item: cranberry powder
+    grams: 5
+    milliliters: 9.85784
+    fdcId: 9000120
+    matchConfidence: medium
+    cooking: raw
+  - raw: 240 ml water
+    quantity: 240
+    unit: ml
+    item: water
+    grams: 240
+    milliliters: 240
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 16
+    energyKj: 66
+    protein_g: 0.1
+    fat_g: 0
+    satFat_g: 0
+    carbs_g: 3.9
+    fiber_g: 0.3
+    sugar_g: 2.5
+    sodium_mg: 5
+    availableCarb_g: 3.6
+  glycemic:
+    gi: 58
+    gl: 2
+    giBand: medium
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.6
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 5
+    band: moderate
+    nrf: 37.7
+    nr: 39.1
+    lim: 1.4
+    penalties:
+      satFat: 0.1
+      freeSugar: 0
+      sodium: 1.3
+    coverage: 1
+    energySources:
+      - name: "cranberry powder"
+        pct: 100
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0
+    ratios:
+      oligos: 0
+      fructose: 0
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0
+      gos_g: 0
+      excessFructose_g: 0
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - Livsmedelsverket Swedish food composition database
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Stir the cranberry powder into the water until it has fully dissolved.
+2. Use cold or room-temperature water rather than hot.

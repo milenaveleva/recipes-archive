@@ -1,0 +1,372 @@
+---
+title: Crispy Roasted Lentil and Quinoa Bowl with Tomato Chutney
+description: Quinoa topped with oven-crisped spiced green lentils, a quick mustard-seed and turmeric tomato chutney, and a lemony tahini yogurt sauce with dill.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2024/06/roasted-lentils-quinoa-featured.jpg
+imageAlt: Crispy Roasted Lentil and Quinoa Bowl with Tomato Chutney
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/high-protein-roasted-lentils-quinoa-bowl/
+  kcalPerServing: 494
+author: Nisha Melvani
+servings: 4
+prepTime: PT15M
+cookTime: PT20M
+totalTime: PT35M
+cuisine: Indian
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 192 g green lentils, dry
+    quantity: 192
+    unit: g
+    item: green lentils
+    note: dry
+    grams: 192
+    fdcId: 172420
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tbsp extra virgin olive oil
+    quantity: 1
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 pinch paprika
+    quantity: 1
+    unit: pinch
+    item: paprika
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 171329
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 pinch garlic powder
+    quantity: 1
+    unit: pinch
+    item: garlic powder
+    grams: 0.2
+    milliliters: 0.3080575
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: baked
+  - raw: 320 g quinoa, dry
+    quantity: 320
+    unit: g
+    item: quinoa
+    note: dry
+    grams: 320
+    fdcId: 81001167
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 tsp extra virgin olive oil
+    group: For the tomato chutney
+    quantity: 2
+    unit: tsp
+    item: extra virgin olive oil
+    grams: 9
+    milliliters: 9.85784
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tsp brown mustard seeds
+    group: For the tomato chutney
+    quantity: 1
+    unit: tsp
+    item: brown mustard seeds
+    grams: 2.5
+    milliliters: 4.92892
+    fdcId: 169414
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tsp cumin seeds
+    group: For the tomato chutney
+    quantity: 1
+    unit: tsp
+    item: cumin seeds
+    grams: 2.1
+    milliliters: 4.92892
+    fdcId: 170923
+    matchConfidence: medium
+    cooking: fried
+  - raw: 2 small green chili peppers, chopped
+    group: For the tomato chutney
+    quantity: 2
+    unit: small
+    item: green chili peppers
+    note: chopped
+    grams: 90
+    fdcId: 170497
+    matchConfidence: high
+    cooking: fried
+  - raw: 5 g piece fresh ginger, minced
+    group: For the tomato chutney
+    quantity: 5
+    unit: g
+    item: piece fresh ginger
+    note: minced
+    grams: 5
+    fdcId: 169231
+    matchConfidence: medium
+    cooking: fried
+  - raw: 3 cloves garlic, minced
+    group: For the tomato chutney
+    quantity: 3
+    unit: cloves
+    item: garlic
+    note: minced
+    grams: 9
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 590 g tomatoes, chopped
+    group: For the tomato chutney
+    quantity: 590
+    unit: g
+    item: tomatoes
+    note: chopped
+    grams: 590
+    fdcId: 170457
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 3/4 tsp ground turmeric
+    group: For the tomato chutney
+    quantity: 0.75
+    unit: tsp
+    item: ground turmeric
+    grams: 2.3
+    milliliters: 3.69669
+    fdcId: 172231
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1/2 tsp red chili powder
+    group: For the tomato chutney
+    quantity: 0.5
+    unit: tsp
+    item: red chili powder
+    grams: 1.3
+    milliliters: 2.46446
+    fdcId: 171319
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1/4 tsp black pepper
+    group: For the tomato chutney
+    quantity: 0.25
+    unit: tsp
+    item: black pepper
+    grams: 0.6
+    milliliters: 1.23223
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 10 ml lemon juice
+    group: For the tomato chutney
+    quantity: 10
+    unit: ml
+    item: lemon juice
+    grams: 10.3
+    milliliters: 10
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp honey
+    group: For the tomato chutney
+    quantity: 1
+    unit: tsp
+    item: honey
+    grams: 7.1
+    milliliters: 4.92892
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 150 g plain unsweetened soy yogurt
+    group: Optional for the tahini yogurt sauce
+    quantity: 150
+    unit: g
+    item: plain unsweetened soy yogurt
+    grams: 150
+    fdcId: 87006987
+    matchConfidence: medium
+    cooking: raw
+  - raw: 60 g tahini
+    group: Optional for the tahini yogurt sauce
+    quantity: 60
+    unit: g
+    item: tahini
+    grams: 60
+    fdcId: 169410
+    matchConfidence: medium
+    cooking: raw
+  - raw: 60 ml lemon juice
+    group: Optional for the tahini yogurt sauce
+    quantity: 60
+    unit: ml
+    item: lemon juice
+    grams: 61.9
+    milliliters: 60
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 3 tbsp dill, fresh, chopped
+    group: Optional for the tahini yogurt sauce
+    quantity: 3
+    unit: tbsp
+    item: dill
+    note: fresh, chopped
+    grams: 3
+    milliliters: 44.3604
+    fdcId: 172233
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 large clove garlic
+    group: Optional for the tahini yogurt sauce
+    quantity: 1
+    unit: large
+    item: clove garlic
+    grams: 3
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp honey
+    group: Optional for the tahini yogurt sauce
+    quantity: 1
+    unit: tsp
+    item: honey
+    grams: 7.1
+    milliliters: 4.92892
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 679
+    energyKj: 2841
+    protein_g: 29.1
+    fat_g: 19.6
+    satFat_g: 2.6
+    carbs_g: 104.7
+    fiber_g: 15.2
+    sugar_g: 13.5
+    sodium_mg: 37
+    availableCarb_g: 89.5
+  glycemic:
+    gi: 44
+    gl: 39
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 84
+  nutriScore:
+    grade: A
+    points: -1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.5
+  balance:
+    score: 7
+    band: high
+    nrf: 51.3
+    nr: 54.5
+    lim: 3.2
+    penalties:
+      satFat: 1.9
+      freeSugar: 1
+      sodium: 0.2
+    coverage: 1
+    energySources:
+      - name: "quinoa"
+        pct: 42
+      - name: "green lentils"
+        pct: 25
+      - name: "tahini"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 128
+    copper: 124
+    vitC: 83
+    thiamin: 64
+    folate: 62
+    magnesium: 53
+    phosphorus: 51
+    vitB6: 47
+    zinc: 46
+    iron: 43
+    riboflavin: 34
+    potassium: 29
+    vitE: 28
+    niacin: 26
+    pantothenicAcid: 26
+    choline: 21
+    vitK: 17
+    selenium: 14
+    calcium: 12
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 9.817
+    ratios:
+      oligos: 7.858
+      fructose: 3.625
+      polyols: 0.293
+      lactose: 0
+    perServing:
+      fructan_g: 1.117
+      gos_g: 0.948
+      excessFructose_g: 0.544
+      lactose_g: 0
+      sorbitol_g: 0.042
+      mannitol_g: 0.075
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Simmer the lentils in plenty of water until just al dente, then drain well; overcooked lentils will not crisp.
+2. Heat the oven to 200°C. Toss the lentils with the olive oil, paprika and garlic powder, spread them thinly on one or two lined trays and roast for about 25–30 minutes, stirring once, until crunchy.
+3. Cook the quinoa in broth or water on the stove, in a rice cooker or an Instant Pot, then fluff it with a fork.
+4. For the chutney, warm the oil in a medium frying pan over medium heat and toast the mustard seeds for about a minute, until they pop, then add the cumin seeds for 30 seconds. Stir in the chilies, ginger and garlic, then the tomatoes, turmeric, chili powder and pepper, and simmer for about 15 minutes, until jammy. Finish with the lemon juice and honey. Stirring the turmeric in at the end instead gives a stronger flavour.
+5. For the sauce, whisk the yogurt, tahini, lemon zest and juice, dill, grated garlic and honey, thinning with a little water.
+6. Serve the quinoa topped with the lentils, chutney and a spoonful of the sauce. Pickled carrots or red onions make a good tangy addition; plain cashew yogurt can stand in for the sauce.

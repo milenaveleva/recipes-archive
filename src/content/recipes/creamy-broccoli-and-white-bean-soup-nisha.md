@@ -1,0 +1,268 @@
+---
+title: Creamy Broccoli and White Bean Soup
+description: A green broccoli soup blended with white beans, peas, hemp seeds and nutritional yeast, then finished with lightly cooked florets, lemon and chives.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2026/02/vegan-broccoli-soup-feature.jpg
+imageAlt: Creamy Broccoli and White Bean Soup
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/vegan-broccoli-soup/
+  kcalPerServing: 334
+author: Nisha Melvani
+servings: 3
+prepTime: PT10M
+cookTime: PT25M
+totalTime: PT35M
+cuisine: American
+course: Soup
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 2 medium heads broccoli
+    quantity: 2
+    unit: medium
+    item: heads broccoli
+    grams: 600
+    fdcId: 170379
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 large yellow onion, chopped
+    quantity: 1
+    unit: large
+    item: yellow onion
+    note: chopped
+    grams: 143
+    fdcId: 91000344
+    matchConfidence: high
+    cooking: fried
+  - raw: 5 cloves garlic, minced
+    quantity: 5
+    unit: cloves
+    item: garlic
+    note: minced
+    grams: 15
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 3/4 tsp mustard seeds
+    quantity: 0.75
+    unit: tsp
+    item: mustard seeds
+    grams: 1.6
+    milliliters: 3.69669
+    fdcId: 170929
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1/2 tsp black pepper
+    quantity: 0.5
+    unit: tsp
+    item: black pepper
+    grams: 1.1
+    milliliters: 2.46446
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tsp red pepper flakes
+    quantity: 1
+    unit: tsp
+    item: red pepper flakes
+    grams: 1.8
+    milliliters: 4.92892
+    fdcId: 170932
+    matchConfidence: high
+    cooking: fried
+  - raw: 960 ml vegetable broth
+    quantity: 960
+    unit: ml
+    item: vegetable broth
+    grams: 896.7
+    milliliters: 960
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 90 g white beans, dry
+    quantity: 90
+    unit: g
+    item: white beans
+    note: dry
+    grams: 90
+    fdcId: 175202
+    matchConfidence: high
+    cooking: boiled
+  - raw: 100 g frozen green peas
+    quantity: 100
+    unit: g
+    item: frozen green peas
+    grams: 100
+    fdcId: 170419
+    matchConfidence: high
+    cooking: boiled
+  - raw: 30 g hemp seeds, hulled
+    quantity: 30
+    unit: g
+    item: hemp seeds
+    note: hulled
+    grams: 30
+    fdcId: 170148
+    matchConfidence: high
+    cooking: boiled
+  - raw: 3 tbsp nutritional yeast
+    quantity: 3
+    unit: tbsp
+    item: nutritional yeast
+    grams: 12
+    milliliters: 44.3604
+    fdcId: 82011009
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 30 ml lemon juice
+    quantity: 30
+    unit: ml
+    item: lemon juice
+    grams: 30.9
+    milliliters: 30
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 16 g chives, fresh, chopped
+    quantity: 16
+    unit: g
+    item: chives
+    note: fresh, chopped
+    grams: 16
+    fdcId: 169994
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 304
+    energyKj: 1272
+    protein_g: 20.7
+    fat_g: 6.8
+    satFat_g: 0.9
+    carbs_g: 49
+    fiber_g: 14.6
+    sugar_g: 10.8
+    sodium_mg: 958
+    availableCarb_g: 33.6
+  glycemic:
+    gi: 31
+    gl: 10
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 49
+  nutriScore:
+    grade: A
+    points: -1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.8
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.4
+  balance:
+    score: 9
+    band: excellent
+    nrf: 120.6
+    nr: 136.5
+    lim: 15.8
+    penalties:
+      satFat: 1.5
+      freeSugar: 0.6
+      sodium: 13.7
+    coverage: 1
+    energySources:
+      - name: "white beans"
+        pct: 30
+      - name: "heads broccoli"
+        pct: 22
+      - name: "hemp seeds"
+        pct: 18
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 183
+    vitK: 173
+    manganese: 92
+    thiamin: 77
+    copper: 67
+    folate: 50
+    magnesium: 42
+    vitB6: 38
+    phosphorus: 38
+    riboflavin: 34
+    zinc: 34
+    potassium: 29
+    pantothenicAcid: 28
+    iron: 26
+    niacin: 25
+    selenium: 20
+    vitA: 14
+    calcium: 14
+    vitE: 13
+    choline: 13
+  processing:
+    minimallyProcessedPct: 95.1
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 26.394
+    ratios:
+      oligos: 22.295
+      fructose: 3.759
+      polyols: 4.012
+      lactose: 0.427
+    perServing:
+      fructan_g: 3.871
+      gos_g: 0.875
+      excessFructose_g: 0.564
+      lactose_g: 0.427
+      sorbitol_g: 0.802
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Soak the white beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
+2. Cut the florets away from the broccoli stems. Chop the florets finely and set them aside, and chop the stems.
+3. Heat a splash of broth or oil in a large pot over medium heat and cook the onion for about 5 minutes, until soft. Add the garlic, mustard seeds, red pepper flakes and black pepper and stir for a minute.
+4. Add the chopped stems and the broth, bring to a simmer, cover and cook for about 12 minutes, until the stems are tender.
+5. Add three quarters of the florets with the beans, peas, hemp seeds and nutritional yeast and heat for about 3 minutes. Blend until smooth with a stick blender or in batches, thinning with more broth if you like.
+6. Stir in the rest of the florets and simmer uncovered for 5 minutes, until just tender and still bright green. Take off the heat and add the lemon juice.
+7. Season with pepper and serve scattered with chives.
+8. For an even creamier soup, blend in about 70 g soaked cashews.

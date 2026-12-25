@@ -1,0 +1,161 @@
+---
+title: Orzo Rice Pilaf
+description: A pilaf of toasted orzo and jasmine rice simmered in vegetable broth until fluffy.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2023/07/orzo-rice-featured.jpg
+imageAlt: Orzo Rice Pilaf
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/orzo-rice/
+  kcalPerServing: 155
+author: Nisha Melvani
+servings: 6
+cookTime: PT20M
+totalTime: PT20M
+cuisine: Middle Eastern
+course: Side Dish
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 1 tbsp olive oil
+    quantity: 1
+    unit: tbsp
+    item: olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 85 g whole-wheat orzo, dry
+    quantity: 85
+    unit: g
+    item: whole-wheat orzo
+    note: dry
+    grams: 85
+    fdcId: 169738
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 185 g brown jasmine rice, dry, rinsed
+    quantity: 185
+    unit: g
+    item: brown jasmine rice
+    note: dry, rinsed
+    grams: 185
+    fdcId: 169703
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 540 ml vegetable broth
+    quantity: 540
+    unit: ml
+    item: vegetable broth
+    grams: 504.4
+    milliliters: 540
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 187
+    energyKj: 783
+    protein_g: 4.5
+    fat_g: 3.7
+    satFat_g: 0.6
+    carbs_g: 34.7
+    fiber_g: 2.4
+    sugar_g: 1.1
+    sodium_mg: 251
+    availableCarb_g: 32.3
+  glycemic:
+    gi: 63
+    gl: 20
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 98
+  nutriScore:
+    grade: B
+    points: 2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.1
+    band: neutral
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 15.4
+    nr: 22.9
+    lim: 7.6
+    penalties:
+      satFat: 1.5
+      freeSugar: 0.2
+      sodium: 5.8
+    coverage: 1
+    energySources:
+      - name: "brown jasmine rice"
+        pct: 60
+      - name: "whole-wheat orzo"
+        pct: 27
+      - name: "olive oil"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 57
+    selenium: 30
+    niacin: 18
+    copper: 18
+    thiamin: 16
+    magnesium: 12
+    vitB6: 11
+    phosphorus: 11
+    zinc: 10
+  processing:
+    minimallyProcessedPct: 97.8
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.854
+    ratios:
+      oligos: 0.826
+      fructose: 0.057
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.151
+      gos_g: 0.031
+      excessFructose_g: 0.008
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Warm the olive oil in a medium saucepan or sauté pan over medium-high heat.
+2. Toast the orzo for about 4 minutes, stirring often, until evenly golden.
+3. Add the rice and stir for another minute.
+4. Pour in the broth, bring it to a simmer, then cover, turn the heat to low and cook until the broth is absorbed and the rice is tender; brown rice needs about 35 to 40 minutes and may want a splash more broth.
+5. Take the pan off the heat and leave it covered for 10 minutes so the last of the liquid is absorbed and the bottom releases.
+6. Uncover and fluff gently with a fork; too much stirring makes it gluey.
+7. It keeps in a sealed container in the fridge for up to 5 days. Reheat with a spoonful of water, or stir it into a hot curry or stew.

@@ -1,0 +1,229 @@
+---
+title: German Potato Salad
+description: Warm halved baby potatoes and green beans soaked in a sharp vinegar, Dijon and olive oil dressing with red onion, dill, basil and parsley.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2023/10/German-potato-salad-vegan-featured.jpg
+imageAlt: German Potato Salad
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/german-potato-salad-recipe-vegan/
+  kcalPerServing: 278
+author: Nisha Melvani
+servings: 5
+prepTime: PT10M
+cookTime: PT20M
+totalTime: PT30M
+cuisine: German
+course: Side Dish
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 1.13 kg red baby potatoes
+    quantity: 1.13
+    unit: kg
+    item: red baby potatoes
+    grams: 1130
+    fdcId: 170029
+    matchConfidence: high
+    cooking: boiled
+  - raw: 227 g green beans, cut into 4 cm pieces
+    quantity: 227
+    unit: g
+    item: green beans
+    note: cut into 4 cm pieces
+    grams: 227
+    fdcId: 169961
+    matchConfidence: high
+    cooking: boiled
+  - raw: 75 ml white wine vinegar
+    quantity: 75
+    unit: ml
+    item: white wine vinegar
+    grams: 75
+    milliliters: 75
+    fdcId: 82011220
+    matchConfidence: high
+    cooking: raw
+  - raw: 4 tbsp extra-virgin olive oil
+    quantity: 4
+    unit: tbsp
+    item: extra-virgin olive oil
+    grams: 54
+    milliliters: 59.1472
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tsp Dijon mustard
+    quantity: 2
+    unit: tsp
+    item: Dijon mustard
+    grams: 10
+    milliliters: 9.85784
+    fdcId: 82011013
+    matchConfidence: high
+    cooking: raw
+  - raw: 1/2 red onion, thinly sliced
+    quantity: 0.5
+    item: red onion
+    note: thinly sliced
+    grams: 98.5
+    fdcId: 89034234
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp dill, fresh, minced
+    quantity: 2
+    unit: tbsp
+    item: dill
+    note: fresh, minced
+    grams: 2
+    milliliters: 29.5736
+    fdcId: 172233
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp basil, fresh, minced
+    quantity: 2
+    unit: tbsp
+    item: basil
+    note: fresh, minced
+    grams: 5
+    milliliters: 29.5736
+    fdcId: 172232
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp parsley, fresh, minced
+    quantity: 2
+    unit: tbsp
+    item: parsley
+    note: fresh, minced
+    grams: 8
+    milliliters: 29.5736
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+  - raw: black pepper to taste
+    item: black pepper to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 282
+    energyKj: 1179
+    protein_g: 5.7
+    fat_g: 11.5
+    satFat_g: 1.6
+    carbs_g: 40.9
+    fiber_g: 5.7
+    sugar_g: 5.2
+    sodium_mg: 90
+    availableCarb_g: 35.2
+  glycemic:
+    gi: 69
+    gl: 24
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 91
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.6
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.09
+  balance:
+    score: 6
+    band: moderate
+    nrf: 41.2
+    nr: 45.5
+    lim: 4.3
+    penalties:
+      satFat: 2.9
+      freeSugar: 0
+      sodium: 1.4
+    coverage: 1
+    energySources:
+      - name: "red baby potatoes"
+        pct: 56
+      - name: "extra-virgin olive oil"
+        pct: 34
+      - name: "green beans"
+        pct: 5
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 51
+    copper: 37
+    vitB6: 26
+    vitC: 25
+    potassium: 23
+    manganese: 19
+    niacin: 18
+    thiamin: 15
+    magnesium: 15
+    iron: 14
+    phosphorus: 13
+    vitE: 12
+    folate: 12
+    pantothenicAcid: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 4.245
+    ratios:
+      oligos: 4.101
+      fructose: 0
+      polyols: 0.289
+      lactose: 0
+    perServing:
+      fructan_g: 0.772
+      gos_g: 0.048
+      excessFructose_g: 0
+      lactose_g: 0
+      sorbitol_g: 0.07
+      mannitol_g: 0.046
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Cover the potatoes with about 5 cm of water in a medium saucepan, bring to the boil over high heat and cook for about 20 minutes, until a fork slides in easily.
+2. Fill a medium bowl with iced water.
+3. Lift the potatoes out with a slotted spoon and cook the green beans in the same water until bright and just tender, then plunge them into the iced water and drain.
+4. Once the potatoes are cool enough to handle, halve them into a medium bowl and toss with 2 tbsp of the vinegar.
+5. Whisk the olive oil, mustard, the remaining 3 tbsp vinegar and black pepper in a small bowl.
+6. Add the beans and dressing to the potatoes and toss, then fold in the onion, dill, basil and parsley. Season with more pepper.
+7. Serve warm, at room temperature or cold.
+8. Crispy roasted chickpeas make a good topping.
+9. A little honey whisked into the dressing gives the sweet edge of a more traditional version.
+10. Refrigerate leftovers in a sealed container for up to 5 days.

@@ -1,0 +1,176 @@
+---
+title: Roasted Edamame
+description: Shelled edamame tossed with coconut aminos, garlic powder, paprika and chipotle and roasted until crisp, for snacking or topping bowls.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2024/10/roasted-edamame-featured.jpg
+imageAlt: Roasted Edamame
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/roasted-edamame/
+  kcalPerServing: 69
+author: Nisha Melvani
+servings: 3
+prepTime: PT5M
+cookTime: PT15M
+totalTime: PT20M
+cuisine: International
+course: Side Dish
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 150 g frozen shelled edamame
+    quantity: 150
+    unit: g
+    item: frozen shelled edamame
+    grams: 150
+    fdcId: 81006017
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp olive oil
+    quantity: 1
+    unit: tsp
+    item: olive oil
+    grams: 4.5
+    milliliters: 4.92892
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tbsp coconut aminos
+    quantity: 1
+    unit: tbsp
+    item: coconut aminos
+    grams: 18
+    milliliters: 14.7868
+    fdcId: 9000122
+    matchConfidence: medium
+    cooking: baked
+  - raw: ¾ tsp garlic powder
+    quantity: 0.75
+    unit: tsp
+    item: garlic powder
+    grams: 2.4
+    milliliters: 3.69669
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: baked
+  - raw: ¾ tsp paprika
+    quantity: 0.75
+    unit: tsp
+    item: paprika
+    grams: 1.7
+    milliliters: 3.69669
+    fdcId: 171329
+    matchConfidence: medium
+    cooking: baked
+  - raw: ½ tsp chipotle powder
+    quantity: 0.5
+    unit: tsp
+    item: chipotle powder
+    grams: 1.3
+    milliliters: 2.46446
+    fdcId: 9000109
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 94
+    energyKj: 393
+    protein_g: 6.8
+    fat_g: 4.4
+    satFat_g: 0.6
+    carbs_g: 8.4
+    fiber_g: 3.2
+    sugar_g: 3.7
+    sodium_mg: 191
+    availableCarb_g: 5.2
+  glycemic:
+    gi: 31
+    gl: 2
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: A
+    points: -4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.2
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.12
+  balance:
+    score: 7
+    band: high
+    nrf: 56.9
+    nr: 71.1
+    lim: 14.2
+    penalties:
+      satFat: 3.2
+      freeSugar: 2.1
+      sodium: 8.8
+    coverage: 1
+    energySources:
+      - name: "frozen shelled edamame"
+        pct: 67
+      - name: "olive oil"
+        pct: 14
+      - name: "coconut aminos"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    folate: 32
+    manganese: 23
+    copper: 19
+    vitK: 15
+    riboflavin: 11
+  processing:
+    minimallyProcessedPct: 87.6
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 3.264
+    ratios:
+      oligos: 2.768
+      fructose: 0.98
+      polyols: 0.011
+      lactose: 0
+    perServing:
+      fructan_g: 0.403
+      gos_g: 0.239
+      excessFructose_g: 0.147
+      lactose_g: 0
+      sorbitol_g: 0.002
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Heat the oven to 200°C.
+2. Thaw the edamame in a sieve under warm running water and drain them well.
+3. Spread them on a large nonstick or lined baking tray and toss with the olive oil, coconut aminos, garlic powder, paprika and chipotle powder.
+4. Roast for about 15 minutes, until golden. For extra crunch, put them under a hot grill for 2 more minutes, watching closely, or cook them in an air fryer at 190°C for about 10 minutes.
+5. The oil helps them crisp; without it, line the tray with baking paper or a silicone mat, and use tamari rather than coconut aminos, which burns more easily on a dry tray.
+6. Eat them warm or cold. To reheat, spread them on a lined tray and warm them at 190°C for about 10 minutes.

@@ -1,0 +1,247 @@
+---
+title: Tofu Bolognese
+description: Grated tofu baked with tamari and smoky spices until browned, then simmered in marinara and served over roasted spaghetti squash.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2026/12/tofu-bolognese-featured.jpg
+imageAlt: Tofu Bolognese
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/best-tofu-bolognese/
+  kcalPerServing: 333
+author: Nisha Melvani
+servings: 4
+prepTime: PT5M
+cookTime: PT25M
+totalTime: PT30M
+cuisine: Italian
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 400 g extra-firm tofu, pressed and grated
+    quantity: 400
+    unit: g
+    item: extra-firm tofu
+    note: pressed and grated
+    grams: 400
+    fdcId: 174290
+    matchConfidence: high
+    cooking: baked
+  - raw: 1½ tbsp low-sodium soy sauce
+    quantity: 1.5
+    unit: tbsp
+    item: low-sodium soy sauce
+    grams: 20.3
+    milliliters: 22.1802
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: baked
+  - raw: 3 tbsp nutritional yeast
+    quantity: 3
+    unit: tbsp
+    item: nutritional yeast
+    grams: 12
+    milliliters: 44.3604
+    fdcId: 82011009
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 ½ tsp chili powder
+    quantity: 1.5
+    unit: tsp
+    item: chili powder
+    grams: 4
+    milliliters: 7.39338
+    fdcId: 171319
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 ½ tsp smoked paprika
+    quantity: 1.5
+    unit: tsp
+    item: smoked paprika
+    grams: 3.5
+    milliliters: 7.39338
+    fdcId: 9000108
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 ½ tsp chipotle powder
+    quantity: 1.5
+    unit: tsp
+    item: chipotle powder
+    grams: 4
+    milliliters: 7.39338
+    fdcId: 9000109
+    matchConfidence: medium
+    cooking: baked
+  - raw: ¾ tsp garlic powder
+    quantity: 0.75
+    unit: tsp
+    item: garlic powder
+    grams: 2.4
+    milliliters: 3.69669
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 ½ tbsp olive oil
+    quantity: 1.5
+    unit: tbsp
+    item: olive oil
+    grams: 20.3
+    milliliters: 22.1802
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 medium spaghetti squash
+    quantity: 2
+    unit: medium
+    item: spaghetti squash
+    grams: 1500
+    fdcId: 169298
+    matchConfidence: high
+    cooking: baked
+  - raw: 680 g marinara sauce
+    quantity: 680
+    unit: g
+    item: marinara sauce
+    grams: 680
+    fdcId: 171597
+    matchConfidence: high
+    cooking: boiled
+  - raw: freshly ground black pepper to taste
+    item: freshly ground black pepper to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+  - raw: 24 g basil leaves, fresh, cut into ribbons
+    quantity: 24
+    unit: g
+    item: basil leaves
+    note: fresh, cut into ribbons
+    grams: 24
+    fdcId: 172232
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 356
+    energyKj: 1491
+    protein_g: 17.1
+    fat_g: 15.5
+    satFat_g: 2.4
+    carbs_g: 44.8
+    fiber_g: 11.5
+    sugar_g: 21.1
+    sodium_mg: 333
+    availableCarb_g: 33.3
+  glycemic:
+    gi: 30
+    gl: 10
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: A
+    points: -3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.2
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.1
+  balance:
+    score: 7
+    band: high
+    nrf: 63.1
+    nr: 74.2
+    lim: 11.1
+    penalties:
+      satFat: 3.4
+      freeSugar: 3.6
+      sodium: 4.1
+    coverage: 1
+    energySources:
+      - name: "spaghetti squash"
+        pct: 33
+      - name: "marinara sauce"
+        pct: 24
+      - name: "extra-firm tofu"
+        pct: 23
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    niacin: 70
+    manganese: 70
+    copper: 61
+    vitK: 51
+    vitB6: 49
+    thiamin: 48
+    pantothenicAcid: 46
+    vitE: 40
+    calcium: 34
+    iron: 30
+    magnesium: 30
+    selenium: 30
+    potassium: 26
+    folate: 25
+    riboflavin: 23
+    zinc: 23
+    phosphorus: 21
+    choline: 17
+    vitA: 16
+    vitC: 13
+  processing:
+    minimallyProcessedPct: 51.6
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 18.05
+    ratios:
+      oligos: 5.449
+      fructose: 0.367
+      polyols: 14.958
+      lactose: 0
+    perServing:
+      fructan_g: 1.071
+      gos_g: 0.183
+      excessFructose_g: 0.055
+      lactose_g: 0
+      sorbitol_g: 0.007
+      mannitol_g: 2.984
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Heat the oven to 200°C and line a large baking tray with baking paper (or heat an air fryer to 190°C for the tofu).
+2. Halve the squash lengthways, scoop out the seeds and roast the halves cut side down on a separate tray for 40–50 minutes, until the flesh pulls into strands with a fork.
+3. Put the grated tofu in a bowl. Stir the tamari, nutritional yeast, chili powder, smoked paprika, chipotle, garlic powder and olive oil together, pour it over the tofu and rub it in with your hands until every crumb is coated.
+4. Spread the tofu thinly on the lined tray and bake for 15 minutes, toss, then bake about 10 minutes more until browned; finish under the grill for 2 minutes to crisp.
+5. Warm the marinara in a large saucepan over medium heat until it simmers, stir in the tofu and simmer for 5 minutes.
+6. Spoon the sauce over the squash halves, season with pepper and scatter with basil.
+7. Use a large tray, or two, and keep the tofu in a shallow layer so it browns rather than steams.
+8. For a meatier sauce, use 600 g tofu and increase the seasonings by half, keeping the marinara the same.
+9. The sauce keeps for 5 days in the fridge or 3 months frozen.

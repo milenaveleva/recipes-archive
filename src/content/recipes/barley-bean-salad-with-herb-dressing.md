@@ -1,0 +1,301 @@
+---
+title: Barley Bean Salad with Herb Dressing
+description: Pearl barley, beans and lentils tossed with kale, carrot and shallot in a blended miso, lemon and fresh herb dressing.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2025/07/protein-barley-salad-featured.jpg
+imageAlt: Barley Bean Salad with Herb Dressing
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/protein-barley-salad/
+  kcalPerServing: 320
+author: Nisha Melvani
+servings: 3
+prepTime: PT30M
+cookTime: PT25M
+totalTime: PT55M
+cuisine: Mediterranean
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 67 g pearl barley, dry
+    quantity: 67
+    unit: g
+    item: pearl barley
+    note: dry
+    grams: 67
+    fdcId: 84000379
+    matchConfidence: high
+    cooking: boiled
+  - raw: 56 g black beans, dry
+    quantity: 56
+    unit: g
+    item: black beans
+    note: dry
+    grams: 56
+    fdcId: 175186
+    matchConfidence: high
+    cooking: boiled
+  - raw: 66 g French lentils, dry
+    quantity: 66
+    unit: g
+    item: French lentils
+    note: dry
+    grams: 66
+    fdcId: 172420
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 32 g kale, finely chopped
+    quantity: 32
+    unit: g
+    item: kale
+    note: finely chopped
+    grams: 32
+    fdcId: 168421
+    matchConfidence: high
+    cooking: raw
+  - raw: 55 g carrot, grated
+    quantity: 55
+    unit: g
+    item: carrot
+    note: grated
+    grams: 55
+    fdcId: 170393
+    matchConfidence: high
+    cooking: raw
+  - raw: 40 g shallots, finely chopped
+    quantity: 40
+    unit: g
+    item: shallots
+    note: finely chopped
+    grams: 40
+    fdcId: 170499
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp chopped parsley
+    quantity: 2
+    unit: tbsp
+    item: chopped parsley
+    grams: 8
+    milliliters: 29.5736
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp pumpkin seeds
+    quantity: 2
+    unit: tbsp
+    item: pumpkin seeds
+    grams: 16
+    milliliters: 29.5736
+    fdcId: 170556
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp white miso
+    group: For the Herb Dressing
+    quantity: 1
+    unit: tbsp
+    item: white miso
+    grams: 17
+    milliliters: 14.7868
+    fdcId: 81017044
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 ml lemon juice
+    group: For the Herb Dressing
+    quantity: 30
+    unit: ml
+    item: lemon juice
+    grams: 30.9
+    milliliters: 30
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp honey
+    group: For the Herb Dressing
+    quantity: 1
+    unit: tsp
+    item: honey
+    grams: 7.1
+    milliliters: 4.92892
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp Dijon mustard
+    group: For the Herb Dressing
+    quantity: 1
+    unit: tsp
+    item: Dijon mustard
+    grams: 5
+    milliliters: 4.92892
+    fdcId: 82011013
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 clove garlic
+    group: For the Herb Dressing
+    quantity: 1
+    unit: clove
+    item: garlic
+    grams: 3
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 g parsley
+    group: For the Herb Dressing
+    quantity: 30
+    unit: g
+    item: parsley
+    grams: 30
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+  - raw: 6 g basil
+    group: For the Herb Dressing
+    quantity: 6
+    unit: g
+    item: basil
+    grams: 6
+    fdcId: 172232
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp water
+    group: For the Herb Dressing
+    quantity: 2
+    unit: tbsp
+    item: water
+    grams: 29.6
+    milliliters: 29.5736
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 295
+    energyKj: 1235
+    protein_g: 15.3
+    fat_g: 4
+    satFat_g: 0.7
+    carbs_g: 53.3
+    fiber_g: 9.6
+    sugar_g: 5.9
+    sodium_mg: 204
+    availableCarb_g: 43.7
+  glycemic:
+    gi: 46
+    gl: 20
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 34
+  nutriScore:
+    grade: A
+    points: -3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.5
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.12
+  balance:
+    score: 7
+    band: high
+    nrf: 63.1
+    nr: 68.8
+    lim: 5.7
+    penalties:
+      satFat: 1.2
+      freeSugar: 1.5
+      sodium: 3
+    coverage: 1
+    energySources:
+      - name: "French lentils"
+        pct: 26
+      - name: "pearl barley"
+        pct: 25
+      - name: "black beans"
+        pct: 21
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 219
+    manganese: 53
+    copper: 51
+    vitC: 35
+    folate: 32
+    vitA: 27
+    iron: 27
+    thiamin: 26
+    magnesium: 23
+    phosphorus: 22
+    niacin: 19
+    zinc: 18
+    vitB6: 17
+    potassium: 14
+    pantothenicAcid: 13
+    riboflavin: 11
+    selenium: 10
+  processing:
+    minimallyProcessedPct: 96
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 12.889
+    ratios:
+      oligos: 11.985
+      fructose: 1.58
+      polyols: 0.228
+      lactose: 0
+    perServing:
+      fructan_g: 2.352
+      gos_g: 0.497
+      excessFructose_g: 0.237
+      lactose_g: 0
+      sorbitol_g: 0.009
+      mannitol_g: 0.037
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Soak the black beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
+2. Simmer the French lentils in plenty of water until tender, about 20–30 minutes; drain.
+3. Simmer the barley as the packet directs until tender, drain it and let it cool.
+4. Rinse and drain the beans and lentils if they come from a can.
+5. In a large bowl, combine the barley, beans, lentils, kale, carrot, shallots and chopped parsley.
+6. Blend the miso, lemon juice, honey, mustard, garlic, parsley, basil and water until smooth, adding a little more water if it is too thick. Season with more lemon to taste.
+7. Pour the dressing over the salad, toss well and stir in the pumpkin seeds.
+8. Serve at room temperature or chilled.
+9. Any cooked beans work, alone or mixed: edamame, chickpeas, kidney or black beans. Rubbing the kale with a little lemon juice or olive oil, or steaming it briefly, makes it more tender.
+10. For a creamier dressing, blend in 1 tbsp olive oil at the end. The dressing is worth doubling to keep some for other meals.

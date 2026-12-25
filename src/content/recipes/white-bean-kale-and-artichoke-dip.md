@@ -1,0 +1,243 @@
+---
+title: White Bean, Kale and Artichoke Dip
+description: A thick, creamy dip of boiled cashews, white beans, sautéed kale and marinated artichoke hearts sharpened with lemon and garlic.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2024/07/dairy-free-cream-cheese-protein-featured.jpg
+imageAlt: White Bean, Kale and Artichoke Dip
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/high-protein-vegan-artichoke-dip/
+  kcalPerServing: 377
+author: Nisha Melvani
+servings: 5
+prepTime: PT10M
+cookTime: PT5M
+totalTime: PT15M
+cuisine: American
+course: Appetizer
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 140 g cashews, raw
+    quantity: 140
+    unit: g
+    item: cashews
+    note: raw
+    grams: 140
+    fdcId: 170162
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp olive oil
+    quantity: 1
+    unit: tsp
+    item: olive oil
+    grams: 4.5
+    milliliters: 4.92892
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 340 g kale, stems and leaves chopped
+    quantity: 340
+    unit: g
+    item: kale
+    note: stems and leaves chopped
+    grams: 340
+    fdcId: 168421
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tsp mustard powder
+    quantity: 1
+    unit: tsp
+    item: mustard powder
+    grams: 2.5
+    milliliters: 4.92892
+    fdcId: 84005972
+    matchConfidence: medium
+    cooking: raw
+  - raw: 163 g white beans, dry
+    quantity: 163
+    unit: g
+    item: white beans
+    note: dry
+    grams: 163
+    fdcId: 175202
+    matchConfidence: high
+    cooking: boiled
+  - raw: 340 g marinated artichoke hearts
+    quantity: 340
+    unit: g
+    item: marinated artichoke hearts
+    grams: 340
+    fdcId: 87006298
+    matchConfidence: medium
+    cooking: raw
+  - raw: 5 cloves garlic
+    quantity: 5
+    unit: cloves
+    item: garlic
+    grams: 15
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: 15 g nutritional yeast
+    quantity: 15
+    unit: g
+    item: nutritional yeast
+    grams: 15
+    fdcId: 82011009
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp lemon zest
+    quantity: 1
+    unit: tsp
+    item: lemon zest
+    grams: 4.4
+    milliliters: 4.92892
+    fdcId: 169103
+    matchConfidence: high
+    cooking: raw
+  - raw: 90 ml lemon juice
+    quantity: 90
+    unit: ml
+    item: lemon juice
+    grams: 92.8
+    milliliters: 90
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: pepper, to taste
+    item: pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 386
+    energyKj: 1617
+    protein_g: 18
+    fat_g: 20.1
+    satFat_g: 2.9
+    carbs_g: 42.7
+    fiber_g: 12.4
+    sugar_g: 4.2
+    sodium_mg: 95
+    availableCarb_g: 30.2
+  glycemic:
+    gi: 27
+    gl: 8
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 74
+  nutriScore:
+    grade: A
+    points: -7
+    category: general
+    version: "2023"
+    coverage: 0.75
+  inflammation:
+    score: -1.4
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.22
+  balance:
+    score: 8
+    band: high
+    nrf: 69.4
+    nr: 74.6
+    lim: 5.2
+    penalties:
+      satFat: 3.8
+      freeSugar: 0.3
+      sodium: 1.1
+    coverage: 1
+    energySources:
+      - name: "cashews"
+        pct: 40
+      - name: "white beans"
+        pct: 26
+      - name: "marinated artichoke hearts"
+        pct: 21
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 231
+    copper: 98
+    manganese: 77
+    vitC: 62
+    thiamin: 52
+    magnesium: 44
+    folate: 31
+    iron: 29
+    zinc: 29
+    phosphorus: 26
+    riboflavin: 24
+    potassium: 23
+    vitB6: 21
+    selenium: 21
+    vitA: 18
+    calcium: 17
+    vitE: 16
+    pantothenicAcid: 16
+    niacin: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 70.412
+    ratios:
+      oligos: 70.08
+      fructose: 0.384
+      polyols: 0.281
+      lactose: 0
+    perServing:
+      fructan_g: 10.752
+      gos_g: 3.834
+      excessFructose_g: 0.058
+      lactose_g: 0
+      sorbitol_g: 0.056
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Soak the white beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
+2. Put the cashews in a small pan, cover them with about 5 cm of water and boil them gently for 10 minutes, then leave them in their water.
+3. Warm the olive oil in a large frying pan over medium-high heat. Cook the chopped kale stems for about 3 minutes, then add the leaves and cook for 2 minutes more until wilted. Take the pan off the heat and stir in the mustard powder.
+4. Drain the cashews, saving their cooking water, and pulse them in a food processor until finely ground, adding a spoonful of the cooking water at a time and scraping down the sides until they turn into a paste.
+5. Add the kale, beans, artichoke hearts, garlic, nutritional yeast, lemon zest and lemon juice and blend until nearly smooth, loosening with the saved artichoke liquid until it is as thick as you like. Season with pepper.
+6. It also makes a good spread for toast, bagels or sandwiches.

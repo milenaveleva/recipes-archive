@@ -1,0 +1,180 @@
+---
+title: Japanese Sesame Dressing
+description: A creamy, nutty dressing of freshly toasted and ground sesame seeds mixed with rice vinegar, soy sauce, mustard and a touch of sriracha.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2024/01/japanese-sesame-dressing-featured.jpg
+imageAlt: Japanese Sesame Dressing
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/japanese-sesame-dressing/
+  kcalPerServing: 112
+author: Nisha Melvani
+servings: 3
+cookTime: PT5M
+totalTime: PT5M
+cuisine: Japanese
+course: Sauce
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 27 g white sesame seeds
+    quantity: 27
+    unit: g
+    item: white sesame seeds
+    grams: 27
+    fdcId: 169412
+    matchConfidence: medium
+    cooking: fried
+  - raw: 2 tbsp Greek yogurt
+    quantity: 2
+    unit: tbsp
+    item: Greek yogurt
+    grams: 30
+    milliliters: 29.5736
+    fdcId: 171304
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tbsp unseasoned rice vinegar
+    quantity: 2
+    unit: tbsp
+    item: unseasoned rice vinegar
+    grams: 30
+    milliliters: 29.5736
+    fdcId: 173469
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 1/2 tbsp low-sodium soy sauce
+    quantity: 1.5
+    unit: tbsp
+    item: low-sodium soy sauce
+    grams: 20.3
+    milliliters: 22.1802
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp honey
+    quantity: 1
+    unit: tsp
+    item: honey
+    grams: 7.1
+    milliliters: 4.92892
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp whole-grain mustard
+    quantity: 1
+    unit: tsp
+    item: whole-grain mustard
+    grams: 5
+    milliliters: 4.92892
+    fdcId: 172234
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp sriracha
+    quantity: 1
+    unit: tsp
+    item: sriracha
+    grams: 6.5
+    milliliters: 4.92892
+    fdcId: 171186
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 83
+    energyKj: 346
+    protein_g: 3.5
+    fat_g: 6.1
+    satFat_g: 1.1
+    carbs_g: 4.4
+    fiber_g: 1.2
+    sugar_g: 2.8
+    sodium_mg: 316
+    availableCarb_g: 3.2
+  glycemic:
+    gi: 38
+    gl: 1
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 64
+  nutriScore:
+    grade: D
+    points: 14
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.2
+    band: neutral
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 9.1
+    nr: 37.5
+    lim: 28.4
+    penalties:
+      satFat: 6.4
+      freeSugar: 5.3
+      sodium: 16.6
+    coverage: 1
+    energySources:
+      - name: "white sesame seeds"
+        pct: 69
+      - name: "Greek yogurt"
+        pct: 12
+      - name: "honey"
+        pct: 9
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 15
+    manganese: 10
+  processing:
+    minimallyProcessedPct: 91.7
+    ultraProcessedPct: 2.4
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.647
+    ratios:
+      oligos: 0.698
+      fructose: 1.167
+      polyols: 0
+      lactose: 0.261
+    perServing:
+      fructan_g: 0.105
+      gos_g: 0.096
+      excessFructose_g: 0.175
+      lactose_g: 0.261
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Toast the sesame seeds in a dry frying pan over low heat for about 3 minutes, stirring, until lightly coloured and the first few begin to pop.
+2. Grind them smooth with a mortar and pestle, a coffee grinder or a pepper mill.
+3. Mix the Greek yogurt, rice vinegar, soy sauce, honey, mustard and sriracha in a bowl, then stir in the ground sesame a tablespoon at a time until it tastes and pours the way you like.
+4. A small batch is easiest to grind in a mortar or in a sealed bag with a rolling pin; a food processor only works for larger amounts.
+5. Ground toasted sesame keeps for 3 months in a cool cupboard or 6 months in the fridge, which turns this into a one-minute dressing.
+6. The dressing keeps for a week in a sealed jar in the fridge; without the Greek yogurt it lasts 2 to 3 weeks, and you can stir it in just before serving.

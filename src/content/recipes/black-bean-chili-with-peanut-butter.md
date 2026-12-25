@@ -1,0 +1,266 @@
+---
+title: Black Bean Chili with Peanut Butter
+description: A short-ingredient black bean chili simmered with tomatoes, garlic and dried herbs, made rich and thick by stirring in peanut butter at the end.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2024/12/black-bean-chili-featured.jpg
+imageAlt: Black Bean Chili with Peanut Butter
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/almond-butter-black-bean-chili-plantain-fritters/
+  kcalPerServing: 437
+author: Nisha Melvani
+servings: 4
+prepTime: PT5M
+cookTime: PT20M
+totalTime: PT25M
+cuisine: Mexican
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 411 g canned diced tomatoes, with juice
+    group: For the chili
+    quantity: 411
+    unit: g
+    item: canned diced tomatoes
+    note: with juice
+    grams: 411
+    fdcId: 333281
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 3 cloves garlic, minced
+    group: For the chili
+    quantity: 3
+    unit: cloves
+    item: garlic
+    note: minced
+    grams: 9
+    fdcId: 169230
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 bay leaves
+    group: For the chili
+    quantity: 2
+    item: bay leaves
+    fdcId: 170917
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: ½ tsp dried oregano
+    group: For the chili
+    quantity: 0.5
+    unit: tsp
+    item: dried oregano
+    grams: 0.5
+    milliliters: 2.46446
+    fdcId: 171328
+    matchConfidence: medium
+    cooking: boiled
+  - raw: ½ tsp dried thyme
+    group: For the chili
+    quantity: 0.5
+    unit: tsp
+    item: dried thyme
+    grams: 0.5
+    milliliters: 2.46446
+    fdcId: 170938
+    matchConfidence: medium
+    cooking: boiled
+  - raw: ½ tsp cayenne pepper
+    group: For the chili
+    quantity: 0.5
+    unit: tsp
+    item: cayenne pepper
+    grams: 0.9
+    milliliters: 2.46446
+    fdcId: 170932
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp chili powder
+    group: For the chili
+    quantity: 1
+    unit: tsp
+    item: chili powder
+    grams: 2.7
+    milliliters: 4.92892
+    fdcId: 171319
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp garlic powder
+    group: For the chili
+    quantity: 1
+    unit: tsp
+    item: garlic powder
+    grams: 3.2
+    milliliters: 4.92892
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 131 g black beans, dry
+    group: For the chili
+    quantity: 131
+    unit: g
+    item: black beans
+    note: dry
+    grams: 131
+    fdcId: 175186
+    matchConfidence: high
+    cooking: boiled
+  - raw: 86 g smooth peanut butter
+    group: For the chili
+    quantity: 86
+    unit: g
+    item: smooth peanut butter
+    grams: 86
+    fdcId: 172470
+    matchConfidence: medium
+    cooking: boiled
+  - raw: black pepper, to taste
+    group: For the chili
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tbsp lime juice
+    group: Optional for serving
+    quantity: 1
+    unit: tbsp
+    item: lime juice
+    grams: 15.1
+    milliliters: 14.7868
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+  - raw: 4 g cilantro, fresh, chopped
+    group: Optional for serving
+    quantity: 4
+    unit: g
+    item: cilantro
+    note: fresh, chopped
+    grams: 4
+    fdcId: 169997
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 269
+    energyKj: 1124
+    protein_g: 13.1
+    fat_g: 12
+    satFat_g: 2.3
+    carbs_g: 31.2
+    fiber_g: 6.8
+    sugar_g: 6.2
+    sodium_mg: 153
+    availableCarb_g: 24.4
+  glycemic:
+    gi: 37
+    gl: 9
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: A
+    points: -6
+    category: general
+    version: "2023"
+    coverage: 0.52
+  inflammation:
+    score: -0.6
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.25
+  balance:
+    score: 5
+    band: moderate
+    nrf: 39.4
+    nr: 50.2
+    lim: 10.8
+    penalties:
+      satFat: 8.3
+      freeSugar: 0
+      sodium: 2.5
+    coverage: 0.52
+    energySources:
+      - name: "smooth peanut butter"
+        pct: 48
+      - name: "black beans"
+        pct: 41
+      - name: "canned diced tomatoes"
+        pct: 7
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 42
+    manganese: 37
+    folate: 21
+    magnesium: 21
+    niacin: 20
+    iron: 20
+    thiamin: 18
+    phosphorus: 18
+    vitE: 16
+    potassium: 15
+    vitB6: 13
+    zinc: 13
+  processing:
+    minimallyProcessedPct: 93.1
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 7.048
+    ratios:
+      oligos: 6.961
+      fructose: 0.156
+      polyols: 0.018
+      lactose: 0
+    perServing:
+      fructan_g: 1.292
+      gos_g: 0.394
+      excessFructose_g: 0.023
+      lactose_g: 0
+      sorbitol_g: 0.004
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Soak the black beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
+2. Tip the tomatoes into a medium saucepan with the garlic, bay leaves and 120 ml water. Bring to a simmer over medium-high heat, then lower the heat to medium-low.
+3. Add the cayenne, chili powder, garlic powder, oregano and thyme, cover and let it bubble gently for 15 minutes. Keeping the lid on stops it reducing too much; add water or vegetable broth if it gets thick.
+4. Add the beans and cook, covered, for 5 minutes more, then fish out the bay leaves.
+5. Stir in the peanut butter until it melts into the sauce and the chili is hot through. Season with pepper.
+6. Serve with a squeeze of lime and the cilantro.
+7. Fire-roasted tomatoes give a deeper flavour; leave out the cayenne for a milder pot, and use vegetable broth in place of the water for more savour.
+8. For a nut-free chili, thicken it with flaxseed meal and some mashed beans instead of the peanut butter.
+9. Leftovers keep in a sealed container in the fridge for up to 5 days. Reheat on the hob or in the microwave, loosening with water or broth.

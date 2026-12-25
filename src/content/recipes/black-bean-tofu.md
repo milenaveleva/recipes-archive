@@ -1,0 +1,137 @@
+---
+title: Black Bean Tofu
+description: A soy-free, sliceable tofu made by blending briefly soaked black beans with water, cooking the purée until thick and glossy and letting it set overnight in the fridge.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2025/02/beans-tofu-featured.jpg
+imageAlt: Black Bean Tofu
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/soy-free-tofu/
+  kcalPerServing: 110
+author: Nisha Melvani
+servings: 6
+prepTime: PT23M
+cookTime: PT7M
+totalTime: PT30M
+cuisine: International
+course: Side Dish
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 194 g black beans, dry
+    quantity: 194
+    unit: g
+    item: black beans
+    note: dry
+    grams: 194
+    fdcId: 175186
+    matchConfidence: high
+    cooking: boiled
+  - raw: 840 ml water
+    quantity: 840
+    unit: ml
+    item: water
+    grams: 841.5
+    milliliters: 840
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 110
+    energyKj: 459
+    protein_g: 6.9
+    fat_g: 0.3
+    satFat_g: 0.1
+    carbs_g: 20.5
+    fiber_g: 5
+    sugar_g: 0.7
+    sodium_mg: 3
+    availableCarb_g: 15.4
+  glycemic:
+    gi: 37
+    gl: 6
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: A
+    points: -10
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 7
+    band: high
+    nrf: 58.3
+    nr: 58.7
+    lim: 0.4
+    penalties:
+      satFat: 0.3
+      freeSugar: 0
+      sodium: 0.1
+    coverage: 1
+    energySources:
+      - name: "black beans"
+        pct: 100
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 23
+    folate: 16
+    thiamin: 15
+    manganese: 14
+    iron: 13
+    phosphorus: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 2.522
+    ratios:
+      oligos: 2.522
+      fructose: 0
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.398
+      gos_g: 0.359
+      excessFructose_g: 0
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - Fineli Finnish food composition database Release 20 (THL)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Rinse the beans in a sieve and put them in a heatproof bowl. Cover with boiling water by about 4 cm and leave for 20 minutes until they swell a little, or soak them overnight in cool water in the fridge.
+2. Drain and rinse the beans, then blend them on high with the 840 ml water until there are no specks left at all.
+3. Pour the purée into a medium saucepan and cook over medium-high heat for about 7 minutes, whisking without stopping so no lumps form, until it is thick, glossy and comes away from the sides of the pan. Lower the heat if it catches.
+4. Straight away, pour it into two glass dishes of about 18 x 13 cm or one 23 cm square dish, no deeper than 4 cm, and smooth the top with a spatula or a gentle shake.
+5. Leave it to set uncovered in the fridge for at least 8 hours.
+6. Loosen the edges with a spatula, turn it out onto a board and cut it into slices or cubes. Eat it cold, or bake, pan-fry or stir-fry it like tofu.
+7. Navy or other white beans work as well. Avoid kidney beans, which need much longer cooking than this method gives.

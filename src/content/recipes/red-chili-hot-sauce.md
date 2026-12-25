@@ -1,0 +1,173 @@
+---
+title: Red Chili Hot Sauce
+description: A thin, fiery sauce of red chilies simmered in vinegar and blended with garlic, tomato paste and hemp hearts.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2024/12/hot-sauce-featured.jpg
+imageAlt: Red Chili Hot Sauce
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/hot-sauce/
+  kcalPerServing: 75
+author: Nisha Melvani
+servings: 10
+prepTime: PT10M
+cookTime: PT10M
+totalTime: PT20M
+cuisine: American
+course: Condiment
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 20 red chili peppers, halved
+    quantity: 20
+    item: red chili peppers
+    note: halved
+    grams: 240
+    fdcId: 170106
+    matchConfidence: high
+    cooking: boiled
+  - raw: 360 ml distilled white vinegar
+    quantity: 360
+    unit: ml
+    item: distilled white vinegar
+    grams: 362.8
+    milliliters: 360
+    fdcId: 172237
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 large cloves garlic
+    quantity: 2
+    unit: large
+    item: cloves garlic
+    grams: 6
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: 40 g hemp hearts
+    quantity: 40
+    unit: g
+    item: hemp hearts
+    grams: 40
+    fdcId: 170148
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tbsp tomato paste, no salt added
+    quantity: 2
+    unit: tbsp
+    item: tomato paste
+    note: no salt added
+    grams: 32
+    milliliters: 29.5736
+    fdcId: 170459
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 42
+    energyKj: 174
+    protein_g: 1.9
+    fat_g: 2.1
+    satFat_g: 0.2
+    carbs_g: 3.2
+    fiber_g: 0.7
+    sugar_g: 1.7
+    sodium_mg: 5
+    availableCarb_g: 2.6
+  glycemic:
+    gi: 49
+    gl: 1
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: A
+    points: -2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -2
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.04
+  balance:
+    score: 9
+    band: excellent
+    nrf: 134.6
+    nr: 137.9
+    lim: 3.4
+    penalties:
+      satFat: 2.4
+      freeSugar: 0.5
+      sodium: 0.5
+    coverage: 1
+    energySources:
+      - name: "hemp hearts"
+        pct: 53
+      - name: "red chili peppers"
+        pct: 23
+      - name: "distilled white vinegar"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 32
+    manganese: 17
+    copper: 12
+  processing:
+    minimallyProcessedPct: 93.7
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.876
+    ratios:
+      oligos: 0.762
+      fructose: 0.162
+      polyols: 0.063
+      lactose: 0.003
+    perServing:
+      fructan_g: 0.136
+      gos_g: 0.038
+      excessFructose_g: 0.024
+      lactose_g: 0.003
+      sorbitol_g: 0.013
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Trim the stems off the chilies and split them lengthwise.
+2. Simmer the chilies in the vinegar over low heat for 10 minutes, stirring now and then.
+3. Let it cool a little, then blend it with the garlic, hemp hearts and tomato paste until smooth.
+4. Wear gloves when cutting the chilies, or wash your hands well afterwards and keep them away from your eyes.
+5. For a milder sauce, scrape out the white pith and seeds before simmering.
+6. If using a stick blender, work in batches in a deep container so the hot sauce cannot splash.
+7. A spoonful of honey or a few soaked dates gives a sweet-hot version.

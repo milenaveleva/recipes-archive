@@ -1,0 +1,314 @@
+---
+title: Lentil, Kamut and Kale Salad with Tahini Dressing
+description: A make-ahead salad of French lentils and kamut with kale, red cabbage, spring onion, pumpkin and hemp seeds and capers, dressed with balsamic tahini.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2024/06/healthy-meal-prep-high-protein-salad-featured.jpg
+imageAlt: Lentil, Kamut and Kale Salad with Tahini Dressing
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/high-protein-meal-prep-salad/
+  kcalPerServing: 473
+author: Nisha Melvani
+servings: 6
+prepTime: PT13M
+cookTime: PT2M
+totalTime: PT15M
+cuisine: Mediterranean
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 192 g French green lentils, dry
+    quantity: 192
+    unit: g
+    item: French green lentils
+    note: dry
+    grams: 192
+    fdcId: 86001804
+    matchConfidence: high
+    cooking: boiled
+  - raw: 186 g khorasan wheat (kamut), dry
+    quantity: 186
+    unit: g
+    item: khorasan wheat (kamut)
+    note: dry
+    grams: 186
+    fdcId: 2710830
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 medium bunch kale, stems removed, chopped
+    quantity: 1
+    unit: medium
+    item: bunch kale
+    note: stems removed, chopped
+    grams: 200
+    fdcId: 168421
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1/2 medium red cabbage, chopped
+    quantity: 0.5
+    unit: medium
+    item: red cabbage
+    note: chopped
+    grams: 450
+    fdcId: 169977
+    matchConfidence: high
+    cooking: fried
+  - raw: 4 green onions, thinly sliced
+    quantity: 4
+    item: green onions
+    note: thinly sliced
+    grams: 100
+    fdcId: 170005
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tbsp extra virgin olive oil
+    quantity: 1
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 3 cloves garlic
+    quantity: 3
+    unit: cloves
+    item: garlic
+    grams: 9
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 43 g raw pumpkin seeds
+    quantity: 43
+    unit: g
+    item: raw pumpkin seeds
+    grams: 43
+    fdcId: 170556
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp hulled hemp seeds
+    quantity: 2
+    unit: tbsp
+    item: hulled hemp seeds
+    grams: 20
+    milliliters: 29.5736
+    fdcId: 170148
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 1/2 tbsp capers, rinsed
+    quantity: 1.5
+    unit: tbsp
+    item: capers
+    note: rinsed
+    grams: 13
+    milliliters: 22.1802
+    fdcId: 172238
+    matchConfidence: high
+    cooking: raw
+  - raw: 120 g tahini
+    group: For the dressing
+    quantity: 120
+    unit: g
+    item: tahini
+    grams: 120
+    fdcId: 169410
+    matchConfidence: medium
+    cooking: raw
+  - raw: 3 tbsp balsamic vinegar
+    group: For the dressing
+    quantity: 3
+    unit: tbsp
+    item: balsamic vinegar
+    grams: 48
+    milliliters: 44.3604
+    fdcId: 94975471
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tsp Dijon mustard
+    group: For the dressing
+    quantity: 2
+    unit: tsp
+    item: Dijon mustard
+    grams: 10
+    milliliters: 9.85784
+    fdcId: 82011013
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tsp honey
+    group: For the dressing
+    quantity: 2
+    unit: tsp
+    item: honey
+    grams: 14.1
+    milliliters: 9.85784
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp garlic powder
+    group: For the dressing
+    quantity: 1
+    unit: tsp
+    item: garlic powder
+    grams: 3.2
+    milliliters: 4.92892
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tsp dried marjoram
+    group: For the dressing
+    quantity: 2
+    unit: tsp
+    item: dried marjoram
+    grams: 1.1
+    milliliters: 9.85784
+    fdcId: 170928
+    matchConfidence: medium
+    cooking: raw
+  - raw: 90 ml cold water
+    group: For the dressing
+    quantity: 90
+    unit: ml
+    item: cold water
+    grams: 90.2
+    milliliters: 90
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 90 ml lemon juice
+    group: For the dressing
+    quantity: 90
+    unit: ml
+    item: lemon juice
+    grams: 92.8
+    milliliters: 90
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 461
+    energyKj: 1930
+    protein_g: 21.8
+    fat_g: 19.1
+    satFat_g: 2.6
+    carbs_g: 61.8
+    fiber_g: 17.3
+    sugar_g: 8.2
+    sodium_mg: 146
+    availableCarb_g: 44.6
+  glycemic:
+    gi: 44
+    gl: 20
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 4
+  nutriScore:
+    grade: A
+    points: -5
+    category: general
+    version: "2023"
+    coverage: 0.74
+  inflammation:
+    score: -1.2
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.18
+  balance:
+    score: 7
+    band: high
+    nrf: 62.1
+    nr: 68.6
+    lim: 6.5
+    penalties:
+      satFat: 3.8
+      freeSugar: 1.4
+      sodium: 1.4
+    coverage: 0.74
+    energySources:
+      - name: "tahini"
+        pct: 25
+      - name: "khorasan wheat (kamut)"
+        pct: 23
+      - name: "French green lentils"
+        pct: 21
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 166
+    manganese: 124
+    copper: 104
+    vitC: 72
+    thiamin: 49
+    phosphorus: 47
+    zinc: 44
+    magnesium: 43
+    iron: 35
+    vitB6: 34
+    niacin: 32
+    riboflavin: 26
+    folate: 22
+    potassium: 20
+    calcium: 18
+    vitA: 14
+    pantothenicAcid: 14
+  processing:
+    minimallyProcessedPct: 99.9
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 12.414
+    ratios:
+      oligos: 11.386
+      fructose: 1.664
+      polyols: 0.39
+      lactose: 0.002
+    perServing:
+      fructan_g: 2.002
+      gos_g: 0.732
+      excessFructose_g: 0.25
+      lactose_g: 0.002
+      sorbitol_g: 0.078
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Cook the lentils and the kamut in separate pans as their packets direct, until just tender. Drain them in a fine sieve, cool under cold running water and set aside.
+2. If you like the greens softened, put the kale, cabbage and spring onion in a large pan with the olive oil, press in the garlic and stir over low heat for about 3 minutes, just until some of the kale wilts. Otherwise leave them raw.
+3. Combine the greens, kamut, lentils, pumpkin seeds, hemp seeds and capers in a large bowl.
+4. Whisk the tahini, balsamic, mustard, honey, garlic powder and marjoram in a bowl or jar; it will seize and thicken. Loosen it with the cold water, 2 tbsp at a time, then add lemon juice to taste.
+5. Dress the salad when you serve it.

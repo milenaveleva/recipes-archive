@@ -1,0 +1,270 @@
+---
+title: Tofu and Cabbage Stir-Fry
+description: Grated extra-firm tofu fried until golden with savoy cabbage and garlic, then glossed with a soy, rice vinegar, ginger and sesame sauce.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2023/05/cabbage-stir-fry-featured.jpg
+imageAlt: Tofu and Cabbage Stir-Fry
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/cabbage-stir-fry-low-carb/
+  kcalPerServing: 331
+author: Nisha Melvani
+servings: 3
+prepTime: PT5M
+cookTime: PT10M
+totalTime: PT15M
+cuisine: Chinese
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 1 tsp olive oil
+    quantity: 1
+    unit: tsp
+    item: olive oil
+    grams: 4.5
+    milliliters: 4.92892
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 400 g extra-firm tofu
+    quantity: 400
+    unit: g
+    item: extra-firm tofu
+    grams: 400
+    fdcId: 172475
+    matchConfidence: high
+    cooking: fried
+  - raw: 450 g savoy cabbage, shredded
+    quantity: 450
+    unit: g
+    item: savoy cabbage
+    note: shredded
+    grams: 450
+    fdcId: 170388
+    matchConfidence: high
+    cooking: fried
+  - raw: 3 large cloves garlic, minced
+    quantity: 3
+    unit: large
+    item: cloves garlic
+    note: minced
+    grams: 9
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 60 ml low-sodium soy sauce
+    group: For the Easy Stir Fry Sauce
+    quantity: 60
+    unit: ml
+    item: low-sodium soy sauce
+    grams: 54.8
+    milliliters: 60
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: fried
+  - raw: 3 tbsp rice vinegar
+    group: For the Easy Stir Fry Sauce
+    quantity: 3
+    unit: tbsp
+    item: rice vinegar
+    grams: 45
+    milliliters: 44.3604
+    fdcId: 81017016
+    matchConfidence: high
+    cooking: fried
+  - raw: 4 tsp honey
+    group: For the Easy Stir Fry Sauce
+    quantity: 4
+    unit: tsp
+    item: honey
+    grams: 28.3
+    milliliters: 19.71568
+    fdcId: 169640
+    matchConfidence: high
+    cooking: fried
+  - raw: 4 g fresh ginger, grated
+    group: For the Easy Stir Fry Sauce
+    quantity: 4
+    unit: g
+    item: fresh ginger
+    note: grated
+    grams: 4
+    fdcId: 169231
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 tsp toasted sesame oil
+    group: For the Easy Stir Fry Sauce
+    quantity: 2
+    unit: tsp
+    item: toasted sesame oil
+    grams: 9.1
+    milliliters: 9.85784
+    fdcId: 171016
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 tsp hot sauce
+    group: For the Easy Stir Fry Sauce
+    quantity: 2
+    unit: tsp
+    item: hot sauce
+    grams: 13
+    milliliters: 9.85784
+    fdcId: 171186
+    matchConfidence: high
+    cooking: fried
+  - raw: 1/2 tsp ground white pepper
+    group: For the Easy Stir Fry Sauce
+    quantity: 0.5
+    unit: tsp
+    item: ground white pepper
+    grams: 1.2
+    milliliters: 2.46446
+    fdcId: 170933
+    matchConfidence: medium
+    cooking: fried
+  - raw: 2 tsp cornstarch
+    group: For the Easy Stir Fry Sauce
+    quantity: 2
+    unit: tsp
+    item: cornstarch
+    grams: 5.3
+    milliliters: 9.85784
+    fdcId: 169698
+    matchConfidence: high
+    cooking: fried
+  - raw: 4 scallions, thinly sliced
+    group: For the Easy Stir Fry Sauce
+    quantity: 4
+    item: scallions
+    note: thinly sliced
+    grams: 100
+    fdcId: 170005
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 346
+    energyKj: 1448
+    protein_g: 28.7
+    fat_g: 16.5
+    satFat_g: 2.4
+    carbs_g: 28.9
+    fiber_g: 9.1
+    sugar_g: 14.6
+    sodium_mg: 818
+    availableCarb_g: 19.6
+  glycemic:
+    gi: 29
+    gl: 6
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 39
+  nutriScore:
+    grade: A
+    points: -4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.27
+  balance:
+    score: 8
+    band: high
+    nrf: 73.1
+    nr: 91.5
+    lim: 18.5
+    penalties:
+      satFat: 3.4
+      freeSugar: 4.8
+      sodium: 10.3
+    coverage: 1
+    energySources:
+      - name: "extra-firm tofu"
+        pct: 55
+      - name: "savoy cabbage"
+        pct: 12
+      - name: "honey"
+        pct: 8
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 145
+    manganese: 94
+    calcium: 77
+    copper: 73
+    vitC: 53
+    selenium: 46
+    folate: 43
+    magnesium: 34
+    vitB6: 30
+    phosphorus: 30
+    thiamin: 29
+    iron: 28
+    zinc: 26
+    riboflavin: 20
+    potassium: 18
+    pantothenicAcid: 12
+    vitA: 10
+  processing:
+    minimallyProcessedPct: 40.3
+    ultraProcessedPct: 1.2
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 14.792
+    ratios:
+      oligos: 12.297
+      fructose: 4.015
+      polyols: 0.975
+      lactose: 0
+    perServing:
+      fructan_g: 2.29
+      gos_g: 0.291
+      excessFructose_g: 0.602
+      lactose_g: 0
+      sorbitol_g: 0.195
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. If using extra-firm tofu, press it for a short while to squeeze out some liquid, then pat it dry. Coarsely grate the block on the big holes of a box grater.
+2. Heat the olive oil in a large non-stick frying pan over medium-high heat. Fry the grated tofu for about 5 minutes, until it turns lightly golden, adding a splash of water if it catches.
+3. Add the cabbage and garlic and stir-fry for about 3 minutes, just until the cabbage wilts.
+4. While that cooks, stir together the soy sauce, rice vinegar, honey, ginger, sesame oil, hot sauce and white pepper. For a thicker sauce, mix the cornstarch with 4 tsp water and stir it in.
+5. Pour the sauce over the tofu and cabbage and cook for about 2 minutes, until hot through.
+6. Fold in the scallions and serve, on its own or with brown rice, quinoa or farro, or rolled up in a tortilla.

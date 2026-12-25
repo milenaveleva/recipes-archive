@@ -1,0 +1,189 @@
+---
+title: Herb Yogurt Sauce
+description: A pourable yogurt sauce blended with garlic, mint, coriander and lemon.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2026/03/herb-yogurt-sauce-featured.jpg
+imageAlt: Herb Yogurt Sauce
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/greek-yogurt-sauce/
+  kcalPerServing: 54
+author: Nisha Melvani
+servings: 4
+prepTime: PT5M
+totalTime: PT5M
+cuisine: Mediterranean
+course: Sauce
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 180 g Greek yogurt, plain
+    quantity: 180
+    unit: g
+    item: Greek yogurt
+    note: plain
+    grams: 180
+    fdcId: 171304
+    matchConfidence: high
+    cooking: raw
+  - raw: 60 ml oat milk, unsweetened
+    quantity: 60
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 61.8
+    milliliters: 60
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 clove garlic
+    quantity: 1
+    unit: clove
+    item: garlic
+    grams: 3
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp mint, fresh, chopped
+    quantity: 2
+    unit: tbsp
+    item: mint
+    note: fresh, chopped
+    grams: 3
+    milliliters: 29.5736
+    fdcId: 173475
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tbsp cilantro, fresh, chopped
+    quantity: 2
+    unit: tbsp
+    item: cilantro
+    note: fresh, chopped
+    grams: 2
+    milliliters: 29.5736
+    fdcId: 169997
+    matchConfidence: medium
+    cooking: raw
+  - raw: 30 ml lemon juice
+    quantity: 30
+    unit: ml
+    item: lemon juice
+    grams: 30.9
+    milliliters: 30
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: black pepper to taste
+    item: black pepper to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 54
+    energyKj: 225
+    protein_g: 4.3
+    fat_g: 2.5
+    satFat_g: 1.1
+    carbs_g: 3.9
+    fiber_g: 0.2
+    sugar_g: 2.6
+    sodium_mg: 22
+    availableCarb_g: 3.7
+  glycemic:
+    gi: 27
+    gl: 1
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 33
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.07
+  balance:
+    score: 4
+    band: low
+    nrf: 27.8
+    nr: 40.6
+    lim: 12.8
+    penalties:
+      satFat: 10.3
+      freeSugar: 0.7
+      sodium: 1.8
+    coverage: 1
+    energySources:
+      - name: "Greek yogurt"
+        pct: 81
+      - name: "oat milk"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB12: 14
+    riboflavin: 10
+  processing:
+    minimallyProcessedPct: 87.4
+    ultraProcessedPct: 12.6
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.568
+    ratios:
+      oligos: 0.72
+      fructose: 0.069
+      polyols: 0
+      lactose: 1.174
+    perServing:
+      fructan_g: 0.14
+      gos_g: 0.008
+      excessFructose_g: 0.01
+      lactose_g: 1.174
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Put the yogurt, oat milk, garlic, mint, coriander and lemon juice in a blender or small food processor.
+2. Blend until smooth, adding water, olive oil or more oat milk a tablespoon at a time until it just pours. Taste and season with pepper.
+3. Without a blender, chop the herbs and garlic very finely and whisk everything together by hand.
+4. For a spiced version, add a pinch of turmeric, ¼ tsp each of ground cumin and coriander and a pinch of Kashmiri chilli, then adjust to taste.
+5. Ten minutes in the fridge before serving lets the flavours come together.

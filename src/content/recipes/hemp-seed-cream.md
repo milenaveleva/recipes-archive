@@ -1,0 +1,168 @@
+---
+title: Hemp Seed Cream
+description: A pourable savoury cream blended from hemp seeds, water, miso, lemon and a little garlic.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2026/02/hemp-cream-featured.jpg
+imageAlt: Hemp Seed Cream
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/nondairy-cream-substitute/
+  kcalPerServing: 93
+author: Nisha Melvani
+servings: 4
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Sauce
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 80 ml water
+    quantity: 80
+    unit: ml
+    item: water
+    grams: 80.1
+    milliliters: 80
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 40 g hemp hearts
+    quantity: 40
+    unit: g
+    item: hemp hearts
+    grams: 40
+    fdcId: 170148
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 ½ tsp white miso
+    quantity: 1.5
+    unit: tsp
+    item: white miso
+    grams: 9
+    milliliters: 7.39338
+    fdcId: 81017044
+    matchConfidence: high
+    cooking: raw
+  - raw: 10 ml lemon juice
+    quantity: 10
+    unit: ml
+    item: lemon juice
+    grams: 10.3
+    milliliters: 10
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 small clove garlic
+    quantity: 1
+    unit: small
+    item: clove garlic
+    grams: 3
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 61
+    energyKj: 257
+    protein_g: 3.4
+    fat_g: 5
+    satFat_g: 0.5
+    carbs_g: 2.1
+    fiber_g: 0.6
+    sugar_g: 0.4
+    sodium_mg: 55
+    availableCarb_g: 1.5
+  glycemic:
+    gi: 28
+    gl: 0
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: C
+    points: 10
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.4
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.05
+  balance:
+    score: 7
+    band: high
+    nrf: 50.8
+    nr: 58.8
+    lim: 7.9
+    penalties:
+      satFat: 3.8
+      freeSugar: 0.2
+      sodium: 3.9
+    coverage: 1
+    energySources:
+      - name: "hemp hearts"
+        pct: 90
+      - name: "white miso"
+        pct: 8
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 34
+    copper: 19
+    magnesium: 17
+    phosphorus: 14
+    thiamin: 11
+  processing:
+    minimallyProcessedPct: 92.5
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 4
+    band: moderate
+    lowFodmap: false
+    load: 1.284
+    ratios:
+      oligos: 1.228
+      fructose: 0.104
+      polyols: 0
+      lactose: 0.007
+    perServing:
+      fructan_g: 0.208
+      gos_g: 0.093
+      excessFructose_g: 0.016
+      lactose_g: 0.007
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Pour the water into a high-speed blender first so the seeds do not cake on the base, then add the hemp hearts, miso, lemon juice and garlic.
+2. Blend for a full minute, scrape down the sides and blend again until perfectly smooth.
+3. Thin with water a tablespoon at a time if it is too thick.
+4. Finish with more lemon and black pepper to taste.

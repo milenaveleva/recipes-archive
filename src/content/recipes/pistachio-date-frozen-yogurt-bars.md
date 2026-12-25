@@ -1,0 +1,148 @@
+---
+title: Pistachio Date Frozen Yogurt Bars
+description: Frozen bars of plain plant-based yogurt blended with Medjool dates and pistachios, topped with more chopped pistachios.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2024/12/frozen-yogurt-bars-featured.jpg
+imageAlt: Pistachio Date Frozen Yogurt Bars
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/frozen-yogurt-bars/
+  kcalPerServing: 191
+author: Nisha Melvani
+servings: 6
+prepTime: PT5M
+totalTime: PT5M
+cuisine: International
+course: Dessert
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 490 g plain unsweetened soy yogurt
+    quantity: 490
+    unit: g
+    item: plain unsweetened soy yogurt
+    grams: 490
+    fdcId: 87006987
+    matchConfidence: medium
+    cooking: raw
+  - raw: 4 Medjool dates
+    quantity: 4
+    item: Medjool dates
+    grams: 96
+    fdcId: 168191
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 82 g pistachios
+    quantity: 82
+    unit: g
+    item: pistachios
+    grams: 82
+    fdcId: 170184
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 181
+    energyKj: 756
+    protein_g: 5.5
+    fat_g: 8.1
+    satFat_g: 1
+    carbs_g: 23.8
+    fiber_g: 3
+    sugar_g: 14.6
+    sodium_mg: 7
+    availableCarb_g: 20.8
+  glycemic:
+    gi: 47
+    gl: 10
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 53
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.2
+    band: neutral
+    method: fii v5
+  balance:
+    score: 3
+    band: low
+    nrf: 22.1
+    nr: 27.9
+    lim: 5.8
+    penalties:
+      satFat: 2.7
+      freeSugar: 2.9
+      sodium: 0.2
+    coverage: 1
+    energySources:
+      - name: "pistachios"
+        pct: 45
+      - name: "plain unsweetened soy yogurt"
+        pct: 31
+      - name: "Medjool dates"
+        pct: 25
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 26
+    vitB6: 16
+    thiamin: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 2.597
+    ratios:
+      oligos: 2.403
+      fructose: 0.073
+      polyols: 0.315
+      lactose: 0
+    perServing:
+      fructan_g: 0.102
+      gos_g: 0.605
+      excessFructose_g: 0.011
+      lactose_g: 0
+      sorbitol_g: 0.063
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - Taiwan FDA Food Nutrition Database
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. For the smoothest bars, cover the dates with just-boiled water and soak them for at least 10 minutes, then pit them.
+2. Blend the dates with the yogurt and pistachios on high until creamy and smooth.
+3. Divide between six half-cup (120 ml) moulds and scatter chopped pistachios over the tops.
+4. Cover and freeze for 4 to 6 hours, or ideally overnight, until solid all the way through.
+5. Let them stand at room temperature for 5 to 10 minutes before eating.
+6. For creamier bars, use a full-fat unsweetened yogurt such as a cashew one, or blend in 60 g tahini.
+7. A thick Greek-style plant yogurt gives the firmest bars. About 2 tbsp honey can replace the dates.
+8. The blended mixture can also be drunk straight away as a smoothie.

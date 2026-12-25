@@ -1,0 +1,213 @@
+---
+title: Japanese Seaweed Salad Dressing
+description: A sharp, savoury dressing for seaweed salads made from lime, tamari, rice vinegar, mirin and miso with chilli, garlic, ginger and sesame.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2024/10/seaweed-salad-dressing-recipe-featured.jpg
+imageAlt: Japanese Seaweed Salad Dressing
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/seaweed-salad-dressing/
+  kcalPerServing: 27
+author: Nisha Melvani
+servings: 4
+prepTime: PT5M
+totalTime: PT5M
+cuisine: Japanese
+course: Sauce
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 30 ml lime juice
+    quantity: 30
+    unit: ml
+    item: lime juice
+    grams: 30.7
+    milliliters: 30
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 red chili pepper, minced
+    quantity: 1
+    item: red chili pepper
+    note: minced
+    grams: 45
+    fdcId: 170106
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp low-sodium soy sauce
+    quantity: 1
+    unit: tbsp
+    item: low-sodium soy sauce
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tbsp rice vinegar
+    quantity: 1
+    unit: tbsp
+    item: rice vinegar
+    grams: 15
+    milliliters: 14.7868
+    fdcId: 81017016
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 1/2 tbsp mirin
+    quantity: 1.5
+    unit: tbsp
+    item: mirin
+    grams: 27
+    milliliters: 22.1802
+    fdcId: 81016025
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tsp white miso, dissolved in 2 tsp water
+    quantity: 2
+    unit: tsp
+    item: white miso
+    note: dissolved in 2 tsp water
+    grams: 11
+    milliliters: 9.85784
+    fdcId: 81017044
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 clove garlic, grated
+    quantity: 1
+    unit: clove
+    item: garlic
+    note: grated
+    grams: 3
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 g fresh ginger, grated
+    quantity: 1
+    unit: g
+    item: fresh ginger
+    note: grated
+    grams: 1
+    fdcId: 169231
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tsp sesame seeds
+    quantity: 2
+    unit: tsp
+    item: sesame seeds
+    grams: 6
+    milliliters: 9.85784
+    fdcId: 169412
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp toasted sesame oil
+    quantity: 1
+    unit: tsp
+    item: toasted sesame oil
+    grams: 4.5
+    milliliters: 4.92892
+    fdcId: 171016
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 53
+    energyKj: 220
+    protein_g: 1.2
+    fat_g: 2.2
+    satFat_g: 0.3
+    carbs_g: 6.5
+    fiber_g: 0.6
+    sugar_g: 2.8
+    sodium_mg: 190
+    availableCarb_g: 5.9
+  glycemic:
+    gi: 49
+    gl: 3
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: C
+    points: 7
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.2
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.06
+  balance:
+    score: 5
+    band: moderate
+    nrf: 38.6
+    nr: 64.6
+    lim: 26.1
+    penalties:
+      satFat: 3
+      freeSugar: 7.3
+      sodium: 15.7
+    coverage: 1
+    energySources:
+      - name: "mirin"
+        pct: 31
+      - name: "toasted sesame oil"
+        pct: 19
+      - name: "sesame seeds"
+        pct: 18
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 21
+  processing:
+    minimallyProcessedPct: 54.6
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.877
+    ratios:
+      oligos: 0.829
+      fructose: 0.066
+      polyols: 0.03
+      lactose: 0
+    perServing:
+      fructan_g: 0.156
+      gos_g: 0.024
+      excessFructose_g: 0.01
+      lactose_g: 0
+      sorbitol_g: 0.006
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Loosen the miso with the 2 tsp water so it has no lumps.
+2. Stir it in a medium bowl with the lime juice, chilli, tamari, rice vinegar, mirin, garlic, ginger, sesame seeds and sesame oil.
+3. Taste and thin with a little water if it is too strong.
+4. Toss it through a wakame and cucumber salad just before serving.

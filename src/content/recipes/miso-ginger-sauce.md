@@ -1,0 +1,173 @@
+---
+title: Miso Ginger Sauce
+description: A savoury sauce of white miso, tamari and rice vinegar sharpened with fresh garlic and ginger, for dipping, dressing or glazing.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2024/01/tahini-miso-dressing-featured.jpg
+imageAlt: Miso Ginger Sauce
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/miso-sauce/
+  kcalPerServing: 33
+author: Nisha Melvani
+servings: 4
+prepTime: PT5M
+totalTime: PT5M
+cuisine: Japanese
+course: Sauce
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 1 ½ tbsp white miso
+    quantity: 1.5
+    unit: tbsp
+    item: white miso
+    grams: 26
+    milliliters: 22.1802
+    fdcId: 81017044
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp low-sodium soy sauce
+    quantity: 1
+    unit: tbsp
+    item: low-sodium soy sauce
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: raw
+  - raw: 3 tbsp rice vinegar
+    quantity: 3
+    unit: tbsp
+    item: rice vinegar
+    grams: 45
+    milliliters: 44.3604
+    fdcId: 81017016
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp honey
+    quantity: 1
+    unit: tbsp
+    item: honey
+    grams: 21.2
+    milliliters: 14.7868
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 cloves garlic
+    quantity: 2
+    unit: cloves
+    item: garlic
+    grams: 6
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: 15 g fresh ginger
+    quantity: 15
+    unit: g
+    item: fresh ginger
+    grams: 15
+    fdcId: 169231
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 41
+    energyKj: 174
+    protein_g: 1.1
+    fat_g: 0.2
+    satFat_g: 0
+    carbs_g: 8.9
+    fiber_g: 0.5
+    sugar_g: 4.9
+    sodium_mg: 280
+    availableCarb_g: 8.4
+  glycemic:
+    gi: 55
+    gl: 5
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 52
+  nutriScore:
+    grade: D
+    points: 16
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.7
+    band: mildly-pro-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.27
+  balance:
+    score: 1
+    band: poor
+    nrf: -25.8
+    nr: 25
+    lim: 50.8
+    penalties:
+      satFat: 0.5
+      freeSugar: 21
+      sodium: 29.3
+    coverage: 1
+    energySources:
+      - name: "honey"
+        pct: 39
+      - name: "white miso"
+        pct: 32
+      - name: "rice vinegar"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  processing:
+    minimallyProcessedPct: 63.1
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 2.579
+    ratios:
+      oligos: 1.392
+      fructose: 1.883
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.273
+      gos_g: 0.01
+      excessFructose_g: 0.282
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Measure the miso, tamari, vinegar and honey into a jar with a lid or a small bowl.
+2. Crush the garlic and finely grate the ginger straight in.
+3. Seal and shake well, or whisk, until the miso is fully blended.
+4. Use it as a dip, a salad dressing, or to season noodle bowls, stir-fries, grilled vegetables, tofu or tempeh.

@@ -1,0 +1,292 @@
+---
+title: Tofu Roast
+description: Two small festive roasts of mashed potato, sautéed tofu, onion and poultry seasoning, wrapped in rice paper and baked with a sweet-savoury tamari glaze until crisp.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2023/11/tofu-turkey-featured.jpg
+imageAlt: Tofu Roast
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/tofu-turkey/
+  kcalPerServing: 468
+author: Nisha Melvani
+servings: 4
+prepTime: PT15M
+cookTime: PT25M
+totalTime: PT40M
+cuisine: American
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 2 large russet potatoes, peeled and sliced
+    quantity: 2
+    unit: large
+    item: russet potatoes
+    note: peeled and sliced
+    grams: 738
+    fdcId: 170027
+    matchConfidence: high
+    cooking: boiled
+  - raw: 4 tsp olive oil
+    quantity: 4
+    unit: tsp
+    item: olive oil
+    grams: 18
+    milliliters: 19.71568
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 medium yellow onion, diced
+    quantity: 1
+    unit: medium
+    item: yellow onion
+    note: diced
+    grams: 143
+    fdcId: 91000344
+    matchConfidence: high
+    cooking: fried
+  - raw: 400 g extra-firm tofu, crumbled
+    quantity: 400
+    unit: g
+    item: extra-firm tofu
+    note: crumbled
+    grams: 400
+    fdcId: 172475
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 tsp garlic powder
+    quantity: 2
+    unit: tsp
+    item: garlic powder
+    grams: 6.5
+    milliliters: 9.85784
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tsp black pepper
+    quantity: 1
+    unit: tsp
+    item: black pepper
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 1/2 tsp poultry seasoning
+    quantity: 1.5
+    unit: tsp
+    item: poultry seasoning
+    grams: 2.3
+    milliliters: 7.39338
+    fdcId: 171331
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tsp mustard powder
+    quantity: 1
+    unit: tsp
+    item: mustard powder
+    grams: 2.1
+    milliliters: 4.92892
+    fdcId: 170929
+    matchConfidence: medium
+    cooking: fried
+    proxyOk: true
+  - raw: 2 tbsp nutritional yeast
+    quantity: 2
+    unit: tbsp
+    item: nutritional yeast
+    grams: 8
+    milliliters: 29.5736
+    fdcId: 82011009
+    matchConfidence: medium
+    cooking: baked
+  - raw: 108 g whole-wheat breadcrumbs, dried
+    quantity: 108
+    unit: g
+    item: whole-wheat breadcrumbs
+    note: dried
+    grams: 108
+    fdcId: 9000124
+    matchConfidence: medium
+    cooking: baked
+  - raw: 3 tbsp cornstarch
+    quantity: 3
+    unit: tbsp
+    item: cornstarch
+    grams: 24
+    milliliters: 44.3604
+    fdcId: 169698
+    matchConfidence: high
+    cooking: baked
+  - raw: 1/4 tsp kala namak
+    quantity: 0.25
+    unit: tsp
+    item: kala namak
+    grams: 1.3
+    milliliters: 1.23223
+    fdcId: 9000159
+    matchConfidence: medium
+    cooking: baked
+  - raw: 4 rice paper wrappers
+    quantity: 4
+    item: rice paper wrappers
+    grams: 32
+    fdcId: 81001169
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 tbsp low-sodium soy sauce
+    group: Glaze
+    quantity: 2
+    unit: tbsp
+    item: low-sodium soy sauce
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1½ tbsp honey
+    group: Glaze
+    quantity: 1.5
+    unit: tbsp
+    item: honey
+    grams: 31.8
+    milliliters: 22.1802
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp sriracha
+    group: Glaze
+    quantity: 1
+    unit: tsp
+    item: sriracha
+    grams: 6.5
+    milliliters: 4.92892
+    fdcId: 171186
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 545
+    energyKj: 2281
+    protein_g: 28.8
+    fat_g: 15.3
+    satFat_g: 2.3
+    carbs_g: 79.5
+    fiber_g: 8.9
+    sugar_g: 12.7
+    sodium_mg: 672
+    availableCarb_g: 70.5
+  glycemic:
+    gi: 66
+    gl: 47
+    giBand: medium
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 75
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.41
+  balance:
+    score: 5
+    band: moderate
+    nrf: 39.2
+    nr: 49.7
+    lim: 10.5
+    penalties:
+      satFat: 2.1
+      freeSugar: 3
+      sodium: 5.4
+    coverage: 1
+    energySources:
+      - name: "russet potatoes"
+        pct: 27
+      - name: "extra-firm tofu"
+        pct: 26
+      - name: "whole-wheat breadcrumbs"
+        pct: 19
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 115
+    copper: 79
+    calcium: 62
+    thiamin: 57
+    selenium: 55
+    vitB6: 51
+    magnesium: 35
+    phosphorus: 35
+    iron: 34
+    niacin: 29
+    zinc: 29
+    potassium: 26
+    riboflavin: 21
+    folate: 21
+    pantothenicAcid: 19
+    vitE: 13
+    vitK: 13
+    vitC: 12
+  processing:
+    minimallyProcessedPct: 53.5
+    ultraProcessedPct: 19.4
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 13.087
+    ratios:
+      oligos: 11.556
+      fructose: 3.063
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 2.114
+      gos_g: 0.347
+      excessFructose_g: 0.459
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Put the potato slices in a large pan, cover them with about 5 cm of water and add 1 1/2 tsp salt. Bring to the boil, then simmer for around 7 minutes, just until a fork slides in. Drain, return them to the hot pan for half a minute to steam off the moisture, and tip them into a big bowl.
+2. Heat the oven to 190°C and line a large baking sheet with parchment or a silicone mat.
+3. Warm the olive oil in a large pan over medium-high heat and cook the onion and crumbled tofu for about 5 minutes, until the onion turns translucent. Stir in the garlic powder, pepper, poultry seasoning and mustard powder for the last 30 seconds.
+4. Mash the potatoes until nearly smooth, then add the tofu mixture, nutritional yeast, breadcrumbs, cornstarch and kala namak. Knead everything together by hand into a firm, dough-like mass.
+5. Divide the mixture in two and shape each half into a plump oval.
+6. Dip a rice paper sheet in water and smooth it over the top of one roast, turn it over and cover the underside with a second wet sheet, letting the edges overlap so they seal. Wrap the second roast the same way.
+7. Bake the roasts on the prepared sheet for 10 minutes. Meanwhile stir the tamari, honey and sriracha together for the glaze.
+8. Brush the glaze generously over the tops and sides, bake for another 10 minutes, brush again and bake about 5 minutes more, until the wrapper is browned and crisp.
+9. Rest the roasts on a rack for at least 10 minutes before slicing.
+10. For a deeper savoury flavour, mash a little mushroom powder or vegetable bouillon powder into the potatoes.
+11. For a crisper centre, put the slices back in the oven for a few minutes.

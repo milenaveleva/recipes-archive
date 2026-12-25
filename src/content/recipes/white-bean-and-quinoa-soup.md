@@ -1,0 +1,320 @@
+---
+title: White Bean and Quinoa Soup
+description: A chunky tomato and vegetable soup with carrots, celery, zucchini and plenty of garlic, thickened with quinoa and finished with cannellini beans, kale and a squeeze of lemon.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2022/10/white-bean-quinoa-soup-featured.jpg
+imageAlt: White Bean and Quinoa Soup
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/white-bean-soup-with-quinoa/
+  kcalPerServing: 421
+author: Nisha Melvani
+servings: 3
+prepTime: PT10M
+cookTime: PT20M
+totalTime: PT30M
+cuisine: Italian
+course: Soup
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 2 tbsp vegetable broth
+    quantity: 2
+    unit: tbsp
+    item: vegetable broth
+    grams: 27.6
+    milliliters: 29.5736
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 medium yellow onion, chopped
+    quantity: 1
+    unit: medium
+    item: yellow onion
+    note: chopped
+    grams: 143
+    fdcId: 91000344
+    matchConfidence: high
+    cooking: fried
+  - raw: 3 medium carrots, chopped
+    quantity: 3
+    unit: medium
+    item: carrots
+    note: chopped
+    grams: 183
+    fdcId: 170393
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 ribs celery, chopped
+    quantity: 2
+    item: ribs celery
+    note: chopped
+    grams: 220
+    fdcId: 169988
+    matchConfidence: high
+    cooking: fried
+  - raw: 180 g zucchini, cut into half moons
+    quantity: 180
+    unit: g
+    item: zucchini
+    note: cut into half moons
+    grams: 180
+    fdcId: 169291
+    matchConfidence: medium
+    cooking: fried
+  - raw: 6 cloves garlic, minced
+    quantity: 6
+    unit: cloves
+    item: garlic
+    note: minced
+    grams: 18
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: ½ tsp smoked paprika
+    quantity: 0.5
+    unit: tsp
+    item: smoked paprika
+    grams: 1.2
+    milliliters: 2.46446
+    fdcId: 9000108
+    matchConfidence: medium
+    cooking: boiled
+  - raw: ½ tsp dried thyme
+    quantity: 0.5
+    unit: tsp
+    item: dried thyme
+    grams: 0.5
+    milliliters: 2.46446
+    fdcId: 170938
+    matchConfidence: medium
+    cooking: boiled
+  - raw: ½ tsp crushed red pepper
+    quantity: 0.5
+    unit: tsp
+    item: crushed red pepper
+    grams: 0.9
+    milliliters: 2.46446
+    fdcId: 170932
+    matchConfidence: high
+    cooking: boiled
+  - raw: ¼ tsp chipotle powder
+    quantity: 0.25
+    unit: tsp
+    item: chipotle powder
+    grams: 0.7
+    milliliters: 1.23223
+    fdcId: 9000109
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 960 ml vegetable broth, low sodium
+    quantity: 960
+    unit: ml
+    item: vegetable broth
+    note: low sodium
+    grams: 973.8
+    milliliters: 960
+    fdcId: 9000130
+    matchConfidence: high
+    cooking: boiled
+  - raw: 170 g quinoa, dry, rinsed
+    quantity: 170
+    unit: g
+    item: quinoa
+    note: dry, rinsed
+    grams: 170
+    fdcId: 81001167
+    matchConfidence: high
+    cooking: boiled
+  - raw: 794 g canned diced tomatoes
+    quantity: 794
+    unit: g
+    item: canned diced tomatoes
+    grams: 794
+    fdcId: 333281
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 bay leaves
+    quantity: 2
+    item: bay leaves
+    fdcId: 170917
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 81 g cannellini beans, dry
+    quantity: 81
+    unit: g
+    item: cannellini beans
+    note: dry
+    grams: 81
+    fdcId: 175202
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 32 g kale, chopped, ribs removed
+    quantity: 32
+    unit: g
+    item: kale
+    note: chopped, ribs removed
+    grams: 32
+    fdcId: 168421
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 tbsp nutritional yeast
+    quantity: 2
+    unit: tbsp
+    item: nutritional yeast
+    grams: 8
+    milliliters: 29.5736
+    fdcId: 82011009
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 15 ml lemon juice
+    quantity: 15
+    unit: ml
+    item: lemon juice
+    grams: 15.5
+    milliliters: 15
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: black pepper, to taste
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 434
+    energyKj: 1815
+    protein_g: 20.2
+    fat_g: 5.9
+    satFat_g: 0.6
+    carbs_g: 83.4
+    fiber_g: 14.2
+    sugar_g: 21.3
+    sodium_mg: 650
+    availableCarb_g: 68.5
+  glycemic:
+    gi: 41
+    gl: 28
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 72
+  nutriScore:
+    grade: A
+    points: -1
+    category: general
+    version: "2023"
+    coverage: 0.76
+  inflammation:
+    score: -1.7
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.4
+  balance:
+    score: 8
+    band: high
+    nrf: 68.8
+    nr: 77
+    lim: 8.2
+    penalties:
+      satFat: 1
+      freeSugar: 0.7
+      sodium: 6.5
+    coverage: 0.76
+    energySources:
+      - name: "quinoa"
+        pct: 47
+      - name: "cannellini beans"
+        pct: 19
+      - name: "canned diced tomatoes"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 105
+    copper: 86
+    vitK: 66
+    vitA: 55
+    thiamin: 54
+    magnesium: 50
+    folate: 45
+    potassium: 42
+    vitB6: 39
+    phosphorus: 39
+    zinc: 35
+    iron: 34
+    riboflavin: 31
+    vitC: 26
+    pantothenicAcid: 22
+    calcium: 19
+    selenium: 18
+    niacin: 17
+    vitE: 16
+    choline: 14
+  processing:
+    minimallyProcessedPct: 85.9
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 23.347
+    ratios:
+      oligos: 21.39
+      fructose: 1.564
+      polyols: 2.351
+      lactose: 0
+    perServing:
+      fructan_g: 3.901
+      gos_g: 0.665
+      excessFructose_g: 0.235
+      lactose_g: 0
+      sorbitol_g: 0.032
+      mannitol_g: 0.908
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Soak the cannellini beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
+2. Warm the broth in a medium saucepan over medium-high heat and cook the onion, carrots and celery for about 5 minutes until the onion is see-through. Add the zucchini for another minute.
+3. Stir in the garlic, smoked paprika, thyme, chilli flakes and chipotle and keep stirring for a minute.
+4. Pour in the 960 ml broth and 480 ml water, then add the quinoa, tomatoes and bay leaves. Simmer with the lid ajar for about 15 minutes, until the quinoa is cooked, adding more broth if you want it thinner.
+5. Fish out the bay leaves, then add the beans, kale and nutritional yeast and heat just until the kale wilts. Season with lemon juice and pepper.
+6. Unless the quinoa is sold pre-rinsed, rinse it in a sieve under cold running water for about 2 minutes first to wash off its bitter coating.
+7. If the soup is going to be stored, pick vegetables that stay pleasant when soft, such as zucchini, potato, bell pepper or peas.
+8. Fire-roasted diced tomatoes give an even deeper flavour.
+9. Keep it in a sealed container in the fridge for up to 5 days, or freeze it for up to 3 months.

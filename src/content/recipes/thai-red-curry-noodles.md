@@ -1,0 +1,231 @@
+---
+title: Thai Red Curry Noodles
+description: Rice noodles tossed in a quick coconut milk and peanut red curry sauce with ginger, garlic and lime, topped with peanuts and scallions.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2021/05/The-Easiest-Thai-Red-Curry-Noodles.jpg
+imageAlt: Thai Red Curry Noodles
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/the-easiest-thai-red-curry-noodles/
+  kcalPerServing: 482
+author: Nisha Melvani
+servings: 5
+prepTime: PT5M
+cookTime: PT15M
+totalTime: PT20M
+cuisine: Thai
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 400 g pad thai brown rice noodles, dry
+    quantity: 400
+    unit: g
+    item: pad thai brown rice noodles
+    note: dry
+    grams: 400
+    fdcId: 9000142
+    matchConfidence: high
+    cooking: boiled
+  - raw: 400 ml reduced-fat coconut milk
+    quantity: 400
+    unit: ml
+    item: reduced-fat coconut milk
+    grams: 405.8
+    milliliters: 400
+    fdcId: 9000104
+    matchConfidence: high
+    cooking: boiled
+  - raw: 60 ml vegetable broth
+    quantity: 60
+    unit: ml
+    item: vegetable broth
+    grams: 56
+    milliliters: 60
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 3 tbsp smooth peanut butter
+    quantity: 3
+    unit: tbsp
+    item: smooth peanut butter
+    grams: 48
+    milliliters: 44.3604
+    fdcId: 172470
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 3 tbsp Thai red curry paste
+    quantity: 3
+    unit: tbsp
+    item: Thai red curry paste
+    grams: 45
+    milliliters: 44.3604
+    fdcId: 9000135
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tbsp honey
+    quantity: 1
+    unit: tbsp
+    item: honey
+    grams: 21.2
+    milliliters: 14.7868
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: 15 ml lime juice
+    quantity: 15
+    unit: ml
+    item: lime juice
+    grams: 15.3
+    milliliters: 15
+    fdcId: 168156
+    matchConfidence: high
+    cooking: boiled
+  - raw: 6 g minced fresh ginger
+    quantity: 6
+    unit: g
+    item: minced fresh ginger
+    grams: 6
+    fdcId: 169231
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 cloves garlic, minced
+    quantity: 2
+    unit: cloves
+    item: garlic
+    note: minced
+    grams: 6
+    fdcId: 169230
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 tbsp chopped peanuts, to serve
+    quantity: 2
+    unit: tbsp
+    item: chopped peanuts
+    note: to serve
+    grams: 18
+    milliliters: 29.5736
+    fdcId: 172430
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 scallions, chopped, to serve
+    quantity: 2
+    item: scallions
+    note: chopped, to serve
+    grams: 50
+    fdcId: 170005
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 459
+    energyKj: 1921
+    protein_g: 11.4
+    fat_g: 15.5
+    satFat_g: 7.4
+    carbs_g: 73.5
+    fiber_g: 4.2
+    sugar_g: 6
+    sodium_mg: 341
+    availableCarb_g: 69.3
+  glycemic:
+    gi: 51
+    gl: 35
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 5
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.1
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.14
+  balance:
+    score: 2
+    band: poor
+    nrf: 10.4
+    nr: 23.2
+    lim: 12.8
+    penalties:
+      satFat: 8
+      freeSugar: 1.6
+      sodium: 3.2
+    coverage: 1
+    energySources:
+      - name: "pad thai brown rice noodles"
+        pct: 62
+      - name: "reduced-fat coconut milk"
+        pct: 14
+      - name: "smooth peanut butter"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    magnesium: 29
+    manganese: 23
+    copper: 19
+    vitK: 17
+    iron: 17
+    niacin: 12
+    vitE: 11
+  processing:
+    minimallyProcessedPct: 83.4
+    ultraProcessedPct: 2.6
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 6.282
+    ratios:
+      oligos: 5.494
+      fructose: 1.575
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 1.069
+      gos_g: 0.094
+      excessFructose_g: 0.236
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Cook the brown rice noodles as the packet directs, drain and set aside.
+2. In a medium saucepan, whisk the coconut milk, broth, peanut butter, curry paste, honey, lime juice, ginger and garlic together.
+3. Bring the sauce to a gentle boil over medium-high heat, stirring often, then lower the heat and let it bubble uncovered for about 10 minutes until it starts to thicken.
+4. Add the noodles and toss them in the sauce until hot.
+5. Serve at once, scattered with peanuts and scallions.
+6. Most other noodles work in this sauce, and tofu cream can replace the coconut milk for a lighter curry.

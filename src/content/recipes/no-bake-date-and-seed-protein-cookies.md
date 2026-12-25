@@ -1,0 +1,217 @@
+---
+title: No-Bake Date and Seed Protein Cookies
+description: Small pressed discs of ground walnuts, pumpkin and hemp seeds, protein powder and dates, coloured with beet powder and drizzled with dark chocolate.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2026/02/protein-cookie-beet-powder-featured.jpg
+imageAlt: No-Bake Date and Seed Protein Cookies
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/no-bake-protein-bites/
+  kcalPerServing: 181
+author: Nisha Melvani
+servings: 12
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Snack
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 50 g walnuts
+    quantity: 50
+    unit: g
+    item: walnuts
+    grams: 50
+    fdcId: 170187
+    matchConfidence: medium
+    cooking: raw
+  - raw: 64 g pumpkin seeds
+    quantity: 64
+    unit: g
+    item: pumpkin seeds
+    grams: 64
+    fdcId: 170556
+    matchConfidence: high
+    cooking: raw
+  - raw: 60 g hemp hearts
+    quantity: 60
+    unit: g
+    item: hemp hearts
+    grams: 60
+    fdcId: 170148
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 scoops unsweetened protein powder
+    quantity: 2
+    item: scoops unsweetened protein powder
+    grams: 60
+    fdcId: 9000117
+    matchConfidence: medium
+    cooking: raw
+  - raw: 4 tbsp beet powder
+    quantity: 4
+    unit: tbsp
+    item: beet powder
+    grams: 28
+    milliliters: 59.1472
+    fdcId: 9000144
+    matchConfidence: medium
+    cooking: raw
+  - raw: ½ tsp cinnamon
+    quantity: 0.5
+    unit: tsp
+    item: cinnamon
+    grams: 1.3
+    milliliters: 2.46446
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: raw
+  - raw: 8 Medjool dates, pitted
+    quantity: 8
+    item: Medjool dates
+    note: pitted
+    grams: 192
+    fdcId: 168191
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp vanilla extract
+    quantity: 1
+    unit: tsp
+    item: vanilla extract
+    grams: 4.2
+    milliliters: 4.92892
+    fdcId: 173471
+    matchConfidence: high
+    cooking: raw
+  - raw: 60 ml water
+    quantity: 60
+    unit: ml
+    item: water
+    grams: 60.1
+    milliliters: 60
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 60 g dark chocolate
+    quantity: 60
+    unit: g
+    item: dark chocolate
+    grams: 60
+    fdcId: 170273
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 189
+    energyKj: 791
+    protein_g: 8.5
+    fat_g: 10.3
+    satFat_g: 2.2
+    carbs_g: 17.9
+    fiber_g: 3
+    sugar_g: 13.1
+    sodium_mg: 58
+    availableCarb_g: 14.9
+  glycemic:
+    gi: 45
+    gl: 7
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 85
+  nutriScore:
+    grade: D
+    points: 14
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 5
+    band: moderate
+    nrf: 34.3
+    nr: 42.7
+    lim: 8.3
+    penalties:
+      satFat: 5.7
+      freeSugar: 1.3
+      sodium: 1.3
+    coverage: 1
+    energySources:
+      - name: "Medjool dates"
+        pct: 23
+      - name: "walnuts"
+        pct: 16
+      - name: "pumpkin seeds"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 40
+    manganese: 40
+    magnesium: 24
+    iron: 17
+    phosphorus: 15
+    zinc: 12
+  processing:
+    minimallyProcessedPct: 74.4
+    ultraProcessedPct: 25.6
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.446
+    ratios:
+      oligos: 1.268
+      fructose: 0.052
+      polyols: 0.3
+      lactose: 0.004
+    perServing:
+      fructan_g: 0.198
+      gos_g: 0.119
+      excessFructose_g: 0.008
+      lactose_g: 0.004
+      sorbitol_g: 0.06
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Grind the walnuts and pumpkin seeds to a fine meal in a food processor.
+2. Add the hemp hearts, protein powder, beet powder and cinnamon and pulse until evenly mixed.
+3. Add the dates and vanilla and process until the mixture is crumbly but clumps when pressed.
+4. Scrape it into a bowl and work in the water.
+5. Divide into 12 pieces, squeeze each into a ball and flatten it into a thin disc on baking paper.
+6. Freeze for about 20 minutes until firm.
+7. Melt the chocolate and drizzle it thinly over the cold discs, then freeze for 10 minutes more to set.
+8. Almond flour, peanut butter powder or oat flour can replace the protein powder.

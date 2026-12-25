@@ -1,0 +1,280 @@
+---
+title: Raw Broccoli and Chickpea Salad with Tahini Dressing
+description: Riced raw broccoli tossed with chickpeas, bell pepper, spring onion, almonds, dried cranberries and fresh herbs in a lemony tahini-tamari dressing.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2022/04/Easy-Broccoli-Salad-Oil-Free-Tahini-Dressing-Featured.jpg
+imageAlt: Raw Broccoli and Chickpea Salad with Tahini Dressing
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/easy-broccoli-salad-with-oil-free-tahini-dressing/
+  kcalPerServing: 605
+author: Nisha Melvani
+servings: 6
+prepTime: PT15M
+cookTime: PT10M
+totalTime: PT25M
+cuisine: American
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 900 g broccoli florets
+    quantity: 900
+    unit: g
+    item: broccoli florets
+    grams: 900
+    fdcId: 81006263
+    matchConfidence: high
+    cooking: raw
+  - raw: 172 g chickpeas, dry
+    quantity: 172
+    unit: g
+    item: chickpeas
+    note: dry
+    grams: 172
+    fdcId: 173756
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 large bell peppers, finely diced
+    quantity: 2
+    unit: large
+    item: bell peppers
+    note: finely diced
+    grams: 370
+    fdcId: 2258589
+    matchConfidence: high
+    cooking: raw
+  - raw: 4 green onions, thinly sliced
+    quantity: 4
+    item: green onions
+    note: thinly sliced
+    grams: 60
+    fdcId: 170005
+    matchConfidence: medium
+    cooking: raw
+  - raw: 61 g sliced almonds, toasted
+    quantity: 61
+    unit: g
+    item: sliced almonds
+    note: toasted
+    grams: 61
+    fdcId: 170567
+    matchConfidence: medium
+    cooking: baked
+  - raw: 30 g dried cranberries
+    quantity: 30
+    unit: g
+    item: dried cranberries
+    grams: 30
+    fdcId: 9000120
+    matchConfidence: high
+    cooking: raw
+  - raw: 10 large mint leaves, fresh, chopped
+    quantity: 10
+    unit: large
+    item: mint leaves
+    note: fresh, chopped
+    grams: 3
+    fdcId: 173475
+    matchConfidence: medium
+    cooking: raw
+  - raw: 30 g parsley, fresh, minced
+    quantity: 30
+    unit: g
+    item: parsley
+    note: fresh, minced
+    grams: 30
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+  - raw: 160 g tahini
+    group: For the oil-free tahini dressing
+    quantity: 160
+    unit: g
+    item: tahini
+    grams: 160
+    fdcId: 169410
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2½ tbsp low-sodium soy sauce
+    group: For the oil-free tahini dressing
+    quantity: 2.5
+    unit: tbsp
+    item: low-sodium soy sauce
+    grams: 33.8
+    milliliters: 36.967
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: raw
+  - raw: 60 ml lemon juice
+    group: For the oil-free tahini dressing
+    quantity: 60
+    unit: ml
+    item: lemon juice
+    grams: 61.9
+    milliliters: 60
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp Dijon mustard
+    group: For the oil-free tahini dressing
+    quantity: 1
+    unit: tbsp
+    item: Dijon mustard
+    grams: 15
+    milliliters: 14.7868
+    fdcId: 82011013
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 large cloves garlic
+    group: For the oil-free tahini dressing
+    quantity: 2
+    unit: large
+    item: cloves garlic
+    grams: 6
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp honey
+    group: For the oil-free tahini dressing
+    quantity: 2
+    unit: tbsp
+    item: honey
+    grams: 42.4
+    milliliters: 29.5736
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: freshly ground black pepper to taste
+    group: For the oil-free tahini dressing
+    item: freshly ground black pepper to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 444
+    energyKj: 1859
+    protein_g: 22.6
+    fat_g: 21
+    satFat_g: 2.5
+    carbs_g: 53.5
+    fiber_g: 16.6
+    sugar_g: 17.9
+    sodium_mg: 302
+    availableCarb_g: 36.9
+  glycemic:
+    gi: 35
+    gl: 13
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 55
+  nutriScore:
+    grade: A
+    points: -6
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.08
+  balance:
+    score: 9
+    band: excellent
+    nrf: 133
+    nr: 141.5
+    lim: 8.5
+    penalties:
+      satFat: 2.8
+      freeSugar: 2.7
+      sodium: 3
+    coverage: 1
+    energySources:
+      - name: "tahini"
+        pct: 34
+      - name: "chickpeas"
+        pct: 24
+      - name: "sliced almonds"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 343
+    manganese: 92
+    vitK: 90
+    copper: 82
+    vitE: 59
+    thiamin: 41
+    folate: 34
+    magnesium: 32
+    riboflavin: 30
+    iron: 27
+    phosphorus: 27
+    potassium: 27
+    vitB6: 23
+    zinc: 23
+    calcium: 20
+    niacin: 19
+    vitA: 16
+    pantothenicAcid: 15
+  processing:
+    minimallyProcessedPct: 99.3
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 16.019
+    ratios:
+      oligos: 9.075
+      fructose: 7.805
+      polyols: 3.677
+      lactose: 0
+    perServing:
+      fructan_g: 1.326
+      gos_g: 0.906
+      excessFructose_g: 1.171
+      lactose_g: 0
+      sorbitol_g: 0.735
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
+2. Pulse the broccoli florets in a food processor in a few short bursts until they look like rice, then tip them into a large bowl.
+3. If you want the almonds toasted, stir them in a dry pan over medium heat until golden and fragrant, watching closely so they do not scorch.
+4. For the dressing, whisk the tahini, tamari, lemon juice and mustard together in a bowl and grate in the garlic. Sweeten with honey to taste, then loosen with water, about 120 ml, until pourable. Finish with pepper and extra lemon juice to taste.
+5. Add the chickpeas, bell peppers, green onions, almonds, cranberries, mint and parsley to the broccoli, pour over as much dressing as you like and toss well.
+6. If you prefer the broccoli softer, drop the florets into boiling water for 1 minute, cool them in iced water for a minute, then dry them on a towel before pulsing.
+7. About 500 g of home-cooked chickpeas can stand in for the canned ones, and the almonds can be swapped for other chopped nuts or seeds.

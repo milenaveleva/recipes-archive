@@ -1,0 +1,172 @@
+---
+title: Balsamic Chili Oyster Mushrooms
+description: Oyster mushrooms marinated in balsamic vinegar, chili garlic sauce and a little sweetness, then roasted, grilled or air-fried until caramelised.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2023/06/how-to-cook-oyster-mushrooms-featured.jpg
+imageAlt: Balsamic Chili Oyster Mushrooms
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/easy-oyster-mushroom-recipe/
+  kcalPerServing: 131
+author: Nisha Melvani
+servings: 3
+prepTime: PT5M
+cookTime: PT15M
+totalTime: PT20M
+cuisine: American
+course: Side Dish
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 340 g oyster mushrooms
+    quantity: 340
+    unit: g
+    item: oyster mushrooms
+    grams: 340
+    fdcId: 168580
+    matchConfidence: high
+    cooking: baked
+  - raw: 60 ml balsamic vinegar
+    quantity: 60
+    unit: ml
+    item: balsamic vinegar
+    grams: 64.9
+    milliliters: 60
+    fdcId: 94975471
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tbsp chili garlic sauce
+    quantity: 1
+    unit: tbsp
+    item: chili garlic sauce
+    grams: 16
+    milliliters: 14.7868
+    fdcId: 94553401
+    matchConfidence: medium
+    cooking: baked
+    proxyOk: true
+  - raw: 1½ tbsp honey
+    quantity: 1.5
+    unit: tbsp
+    item: honey
+    grams: 31.8
+    milliliters: 22.1802
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tbsp olive oil
+    quantity: 1
+    unit: tbsp
+    item: olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 133
+    energyKj: 556
+    protein_g: 3.9
+    fat_g: 5
+    satFat_g: 0.7
+    carbs_g: 20.5
+    fiber_g: 2.7
+    sugar_g: 14.8
+    sodium_mg: 143
+    availableCarb_g: 17.4
+  glycemic:
+    gi: 52
+    gl: 9
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 50
+  nutriScore:
+    grade: B
+    points: 2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.5
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 3
+    band: low
+    nrf: 22.9
+    nr: 43.8
+    lim: 20.9
+    penalties:
+      satFat: 2.6
+      freeSugar: 13.6
+      sodium: 4.7
+    coverage: 1
+    energySources:
+      - name: "olive oil"
+        pct: 30
+      - name: "oyster mushrooms"
+        pct: 28
+      - name: "honey"
+        pct: 24
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    niacin: 33
+    copper: 31
+    riboflavin: 29
+    vitB6: 29
+    pantothenicAcid: 27
+    thiamin: 11
+    phosphorus: 11
+    potassium: 11
+    folate: 10
+    choline: 10
+  processing:
+    minimallyProcessedPct: 97.8
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 5.623
+    ratios:
+      oligos: 0
+      fructose: 5.052
+      polyols: 0.571
+      lactose: 0
+    perServing:
+      fructan_g: 0
+      gos_g: 0
+      excessFructose_g: 0.758
+      lactose_g: 0
+      sorbitol_g: 0.047
+      mannitol_g: 0.181
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Cut the mushrooms away from their base with scissors or a small knife and trim off the stems. Wipe off any grit with a damp cloth.
+2. Whisk the balsamic vinegar, chili garlic sauce, honey and olive oil together in a large dish.
+3. Turn the mushrooms gently in the marinade until coated and leave them for 10 minutes. Thread them onto skewers if you like.
+4. Roast at 220°C for about 15 minutes, turning them halfway; or grill for about 7 minutes a side; or air-fry at 190°C for about 10 minutes. Brush on the leftover marinade halfway through.
+5. Serve on skewers with a dipping sauce, tucked into sandwiches or wraps, or over grain and vegetable bowls.

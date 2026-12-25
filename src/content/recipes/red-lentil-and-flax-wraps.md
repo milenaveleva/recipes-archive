@@ -1,0 +1,191 @@
+---
+title: Red Lentil and Flax Wraps
+description: Thin, flexible gluten-free flatbreads made from a batter of soaked red lentils and ground flaxseed, cooked like crêpes in a hot pan.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2023/09/red-lentil-flaxseed-wraps-featured.jpg
+imageAlt: Red Lentil and Flax Wraps
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/easy-red-lentil-wraps/
+  kcalPerServing: 128
+author: Nisha Melvani
+servings: 6
+prepTime: PT5M
+cookTime: PT9M
+totalTime: PT14M
+cuisine: International
+course: Bread
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 84 g flaxseed
+    quantity: 84
+    unit: g
+    item: flaxseed
+    grams: 84
+    fdcId: 2262075
+    matchConfidence: high
+    cooking: fried
+  - raw: 96 g red lentils, dry
+    quantity: 96
+    unit: g
+    item: red lentils
+    note: dry
+    grams: 96
+    fdcId: 174284
+    matchConfidence: medium
+    cooking: fried
+  - raw: 480 ml water
+    quantity: 480
+    unit: ml
+    item: water
+    grams: 480.8
+    milliliters: 480
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: fried
+  - raw: 1 tsp olive oil
+    quantity: 1
+    unit: tsp
+    item: olive oil
+    grams: 4.5
+    milliliters: 4.92892
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 pinch garlic powder
+    group: Optional seasonings
+    quantity: 1
+    unit: pinch
+    item: garlic powder
+    grams: 0.2
+    milliliters: 0.3080575
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 pinch onion powder
+    group: Optional seasonings
+    quantity: 1
+    unit: pinch
+    item: onion powder
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 171327
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 pinch paprika
+    group: Optional seasonings
+    quantity: 1
+    unit: pinch
+    item: paprika
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 171329
+    matchConfidence: medium
+    cooking: fried
+nutrition:
+  perServing:
+    energyKcal: 136
+    energyKj: 570
+    protein_g: 6.4
+    fat_g: 6.3
+    satFat_g: 0.6
+    carbs_g: 15
+    fiber_g: 5
+    sugar_g: 0.4
+    sodium_mg: 6
+    availableCarb_g: 10
+  glycemic:
+    gi: 31
+    gl: 3
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 84
+  nutriScore:
+    grade: A
+    points: -8
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.01
+  balance:
+    score: 6
+    band: moderate
+    nrf: 44
+    nr: 46.5
+    lim: 2.5
+    penalties:
+      satFat: 2.3
+      freeSugar: 0
+      sodium: 0.2
+    coverage: 1
+    energySources:
+      - name: "flaxseed"
+        pct: 53
+      - name: "red lentils"
+        pct: 42
+      - name: "olive oil"
+        pct: 5
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 37
+    selenium: 35
+    manganese: 27
+    magnesium: 14
+    zinc: 11
+    iron: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.659
+    ratios:
+      oligos: 1.613
+      fructose: 0.091
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.227
+      gos_g: 0.247
+      excessFructose_g: 0.014
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Grind the flaxseed to a fine powder in a high-speed blender.
+2. Add the lentils and the room-temperature water to the blender jar and leave to soak for 4 hours. Do not drain.
+3. Blend until completely smooth, with the seasonings if using. The batter should pour easily, a little thicker than crêpe batter but not runny. It thickens as it stands, so stir in more water as needed.
+4. Get a large nonstick or seasoned cast-iron pan hot over medium-high heat, with a thin film of olive oil if you like. Pour in a ladle of batter and swirl it out thinly. Cook until the top looks dry and the edges lift, then flip and cook the other side briefly. Repeat with the rest of the batter.
+5. For a flax-free version, soak 1 cup (192 g) red lentils in 480 ml water for at least 6 hours and blend the same way; cook these with a little oil so they do not stick.
+6. Once cool, the wraps keep in a sealed container for 2 days somewhere cool, 4 days in the fridge or 3 to 4 months frozen.

@@ -1,0 +1,187 @@
+---
+title: Crispy Tempeh Crumbles
+description: Small cubes of tempeh coated in coconut aminos, nutritional yeast, garlic and sriracha and air-fried or baked until crunchy, for scattering over bowls, salads, pasta or wraps.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2026/01/simple-crispy-tempeh-featured.jpg
+imageAlt: Crispy Tempeh Crumbles
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/simple-crispy-tempeh/
+  kcalPerServing: 151
+author: Nisha Melvani
+servings: 3
+prepTime: PT5M
+cookTime: PT20M
+totalTime: PT25M
+cuisine: International
+course: Side Dish
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 227 g tempeh
+    quantity: 227
+    unit: g
+    item: tempeh
+    grams: 227
+    fdcId: 81004063
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tbsp coconut aminos
+    quantity: 1
+    unit: tbsp
+    item: coconut aminos
+    grams: 18
+    milliliters: 14.7868
+    fdcId: 9000122
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tbsp nutritional yeast
+    quantity: 1
+    unit: tbsp
+    item: nutritional yeast
+    grams: 4
+    milliliters: 14.7868
+    fdcId: 82011009
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp garlic powder
+    quantity: 1
+    unit: tsp
+    item: garlic powder
+    grams: 3.2
+    milliliters: 4.92892
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp sriracha
+    quantity: 1
+    unit: tsp
+    item: sriracha
+    grams: 6.5
+    milliliters: 4.92892
+    fdcId: 171186
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp avocado oil
+    quantity: 1
+    unit: tsp
+    item: avocado oil
+    grams: 4.5
+    milliliters: 4.92892
+    fdcId: 173573
+    matchConfidence: high
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 169
+    energyKj: 707
+    protein_g: 14.8
+    fat_g: 8.1
+    satFat_g: 1.1
+    carbs_g: 11.9
+    fiber_g: 5.7
+    sugar_g: 3.1
+    sodium_mg: 241
+    availableCarb_g: 6.2
+  glycemic:
+    gi: 30
+    gl: 2
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: A
+    points: -8
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.6
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.16
+  balance:
+    score: 7
+    band: high
+    nrf: 49.7
+    nr: 60.5
+    lim: 10.8
+    penalties:
+      satFat: 3.1
+      freeSugar: 1.5
+      sodium: 6.2
+    coverage: 1
+    energySources:
+      - name: "tempeh"
+        pct: 79
+      - name: "avocado oil"
+        pct: 8
+      - name: "coconut aminos"
+        pct: 7
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 48
+    manganese: 44
+    riboflavin: 22
+    thiamin: 18
+    phosphorus: 18
+    magnesium: 15
+    niacin: 14
+    vitK: 13
+    vitE: 12
+    vitB6: 12
+    iron: 11
+  processing:
+    minimallyProcessedPct: 12.6
+    ultraProcessedPct: 1.2
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 3.051
+    ratios:
+      oligos: 2.893
+      fructose: 0.315
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.567
+      gos_g: 0.039
+      excessFructose_g: 0.047
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Unwrap the tempeh and cut it into small pieces about 5 mm across.
+2. In a bowl, stir the pieces with the coconut aminos and oil until they soak it up, then add the nutritional yeast, garlic powder and sriracha and toss until coated.
+3. Air fryer: spread the tempeh in the basket and cook at 193°C for 12 to 15 minutes, shaking every 5 minutes, until crisp and golden.
+4. Oven: heat to 200°C, spread the tempeh in one layer on a lined or non-stick tray and bake for about 20 minutes, stirring every 7 minutes or so, until browned.
+5. Without oil, a non-stick tray keeps the pieces from sticking, and an extra 1/2 tbsp coconut aminos makes up for the flavour.

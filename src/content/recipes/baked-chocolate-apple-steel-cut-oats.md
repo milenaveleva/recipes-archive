@@ -1,0 +1,246 @@
+---
+title: Baked Chocolate Apple Steel-Cut Oats
+description: Steel-cut oats and chopped apple baked slowly in a blended chocolate mix of soy milk, dates, flaxseed, almond butter, cinnamon and protein powder.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2025/01/baked-oats-apple-protein-featured.jpg
+imageAlt: Baked Chocolate Apple Steel-Cut Oats
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/baked-protein-oats/
+  kcalPerServing: 350
+author: Nisha Melvani
+servings: 6
+prepTime: PT5M
+cookTime: PT1H
+totalTime: PT1H5M
+cuisine: American
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 200 g steel-cut oats, dry
+    quantity: 200
+    unit: g
+    item: steel-cut oats
+    note: dry
+    grams: 200
+    fdcId: 2346397
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 small apples
+    quantity: 2
+    unit: small
+    item: apples
+    grams: 298
+    fdcId: 171688
+    matchConfidence: high
+    cooking: baked
+  - raw: 600 ml soy milk, unsweetened
+    quantity: 600
+    unit: ml
+    item: soy milk
+    note: unsweetened
+    grams: 618
+    milliliters: 600
+    fdcId: 9000102
+    matchConfidence: high
+    cooking: baked
+  - raw: 5 tbsp flaxseed meal
+    quantity: 5
+    unit: tbsp
+    item: flaxseed meal
+    grams: 35
+    milliliters: 73.934
+    fdcId: 2262075
+    matchConfidence: medium
+    cooking: baked
+  - raw: 3 tbsp cocoa powder, unsweetened
+    quantity: 3
+    unit: tbsp
+    item: cocoa powder
+    note: unsweetened
+    grams: 16.2
+    milliliters: 44.3604
+    fdcId: 169593
+    matchConfidence: medium
+    cooking: baked
+  - raw: 5 large Medjool dates, pitted
+    quantity: 5
+    unit: large
+    item: Medjool dates
+    note: pitted
+    grams: 120
+    fdcId: 168191
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tbsp almond butter
+    quantity: 2
+    unit: tbsp
+    item: almond butter
+    grams: 32
+    milliliters: 29.5736
+    fdcId: 168588
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1½ tsp vanilla extract
+    quantity: 1.5
+    unit: tsp
+    item: vanilla extract
+    grams: 6.3
+    milliliters: 7.39338
+    fdcId: 173471
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp ground cinnamon
+    quantity: 1
+    unit: tsp
+    item: ground cinnamon
+    grams: 2.6
+    milliliters: 4.92892
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 pinch ground cloves
+    quantity: 1
+    unit: pinch
+    item: ground cloves
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 171321
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1½ tsp baking powder
+    quantity: 1.5
+    unit: tsp
+    item: baking powder
+    grams: 6.9
+    milliliters: 7.39338
+    fdcId: 172804
+    matchConfidence: medium
+    cooking: baked
+  - raw: 52 g pea protein powder
+    quantity: 52
+    unit: g
+    item: pea protein powder
+    grams: 52
+    fdcId: 9000117
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 358
+    energyKj: 1496
+    protein_g: 17.8
+    fat_g: 10.5
+    satFat_g: 1.1
+    carbs_g: 51.7
+    fiber_g: 9.3
+    sugar_g: 19.5
+    sodium_mg: 215
+    availableCarb_g: 42.1
+  glycemic:
+    gi: 46
+    gl: 19
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 91
+  nutriScore:
+    grade: A
+    points: -3
+    category: general
+    version: "2023"
+    coverage: 0.85
+  inflammation:
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 6
+    band: moderate
+    nrf: 42.9
+    nr: 47.3
+    lim: 4.4
+    penalties:
+      satFat: 1.8
+      freeSugar: 0
+      sodium: 2.6
+    coverage: 0.85
+    energySources:
+      - name: "steel-cut oats"
+        pct: 35
+      - name: "Medjool dates"
+        pct: 15
+      - name: "soy milk"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 82
+    copper: 62
+    selenium: 37
+    magnesium: 32
+    phosphorus: 32
+    iron: 28
+    zinc: 18
+    thiamin: 16
+    calcium: 15
+    riboflavin: 13
+    potassium: 13
+    vitB6: 11
+    vitE: 10
+  processing:
+    minimallyProcessedPct: 79.9
+    ultraProcessedPct: 20.1
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 14.392
+    ratios:
+      oligos: 3.56
+      fructose: 11.492
+      polyols: 1.121
+      lactose: 0
+    perServing:
+      fructan_g: 0.362
+      gos_g: 0.689
+      excessFructose_g: 1.724
+      lactose_g: 0
+      sorbitol_g: 0.224
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Heat the oven to 190°C and lightly oil a baking dish of about 3 litres (23 × 33 cm) if you like; set it on the middle shelf for even heat.
+2. Core the apples and cut them into bite-sized pieces.
+3. Spread the apples and steel-cut oats evenly over the base of the dish.
+4. Blend the soy milk, flaxseed, dates, cinnamon, cloves, baking powder, cocoa, almond butter, vanilla and protein powder on high until completely smooth.
+5. Pour the blend over the oats and apples so everything is covered.
+6. Bake for about 60 minutes, stirring every 15 minutes so it cooks evenly and doesn't stick, until the oats are tender but still chewy.
+7. Serve topped with fresh fruit, a spoonful of plant-based yogurt or a drizzle of honey.
+8. For each extra scoop of protein powder, add about 120 ml more soy milk.
+9. To reheat a portion, microwave it at medium power for 1 to 2 minutes, or warm it in a covered dish in a 175°C oven for 10 to 15 minutes, adding a splash of soy milk if it seems dry.

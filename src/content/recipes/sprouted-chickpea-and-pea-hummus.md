@@ -1,0 +1,194 @@
+---
+title: Sprouted Chickpea and Pea Hummus
+description: A hummus of home-sprouted chickpeas and green peas blended with tahini, garlic, lemon and cumin.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2026/07/how-to-sprout-feature.jpg
+imageAlt: Sprouted Chickpea and Pea Hummus
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/how-to-sprout-seeds/
+  kcalPerServing: 181
+author: Nisha Melvani
+servings: 4
+prepTime: PT10M
+totalTime: PT10M
+cuisine: Middle Eastern
+course: Condiment
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 120 g sprouted chickpeas
+    quantity: 120
+    unit: g
+    item: sprouted chickpeas
+    grams: 120
+    fdcId: 170422
+    matchConfidence: medium
+    cooking: raw
+  - raw: 110 g sprouted green peas
+    quantity: 110
+    unit: g
+    item: sprouted green peas
+    grams: 110
+    fdcId: 170422
+    matchConfidence: high
+    cooking: raw
+  - raw: 60 g tahini
+    quantity: 60
+    unit: g
+    item: tahini
+    grams: 60
+    fdcId: 169410
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 large cloves garlic
+    quantity: 2
+    unit: large
+    item: cloves garlic
+    grams: 6
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: 90 ml lemon juice
+    quantity: 90
+    unit: ml
+    item: lemon juice
+    grams: 92.8
+    milliliters: 90
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp ground cumin
+    quantity: 1
+    unit: tsp
+    item: ground cumin
+    grams: 2.1
+    milliliters: 4.92892
+    fdcId: 170923
+    matchConfidence: medium
+    cooking: raw
+  - raw: water, as needed
+    item: water
+    note: as needed
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 166
+    energyKj: 695
+    protein_g: 8
+    fat_g: 7.8
+    satFat_g: 1.1
+    carbs_g: 21.7
+    fiber_g: 2.4
+    sugar_g: 0.7
+    sodium_mg: 24
+    availableCarb_g: 19.3
+  glycemic:
+    gi: 61
+    gl: 12
+    giBand: medium
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: A
+    points: -5
+    category: general
+    version: "2023"
+    coverage: 0.41
+  inflammation:
+    score: -0.1
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.1
+  balance:
+    score: 6
+    band: moderate
+    nrf: 42.4
+    nr: 48.1
+    lim: 5.6
+    penalties:
+      satFat: 3.3
+      freeSugar: 1.7
+      sodium: 0.6
+    coverage: 0.41
+    energySources:
+      - name: "tahini"
+        pct: 51
+      - name: "sprouted chickpeas"
+        pct: 22
+      - name: "sprouted green peas"
+        pct: 21
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 46
+    thiamin: 28
+    folate: 26
+    manganese: 22
+    vitC: 17
+    niacin: 17
+    phosphorus: 17
+    pantothenicAcid: 15
+    riboflavin: 14
+    vitB6: 12
+    magnesium: 12
+    zinc: 12
+    iron: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 3.755
+    ratios:
+      oligos: 3.572
+      fructose: 0.366
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.564
+      gos_g: 0.368
+      excessFructose_g: 0.055
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Soak the dried green peas and chickpeas in separate bowls of water for 6 to 8 hours.
+2. Drain and rinse them, then leave them to drain, rinsing twice a day, for about a day until they sprout; keep the chickpeas in the fridge while they sprout. Let the sprouts air-dry for about 8 hours before storing them.
+3. If you prefer them cooked, simmer the sprouts in water until very soft; for a raw hummus, skip this.
+4. Blend the sprouts with the tahini, garlic, lemon juice, cumin and enough water to make it smooth, then adjust the lemon and tahini to taste. A drizzle of olive oil on top makes it richer.

@@ -1,0 +1,297 @@
+---
+title: Orzo Bowl with Crispy Tofu and Sweet Potato
+description: Orzo with roasted cubes of tofu and sweet potato, kale, red onion, parsley and pepitas in an Italian-herb red wine vinaigrette.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2023/05/orzo-salad-with-tofu-featured.jpg
+imageAlt: Orzo Bowl with Crispy Tofu and Sweet Potato
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/orzo-salad-with-tofu/
+  kcalPerServing: 492
+author: Nisha Melvani
+servings: 4
+prepTime: PT10M
+cookTime: PT20M
+totalTime: PT30M
+cuisine: Mediterranean
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 320 g whole-wheat orzo, dry
+    quantity: 320
+    unit: g
+    item: whole-wheat orzo
+    note: dry
+    grams: 320
+    fdcId: 169738
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 198 g extra-firm tofu, pressed and cut into 1–2 cm cubes
+    quantity: 198
+    unit: g
+    item: extra-firm tofu
+    note: pressed and cut into 1–2 cm cubes
+    grams: 198
+    fdcId: 172475
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 large sweet potato, cut into 2 cm pieces
+    quantity: 1
+    unit: large
+    item: sweet potato
+    note: cut into 2 cm pieces
+    grams: 130
+    fdcId: 168482
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tbsp cornstarch
+    quantity: 1
+    unit: tbsp
+    item: cornstarch
+    grams: 8
+    milliliters: 14.7868
+    fdcId: 169698
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tbsp olive oil
+    quantity: 1
+    unit: tbsp
+    item: olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 10 g kale, finely chopped
+    quantity: 10
+    unit: g
+    item: kale
+    note: finely chopped
+    grams: 10
+    fdcId: 168421
+    matchConfidence: high
+    cooking: raw
+  - raw: 80 g red onion, finely diced
+    quantity: 80
+    unit: g
+    item: red onion
+    note: finely diced
+    grams: 80
+    fdcId: 89034234
+    matchConfidence: high
+    cooking: raw
+  - raw: 20 g parsley, fresh, chopped
+    quantity: 20
+    unit: g
+    item: parsley
+    note: fresh, chopped
+    grams: 20
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+  - raw: 43 g roasted pepitas
+    quantity: 43
+    unit: g
+    item: roasted pepitas
+    grams: 43
+    fdcId: 170556
+    matchConfidence: medium
+    cooking: raw
+  - raw: 5 tbsp extra virgin olive oil
+    group: For the dressing
+    quantity: 5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 72
+    milliliters: 73.934
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 25 ml red wine vinegar
+    group: For the dressing
+    quantity: 25
+    unit: ml
+    item: red wine vinegar
+    grams: 25.2
+    milliliters: 25
+    fdcId: 82011220
+    matchConfidence: high
+    cooking: raw
+  - raw: 4 tsp honey
+    group: For the dressing
+    quantity: 4
+    unit: tsp
+    item: honey
+    grams: 28.3
+    milliliters: 19.71568
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: ¾ tsp Italian seasoning
+    group: For the dressing
+    quantity: 0.75
+    unit: tsp
+    item: Italian seasoning
+    grams: 0.8
+    milliliters: 3.69669
+    fdcId: 9000107
+    matchConfidence: medium
+    cooking: raw
+  - raw: ¼ tsp crushed red pepper
+    group: For the dressing
+    quantity: 0.25
+    unit: tsp
+    item: crushed red pepper
+    grams: 0.4
+    milliliters: 1.23223
+    fdcId: 170932
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 small cloves garlic
+    group: For the dressing
+    quantity: 2
+    unit: small
+    item: cloves garlic
+    grams: 6
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: black pepper to taste
+    group: For the dressing
+    item: black pepper to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 673
+    energyKj: 2815
+    protein_g: 24.1
+    fat_g: 33.5
+    satFat_g: 4.9
+    carbs_g: 78.2
+    fiber_g: 10.7
+    sugar_g: 11.1
+    sodium_mg: 27
+    availableCarb_g: 67.5
+  glycemic:
+    gi: 50
+    gl: 34
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 94
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.19
+  balance:
+    score: 5
+    band: moderate
+    nrf: 33.3
+    nr: 38.9
+    lim: 5.5
+    penalties:
+      satFat: 3.6
+      freeSugar: 1.7
+      sodium: 0.2
+    coverage: 1
+    energySources:
+      - name: "whole-wheat orzo"
+        pct: 42
+      - name: "extra virgin olive oil"
+        pct: 24
+      - name: "extra-firm tofu"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 159
+    selenium: 132
+    vitK: 90
+    copper: 86
+    magnesium: 46
+    phosphorus: 39
+    zinc: 38
+    niacin: 35
+    thiamin: 30
+    calcium: 30
+    iron: 30
+    vitE: 26
+    pantothenicAcid: 22
+    vitB6: 20
+    folate: 19
+    riboflavin: 18
+    vitC: 17
+    vitA: 15
+    potassium: 11
+  processing:
+    minimallyProcessedPct: 89.4
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 8.583
+    ratios:
+      oligos: 7.172
+      fructose: 2.81
+      polyols: 0.013
+      lactose: 0
+    perServing:
+      fructan_g: 1.325
+      gos_g: 0.263
+      excessFructose_g: 0.421
+      lactose_g: 0
+      sorbitol_g: 0.003
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Heat the oven to 220°C.
+2. Boil the orzo until al dente, drain and set aside.
+3. Toss the tofu and sweet potato with the cornstarch in a big bowl, then with the tablespoon of olive oil. Spread on a large rimmed non-stick tray and bake for about 15 minutes, until golden.
+4. Whisk the extra virgin olive oil, vinegar, honey, Italian seasoning and pepper flakes in a bowl, grate in the garlic and add black pepper.
+5. Combine the orzo, kale, onion, parsley, pepitas, tofu and sweet potato in a large bowl, pour over the dressing and toss well.
+6. Cut the tofu and sweet potato to the same size so they crisp evenly, and chop the kale and onion small.
+7. Soaking the cut onion in cold water for 10 minutes tames its bite.
+8. Leftovers keep in a sealed container in the fridge for up to 4 days.

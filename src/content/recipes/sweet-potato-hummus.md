@@ -1,0 +1,303 @@
+---
+title: Sweet Potato Hummus
+description: A smooth, golden hummus of roasted sweet potato, chickpeas and tahini with lemon and turmeric, topped with crisp oven-roasted lentils.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2024/05/sweet-potato-hummus-featured.jpg
+imageAlt: Sweet Potato Hummus
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/sweet-potato-hummus/
+  kcalPerServing: 357
+author: Nisha Melvani
+servings: 5
+prepTime: PT5M
+cookTime: PT15M
+totalTime: PT20M
+cuisine: Middle Eastern
+course: Condiment
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 450 g sweet potato
+    quantity: 450
+    unit: g
+    item: sweet potato
+    grams: 450
+    fdcId: 168482
+    matchConfidence: medium
+    cooking: baked
+  - raw: 86 g chickpeas, dry
+    quantity: 86
+    unit: g
+    item: chickpeas
+    note: dry
+    grams: 86
+    fdcId: 173756
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 small clove garlic
+    quantity: 1
+    unit: small
+    item: clove garlic
+    grams: 3
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: ½ tsp turmeric
+    quantity: 0.5
+    unit: tsp
+    item: turmeric
+    grams: 1.5
+    milliliters: 2.46446
+    fdcId: 172231
+    matchConfidence: medium
+    cooking: raw
+  - raw: ½ tsp onion powder
+    quantity: 0.5
+    unit: tsp
+    item: onion powder
+    grams: 1.1
+    milliliters: 2.46446
+    fdcId: 171327
+    matchConfidence: medium
+    cooking: raw
+  - raw: ¼ tsp black pepper
+    quantity: 0.25
+    unit: tsp
+    item: black pepper
+    grams: 0.6
+    milliliters: 1.23223
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+  - raw: ¼ tsp cayenne pepper
+    quantity: 0.25
+    unit: tsp
+    item: cayenne pepper
+    grams: 0.4
+    milliliters: 1.23223
+    fdcId: 170932
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp lemon zest
+    quantity: 1
+    unit: tsp
+    item: lemon zest
+    grams: 4.4
+    milliliters: 4.92892
+    fdcId: 169103
+    matchConfidence: high
+    cooking: raw
+  - raw: 45 ml lemon juice
+    quantity: 45
+    unit: ml
+    item: lemon juice
+    grams: 46.4
+    milliliters: 45
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 60 g tahini
+    quantity: 60
+    unit: g
+    item: tahini
+    grams: 60
+    fdcId: 169410
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tbsp extra-virgin olive oil
+    quantity: 2
+    unit: tbsp
+    item: extra-virgin olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 180 ml water
+    quantity: 180
+    unit: ml
+    item: water
+    grams: 180.3
+    milliliters: 180
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 49 g lentils, dry
+    group: For roasted lentil topping
+    quantity: 49
+    unit: g
+    item: lentils
+    note: dry
+    grams: 49
+    fdcId: 172420
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp olive oil
+    group: For roasted lentil topping
+    quantity: 1
+    unit: tsp
+    item: olive oil
+    grams: 4.5
+    milliliters: 4.92892
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: pinch of garlic powder
+    group: For roasted lentil topping
+    quantity: 1
+    unit: pinch
+    item: garlic powder
+    grams: 0.2
+    milliliters: 0.3080575
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: baked
+  - raw: pinch of onion powder
+    group: For roasted lentil topping
+    quantity: 1
+    unit: pinch
+    item: onion powder
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 171327
+    matchConfidence: medium
+    cooking: baked
+  - raw: pinch of paprika
+    group: For roasted lentil topping
+    quantity: 1
+    unit: pinch
+    item: paprika
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 171329
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 307
+    energyKj: 1285
+    protein_g: 9.5
+    fat_g: 13.4
+    satFat_g: 1.8
+    carbs_g: 40.5
+    fiber_g: 6.3
+    sugar_g: 6.6
+    sodium_mg: 45
+    availableCarb_g: 34.1
+  glycemic:
+    gi: 40
+    gl: 14
+    giBand: low
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 91
+  nutriScore:
+    grade: A
+    points: -1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.1
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.19
+  balance:
+    score: 6
+    band: moderate
+    nrf: 43.4
+    nr: 47.2
+    lim: 3.8
+    penalties:
+      satFat: 3
+      freeSugar: 0.2
+      sodium: 0.6
+    coverage: 1
+    energySources:
+      - name: "sweet potato"
+        pct: 25
+      - name: "tahini"
+        pct: 22
+      - name: "chickpeas"
+        pct: 21
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 59
+    copper: 51
+    vitA: 34
+    thiamin: 27
+    vitC: 22
+    folate: 22
+    pantothenicAcid: 20
+    vitB6: 18
+    phosphorus: 16
+    zinc: 14
+    riboflavin: 12
+    iron: 11
+    potassium: 11
+    niacin: 10
+    magnesium: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 4.196
+    ratios:
+      oligos: 4.045
+      fructose: 0.299
+      polyols: 0.002
+      lactose: 0
+    perServing:
+      fructan_g: 0.658
+      gos_g: 0.403
+      excessFructose_g: 0.045
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
+2. Simmer the lentils in plenty of water until tender, about 20–30 minutes; drain.
+3. Roast the sweet potato whole at 200°C until soft right through, then let it cool enough to scoop the flesh from the skin. A narrow potato cooks fastest; take it out as soon as it is tender.
+4. Put the sweet potato flesh in a food processor with the chickpeas, garlic, turmeric, onion powder, seasoning, black pepper and cayenne, and pulse about 15 times until nearly ground, scraping down the bowl.
+5. Stir the lemon juice and zest, tahini, olive oil and water together in a jug.
+6. With the motor running, pour in the tahini mixture (or add it in two goes, pulsing between) and process until silky. Add more lemon to taste.
+7. Rest the hummus for half an hour so the flavours settle, or serve at once. Hummus from the fridge loosens with a spoonful of warm water.
+8. For the topping, heat the oven to 200°C. Spread the cooked lentils on a non-stick tray, toss with the olive oil, garlic powder, onion powder and paprika, and roast for about 15 minutes, stirring halfway, until crisp. Spoon over the hummus with chopped scallions or chili crisp if you like.
+9. Any herbs and spices you have on hand can replace the ones listed.

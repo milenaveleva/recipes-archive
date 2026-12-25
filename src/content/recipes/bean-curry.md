@@ -1,0 +1,281 @@
+---
+title: Bean Curry
+description: A tomato-based bean curry with garam masala, ginger and a little yogurt stirred through, finished with lime and cilantro.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2021/07/Bean-Curry-with-Roasted-Potatoes.jpg
+imageAlt: Bean Curry
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/bean-curry-with-roasted-potatoes/
+  kcalPerServing: 319
+author: Nisha Melvani
+servings: 4
+prepTime: PT5M
+cookTime: PT25M
+totalTime: PT30M
+cuisine: Indian
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 1 tbsp olive oil
+    quantity: 1
+    unit: tbsp
+    item: olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 large yellow onion, chopped
+    quantity: 1
+    unit: large
+    item: yellow onion
+    note: chopped
+    grams: 143
+    fdcId: 91000344
+    matchConfidence: high
+    cooking: fried
+  - raw: 4 cloves garlic, minced
+    quantity: 4
+    unit: cloves
+    item: garlic
+    note: minced
+    grams: 12
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 6 g ginger, grated
+    quantity: 6
+    unit: g
+    item: ginger
+    note: grated
+    grams: 6
+    fdcId: 169231
+    matchConfidence: high
+    cooking: fried
+  - raw: 150 g plain soy yogurt
+    quantity: 150
+    unit: g
+    item: plain soy yogurt
+    grams: 150
+    fdcId: 87006987
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 large tomatoes, diced
+    quantity: 2
+    unit: large
+    item: tomatoes
+    note: diced
+    grams: 124
+    fdcId: 170457
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tbsp garam masala
+    quantity: 1
+    unit: tbsp
+    item: garam masala
+    grams: 8.4
+    milliliters: 14.7868
+    fdcId: 9000110
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tsp ground coriander
+    quantity: 1
+    unit: tsp
+    item: ground coriander
+    grams: 1.8
+    milliliters: 4.92892
+    fdcId: 92006194
+    matchConfidence: high
+    cooking: fried
+  - raw: ½ tsp ground turmeric
+    quantity: 0.5
+    unit: tsp
+    item: ground turmeric
+    grams: 1.5
+    milliliters: 2.46446
+    fdcId: 172231
+    matchConfidence: medium
+    cooking: fried
+  - raw: ½ tsp cayenne pepper
+    quantity: 0.5
+    unit: tsp
+    item: cayenne pepper
+    grams: 0.9
+    milliliters: 2.46446
+    fdcId: 170932
+    matchConfidence: medium
+    cooking: fried
+  - raw: 425 g canned tomato purée
+    quantity: 425
+    unit: g
+    item: canned tomato purée
+    grams: 425
+    fdcId: 169074
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 tsp honey
+    quantity: 2
+    unit: tsp
+    item: honey
+    grams: 14.1
+    milliliters: 9.85784
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: 173 g kidney beans, dry
+    quantity: 173
+    unit: g
+    item: kidney beans
+    note: dry
+    grams: 173
+    fdcId: 173744
+    matchConfidence: high
+    cooking: boiled
+  - raw: 30 ml lime juice
+    quantity: 30
+    unit: ml
+    item: lime juice
+    grams: 30.7
+    milliliters: 30
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp chopped cilantro
+    quantity: 2
+    unit: tbsp
+    item: chopped cilantro
+    grams: 2
+    milliliters: 29.5736
+    fdcId: 169997
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 274
+    energyKj: 1147
+    protein_g: 13.4
+    fat_g: 5.2
+    satFat_g: 0.7
+    carbs_g: 47.5
+    fiber_g: 10.7
+    sugar_g: 11.7
+    sodium_mg: 25
+    availableCarb_g: 36.8
+  glycemic:
+    gi: 39
+    gl: 14
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 62
+  nutriScore:
+    grade: A
+    points: -1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.5
+  balance:
+    score: 7
+    band: high
+    nrf: 61.7
+    nr: 66.4
+    lim: 4.6
+    penalties:
+      satFat: 1.3
+      freeSugar: 2.9
+      sodium: 0.4
+    coverage: 1
+    energySources:
+      - name: "kidney beans"
+        pct: 53
+      - name: "olive oil"
+        pct: 11
+      - name: "plain soy yogurt"
+        pct: 9
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 48
+    copper: 45
+    iron: 27
+    folate: 23
+    magnesium: 21
+    potassium: 21
+    vitC: 20
+    thiamin: 17
+    vitB6: 17
+    phosphorus: 17
+    vitE: 16
+    zinc: 14
+    vitK: 12
+    riboflavin: 12
+    niacin: 12
+    pantothenicAcid: 12
+  processing:
+    minimallyProcessedPct: 90.7
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 13.739
+    ratios:
+      oligos: 12.966
+      fructose: 1.54
+      polyols: 0.005
+      lactose: 0
+    perServing:
+      fructan_g: 2.362
+      gos_g: 0.565
+      excessFructose_g: 0.231
+      lactose_g: 0
+      sorbitol_g: 0.001
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Soak the kidney beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
+2. Warm the olive oil in a large saucepan over medium-high heat and soften the onion, garlic and ginger for about 5 minutes, until the onion turns translucent.
+3. Stir 3 tablespoons of the yogurt into the pan.
+4. Tip in the diced tomatoes with the garam masala, coriander, turmeric and cayenne, and cook, stirring often, for about 4 minutes until the tomatoes collapse.
+5. Pour in 240 ml water, the tomato purée and the honey, stir well and let it bubble gently, uncovered, for 5 minutes.
+6. Add the beans and keep simmering until they are hot, then stir in the rest of the yogurt and the lime juice. Taste, add more lime if needed, and scatter the cilantro over the top.
+7. For a milder pot, cut back on the cayenne or leave it out.
+8. Without oil, soften the aromatics in a splash of vegetable broth and brighten the curry with lemon juice.

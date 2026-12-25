@@ -1,0 +1,166 @@
+---
+title: Plantain Fritters
+description: Small patties of mashed ripe plantain bound with arrowroot and seasoned with chilli and garlic, baked until golden.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2023/10/plantain-fritters-featured.jpg
+imageAlt: Plantain Fritters
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/plantain-fritters-recipe/
+  kcalPerServing: 14
+author: Nisha Melvani
+servings: 9
+prepTime: PT5M
+cookTime: PT10M
+totalTime: PT15M
+cuisine: Caribbean
+course: Side Dish
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 2 ripe plantains, yellow with black spots
+    quantity: 2
+    item: ripe plantains
+    note: yellow with black spots
+    grams: 540
+    fdcId: 169130
+    matchConfidence: high
+    cooking: baked
+  - raw: 4 tbsp arrowroot powder
+    quantity: 4
+    unit: tbsp
+    item: arrowroot powder
+    grams: 32
+    milliliters: 59.1472
+    fdcId: 84003983
+    matchConfidence: medium
+    cooking: baked
+  - raw: ½ tsp chili powder
+    quantity: 0.5
+    unit: tsp
+    item: chili powder
+    grams: 1.3
+    milliliters: 2.46446
+    fdcId: 171319
+    matchConfidence: medium
+    cooking: baked
+  - raw: ¼ tsp garlic powder
+    quantity: 0.25
+    unit: tsp
+    item: garlic powder
+    grams: 0.8
+    milliliters: 1.23223
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tbsp olive oil, for brushing
+    quantity: 1
+    unit: tbsp
+    item: olive oil
+    note: for brushing
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 99
+    energyKj: 413
+    protein_g: 0.8
+    fat_g: 1.7
+    satFat_g: 0.2
+    carbs_g: 22.2
+    fiber_g: 1.2
+    sugar_g: 10.5
+    sodium_mg: 6
+    availableCarb_g: 21
+  glycemic:
+    gi: 59
+    gl: 12
+    giBand: medium
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: C
+    points: 7
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.2
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.01
+  balance:
+    score: 5
+    band: moderate
+    nrf: 33.4
+    nr: 34.7
+    lim: 1.3
+    penalties:
+      satFat: 1.1
+      freeSugar: 0
+      sodium: 0.3
+    coverage: 1
+    energySources:
+      - name: "ripe plantains"
+        pct: 74
+      - name: "olive oil"
+        pct: 13
+      - name: "arrowroot powder"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 15
+    vitC: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.698
+    ratios:
+      oligos: 1.685
+      fructose: 0.022
+      polyols: 0.003
+      lactose: 0
+    perServing:
+      fructan_g: 0.339
+      gos_g: 0.003
+      excessFructose_g: 0.003
+      lactose_g: 0
+      sorbitol_g: 0.001
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Heat the oven to 190°C and line a baking tray with baking paper.
+2. Peel the plantains and mash them in a large bowl with a fork, leaving a few lumps.
+3. Mix in the arrowroot, chili powder and garlic powder until evenly combined.
+4. Drop 2 to 3 tbsp of the mixture per fritter onto the tray and flatten slightly. Bake for about 12 minutes, turning them halfway and brushing lightly with olive oil at that point for a crisper outside. They can also be shallow-fried in a non-stick pan or air-fried.
+5. Riper plantains mash more easily and give sweeter fritters; plain yellow ones without spots give a less sweet result.
+6. They keep in the fridge for up to 5 days; reheat in a pan, the microwave or a 180°C oven. To freeze, layer them between sheets of baking paper in a freezer box and keep for up to 3 months.

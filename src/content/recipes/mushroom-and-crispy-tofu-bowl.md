@@ -1,0 +1,318 @@
+---
+title: Mushroom and Crispy Tofu Bowl
+description: Crispy baked shredded tofu and roasted king oyster mushrooms over shaved cabbage, carrot and quinoa with a ginger miso dressing.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2024/11/mushroom-tofu-salad-featured.jpg
+imageAlt: Mushroom and Crispy Tofu Bowl
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/mushroom-tofu-bowl/
+  kcalPerServing: 319
+author: Nisha Melvani
+servings: 4
+prepTime: PT10M
+cookTime: PT25M
+totalTime: PT35M
+cuisine: International
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 400 g super-firm tofu, pressed
+    group: For the tofu
+    quantity: 400
+    unit: g
+    item: super-firm tofu
+    note: pressed
+    grams: 400
+    fdcId: 174290
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tbsp avocado oil
+    group: For the tofu
+    quantity: 1
+    unit: tbsp
+    item: avocado oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 173573
+    matchConfidence: high
+    cooking: baked
+  - raw: 1½ tbsp low-sodium soy sauce
+    group: For the tofu
+    quantity: 1.5
+    unit: tbsp
+    item: low-sodium soy sauce
+    grams: 20.3
+    milliliters: 22.1802
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tbsp nutritional yeast
+    group: For the tofu
+    quantity: 1
+    unit: tbsp
+    item: nutritional yeast
+    grams: 4
+    milliliters: 14.7868
+    fdcId: 82011009
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp garlic powder
+    group: For the tofu
+    quantity: 1
+    unit: tsp
+    item: garlic powder
+    grams: 3.2
+    milliliters: 4.92892
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: baked
+  - raw: ¾ tsp chipotle powder
+    group: For the tofu
+    quantity: 0.75
+    unit: tsp
+    item: chipotle powder
+    grams: 2
+    milliliters: 3.69669
+    fdcId: 9000109
+    matchConfidence: medium
+    cooking: baked
+  - raw: 370 g king oyster mushrooms
+    group: For the tofu
+    quantity: 370
+    unit: g
+    item: king oyster mushrooms
+    grams: 370
+    fdcId: 81008025
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 ½ tbsp white miso
+    group: For the dressing
+    quantity: 1.5
+    unit: tbsp
+    item: white miso
+    grams: 26
+    milliliters: 22.1802
+    fdcId: 81017044
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp low-sodium soy sauce
+    group: For the dressing
+    quantity: 1
+    unit: tbsp
+    item: low-sodium soy sauce
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: raw
+  - raw: 3 tbsp rice vinegar
+    group: For the dressing
+    quantity: 3
+    unit: tbsp
+    item: rice vinegar
+    grams: 45
+    milliliters: 44.3604
+    fdcId: 81017016
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 cloves garlic, minced
+    group: For the dressing
+    quantity: 2
+    unit: cloves
+    item: garlic
+    note: minced
+    grams: 6
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: 15 g fresh ginger, grated
+    group: For the dressing
+    quantity: 15
+    unit: g
+    item: fresh ginger
+    note: grated
+    grams: 15
+    fdcId: 169231
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp honey
+    group: For the dressing
+    quantity: 1
+    unit: tbsp
+    item: honey
+    grams: 21.2
+    milliliters: 14.7868
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 140 g cabbage, shredded
+    group: For the salad
+    quantity: 140
+    unit: g
+    item: cabbage
+    note: shredded
+    grams: 140
+    fdcId: 169975
+    matchConfidence: high
+    cooking: raw
+  - raw: 110 g carrots, shredded
+    group: For the salad
+    quantity: 110
+    unit: g
+    item: carrots
+    note: shredded
+    grams: 110
+    fdcId: 170393
+    matchConfidence: high
+    cooking: raw
+  - raw: 61 g quinoa, dry
+    group: For the salad
+    quantity: 61
+    unit: g
+    item: quinoa
+    note: dry
+    grams: 61
+    fdcId: 81001167
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tbsp sesame seeds
+    group: For the salad
+    quantity: 1
+    unit: tbsp
+    item: sesame seeds
+    grams: 9
+    milliliters: 14.7868
+    fdcId: 169412
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 282
+    energyKj: 1180
+    protein_g: 18
+    fat_g: 11.7
+    satFat_g: 1.7
+    carbs_g: 32.1
+    fiber_g: 8.1
+    sugar_g: 11.4
+    sodium_mg: 497
+    availableCarb_g: 24
+  glycemic:
+    gi: 42
+    gl: 10
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 63
+  nutriScore:
+    grade: A
+    points: -1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.7
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.38
+  balance:
+    score: 7
+    band: high
+    nrf: 61.1
+    nr: 74.9
+    lim: 13.8
+    penalties:
+      satFat: 3.1
+      freeSugar: 3.1
+      sodium: 7.7
+    coverage: 1
+    energySources:
+      - name: "super-firm tofu"
+        pct: 29
+      - name: "quinoa"
+        pct: 19
+      - name: "avocado oil"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 58
+    copper: 47
+    niacin: 45
+    pantothenicAcid: 44
+    selenium: 31
+    riboflavin: 30
+    folate: 29
+    vitK: 28
+    phosphorus: 27
+    vitA: 26
+    calcium: 25
+    magnesium: 25
+    zinc: 25
+    thiamin: 24
+    vitB6: 24
+    iron: 21
+    vitC: 17
+    potassium: 17
+    vitE: 15
+    choline: 10
+  processing:
+    minimallyProcessedPct: 64.1
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 5.89
+    ratios:
+      oligos: 4.466
+      fructose: 1.958
+      polyols: 0.89
+      lactose: 0
+    perServing:
+      fructan_g: 0.788
+      gos_g: 0.193
+      excessFructose_g: 0.294
+      lactose_g: 0
+      sorbitol_g: 0.059
+      mannitol_g: 0.297
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Cook the quinoa in plenty of boiling water until tender; drain.
+2. Heat the oven to 200°C and line two large baking trays with baking paper or silicone mats.
+3. Grate the tofu on the coarse side of a box grater onto one tray. Drizzle with a little of the oil, sprinkle over the tamari, nutritional yeast, garlic powder and chipotle and toss to coat. Bake for about 25 minutes, turning halfway, until crisp and golden.
+4. Slice the mushrooms, spread them on the second tray with the rest of the oil and roast alongside the tofu until browned; they cook faster than the tofu, so check them early.
+5. Whisk the miso, tamari and vinegar together until smooth, then stir in the garlic, ginger and honey.
+6. Put the tofu, mushrooms, cabbage, carrot and quinoa in a big bowl, add dressing to taste and toss. Finish with sesame seeds.
+7. Eat warm, cold or at room temperature; leftovers reheat in the oven or microwave.

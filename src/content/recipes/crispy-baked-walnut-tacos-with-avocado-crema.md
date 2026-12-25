@@ -1,0 +1,235 @@
+---
+title: Crispy Baked Walnut Tacos with Avocado Crema
+description: Corn tortillas folded around walnut-lentil taco filling and oven-baked flat between two trays until crisp, served with a blended avocado, yogurt and lime crema.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2023/07/walnut-meat-high-protein-featured.jpg
+imageAlt: Crispy Baked Walnut Tacos with Avocado Crema
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/vegan-tacos/
+  kcalPerServing: 426
+author: Nisha Melvani
+servings: 6
+prepTime: PT10M
+cookTime: PT20M
+totalTime: PT30M
+cuisine: Mexican
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: walnut-lentil taco filling (one batch)
+    item: walnut-lentil taco filling
+    note: one batch
+    fdcId: 170187
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: baked
+  - raw: tofu taco filling (alternative)
+    item: tofu taco filling
+    note: alternative
+    fdcId: 172475
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: baked
+  - raw: 12 small soft corn tortillas
+    quantity: 12
+    unit: small
+    item: soft corn tortillas
+    grams: 300
+    fdcId: 175036
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 large avocado
+    group: Avocado Crema (optional for serving)
+    quantity: 1
+    unit: large
+    item: avocado
+    grams: 201
+    fdcId: 171705
+    matchConfidence: high
+    cooking: raw
+  - raw: 120 g plain soy yogurt, unsweetened
+    group: Avocado Crema (optional for serving)
+    quantity: 120
+    unit: g
+    item: plain soy yogurt
+    note: unsweetened
+    grams: 120
+    fdcId: 87006987
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 large clove garlic
+    group: Avocado Crema (optional for serving)
+    quantity: 1
+    unit: large
+    item: clove garlic
+    grams: 3
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 medium jalapeño, seeded and roughly chopped
+    group: Avocado Crema (optional for serving)
+    quantity: 1
+    unit: medium
+    item: jalapeño
+    note: seeded and roughly chopped
+    grams: 14
+    fdcId: 168576
+    matchConfidence: medium
+    cooking: raw
+  - raw: 4 g cilantro, fresh, roughly chopped
+    group: Avocado Crema (optional for serving)
+    quantity: 4
+    unit: g
+    item: cilantro
+    note: fresh, roughly chopped
+    grams: 4
+    fdcId: 169997
+    matchConfidence: medium
+    cooking: raw
+  - raw: 15 ml lime juice
+    group: Avocado Crema (optional for serving)
+    quantity: 15
+    unit: ml
+    item: lime juice
+    grams: 15.3
+    milliliters: 15
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp olive oil
+    group: Avocado Crema (optional for serving)
+    quantity: 1
+    unit: tbsp
+    item: olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: black pepper, to taste
+    group: Avocado Crema (optional for serving)
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 198
+    energyKj: 830
+    protein_g: 4.1
+    fat_g: 9.1
+    satFat_g: 1.5
+    carbs_g: 27.2
+    fiber_g: 5
+    sugar_g: 1.5
+    sodium_mg: 25
+    availableCarb_g: 22.3
+  glycemic:
+    gi: 49
+    gl: 11
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 86
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.05
+  balance:
+    score: 4
+    band: low
+    nrf: 30.6
+    nr: 35.2
+    lim: 4.7
+    penalties:
+      satFat: 3.9
+      freeSugar: 0.2
+      sodium: 0.6
+    coverage: 1
+    energySources:
+      - name: "soft corn tortillas"
+        pct: 55
+      - name: "avocado"
+        pct: 27
+      - name: "olive oil"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 16
+    phosphorus: 14
+    vitB6: 13
+    magnesium: 12
+    pantothenicAcid: 11
+    manganese: 10
+  processing:
+    minimallyProcessedPct: 45.1
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.553
+    ratios:
+      oligos: 0.456
+      fructose: 0.189
+      polyols: 0.004
+      lactose: 0
+    perServing:
+      fructan_g: 0.089
+      gos_g: 0.003
+      excessFructose_g: 0.028
+      lactose_g: 0
+      sorbitol_g: 0.001
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Heat the oven to 200°C (or use a large non-stick frying pan instead).
+2. Warm the tortillas so they bend without cracking, brush one side of each with a little olive oil and lay them oiled side down on a non-stick baking tray.
+3. Spoon the walnut taco filling over one half of each tortilla and fold the other half across. Set a second baking tray on top to keep the tacos pressed shut.
+4. Bake on the middle shelf for 10 minutes, then lift off the top tray, turn the tacos and give them about 10 minutes more, until as crisp as you like.
+5. To cook them in a pan instead, fry them in batches over medium heat with a light film of olive oil, turning once, until both sides are golden.
+6. For the crema, blend the avocado, yogurt, garlic, jalapeño, cilantro and lime juice in a food processor until smooth, adding a splash of olive oil or water to loosen it. Season with pepper and more lime.
+7. The tofu taco filling works in place of the walnut one.
+8. Make a big batch of the filling ahead and fold and bake tacos whenever you need them.
+9. Baked tacos keep for up to 5 days in the fridge or 3 months in the freezer; reheat them at about 180°C until hot through.

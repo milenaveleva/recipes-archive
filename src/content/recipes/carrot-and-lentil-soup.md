@@ -1,0 +1,278 @@
+---
+title: Carrot and Lentil Soup
+description: A chunky brown lentil soup with onion, carrot, red pepper and tomatoes, spiced with chili powder, cumin, paprika and oregano and sharpened with lime.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2023/03/easy-carrot-lentil-soup-featured.jpg
+imageAlt: Carrot and Lentil Soup
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/easy-carrot-and-lentil-soup-recipe/
+  kcalPerServing: 358
+author: Nisha Melvani
+servings: 6
+prepTime: PT10M
+cookTime: PT25M
+totalTime: PT35M
+cuisine: American
+course: Soup
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 2 tbsp olive oil
+    quantity: 2
+    unit: tbsp
+    item: olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 large yellow onion, finely diced
+    quantity: 1
+    unit: large
+    item: yellow onion
+    note: finely diced
+    grams: 143
+    fdcId: 91000344
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 large carrots, finely diced
+    quantity: 2
+    unit: large
+    item: carrots
+    note: finely diced
+    grams: 144
+    fdcId: 170393
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 large red bell pepper, finely diced
+    quantity: 1
+    unit: large
+    item: red bell pepper
+    note: finely diced
+    grams: 185
+    fdcId: 2258590
+    matchConfidence: high
+    cooking: boiled
+  - raw: 5 cloves garlic, minced
+    quantity: 5
+    unit: cloves
+    item: garlic
+    note: minced
+    grams: 15
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tbsp chili powder
+    quantity: 1
+    unit: tbsp
+    item: chili powder
+    grams: 8
+    milliliters: 14.7868
+    fdcId: 171319
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp ground cumin
+    quantity: 1
+    unit: tsp
+    item: ground cumin
+    grams: 2.1
+    milliliters: 4.92892
+    fdcId: 170923
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp paprika
+    quantity: 1
+    unit: tsp
+    item: paprika
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 171329
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp dried oregano
+    quantity: 1
+    unit: tsp
+    item: dried oregano
+    grams: 1
+    milliliters: 4.92892
+    fdcId: 171328
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 454 g brown lentils, dry
+    quantity: 454
+    unit: g
+    item: brown lentils
+    note: dry
+    grams: 454
+    fdcId: 172420
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1440 ml low-sodium vegetable broth
+    quantity: 1440
+    unit: ml
+    item: low-sodium vegetable broth
+    grams: 1460.8
+    milliliters: 1440
+    fdcId: 9000130
+    matchConfidence: high
+    cooking: boiled
+  - raw: 822 g canned diced tomatoes
+    quantity: 822
+    unit: g
+    item: canned diced tomatoes
+    grams: 822
+    fdcId: 170501
+    matchConfidence: high
+    cooking: boiled
+  - raw: freshly ground black pepper to taste
+    item: freshly ground black pepper to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tbsp ground flaxseed
+    quantity: 1
+    unit: tbsp
+    item: ground flaxseed
+    grams: 7
+    milliliters: 14.7868
+    fdcId: 2262075
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 ml lime juice
+    quantity: 30
+    unit: ml
+    item: lime juice
+    grams: 30.7
+    milliliters: 30
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 405
+    energyKj: 1696
+    protein_g: 22.4
+    fat_g: 6.6
+    satFat_g: 0.9
+    carbs_g: 69.2
+    fiber_g: 13.3
+    sugar_g: 13.4
+    sodium_mg: 442
+    availableCarb_g: 55.6
+  glycemic:
+    gi: 30
+    gl: 17
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 75
+  nutriScore:
+    grade: A
+    points: -3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.3
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.29
+  balance:
+    score: 7
+    band: high
+    nrf: 66
+    nr: 72.5
+    lim: 6.4
+    penalties:
+      satFat: 1.1
+      freeSugar: 0.5
+      sodium: 4.7
+    coverage: 1
+    energySources:
+      - name: "brown lentils"
+        pct: 66
+      - name: "canned diced tomatoes"
+        pct: 11
+      - name: "olive oil"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 77
+    manganese: 66
+    vitC: 60
+    folate: 49
+    thiamin: 46
+    vitB6: 39
+    iron: 37
+    vitA: 30
+    pantothenicAcid: 29
+    vitE: 27
+    zinc: 26
+    niacin: 23
+    potassium: 22
+    phosphorus: 21
+    riboflavin: 20
+    choline: 18
+    magnesium: 18
+    vitK: 17
+  processing:
+    minimallyProcessedPct: 86.8
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 15.542
+    ratios:
+      oligos: 13.068
+      fructose: 4.62
+      polyols: 0.329
+      lactose: 0
+    perServing:
+      fructan_g: 2.177
+      gos_g: 0.785
+      excessFructose_g: 0.693
+      lactose_g: 0
+      sorbitol_g: 0.018
+      mannitol_g: 0.048
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Warm the olive oil in a large saucepan or Dutch oven over medium-high heat and cook the onion, carrots and pepper for about 4 minutes, until the onion turns translucent.
+2. Stir in the garlic, chili powder, cumin, paprika and oregano and keep stirring for a minute.
+3. Add the lentils and toast them for a minute, then pour in the broth. Turn the heat down and simmer, lid ajar, for about 15 minutes, until the lentils are just tender.
+4. Only now add the tomatoes, and heat for another 5 minutes: acid added earlier keeps lentils from softening fully.
+5. For a thicker soup, blend roughly half of it until smooth, with a stick blender in the pan or in batches in a jug blender once slightly cooled, and stir it back in. Thin with more broth if needed.
+6. Stir in the flaxseed and season with lime juice and pepper.
+7. The soup keeps for 5 days in a sealed container in the fridge, or up to 3 months frozen; cool it fully first and leave headroom in the container, as it expands when it freezes.

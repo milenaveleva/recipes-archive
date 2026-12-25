@@ -1,0 +1,314 @@
+---
+title: Tofu Mince
+description: Grated tofu browned in a skillet and glazed in a tangy soy, rice vinegar and ginger sauce with scallions, served with rice, edamame, cucumber and nori.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2021/09/tofu-ground-beef-bowl-featured.jpg
+imageAlt: Tofu Mince
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/easy-tofu-ground-beef/
+  kcalPerServing: 198
+author: Nisha Melvani
+servings: 4
+prepTime: PT5M
+cookTime: PT10M
+totalTime: PT15M
+cuisine: Asian Fusion
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 400 g super firm tofu
+    quantity: 400
+    unit: g
+    item: super firm tofu
+    grams: 400
+    fdcId: 174290
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tsp olive oil
+    quantity: 1
+    unit: tsp
+    item: olive oil
+    grams: 4.5
+    milliliters: 4.92892
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 60 ml low-sodium soy sauce
+    quantity: 60
+    unit: ml
+    item: low-sodium soy sauce
+    grams: 54.8
+    milliliters: 60
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 60 ml rice vinegar
+    quantity: 60
+    unit: ml
+    item: rice vinegar
+    grams: 60
+    milliliters: 60
+    fdcId: 81017016
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 tsp toasted sesame oil
+    quantity: 2
+    unit: tsp
+    item: toasted sesame oil
+    grams: 9.1
+    milliliters: 9.85784
+    fdcId: 171016
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 tsp hot sauce
+    quantity: 2
+    unit: tsp
+    item: hot sauce
+    grams: 13
+    milliliters: 9.85784
+    fdcId: 171186
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tbsp honey
+    quantity: 1
+    unit: tbsp
+    item: honey
+    grams: 21.2
+    milliliters: 14.7868
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: 6 g fresh ginger, minced
+    quantity: 6
+    unit: g
+    item: fresh ginger
+    note: minced
+    grams: 6
+    fdcId: 169231
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1/2 tsp ground white pepper
+    quantity: 0.5
+    unit: tsp
+    item: ground white pepper
+    grams: 1.2
+    milliliters: 2.46446
+    fdcId: 170933
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 tsp cornstarch
+    quantity: 2
+    unit: tsp
+    item: cornstarch
+    grams: 5.3
+    milliliters: 9.85784
+    fdcId: 169698
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tbsp water
+    quantity: 1
+    unit: tbsp
+    item: water
+    grams: 14.8
+    milliliters: 14.7868
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 50 g scallions, chopped
+    quantity: 50
+    unit: g
+    item: scallions
+    note: chopped
+    grams: 50
+    fdcId: 170005
+    matchConfidence: medium
+    cooking: raw
+  - raw: 320 g brown rice, dry
+    group: Optional for serving
+    quantity: 320
+    unit: g
+    item: brown rice
+    note: dry
+    grams: 320
+    fdcId: 169703
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 310 g shelled edamame, frozen, thawed
+    group: Optional for serving
+    quantity: 310
+    unit: g
+    item: shelled edamame
+    note: frozen, thawed
+    grams: 310
+    fdcId: 81006017
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 large cucumber, chopped
+    group: Optional for serving
+    quantity: 1
+    unit: large
+    item: cucumber
+    note: chopped
+    grams: 280
+    fdcId: 168409
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp chili oil
+    group: Optional for serving
+    quantity: 1
+    unit: tsp
+    item: chili oil
+    grams: 4
+    milliliters: 4.92892
+    fdcId: 9000004
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp sesame seeds, toasted
+    group: Optional for serving
+    quantity: 1
+    unit: tsp
+    item: sesame seeds
+    note: toasted
+    grams: 3
+    milliliters: 4.92892
+    fdcId: 169412
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 sheets nori
+    group: Optional for serving
+    quantity: 2
+    item: sheets nori
+    grams: 5
+    fdcId: 82020987
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 577
+    energyKj: 2415
+    protein_g: 28.7
+    fat_g: 17.1
+    satFat_g: 2.7
+    carbs_g: 81.9
+    fiber_g: 9.7
+    sugar_g: 10.1
+    sodium_mg: 605
+    availableCarb_g: 72.2
+  glycemic:
+    gi: 63
+    gl: 45
+    giBand: medium
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 87
+  nutriScore:
+    grade: A
+    points: -1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.07
+  balance:
+    score: 5
+    band: moderate
+    nrf: 36.5
+    nr: 45.1
+    lim: 8.6
+    penalties:
+      satFat: 2.4
+      freeSugar: 1.6
+      sodium: 4.6
+    coverage: 1
+    energySources:
+      - name: "brown rice"
+        pct: 51
+      - name: "shelled edamame"
+        pct: 17
+      - name: "super firm tofu"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 175
+    copper: 84
+    folate: 69
+    vitK: 55
+    magnesium: 51
+    selenium: 51
+    thiamin: 47
+    pantothenicAcid: 44
+    phosphorus: 43
+    niacin: 42
+    zinc: 39
+    vitB6: 38
+    iron: 34
+    riboflavin: 33
+    calcium: 29
+    vitB12: 21
+    potassium: 21
+    choline: 19
+    vitC: 17
+    vitE: 12
+  processing:
+    minimallyProcessedPct: 83.7
+    ultraProcessedPct: 0.5
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 7.53
+    ratios:
+      oligos: 5.336
+      fructose: 4.039
+      polyols: 0.35
+      lactose: 0
+    perServing:
+      fructan_g: 0.737
+      gos_g: 0.542
+      excessFructose_g: 0.606
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0.07
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Cook the brown rice in plenty of boiling water until tender; drain.
+2. Pat the tofu dry in a clean towel and squeeze out what water you can by hand. Lay a box grater on its side, coarse holes up, and rub the block back and forth across it to shred it.
+3. Warm a little olive oil in a large skillet, tip the shredded tofu in and fry for about 5 minutes, stirring often, until it takes on colour.
+4. While it browns, stir together the soy sauce, rice vinegar, sesame oil and hot sauce if using, honey, ginger and white pepper in a small bowl.
+5. Pour the sauce over the tofu. For a glossier, thicker coating, whisk the cornstarch into the tablespoon of water and add that too. Let everything bubble for about 5 minutes until the liquid has reduced, then fold in the scallions.
+6. Spoon the tofu over rice. Toss the edamame and cucumber with a little chili crisp, scatter sesame seeds over the bowl, and use nori sheets to wrap bites if you like.
+7. No grater? Crumble the tofu with your fingers into small, mince-sized pieces instead.
+8. If you add the cornstarch slurry, keep the sauce on the heat until it starts to bubble so it thickens properly.

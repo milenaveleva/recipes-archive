@@ -1,0 +1,284 @@
+---
+title: Rice Paper Tofu Dumplings
+description: Soft rice paper parcels filled with sautéed cabbage, carrot and grated tofu in a soy, ginger and garlic sauce, with the rest of the sauce for dipping.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2023/12/vegan-rice-paper-dumplings-featured.jpg
+imageAlt: Rice Paper Tofu Dumplings
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/easy-vegan-no-chop-dumplings/
+  kcalPerServing: 459
+author: Nisha Melvani
+servings: 4
+prepTime: PT5M
+cookTime: PT20M
+totalTime: PT25M
+cuisine: Chinese
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 4 medium carrots, quartered
+    quantity: 4
+    unit: medium
+    item: carrots
+    note: quartered
+    grams: 244
+    fdcId: 170393
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 small heads napa cabbage, cored and quartered
+    quantity: 2
+    unit: small
+    item: heads napa cabbage
+    note: cored and quartered
+    grams: 1000
+    fdcId: 91000358
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tsp sesame oil
+    quantity: 1
+    unit: tsp
+    item: sesame oil
+    grams: 4.5
+    milliliters: 4.92892
+    fdcId: 171016
+    matchConfidence: high
+    cooking: fried
+  - raw: 400 g extra-firm tofu, pressed
+    quantity: 400
+    unit: g
+    item: extra-firm tofu
+    note: pressed
+    grams: 400
+    fdcId: 174290
+    matchConfidence: high
+    cooking: fried
+  - raw: 120 ml low-sodium soy sauce
+    group: For the sauce
+    quantity: 120
+    unit: ml
+    item: low-sodium soy sauce
+    grams: 109.6
+    milliliters: 120
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: fried
+  - raw: 60 ml rice vinegar
+    group: For the sauce
+    quantity: 60
+    unit: ml
+    item: rice vinegar
+    grams: 60
+    milliliters: 60
+    fdcId: 81017016
+    matchConfidence: high
+    cooking: fried
+  - raw: 6 g fresh ginger, grated
+    group: For the sauce
+    quantity: 6
+    unit: g
+    item: fresh ginger
+    note: grated
+    grams: 6
+    fdcId: 169231
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 large cloves garlic, minced
+    group: For the sauce
+    quantity: 2
+    unit: large
+    item: cloves garlic
+    note: minced
+    grams: 6
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 1½ tbsp honey
+    group: For the sauce
+    quantity: 1.5
+    unit: tbsp
+    item: honey
+    grams: 31.8
+    milliliters: 22.1802
+    fdcId: 169640
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 tsp sriracha
+    group: For the sauce
+    quantity: 2
+    unit: tsp
+    item: sriracha
+    grams: 13
+    milliliters: 9.85784
+    fdcId: 171186
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 1/2 tsp sesame oil
+    group: For the sauce
+    quantity: 1.5
+    unit: tsp
+    item: sesame oil
+    grams: 6.8
+    milliliters: 7.39338
+    fdcId: 171016
+    matchConfidence: high
+    cooking: raw
+  - raw: 16 rice paper wrappers (23 cm)
+    group: Other
+    quantity: 16
+    item: rice paper wrappers
+    note: 23 cm
+    grams: 150
+    fdcId: 81001169
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp canola oil
+    group: Other
+    quantity: 1
+    unit: tsp
+    item: canola oil
+    grams: 4.7
+    milliliters: 4.92892
+    fdcId: 84006159
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp sesame seeds
+    group: Other
+    quantity: 1
+    unit: tsp
+    item: sesame seeds
+    grams: 3
+    milliliters: 4.92892
+    fdcId: 169412
+    matchConfidence: high
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 381
+    energyKj: 1593
+    protein_g: 16.9
+    fat_g: 10.4
+    satFat_g: 1.5
+    carbs_g: 59.9
+    fiber_g: 7.5
+    sugar_g: 17.2
+    sodium_mg: 1377
+    availableCarb_g: 52.5
+  glycemic:
+    gi: 46
+    gl: 24
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 20
+  nutriScore:
+    grade: A
+    points: -2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.17
+  balance:
+    score: 7
+    band: high
+    nrf: 61.6
+    nr: 83
+    lim: 21.4
+    penalties:
+      satFat: 2
+      freeSugar: 3.6
+      sodium: 15.7
+    coverage: 1
+    energySources:
+      - name: "rice paper wrappers"
+        pct: 33
+      - name: "extra-firm tofu"
+        pct: 22
+      - name: "heads napa cabbage"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 96
+    vitA: 49
+    manganese: 49
+    copper: 31
+    calcium: 30
+    magnesium: 27
+    selenium: 25
+    pantothenicAcid: 23
+    iron: 22
+    potassium: 21
+    vitB6: 15
+    phosphorus: 15
+    zinc: 15
+    riboflavin: 13
+    vitE: 11
+    vitK: 10
+  processing:
+    minimallyProcessedPct: 73.3
+    ultraProcessedPct: 0.8
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 5.253
+    ratios:
+      oligos: 3.13
+      fructose: 3.108
+      polyols: 0.58
+      lactose: 0
+    perServing:
+      fructan_g: 0.542
+      gos_g: 0.166
+      excessFructose_g: 0.466
+      lactose_g: 0
+      sorbitol_g: 0.11
+      mannitol_g: 0.122
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Roughly cut the carrots and cabbage, put them in a food processor and pulse until finely chopped but not pasty.
+2. Heat a little sesame oil in a large skillet over medium-high heat and fry the chopped vegetables for about 3 minutes until just soft.
+3. Grate the tofu on the coarse side of a box grater straight into the pan and keep frying with the vegetables for about 4 minutes more, until golden.
+4. Whisk the soy sauce, rice vinegar, ginger, garlic, honey, sriracha and sesame oil together. Pour roughly two thirds of it over the filling and cook for about 3 minutes until almost dry, adding a splash of water (60 ml at a time) if it catches.
+5. Dip one rice paper sheet in warm water for about 10 seconds, or as the packet says, and lay it on a board.
+6. Spoon about 4 tbsp of filling into a rectangle in the middle. Fold the top edge down over it, then the bottom edge up, then the two sides in, making a neat flat parcel.
+7. If you plan to crisp them, wrap each parcel in a second softened sheet the same way so it holds together. Repeat with the rest of the filling.
+8. To crisp, brush the dumplings lightly with oil, scatter over sesame seeds and bake or air-fry at 200°C until lightly golden.
+9. Loosen the remaining sauce with water, a tablespoon at a time, and serve it alongside for dipping.
+10. Crisping is optional; untoasted dumplings need only one wrapper.
+11. For an oil-free version, cook the filling in a little vegetable broth, leave the sesame oil out of the sauce and skip the crisping.
+12. Leftovers keep in a sealed container in the fridge for up to 4 days; rewarm in the microwave, oven, air fryer or a skillet.

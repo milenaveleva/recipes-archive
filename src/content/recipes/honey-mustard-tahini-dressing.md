@@ -1,0 +1,184 @@
+---
+title: Honey Mustard Tahini Dressing
+description: A creamy, tangy dressing of tahini, lemon, garlic and wholegrain mustard sweetened with a little honey.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2024/04/vegan-honey-mustard-dressing-feature.jpg
+imageAlt: Honey Mustard Tahini Dressing
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/vegan-honey-mustard-dressing/
+  kcalPerServing: 110
+author: Nisha Melvani
+servings: 4
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Sauce
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 1 clove garlic, minced
+    quantity: 1
+    unit: clove
+    item: garlic
+    note: minced
+    grams: 3
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 ml lemon juice
+    quantity: 30
+    unit: ml
+    item: lemon juice
+    grams: 30.9
+    milliliters: 30
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 60 g tahini
+    quantity: 60
+    unit: g
+    item: tahini
+    grams: 60
+    fdcId: 169410
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tsp whole-grain mustard
+    quantity: 2
+    unit: tsp
+    item: whole-grain mustard
+    grams: 10
+    milliliters: 9.85784
+    fdcId: 172234
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tsp honey
+    quantity: 2
+    unit: tsp
+    item: honey
+    grams: 14.1
+    milliliters: 9.85784
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp water
+    quantity: 2
+    unit: tbsp
+    item: water
+    grams: 29.6
+    milliliters: 29.5736
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: black pepper to taste
+    item: black pepper to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 101
+    energyKj: 421
+    protein_g: 2.9
+    fat_g: 7.3
+    satFat_g: 1
+    carbs_g: 7.8
+    fiber_g: 1.6
+    sugar_g: 3.2
+    sodium_mg: 39
+    availableCarb_g: 6.2
+  glycemic:
+    gi: 39
+    gl: 2
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 47
+  nutriScore:
+    grade: C
+    points: 8
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.4
+    band: mildly-pro-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.07
+  balance:
+    score: 2
+    band: poor
+    nrf: 15.5
+    nr: 28.4
+    lim: 12.9
+    penalties:
+      satFat: 5.1
+      freeSugar: 6.1
+      sodium: 1.7
+    coverage: 1
+    energySources:
+      - name: "tahini"
+        pct: 85
+      - name: "honey"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 28
+    thiamin: 17
+    manganese: 11
+  processing:
+    minimallyProcessedPct: 98.5
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 6
+    band: moderate
+    lowFodmap: false
+    load: 2.217
+    ratios:
+      oligos: 1.568
+      fructose: 1.298
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.249
+      gos_g: 0.153
+      excessFructose_g: 0.195
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Squeeze the lemon and put the juice in a bowl or jar with the minced garlic, tahini, mustard and honey.
+2. Whisk or blend, adding the water a little at a time until the dressing is smooth and pourable.
+3. Season with pepper and add more honey or lemon to taste.
+4. For a mellower, nuttier dressing, roast 2–3 unpeeled garlic cloves and the halved lemon until soft and caramelised, then squeeze them in instead of the raw garlic and fresh juice. Meyer lemons are especially good here.

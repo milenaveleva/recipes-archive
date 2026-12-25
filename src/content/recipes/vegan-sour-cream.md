@@ -1,0 +1,196 @@
+---
+title: Vegan Sour Cream
+description: A thick, tangy dairy-free sour cream blended from soaked cashews with cider vinegar, lemon, miso and a little nutritional yeast.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2024/11/best-vegan-sour-cream-featured.jpg
+imageAlt: Vegan Sour Cream
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/vegan-sour-cream/
+  kcalPerServing: 166
+author: Nisha Melvani
+servings: 5
+prepTime: PT15M
+totalTime: PT15M
+cuisine: American
+course: Condiment
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 140 g cashews, raw
+    quantity: 140
+    unit: g
+    item: cashews
+    note: raw
+    grams: 140
+    fdcId: 170162
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tbsp apple cider vinegar
+    quantity: 1
+    unit: tbsp
+    item: apple cider vinegar
+    grams: 15
+    milliliters: 14.7868
+    fdcId: 173469
+    matchConfidence: medium
+    cooking: raw
+  - raw: 15 ml lemon juice
+    quantity: 15
+    unit: ml
+    item: lemon juice
+    grams: 15.5
+    milliliters: 15
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp onion powder
+    quantity: 1
+    unit: tbsp
+    item: onion powder
+    grams: 6.9
+    milliliters: 14.7868
+    fdcId: 171327
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tbsp garlic powder
+    quantity: 1
+    unit: tbsp
+    item: garlic powder
+    grams: 9.7
+    milliliters: 14.7868
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tbsp white miso
+    quantity: 1
+    unit: tbsp
+    item: white miso
+    grams: 17
+    milliliters: 14.7868
+    fdcId: 81017044
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp nutritional yeast
+    quantity: 1
+    unit: tbsp
+    item: nutritional yeast
+    grams: 4
+    milliliters: 14.7868
+    fdcId: 82011009
+    matchConfidence: medium
+    cooking: raw
+  - raw: 160 ml water
+    quantity: 160
+    unit: ml
+    item: water
+    grams: 160.3
+    milliliters: 160
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 177
+    energyKj: 740
+    protein_g: 6.2
+    fat_g: 12.5
+    satFat_g: 2.2
+    carbs_g: 12.8
+    fiber_g: 1.7
+    sugar_g: 2.1
+    sodium_mg: 88
+    availableCarb_g: 11.2
+  glycemic:
+    gi: 31
+    gl: 3
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 68
+  nutriScore:
+    grade: D
+    points: 12
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.2
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.25
+  balance:
+    score: 4
+    band: low
+    nrf: 26.7
+    nr: 35.2
+    lim: 8.5
+    penalties:
+      satFat: 6.2
+      freeSugar: 0.1
+      sodium: 2.2
+    coverage: 1
+    energySources:
+      - name: "cashews"
+        pct: 88
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 72
+    manganese: 22
+    magnesium: 21
+    thiamin: 19
+    zinc: 17
+    phosphorus: 15
+    iron: 12
+    selenium: 11
+    vitB6: 10
+  processing:
+    minimallyProcessedPct: 96
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 9.949
+    ratios:
+      oligos: 9.834
+      fructose: 0.23
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 1.454
+      gos_g: 0.831
+      excessFructose_g: 0.035
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Cover the cashews with just-boiled water and leave them for at least 15 minutes (or soak them in cool water overnight), then drain.
+2. Put the drained cashews in a blender with the vinegar, lemon juice, onion and garlic powders, miso and nutritional yeast.
+3. Pour in the water and blend until completely smooth and thick, adding a splash more water if the blades stall. If you leave out the miso and yeast, use a little more water.
+4. With a high-powered blender the cashews can go in unsoaked.
+5. For a nut-free version, blend firm silken tofu with the same flavourings instead of the cashews and water, adding water only if it needs loosening.

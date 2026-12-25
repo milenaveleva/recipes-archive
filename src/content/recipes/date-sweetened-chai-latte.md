@@ -1,0 +1,201 @@
+---
+title: Date-Sweetened Chai Latte
+description: A warm spiced latte of plant milk blended with a Medjool date, ginger, cardamom, cinnamon and protein powder, then heated gently with black tea.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2026/02/easy-chai-latte-featured.jpg
+imageAlt: Date-Sweetened Chai Latte
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/easy-protein-chai-latte/
+  kcalPerServing: 196
+author: Nisha Melvani
+servings: 1
+prepTime: PT5M
+cookTime: PT5M
+totalTime: PT10M
+cuisine: Indian
+course: Drink
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 180 ml oat milk, unsweetened
+    quantity: 180
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 185.4
+    milliliters: 180
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 Medjool date, pitted
+    quantity: 1
+    item: Medjool date
+    note: pitted
+    grams: 24
+    fdcId: 168191
+    matchConfidence: high
+    cooking: boiled
+    prep: blended
+  - raw: ¼ tsp ground ginger
+    quantity: 0.25
+    unit: tsp
+    item: ground ginger
+    grams: 0.4
+    milliliters: 1.23223
+    fdcId: 170926
+    matchConfidence: medium
+    cooking: boiled
+  - raw: ¼ tsp ground cardamom
+    quantity: 0.25
+    unit: tsp
+    item: ground cardamom
+    grams: 0.5
+    milliliters: 1.23223
+    fdcId: 170919
+    matchConfidence: medium
+    cooking: boiled
+  - raw: ¼ tsp ground cinnamon
+    quantity: 0.25
+    unit: tsp
+    item: ground cinnamon
+    grams: 0.7
+    milliliters: 1.23223
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: boiled
+  - raw: ½ scoop unsweetened pea protein powder
+    quantity: 0.5
+    item: scoop unsweetened pea protein powder
+    grams: 15
+    fdcId: 9000117
+    matchConfidence: medium
+    cooking: boiled
+    proxyOk: true
+  - raw: 60 ml black tea, brewed from 2 tea bags
+    quantity: 60
+    unit: ml
+    item: black tea
+    note: brewed from 2 tea bags
+    grams: 60.1
+    milliliters: 60
+    fdcId: 173227
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 60 ml water
+    quantity: 60
+    unit: ml
+    item: water
+    grams: 60
+    milliliters: 60
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 209
+    energyKj: 874
+    protein_g: 13.7
+    fat_g: 3
+    satFat_g: 0.3
+    carbs_g: 34.5
+    fiber_g: 2.2
+    sugar_g: 22.6
+    sodium_mg: 213
+    availableCarb_g: 32.3
+  glycemic:
+    gi: 56
+    gl: 18
+    giBand: medium
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 98
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.1
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.08
+  balance:
+    score: 4
+    band: low
+    nrf: 29.9
+    nr: 38.9
+    lim: 9
+    penalties:
+      satFat: 0.7
+      freeSugar: 3.8
+      sodium: 4.4
+    coverage: 1
+    energySources:
+      - name: "oat milk"
+        pct: 39
+      - name: "Medjool date"
+        pct: 32
+      - name: "scoop unsweetened pea protein powder"
+        pct: 27
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 37
+    iron: 22
+    copper: 17
+  processing:
+    minimallyProcessedPct: 34.3
+    ultraProcessedPct: 65.7
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.87
+    ratios:
+      oligos: 0.635
+      fructose: 0.018
+      polyols: 0.451
+      lactose: 0
+    perServing:
+      fructan_g: 0.097
+      gos_g: 0.072
+      excessFructose_g: 0.003
+      lactose_g: 0
+      sorbitol_g: 0.09
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Blend the oat milk, date, spices and protein powder until completely smooth, with no flecks of date left.
+2. Pour into a small saucepan, add the water and the tea bags and warm gently over medium-low heat for about 5 minutes, whisking often, until hot. Do not let it boil; add a splash more water or milk if it is too thick.
+3. Lift out the tea bags and pour into a mug.
+4. A strong black tea such as Assam or English breakfast works best, caffeinated or decaf. Leave out the spices and use a chai tea bag for a shortcut, or swap the water for 60 ml strong coffee or a shot or two of espresso for a dirty chai. Without tea or coffee it becomes a caffeine-free warm date milk.
+5. Two tablespoons of hemp seeds can replace the protein powder.

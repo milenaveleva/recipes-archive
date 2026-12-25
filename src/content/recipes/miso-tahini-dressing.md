@@ -1,0 +1,187 @@
+---
+title: Miso Tahini Dressing
+description: A creamy, tangy dressing of tahini, mellow miso, rice vinegar and tamari with fresh ginger and garlic, for salads and roasted vegetables.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2024/01/tahini-miso-dressing-featured.jpg
+imageAlt: Miso Tahini Dressing
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/easy-miso-tahini-dressing/
+  kcalPerServing: 72
+author: Nisha Melvani
+servings: 6
+prepTime: PT5M
+totalTime: PT5M
+cuisine: Japanese
+course: Sauce
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 4 ½ tbsp unseasoned rice vinegar
+    quantity: 4.5
+    unit: tbsp
+    item: unseasoned rice vinegar
+    grams: 68
+    milliliters: 66.5406
+    fdcId: 81017016
+    matchConfidence: medium
+    cooking: raw
+  - raw: 3 tbsp tahini
+    quantity: 3
+    unit: tbsp
+    item: tahini
+    grams: 45
+    milliliters: 44.3604
+    fdcId: 169410
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1½ tbsp honey
+    quantity: 1.5
+    unit: tbsp
+    item: honey
+    grams: 31.8
+    milliliters: 22.1802
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 ½ tbsp white miso
+    quantity: 1.5
+    unit: tbsp
+    item: white miso
+    grams: 26
+    milliliters: 22.1802
+    fdcId: 81017044
+    matchConfidence: high
+    cooking: raw
+  - raw: 1½ tbsp low-sodium soy sauce
+    quantity: 1.5
+    unit: tbsp
+    item: low-sodium soy sauce
+    grams: 20.3
+    milliliters: 22.1802
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: raw
+  - raw: 5 g fresh ginger, grated
+    quantity: 5
+    unit: g
+    item: fresh ginger
+    note: grated
+    grams: 5
+    fdcId: 169231
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 large clove garlic
+    quantity: 1
+    unit: large
+    item: clove garlic
+    grams: 3
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 76
+    energyKj: 319
+    protein_g: 2.1
+    fat_g: 3.7
+    satFat_g: 0.5
+    carbs_g: 9.3
+    fiber_g: 1
+    sugar_g: 4.8
+    sodium_mg: 233
+    availableCarb_g: 8.3
+  glycemic:
+    gi: 49
+    gl: 4
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 53
+  nutriScore:
+    grade: D
+    points: 14
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.8
+    band: mildly-pro-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.07
+  balance:
+    score: 1
+    band: poor
+    nrf: -4.7
+    nr: 23.5
+    lim: 28.2
+    penalties:
+      satFat: 3.5
+      freeSugar: 11.4
+      sodium: 13.3
+    coverage: 1
+    energySources:
+      - name: "tahini"
+        pct: 56
+      - name: "honey"
+        pct: 21
+      - name: "white miso"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 15
+  processing:
+    minimallyProcessedPct: 85.8
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 6
+    band: moderate
+    lowFodmap: false
+    load: 2.321
+    ratios:
+      oligos: 0.937
+      fructose: 1.852
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.155
+      gos_g: 0.081
+      excessFructose_g: 0.278
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Stir the vinegar, tahini, honey, miso, tamari and ginger together in a bowl, working the miso in until no lumps remain.
+2. Grate or press in the garlic and mix again.
+3. Thin with cold water, a tablespoon at a time, until it tastes balanced and pours the way you like.
+4. Without fresh garlic or ginger, use about ¼ to ½ teaspoon garlic powder and ¼ teaspoon ground ginger.
+5. Keeps for up to a week in the fridge.

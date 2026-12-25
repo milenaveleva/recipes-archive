@@ -1,0 +1,353 @@
+---
+title: Roasted Chickpea and Sweet Potato Kale Salad
+description: Roasted spiced sweet potato and crispy chickpeas over kale with walnuts and hemp hearts, dressed with a balsamic, mustard and tahini dressing with shallot and chili.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2024/04/roasted-chickpea-salad-featured.jpg
+imageAlt: Roasted Chickpea and Sweet Potato Kale Salad
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/roasted-chickpea-salad/
+  kcalPerServing: 521
+author: Nisha Melvani
+servings: 4
+prepTime: PT10M
+cookTime: PT25M
+totalTime: PT35M
+cuisine: American
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 2 medium sweet potatoes, cut into 2.5 cm pieces
+    group: For the sweet potatoes
+    quantity: 2
+    unit: medium
+    item: sweet potatoes
+    note: cut into 2.5 cm pieces
+    grams: 260
+    fdcId: 168482
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tbsp olive oil
+    group: For the sweet potatoes
+    quantity: 1
+    unit: tbsp
+    item: olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: ½ tsp smoked paprika
+    group: For the sweet potatoes
+    quantity: 0.5
+    unit: tsp
+    item: smoked paprika
+    grams: 1.2
+    milliliters: 2.46446
+    fdcId: 9000108
+    matchConfidence: medium
+    cooking: baked
+  - raw: ½ tsp garlic powder
+    group: For the sweet potatoes
+    quantity: 0.5
+    unit: tsp
+    item: garlic powder
+    grams: 1.6
+    milliliters: 2.46446
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: baked
+  - raw: ¼ tsp chipotle powder
+    group: For the sweet potatoes
+    quantity: 0.25
+    unit: tsp
+    item: chipotle powder
+    grams: 0.7
+    milliliters: 1.23223
+    fdcId: 9000109
+    matchConfidence: medium
+    cooking: baked
+  - raw: 86 g chickpeas, dry
+    group: For the chickpeas
+    quantity: 86
+    unit: g
+    item: chickpeas
+    note: dry
+    grams: 86
+    fdcId: 173756
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp ground cumin
+    group: For the chickpeas
+    quantity: 1
+    unit: tsp
+    item: ground cumin
+    grams: 2.1
+    milliliters: 4.92892
+    fdcId: 170923
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp garlic powder
+    group: For the chickpeas
+    quantity: 1
+    unit: tsp
+    item: garlic powder
+    grams: 3.2
+    milliliters: 4.92892
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp dried marjoram
+    group: For the chickpeas
+    quantity: 1
+    unit: tsp
+    item: dried marjoram
+    grams: 0.6
+    milliliters: 4.92892
+    fdcId: 170928
+    matchConfidence: medium
+    cooking: baked
+  - raw: ¼ tsp ground allspice
+    group: For the chickpeas
+    quantity: 0.25
+    unit: tsp
+    item: ground allspice
+    grams: 0.5
+    milliliters: 1.23223
+    fdcId: 171315
+    matchConfidence: medium
+    cooking: baked
+  - raw: 60 ml balsamic vinegar
+    group: For the dressing
+    quantity: 60
+    unit: ml
+    item: balsamic vinegar
+    grams: 64.9
+    milliliters: 60
+    fdcId: 94975471
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp Dijon mustard
+    group: For the dressing
+    quantity: 2
+    unit: tbsp
+    item: Dijon mustard
+    grams: 30
+    milliliters: 29.5736
+    fdcId: 82011013
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tsp honey
+    group: For the dressing
+    quantity: 2
+    unit: tsp
+    item: honey
+    grams: 14.1
+    milliliters: 9.85784
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 medium shallot, thinly sliced
+    group: For the dressing
+    quantity: 1
+    unit: medium
+    item: shallot
+    note: thinly sliced
+    grams: 40
+    fdcId: 170499
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 small red chili pepper, seeded and minced
+    group: For the dressing
+    quantity: 1
+    unit: small
+    item: red chili pepper
+    note: seeded and minced
+    grams: 15
+    fdcId: 170106
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 ml water
+    group: For the dressing
+    quantity: 30
+    unit: ml
+    item: water
+    grams: 30.1
+    milliliters: 30
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 1 tbsp tahini
+    group: For the dressing
+    quantity: 1
+    unit: tbsp
+    item: tahini
+    grams: 15
+    milliliters: 14.7868
+    fdcId: 169410
+    matchConfidence: medium
+    cooking: raw
+  - raw: 170 g kale, chopped
+    group: Other Ingredients
+    quantity: 170
+    unit: g
+    item: kale
+    note: chopped
+    grams: 170
+    fdcId: 168421
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp hemp hearts
+    group: Other Ingredients
+    quantity: 2
+    unit: tbsp
+    item: hemp hearts
+    grams: 20
+    milliliters: 29.5736
+    fdcId: 170148
+    matchConfidence: medium
+    cooking: raw
+  - raw: 29 g walnuts, chopped
+    group: Other Ingredients
+    quantity: 29
+    unit: g
+    item: walnuts
+    note: chopped
+    grams: 29
+    fdcId: 170187
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 335
+    energyKj: 1403
+    protein_g: 11.2
+    fat_g: 15.2
+    satFat_g: 1.7
+    carbs_g: 41.9
+    fiber_g: 8
+    sugar_g: 13.4
+    sodium_mg: 228
+    availableCarb_g: 33.9
+  glycemic:
+    gi: 46
+    gl: 16
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 77
+  nutriScore:
+    grade: A
+    points: -1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.3
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.21
+  balance:
+    score: 7
+    band: high
+    nrf: 58.3
+    nr: 65.5
+    lim: 7.2
+    penalties:
+      satFat: 2.5
+      freeSugar: 1.7
+      sodium: 3
+    coverage: 1
+    energySources:
+      - name: "chickpeas"
+        pct: 24
+      - name: "sweet potatoes"
+        pct: 17
+      - name: "walnuts"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 144
+    manganese: 99
+    copper: 57
+    vitC: 52
+    vitB6: 42
+    vitA: 38
+    folate: 28
+    thiamin: 26
+    magnesium: 24
+    riboflavin: 22
+    phosphorus: 21
+    pantothenicAcid: 19
+    iron: 18
+    zinc: 18
+    potassium: 15
+    niacin: 13
+    calcium: 13
+    vitE: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 11.693
+    ratios:
+      oligos: 10.324
+      fructose: 2.542
+      polyols: 0.193
+      lactose: 0.004
+    perServing:
+      fructan_g: 1.926
+      gos_g: 0.372
+      excessFructose_g: 0.381
+      lactose_g: 0.004
+      sorbitol_g: 0.039
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
+2. Heat the oven to 200°C and line two baking trays with baking paper.
+3. Toss the sweet potato with the olive oil, smoked paprika, garlic powder and chipotle powder and spread it out on one tray.
+4. Rinse the chickpeas and rub them dry between two layers of a clean tea towel, which is what makes them crunchy. Toss them with the cumin, garlic powder, marjoram and allspice and spread them on the second tray.
+5. Roast both trays for 25 to 30 minutes, stirring halfway, until the sweet potato is soft and browned and the chickpeas are crisp. If the chickpeas are still not crunchy, put them under the grill for about 2 minutes more.
+6. While they roast, whisk the balsamic vinegar, mustard, honey, shallot, chili, water and tahini together, adding more water or tahini to taste.
+7. Put the kale in a large bowl, pour over a little of the dressing and rub it in with your hands for a minute or two until the leaves soften.
+8. Top the kale with the sweet potato and chickpeas, scatter over the walnuts and hemp hearts and add the rest of the dressing to taste. Serve warm or cold.
+9. A good, well-aged balsamic vinegar makes the best dressing.
+10. Leftovers keep in the fridge for up to 5 days; for the freshest result, store the parts in separate containers.
