@@ -55,7 +55,6 @@ export default function LiveScores({ nutrition, course, showScores, showPanel }:
               </section>
             ))}
           </div>
-          <p className="mt-3 font-ui text-[0.64rem] leading-snug text-ink-faint">Estimates for comparison — not medical or dietary advice.</p>
           {/* Under the dials, and its space is always kept, so switching a line on or off never
               shifts the layout. */}
           <div
