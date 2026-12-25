@@ -236,7 +236,4 @@ createdAt: "2026-12-22"
 2. Cook over low heat, stirring often, for about 10 minutes, then add the rice flour and cook until done (about 3–5 minutes), until the millet is completely soft and the mixture creamy.
 3. Leave the mixture to cool until lukewarm and meanwhile make the crumbs: heat a little oil in a frying pan, mix the breadcrumbs with the cinnamon and toast until golden.
 4. With wet hands, shape the lukewarm millet mixture into medium-sized dumplings (about 14) and roll them in the cinnamon crumbs. Serve straight away, with fresh fruit, jam or plant-based yogurt if you like.
-
-## Tips
-
-- Source: Mentes Anyu's express cookbook.
+5. Source: Mentes Anyu's express cookbook.

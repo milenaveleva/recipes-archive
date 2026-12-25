@@ -237,8 +237,5 @@ createdAt: "2026-11-22"
 4. Before draining the pasta and cauliflower, set aside a small mugful (about 100 ml) of the starchy cooking water. Drain the pasta and cauliflower florets, then pour them into the garlicky oil in the pan.
 5. Add the finely grated Parmesan, the grated zest of the organic lemon and a little lemon juice, plus salt and freshly ground black pepper to taste. Pour in 2–3 tablespoons of cooking water and toss, shaking the pan, until a silky emulsion coats the pasta.
 6. Serve immediately while hot, sprinkled with the toasted pine nuts and a little extra grated Parmesan.
-
-## Tips
-
-- It is worth cooking the Romanesco florets with the pasta for the last few minutes: they stay crunchy, and the pasta water gives even richer flavour to the emulsion sauce.
-- If you like it hotter, fry a little fresh chilli pepper with the garlic in the pan.
+7. It is worth cooking the Romanesco florets with the pasta for the last few minutes: they stay crunchy, and the pasta water gives even richer flavour to the emulsion sauce.
+8. If you like it hotter, fry a little fresh chilli pepper with the garlic in the pan.

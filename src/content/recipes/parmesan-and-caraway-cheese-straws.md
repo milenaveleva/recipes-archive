@@ -210,7 +210,4 @@ createdAt: "2026-12-22"
 2. After resting, let the dough soften a little, then roll it out into a rectangle on a floured surface.
 3. Cut the dough into sticks of whatever size you like and lay them on a baking tray lined with baking paper.
 4. Brush the tops with the remaining egg yolk and sprinkle with caraway seeds and coarse salt (and extra cheese if you like). Bake in a preheated oven at 200 °C for about 12 minutes, until golden and crisp.
-
-## Tips
-
-- Make the dough the evening before for an even more crumbly result.
+5. Make the dough the evening before for an even more crumbly result.

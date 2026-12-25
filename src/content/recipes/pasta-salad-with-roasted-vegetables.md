@@ -254,8 +254,5 @@ createdAt: "2026-12-22"
 4. Meanwhile hard-boil the eggs (about 8–10 minutes). Once cool, peel them and halve or quarter them.
 5. Squeeze the roasted garlic out of its skins and mash it with a fork. Mix it with the sour cream and season with salt and pepper.
 6. Cook the pasta according to the packet instructions, then drain. Toss it with the creamy garlic dressing. Add the lamb's lettuce and the roasted vegetables and fold together gently. Season with freshly ground pepper and serve with the boiled eggs.
-
-## Tips
-
-- The salad tastes even better if you let the flavours meld for a while before serving.
-- For extra protein, add chickpeas.
+7. The salad tastes even better if you let the flavours meld for a while before serving.
+8. For extra protein, add chickpeas.

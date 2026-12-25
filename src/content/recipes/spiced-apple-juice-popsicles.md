@@ -164,8 +164,5 @@ updatedAt: "2026-12-22"
 1. Bring the apple juice and spices just to a simmer in a small pan, then turn off the heat and leave to cool so the spices infuse.
 2. Strain through a fine sieve and stir in the honey.
 3. Pour into ice-pop moulds and freeze overnight.
-
-## Tips
-
-- Without heating: steep the spices in the juice at room temperature for 3 hours, then strain and continue.
-- Use pure apple juice with no added sugar.
+4. Without heating: steep the spices in the juice at room temperature for 3 hours, then strain and continue.
+5. Use pure apple juice with no added sugar.

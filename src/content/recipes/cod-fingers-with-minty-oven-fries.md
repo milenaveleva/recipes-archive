@@ -257,7 +257,4 @@ createdAt: "2026-12-22"
 4. Rinse the cod, pat it dry and cut it into pieces of about 3 × 8 cm. Dip the pieces first in the egg batter, then coat them well in the corn crumbs.
 5. When the potatoes have had their first bake, take out the tray and lay the coated cod fingers beside them. Return to the oven and bake everything for another 12–18 minutes at 215–220 °C.
 6. Scatter the finely chopped fresh mint over the fries. Serve with the crisp cod fingers, with a few drops of lime juice over the fish just before eating.
-
-## Tips
-
-- The fresh mint balances the richness of the fries; if you do not like mint, use fresh parsley.
+7. The fresh mint balances the richness of the fries; if you do not like mint, use fresh parsley.

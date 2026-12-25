@@ -194,7 +194,4 @@ updatedAt: "2026-12-22"
 
 1. Juice the ingredients one at a time in the order listed.
 2. Pour into a small glass and drink.
-
-## Tips
-
-- A teaspoon of pure wild blueberry juice or powder can replace the berries; stir it in after juicing the rest. Blackberries work if wild blueberries are unavailable.
+3. A teaspoon of pure wild blueberry juice or powder can replace the berries; stir it in after juicing the rest. Blackberries work if wild blueberries are unavailable.

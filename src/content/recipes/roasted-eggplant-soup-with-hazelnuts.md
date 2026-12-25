@@ -242,7 +242,4 @@ createdAt: "2026-11-14"
 4. In a pot over medium heat, heat 2 tablespoons of olive oil, add the onion and cook until translucent. Add the garlic and potato and fry for 2 minutes, stirring constantly. Stir in the chopped eggplant, season with salt and pepper.
 5. Pour in the oat milk and 500 ml water (or vegetable broth for a richer flavour), bring to the boil, then reduce the heat and cook until the potato is soft. Then pour the soup into a blender and blend until smooth. While blending, drizzle in the remaining olive oil. Taste and add more salt if needed.
 6. To serve, drizzle a little olive oil over the soup, sprinkle with chopped parsley and toasted hazelnuts, and finish with a spoonful of Greek yoghurt.
-
-## Tips
-
-- You will need a blender to make the soup. You can use vegetable broth instead of water for a more distinctive flavour.
+7. You will need a blender to make the soup. You can use vegetable broth instead of water for a more distinctive flavour.

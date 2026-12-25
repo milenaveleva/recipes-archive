@@ -228,8 +228,5 @@ createdAt: "2026-11-14"
 4. Add the thinly sliced garlic, sun-dried tomato strips, rinsed capers and a pinch of chilli flakes to the pan. Fry for another 1-2 minutes, stirring constantly, until the garlic smells fantastic, taking care not to burn it.
 5. Tip the drained hot penne into the pan with the fennel base. Add about 80-100 ml of the reserved pasta water and toss over high heat for 1 minute so the olive oil and the starchy cooking water form a silky, glossy emulsion in the ridges of the penne.
 6. Take off the heat, sprinkle with half of the grated Parmesan and toss once more. Divide among deep plates, sprinkle with the remaining Parmesan and the reserved fresh fennel fronds. Serve immediately, hot!
-
-## Tips
-
-- Pasta water is real liquid gold: the starch released into it mixes with the olive oil to coat the pasta in a glossy sauce without any thickeners or cream.
-- For an even more intense aroma, you can drip a little fresh lemon juice into the pan with the capers, which brings out the aniseed sweetness of the fennel even more.
+7. Pasta water is real liquid gold: the starch released into it mixes with the olive oil to coat the pasta in a glossy sauce without any thickeners or cream.
+8. For an even more intense aroma, you can drip a little fresh lemon juice into the pan with the capers, which brings out the aniseed sweetness of the fennel even more.

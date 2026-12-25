@@ -203,7 +203,4 @@ createdAt: "2026-12-22"
 1. Put everything into a large microwave-safe mug and stir thoroughly, making sure no pockets of dry flour are left at the bottom.
 2. Microwave on high for 1½–2 minutes, keeping an eye on it so it does not rise over the rim.
 3. Let it stand for a minute before eating.
-
-## Tips
-
-- Add more honey, up to 3 tbsp, for a sweeter cake.
+4. Add more honey, up to 3 tbsp, for a sweeter cake.

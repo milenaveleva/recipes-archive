@@ -209,8 +209,5 @@ createdAt: "2026-12-22"
 3. Stir half of the grated cheese into the egg mixture and sprinkle the other half on top.
 4. Microwave on medium-high (700–800 W) for about 60 seconds. Stop, stir gently, then cook for another 30–45 seconds until the egg is softly set and the cheese has melted on top.
 5. Take out the mug, sprinkle with the finely sliced spring onion and serve warm with fresh toast.
-
-## Tips
-
-- Take care not to overcook the egg in the microwave, as it dries out easily; it keeps cooking in its own heat for another half minute after the microwave stops.
-- Add a little smoked cheese for extra flavour if you like.
+6. Take care not to overcook the egg in the microwave, as it dries out easily; it keeps cooking in its own heat for another half minute after the microwave stops.
+7. Add a little smoked cheese for extra flavour if you like.

@@ -216,7 +216,4 @@ updatedAt: "2026-12-22"
 2. Cut the avocado in half around the stone, then twist the two halves apart. Remove the stone, scoop the flesh out of the skin with a spoon and dice it.
 3. Dice the cooked beetroot and the cucumber finely, and quarter the cherry tomatoes.
 4. Divide the bulgur between bowls and top with the lamb's lettuce. Crumble over the feta and add a spoonful of hummus to each (beetroot hummus goes even better). Roughly chop the walnuts and sprinkle them over the salad. Enjoy!
-
-## Tips
-
-- Drizzle the salad with a little extra virgin olive oil and fresh lemon juice for an even fresher taste.
+5. Drizzle the salad with a little extra virgin olive oil and fresh lemon juice for an even fresher taste.

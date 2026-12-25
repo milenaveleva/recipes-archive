@@ -243,8 +243,5 @@ createdAt: "2026-12-22"
 6. Spread half of the quark cream over the bottom third of the pastry, leaving a 2–3 cm border at the edges, and scatter half of the grapes evenly over it. Fold in the two sides so the filling cannot run out, then roll up the strudel tightly with the help of the tea towel. Make the second roll the same way.
 7. Lift the rolls carefully onto a tray lined with baking paper, seam side down. Brush the tops generously with the remaining olive oil and prick them in a few places with a skewer or fork so the steam can escape.
 8. Bake for 30–35 minutes until golden and crisp. Leave to cool to lukewarm, slice on the diagonal and drizzle with honey before serving.
-
-## Tips
-
-- The semolina in the quark filling is essential: it binds the juice the grapes release during baking, so the bottom of the pastry stays crisp rather than soggy.
-- Using a mix of crisp white and dark seedless grapes makes the cut strudel look beautifully colourful.
+9. The semolina in the quark filling is essential: it binds the juice the grapes release during baking, so the bottom of the pastry stays crisp rather than soggy.
+10. Using a mix of crisp white and dark seedless grapes makes the cut strudel look beautifully colourful.

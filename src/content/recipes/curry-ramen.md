@@ -290,7 +290,4 @@ updatedAt: "2026-12-22"
 5. Cook the noodles as the packet directs and drain.
 6. Season the broth with the coconut aminos and lime juice.
 7. Share the noodles between bowls, ladle the hot broth over, and top with broccolini, cilantro and sesame seeds. Serve with lime wedges.
-
-## Tips
-
-- Water in place of the coconut milk gives a lighter broth.
+8. Water in place of the coconut milk gives a lighter broth.

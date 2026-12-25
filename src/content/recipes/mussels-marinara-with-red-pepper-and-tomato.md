@@ -240,7 +240,4 @@ createdAt: "2026-12-22"
 5. Pour in the vegetable broth and lemon juice, add the saffron and let the liquid reduce almost completely. Then add the tomatoes, stir and bring to the boil. Season with salt and cook for 3 minutes.
 6. Pour in the fish stock and bring back to the boil. Add the mussels, stir, cover and cook for 4 minutes.
 7. Remove from the heat and discard any mussels that are still closed. Ladle into a serving dish or deep plates and serve with fresh whole-wheat bread.
-
-## Tips
-
-- Fresh mussels must be closed. If one is open, tap it: if it does not close, throw it away, as it is not fresh. After cooking, remove any that have not opened.
+8. Fresh mussels must be closed. If one is open, tap it: if it does not close, throw it away, as it is not fresh. After cooking, remove any that have not opened.

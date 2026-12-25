@@ -252,8 +252,5 @@ createdAt: "2026-12-22"
 5. Meanwhile cook the tagliatelle in the boiling salted water until al dente, according to the packet (about 7–8 minutes). Before draining, scoop out a small cup of the starchy cooking water.
 6. Toss the drained hot tagliatelle straight into the creamy gorgonzola and spinach sauce in the pan. If needed, loosen with a few spoonfuls of the reserved pasta water so the sauce coats the strands evenly and glossily.
 7. Serve warm in deep plates, topped with the toasted crunchy walnuts and plenty of freshly grated Parmesan.
-
-## Tips
-
-- Always keep back some pasta water: its starch helps emulsify the gorgonzola sauce into a creamy one that clings beautifully to the pasta.
-- Gorgonzola is rich and salty on its own, so only add extra salt to the sauce after tasting.
+8. Always keep back some pasta water: its starch helps emulsify the gorgonzola sauce into a creamy one that clings beautifully to the pasta.
+9. Gorgonzola is rich and salty on its own, so only add extra salt to the sauce after tasting.

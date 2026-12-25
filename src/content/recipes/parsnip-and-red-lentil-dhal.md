@@ -296,8 +296,5 @@ createdAt: "2026-12-22"
 4. Pour in the thick coconut milk and cook for another 5 minutes over low heat, until the sauce is silky and creamy. Taste, and adjust the salt or add a little fresh lime juice if needed.
 5. While the dhal cooks, steam the basmati rice, covered, in twice its volume of lightly salted water until done, then fluff the grains with a fork.
 6. Spoon the hot, fragrant parsnip dhal into deep bowls next to the steaming rice. Scatter generously with roughly chopped fresh coriander and serve with fresh lime wedges.
-
-## Tips
-
-- The natural sweetness of parsnip pairs wonderfully with the spicy Indian seasoning and creamy coconut milk. For an even silkier texture, blend a third of the dhal with a stick blender before serving.
-- Great for meal prep: the flavours deepen by the next day. It keeps for 3–4 days in an airtight box in the fridge; loosen it with a little water or stock when reheating.
+7. The natural sweetness of parsnip pairs wonderfully with the spicy Indian seasoning and creamy coconut milk. For an even silkier texture, blend a third of the dhal with a stick blender before serving.
+8. Great for meal prep: the flavours deepen by the next day. It keeps for 3–4 days in an airtight box in the fridge; loosen it with a little water or stock when reheating.

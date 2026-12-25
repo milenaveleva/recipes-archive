@@ -252,9 +252,6 @@ updatedAt: "2026-12-22"
 4. Meanwhile, cook the pasta in boiling water according to the packet and drain.
 5. Toss the pasta with the sauce so it is just coated, then fold in the rest of the roasted vegetables and the remaining peeled garlic.
 6. Serve on a bed of arugula, with black pepper to taste.
-
-## Tips
-
-- Pasta made from brown rice, quinoa, beans or lentils all work here.
-- A sprinkle of dulse flakes adds a salty, sea-like finish.
-- For a saucier dish, double the blended tomato sauce.
+7. Pasta made from brown rice, quinoa, beans or lentils all work here.
+8. A sprinkle of dulse flakes adds a salty, sea-like finish.
+9. For a saucier dish, double the blended tomato sauce.

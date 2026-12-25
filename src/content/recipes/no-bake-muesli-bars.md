@@ -179,7 +179,4 @@ createdAt: "2026-12-22"
 3. Roughly chop the dried cranberries and almonds, then add them to the peanut butter mixture with the oats and pumpkin seeds.
 4. Mix everything thoroughly into a sticky, crumbly mass, then tip it into the tin. Spread it evenly and press down firmly with the base of a glass to make a compact, smooth layer.
 5. Chill for at least 2 hours to set, then cut into 12 even bars with a sharp knife.
-
-## Tips
-
-- Dip the bars in melted dark chocolate if you like. They keep in the fridge for up to two weeks.
+6. Dip the bars in melted dark chocolate if you like. They keep in the fridge for up to two weeks.

@@ -187,7 +187,4 @@ createdAt: "2026-12-22"
 1. Wash the wild garlic thoroughly, then dry it. Put it into a food processor or blender and chop it.
 2. Add the grated Parmesan and the pine nuts (toast them first in a dry frying pan until golden for a deeper flavour). With the motor running, pour in the olive oil until you reach the consistency you like.
 3. Finally season with salt, freshly ground pepper and a little lemon juice. Mix well and serve straight away, or put it into a clean jar and keep it in the fridge.
-
-## Tips
-
-- Pour a thin layer of olive oil over the pesto in the jar: it then keeps longer in the fridge without browning.
+4. Pour a thin layer of olive oil over the pesto in the jar: it then keeps longer in the fridge without browning.

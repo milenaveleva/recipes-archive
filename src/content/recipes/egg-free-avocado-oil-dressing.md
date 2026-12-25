@@ -151,7 +151,4 @@ createdAt: "2026-12-22"
 1. Add the avocado oil, aquafaba, lemon juice, mustard and salt to a wide-mouthed jar.
 2. Blend with a stick blender on high, lifting it up and down through the mixture to work in air, for 1–2 minutes until it thickens into a spoonable cream.
 3. Transfer to a small jar with a lid and keep it in the fridge for up to 2 weeks.
-
-## Tips
-
-- Use a neutral oil such as avocado or high-oleic sunflower oil; extra virgin olive oil turns bitter when whipped this hard.
+4. Use a neutral oil such as avocado or high-oleic sunflower oil; extra virgin olive oil turns bitter when whipped this hard.

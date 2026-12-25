@@ -288,8 +288,5 @@ createdAt: "2026-11-14"
 5. Pour in the canned chopped tomatoes and the creamy coconut milk, stir thoroughly, then add the diced pumpkin and 1 teaspoon of salt. Bring to the boil, then reduce the heat to low, cover and simmer for 15-20 minutes until the pumpkin cubes are fork-tender.
 6. Add the cooked lentils and the fresh baby spinach to the curry. Cook for another 3-4 minutes until the spinach leaves have just wilted and the curry has thickened nicely. If needed, taste and season with another pinch of salt.
 7. **Serving:** Serve the hot, fragrant pumpkin lentil curry alongside freshly steamed brown basmati rice. Sprinkle generously with fresh chopped coriander and drizzle with fresh lime juice for a perfectly balanced, exotic flavour.
-
-## Tips
-
-- Leftover curry keeps perfectly for 3 days in a closed container in the fridge. When reheated the flavours meld even more; if it is too thick, loosen it with a little water or coconut milk.
-- For an even more substantial meal, serve warm garlic naan bread or crispy papadums with it.
+8. Leftover curry keeps perfectly for 3 days in a closed container in the fridge. When reheated the flavours meld even more; if it is too thick, loosen it with a little water or coconut milk.
+9. For an even more substantial meal, serve warm garlic naan bread or crispy papadums with it.

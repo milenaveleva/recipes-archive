@@ -248,8 +248,5 @@ createdAt: "2026-12-22"
 4. Take the pan off the direct heat and add the ricotta, lemon zest, 1 tsp lemon juice, half of the Parmesan and a ladle (about 100 ml) of hot pasta water. Stir into a smooth, creamy sauce and season with salt and freshly ground black pepper.
 5. Toss the hot drained tagliatelle into the artichoke sauce over medium heat for 1 minute, until every strand is coated. Loosen with a little more pasta water if needed.
 6. Serve warm in deep plates, sprinkled with the remaining Parmesan and the toasted pine nuts.
-
-## Tips
-
-- Starchy pasta water and soft ricotta together give a true Italian creaminess without cream.
-- Fresh thyme and lemon zest bring out the gently nutty, earthy flavour of the artichokes.
+7. Starchy pasta water and soft ricotta together give a true Italian creaminess without cream.
+8. Fresh thyme and lemon zest bring out the gently nutty, earthy flavour of the artichokes.

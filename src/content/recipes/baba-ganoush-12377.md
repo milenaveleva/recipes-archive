@@ -192,7 +192,4 @@ createdAt: "2026-12-22"
 1. Preheat the oven to 180 °C.
 2. Put the aubergines on a baking tray and roast them in the preheated oven for about 40 minutes, until the skin is soft and wrinkled. Once roasted, halve them lengthways and carefully scoop out the flesh with a spoon. Let it cool completely, then chop it finely or mash it with a fork and put it in a bowl.
 3. Add the remaining ingredients: the tahini, lemon juice, crushed garlic, olive oil, salt and pepper. Mix well until creamy.
-
-## Tips
-
-- To serve, drizzle with a little more olive oil and sprinkle with fresh parsley.
+4. To serve, drizzle with a little more olive oil and sprinkle with fresh parsley.

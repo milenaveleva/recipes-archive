@@ -267,8 +267,5 @@ createdAt: "2026-12-22"
 4. Heat 1 tablespoon extra virgin olive oil in a frying pan. Add the fresh sage leaves and fry over medium heat for 1–2 minutes until crisp, taking care they do not burn. Lift out onto kitchen paper. In the same pan, dry-toast the pumpkin seeds until they start to pop.
 5. In a small bowl, mix the dressing: 1 tablespoon extra virgin olive oil, the balsamic vinegar, the honey and the finely crushed second garlic clove.
 6. In a large salad bowl, mix the warm millet with the roasted squash, the fresh rocket and the balsamic dressing. Spoon the fresh, creamy ricotta on top, then scatter with the toasted pumpkin seeds and crisp sage leaves. Serve warm!
-
-## Tips
-
-- Rinsing the millet with hot water is an essential step, as it guarantees a clean, mild flavour.
-- The salad is also fantastic cold the next day, packed as a work lunch!
+7. Rinsing the millet with hot water is an essential step, as it guarantees a clean, mild flavour.
+8. The salad is also fantastic cold the next day, packed as a work lunch!

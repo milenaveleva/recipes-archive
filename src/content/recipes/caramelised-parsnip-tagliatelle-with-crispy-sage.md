@@ -248,8 +248,5 @@ createdAt: "2026-12-22"
 5. Add the cooked tagliatelle straight to the pan with the parsnip. Pour in some of the reserved cooking water and toss briskly for 1 minute so the starchy water and oil form a creamy emulsion.
 6. Take the pan off the heat, sprinkle with half the grated Parmesan, grate over a little lemon zest and squeeze in a few drops of lemon juice for freshness. Toss well.
 7. Serve the pasta in deep plates, topped with the crunchy toasted walnuts and the remaining Parmesan. Eat straight away, while hot.
-
-## Tips
-
-- Parsnip's natural sugars caramelise beautifully over gentle heat: don't rush the frying, so its deep, nutty flavour comes through.
-- The pasta water is essential for a silky Italian sauce: its starch helps the oil and seasonings coat the pasta evenly.
+8. Parsnip's natural sugars caramelise beautifully over gentle heat: don't rush the frying, so its deep, nutty flavour comes through.
+9. The pasta water is essential for a silky Italian sauce: its starch helps the oil and seasonings coat the pasta evenly.

@@ -230,8 +230,5 @@ createdAt: "2026-12-22"
 3. Sprinkle with the chilli flakes and the honey, then pour in the vegetable broth and the soy sauce. Bring to the boil, then lower the heat and simmer for 10 minutes so the flavours come together.
 4. Gently add the tofu cubes and sliced shiitake. Simmer quietly for another 5–7 minutes so the tofu takes on the rich, spicy broth.
 5. Take the stew off the heat, scatter with the fresh green spring onion rings and serve piping hot, on its own or with a bowl of steamed brown rice.
-
-## Tips
-
-- For a deeper, more authentic flavour use well-fermented, sourer kimchi; it gives the stew its real character.
-- Leftovers keep in the fridge for 2–3 days, and the flavours get even better the next day.
+6. For a deeper, more authentic flavour use well-fermented, sourer kimchi; it gives the stew its real character.
+7. Leftovers keep in the fridge for 2–3 days, and the flavours get even better the next day.

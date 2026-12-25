@@ -233,7 +233,4 @@ createdAt: "2026-12-22"
 3. Pour in 1 litre of boiling water and cook uncovered over medium heat for 15 minutes. Add the plant-based cream, stir and cook for 1 more minute.
 4. Take off the heat, add 3 tbsp of the remaining olive oil and blend smooth with a stick blender. Season with salt to taste.
 5. **Croutons:** Cut the roll into 0.5 cm cubes. Warm the last 1 tbsp olive oil with the rest of the rosemary in a frying pan over medium heat. Add the bread cubes and fry until golden. Season with salt and pepper and let cool. Serve the soup topped with the croutons and spring onion.
-
-## Tips
-
-- For an even silkier texture, blend the soup in a blender and pass it through a sieve.
+6. For an even silkier texture, blend the soup in a blender and pass it through a sieve.

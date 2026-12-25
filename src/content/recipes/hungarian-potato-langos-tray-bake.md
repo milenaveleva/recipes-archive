@@ -228,8 +228,5 @@ createdAt: "2026-12-22"
 5. Bake in the hot oven for 25–30 minutes until the top and edges are golden brown and crisp.
 6. While the lángos bakes, crush the garlic and stir it into the cold plant-based sour cream with a pinch of salt. Coarsely grate the cheese and slice the red onion into thin rings.
 7. As soon as the lángos comes out of the oven, spread it generously with the garlic cream, sprinkle with the grated cheese and finish with the crunchy red onion rings. Cut into squares and serve warm.
-
-## Tips
-
-- Choose a floury, high-starch potato: it gives the softest crumb inside and the crispest crust.
-- A handful of fresh chives makes a lovely extra topping.
+8. Choose a floury, high-starch potato: it gives the softest crumb inside and the crispest crust.
+9. A handful of fresh chives makes a lovely extra topping.

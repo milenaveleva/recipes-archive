@@ -233,7 +233,4 @@ createdAt: "2026-12-22"
 5. Fold the edges of the pastry over the filling and brush the border with the beaten egg. Sprinkle with the remaining Parmesan and drizzle with the remaining olive oil.
 6. Bake in the preheated oven for 20–25 minutes, until the pastry is golden and crisp and the vegetables are tender.
 7. Scatter with fresh basil leaves before serving and slice warm or lukewarm.
-
-## Tips
-
-- Slice the zucchini very thinly with a mandoline so it cooks through with the pastry.
+8. Slice the zucchini very thinly with a mandoline so it cooks through with the pastry.

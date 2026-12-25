@@ -276,7 +276,4 @@ createdAt: "2026-12-22"
 2. Break the broccoli into small florets and cook them for 3 minutes in lightly salted water. Cook the rice according to the packet instructions.
 3. Heat 2 tablespoons of sesame oil in a frying pan or wok. Add the sliced spring onions and the remaining 3 cloves of garlic, sliced, and fry for about 30 seconds. Add the marinated tofu and the broccoli and stir-fry over a high heat, tossing constantly, for 3-4 minutes. Add the chili paste if you like.
 4. Finally add the baby spinach and take the pan off the heat; the spinach wilts in the residual heat. Sprinkle with sesame seeds and serve with the freshly cooked rice.
-
-## Tips
-
-- For even crispier tofu, toss it in a little starch after marinating, before it goes into the pan.
+5. For even crispier tofu, toss it in a little starch after marinating, before it goes into the pan.

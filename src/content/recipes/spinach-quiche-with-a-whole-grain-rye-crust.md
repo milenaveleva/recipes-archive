@@ -223,7 +223,4 @@ createdAt: "2026-12-22"
 1. Knead the flour, olive oil, water and salt into a smooth dough, then press it into a pie dish. Prick it with a fork and pre-bake in an oven preheated to 180 °C for about 7 minutes.
 2. Soften the finely chopped onion in the olive oil until translucent, then add the spinach and the crushed garlic. Cook until tender and until the excess water has evaporated.
 3. Finally stir in the plant-based sour cream and the grated or finely chopped Gouda. Spread the filling over the pre-baked crust and bake at 180 °C for another 50 minutes.
-
-## Tips
-
-- Let the quiche cool for at least 10–15 minutes before serving so the filling sets and slices more easily.
+4. Let the quiche cool for at least 10–15 minutes before serving so the filling sets and slices more easily.

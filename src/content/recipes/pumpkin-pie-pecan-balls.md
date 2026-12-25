@@ -178,8 +178,5 @@ createdAt: "2026-12-22"
 3. Add the pumpkin purée, coconut, honey, spice and pumpkin seeds to the pecans left in the processor and blend until evenly mixed.
 4. Roll about 2 tablespoons of mixture at a time into balls, then roll each one in the reserved pecans.
 5. Press a couple of pumpkin seeds onto each ball, set them on a lined tray and chill for an hour. They keep in an airtight container in the fridge for up to a week.
-
-## Tips
-
-- For Halloween, use the pumpkin seeds as eyes to turn the balls into little bugs.
-- No pumpkin pie spice? Mix equal parts of cinnamon, ground ginger, nutmeg and ground cloves.
+6. For Halloween, use the pumpkin seeds as eyes to turn the balls into little bugs.
+7. No pumpkin pie spice? Mix equal parts of cinnamon, ground ginger, nutmeg and ground cloves.

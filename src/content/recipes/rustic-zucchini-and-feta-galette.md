@@ -262,8 +262,5 @@ createdAt: "2026-12-22"
 8. Fold the edges of the pastry over the filling and brush the border with the remaining beaten egg.
 9. Drizzle the zucchini with the olive oil, sprinkle with the remaining thyme and bake in an oven preheated to 200 °C for 30–35 minutes, until the pastry is golden and crisp.
 10. Leave to cool for 10 minutes before slicing. Serve warm or lukewarm.
-
-## Tips
-
-- Salting and draining the zucchini first keeps the pastry crisp while it bakes.
-- Sprinkle with a little fresh basil or toasted pine nuts before serving.
+11. Salting and draining the zucchini first keeps the pastry crisp while it bakes.
+12. Sprinkle with a little fresh basil or toasted pine nuts before serving.

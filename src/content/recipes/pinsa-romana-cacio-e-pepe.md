@@ -220,8 +220,5 @@ createdAt: "2026-12-22"
 5. Place the dough on the tray, drizzle with a little olive oil and pre-bake in the hot oven for about 7–8 minutes, until it puffs up and the base begins to set.
 6. Take it out, scatter evenly with the drained, torn mozzarella and half of the finely grated pecorino. Return to the oven for another 5–7 minutes, until the cheese melts and the edges turn golden brown.
 7. As soon as it comes out, sprinkle with the remaining pecorino and the freshly ground black pepper so the cheese melts onto the pepper. Slice and serve hot.
-
-## Tips
-
-- Rice flour is the secret of a crisp pinsa: it forms an extra-light, blistered crust while the inside stays soft and fluffy.
-- The soul of cacio e pepe is freshly ground black pepper and sharp Pecorino Romano. Add the pepper while the pinsa is still hot, so its aroma is released at once.
+8. Rice flour is the secret of a crisp pinsa: it forms an extra-light, blistered crust while the inside stays soft and fluffy.
+9. The soul of cacio e pepe is freshly ground black pepper and sharp Pecorino Romano. Add the pepper while the pinsa is still hot, so its aroma is released at once.

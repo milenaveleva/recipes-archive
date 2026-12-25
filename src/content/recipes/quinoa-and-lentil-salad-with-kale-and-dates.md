@@ -257,7 +257,4 @@ createdAt: "2026-12-22"
 4. Put the kale in a large bowl with about 2 tablespoons of the vinaigrette and rub it with your hands for a minute or two until it softens and darkens.
 5. Add the cooled quinoa, the lentils, walnuts, dates and chilli flakes and mix.
 6. Pour over the remaining vinaigrette and toss just before serving; if you are making it ahead, dress it 10–15 minutes before it goes to the table.
-
-## Tips
-
-- It keeps well in the fridge for 3–4 days; the grains drink up the dressing, so a double batch of vinaigrette is handy for refreshing leftovers.
+7. It keeps well in the fridge for 3–4 days; the grains drink up the dressing, so a double batch of vinaigrette is handy for refreshing leftovers.

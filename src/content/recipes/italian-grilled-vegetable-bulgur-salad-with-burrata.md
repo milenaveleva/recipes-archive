@@ -252,8 +252,5 @@ createdAt: "2026-12-22"
 4. In a large mixing bowl, make the dressing: whisk the remaining olive oil with the freshly squeezed lemon juice, the salt and freshly ground black pepper.
 5. Add the cooled bulgur, the grilled vegetables, the sliced sun-dried tomatoes and the rocket to the bowl. Toss gently so the lemony olive oil coats everything evenly.
 6. Divide the salad between deep plates. Top each portion with burrata (whole or rustically torn), then scatter with the toasted pine nuts and fresh basil leaves. Serve straight away at room temperature.
-
-## Tips
-
-- Take the burrata out of the fridge half an hour before serving so it is at room temperature: the creamy stracciatella inside will be perfectly soft and rich.
-- For weekday lunches, cook the bulgur and grill the vegetables ahead. Pack the burrata and pine nuts separately and add them just before eating.
+7. Take the burrata out of the fridge half an hour before serving so it is at room temperature: the creamy stracciatella inside will be perfectly soft and rich.
+8. For weekday lunches, cook the bulgur and grill the vegetables ahead. Pack the burrata and pine nuts separately and add them just before eating.

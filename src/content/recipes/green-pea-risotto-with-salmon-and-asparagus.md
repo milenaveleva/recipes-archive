@@ -282,8 +282,5 @@ createdAt: "2026-11-14"
 5. When the risotto is almost completely tender, take it off the heat and stir in a drizzle of extra virgin olive oil, grated Parmesan and a little grated lemon zest, season with salt and pepper and add a few drops of lemon juice.
 6. Sauté the asparagus in a little olive oil for 2-3 minutes, season with salt and cut into bite-sized pieces.
 7. When the risotto is ready, stir in the pea purée and serve with the salmon, pea shoots, fresh dill and asparagus.
-
-## Tips
-
-- You can also make a purée from the asparagus and add fresh green peas.
-- Can be made with other vegetables, such as zucchini, broccoli or green beans.
+8. You can also make a purée from the asparagus and add fresh green peas.
+9. Can be made with other vegetables, such as zucchini, broccoli or green beans.

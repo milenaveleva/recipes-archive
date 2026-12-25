@@ -166,8 +166,5 @@ createdAt: "2026-12-22"
 3. Bake in an oven preheated to 180°C for 10 minutes.
 4. While it bakes, melt the chocolate over steam and drizzle it over the baked brownie.
 5. Delicious both warm and chilled.
-
-## Tips
-
-- Hazelnuts, walnuts or almonds can replace the pecans.
-- The small tray cuts into 12 squares.
+6. Hazelnuts, walnuts or almonds can replace the pecans.
+7. The small tray cuts into 12 squares.

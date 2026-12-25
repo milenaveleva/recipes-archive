@@ -233,8 +233,5 @@ createdAt: "2026-11-14"
 5. Spread the browned pepper strips evenly in the dish, crumble the soft goat cheese over them and sprinkle with the remaining thyme.
 6. Pour the oat milk and egg batter over the vegetables and cheese in the dish.
 7. Bake in the preheated oven for 30-35 minutes until the clafoutis is nicely golden brown and set in the middle. Let it rest for 10 minutes before serving.
-
-## Tips
-
-- The clafoutis slices best when lukewarm; served with a fresh green salad it makes a perfect autumn dinner.
-- Instead of goat cheese you can make it with creamy feta or ricotta if you prefer a milder flavour.
+8. The clafoutis slices best when lukewarm; served with a fresh green salad it makes a perfect autumn dinner.
+9. Instead of goat cheese you can make it with creamy feta or ricotta if you prefer a milder flavour.

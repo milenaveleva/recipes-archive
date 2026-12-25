@@ -152,7 +152,4 @@ createdAt: "2026-12-22"
 3. Pour the purée into a saucepan and add the honey and lemon juice. Warm over a low heat just enough for the honey to dissolve completely into the fruit.
 4. Leave the mixture to cool completely. If you have an ice-cream maker, pour it in and churn according to the maker's instructions. Without one, put it in a lidded container in the freezer and stir it thoroughly 2–3 times while it freezes to prevent ice crystals.
 5. Take it out of the freezer about 20 minutes before serving so it is easier to scoop and creamier.
-
-## Tips
-
-- Garnish with fresh mint or lime slices when serving for an even fresher touch.
+6. Garnish with fresh mint or lime slices when serving for an even fresher touch.

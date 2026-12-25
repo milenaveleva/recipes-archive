@@ -228,7 +228,4 @@ createdAt: "2026-12-22"
 1. Peel and finely chop the shallot; wash and slice the leek. Finely grate the cheese.
 2. Heat the oil in a frying pan and soften the shallot until translucent. Add the leek and cook gently over low heat until soft, then take off the heat. Transfer to a blender and add the cooking cream and the cheese. Blend until smooth, gradually adding the oat milk until you reach the consistency you like. Season with a pinch of salt, pepper and ground nutmeg.
 3. Rinse the trout fillets, pat them dry and salt lightly with the remaining salt. Lay the fillets skin side down in a hot frying pan and cook for 3 minutes, then turn and cook for 1 more minute (or a little longer, depending on thickness). Serve with the warm leek purée.
-
-## Tips
-
-- Mashed potatoes, polenta or steamed vegetables make a good side.
+4. Mashed potatoes, polenta or steamed vegetables make a good side.

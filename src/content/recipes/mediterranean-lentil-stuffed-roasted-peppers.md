@@ -255,8 +255,5 @@ createdAt: "2026-12-22"
 4. Add the rinsed and well-drained lentils and the chopped tomatoes to the pan. Season with salt and pepper and simmer gently for about 8–10 minutes until the sauce thickens slightly. Finally, stir in half of the finely chopped fresh basil.
 5. Spoon the hot tomato and lentil ragù evenly into the pepper boats. Sprinkle the tops with the grated mozzarella and the freshly grated Parmesan.
 6. Bake in the preheated oven for 25–30 minutes, until the peppers are soft and the cheese has melted and turned golden. Let rest for 5 minutes, then scatter with the remaining fresh basil leaves and serve warm.
-
-## Tips
-
-- For a vegan version, use a plant-based grated cheese instead of the mozzarella and Parmesan, or top with toasted pine nuts and breadcrumbs for crunch.
-- To help the peppers stand steady in the dish, slice a hair-thin layer off their bottoms if needed, taking care not to pierce the boat.
+7. For a vegan version, use a plant-based grated cheese instead of the mozzarella and Parmesan, or top with toasted pine nuts and breadcrumbs for crunch.
+8. To help the peppers stand steady in the dish, slice a hair-thin layer off their bottoms if needed, taking care not to pierce the boat.

@@ -205,7 +205,4 @@ createdAt: "2026-12-22"
 3. In a food processor or with a hand blender, whip the feta, Greek yogurt and 1 tbsp olive oil until completely smooth and fluffy.
 4. Toast the sourdough slices until golden in a frying pan or toaster.
 5. Spread the warm toast with the whipped feta, pile on the warm cherries with their syrup, and finish with a little crumbled fresh thyme and freshly ground black pepper.
-
-## Tips
-
-- Out of season, make it with frozen pitted sour cherries or sweet cherries.
+6. Out of season, make it with frozen pitted sour cherries or sweet cherries.

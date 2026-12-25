@@ -237,8 +237,5 @@ createdAt: "2026-11-14"
 3. **Toasting and assembly:** In a dry frying pan over low or medium heat, toast the pine nuts to golden brown in 2-3 minutes, stirring constantly, then immediately tip them into a bowl so they don't burn.
 4. In a large mixing bowl, toss the cooled spelt with the sweet roasted parsnips and the fresh, crisp rocket.
 5. In a small bowl mix the remaining 2 tablespoons of extra virgin olive oil with the balsamic vinegar, the fine salt and freshly ground black pepper. Pour it over the salad, toss thoroughly, and finally sprinkle with the toasted pine nuts and thinly shaved aged pecorino.
-
-## Tips
-
-- You can add a few sprigs of fresh rosemary or thyme to the tray with the parsnips while roasting, which gives the roasted vegetables an even deeper Tuscan aroma.
-- This salad is perfect lukewarm or cold, and the flavours meld even better by the next day, so it is ideal as a make-ahead office lunch.
+6. You can add a few sprigs of fresh rosemary or thyme to the tray with the parsnips while roasting, which gives the roasted vegetables an even deeper Tuscan aroma.
+7. This salad is perfect lukewarm or cold, and the flavours meld even better by the next day, so it is ideal as a make-ahead office lunch.

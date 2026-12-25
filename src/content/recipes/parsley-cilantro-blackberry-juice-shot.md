@@ -198,7 +198,4 @@ updatedAt: "2026-12-22"
 
 1. Put the parsley, cilantro, kale, radishes, blackberries, celery and the orange, if using, through a juicer one after another.
 2. Stir the spirulina into the juice, pour into a small glass and drink straight away.
-
-## Tips
-
-- One or two peeled tangerines can replace the orange.
+3. One or two peeled tangerines can replace the orange.

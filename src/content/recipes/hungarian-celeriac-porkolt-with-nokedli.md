@@ -296,8 +296,5 @@ createdAt: "2026-12-22"
 7. For the nokedli, mix the whole-wheat flour with the eggs, a pinch of salt and about 150–200 ml water into a smooth, lump-free dumpling batter (do not overwork it).
 8. Drop the batter through a nokedli maker into a large pot of boiling salted water. Once the dumplings rise to the surface, cook them for 1–2 more minutes, then drain.
 9. Serve the hot celeriac pörkölt with the fresh nokedli, topped with a spoonful of cool plant-based sour cream and sprinkled with freshly chopped parsley.
-
-## Tips
-
-- Celeriac has a pleasantly sweet, nutty flavour, and slow cooking lets it take on the full spiciness of the Hungarian pörkölt base beautifully.
-- Mix the nokedli batter only just before cooking so it stays light and springy.
+10. Celeriac has a pleasantly sweet, nutty flavour, and slow cooking lets it take on the full spiciness of the Hungarian pörkölt base beautifully.
+11. Mix the nokedli batter only just before cooking so it stays light and springy.

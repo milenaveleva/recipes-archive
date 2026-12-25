@@ -306,7 +306,4 @@ updatedAt: "2026-12-22"
 5. For the glaze, whisk the coconut aminos, honey, sesame oil, lime juice, chili flakes, tomato paste, garlic and ginger in a large saucepan and bring to a simmer over medium-high heat.
 6. Stir the arrowroot into the water until smooth, pour it into the pan and cook, stirring, for 3–5 minutes until thick and sticky. Thin with a splash of water if it gets too stiff.
 7. Toss the baked cauliflower through the glaze off the heat, pile onto a platter and scatter with spring onions and sesame seeds. Serve straight away.
-
-## Tips
-
-- Vegetable broth can replace the water in the sauce.
+8. Vegetable broth can replace the water in the sauce.

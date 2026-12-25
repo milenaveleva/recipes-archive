@@ -219,7 +219,4 @@ createdAt: "2026-12-22"
 4. Preheat the oven to 170 °C. Roll the dough out on a floured surface to about 3–5 mm thick.
 5. Cut out any shapes you like and place them on a baking tray lined with baking paper. Bake for 8–10 minutes until golden. Take care not to overbake them, so they stay soft.
 6. Leave the gingerbread to cool. Decorate with melted chocolate if you like, though they are delicious plain.
-
-## Tips
-
-- Stored in an airtight tin, the gingerbread keeps for weeks and grows softer over time.
+7. Stored in an airtight tin, the gingerbread keeps for weeks and grows softer over time.

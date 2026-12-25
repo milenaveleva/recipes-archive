@@ -231,8 +231,5 @@ createdAt: "2026-12-22"
 3. Add the crushed garlic and the potato cubes and cook over medium heat for about 7–8 minutes until the potato is half soft.
 4. Add the courgette, mushrooms and tofu and cook for another 5–6 minutes until the vegetables are tender and the tofu has taken on the rich flavour of the soybean broth.
 5. Take the pan off the heat and drizzle the sesame oil over the hot stew. Scatter with the spring onions and chilli and serve hot, on its own or with steamed brown rice.
-
-## Tips
-
-- For a more substantial stew, add a few slices of shiitake or a handful of young spinach leaves in the last minutes of cooking.
-- Adjust the heat easily: cook half of the chilli in the broth, or serve it separately at the table.
+6. For a more substantial stew, add a few slices of shiitake or a handful of young spinach leaves in the last minutes of cooking.
+7. Adjust the heat easily: cook half of the chilli in the broth, or serve it separately at the table.

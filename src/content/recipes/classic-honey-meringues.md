@@ -147,7 +147,4 @@ createdAt: "2026-12-22"
 5. Fill a piping bag with the meringue and pipe small walnut-sized mounds onto a lined baking tray. A plain or star nozzle gives different shapes.
 6. Put the trays in an oven preheated to 100 °C. Dry for 30 minutes, then open the oven door a crack, swap the trays and keep drying. Repeat until the meringues come away easily from the paper and are firm and dry inside. Leave to cool completely on a rack.
 7. Store in an airtight box so they stay crisp.
-
-## Tips
-
-- Use gel food colouring to tint the meringues, as it does not thin the foam.
+8. Use gel food colouring to tint the meringues, as it does not thin the foam.

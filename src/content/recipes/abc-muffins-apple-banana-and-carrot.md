@@ -189,7 +189,4 @@ createdAt: "2026-12-22"
 3. Add the grated apple and carrot and stir through.
 4. Stir in the spelt flour mixed with the baking powder and ground cinnamon until you have an even muffin batter.
 5. Divide the batter between muffin cases and bake in an oven preheated to 180 °C for about 20 minutes.
-
-## Tips
-
-- For a school snack: they stay soft for 3–4 days in a sealed box, and keep for a day out of the fridge in a lunch box.
+6. For a school snack: they stay soft for 3–4 days in a sealed box, and keep for a day out of the fridge in a lunch box.

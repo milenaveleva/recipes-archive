@@ -190,7 +190,4 @@ createdAt: "2026-12-22"
 1. Get a blender ready. Peel the banana and put it in the blender with the oats, yogurt, oat milk and cinnamon.
 2. Blend until completely smooth and creamy.
 3. Pour the milkshake into a glass and serve immediately.
-
-## Tips
-
-- On hot days, serve the milkshake over ice. For a special twist, add a little Dutch cocoa powder.
+4. On hot days, serve the milkshake over ice. For a special twist, add a little Dutch cocoa powder.

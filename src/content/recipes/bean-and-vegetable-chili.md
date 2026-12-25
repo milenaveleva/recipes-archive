@@ -289,8 +289,5 @@ createdAt: "2026-11-26"
 4. Stir in the crushed tomatoes, tomato paste, beans, water, cumin, paprika, oregano, chili powder, coconut aminos and salt.
 5. Bring to a boil, then lower to a simmer and cook uncovered for 15–20 minutes until the carrot is tender and the chili has thickened.
 6. Serve hot with a squeeze of lime and a scattering of cilantro.
-
-## Tips
-
-- Use vegetable broth instead of water for a deeper flavour.
-- Add a second tablespoon of chili powder for more heat.
+7. Use vegetable broth instead of water for a deeper flavour.
+8. Add a second tablespoon of chili powder for more heat.

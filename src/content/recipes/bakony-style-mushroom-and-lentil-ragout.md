@@ -277,8 +277,5 @@ createdAt: "2026-12-22"
 4. Bring the ragout to the boil, then cover and simmer gently over low heat for about 25–30 minutes until the lentils are completely tender and the rich gravy has thickened.
 5. In a small bowl, stir the plant-based sour cream smooth with the whole-wheat flour and 1–2 ladles of the hot gravy to temper it. Pour the mixture into the pot in a thin stream and boil for 2–3 more minutes, stirring constantly, until the sauce is velvety smooth and creamy.
 6. Take off the heat, remove the bay leaves and scatter generously with finely chopped fresh parsley. Serve on its own as a one-pot meal, with fresh whole-grain sourdough bread or dumplings.
-
-## Tips
-
-- Mixing in wild mushrooms (such as porcini or chanterelles) with the cremini gives an even deeper, woodsier autumn flavour.
-- The ragout tastes even better the next day, so it is an ideal make-ahead warming dish for cold days.
+7. Mixing in wild mushrooms (such as porcini or chanterelles) with the cremini gives an even deeper, woodsier autumn flavour.
+8. The ragout tastes even better the next day, so it is an ideal make-ahead warming dish for cold days.

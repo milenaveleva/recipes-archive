@@ -281,8 +281,5 @@ createdAt: "2026-12-22"
 5. Make the picada: in a mortar or small food processor, grind the toasted almonds finely with the fresh parsley and 2–3 tablespoons of hot broth from the pan.
 6. Nestle the pieces of cod among the potatoes. Stir the almond and parsley picada into the sauce, then gently swirl the pan so the sauce thickens.
 7. Cover and simmer over low heat for another 6–8 minutes, until the cod is tender and flaky. Serve hot, sprinkled with fresh parsley, with crusty whole-wheat bread.
-
-## Tips
-
-- The almond picada is the traditional Catalan way of thickening: it gives the fish stew a silky, creamy sauce and a deep, rich flavour without any flour.
-- For an even richer stew, add a few peeled prawns along with the cod towards the end of cooking.
+8. The almond picada is the traditional Catalan way of thickening: it gives the fish stew a silky, creamy sauce and a deep, rich flavour without any flour.
+9. For an even richer stew, add a few peeled prawns along with the cod towards the end of cooking.

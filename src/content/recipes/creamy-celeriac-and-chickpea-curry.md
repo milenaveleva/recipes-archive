@@ -288,8 +288,5 @@ createdAt: "2026-12-22"
 6. Add the celeriac cubes and drained chickpeas, then pour in the chopped tomatoes and the coconut milk. Season with salt and stir everything well into the spiced base.
 7. Bring to the boil, then lower the heat, cover and simmer gently for 18–20 minutes, until the celeriac is tender and the sauce has thickened and turned creamy.
 8. Take the curry off the heat and squeeze in the lime juice for freshness. Spoon the hot rice into bowls, ladle the spiced celeriac curry over it and scatter generously with roughly chopped coriander.
-
-## Tips
-
-- Cut the celeriac into even cubes so it softens quickly and evenly in the coconut sauce.
-- Leftovers are even better the next day, once the celeriac has soaked up the spices.
+9. Cut the celeriac into even cubes so it softens quickly and evenly in the coconut sauce.
+10. Leftovers are even better the next day, once the celeriac has soaked up the spices.

@@ -322,7 +322,4 @@ createdAt: "2026-11-26"
 5. Add the beans and the onion mixture to the processor and pulse a few times until roughly broken up, then add the zucchini and pulse briefly. Stir into the walnut crumb until evenly mixed.
 6. Shape into small patties about 7 cm across and set them on the tray. Bake for 30 minutes, turning once halfway.
 7. Serve in whole-grain buns with tomato, cucumber, lettuce, avocado, grilled onion and hummus.
-
-## Tips
-
-- Mix and match the toppings; any crisp salad vegetables work.
+8. Mix and match the toppings; any crisp salad vegetables work.

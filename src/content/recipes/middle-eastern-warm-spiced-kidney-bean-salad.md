@@ -270,8 +270,5 @@ createdAt: "2026-12-22"
 6. In a large salad bowl, mix the prepared cucumber, cherry tomatoes, red onion and two thirds of the chopped herbs.
 7. Fold in the lukewarm spiced beans. Drizzle with the remaining olive oil and the freshly squeezed lemon juice, then toss gently.
 8. Divide the salad between bowls, crumble the creamy feta over the top and sprinkle with the reserved fresh parsley and mint. Serve warm or lukewarm.
-
-## Tips
-
-- Serve with warm toasted whole-wheat pita or crisp za'atar flatbread for the full Middle Eastern experience.
-- The salad also makes an excellent cold lunch the next day; if you make it ahead, crumble the feta over just before eating.
+9. Serve with warm toasted whole-wheat pita or crisp za'atar flatbread for the full Middle Eastern experience.
+10. The salad also makes an excellent cold lunch the next day; if you make it ahead, crumble the feta over just before eating.

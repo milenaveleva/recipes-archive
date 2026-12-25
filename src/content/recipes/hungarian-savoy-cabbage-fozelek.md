@@ -236,8 +236,5 @@ createdAt: "2026-12-22"
 6. Take it off the heat, add the crushed garlic, stir for half a minute, then stir in the paprika. Mix until smooth, then whisk in about 100–150 ml cold water until free of lumps.
 7. Pour the smooth roux into the cooked cabbage, stirring constantly. Bring back to the boil and simmer gently for 4–5 minutes until the főzelék thickens nicely. Add more salt if needed.
 8. Serve hot in deep plates, each topped with a generous spoonful of cold plant-based sour cream, with fresh bread on the side.
-
-## Tips
-
-- For an even richer stew, add a bay leaf to the vegetables at the start of cooking.
-- Always loosen the roux with cold liquid and whisk it quickly until smooth before adding it to the cabbage; this guarantees a silky sauce.
+9. For an even richer stew, add a bay leaf to the vegetables at the start of cooking.
+10. Always loosen the roux with cold liquid and whisk it quickly until smooth before adding it to the cabbage; this guarantees a silky sauce.

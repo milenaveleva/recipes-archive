@@ -236,7 +236,4 @@ createdAt: "2026-12-22"
 6. Spread the plant-based sour cream evenly over the dough, crumble the gomolya cheese generously over it, then scatter with the thinly sliced red onion.
 7. Bake in the hot oven for 15–18 minutes until the edges are golden brown and the cheese has softened and lightly browned.
 8. Take the flatbread out, sprinkle with freshly chopped dill, cut into rustic pieces and serve warm.
-
-## Tips
-
-- For an even more intense flavour, use a mix of plain and smoked gomolya cheese for the topping.
+9. For an even more intense flavour, use a mix of plain and smoked gomolya cheese for the topping.

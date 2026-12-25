@@ -292,7 +292,4 @@ createdAt: "2026-12-22"
 4. Heat a little more oil and fry the remaining garlic and the onion. Add the carrot, the peas and half the leek. Stir-fry quickly over high heat so the vegetables stay crisp.
 5. Add the rice to the pan and mix thoroughly. In a small bowl, mix the fish sauce, soy sauce, oyster sauce, honey and lime juice, then pour it over the rice. Keep stirring so the sauce coats every grain evenly.
 6. Finally, fold the prawns, the egg, the spring onions, the fresh coriander and the remaining leek back in. Heat through for a minute and serve with fresh lime and chilli.
-
-## Tips
-
-- For the best result, use rice cooked the day before and kept in the fridge, so the grains stay separate.
+7. For the best result, use rice cooked the day before and kept in the fridge, so the grains stay separate.

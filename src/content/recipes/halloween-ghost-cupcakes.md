@@ -238,7 +238,4 @@ createdAt: "2026-12-22"
 3. Bake in the preheated oven for 25-30 minutes. Check with a skewer that they are cooked through. Take them out of the oven and leave to cool completely on a rack.
 4. Meanwhile, whip the quark with the plant-based cream and the honey, then chill. Using a piping bag with a wide round nozzle, pipe little ghosts on top of the cooled cupcakes.
 5. Melt the dark chocolate over a water bath. Put it in a small bag, snip a tiny hole and pipe small dots onto baking paper for the ghosts' eyes. Let them set, then carefully place them on the quark cream.
-
-## Tips
-
-- Press the quark through a sieve before making the cream for an even silkier result.
+6. Press the quark through a sieve before making the cream for an even silkier result.

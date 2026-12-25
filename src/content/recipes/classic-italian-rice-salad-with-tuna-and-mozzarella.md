@@ -239,8 +239,5 @@ createdAt: "2026-12-22"
 3. In a large salad bowl, whisk the extra virgin olive oil with the freshly squeezed lemon juice, the salt and freshly ground black pepper.
 4. Add the cooled rice and peas, the tuna, the diced mozzarella, the cherry tomatoes and the sliced olives. Toss gently so every grain of rice is coated in the dressing.
 5. Tear the fresh basil leaves over the top and serve straight away at room temperature, or chill for 20–30 minutes so the flavours come together even more.
-
-## Tips
-
-- The secret of a good insalata di riso is not to overcook the rice; it should stay separate and al dente. Rinse it with cold water straight after cooking to remove the excess starch.
-- It is a great make-ahead dish, ideal packed for the next day's office lunch or a picnic.
+6. The secret of a good insalata di riso is not to overcook the rice; it should stay separate and al dente. Rinse it with cold water straight after cooking to remove the excess starch.
+7. It is a great make-ahead dish, ideal packed for the next day's office lunch or a picnic.

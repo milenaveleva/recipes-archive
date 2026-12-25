@@ -244,7 +244,4 @@ updatedAt: "2026-12-22"
 3. Lay a nori sheet on a board with a long side towards you. Press an even layer of millet over it, leaving a 2–3 cm strip bare along the far edge, and line up the cucumber, carrot and cabbage across the middle.
 4. Roll the sheet up tightly from the near edge. Moisten the bare strip with a fingertip of the ginger marinade to seal it, then cut the roll into even slices with a sharp knife. Repeat with the rest.
 5. Stir the wasabi powder with the water into a smooth paste and serve it with the rolls and the marinated ginger.
-
-## Tips
-
-- Extra marinated ginger keeps for a week in the fridge and is good in salads and stir-fries.
+6. Extra marinated ginger keeps for a week in the fridge and is good in salads and stir-fries.

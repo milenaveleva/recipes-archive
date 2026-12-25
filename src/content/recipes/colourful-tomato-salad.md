@@ -181,8 +181,5 @@ createdAt: "2026-12-22"
 3. Whisk the dressing ingredients in a small bowl until the honey has completely dissolved.
 4. In a bowl, mix the cut tomatoes, the drained onion, the parsley and the salt.
 5. Just before serving, drizzle the salad with the dressing and toss gently. It is worth stirring the dressing again before serving.
-
-## Tips
-
-- The dressing keeps for up to a week in a closed container in the fridge.
-- You can dip the sliced onion in hot water for 5 seconds, then straight into iced water. This takes away its sharpness but keeps it crunchy.
+6. The dressing keeps for up to a week in a closed container in the fridge.
+7. You can dip the sliced onion in hot water for 5 seconds, then straight into iced water. This takes away its sharpness but keeps it crunchy.

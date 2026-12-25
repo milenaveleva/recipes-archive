@@ -299,7 +299,4 @@ updatedAt: "2026-12-22"
 3. Rinse the mushrooms well in warm water, pat dry and remove the stems. Brush the gill side with lemon juice and sprinkle with dulse.
 4. Spread a few spoonfuls of the tomato spread on the gill side of two caps and layer on the greens, tomato, onion, cucumber, basil and chilli flakes.
 5. Spread a little more relish under the remaining two caps if you like and set them on top to close the burgers. Serve straight away.
-
-## Tips
-
-- Orange juice can replace the lemon juice on the mushrooms; lettuce works in place of spinach.
+6. Orange juice can replace the lemon juice on the mushrooms; lettuce works in place of spinach.

@@ -215,7 +215,4 @@ createdAt: "2026-12-22"
 2. Put the roasted squash in a blender, add 3 tsp ground cinnamon, 1½ tsp ground cardamom, 2 tsp vanilla extract, the nutmeg and one tablespoon of honey. Blend to a creamy, smooth purée. (Keep the leftover purée in the fridge for your next coffee!)
 3. Pour the oat milk into a small saucepan and add a tablespoon of the freshly made pumpkin purée and the remaining honey to taste. Heat it up, but do not let it boil. You can also use a milk frother for a creamier result.
 4. Make a fresh shot of espresso. Pour the coffee into a tall glass or mug, then pour over the spiced pumpkin milk. Top with the whipped plant-based cream and dust with a little ground cinnamon.
-
-## Tips
-
-- Leftover pumpkin purée keeps for 3-4 days in an airtight container in the fridge, or you can freeze it in small portions.
+5. Leftover pumpkin purée keeps for 3-4 days in an airtight container in the fridge, or you can freeze it in small portions.

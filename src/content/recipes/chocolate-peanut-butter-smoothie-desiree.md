@@ -173,8 +173,5 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Blend the almond milk, hemp seeds, peanut butter, cocoa, cinnamon and ice on high until thick and smooth. Taste, sweeten with a little honey if you like, and serve.
-
-## Tips
-
-- A shot of cooled espresso blended in turns it into a mocha.
-- Where FODMAPs are not a concern, a frozen banana in place of the ice makes it creamier.
+2. A shot of cooled espresso blended in turns it into a mocha.
+3. Where FODMAPs are not a concern, a frozen banana in place of the ice makes it creamier.

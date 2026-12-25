@@ -262,8 +262,5 @@ createdAt: "2026-12-22"
 7. For the dip, mix the plant-based sour cream with the crushed garlic and a pinch of salt and freshly ground black pepper to taste. Chill until serving so the flavours come together.
 8. Add the olive oil and the chopped parsley to the hot drained potatoes and toss gently.
 9. Serve the hot, crisp breaded celeriac with the parsley potatoes and the cold garlic dip.
-
-## Tips
-
-- For an even more special texture, mix a little panko or grated hard cheese into the breadcrumbs.
-- After par-cooking, blot the celeriac slices thoroughly so the coating sticks perfectly and does not go soggy while frying.
+10. For an even more special texture, mix a little panko or grated hard cheese into the breadcrumbs.
+11. After par-cooking, blot the celeriac slices thoroughly so the coating sticks perfectly and does not go soggy while frying.

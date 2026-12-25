@@ -267,8 +267,5 @@ createdAt: "2026-11-14"
 7. **Baking and serving:** Pour 1 tablespoon of sunflower oil into the bottom of an ovenproof dish or tray, stir in 1 teaspoon of paprika, the remaining crushed garlic and the remaining caraway, then pour in the hot vegetable broth. Arrange the cabbage rolls tightly in it.
 8. Cover the dish with aluminium foil and bake in an oven preheated to 180 °C for 35-40 minutes. Remove the foil for the last 10 minutes so the tops of the rolls brown slightly and the paprika sauce thickens.
 9. To serve, place 2 rolls on each plate, drizzle with the rich vegetable sauce, spoon over plenty of cool plant-based sour cream and sprinkle with the remaining fresh parsley. Serve with fresh whole-wheat sourdough bread!
-
-## Tips
-
-- After blanching, it is worth shaving the thick central rib of the savoy cabbage flat with a sharp knife, so the leaves roll up much more easily and without tearing.
-- For even more intense flavours you can roast the pumpkin cubes in the oven first, or add a pinch of smoked paprika to the filling.
+10. After blanching, it is worth shaving the thick central rib of the savoy cabbage flat with a sharp knife, so the leaves roll up much more easily and without tearing.
+11. For even more intense flavours you can roast the pumpkin cubes in the oven first, or add a pinch of smoked paprika to the filling.

@@ -243,8 +243,5 @@ createdAt: "2026-12-22"
 4. Drizzle the top with the remaining 2 tablespoons of olive oil, then sprinkle with the dried oregano and the remaining pepper. Roast in the preheated oven for 25–30 minutes, until the aubergine is butter-soft and golden and the tomatoes are caramelised and slightly collapsed.
 5. Take the tray out of the oven. Gently tear the creamy burrata into large pieces by hand and arrange them on top of the hot, fragrant aubergines and tomatoes so the soft cheese melts slightly.
 6. Scatter with the chopped crunchy pistachios and fresh basil leaves, and finally drizzle with the thick balsamic glaze. Serve at once with warm sourdough bread or focaccia.
-
-## Tips
-
-- Take the burrata out of the fridge half an hour before serving so it is at room temperature: that is when it is creamiest and tastiest.
-- If you like it spicy, sprinkle the vegetables with a pinch of chilli flakes before roasting.
+7. Take the burrata out of the fridge half an hour before serving so it is at room temperature: that is when it is creamiest and tastiest.
+8. If you like it spicy, sprinkle the vegetables with a pinch of chilli flakes before roasting.

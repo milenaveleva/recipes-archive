@@ -158,8 +158,5 @@ updatedAt: "2026-12-22"
 2. Bring to a gentle boil over medium heat, then turn the heat to low and simmer for 30–40 minutes, stirring now and then, until the figs collapse and the jam thickens.
 3. Stir in the vanilla.
 4. Serve, or spoon into sterilised jars and keep in the fridge.
-
-## Tips
-
-- For a raw version, blitz all the ingredients in a food processor to a chunky purée and eat straight away.
-- Orange juice works in place of the lemon.
+5. For a raw version, blitz all the ingredients in a food processor to a chunky purée and eat straight away.
+6. Orange juice works in place of the lemon.

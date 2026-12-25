@@ -197,7 +197,4 @@ updatedAt: "2026-12-22"
 
 1. Put the frozen banana, coconut milk, chaga powder, cinnamon, cardamom and vanilla into a food processor and blend until smooth and creamy, adding a splash more milk if it struggles.
 2. Eat right away sprinkled with the walnuts, or freeze for 1–2 hours for a firmer scoop.
-
-## Tips
-
-- Unsweetened almond milk can replace the coconut milk for a lighter version.
+3. Unsweetened almond milk can replace the coconut milk for a lighter version.

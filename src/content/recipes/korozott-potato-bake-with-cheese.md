@@ -274,8 +274,5 @@ createdAt: "2026-12-22"
 5. Spread half of the potato slices over the bottom of the dish and cover them evenly with half of the körözött. Layer the rest of the potatoes on top, cover with the remaining körözött and finally sprinkle generously with the grated Trappist cheese.
 6. Bake in the preheated oven at 190 °C for 30–35 minutes, until the potatoes are completely tender, the layers have melded together and the cheese on top is golden and crisp.
 7. Let it rest for 5–10 minutes after baking so it cuts into neat portions. Sprinkle generously with the chopped chives before serving, with a crisp green salad or pickles on the side.
-
-## Tips
-
-- The sheep curd cheese is naturally salty, so taste the körözött before layering and adjust the salt.
-- For a really smooth spread, blend the cheeses and sour cream with a stick blender before adding the onion and spices.
+8. The sheep curd cheese is naturally salty, so taste the körözött before layering and adjust the salt.
+9. For a really smooth spread, blend the cheeses and sour cream with a stick blender before adding the onion and spices.

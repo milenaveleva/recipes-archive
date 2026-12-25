@@ -185,8 +185,5 @@ createdAt: "2026-12-22"
 1. Pulse the parsley, coriander and oregano in a food processor until finely minced, or chop them very finely by hand, and put them in a small bowl.
 2. Stir in the oil, vinegar, pepperberry, salt and lemon zest if using.
 3. Serve straight away or keep in the fridge.
-
-## Tips
-
-- Cracked black pepper works if you cannot find pepperberry.
-- It keeps for a week or two in the fridge; frozen in an ice-cube tray it gives ready-made portions.
+4. Cracked black pepper works if you cannot find pepperberry.
+5. It keeps for a week or two in the fridge; frozen in an ice-cube tray it gives ready-made portions.

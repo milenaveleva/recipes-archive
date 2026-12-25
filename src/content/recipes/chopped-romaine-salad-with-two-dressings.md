@@ -312,7 +312,4 @@ updatedAt: "2026-12-22"
 4. For the ranch, blend the zucchini, cashews, lemon juice, garlic powder, onion powder and salt until smooth, then stir in the dill and parsley.
 5. For the honey mustard, whisk the lemon juice, honey, thyme and mustard until smooth.
 6. Divide the salad between two bowls, spoon over both dressings and serve.
-
-## Tips
-
-- Microgreens work in place of the sprouts.
+7. Microgreens work in place of the sprouts.

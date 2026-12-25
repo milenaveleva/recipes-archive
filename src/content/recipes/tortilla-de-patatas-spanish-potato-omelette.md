@@ -192,7 +192,4 @@ createdAt: "2026-12-22"
 1. Preheat the oven to 200 °C. Peel the potatoes and the onion and cut them into slices about 3 mm thick. Spread them out on a tray lined with baking paper (keep the slices from overlapping too much), drizzle with a little oil, sprinkle with half a teaspoon of salt and roast for 15 minutes.
 2. Crack the eggs into a bowl, add the rest of the salt and the ground pepper, and beat. Add the roasted potato and onion and fold together gently.
 3. Heat a tablespoon of oil in a non-stick frying pan. When it is hot enough, pour in the egg mixture and cook for 4 minutes. Then put a plate over the pan, turn it over in one confident movement so the tortilla lands on the plate, and slide it back into the pan to cook the other side. The cooking time depends on how thick the tortilla is (we used a 22 cm pan). It is ready when it springs back when pressed; if it is completely firm it may have dried out.
-
-## Tips
-
-- Serve the tortilla warm as a main course with a fresh salad, or cold, cut into cubes, as tapas.
+4. Serve the tortilla warm as a main course with a fresh salad, or cold, cut into cubes, as tapas.

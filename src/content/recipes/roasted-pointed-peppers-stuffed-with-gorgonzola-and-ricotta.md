@@ -236,8 +236,5 @@ createdAt: "2026-12-22"
 4. Place the pepper halves cut side up in a lightly oiled baking dish. Brush the insides with a little olive oil, then divide the gorgonzola and ricotta filling evenly between them.
 5. Drizzle the stuffed peppers with the remaining olive oil and bake for 20–25 minutes until the peppers are soft and the cheese is golden and bubbling.
 6. Scatter with the remaining toasted walnuts and fresh thyme leaves and finish with a drizzle of honey. Serve warm with sourdough bread or a green salad.
-
-## Tips
-
-- Use Gorgonzola Piccante for a stronger flavour, or Gorgonzola Dolce for a milder, creamier result.
-- Honey pairs beautifully with the sharp blue cheese and the slightly bitter walnuts; a few drops of balsamic glaze also work.
+7. Use Gorgonzola Piccante for a stronger flavour, or Gorgonzola Dolce for a milder, creamier result.
+8. Honey pairs beautifully with the sharp blue cheese and the slightly bitter walnuts; a few drops of balsamic glaze also work.

@@ -193,8 +193,5 @@ createdAt: "2026-12-22"
 3. Keep processing and scraping. After about 15 minutes it becomes a paste, and after 20–25 minutes the seeds warm up, release their oil and turn into a smooth, shiny butter.
 4. Add the cinnamon and salt and blend briefly to mix them in.
 5. Turn off the machine and stir in the honey and grated ginger by hand, since a liquid sweetener blended in can make the butter seize. Spoon into a clean jar.
-
-## Tips
-
-- Keeps in the fridge for up to a month. If it seems too stiff, blend in a little more oil for a couple of minutes.
-- Blend the honey in on purpose and the butter firms into a dough that can be rolled into snack balls and dusted with cinnamon.
+6. Keeps in the fridge for up to a month. If it seems too stiff, blend in a little more oil for a couple of minutes.
+7. Blend the honey in on purpose and the butter firms into a dough that can be rolled into snack balls and dusted with cinnamon.

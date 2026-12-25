@@ -232,7 +232,4 @@ updatedAt: "2026-12-22"
 2. Meanwhile, boil the pasta as the packet directs, drain and return it to the pot.
 3. Blend the steamed vegetables with the onion powder, garlic powder, paprika, oregano, turmeric, lemon juice and broth until completely smooth.
 4. Pour the sauce over the pasta and stir to coat, warming it gently over low heat if needed. Serve topped with parsley and chili flakes.
-
-## Tips
-
-- Water can replace the broth; the broth gives a fuller flavour.
+5. Water can replace the broth; the broth gives a fuller flavour.

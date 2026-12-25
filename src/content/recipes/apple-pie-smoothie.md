@@ -185,7 +185,4 @@ updatedAt: "2026-12-22"
 
 1. Put everything in a blender and blend until completely smooth.
 2. Thin with a splash more almond milk if you like it looser, then pour and serve straight away.
-
-## Tips
-
-- Coconut milk or water can stand in for the almond milk, and a Medjool date for the honey.
+3. Coconut milk or water can stand in for the almond milk, and a Medjool date for the honey.

@@ -267,8 +267,5 @@ createdAt: "2026-12-22"
 6. Cut the cooled sponge in half horizontally so the bottom part is a little thinner. Slice the domed top off the upper part and crumble it into a bowl: this is the "moss".
 7. Spread the bottom layer with three quarters of the cream, put the top layer on it, then smooth the rest of the cream over the top of the cake. Finally sprinkle with the green sponge crumbs and decorate with fresh blueberries and raspberries.
 8. Let the cake rest in the fridge for at least 30–60 minutes before serving so the flavours meld.
-
-## Tips
-
-- Blend the spinach very thoroughly so no pieces remain and the sponge is evenly green.
-- You can use frozen spinach too, but squeeze out the excess water well after thawing.
+9. Blend the spinach very thoroughly so no pieces remain and the sponge is evenly green.
+10. You can use frozen spinach too, but squeeze out the excess water well after thawing.

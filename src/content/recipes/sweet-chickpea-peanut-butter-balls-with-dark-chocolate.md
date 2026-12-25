@@ -175,7 +175,4 @@ createdAt: "2026-12-22"
 3. Transfer the mixture to a mixing bowl and fold in the chopped dark chocolate.
 4. With slightly wet hands, shape the mixture into 12 small balls.
 5. Place the balls on a plate or in a container and chill for at least 30 minutes to firm up.
-
-## Tips
-
-- As a school snack they keep fresh in a sealed container in the fridge for up to 5 days, so you can make them ahead for the whole week.
+6. As a school snack they keep fresh in a sealed container in the fridge for up to 5 days, so you can make them ahead for the whole week.

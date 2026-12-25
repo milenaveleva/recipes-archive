@@ -178,7 +178,4 @@ createdAt: "2026-12-22"
 2. Roughly chop the dried fruit and the nuts, then mix them with the oats in a bowl.
 3. Warm the fruit juice in a small saucepan, add the honey and the olive oil and stir until the honey dissolves. Pour the warm liquid over the oat mixture and toss thoroughly. Spread the mixture evenly, about 1 cm thick, on a baking tray lined with baking paper.
 4. Bake in the hot oven for 15 minutes, until golden brown and crisp. Leave to cool completely before storing in a container.
-
-## Tips
-
-- Serve with Greek yogurt and fresh berries for the perfect breakfast.
+5. Serve with Greek yogurt and fresh berries for the perfect breakfast.

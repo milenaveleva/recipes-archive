@@ -307,7 +307,4 @@ createdAt: "2026-12-22"
 3. Pour in the water and tomatoes with the rest of the soy sauce, the dried herbs, paprika, cumin, honey, salt and chilli flakes. Scrape up anything stuck to the pan, turn the heat to high and bring to the boil.
 4. Break the lasagna sheets into bite-sized pieces, add them to the pan and simmer over a medium heat for about 15 minutes until tender, adding a splash of water if the soup gets too thick.
 5. Stir in the nutritional yeast and spinach until the leaves wilt, then serve topped with basil.
-
-## Tips
-
-- The soup thickens as it stands, so add water when reheating leftovers.
+6. The soup thickens as it stands, so add water when reheating leftovers.

@@ -198,7 +198,4 @@ createdAt: "2026-12-22"
 1. Wash and trim the vegetables well. Cut the cucumber, carrots and pepper into long sticks.
 2. For the dip, mix the cream cheese with the finely chopped chives in a bowl. Season with a little salt and freshly ground pepper.
 3. Serve the vegetable sticks with the creamy dip. Enjoy!
-
-## Tips
-
-- For an even fresher dip, add a little garlic or a few drops of lemon juice.
+4. For an even fresher dip, add a little garlic or a few drops of lemon juice.

@@ -218,8 +218,5 @@ createdAt: "2026-12-22"
 4. Add the washed radicchio, cut into thin strips. Fry over high heat for 2–3 minutes until it wilts slightly. Drizzle with the balsamic vinegar so it caramelises nicely, then season with salt and freshly ground black pepper.
 5. Tip the cooked spaghetti into the pan with the radicchio, along with the other half of the toasted walnuts. Add about half a mug of hot pasta water and toss well over high heat. Turn off the heat, scatter over most of the finely grated pecorino, and keep tossing until a creamy, glossy sauce coats the pasta.
 6. Divide the pasta between deep plates and top with the reserved crunchy walnuts and the remaining grated pecorino. Serve at once, piping hot.
-
-## Tips
-
-- A quick sear in the pan and the gentle sweetness of the balsamic vinegar soften the natural bitterness of radicchio into a mellow, rounded flavour.
-- The pasta water is key: its starch combines with the cold cheese and the olive oil into a silky, restaurant-style emulsion without any cream.
+7. A quick sear in the pan and the gentle sweetness of the balsamic vinegar soften the natural bitterness of radicchio into a mellow, rounded flavour.
+8. The pasta water is key: its starch combines with the cold cheese and the olive oil into a silky, restaurant-style emulsion without any cream.

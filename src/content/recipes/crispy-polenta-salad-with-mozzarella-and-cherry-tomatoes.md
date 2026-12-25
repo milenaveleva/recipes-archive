@@ -247,8 +247,5 @@ createdAt: "2026-12-22"
 4. Meanwhile wash and drain the rocket, halve or quarter the cherry tomatoes, and tear or dice the mozzarella.
 5. In a small bowl whisk the remaining olive oil with the balsamic vinegar, a pinch of salt and freshly ground black pepper.
 6. Arrange the rocket in a large bowl, scatter over the tomatoes and mozzarella, then fold in the crisp polenta cubes. Drizzle with the dressing and finish with basil leaves and Parmesan shavings. Serve immediately, while the polenta is still crisp.
-
-## Tips
-
-- Cook the polenta the evening before and let it set in the fridge, so the salad takes just 15 minutes the next day.
-- For a smokier flavour, crisp the polenta cubes in a griddle pan or in a 220 °C fan oven with a drizzle of olive oil.
+7. Cook the polenta the evening before and let it set in the fridge, so the salad takes just 15 minutes the next day.
+8. For a smokier flavour, crisp the polenta cubes in a griddle pan or in a 220 °C fan oven with a drizzle of olive oil.

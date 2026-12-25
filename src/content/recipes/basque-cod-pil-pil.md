@@ -203,8 +203,5 @@ createdAt: "2026-12-22"
 4. Leave the warm oil left in the pan to cool for a few minutes (the pil-pil emulsion comes together best at around 50–60 °C). Using a fine metal sieve or a whisk, keep stirring the oil in circles together with the juices and gelatin released by the fish. After a few minutes of stirring and swirling the pan, the liquid emulsifies into a thick, creamy, silky golden pil-pil sauce.
 5. Return the confited cod to the creamy pil-pil sauce and warm through gently over low heat for 1 minute, spooning the silky sauce over it.
 6. Lift the fish onto warm plates and spoon over plenty of the glossy pil-pil emulsion. Scatter with the reserved crisp garlic slivers, chilli rings and freshly chopped parsley. Serve with crusty sourdough bread to mop up the sauce.
-
-## Tips
-
-- The secret of the pil-pil emulsion is the oil temperature: if it is too hot the sauce splits, if too cold it struggles to come together. Let the oil cool to 50–60 °C after confiting, then swirl or stir with a metal sieve and it turns creamy in moments.
-- Made in a traditional Basque earthenware dish (cazuela de barro), the heat stays even, so the fish stays tender and the emulsion forms perfectly.
+7. The secret of the pil-pil emulsion is the oil temperature: if it is too hot the sauce splits, if too cold it struggles to come together. Let the oil cool to 50–60 °C after confiting, then swirl or stir with a metal sieve and it turns creamy in moments.
+8. Made in a traditional Basque earthenware dish (cazuela de barro), the heat stays even, so the fish stays tender and the emulsion forms perfectly.

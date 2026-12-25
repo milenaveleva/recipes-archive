@@ -221,7 +221,4 @@ createdAt: "2026-12-22"
 4. Fold through the chocolate chips and candy-coated chocolates.
 5. With damp hands, shape portions of about 60 ml into firm discs roughly 6 cm across and set them on the tray; they barely spread, so one tray will hold them all.
 6. Bake for 13–16 minutes, until the tops look dry and golden. Set the tray on a rack and leave the cookies alone until completely cool, as they only firm up then; any cracks can be pressed together while they are still warm.
-
-## Tips
-
-- Keep loosely covered at room temperature for up to 4 days, or freeze.
+7. Keep loosely covered at room temperature for up to 4 days, or freeze.

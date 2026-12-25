@@ -238,8 +238,5 @@ createdAt: "2026-12-22"
 5. While the fish bakes, make the classic Bilbao pan dressing (refrito). Slice the garlic thinly and the chilli into rings. Heat the remaining olive oil in a frying pan over medium heat.
 6. Add the garlic and chilli and fry until the garlic is a pale golden brown, then take off the heat and carefully pour in the white wine vinegar so it fizzes into an emulsion with the oil.
 7. Take the tray out of the oven, scatter the fish and potatoes with finely chopped parsley and pour over the sizzling garlic and chilli dressing. Serve at once, piping hot.
-
-## Tips
-
-- The skin crisps best if you pat it completely dry before baking and switch the oven to grill for the last 2–3 minutes.
-- Watch the garlic closely in the pan: take it only to pale gold, because burnt garlic turns the dressing bitter.
+8. The skin crisps best if you pat it completely dry before baking and switch the oven to grill for the last 2–3 minutes.
+9. Watch the garlic closely in the pan: take it only to pale gold, because burnt garlic turns the dressing bitter.

@@ -198,7 +198,4 @@ createdAt: "2026-12-22"
 1. Roughly chop the almonds. Peel the banana and kiwi and slice both into rounds.
 2. Put the banana slices into a blender with the frozen mango, frozen pineapple and yogurt. Blend until completely smooth and creamy.
 3. Divide the smoothie between two bowls. Top with the kiwi slices, coconut chips and chopped almonds and serve straight away, while fresh and cold.
-
-## Tips
-
-- If you cannot find frozen mango or pineapple, peel and dice fresh fruit and freeze it for at least 4 hours.
+4. If you cannot find frozen mango or pineapple, peel and dice fresh fruit and freeze it for at least 4 hours.

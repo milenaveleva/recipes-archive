@@ -167,7 +167,4 @@ createdAt: "2026-12-22"
 2. Lower the heat and let the tea simmer gently for about 5–10 minutes so the flavours develop.
 3. Strain the tea into a mug to remove the pieces of ginger.
 4. Season with honey and lemon juice to taste. Add a pinch of ground black pepper to help the turmeric absorb better.
-
-## Tips
-
-- If you use fresh turmeric, it can stain your hands and utensils, so wear gloves when grating it.
+5. If you use fresh turmeric, it can stain your hands and utensils, so wear gloves when grating it.

@@ -233,8 +233,5 @@ createdAt: "2026-12-22"
 5. Cut the cod into large bite-sized pieces and season lightly with ground black pepper.
 6. Lay the fish carefully on top of the simmering vegetables. Cover and steam very gently over the lowest heat for 4–5 minutes, until the fish is just cooked through, juicy and flaky.
 7. Take off the heat, sprinkle generously with finely chopped parsley, leave to rest for 2 minutes and serve piping hot in deep bowls.
-
-## Tips
-
-- Breaking the potatoes is the traditional Basque trick: the starch released along the rough edges gives the broth a silky, full body without any flour.
-- Never overcook the cod: as soon as the flesh turns opaque white and flakes easily, take it off the heat so it stays perfectly juicy.
+8. Breaking the potatoes is the traditional Basque trick: the starch released along the rough edges gives the broth a silky, full body without any flour.
+9. Never overcook the cod: as soon as the flesh turns opaque white and flakes easily, take it off the heat so it stays perfectly juicy.

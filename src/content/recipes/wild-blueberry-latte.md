@@ -172,8 +172,5 @@ updatedAt: "2026-12-22"
 2. Pour through a fine sieve into a small pan to catch the seeds, or skip this if you do not mind them.
 3. Warm gently over low heat, without boiling, and pour into cups.
 4. For a foamy top, heat a little extra almond milk, froth it and spoon it over, then dust with cinnamon.
-
-## Tips
-
-- ¼ cup pure wild blueberry juice can replace the berries.
-- Light coconut milk or unsweetened oat milk work in place of almond milk; choose one without added oils or gums.
+5. ¼ cup pure wild blueberry juice can replace the berries.
+6. Light coconut milk or unsweetened oat milk work in place of almond milk; choose one without added oils or gums.

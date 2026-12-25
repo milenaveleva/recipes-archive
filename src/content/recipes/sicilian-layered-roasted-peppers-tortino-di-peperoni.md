@@ -267,8 +267,5 @@ createdAt: "2026-12-22"
 4. Brush a medium ovenproof dish thinly with olive oil. Lay a layer of the seasoned pepper strips in the bottom, alternating red and yellow.
 5. Sprinkle with half of the crumb mixture and cover with thinly sliced mozzarella. Add the rest of the peppers and the rest of the crumb, then finish with the remaining Parmesan and mozzarella.
 6. Drizzle the top with the remaining olive oil. Bake for 25–30 minutes, until the cheese is golden, the crumb is crisp and the peppers are soft and juicy. Let it rest for 5–10 minutes before serving and garnish with fresh basil leaves.
-
-## Tips
-
-- Serve with crusty whole-wheat bread to mop up the garlicky pepper oil.
-- The tortino is lovely warm or cold the next day, as a Mediterranean starter or light supper.
+7. Serve with crusty whole-wheat bread to mop up the garlicky pepper oil.
+8. The tortino is lovely warm or cold the next day, as a Mediterranean starter or light supper.

@@ -165,8 +165,5 @@ updatedAt: "2026-12-22"
 
 1. Blend the pineapple, mango, ginger and water until smooth.
 2. Add the ice and blend again until frosty, then pour into glasses.
-
-## Tips
-
-- With frozen fruit, skip the ice and use 360 to 480 ml water instead.
-- Coconut water can replace the water.
+3. With frozen fruit, skip the ice and use 360 to 480 ml water instead.
+4. Coconut water can replace the water.

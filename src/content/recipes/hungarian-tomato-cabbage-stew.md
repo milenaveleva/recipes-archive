@@ -229,7 +229,4 @@ createdAt: "2026-12-22"
 6. Heat the remaining sunflower oil in a small frying pan, sprinkle in the whole-wheat flour and cook, stirring constantly, into a light golden roux.
 7. Off the heat, ladle 1–2 ladlefuls of the hot cooking liquid into the roux, whisk until smooth, then pour it back into the pan with the cabbage.
 8. Stir well and simmer for another 2–3 minutes until the stew thickens nicely. Taste and adjust with salt, pepper or a little more honey. Serve warm on its own or with fresh bread, perhaps with a fried egg.
-
-## Tips
-
-- Adjust the honey to the acidity of the tomato purée: if it is on the sour side, add a little more for a perfect balance.
+9. Adjust the honey to the acidity of the tomato purée: if it is on the sour side, add a little more for a perfect balance.

@@ -255,8 +255,5 @@ createdAt: "2026-12-22"
 4. Make the Madrid-style crumb: in a small bowl, mix the breadcrumbs with the finely crushed garlic, the finely chopped parsley, the juice of the remaining lemon and 2 tablespoons of olive oil.
 5. Take the tin out of the oven and lay the prepared fish on the softened potatoes. Spread the garlic and parsley crumb evenly over the fish, pressing it on gently for a crisp crust.
 6. Return to the oven at 200 °C for another 15–20 minutes, until the fish flakes easily and the crumb crust is golden and crisp. Serve at once, piping hot, with the juicy potatoes from the tin.
-
-## Tips
-
-- The lemon and garlic crumb seals in the freshness and juiciness of the fish, while the potatoes in the tin soak up its juices.
-- For an even crisper crust, switch on the oven grill for the last 2–3 minutes.
+7. The lemon and garlic crumb seals in the freshness and juiciness of the fish, while the potatoes in the tin soak up its juices.
+8. For an even crisper crust, switch on the oven grill for the last 2–3 minutes.

@@ -204,7 +204,4 @@ updatedAt: "2026-12-22"
 3. Pour the batter into a 25 cm ceramic baking dish and scatter the blueberries evenly over it.
 4. Bake for 35–45 minutes until browned, then let it cool for at least 20 minutes.
 5. Drizzle with the remaining honey, cut into slices and serve.
-
-## Tips
-
-- Unsweetened almond milk works in place of coconut milk.
+6. Unsweetened almond milk works in place of coconut milk.

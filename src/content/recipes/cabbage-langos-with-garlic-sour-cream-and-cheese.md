@@ -264,8 +264,5 @@ createdAt: "2026-12-22"
 5. Turn the risen dough out onto an oiled surface, divide into 4 equal parts, shape into balls and leave to rest for another 10 minutes.
 6. Heat plenty of sunflower oil in a deep frying pan to about 175–180 °C. With oiled hands, stretch the balls into discs so the middle is thinner and the edge slightly thicker. Fry the lángos for 1.5–2 minutes per side until crisp and golden, then drain on kitchen paper.
 7. Stir the crushed garlic and a pinch of salt into the sour cream. Spread it generously over the hot cabbage lángos and sprinkle richly with finely grated Trappista cheese. Serve immediately!
-
-## Tips
-
-- Let the grated cabbage cool completely before adding it, because warm cabbage can kill the yeast in the dough.
-- The lángos dough keeps in the fridge in an oiled bag for 1–2 days, so you can make it ahead and fry it fresh.
+8. Let the grated cabbage cool completely before adding it, because warm cabbage can kill the yeast in the dough.
+9. The lángos dough keeps in the fridge in an oiled bag for 1–2 days, so you can make it ahead and fry it fresh.

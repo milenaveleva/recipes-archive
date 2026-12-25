@@ -223,7 +223,4 @@ createdAt: "2026-12-22"
 3. Fry the eggs: crack them into a hot frying pan and cook under a lid for about 5 minutes, until the whites are set but the yolks are still runny. For a firmer yolk, cook for another 3 minutes.
 4. Toast the whole-wheat bread in a pan or toaster.
 5. Pile the chilled avocado mixture onto the toast, top with the fried eggs and finish with fresh cress.
-
-## Tips
-
-- Radish sprouts or lamb's lettuce can replace the cress.
+6. Radish sprouts or lamb's lettuce can replace the cress.

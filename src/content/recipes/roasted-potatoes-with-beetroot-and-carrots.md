@@ -235,8 +235,5 @@ createdAt: "2026-12-22"
 4. Drizzle with the olive oil, sprinkle with the chopped rosemary, salt and freshly ground black pepper, and toss well by hand so every piece is coated.
 5. Spread the vegetables in a single layer and roast at 200 °C for 35–40 minutes, turning once halfway, until golden outside and very tender inside.
 6. Serve hot as a light autumn main or a side dish, with cold, creamy plant-based sour cream for dipping.
-
-## Tips
-
-- Cut the beetroot and potatoes to a similar size so they cook evenly in the same time.
-- For a richer version, crumble some sheep's cheese or smoked cheese over the hot vegetables in the last 5 minutes.
+7. Cut the beetroot and potatoes to a similar size so they cook evenly in the same time.
+8. For a richer version, crumble some sheep's cheese or smoked cheese over the hot vegetables in the last 5 minutes.

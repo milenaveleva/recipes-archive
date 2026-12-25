@@ -266,8 +266,5 @@ createdAt: "2026-12-22"
 3. In a small bowl, mix the olive oil with the lemon juice and finely grated zest, the drained capers, and salt and freshly ground black pepper to taste.
 4. In a large bowl, toss the cooled bulgur with the vegetables, parsley and rocket. Pour over the lemon and olive oil dressing and mix well.
 5. Finally, set the drained tuna on top of the salad or fold it in loosely so the pieces stay whole. Serve straight away, though it is even better after resting chilled.
-
-## Tips
-
-- It works well for meal prep: in a sealed box in the fridge it keeps fresh for 2 days.
-- For extra creaminess, crumble a little feta or ricotta over the top.
+6. It works well for meal prep: in a sealed box in the fridge it keeps fresh for 2 days.
+7. For extra creaminess, crumble a little feta or ricotta over the top.

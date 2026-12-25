@@ -239,7 +239,4 @@ createdAt: "2026-12-22"
 4. Add the sliced garlic and the chilli flakes and fry together for 1 more minute, taking care the garlic does not burn.
 5. Return the crisp gnocchi to the pan with the sprouts. Pour over the lemon juice, scatter with the lemon zest and toss well so the fragrant lemony pan juices coat everything.
 6. Take the pan off the heat, sprinkle with half of the freshly grated Parmesan and serve straight away in deep plates, topped with the remaining Parmesan and a little more freshly ground pepper if you like.
-
-## Tips
-
-- There is no need to boil the gnocchi first: put straight from the pack into the hot pan, they form a crisp crust outside and stay soft and creamy inside.
+7. There is no need to boil the gnocchi first: put straight from the pack into the hot pan, they form a crisp crust outside and stay soft and creamy inside.

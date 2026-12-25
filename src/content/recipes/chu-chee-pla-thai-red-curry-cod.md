@@ -227,8 +227,5 @@ createdAt: "2026-12-22"
 5. Pour in the thick coconut milk, the fish sauce and the honey. Stir the sauce smooth, then simmer over low heat for 3–4 minutes until it becomes a thick, glossy sauce.
 6. Return the seared fish fillets to the pan and turn them gently in the creamy chu chee sauce for 1–2 minutes so the flavours come together.
 7. Serve the fish with the jasmine rice, spoon over plenty of the hot coconut curry sauce and garnish with the thin chilli strips, fresh coriander and lime wedges.
-
-## Tips
-
-- The essence of chu chee sauce is its thick, concentrated flavour: make sure the coconut milk and curry paste have thickened well before returning the fish to the sauce.
-- For extra citrus aroma, grate some lime zest directly over the curry sauce when serving.
+8. The essence of chu chee sauce is its thick, concentrated flavour: make sure the coconut milk and curry paste have thickened well before returning the fish to the sauce.
+9. For extra citrus aroma, grate some lime zest directly over the curry sauce when serving.

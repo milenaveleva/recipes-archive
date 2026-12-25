@@ -238,8 +238,5 @@ createdAt: "2026-12-22"
 4. Add the halved tomatoes and drained capers and season with salt and freshly ground black pepper. Cook over medium-high heat for 4–5 minutes, until the tomatoes collapse, caramelise slightly and start to release a thick juice. Gently crush a few tomatoes with a wooden spoon for a silkier sauce.
 5. Add the drained spaghetti straight to the pan. Pour in about 100–150 ml of the reserved pasta water and toss over high heat for 1–2 minutes until the oil and starchy water emulsify into a creamy sauce that coats every strand.
 6. Turn off the heat. Scatter with freshly torn basil and half of the finely grated Parmesan and toss once more. Serve at once in deep plates, topped with more Parmesan and fresh basil.
-
-## Tips
-
-- The starchy pasta water works wonders: its starch helps the olive oil and tomato juices form a creamy, glossy emulsion that clings to the pasta.
-- For more Mediterranean flavour, add a few chopped black Kalamata olives to the sauce with the capers.
+7. The starchy pasta water works wonders: its starch helps the olive oil and tomato juices form a creamy, glossy emulsion that clings to the pasta.
+8. For more Mediterranean flavour, add a few chopped black Kalamata olives to the sauce with the capers.

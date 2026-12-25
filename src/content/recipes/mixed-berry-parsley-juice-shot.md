@@ -161,7 +161,4 @@ updatedAt: "2026-12-22"
 
 1. Feed the ingredients through a juicer one after another, in the order listed.
 2. Pour into a small glass and drink straight away.
-
-## Tips
-
-- If you cannot find wild blueberries, add three or four extra blackberries instead.
+3. If you cannot find wild blueberries, add three or four extra blackberries instead.

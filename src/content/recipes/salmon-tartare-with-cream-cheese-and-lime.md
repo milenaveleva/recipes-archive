@@ -172,7 +172,4 @@ createdAt: "2026-12-22"
 1. In a bowl or blender, mix the cream cheese, soy sauce and the freshly squeezed juice of half a lime until you have a smooth sauce.
 2. Pour the sauce into a shallow dish. Add the thinly sliced celery and the halved cherry tomatoes.
 3. Put the salmon tartare on top and finish with freshly grated lime zest for an even more intense aroma.
-
-## Tips
-
-- Serve with toasted whole-wheat baguette slices or crackers for a perfect contrast in texture.
+4. Serve with toasted whole-wheat baguette slices or crackers for a perfect contrast in texture.

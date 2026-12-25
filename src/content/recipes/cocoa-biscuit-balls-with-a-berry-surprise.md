@@ -153,7 +153,4 @@ createdAt: "2026-12-22"
 1. Grind the cocoa biscuits finely in a food processor, or put them in a bag and crush them with a rolling pin. Mix the crumbs with the lactose-free cream cheese in a bowl until evenly combined. Taste, add the honey if needed and work it in well.
 2. Wrap the mixture in cling film and chill for at least 30 minutes so it is easier to shape. Then shape small discs, put a berry of your choice (blueberry or raspberry) in the middle of each and carefully roll them into balls.
 3. Roll the balls in desiccated coconut. Chill for at least another 30 minutes before serving so the flavours meld and the balls firm up. Eat fresh or within 24 hours.
-
-## Tips
-
-- You can use frozen raspberries too, but work them in while still frozen so they don't colour the mixture.
+4. You can use frozen raspberries too, but work them in while still frozen so they don't colour the mixture.

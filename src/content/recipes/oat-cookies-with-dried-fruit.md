@@ -202,7 +202,4 @@ createdAt: "2026-12-22"
 1. Whisk the olive oil and the honey in a tall bowl for 1-2 minutes until well combined. Add the remaining ingredients and work everything together thoroughly with a spatula.
 2. Drop spoonfuls of the sticky dough onto a tray lined with baking paper. Flatten them carefully with the spoon and shape them evenly.
 3. Bake in a preheated oven at 190°C for 5-6 minutes, then lower the heat to 170°C and bake for another 10-15 minutes, until they reach the golden-brown colour you like.
-
-## Tips
-
-- Stir in a handful of chopped dark chocolate or crushed nuts if you like.
+4. Stir in a handful of chopped dark chocolate or crushed nuts if you like.

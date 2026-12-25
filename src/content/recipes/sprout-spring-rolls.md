@@ -231,8 +231,5 @@ updatedAt: "2026-12-22"
 3. Fold the sides in over the filling and roll it up firmly. Repeat with the rest of the papers and filling.
 4. Whisk the lime juice, honey, chili flakes and ginger together for the sauce.
 5. Halve each roll and serve at once with the sauce for dipping.
-
-## Tips
-
-- Nori sheets work instead of rice paper: lay them shiny side down, fill one end and dab the far edge with water or lime juice to seal.
-- Mango or batons of steamed potato or sweet potato can replace the avocado; chives can replace the spring onions.
+6. Nori sheets work instead of rice paper: lay them shiny side down, fill one end and dab the far edge with water or lime juice to seal.
+7. Mango or batons of steamed potato or sweet potato can replace the avocado; chives can replace the spring onions.

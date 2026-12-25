@@ -192,9 +192,6 @@ updatedAt: "2026-12-22"
 
 1. Put everything except the water in a blender and blend until smooth.
 2. Add water a little at a time if you want it thinner, then drink straight away.
-
-## Tips
-
-- A banana can replace the mango, and ripe pears the apple.
-- Start with half the mustard or parsley if the flavour is strong for you.
-- Coconut water or apple juice can stand in for the water.
+3. A banana can replace the mango, and ripe pears the apple.
+4. Start with half the mustard or parsley if the flavour is strong for you.
+5. Coconut water or apple juice can stand in for the water.

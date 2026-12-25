@@ -238,8 +238,5 @@ createdAt: "2026-12-22"
 4. Meanwhile, toast the flaked almonds in a dry frying pan over medium heat until golden and fragrant, then set aside to cool.
 5. When the vegetables are soft, take the pot off the heat (remove the woody thyme stalks) and blend with a stick blender until completely silky and creamy. Pour in the cream, season with freshly grated or ground nutmeg, then return to the heat and simmer for 1–2 more minutes.
 6. Ladle the hot velouté into deep bowls, drizzle with a few drops of extra virgin olive oil if you like, and scatter generously with the toasted almonds.
-
-## Tips
-
-- The secret of a silky velouté is sweating the leek gently: make sure it does not brown, so it keeps its clean, elegant flavour and pale colour.
-- Instead of almonds, top it with crisp whole-grain croutons or toasted hazelnuts.
+7. The secret of a silky velouté is sweating the leek gently: make sure it does not brown, so it keeps its clean, elegant flavour and pale colour.
+8. Instead of almonds, top it with crisp whole-grain croutons or toasted hazelnuts.

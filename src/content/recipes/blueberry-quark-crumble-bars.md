@@ -193,7 +193,4 @@ createdAt: "2026-12-22"
 4. Scatter the blueberries over the quark cream. Mix the oats into the remaining quarter of the dough and sprinkle it over the top to make a crumble layer.
 5. Bake in the oven at 170–175 °C for 45–50 minutes.
 6. Let the cake cool for at least 40 minutes. Once cool, cut into slices and serve.
-
-## Tips
-
-- The blueberries can be swapped for other fruit; strawberries, raspberries or redcurrants are excellent too.
+7. The blueberries can be swapped for other fruit; strawberries, raspberries or redcurrants are excellent too.

@@ -249,7 +249,4 @@ createdAt: "2026-12-22"
 5. Line a baking tray with baking paper and spread the cauliflower on it so the pieces don't touch. Bake for 20–25 minutes, until golden and crisp.
 6. Meanwhile make the glaze: mix the sweet chilli sauce, soy sauce, crushed garlic, grated ginger and honey.
 7. Brush the roasted cauliflower with the glaze, or serve the glaze separately as a dip alongside.
-
-## Tips
-
-- Sprinkle with toasted sesame seeds or chopped spring onion to serve, for a more authentic Asian flavour.
+8. Sprinkle with toasted sesame seeds or chopped spring onion to serve, for a more authentic Asian flavour.

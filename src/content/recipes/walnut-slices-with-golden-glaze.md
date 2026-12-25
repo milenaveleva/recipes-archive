@@ -180,7 +180,4 @@ createdAt: "2026-12-22"
 3. Spread the batter in the lined tray, push it out to the edges with a spatula and smooth the surface. Put the tray in the preheated oven and bake for 30–35 minutes.
 4. Meanwhile, make the glaze: whisk the egg yolks with the remaining honey and the vanilla until pale and fluffy.
 5. Take the tray out of the oven and pour the glaze over the still-warm sponge. Leave it to cool. The next day, cut it into 5 × 3 cm squares.
-
-## Tips
-
-- Use a mix of walnuts and hazelnuts, with walnuts in the majority, as they have the stronger flavour.
+6. Use a mix of walnuts and hazelnuts, with walnuts in the majority, as they have the stronger flavour.

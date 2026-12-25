@@ -396,7 +396,4 @@ updatedAt: "2026-12-22"
 4. Mix the honey, lemon juice, cumin, coriander, paprika, garlic powder, onion powder, pepper and salt in a large bowl. Toss the cauliflower in it, spread on the tray and roast for 25–30 minutes, stirring halfway, until tender and crisp at the edges.
 5. For the tzatziki, blend the zucchini, garlic, lemon juice, honey, salt and cashews until smooth, then stir in the dill.
 6. Fill each wrap with cauliflower, lettuce, tomatoes, cucumber, onion, olives and herbs, drizzle with tzatziki, fold over and wrap in baking paper to eat.
-
-## Tips
-
-- Mint or cilantro can replace the parsley.
+7. Mint or cilantro can replace the parsley.

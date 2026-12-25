@@ -305,7 +305,4 @@ createdAt: "2026-12-22"
 4. Make the sauce: peel the garlic and crush it into a small bowl, then mix in the honey, vinegar, the remaining 50 ml water, 50 ml soy sauce and the peanut butter until smooth. Season with salt and pepper and set aside.
 5. Heat the remaining tablespoon of rapeseed oil in a large frying pan over a medium heat. Fry the seasoned tofu for 1–2 minutes per side, until golden. Add the carrot, onion and pepper and stir-fry for 2–3 minutes. Finally add the broccoli and green beans and stir-fry for another 2 minutes. Pour over the sauce and cook for 3–4 minutes over a medium heat.
 6. Take off the heat, stir in the fresh coriander and spring onions, and serve with the cooked rice.
-
-## Tips
-
-- Any vegetables you have at home work here; zucchini or peas are great too.
+7. Any vegetables you have at home work here; zucchini or peas are great too.

@@ -206,8 +206,5 @@ createdAt: "2026-12-22"
 4. Line a baking tray with baking paper and spread a finger-thick layer of the wet salt over it. Lay the seasoned fish on top and cover them completely with the rest of the salt so that no part of the fish shows. Press the salt on firmly with your hands to make a solid shell.
 5. Bake in the preheated oven for 25–30 minutes, until the salt crust is hard and lightly golden.
 6. Take the tray out and let it rest for 5 minutes. Carefully crack the crust around the fish with a heavy knife and lift away the salt. Peel off the skin, gently lift the tender, juicy flesh off the bones, and serve with fresh lemon slices, a drizzle of extra virgin olive oil and a pinch of freshly ground black pepper.
-
-## Tips
-
-- The salt crust seals the fish so it steams in its own juices without taking on excess salt, which keeps the flesh wonderfully moist.
-- Spanish garlic potatoes, grilled vegetables or a light Mediterranean salad go well alongside.
+7. The salt crust seals the fish so it steams in its own juices without taking on excess salt, which keeps the flesh wonderfully moist.
+8. Spanish garlic potatoes, grilled vegetables or a light Mediterranean salad go well alongside.

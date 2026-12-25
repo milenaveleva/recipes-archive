@@ -243,8 +243,5 @@ updatedAt: "2026-12-22"
 2. Add the tomatoes, red pepper, onion, romaine, jalapeño if using, and cilantro, and toss until coated.
 3. Fold in the avocado gently so the pieces keep their shape.
 4. Season with salt and pepper, if using, give one last toss and serve at once.
-
-## Tips
-
-- Pick avocados that give slightly but are still firm, so they hold together in the salad.
-- Seed the jalapeño for a milder salad, or leave a few seeds in for more heat.
+5. Pick avocados that give slightly but are still firm, so they hold together in the salad.
+6. Seed the jalapeño for a milder salad, or leave a few seeds in for more heat.

@@ -172,7 +172,4 @@ updatedAt: "2026-12-22"
 
 1. Blend everything until smooth.
 2. Keep in a sealed jar in the fridge and use within a few days.
-
-## Tips
-
-- Dried cayenne peppers (about ⅓ cup) can replace the fresh chilies; add more for extra heat.
+3. Dried cayenne peppers (about ⅓ cup) can replace the fresh chilies; add more for extra heat.

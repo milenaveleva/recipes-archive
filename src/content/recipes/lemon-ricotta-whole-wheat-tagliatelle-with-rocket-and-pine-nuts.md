@@ -226,8 +226,5 @@ createdAt: "2026-11-14"
 3. In a bowl, stir the creamy ricotta smooth with the extra virgin olive oil, the finely grated organic lemon zest, 2 tablespoons of freshly squeezed lemon juice, the crushed fresh garlic, half of the grated Parmesan, a little fine salt and freshly ground black pepper. Add 50-100 ml of warm pasta water to get a silky, creamy sauce.
 4. Return the drained hot tagliatelle to the warm pot or a deep frying pan. Pour the prepared lemon ricotta cream over it and add the fresh rocket. Toss thoroughly over low heat, or off the heat, for 1 minute: the heat of the hot pasta just wilts the rocket and the ricotta sauce coats the strands beautifully. If necessary, add another spoonful of cooking water to reach the desired creamy consistency.
 5. Serve immediately, hot, in deep plates. Sprinkle with the toasted pine nuts, the remaining grated Parmesan and freshly ground black pepper.
-
-## Tips
-
-- The untreated peel of an organic lemon gives the sauce its irresistible fresh aroma, so be sure to use an organic or unwaxed lemon.
-- Toss the rocket into the hot pasta only at the very end, right before serving, so it keeps its bright green colour and pleasantly peppery, crisp character.
+6. The untreated peel of an organic lemon gives the sauce its irresistible fresh aroma, so be sure to use an organic or unwaxed lemon.
+7. Toss the rocket into the hot pasta only at the very end, right before serving, so it keeps its bright green colour and pleasantly peppery, crisp character.

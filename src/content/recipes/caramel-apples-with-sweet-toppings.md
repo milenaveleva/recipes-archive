@@ -212,8 +212,5 @@ createdAt: "2026-12-22"
 8. Immediately dip the apple into your chosen topping (peanuts, biscuit crumbs or freeze-dried raspberries) and press gently so the still-warm caramel holds it well.
 9. Stand the coated apples on the lined tray and leave them at room temperature until the caramel sets.
 10. Melt the dark chocolate over a pan of steaming water, put it into a small piping bag and drizzle it over the caramel apples as you like.
-
-## Tips
-
-- Washing in hot water and drying thoroughly are key: caramel slides off a wet or waxy skin.
-- Work quickly when dipping: press the dry toppings into the still-warm, soft caramel straight away, because once it cools the peanuts or biscuit crumbs won't stick.
+11. Washing in hot water and drying thoroughly are key: caramel slides off a wet or waxy skin.
+12. Work quickly when dipping: press the dry toppings into the still-warm, soft caramel straight away, because once it cools the peanuts or biscuit crumbs won't stick.

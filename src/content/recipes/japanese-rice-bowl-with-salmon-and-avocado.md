@@ -277,7 +277,4 @@ createdAt: "2026-12-22"
 4. Pat the salmon fillets dry and salt them. Heat the oil in a frying pan over a high heat. Lay the salmon in skin-side down, turn the heat to medium and fry for 2–3 minutes. Turn, lower the heat and fry for another 5–6 minutes. Finally sear the sides for 1–2 minutes. Lift out the salmon, remove the skin and cut it into smaller pieces.
 5. Crush the garlic and mix it with the soy sauce in a small bowl.
 6. Divide the rice between two bowls. Pile the carrot, cucumber, spring onion, avocado and salmon on top. Drizzle with the garlic soy sauce and serve straight away.
-
-## Tips
-
-- Garnish with sprouts or sesame seeds before serving.
+7. Garnish with sprouts or sesame seeds before serving.

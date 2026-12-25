@@ -249,7 +249,4 @@ updatedAt: "2026-12-22"
 2. Cook the onion, carrot and celery in a large non-stick pot over medium-high heat for 5–7 minutes until the onion softens, adding a splash of water if they stick.
 3. Add the water, onion powder, garlic powder, turmeric, dried parsley, oregano, chickpeas and pasta. Bring to a boil, then simmer for 13–18 minutes until the pasta and vegetables are tender.
 4. Stir in the fresh parsley, season with salt and serve hot.
-
-## Tips
-
-- Vegetable broth gives a fuller flavour than water.
+5. Vegetable broth gives a fuller flavour than water.

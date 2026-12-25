@@ -215,7 +215,4 @@ createdAt: "2026-12-22"
 2. In a small bowl, whisk the olive oil and red wine vinegar until combined. Pour the dressing over the vegetables and toss well.
 3. Add the fresh oregano, then season with salt and freshly ground black pepper to taste.
 4. Toss the salad well once more so the flavours come together, then serve straight away or let it rest briefly.
-
-## Tips
-
-- The salad is even better if you leave it in the fridge for 15-30 minutes before serving, so the vegetables take on the flavour of the dressing.
+5. The salad is even better if you leave it in the fridge for 15-30 minutes before serving, so the vegetables take on the flavour of the dressing.

@@ -159,7 +159,4 @@ updatedAt: "2026-12-22"
 2. Drain the tuna, put it in a bowl and mash it with a fork. Add the egg and 3 tbsp water and mix well. Stir in the oats and the flour, then knead into a smooth dough.
 3. Shape the dough into about 40 small balls and set them on the tray. Bake for 25–30 minutes, until golden brown.
 4. Once cooled, store in an airtight container in the fridge (keeps for 7–10 days).
-
-## Tips
-
-- If the dough is too sticky, add a little more flour; if it is too dry, a little water.
+5. If the dough is too sticky, add a little more flour; if it is too dry, a little water.

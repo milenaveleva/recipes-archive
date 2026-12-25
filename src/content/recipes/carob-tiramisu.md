@@ -309,7 +309,4 @@ updatedAt: "2026-12-22"
 6. Stir the chaga powder into the hot water for the soaking tea.
 7. Lay half the sponge fingers in a 20–23 cm dish, brush them lightly with the chaga tea and spread over half the cream. Repeat with the remaining fingers, tea and cream.
 8. Cover and chill for at least 4–5 hours, ideally overnight. Dust with carob and chaga powder just before serving.
-
-## Tips
-
-- The sponge can be baked in a single tin; allow 40–50 minutes.
+9. The sponge can be baked in a single tin; allow 40–50 minutes.

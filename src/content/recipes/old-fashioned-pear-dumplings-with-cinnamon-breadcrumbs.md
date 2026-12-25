@@ -232,8 +232,5 @@ createdAt: "2026-12-22"
 7. Heat the olive oil in a frying pan, add the breadcrumbs and toast, stirring constantly, until golden and fragrant.
 8. Lift the hot dumplings out with a slotted spoon, drain them well and roll them straight away in the warm toasted breadcrumbs so they are coated all over.
 9. Serve warm, drizzled with honey.
-
-## Tips
-
-- The secret of a soft dumpling is well-cooled potato and quick kneading: worked warm, the dough takes up too much flour and turns tough.
-- If the pears are very juicy, put a pinch of breadcrumbs in the middle of each square under the fruit to soak up the juice.
+10. The secret of a soft dumpling is well-cooled potato and quick kneading: worked warm, the dough takes up too much flour and turns tough.
+11. If the pears are very juicy, put a pinch of breadcrumbs in the middle of each square under the fruit to soak up the juice.

@@ -250,7 +250,4 @@ createdAt: "2026-12-22"
 3. For the filling, mix the quark, the eggs, the remaining 70 g honey, the cinnamon, the grated ginger and the nutmeg. Blend smooth with a stick blender, then add the roasted pumpkin and blend again until creamy.
 4. Take the dough out of the fridge and press it into a pie dish. It should be about 0.5 cm thick with no holes. Form a rim about 3 cm high.
 5. Pour the filling into the crust and bake at 190 °C for about 45 minutes. Leave to cool completely before serving.
-
-## Tips
-
-- The pie is even better after a night in the fridge: the flavours meld and the filling sets perfectly.
+6. The pie is even better after a night in the fridge: the flavours meld and the filling sets perfectly.

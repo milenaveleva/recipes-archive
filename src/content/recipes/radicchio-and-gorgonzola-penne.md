@@ -243,8 +243,5 @@ createdAt: "2026-11-22"
 7. Pour in the plant-based cooking cream and add the cubed gorgonzola. Stir over low heat until the cheese has melted completely and forms a creamy, velvety sauce.
 8. **Assembly and serving:** Toss the cooked pasta into the creamy radicchio sauce. If needed, add a few tablespoons of pasta water so the sauce coats the penne beautifully.
 9. Serve immediately while hot, sprinkled with the toasted walnuts, freshly ground black pepper and plenty of grated Parmesan.
-
-## Tips
-
-- If you like the characteristic, pleasantly bitter taste of radicchio less, soak the sliced strips in cold water for 10 minutes after cutting, then drain them well before frying.
-- For the sauce choose the softer, sweeter Gorgonzola Dolce for a perfectly creamy texture.
+10. If you like the characteristic, pleasantly bitter taste of radicchio less, soak the sliced strips in cold water for 10 minutes after cutting, then drain them well before frying.
+11. For the sauce choose the softer, sweeter Gorgonzola Dolce for a perfectly creamy texture.

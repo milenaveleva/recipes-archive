@@ -150,7 +150,4 @@ createdAt: "2026-12-22"
 2. Mix the pumpkin seeds with the oil, sriracha and salt, either in a bowl or straight on the tray.
 3. Roast for 10–12 minutes, until the seeds have darkened a little, smell toasty and look dry.
 4. Let them cool completely before eating.
-
-## Tips
-
-- Kept in an airtight jar on the counter, they stay crunchy for up to a week.
+5. Kept in an airtight jar on the counter, they stay crunchy for up to a week.

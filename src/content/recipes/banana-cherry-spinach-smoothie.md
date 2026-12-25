@@ -154,8 +154,5 @@ updatedAt: "2026-12-22"
 
 1. Put everything in a blender and blend until completely smooth.
 2. Drink straight away.
-
-## Tips
-
-- Mango or orange juice can replace the bananas, and lamb’s lettuce or parsley the spinach.
-- Add one or two more bananas for a more filling smoothie.
+3. Mango or orange juice can replace the bananas, and lamb’s lettuce or parsley the spinach.
+4. Add one or two more bananas for a more filling smoothie.

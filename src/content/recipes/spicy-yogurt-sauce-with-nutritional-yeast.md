@@ -149,7 +149,4 @@ createdAt: "2026-12-22"
 
 1. Stir the yogurt, hot sauce, nutritional yeast, paprika and salt together in a small jar until evenly coloured.
 2. Serve straight away, or close the jar and keep it chilled for up to a week.
-
-## Tips
-
-- Pick a hot sauce made without garlic or onion to keep the sauce gentle on the gut.
+3. Pick a hot sauce made without garlic or onion to keep the sauce gentle on the gut.

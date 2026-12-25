@@ -339,7 +339,4 @@ createdAt: "2026-12-22"
 3. Pour the batter into the prepared tin and bake on the middle shelf for about 50–60 minutes. Check after 40 minutes; if the top browns too quickly, cover it with foil. Test with a skewer.
 4. As soon as it comes out of the oven, brush the top of the cake with a mixture of the 30 ml orange juice, the 1½ tbsp olive oil and the 20 g honey. Leave in the tin for 15 minutes, then cool completely on a rack.
 5. For the glaze, stir the set honey with the lemon juice until smooth and drizzle it over the cooled cake. Cut into 12 slices.
-
-## Tips
-
-- If you cannot find purple carrots, ordinary orange or yellow carrots work too. Decorate the top with edible flowers or extra seeds.
+6. If you cannot find purple carrots, ordinary orange or yellow carrots work too. Decorate the top with edible flowers or extra seeds.

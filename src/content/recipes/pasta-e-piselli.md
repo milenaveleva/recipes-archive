@@ -226,8 +226,5 @@ createdAt: "2026-11-22"
 3. **Combining the pasta and finishing:** Blend one third of the cooked peas with a ladle of cooking liquid until creamy, then pour it back into the pan with the remaining whole peas to get a silky base.
 4. Cook the pasta in boiling salted water until al dente, 1 minute less than the packet says. Drain, keeping 100 ml of the cooking water.
 5. Tip the hot pasta into the pea pan, add most of the grated Pecorino, the remaining olive oil and the finely torn fresh basil. Toss with a few tablespoons of pasta water until a creamy emulsion coats the pasta. Serve sprinkled with the remaining Pecorino and freshly ground black pepper.
-
-## Tips
-
-- For the best result use tender, sweet frozen peas, which keep their fresh flavour and bright green colour thanks to quick freezing.
-- For an even creamier texture, toss the hot pasta in the pan with a drizzle of extra virgin olive oil in addition to the Pecorino before serving.
+6. For the best result use tender, sweet frozen peas, which keep their fresh flavour and bright green colour thanks to quick freezing.
+7. For an even creamier texture, toss the hot pasta in the pan with a drizzle of extra virgin olive oil in addition to the Pecorino before serving.

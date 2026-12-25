@@ -186,8 +186,5 @@ createdAt: "2026-11-14"
 4. In a small saucepan whisk the remaining 3.5 g agar powder into the oat milk.
 5. In a medium bowl mix the plain yogurt with the remaining 1 tablespoon of honey. Bring the oat milk to the boil and simmer for 1-2 minutes, whisking, until the agar has dissolved.
 6. Take off the heat, quickly whisk the hot oat milk into the yogurt until smooth, pour it over the set fruit layer and return the glasses to the fridge for at least 2 hours (or until completely firm).
-
-## Tips
-
-- Before serving, you can decorate with fresh berries or mint leaves for an even more impressive look.
-- Agar sets as it cools, so pour the yogurt layer straight after whisking.
+7. Before serving, you can decorate with fresh berries or mint leaves for an even more impressive look.
+8. Agar sets as it cools, so pour the yogurt layer straight after whisking.

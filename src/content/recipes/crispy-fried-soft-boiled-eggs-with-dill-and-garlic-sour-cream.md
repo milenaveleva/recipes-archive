@@ -258,8 +258,5 @@ createdAt: "2026-12-22"
 8. Heat the sunflower oil in a small, deep pan to 175–180 °C. Fry the breaded eggs two at a time for about 1½–2 minutes, until evenly golden and crisp. Drain on kitchen paper.
 9. Spread the dill and garlic sour cream over the bottom of two deep plates. Place 2 crisp eggs on each and, just before serving, cut into the tops with a sharp knife so the silky yolk shows.
 10. Sprinkle with the remaining dill and a little sweet paprika. Serve with freshly toasted sourdough bread.
-
-## Tips
-
-- Peeling the soft-boiled eggs is the trickiest step: the ice bath helps separate the membrane from the shell, and peeling them under water makes the shell slip off more easily.
-- Do not fry the eggs for too long or the yolks will set. A quick fry at high heat gives a golden, crisp crust and a runny centre.
+11. Peeling the soft-boiled eggs is the trickiest step: the ice bath helps separate the membrane from the shell, and peeling them under water makes the shell slip off more easily.
+12. Do not fry the eggs for too long or the yolks will set. A quick fry at high heat gives a golden, crisp crust and a runny centre.

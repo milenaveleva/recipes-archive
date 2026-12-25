@@ -244,8 +244,5 @@ createdAt: "2026-12-22"
 3. Put the roasted peppers in a bowl and cover for 10 minutes so the skins slip off easily. Peel the peppers and aubergines, then tear or cut them into long, thin strips. Squeeze the roasted garlic out of its skins and mash it with a fork.
 4. Arrange the roasted vegetable strips on a platter. Mix the roasted garlic with the remaining extra virgin olive oil, the red wine vinegar, salt and freshly ground pepper, and drizzle it over the vegetables.
 5. Toast the flaked almonds in a dry frying pan until golden. Crumble the feta over the vegetables, sprinkle with the toasted almonds and finely chopped fresh parsley, and serve lukewarm with crusty bread.
-
-## Tips
-
-- Traditional Catalan escalivada tastes even deeper when the vegetables are roasted over charcoal or on a grill.
-- Covered in the fridge it keeps for 3–4 days, and the flavours meld even better by the next day.
+6. Traditional Catalan escalivada tastes even deeper when the vegetables are roasted over charcoal or on a grill.
+7. Covered in the fridge it keeps for 3–4 days, and the flavours meld even better by the next day.

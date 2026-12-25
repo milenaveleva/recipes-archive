@@ -146,7 +146,4 @@ createdAt: "2026-12-22"
 1. Peel the rambutans and remove the stones. Use only the juicy white flesh.
 2. Cut the pineapple into small cubes.
 3. Put the fruit in a blender, pour in the coconut milk and coconut water, and blend until completely smooth and creamy. Serve straight away.
-
-## Tips
-
-- For an even more refreshing result, use chilled coconut water or add a few ice cubes before blending.
+4. For an even more refreshing result, use chilled coconut water or add a few ice cubes before blending.

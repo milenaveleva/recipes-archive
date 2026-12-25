@@ -278,8 +278,5 @@ createdAt: "2026-12-22"
 6. Cover and simmer gently over low heat for 12–15 minutes, until the flavours come together and the sauce thickens to a silky consistency.
 7. Cook the brown basmati rice in twice its volume of lightly salted water for 25–30 minutes, then leave it to rest covered.
 8. Serve the hot eggplant and chickpea curry with the rice, scattered generously with chopped fresh coriander.
-
-## Tips
-
-- For an even creamier texture, stir in a little plain coconut yogurt and a few drops of fresh lime juice at the end.
-- Pat the eggplant dry with kitchen paper before frying: it browns faster and soaks up less oil.
+9. For an even creamier texture, stir in a little plain coconut yogurt and a few drops of fresh lime juice at the end.
+10. Pat the eggplant dry with kitchen paper before frying: it browns faster and soaks up less oil.

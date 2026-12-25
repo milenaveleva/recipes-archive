@@ -241,8 +241,5 @@ createdAt: "2026-12-22"
 5. In a small bowl, whisk the remaining olive oil with the balsamic vinegar and a pinch of salt and pepper into a creamy dressing.
 6. In a large salad bowl, combine the still-warm barley with the mushroom and chestnut mixture and the fresh rocket. Drizzle with the balsamic dressing and toss gently.
 7. Serve the salad in deep plates, generously topped with thinly shaved Parmesan. It is best warm or lukewarm.
-
-## Tips
-
-- Vacuum-packed pre-cooked chestnuts make this very quick, but in autumn freshly roasted chestnuts give wonderful flavour too.
-- The salad also makes a great cold lunch the next day: the barley soaks up the balsamic and olive oil without going soggy.
+8. Vacuum-packed pre-cooked chestnuts make this very quick, but in autumn freshly roasted chestnuts give wonderful flavour too.
+9. The salad also makes a great cold lunch the next day: the barley soaks up the balsamic and olive oil without going soggy.

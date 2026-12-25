@@ -262,8 +262,5 @@ createdAt: "2026-12-22"
 5. Add the diced tomatoes, the fish sauce and the honey. Stir and cook over medium heat for 5–6 minutes, crushing the tomatoes a little with a wooden spoon, until you have a thick, glossy sauce.
 6. Carefully return the cod to the hot tomato sauce. Spoon some sauce over the fish, cover the pan and simmer over low heat for another 3–4 minutes, until the flavours meld and the fish is tender and juicy.
 7. Serve the hot cod and its rich tomato sauce with the steaming jasmine rice. Scatter generously with the spring onion greens, fresh coriander and sliced red chilli.
-
-## Tips
-
-- Always pat the fish dry before frying: it browns nicely without sticking or releasing water.
-- The secret of the Vietnamese tomato sauce is the balance of sweet and salty umami. Taste as it cooks, and if the tomatoes are on the sour side, add a little more honey.
+8. Always pat the fish dry before frying: it browns nicely without sticking or releasing water.
+9. The secret of the Vietnamese tomato sauce is the balance of sweet and salty umami. Taste as it cooks, and if the tomatoes are on the sour side, add a little more honey.

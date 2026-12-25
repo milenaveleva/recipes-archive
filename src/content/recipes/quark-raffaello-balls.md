@@ -142,7 +142,4 @@ createdAt: "2026-12-22"
 2. Shape the chilled mixture into small balls with your hands. Press a whole almond into the centre of each, then roll them in the remaining coconut.
 3. Chill the finished balls for at least 5 more minutes before serving.
 4. Always keep them in the fridge, where they last about a week.
-
-## Tips
-
-- If the quark is very wet, squeeze out the excess moisture through a sieve for a better texture.
+5. If the quark is very wet, squeeze out the excess moisture through a sieve for a better texture.

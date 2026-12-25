@@ -240,7 +240,4 @@ createdAt: "2026-12-22"
 6. Remove the bay leaves and thyme sprigs. Press a ladleful of potatoes against the side of the pot with a wooden spoon to give the broth natural body, while keeping the soup chunky and rustic.
 7. Pour in the plant-based cooking cream, simmer together for a minute, then taste and season with more salt and pepper if needed.
 8. Ladle the hot French country soup into deep bowls and scatter generously with freshly chopped parsley. Serve with warm, crusty whole-grain baguette.
-
-## Tips
-
-- Potage Bonne Femme is a rustic French classic: unlike smooth blended cream soups, the vegetables stay chunky, held together by the mellow olive oil and cream.
+9. Potage Bonne Femme is a rustic French classic: unlike smooth blended cream soups, the vegetables stay chunky, held together by the mellow olive oil and cream.

@@ -272,7 +272,4 @@ updatedAt: "2026-12-22"
 3. Toss the strawberries with the starch and honey and spread them evenly over the batter.
 4. Rub the oat flour, rice flour and honey together until crumbly and scatter over the fruit.
 5. Bake for 40–45 minutes, until a skewer pushed into the cake comes out clean. Cool before cutting.
-
-## Tips
-
-- Arrowroot or tapioca starch work in place of potato starch.
+6. Arrowroot or tapioca starch work in place of potato starch.

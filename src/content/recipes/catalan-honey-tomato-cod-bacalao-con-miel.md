@@ -234,8 +234,5 @@ createdAt: "2026-11-14"
 6. Pour the vegetable broth with a squeeze of lemon juice over the onion base and boil for 2 minutes until slightly reduced. Add the canned chopped tomatoes and the honey, season with salt and pepper to taste, then simmer the sauce covered over low heat for 10-12 minutes until nicely thickened and the caramel sweetness of the honey blends harmoniously with the tomato.
 7. **Assembly and serving:** Return the pre-fried cod fillets to the pan, into the hot honey tomato sauce. Cover and simmer over very low heat for another 4-5 minutes until the fish is cooked through, tender and has absorbed the flavourful sauce.
 8. Before serving, sprinkle the dish with freshly chopped parsley. Serve with a crusty whole-wheat baguette or whole-wheat sourdough bread, perfect for mopping up the silky sauce!
-
-## Tips
-
-- Adjust the amount of honey to the natural acidity of the tomatoes: for livelier flavours 1 tablespoon is enough, but for the classic sweetish Catalan character 2 tablespoons is ideal.
-- Make sure the floured fish goes into hot oil, so a nice crisp layer forms and the fillet stays juicy even while simmering in the sauce.
+9. Adjust the amount of honey to the natural acidity of the tomatoes: for livelier flavours 1 tablespoon is enough, but for the classic sweetish Catalan character 2 tablespoons is ideal.
+10. Make sure the floured fish goes into hot oil, so a nice crisp layer forms and the fillet stays juicy even while simmering in the sauce.

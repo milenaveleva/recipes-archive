@@ -211,7 +211,4 @@ createdAt: "2026-12-22"
 1. Stir the almond milk, oats, hemp seeds, peanut butter, chia seeds, honey, vanilla and cinnamon together in a 500 ml jar or bowl.
 2. Cover and refrigerate for at least 4 hours; it keeps for up to 5 days.
 3. Top with the diced apple when you are ready to eat, adding a little more honey if you like it sweeter.
-
-## Tips
-
-- This is deliberately runny, more like cereal and milk; for a thicker set use 120 g oats or about 175 ml almond milk.
+4. This is deliberately runny, more like cereal and milk; for a thicker set use 120 g oats or about 175 ml almond milk.

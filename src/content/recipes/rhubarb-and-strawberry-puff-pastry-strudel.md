@@ -237,7 +237,4 @@ createdAt: "2026-12-22"
 4. Roll the puff pastry out into a rectangle and divide it into 3 pieces. Scatter the crushed rusks down the middle of each piece, then spread the rhubarb and strawberries over them. Drizzle with the remaining 150 g honey and the vanilla, sprinkle with the cinnamon and finally with the flaked almonds.
 5. Fold one side of the pastry over the filling and brush it with beaten egg yolk. Fold the other side over too and brush that with egg yolk as well. Prick the tops of the strudels all along with a fork.
 6. Sprinkle the tops of the strudels with the prepared crumble and bake in the preheated oven for 25–30 minutes until golden brown.
-
-## Tips
-
-- Each strudel cuts into 8 slices.
+7. Each strudel cuts into 8 slices.

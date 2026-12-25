@@ -267,8 +267,5 @@ createdAt: "2026-12-22"
 7. Press dimples into the dough with your fingertips and drizzle with the remaining olive oil. Spread the thinly sliced red onion and the figs evenly over it and crumble over the goat cheese. Sprinkle with the rosemary and toasted walnuts and season with a little freshly ground black pepper.
 8. Bake in the hot oven for 15–18 minutes until the edges of the flatbread are golden and crisp and the goat cheese is lightly melted and browned next to the figs.
 9. As soon as it comes out of the oven, drizzle generously with the honey. Leave to cool for 3–5 minutes, then slice and serve warm.
-
-## Tips
-
-- A few drops of thick balsamic glaze at serving time make the natural sweetness of the figs and the creaminess of the goat cheese even more intense.
-- For a really crisp base, preheat the baking tray with the oven and slide the dough on its baking paper straight onto the hot tray.
+10. A few drops of thick balsamic glaze at serving time make the natural sweetness of the figs and the creaminess of the goat cheese even more intense.
+11. For a really crisp base, preheat the baking tray with the oven and slide the dough on its baking paper straight onto the hot tray.

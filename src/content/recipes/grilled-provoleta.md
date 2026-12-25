@@ -204,7 +204,4 @@ createdAt: "2026-12-22"
 4. With a sharp knife, make small cuts in the surface of the cheese and push the thinly sliced garlic into them. This way the cheese takes on the garlic aroma as it grills.
 5. Place the seasoned cheese slices directly on the grill or in the hot griddle pan. Grill for about 2-3 minutes per side, until nice grill marks appear and the edges of the cheese start to melt slightly.
 6. As soon as the provoleta has a golden crust, take it off the grill and serve immediately. Offer fresh, crusty baguette slices alongside for dipping.
-
-## Tips
-
-- For the best result use aged provolone, which stands up better to the heat.
+7. For the best result use aged provolone, which stands up better to the heat.

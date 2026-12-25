@@ -185,7 +185,4 @@ updatedAt: "2026-12-22"
 2. Cut the croissant in half horizontally. Spread both halves generously with the egg spread.
 3. Slice the avocado and the hard-boiled egg and layer them on the bottom half of the croissant.
 4. Scatter with fresh radish sprouts to taste, close with the top of the croissant and serve straight away.
-
-## Tips
-
-- For an even creamier result, drizzle a little lemon juice over the avocado, which also keeps its colour bright.
+5. For an even creamier result, drizzle a little lemon juice over the avocado, which also keeps its colour bright.

@@ -270,8 +270,5 @@ createdAt: "2026-12-22"
 5. Pour in the canned chopped tomatoes, season with salt and bring to the boil. Add the drained chickpeas, cover and simmer over medium heat for 10–12 minutes so the flavours come together and the sauce thickens.
 6. Take the pan off the heat and carefully stir in the room-temperature Greek yogurt, a spoonful at a time, for a creamy, velvety texture. Taste and add salt if needed.
 7. Spoon the hot basmati rice into deep plates, ladle the creamy chickpea tikka masala over it, and scatter generously with freshly chopped coriander.
-
-## Tips
-
-- Always stir the yogurt into the hot sauce gradually and off the heat, so it does not split and the sauce stays perfectly silky.
-- If you like heat, fry a little chopped fresh chilli or hot pepper with the onion.
+8. Always stir the yogurt into the hot sauce gradually and off the heat, so it does not split and the sauce stays perfectly silky.
+9. If you like heat, fry a little chopped fresh chilli or hot pepper with the onion.

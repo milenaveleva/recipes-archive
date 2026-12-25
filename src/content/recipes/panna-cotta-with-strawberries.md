@@ -189,9 +189,6 @@ createdAt: "2026-12-22"
 4. Hull the strawberries and cut them into quarters.
 5. Mix a little water with the honey and the cornstarch and bring it to the boil over low heat in a small pan, stirring. Add the cut strawberries, toss, then let the sauce cool.
 6. To serve, turn the panna cotta out onto a plate, spoon the strawberry sauce beside it and garnish with fresh mint leaves.
-
-## Tips
-
-- You will need 4 ramekins about 9 cm across.
-- Before serving, dip the bottoms of the ramekins briefly in hot water so the panna cotta comes out more easily.
-- For a softer set that you serve in glasses instead of turning out, use only 1 g of agar.
+7. You will need 4 ramekins about 9 cm across.
+8. Before serving, dip the bottoms of the ramekins briefly in hot water so the panna cotta comes out more easily.
+9. For a softer set that you serve in glasses instead of turning out, use only 1 g of agar.

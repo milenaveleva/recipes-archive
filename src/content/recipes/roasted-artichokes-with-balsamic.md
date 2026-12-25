@@ -216,7 +216,4 @@ createdAt: "2026-11-14"
 3. Meanwhile make the marinade. Mix the olive oil, balsamic glaze, crushed garlic, finely chopped herbs, salt and pepper.
 4. Drain the artichokes and place them in a baking tray lined with baking paper. Rub them well with the herb mixture. Bake in an oven preheated to 170 °C for about 30 minutes.
 5. Serve warm as a starter, or as an excellent side dish to roasts.
-
-## Tips
-
-- When cleaning artichokes, use lemon water to prevent the leaves from browning.
+6. When cleaning artichokes, use lemon water to prevent the leaves from browning.

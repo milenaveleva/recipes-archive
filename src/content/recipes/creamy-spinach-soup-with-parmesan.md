@@ -213,7 +213,4 @@ createdAt: "2026-12-22"
 3. Pour in the vegetable broth and the plant-based cooking cream. Add the crushed garlic and a pinch of salt, and bring everything to the boil.
 4. Take the pan off the heat and blend the soup with a stick blender until completely smooth and creamy.
 5. Serve sprinkled generously with grated Parmesan. Toasted bread cubes go well alongside.
-
-## Tips
-
-- For an even silkier texture, pass the soup through a fine sieve after blending.
+6. For an even silkier texture, pass the soup through a fine sieve after blending.

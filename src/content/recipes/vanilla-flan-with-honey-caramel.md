@@ -208,7 +208,4 @@ createdAt: "2026-12-22"
 6. Bake for about 25 minutes, then test with a knife in the custard (not down to the caramel): it is ready when the knife comes out clean and the centre barely wobbles. Give it another 10 minutes or more if it is still liquid.
 7. Lift the mould out of the water and cool for 20 minutes, then cover and chill for at least 8 hours.
 8. To serve, run a knife around the edge and turn the flan out onto a rimmed plate so the caramel pools around it.
-
-## Tips
-
-- A slice of kiwi and a strawberry make a simple garnish.
+9. A slice of kiwi and a strawberry make a simple garnish.

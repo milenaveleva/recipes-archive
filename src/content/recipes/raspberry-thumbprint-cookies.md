@@ -202,7 +202,4 @@ updatedAt: "2026-12-22"
 3. Roll the dough into 2.5 cm balls, coat them in sesame seeds and set them on the tray about 5 cm apart. Press a thumb into the middle of each.
 4. Bake for 8–10 minutes.
 5. Fill each hollow with about 1 tsp of jam and leave the cookies to cool on a rack.
-
-## Tips
-
-- Choose a jam with nothing but fruit in it, or mash ripe raspberries with a little raw honey to make your own filling.
+6. Choose a jam with nothing but fruit in it, or mash ripe raspberries with a little raw honey to make your own filling.

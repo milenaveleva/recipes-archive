@@ -205,7 +205,4 @@ createdAt: "2026-12-22"
 1. In a bowl, whisk the eggs with the oat milk using a hand whisk, add the olive oil and the salt, then gradually whisk in the flour until the batter is free of lumps. Let it rest for at least an hour.
 2. Brush a non-stick frying pan thinly with oil and heat it over medium heat. Pour a little batter into the pan with a ladle and swirl it around so it spreads evenly. Cook the crêpes golden brown on both sides.
 3. Put the finished crêpes on a plate, spread them with jam, roll them up and drizzle with honey.
-
-## Tips
-
-- Brush the pan with a pastry brush so the fat spreads evenly and the crêpes don't get too greasy. If the batter sticks, drizzle a little oil under the edges. For the best result, use a dedicated crêpe pan.
+4. Brush the pan with a pastry brush so the fat spreads evenly and the crêpes don't get too greasy. If the batter sticks, drizzle a little oil under the edges. For the best result, use a dedicated crêpe pan.

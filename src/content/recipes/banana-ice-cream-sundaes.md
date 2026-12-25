@@ -140,9 +140,6 @@ updatedAt: "2026-12-22"
 1. Process the frozen bananas with the water in a food processor or blender until smooth, scraping down the sides and adding a little more liquid if needed.
 2. For a firmer texture, freeze for about 2 hours before scooping.
 3. Scoop into sundae glasses, drizzle with jam and serve at once.
-
-## Tips
-
-- Choose a jam without citric acid or added flavourings.
-- Top with dried mulberries, a drizzle of raw honey, coconut flakes, walnuts, pistachios or fresh berries.
-- Orange juice can replace the water for a fruitier ice cream.
+4. Choose a jam without citric acid or added flavourings.
+5. Top with dried mulberries, a drizzle of raw honey, coconut flakes, walnuts, pistachios or fresh berries.
+6. Orange juice can replace the water for a fruitier ice cream.

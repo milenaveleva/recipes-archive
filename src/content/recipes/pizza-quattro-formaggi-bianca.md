@@ -261,8 +261,5 @@ createdAt: "2026-12-22"
 5. Brush the dough with a mixture of the remaining olive oil and the finely crushed garlic. Spread the creamy ricotta over it in small dollops, tear the mozzarella over and crumble on the gorgonzola.
 6. Sprinkle the top with freshly grated Grana Padano, finely chopped fresh rosemary leaves and a little freshly ground black pepper.
 7. Slide it onto the hot tray or pizza stone on its baking paper and bake in the hot oven for 10–12 minutes, until the cheese has melted golden and the edge of the base is crisp and blistered. Slice and serve hot.
-
-## Tips
-
-- The base is even crisper baked at maximum oven temperature on a preheated pizza stone.
-- At the end you can drizzle a little honey or balsamic glaze over the gorgonzola for a special touch.
+8. The base is even crisper baked at maximum oven temperature on a preheated pizza stone.
+9. At the end you can drizzle a little honey or balsamic glaze over the gorgonzola for a special touch.

@@ -254,8 +254,5 @@ createdAt: "2026-12-22"
 5. Set large paper cases in a muffin tray and oil them well. Spoon in the batter and smooth the tops with a wet finger.
 6. Scatter the grated cheese and a pinch of paprika over each one.
 7. Bake for about 17 minutes, until golden and a skewer comes out clean. Rest in the tray for 5 minutes, then cool on a rack.
-
-## Tips
-
-- Zucchini, carrot, kabocha, olives or other herbs can be stirred in with the capsicum.
-- An ice-cream scoop with a release lever portions the batter neatly.
+8. Zucchini, carrot, kabocha, olives or other herbs can be stirred in with the capsicum.
+9. An ice-cream scoop with a release lever portions the batter neatly.

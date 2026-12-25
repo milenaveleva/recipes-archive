@@ -326,7 +326,4 @@ createdAt: "2026-12-22"
 8. For the frosting, beat the frosting olive oil with the cream cheese until smooth, then add a pinch of salt, the remaining teaspoon of vanilla extract and the honey.
 9. Chill the frosting for 15 minutes so it thickens.
 10. Split the cake in half, fill with the frosting and cover the top with it too. Decorate with whole walnuts before serving.
-
-## Tips
-
-- Squeeze the grated courgette lightly if it releases a lot of liquid.
+11. Squeeze the grated courgette lightly if it releases a lot of liquid.

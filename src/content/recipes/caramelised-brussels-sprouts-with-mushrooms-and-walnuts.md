@@ -238,8 +238,5 @@ createdAt: "2026-12-22"
 4. Add the remaining olive oil and the diced onion to the pan; after 2 minutes add the mushrooms. Fry over high heat for 4–5 minutes until the mushrooms have released their liquid and browned.
 5. Add the garlic and thyme, toss for 1 minute, then return the sprouts to the pan. Season with salt and freshly ground black pepper and fry together for another 2–3 minutes, until the sprouts are crisp outside and tender inside.
 6. Spoon into deep plates and scatter generously with the toasted walnuts. Serve as a light main on its own or with whole-grain sourdough bread.
-
-## Tips
-
-- Do not steam the sprouts: let the cut surface brown well, as the caramelisation gives them their deep, sweet, nutty flavour.
-- For a sharper finish, drizzle with a few drops of good balsamic vinegar or some grated lemon zest before serving.
+7. Do not steam the sprouts: let the cut surface brown well, as the caramelisation gives them their deep, sweet, nutty flavour.
+8. For a sharper finish, drizzle with a few drops of good balsamic vinegar or some grated lemon zest before serving.

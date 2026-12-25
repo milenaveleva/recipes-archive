@@ -235,7 +235,4 @@ createdAt: "2026-12-22"
 8. Pour the batter into the prepared tin, smooth the top, then sprinkle with the roughly chopped walnuts and the flaky sea salt.
 9. Bake in the preheated oven for 20-25 minutes. The perfect brownie has a glossy, finely cracked top while the centre stays fudgy.
 10. Leave to cool in the tin for 15 minutes, then lift out onto a board, cut into 9 squares and serve.
-
-## Tips
-
-- Do not overbake: the brownies are perfect when a skewer comes out not completely dry but with a few moist chocolate crumbs clinging to it.
+11. Do not overbake: the brownies are perfect when a skewer comes out not completely dry but with a few moist chocolate crumbs clinging to it.

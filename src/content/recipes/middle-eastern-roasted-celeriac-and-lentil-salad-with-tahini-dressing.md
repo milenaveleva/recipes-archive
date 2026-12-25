@@ -255,8 +255,5 @@ createdAt: "2026-11-14"
 4. Make the creamy tahini dressing: in a small bowl, mix the tahini, the squeezed lemon juice, the crushed garlic, the remaining olive oil, a pinch of salt and 2–3 tablespoons of cold water until you have a silky, easily pourable cream.
 5. In a large salad bowl, combine the cooked lentils, the still-warm roasted celeriac and the finely chopped fresh parsley.
 6. Drizzle the salad with the creamy tahini dressing, crumble the creamy feta on top, and finish with the ruby-red pomegranate seeds and the crunchy toasted sliced almonds. Serve immediately, warm or at room temperature.
-
-## Tips
-
-- Tahini mixed with water may thicken at first, but with continuous stirring it quickly becomes a beautifully smooth, silky dressing. If it seems thick, add another teaspoon of cold water!
-- It also makes an excellent lunch the next day: the celeriac and lentils soak up the spicy aromas of the tahini and lemon, so it is perfect packed up as a meal-prep dish.
+7. Tahini mixed with water may thicken at first, but with continuous stirring it quickly becomes a beautifully smooth, silky dressing. If it seems thick, add another teaspoon of cold water!
+8. It also makes an excellent lunch the next day: the celeriac and lentils soak up the spicy aromas of the tahini and lemon, so it is perfect packed up as a meal-prep dish.

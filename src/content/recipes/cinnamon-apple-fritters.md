@@ -232,7 +232,4 @@ createdAt: "2026-12-22"
 2. Peel the apples, cut them into eighths and remove the cores. Put the apple wedges in a bowl, sprinkle with the cinnamon and toss.
 3. Heat plenty of oil in a saucepan over a medium heat.
 4. Dip the apple wedges into the batter and place them straight into the hot oil. Move them about a little so they do not stick to the bottom of the pan. Fry the apples for about 6 minutes until golden brown. Lift the fritters onto a plate lined with kitchen paper to soak up the excess fat.
-
-## Tips
-
-- Drizzle the fritters with a little warm honey when serving.
+5. Drizzle the fritters with a little warm honey when serving.

@@ -261,7 +261,4 @@ createdAt: "2026-12-22"
 5. Bring to the boil, then lower the heat and simmer, stirring often, for 10–12 minutes until the orzo is tender, creamy and silky.
 6. Add the spinach leaves, the finely chopped dill, the grated lemon zest and 1–2 tbsp freshly squeezed lemon juice. Stir until the spinach wilts.
 7. Stir in the freshly grated parmesan, then gently fold the seared salmon back in. Heat through for 1 minute and serve straight away, garnished with extra dill and lemon wedges.
-
-## Tips
-
-- Grate only the yellow part of the lemon peel; the white pith can taste bitter.
+8. Grate only the yellow part of the lemon peel; the white pith can taste bitter.

@@ -243,8 +243,5 @@ createdAt: "2026-12-22"
 5. Bake the pizzas in the hot oven for 10–12 minutes, until the edge of the dough is golden and crisp and the mozzarella has melted and is bubbling.
 6. Take the hot pizzas out of the oven. Put a whole, or slightly torn, creamy burrata in the middle of each pizza.
 7. Scatter over fresh rocket and basil leaves, drizzle with the remaining 1 tablespoon of extra virgin olive oil and serve straight away.
-
-## Tips
-
-- Always put the burrata on the hot pizza only after baking, so its cold, creamy centre contrasts perfectly with the crisp base.
-- For an even crisper base, slide the pizza onto a preheated tray or pizza stone to bake.
+8. Always put the burrata on the hot pizza only after baking, so its cold, creamy centre contrasts perfectly with the crisp base.
+9. For an even crisper base, slide the pizza onto a preheated tray or pizza stone to bake.

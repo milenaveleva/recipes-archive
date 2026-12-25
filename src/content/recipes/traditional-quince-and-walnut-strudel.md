@@ -229,8 +229,5 @@ createdAt: "2026-12-22"
 6. Spread half the filling evenly over the bottom third of the pastry, fold in the sides, then use the tea towel to roll the strudel up tightly. Repeat with the remaining filo sheets and filling to make a second roll.
 7. Place the strudels on the tray and brush the tops well with olive oil. Bake in the preheated oven for about 25–30 minutes, until beautifully golden and crisp.
 8. Let them cool until lukewarm, slice on the diagonal and drizzle with the 15 g honey just before serving. Irresistible warm or cold.
-
-## Tips
-
-- If the quince isn't very juicy, add 2–3 tablespoons of water or apple juice while it cooks so the honey doesn't burn.
-- Served with vanilla ice cream or warm vanilla custard, it makes a real restaurant-style dessert.
+9. If the quince isn't very juicy, add 2–3 tablespoons of water or apple juice while it cooks so the honey doesn't burn.
+10. Served with vanilla ice cream or warm vanilla custard, it makes a real restaurant-style dessert.

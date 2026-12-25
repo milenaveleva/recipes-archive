@@ -238,8 +238,5 @@ createdAt: "2026-12-22"
 6. Pour about 100 ml of the pasta water into the pan and add the remaining olive oil, the lemon zest and lemon juice to taste. Swirl and stir vigorously until a glossy, creamy emulsion forms.
 7. Toss the drained hot tagliatelle into the pan with two thirds of the grated Parmesan. Add a little more pasta water if needed so a silky sauce coats the strands.
 8. Serve straight away in deep plates, sprinkled with the remaining Parmesan, freshly ground black pepper and the reserved fennel fronds.
-
-## Tips
-
-- Don't throw away the feathery green fennel fronds: they add a fresh, herby aroma and a lovely green colour to the pasta.
-- Tossing starchy pasta water with olive oil is the secret of a silky Italian sauce without any cream.
+9. Don't throw away the feathery green fennel fronds: they add a fresh, herby aroma and a lovely green colour to the pasta.
+10. Tossing starchy pasta water with olive oil is the secret of a silky Italian sauce without any cream.

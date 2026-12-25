@@ -275,8 +275,5 @@ createdAt: "2026-12-22"
 4. Make the dressing: in a small bowl, mix the olive oil, the freshly squeezed lemon juice, the crushed garlic, the ground cumin, the salt and freshly ground black pepper.
 5. In a large bowl, toss the drained edamame, cucumber, red onion, pomegranate seeds and fresh herbs with the dressing.
 6. Divide the salad between deep plates or a bowl. Crumble the salty feta over the top, sprinkle with the toasted pistachios and serve at once with fresh flatbread or on its own as a filling main.
-
-## Tips
-
-- If you buy edamame in the pod, simply squeeze the beans out after cooking. For a richer flavour, add 1 tsp pomegranate molasses or tahini to the dressing.
-- The salad can be made ahead: dress the vegetables and beans, but add the feta and crunchy pistachios just before serving.
+7. If you buy edamame in the pod, simply squeeze the beans out after cooking. For a richer flavour, add 1 tsp pomegranate molasses or tahini to the dressing.
+8. The salad can be made ahead: dress the vegetables and beans, but add the feta and crunchy pistachios just before serving.

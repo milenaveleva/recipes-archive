@@ -240,9 +240,6 @@ updatedAt: "2026-12-22"
 1. Put every ingredient into a large pot with the water.
 2. Bring to the boil, then turn the heat down and let it barely simmer for 1 hour.
 3. Strain and sip the broth warm, or leave the vegetables in and eat it as a chunky soup.
-
-## Tips
-
-- Blend the vegetables into the broth for a smooth purée; vent the blender lid so the steam can escape.
-- The broth freezes well, including in ice-cube trays for small portions.
-- A pinch of salt and a spoonful of coconut milk in each bowl makes it richer.
+4. Blend the vegetables into the broth for a smooth purée; vent the blender lid so the steam can escape.
+5. The broth freezes well, including in ice-cube trays for small portions.
+6. A pinch of salt and a spoonful of coconut milk in each bowl makes it richer.

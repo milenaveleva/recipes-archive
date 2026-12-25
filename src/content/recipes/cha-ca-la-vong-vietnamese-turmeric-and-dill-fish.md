@@ -267,8 +267,5 @@ createdAt: "2026-12-22"
 6. Add the chopped spring onions and dill to the pan. Shake the pan and fry for another 1–2 minutes, until the greens wilt slightly and become fragrant.
 7. Divide the rice noodles between plates and pile the hot turmeric fish and herbs on top.
 8. Sprinkle with roughly chopped roasted peanuts and sliced red chilli, and serve with fresh lime wedges and the remaining fish sauce for seasoning.
-
-## Tips
-
-- The secret of chả cá Lã Vọng is the generous amount of fresh dill and spring onion: as they fry, the greens take on the aroma of the turmeric and the fish juices.
-- Do not move the pan too often while the fish fries, so the cod gets an even, browned crust outside while staying juicy inside.
+9. The secret of chả cá Lã Vọng is the generous amount of fresh dill and spring onion: as they fry, the greens take on the aroma of the turmeric and the fish juices.
+10. Do not move the pan too often while the fish fries, so the cod gets an even, browned crust outside while staying juicy inside.

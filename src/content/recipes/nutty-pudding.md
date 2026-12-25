@@ -276,8 +276,5 @@ createdAt: "2026-11-29"
 2. Add the ground macadamias, walnuts, brazil nut and flaxseed, then the chocolate, sunflower lecithin, cinnamon, collagen peptides, creatine and olive oil.
 3. Add the cherries, half of the berries and the pomegranate juice and blend on high for 3–4 minutes, until smooth.
 4. Pour into a bowl and top with the remaining berries, the chia seeds and the pea protein.
-
-## Tips
-
-- A spoonful of honey drizzled on top makes it sweeter.
-- The pea protein topping can be increased to 60 g.
+5. A spoonful of honey drizzled on top makes it sweeter.
+6. The pea protein topping can be increased to 60 g.

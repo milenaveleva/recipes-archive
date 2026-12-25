@@ -313,7 +313,4 @@ updatedAt: "2026-12-22"
 7. Leave in the tin for 5 minutes, then lift out onto a rack to cool fully.
 8. For the frosting, drain the cashews and blend them with the honey, lemon juice and water for 4–5 minutes, scraping down the sides, until silky.
 9. Spread the frosting over the cooled cake and slice.
-
-## Tips
-
-- The cake is at its best on the day it is baked.
+10. The cake is at its best on the day it is baked.

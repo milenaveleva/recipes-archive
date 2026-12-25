@@ -275,8 +275,5 @@ updatedAt: "2026-12-22"
 5. Pour the mixture into the squash while stirring constantly and thicken over low heat for 3–4 minutes, stirring gently. Add the remaining dill and 1 tbsp vinegar for a pleasant tang, then turn off the heat.
 6. Bring water to the boil in a small pan with 1 tbsp vinegar and a pinch of salt. When it simmers gently, stir a whirlpool in the middle with a wooden spoon and slide in an egg cracked into a small bowl. Cook for 3 minutes so the white sets but the yolk stays runny, then lift it out with a slotted spoon. Repeat with the other eggs.
 7. Ladle the creamy dill squash stew into deep plates, top with the soft poached eggs, garnish with a pinch of paprika and dill and serve straight away.
-
-## Tips
-
-- Never overcook the squash: it has the best texture when the strands keep a slight bite.
-- Tempering the sour cream with some hot liquid is essential for a silky, lump-free stew.
+8. Never overcook the squash: it has the best texture when the strands keep a slight bite.
+9. Tempering the sour cream with some hot liquid is essential for a silky, lump-free stew.

@@ -291,7 +291,4 @@ createdAt: "2026-12-22"
 4. Cut the tomatoes into 1 cm cubes and set aside. Finely chop the garlic and the chilli.
 5. Heat the olive oil in a saucepan over a medium heat, add the garlic, chilli and thyme and fry for 1 minute, stirring constantly. Add the tomato paste, sweet paprika and cumin and stir for 20 seconds. Add the diced tomatoes and fry for another minute. Pour in 200 ml water, bring to the boil, then reduce the heat to a third and simmer for 10 minutes, stirring occasionally.
 6. Add the fried eggplant and cook for another 5 minutes. Remove from the heat and season with salt and freshly ground black pepper. Pour over the roasted peppers in the bowl and mix. Once the salad has cooled, add the chopped mint leaves.
-
-## Tips
-
-- The salad is even better the next day, well chilled, once the flavours have fully melded. Serve with fresh whole-wheat pita or toast.
+7. The salad is even better the next day, well chilled, once the flavours have fully melded. Serve with fresh whole-wheat pita or toast.

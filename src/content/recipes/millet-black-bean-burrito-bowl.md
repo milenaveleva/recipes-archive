@@ -451,8 +451,5 @@ updatedAt: "2026-12-22"
 5. For the guacamole, mash the avocados with a fork, leaving some texture, then fold in the garlic, onion, cilantro, jalapeño, lime juice and tomato. Season to taste.
 6. For the salsa, mix the tomatoes, red onion, lime juice, garlic, chili, cilantro and cumin in a bowl.
 7. Share the millet, beans, guacamole and salsa between bowls, scatter over cilantro and sliced chili, and drizzle the nacho sauce on top.
-
-## Tips
-
-- Pinto beans work in place of black beans.
-- Serve the components separately and let everyone build their own bowl.
+8. Pinto beans work in place of black beans.
+9. Serve the components separately and let everyone build their own bowl.

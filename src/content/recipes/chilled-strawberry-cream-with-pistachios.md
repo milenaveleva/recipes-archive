@@ -198,7 +198,4 @@ createdAt: "2026-12-22"
 1. Wash the strawberries well and hull them. Set a few nice ones aside for decoration.
 2. Put the strawberries in a tall container. Add the quark, the plant-based cream, the oat milk, the honey and the lime juice, then blend with a stick blender until completely smooth and creamy.
 3. Spoon the cream into bowls or deep plates. Decorate with the reserved strawberry slices, roughly chopped pistachios and fresh lemon balm or mint leaves. It can be eaten straight away but is even more refreshing chilled.
-
-## Tips
-
-- For an even creamier texture, press the quark through a sieve before blending.
+4. For an even creamier texture, press the quark through a sieve before blending.

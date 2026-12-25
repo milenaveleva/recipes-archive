@@ -228,7 +228,4 @@ createdAt: "2026-12-22"
 3. In a small bowl, mix the crushed garlic, honey, mustard, rapeseed oil, paprika and 1 tbsp of the lemon juice. Pour this sauce over the salmon.
 4. Seal the foil tightly and bake the salmon at 195–200 °C for 10–15 minutes. Then carefully open the foil and bake for a further 3–4 minutes so the glaze caramelises.
 5. Take it out of the oven and serve garnished with fresh herbs.
-
-## Tips
-
-- Serve the salmon with fresh dill, chives or basil for a brighter flavour. Steamed vegetables or brown jasmine rice make a good side.
+6. Serve the salmon with fresh dill, chives or basil for a brighter flavour. Steamed vegetables or brown jasmine rice make a good side.

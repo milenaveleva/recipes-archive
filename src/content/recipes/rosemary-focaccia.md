@@ -193,8 +193,5 @@ createdAt: "2026-12-22"
 6. Preheat the oven to 200 °C.
 7. Press dimples into the dough with your fingertips, then leave it to rise again until it has doubled in volume once more.
 8. Before baking, brush again with oil, sprinkle with the remaining rosemary, and bake in the preheated oven for about 25 minutes until golden brown. Leave to cool in the tins for a few minutes, then cool completely on a rack.
-
-## Tips
-
-- You will need two 25 cm round tins.
-- Rising times vary with the temperature and the freshness of the yeast. Always wait until the dough has visibly risen, otherwise the result will be too dense.
+9. You will need two 25 cm round tins.
+10. Rising times vary with the temperature and the freshness of the yeast. Always wait until the dough has visibly risen, otherwise the result will be too dense.

@@ -290,8 +290,5 @@ createdAt: "2026-12-22"
 7. In a large salad bowl, mix the cucumber, tomatoes, red onion and half of the chopped parsley with the remaining 1 tablespoon of olive oil.
 8. Arrange the vegetables in deep bowls, spoon the warm, crisp spiced beans on top and drizzle generously with the lemony tahini dressing.
 9. Top with the toasted walnuts and pomegranate seeds, crumble over the creamy feta and finish with the rest of the parsley. Serve at once as a main course.
-
-## Tips
-
-- For the crispest result, dry the beans as thoroughly as possible with kitchen paper before seasoning and roasting.
-- Tahini first thickens when mixed with cold water, but keep whisking and it turns into a beautiful, silky, pale cream.
+10. For the crispest result, dry the beans as thoroughly as possible with kitchen paper before seasoning and roasting.
+11. Tahini first thickens when mixed with cold water, but keep whisking and it turns into a beautiful, silky, pale cream.

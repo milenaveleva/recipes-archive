@@ -307,7 +307,4 @@ updatedAt: "2026-12-22"
 4. Spread them on the sheet and bake for 20–30 minutes, turning halfway, until crisp.
 5. Meanwhile, steam the diced potato and carrot for 15–20 minutes until soft, then blend with the garlic powder, onion powder, cayenne, turmeric and lemon juice until very smooth, adding a little water if needed.
 6. Pile the fries on plates and top with the sauce, eggplant bites, tomato, jalapeño, black beans and green onion. Serve at once.
-
-## Tips
-
-- The fries can also be made in an air fryer at 200°C (400°F) for 20–25 minutes, shaking every 5 minutes.
+7. The fries can also be made in an air fryer at 200°C (400°F) for 20–25 minutes, shaking every 5 minutes.

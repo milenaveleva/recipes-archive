@@ -282,7 +282,4 @@ createdAt: "2026-12-22"
 2. Put the roasted, golden vegetables in a blender and blend into a silky-smooth soup.
 3. Drizzle the cherry tomatoes with olive oil and sear them quickly in a hot frying pan until golden.
 4. Ladle the blended soup into a bowl, add the seared cherry tomatoes, fresh basil and a spoonful of mascarpone, sprinkle with parmesan, and serve with the ciabatta slice toasted in the teaspoon of olive oil.
-
-## Tips
-
-- For an even more intense flavour, use ripe, juicy vine tomatoes. Rub the ciabatta with a clove of garlic after toasting!
+5. For an even more intense flavour, use ripe, juicy vine tomatoes. Rub the ciabatta with a clove of garlic after toasting!

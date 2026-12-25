@@ -190,8 +190,5 @@ updatedAt: "2026-12-22"
 4. Spread the slices on the sheet and brush both sides with the glaze.
 5. Bake for 40–60 minutes, turning halfway, until crisp; watch closely towards the end so they do not burn.
 6. Cool completely on a wire rack. Store airtight at room temperature for 3–4 days.
-
-## Tips
-
-- A dehydrator at 140°C (285°F) for 4–6 hours also works.
-- Crumble the strips over salads and pasta.
+7. A dehydrator at 140°C (285°F) for 4–6 hours also works.
+8. Crumble the strips over salads and pasta.

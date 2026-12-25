@@ -282,7 +282,4 @@ updatedAt: "2026-12-22"
 4. Bake for 10–20 minutes until firm and lightly browned at the edges, then cool for 5 minutes.
 5. Meanwhile blend all the dressing ingredients until smooth, and toss the romaine and tomatoes in the dressing.
 6. Pile the salad onto the base and serve straight away.
-
-## Tips
-
-- Ordinary potatoes work for the base in place of sweet potato.
+7. Ordinary potatoes work for the base in place of sweet potato.

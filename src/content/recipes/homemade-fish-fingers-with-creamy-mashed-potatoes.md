@@ -234,7 +234,4 @@ createdAt: "2026-12-22"
 5. In a frying pan, heat the 400 ml oil over medium heat. Fry the fish fingers in the hot oil for 60-90 seconds per side until nicely golden.
 6. When the potatoes are cooked, drain them, add the remaining 100 ml oat milk and the olive oil, then make a silky mash with a stick blender or potato masher. Salt to taste.
 7. Serve the crisp fish fingers with the warm mashed potatoes and the tartare sauce.
-
-## Tips
-
-- The fish fingers will be even crispier if you use panko-style whole-wheat crumbs for the coating.
+8. The fish fingers will be even crispier if you use panko-style whole-wheat crumbs for the coating.

@@ -226,9 +226,6 @@ createdAt: "2026-11-22"
 5. Blend everything until it becomes a completely smooth, creamy sauce.
 6. Reheat the pan with the remaining peppers, add the cooked chickpeas, the cooked pasta and pour in the creamy pepper sauce.
 7. Toss thoroughly so the sauce coats the pasta everywhere. Sprinkle with freshly chopped parsley when serving.
-
-## Tips
-
-- For an even creamier sauce, soak the cashews in hot water for 15 minutes before blending.
-- Nutritional yeast can be replaced with vegan Parmesan when serving.
-- Chickpea pasta is approximated by dry chickpeas in the nutrition calculation.
+8. For an even creamier sauce, soak the cashews in hot water for 15 minutes before blending.
+9. Nutritional yeast can be replaced with vegan Parmesan when serving.
+10. Chickpea pasta is approximated by dry chickpeas in the nutrition calculation.

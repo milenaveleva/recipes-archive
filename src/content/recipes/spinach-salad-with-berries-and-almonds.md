@@ -213,7 +213,4 @@ createdAt: "2026-12-22"
 1. Tear the spinach into forkable pieces and dice the strawberries and cucumber to roughly blueberry size so everything mixes evenly.
 2. Put the spinach, berries, cucumber, almonds and mint into a large bowl.
 3. Whisk the olive oil, balsamic vinegar, mustard and a pinch of salt together. Toss the salad with the dressing just before serving, or pass it separately if you expect leftovers, which keep better undressed.
-
-## Tips
-
-- With some baked tofu or roasted chickpeas alongside it makes a main course for two.
+4. With some baked tofu or roasted chickpeas alongside it makes a main course for two.

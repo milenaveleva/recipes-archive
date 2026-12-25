@@ -227,8 +227,5 @@ createdAt: "2026-12-22"
 4. Spoon the tomato sauce into a medium baking dish and gently stir in the roasted aubergine. Crumble or slice the feta thickly over the top and sprinkle with an extra pinch of oregano.
 5. Return the dish to the 200 °C oven for 15–20 minutes until the sauce bubbles and the edges of the feta melt and brown lightly.
 6. Take out of the oven, sprinkle with freshly chopped parsley and serve hot with crusty whole-grain sourdough or pita.
-
-## Tips
-
-- For richer flavour, add a handful of Kalamata olives or a few capers to the tomato sauce before baking.
-- It keeps well in the fridge for 2 days; the flavours meld even more when reheated.
+7. For richer flavour, add a handful of Kalamata olives or a few capers to the tomato sauce before baking.
+8. It keeps well in the fridge for 2 days; the flavours meld even more when reheated.

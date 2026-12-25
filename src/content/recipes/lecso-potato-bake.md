@@ -250,7 +250,4 @@ createdAt: "2026-12-22"
 6. Spread half of the rich lecsó evenly over the potatoes, cover with the remaining potatoes, then spoon the rest of the lecsó on top.
 7. Sprinkle generously with the grated trappista cheese and bake in the oven preheated to 190 °C for 25–30 minutes until golden and crisp on top.
 8. Leave to rest for 5–10 minutes before serving, then serve hot, sprinkled with fresh parsley.
-
-## Tips
-
-- Only par-boil the potatoes, so they can soak up the flavourful lecsó juices in the oven without falling apart.
+9. Only par-boil the potatoes, so they can soak up the flavourful lecsó juices in the oven without falling apart.

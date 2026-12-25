@@ -171,7 +171,4 @@ createdAt: "2026-12-22"
 1. Press the ginger, fresh turmeric and garlic through a juicer, or grate them finely and squeeze out the juice.
 2. Mix the juice with the freshly squeezed lemon juice and a pinch of freshly ground black pepper.
 3. Drink one small glass (a shot) every morning.
-
-## Tips
-
-- If you find it too intense, dilute it with a little water or add a teaspoon of honey.
+4. If you find it too intense, dilute it with a little water or add a teaspoon of honey.

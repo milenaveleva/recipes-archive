@@ -134,7 +134,4 @@ updatedAt: "2026-12-22"
 
 1. Stir the water, lemon juice and honey together in a large jug until the honey dissolves; adjust the sweetness to taste.
 2. Pour over ice, if you like, and serve.
-
-## Tips
-
-- Use lime juice instead of lemon for limeade.
+3. Use lime juice instead of lemon for limeade.

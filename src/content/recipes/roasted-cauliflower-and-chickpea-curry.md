@@ -290,8 +290,5 @@ createdAt: "2026-12-22"
 8. Fold the roasted cauliflower into the hot sauce and cook together for another 2–3 minutes.
 9. Meanwhile, cook the brown basmati rice in twice its volume of lightly salted water until tender, then leave covered to rest for 5 minutes.
 10. To serve, season the curry with freshly squeezed lime juice, sprinkle generously with freshly chopped coriander and serve with the hot basmati rice.
-
-## Tips
-
-- For an even creamier texture, crush a few chickpeas with a fork in the pan while the sauce simmers, which thickens the curry naturally.
-- Leftover curry tastes even better the next day, once the spices have soaked into the cauliflower and chickpeas. It keeps for 3 days in a well-sealed container in the fridge.
+11. For an even creamier texture, crush a few chickpeas with a fork in the pan while the sauce simmers, which thickens the curry naturally.
+12. Leftover curry tastes even better the next day, once the spices have soaked into the cauliflower and chickpeas. It keeps for 3 days in a well-sealed container in the fridge.

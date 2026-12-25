@@ -223,7 +223,4 @@ updatedAt: "2026-12-22"
 2. Open the chilled cans without tipping them and lift out the firm cream from the top, about ½ cup in all. Keep the watery part for a smoothie.
 3. Scrape the seeds from the vanilla pod into the coconut cream and add the ginger, honey and lemon juice. Whisk with a fork until smooth.
 4. Spoon the cream over the berries and finish with the lemon zest and mint.
-
-## Tips
-
-- Blend the scraped vanilla pod into a smoothie rather than throwing it away.
+5. Blend the scraped vanilla pod into a smoothie rather than throwing it away.

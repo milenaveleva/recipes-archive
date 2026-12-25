@@ -189,7 +189,4 @@ createdAt: "2026-12-22"
 
 1. Put everything in a small blender, or a tall cup for a stick blender, and blend for about a minute until thick and creamy.
 2. Check the consistency and blend in water a tablespoon at a time if you want it thinner.
-
-## Tips
-
-- A clove of garlic can be blended in where FODMAPs are not a concern; its flavour strengthens as the dressing sits.
+3. A clove of garlic can be blended in where FODMAPs are not a concern; its flavour strengthens as the dressing sits.

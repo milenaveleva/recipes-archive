@@ -218,7 +218,4 @@ createdAt: "2026-12-22"
 5. In a small bowl, mix the Greek yogurt with the soy sauce and spread it inside the buns.
 6. Cut the lettuce and red cabbage into thin strips, slice the tomato and tuck them into the buns.
 7. Finally add the pieces of tuna tartare and serve fresh.
-
-## Tips
-
-- Bao are traditionally made in a steamer, which keeps them really soft and white. If you bake them, take care they don't dry out.
+8. Bao are traditionally made in a steamer, which keeps them really soft and white. If you bake them, take care they don't dry out.

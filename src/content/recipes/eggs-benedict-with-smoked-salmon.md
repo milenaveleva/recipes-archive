@@ -235,7 +235,4 @@ createdAt: "2026-12-22"
 4. Poach the eggs: bring a pan of water to a simmer with a little vinegar (optional). When the water is just bubbling, stir it to make a whirlpool and carefully crack an egg into the centre. Cook over medium heat for exactly 2 minutes so the yolk stays soft.
 5. Lift the poached eggs onto the salmon and spoon the hollandaise generously over them.
 6. Finish with freshly chopped chives and capers. Serve warm.
-
-## Tips
-
-- For the best poached eggs use the freshest eggs you can, as their whites hold together better in the water.
+7. For the best poached eggs use the freshest eggs you can, as their whites hold together better in the water.

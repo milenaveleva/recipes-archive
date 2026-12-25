@@ -241,7 +241,4 @@ createdAt: "2026-12-22"
 3. Toast the sesame seeds in a dry frying pan. Quarter the cherry tomatoes. Roughly chop the basil.
 4. Put 50 g of the tomatoes in a bowl and mix with a pinch of salt and pepper, 1 teaspoon of the chopped basil and 1 tablespoon of the oil. Add the rocket and toss.
 5. In a larger bowl, combine the cooled couscous, the chickpeas, the remaining tomatoes, the toasted sesame, the remaining basil and the lemon juice. Mix well and season with salt and pepper to taste. Finally add the vinegar and the remaining olive oil and toss everything once more.
-
-## Tips
-
-- For more flavour, use vegetable stock instead of water for the couscous.
+6. For more flavour, use vegetable stock instead of water for the couscous.

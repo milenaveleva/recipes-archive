@@ -240,7 +240,4 @@ createdAt: "2026-12-22"
 4. Meanwhile, beat the eggs in a bowl with the oat milk, the finely grated cheddar, the baking soda, salt and pepper. The baking soda makes the frittata really airy.
 5. When the leek base is ready, pour the egg mixture over it. Turn off the heat and put the pan in the preheated oven. Bake for 17–18 minutes at 185–190 °C.
 6. After baking, slice the frittata and serve warm or even cold.
-
-## Tips
-
-- The frittata is excellent cold too, so it is perfect for a mid-morning snack or afternoon bite the next day.
+7. The frittata is excellent cold too, so it is perfect for a mid-morning snack or afternoon bite the next day.

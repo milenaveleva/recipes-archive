@@ -267,8 +267,5 @@ createdAt: "2026-12-22"
 7. Preheat the oven to 200 °C (grill setting). Cut the baguette into finger-thick slices, drizzle lightly with olive oil and lay a thick slice of goat cheese on top of each.
 8. Put the baguette slices on a tray lined with baking paper and bake for 5–7 minutes, until the bread is crisp and the goat cheese has melted and browned on top.
 9. Ladle the hot shallot soup into deep bowls, put 1–2 goat cheese toasts on top of each, scatter with fresh thyme leaves and serve straight away, hot.
-
-## Tips
-
-- The secret of a perfect French onion soup is patience: do not rush the caramelising over a high heat; slow cooking brings out the natural sweetness of the shallots.
-- For an even richer flavour, drizzle the toasts with a few drops of good blossom honey after adding the goat cheese.
+10. The secret of a perfect French onion soup is patience: do not rush the caramelising over a high heat; slow cooking brings out the natural sweetness of the shallots.
+11. For an even richer flavour, drizzle the toasts with a few drops of good blossom honey after adding the goat cheese.

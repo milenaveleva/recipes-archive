@@ -203,8 +203,5 @@ updatedAt: "2026-12-22"
 3. In a large bowl, mash the potatoes with the onion powder, garlic powder, lemon juice, thyme, oregano and honey until mostly smooth; a few lumps are fine.
 4. Spread the mash in a 25 cm quiche pan or similar baking dish and press the tomato halves into the top.
 5. Bake for 50–55 minutes until browned. Rest for 10 minutes and serve by the spoonful.
-
-## Tips
-
-- The bake is soft and will not hold slices, so scoop it rather than cut it.
-- Dried thyme and oregano work at the same amount.
+6. The bake is soft and will not hold slices, so scoop it rather than cut it.
+7. Dried thyme and oregano work at the same amount.

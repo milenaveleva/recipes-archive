@@ -197,7 +197,4 @@ updatedAt: "2026-12-22"
 
 1. Put the coconut milk, hot water, chaga, cinnamon, ginger, cardamom, nutmeg, date and vanilla in a blender and blend for at least 2 minutes until smooth and foamy.
 2. Pour into a mug, dust with a little cinnamon and drink while hot.
-
-## Tips
-
-- For a coconut whip on top, chill a 400 ml can of coconut cream overnight, scoop off the thick top layer and beat it in a cold bowl for 2–3 minutes to soft peaks, then beat in 2–3 tbsp raw honey. Spoon a little over the drink.
+3. For a coconut whip on top, chill a 400 ml can of coconut cream overnight, scoop off the thick top layer and beat it in a cold bowl for 2–3 minutes to soft peaks, then beat in 2–3 tbsp raw honey. Spoon a little over the drink.

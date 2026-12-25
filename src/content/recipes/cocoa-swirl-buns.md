@@ -255,7 +255,4 @@ createdAt: "2026-12-22"
 5. Roll the dough up from the long side, as for a bejgli, and cut slices about 2 cm wide with a sharp knife. Place the spirals well apart on a tray lined with baking paper (they will grow while rising and baking) and leave to rise for 30 minutes.
 6. Preheat the oven to 180°C and bake the risen buns for 18-20 minutes until golden brown.
 7. Brush the hot buns with about 100 ml oat milk mixed with the vanilla extract.
-
-## Tips
-
-- For cinnamon swirls, use 60 g ground cinnamon in the filling in place of the cocoa.
+8. For cinnamon swirls, use 60 g ground cinnamon in the filling in place of the cocoa.

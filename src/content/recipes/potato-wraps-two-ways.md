@@ -327,8 +327,5 @@ updatedAt: "2026-12-22"
 4. For the pizza wrap, stir the tomato paste, oregano, thyme, honey and water into a sauce. Brown the mushrooms, if using, in a dry skillet for 3 to 5 minutes, adding a splash of water if they stick.
 5. Spread the sauce over one wrap, add the mushrooms, red pepper, red onion and basil, and fold it up.
 6. For the salad wrap, layer the lettuce, sprouts, tomato, cucumber, red onion and basil on the second wrap and fold it up. Serve both straight away.
-
-## Tips
-
-- Make both wraps with the same filling if you prefer; double that filling and leave out the other.
-- Parsley can replace the basil in the salad wrap.
+7. Make both wraps with the same filling if you prefer; double that filling and leave out the other.
+8. Parsley can replace the basil in the salad wrap.

@@ -240,7 +240,4 @@ updatedAt: "2026-12-22"
 4. Let the banana strips cool for 15 minutes, then turn them over, spread the paste on one side and roll each one up into a spiral. For larger rolls, wrap a second strip around the first.
 5. Return the rolls to the oven for 1½ hours (2–3 hours in the dehydrator).
 6. For the caramel, whisk the reserved ½ cup of date paste with the water and cashew butter into a smooth sauce. Drizzle it over the rolls, scatter the walnuts on top and serve while fresh.
-
-## Tips
-
-- Almond butter or tahini can stand in for the cashew butter.
+7. Almond butter or tahini can stand in for the cashew butter.

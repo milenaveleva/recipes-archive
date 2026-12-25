@@ -154,7 +154,4 @@ updatedAt: "2026-12-22"
 1. Whisk the coconut water, barley grass powder, lemon juice and honey together in a jug until the powder and honey dissolve.
 2. Drop a few raspberries into each popsicle mould and pour the coconut water mixture over them.
 3. Put on the lids or push in sticks and freeze until solid.
-
-## Tips
-
-- Lime juice works in place of lemon.
+4. Lime juice works in place of lemon.

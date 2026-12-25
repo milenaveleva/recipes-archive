@@ -150,7 +150,4 @@ createdAt: "2026-11-14"
 1. Wash the strawberries, remove the leaves, halve the larger ones and put them into a saucepan.
 2. Slowly bring to a gentle heat and simmer for 20 minutes.
 3. At the end, add the lemon juice and the honey if it isn't sweet enough, then pour into perfectly clean, dry, sterilised jars, filling them almost to the brim. Screw on the lids, turn the jars upside down, wrap in a kitchen towel and leave to stand for half a day.
-
-## Tips
-
-- Made this way, it keeps for months.
+4. Made this way, it keeps for months.

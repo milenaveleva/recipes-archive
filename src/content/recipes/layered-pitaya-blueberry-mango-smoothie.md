@@ -239,8 +239,5 @@ createdAt: "2026-11-29"
 1. Blend the bottom-layer ingredients until smooth, adding the water only if needed to get it moving. Pour into a tall glass and rinse the blender.
 2. Blend the top-layer ingredients until smooth, again adding water only if needed.
 3. Spoon the top layer gently over the bottom layer and serve straight away.
-
-## Tips
-
-- Papaya can replace the bananas, and blackberries, cherries or cultivated blueberries can replace the pitaya or wild blueberries.
-- Using at least one frozen fruit keeps the smoothie cold.
+4. Papaya can replace the bananas, and blackberries, cherries or cultivated blueberries can replace the pitaya or wild blueberries.
+5. Using at least one frozen fruit keeps the smoothie cold.

@@ -348,7 +348,4 @@ createdAt: "2026-11-29"
 4. Fold in the bell pepper, carrot, kohlrabi, red onion, wood ear mushrooms, dried cherries, cilantro, parsley and lime juice, then gently stir through the avocado.
 5. Toast the cashews in a dry frying pan over medium heat for 4–6 minutes, stirring often, until golden and fragrant. Off the heat, stir in the honey, cayenne and a pinch of salt for 30 seconds, until coated, then spread on a plate to cool.
 6. Scatter the cashews over the salad just before serving so they stay crunchy.
-
-## Tips
-
-- Dried cranberries work in place of the cherries.
+7. Dried cranberries work in place of the cherries.

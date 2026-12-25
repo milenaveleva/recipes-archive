@@ -258,8 +258,5 @@ createdAt: "2026-12-22"
 5. Spoon over half of the seasoned sour cream, then cover with the remaining potato slices and the rest of the onions. Finally, smooth the remaining sour cream over the top and sprinkle evenly with the grated trappista cheese.
 6. Cover the dish with foil and bake at 190 °C for 35 minutes so the potatoes steam until tender. Then remove the foil, raise the temperature to 200 °C and bake for another 15–20 minutes, until the cheese on top is beautifully browned, golden and bubbling.
 7. Take the dish out of the oven and let it rest for 5–10 minutes before cutting so the layers set. Sprinkle with finely chopped fresh parsley, cut into squares and serve hot as a vegetarian main or as a side dish.
-
-## Tips
-
-- For an even richer dish, mix half the cheese straight into the inner layers along with the sour cream.
-- Slice the potatoes on a mandoline so the slices are perfectly even and all cook through at the same time.
+8. For an even richer dish, mix half the cheese straight into the inner layers along with the sour cream.
+9. Slice the potatoes on a mandoline so the slices are perfectly even and all cook through at the same time.

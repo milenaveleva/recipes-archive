@@ -263,8 +263,5 @@ createdAt: "2026-12-22"
 6. With a spatula, gently fold in the whisked egg whites in loose strokes, taking care not to knock out the air: this gives the bake its light, airy texture.
 7. Grease a roughly 20 × 25 cm tin or ovenproof dish with the olive oil for the dish and sprinkle it evenly with the breadcrumbs. Spread the rice mixture in it and scatter the reserved 50 g of trappista over the top.
 8. Bake at 180 °C for about 30–35 minutes, until the cheese on top is golden brown, the edges are crisp and the middle is still soft and juicy. Let it rest for 5–10 minutes before slicing, and serve with a crisp green salad.
-
-## Tips
-
-- Leftover rice often dries out a little in the fridge, which is ideal here: it soaks up the sour cream and egg mixture without going soggy.
-- Use up other leftovers too: a few spoonfuls of sweetcorn, peas or sautéed mushrooms all go well in it.
+9. Leftover rice often dries out a little in the fridge, which is ideal here: it soaks up the sour cream and egg mixture without going soggy.
+10. Use up other leftovers too: a few spoonfuls of sweetcorn, peas or sautéed mushrooms all go well in it.

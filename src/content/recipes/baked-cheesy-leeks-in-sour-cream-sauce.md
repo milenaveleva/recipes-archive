@@ -256,8 +256,5 @@ createdAt: "2026-11-14"
 6. **Baking and serving:** In a small bowl mix the grated trappista cheese with the breadcrumbs and sprinkle evenly over the leeks coated in sauce. This crumbly cheese layer gives the wonderful crisp golden crust.
 7. Place in the preheated oven and bake for 20-25 minutes until the cheese has fully melted, the sauce bubbles at the edges and the top is a beautiful golden brown.
 8. After baking, leave to rest for 5 minutes so the creamy layers set nicely, then sprinkle with freshly chopped parsley and serve hot.
-
-## Tips
-
-- Great dipped with fresh, crusty homemade whole-wheat sourdough, but also an excellent side to steamed brown jasmine rice or creamy mashed potatoes.
-- If you like more piquant, smokier flavours, replace part of the trappista cheese with smoked cheese or aged mountain cheese.
+9. Great dipped with fresh, crusty homemade whole-wheat sourdough, but also an excellent side to steamed brown jasmine rice or creamy mashed potatoes.
+10. If you like more piquant, smokier flavours, replace part of the trappista cheese with smoked cheese or aged mountain cheese.

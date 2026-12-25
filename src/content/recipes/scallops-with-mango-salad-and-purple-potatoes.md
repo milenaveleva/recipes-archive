@@ -263,7 +263,4 @@ createdAt: "2026-12-22"
 2. Peel the potatoes and boil them whole in salted water until tender. Halve them. In a frying pan, heat the rest of the plain olive oil with a teaspoon of the olive oil for frying, and fry the potatoes until golden and crisp. Season with salt and pepper.
 3. Pat the scallops dry with kitchen paper. Heat the remaining olive oil in the pan, add the finely chopped chilli and fry briefly. Add the scallops and sear for about 1.5 minutes per side, until they form a golden crust. Season with salt and pepper and drizzle with the lime juice.
 4. Arrange the fried purple potatoes on plates, top with the scallops and pile the mango salad alongside. Sprinkle with a little lime zest and serve straight away.
-
-## Tips
-
-- Do not overcook the scallops or they turn rubbery. Take them off the heat as soon as they have a golden crust.
+5. Do not overcook the scallops or they turn rubbery. Take them off the heat as soon as they have a golden crust.

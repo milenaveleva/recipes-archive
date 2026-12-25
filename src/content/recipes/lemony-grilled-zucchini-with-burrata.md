@@ -227,7 +227,4 @@ createdAt: "2026-12-22"
 3. Toast the pine nuts in a dry frying pan over low heat for 1–2 minutes until golden and fragrant. Watch them, as they burn quickly.
 4. Make the dressing: mix the remaining 2 tablespoons of olive oil with the grated lemon zest, 1 tablespoon of freshly squeezed lemon juice, the crushed garlic and a pinch of salt and freshly ground black pepper.
 5. Arrange the warm grilled zucchini on a serving platter. Tear the creamy burrata over the top, drizzle generously with the lemon and garlic dressing, then scatter with the toasted pine nuts and fresh basil leaves.
-
-## Tips
-
-- Serve with fresh, crusty whole-grain sourdough to mop up the creamy cheese and the dressing.
+6. Serve with fresh, crusty whole-grain sourdough to mop up the creamy cheese and the dressing.

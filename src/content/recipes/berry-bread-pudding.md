@@ -223,8 +223,5 @@ createdAt: "2026-12-22"
 4. Leave the dish at room temperature for about 30 minutes so the bread drinks up the custard. Heat the oven to 180 °C.
 5. Drizzle the remaining honey over the top and bake for 30–35 minutes, until set and golden.
 6. Let it settle for 15 minutes before cutting into portions; it is also good at room temperature or cold.
-
-## Tips
-
-- Raspberries or cooked rhubarb can join or take over from the strawberries.
-- Baked in 8 ramekins it makes individual puddings; start checking them a little earlier.
+7. Raspberries or cooked rhubarb can join or take over from the strawberries.
+8. Baked in 8 ramekins it makes individual puddings; start checking them a little earlier.

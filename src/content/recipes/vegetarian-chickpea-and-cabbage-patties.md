@@ -210,7 +210,4 @@ createdAt: "2026-12-22"
 2. First make the vegetable mixture. Put every ingredient except the olive oil in a food processor or chopper and blitz until fine.
 3. Heat the 2 tbsp olive oil in a frying pan over medium heat. Shape the mixture into patties or slices of any shape and fry them in the hot pan for 2–3 minutes on each side.
 4. Divide the patties between plates and serve warm.
-
-## Tips
-
-- Serve with plant-based sour cream and fresh chives for a richer dish.
+5. Serve with plant-based sour cream and fresh chives for a richer dish.

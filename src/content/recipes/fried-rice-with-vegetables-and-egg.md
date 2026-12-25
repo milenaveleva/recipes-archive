@@ -248,7 +248,4 @@ createdAt: "2026-12-22"
 3. Heat 1 tbsp rapeseed oil in a large non-stick frying pan or wok over high heat. Add the chopped onion and garlic and fry for 60-90 seconds. Then immediately add the rice and fry for another 8-10 minutes over medium-high heat. Adjust the heat so that the rice almost crisps but does not burn.
 4. Add the diced carrot, the leek and the peas to the pan. Fry for 1 more minute over high heat, then push the mixture to one side of the pan. Pour 1 tbsp rapeseed oil onto the free space, crack in the two eggs and add 1 tbsp soy sauce. Stir the eggs with the soy sauce and cook over high heat for 2-3 minutes, until almost completely set. Finally stir the egg through the rest of the pan, add another 1 tbsp soy sauce and fry everything for 1-2 more minutes.
 5. Take the pan off the heat, season the fried rice with salt and pepper to taste, and serve immediately.
-
-## Tips
-
-- For an even richer flavour, sprinkle the rice with white sesame seeds, ground chili and fresh parsley when serving.
+6. For an even richer flavour, sprinkle the rice with white sesame seeds, ground chili and fresh parsley when serving.

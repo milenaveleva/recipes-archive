@@ -283,7 +283,4 @@ createdAt: "2026-12-22"
 4. In a large bowl, combine the olive oil, the Dijon mustard, the lemon zest and juice, the salt and the pepper. Whisk well with a hand whisk until emulsified.
 5. Cut the romaine into thin strips and dice the cucumber and tomatoes, then add them all to the bowl. Add the potatoes and the cooked quinoa. Toss thoroughly.
 6. Divide the salad into 5 portions. Top each portion with egg quarters and garnish with fresh parsley and a few mint leaves. Serve fresh.
-
-## Tips
-
-- The salad is even better if it rests in the fridge for 15-20 minutes before serving, so the flavours can meld.
+7. The salad is even better if it rests in the fridge for 15-20 minutes before serving, so the flavours can meld.

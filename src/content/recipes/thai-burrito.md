@@ -346,7 +346,4 @@ updatedAt: "2026-12-22"
 4. While the wraps cook, fry the spring onion, ginger and garlic in a small pan over medium heat until fragrant, then add the beans, lime juice and salt, if using, and stir until hot.
 5. Blend the mango, lime juice, chili, ginger and coconut aminos until smooth, loosening with a little water if needed.
 6. Lay a wrap flat, pile carrot, cabbage, broccoli, cilantro and greens in the middle, add a spoonful of beans and some mango sauce, fold in the sides and roll up tightly. Repeat and serve at once.
-
-## Tips
-
-- Sliced bell pepper, roasted sweet potato or cucumber are good extra fillings.
+7. Sliced bell pepper, roasted sweet potato or cucumber are good extra fillings.

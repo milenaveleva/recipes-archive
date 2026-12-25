@@ -234,8 +234,5 @@ createdAt: "2026-12-22"
 5. Sprinkle the tops of the eggs with the sweet paprika and a little salt and pepper.
 6. Bake for 12–15 minutes, until the egg whites have just set but the yolks are still pleasantly runny and creamy.
 7. Before serving, sprinkle with the remaining spring onion and fresh parsley. Serve with toasted, crisp sourdough bread for dipping.
-
-## Tips
-
-- If you like it spicy, sprinkle a pinch of hot paprika or some sliced hot pepper on top.
-- You can also stand the ramekins in a water bath in the baking tray, which makes the egg whites even silkier and softer.
+8. If you like it spicy, sprinkle a pinch of hot paprika or some sliced hot pepper on top.
+9. You can also stand the ramekins in a water bath in the baking tray, which makes the egg whites even silkier and softer.

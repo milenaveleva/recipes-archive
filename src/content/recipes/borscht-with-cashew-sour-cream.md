@@ -295,7 +295,4 @@ updatedAt: "2026-12-22"
 3. Take the pot off the heat, remove the bay leaf and stir in the lemon juice, honey and salt. Taste: the soup should be gently sweet and sour.
 4. For the cashew sour cream, blend the drained cashews with the water, lemon juice, mustard powder and salt until completely smooth, adding water as needed.
 5. Serve the soup in bowls with a spoonful of cashew cream and plenty of dill.
-
-## Tips
-
-- Parsley can replace the dill.
+6. Parsley can replace the dill.

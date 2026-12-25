@@ -169,7 +169,4 @@ createdAt: "2026-12-22"
 2. Add the vinegar, 100 ml water, the honey and the salt, and blend lightly with a stick blender.
 3. Slowly pour in the olive oil while blending continuously until a thick emulsion forms.
 4. Finally, stir in the remaining chopped shallots. Chill in the fridge before serving.
-
-## Tips
-
-- Use a good extra virgin olive oil for a richer flavour.
+5. Use a good extra virgin olive oil for a richer flavour.

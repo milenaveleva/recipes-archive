@@ -172,7 +172,4 @@ createdAt: "2026-12-22"
 1. Peel the garlic and crush it in a garlic press. Wash the chives well and chop them finely.
 2. In a bowl, mix the curd cheese and the sour cream until creamy. Add the chopped chives and the crushed garlic.
 3. Finally, season with a little salt and freshly ground pepper to taste. Chill before serving so the flavours come together.
-
-## Tips
-
-- Serve with fresh carrot, cucumber or pepper sticks for a healthy snack.
+4. Serve with fresh carrot, cucumber or pepper sticks for a healthy snack.

@@ -240,8 +240,5 @@ createdAt: "2026-11-14"
 4. Make the Italian honey-balsamic dressing: in a small bowl, whisk the remaining 30 ml of extra virgin olive oil, the balsamic vinegar and the honey until smooth, then season with a little salt and freshly ground black pepper.
 5. **Assembly and serving:** In a large salad bowl, mix the lukewarm cooked buckwheat, the sweet roasted beetroot cubes and the washed, drained fresh arugula. Drizzle with the balsamic dressing and toss gently so the dressing coats everything.
 6. Divide the salad among plates, then crumble the creamy, piquant gorgonzola on top and sprinkle with the toasted, crunchy walnuts. Serve fresh, while still lukewarm.
-
-## Tips
-
-- You can roast the beetroot the day before, so assembling the salad takes just 20 minutes for weeknight dinners.
-- If you prefer milder flavours to the intense tang of gorgonzola, choose gorgonzola dolce, or substitute goat cheese.
+7. You can roast the beetroot the day before, so assembling the salad takes just 20 minutes for weeknight dinners.
+8. If you prefer milder flavours to the intense tang of gorgonzola, choose gorgonzola dolce, or substitute goat cheese.

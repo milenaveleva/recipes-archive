@@ -224,7 +224,4 @@ createdAt: "2026-12-22"
 3. Blend until completely smooth and creamy. Taste and adjust with a little more lime or salt if needed.
 4. Chill the gazpacho in the fridge for at least 30–60 minutes so it gets really cold and the flavours come together.
 5. To serve, ladle the ice-cold soup into bowls. Crumble the feta on top, scatter with fresh mint leaves and finish with a few drops of olive oil.
-
-## Tips
-
-- Serve with toasted whole-grain sourdough or garlic croutons.
+6. Serve with toasted whole-grain sourdough or garlic croutons.

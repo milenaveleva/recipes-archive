@@ -231,7 +231,4 @@ createdAt: "2026-12-22"
 3. Stir in the ricotta, the grated lemon zest and 1–2 tbsp freshly squeezed lemon juice. Add a little of the reserved cooking water and stir into a silky, creamy sauce.
 4. Add the baby spinach and the cooked gnocchi. Toss gently for 1–2 minutes until the spinach wilts and the sauce coats the gnocchi. Season with salt, black pepper and the grated Parmesan.
 5. Serve hot straight away, topped with a little more Parmesan and lemon zest.
-
-## Tips
-
-- The secret of a light ricotta sauce is the gnocchi cooking water: add it gradually for a perfectly creamy texture.
+6. The secret of a light ricotta sauce is the gnocchi cooking water: add it gradually for a perfectly creamy texture.

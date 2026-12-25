@@ -254,8 +254,5 @@ createdAt: "2026-12-22"
 4. Pour in the vegetable broth, bring to the boil, then lower the heat, cover and simmer gently for about 15–20 minutes, until the cauliflower is completely tender.
 5. Take the soup off the heat, add the plant-based cream and a pinch of freshly grated nutmeg, and blend with a stick blender until completely smooth and silky. Taste and adjust with a little more salt or pepper if needed.
 6. Heat the rest of the olive oil in a small frying pan and fry the reserved mushroom slices until golden and crisp. Ladle the hot, creamy soup into bowls and garnish with the browned mushrooms and a little thyme.
-
-## Tips
-
-- For an even silkier texture, pass the soup through a fine sieve after blending.
-- Serve with crisp toasted whole-wheat baguette slices or Parmesan shavings.
+7. For an even silkier texture, pass the soup through a fine sieve after blending.
+8. Serve with crisp toasted whole-wheat baguette slices or Parmesan shavings.

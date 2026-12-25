@@ -246,7 +246,4 @@ createdAt: "2026-12-22"
 5. Sprinkle in the smoked paprika, stir for half a minute, then pour in the canned tomatoes. Season with salt and ground black pepper and simmer over low heat for about 8 minutes, until you have a thick, cohesive sauce.
 6. Place the cod pieces in the bubbling pepper and tomato sauce. Turn them gently with a spoon so the sauce coats the fish all over, then cover and cook over low heat for 6–8 minutes until the cod flakes.
 7. Take off the heat, sprinkle generously with fresh parsley and leave to stand for 2 minutes so the flavours come together. Serve with thick slices of crusty baguette for mopping up.
-
-## Tips
-
-- In the traditional Navarrese version the cod is often broken into large flakes with a fork at the end, so the fish's natural gelatine makes the tomato and pepper sauce even silkier.
+8. In the traditional Navarrese version the cod is often broken into large flakes with a fork at the end, so the fish's natural gelatine makes the tomato and pepper sauce even silkier.

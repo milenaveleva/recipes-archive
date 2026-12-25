@@ -185,7 +185,4 @@ createdAt: "2026-12-22"
 1. Pour the oat milk into a saucepan, add a pinch of salt and the semolina, and bring to the boil over low heat, stirring constantly.
 2. Once it boils, cook for 2 more minutes, still stirring, then pour the semolina pudding onto a plate.
 3. Drizzle the olive oil over the top, then drizzle with honey and sprinkle with ground cinnamon.
-
-## Tips
-
-- Stir the pudding the whole time so it doesn't go lumpy. You can also sprinkle it with cocoa powder or serve it with stewed fruit.
+4. Stir the pudding the whole time so it doesn't go lumpy. You can also sprinkle it with cocoa powder or serve it with stewed fruit.

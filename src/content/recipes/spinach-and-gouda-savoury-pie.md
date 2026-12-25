@@ -215,7 +215,4 @@ createdAt: "2026-11-14"
 6. In a small bowl, beat 1 egg with a tablespoon of water and brush it over the pastry edges.
 7. Bake for 48-52 minutes at 170-175 °C, until the pastry is golden brown.
 8. After baking, let the pie cool for at least 30 minutes before cutting it into 8 slices and serving.
-
-## Tips
-
-- The pie is even better if you serve it with a little fresh salad.
+9. The pie is even better if you serve it with a little fresh salad.

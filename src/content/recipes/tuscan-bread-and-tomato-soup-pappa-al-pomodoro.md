@@ -229,8 +229,5 @@ createdAt: "2026-12-22"
 4. Add the bread slices and stir well so the bread soaks up the tomato mixture.
 5. Pour in the vegetable broth gradually, depending on how thick you want the soup. Bring to the boil, then turn the heat down and simmer gently for 20-30 minutes, until the bread has completely broken down and the soup is creamy.
 6. Stir in the fresh basil and the remaining olive oil. Taste and add more salt and pepper if needed. Garnish with fresh basil leaves when serving.
-
-## Tips
-
-- Stale rustic sourdough gives the best texture.
-- The soup can be served with a little grated parmesan on top.
+7. Stale rustic sourdough gives the best texture.
+8. The soup can be served with a little grated parmesan on top.

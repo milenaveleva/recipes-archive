@@ -295,7 +295,4 @@ updatedAt: "2026-12-22"
 4. Add the pepper, cabbage and snap peas and stir-fry for 4–6 minutes until soft. Pour in the sauce and stir until it thickens.
 5. Add the spaghetti and spring onions and toss until coated. Season with salt.
 6. Serve scattered with sesame seeds.
-
-## Tips
-
-- Angel hair pasta works in place of spaghetti.
+7. Angel hair pasta works in place of spaghetti.

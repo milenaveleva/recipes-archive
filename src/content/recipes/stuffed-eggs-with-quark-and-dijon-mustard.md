@@ -200,7 +200,4 @@ createdAt: "2026-12-22"
 
 1. Put the eggs in a saucepan, pour hot water over them and boil over medium heat for 10 minutes, until hard. Cool them in cold water, peel them and halve them lengthways.
 2. Carefully lift out the yolks and mix them in a bowl with the quark and Dijon mustard, then season with salt and pepper. Spoon the cream into a piping bag and pipe it back into the cooked egg whites. Garnish with fresh parsley and serve with whole-wheat bread.
-
-## Tips
-
-- For an even creamier texture, press the quark through a sieve before using it.
+3. For an even creamier texture, press the quark through a sieve before using it.

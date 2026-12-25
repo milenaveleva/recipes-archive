@@ -166,7 +166,4 @@ createdAt: "2026-12-22"
 1. Rinse the brown basmati rice, cover it generously with water and simmer for 30–35 minutes until soft. Drain and let it cool.
 2. Make the mixture: put all the ingredients in a food processor or blender and blend until they come together and are finely chopped.
 3. Shape the mixture into 10 equal balls. Serve them straight away, or store in an airtight container for 4–5 days.
-
-## Tips
-
-- If you have more time, blend the other ingredients without the sliced almonds, shape the balls, then roll them in the finely chopped almonds for a prettier finish.
+4. If you have more time, blend the other ingredients without the sliced almonds, shape the balls, then roll them in the finely chopped almonds for a prettier finish.

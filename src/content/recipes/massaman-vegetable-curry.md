@@ -456,8 +456,5 @@ updatedAt: "2026-12-22"
 4. Add the cauliflower, pepper, sweet potato, broth, coconut milk, peanut butter, spices and honey, stir well and simmer for 10–15 minutes until the vegetables are tender.
 5. Stir in the coconut aminos, lime juice and salt, if using; taste and add more lime if it needs brightening.
 6. Serve over the rice, scattered with Thai basil and chopped peanuts.
-
-## Tips
-
-- Millet, quinoa or cauliflower rice can replace the brown rice.
-- A ready-made red curry paste with a clean ingredient list saves time.
+7. Millet, quinoa or cauliflower rice can replace the brown rice.
+8. A ready-made red curry paste with a clean ingredient list saves time.

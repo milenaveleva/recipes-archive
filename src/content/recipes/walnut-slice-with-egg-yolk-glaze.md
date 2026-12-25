@@ -174,7 +174,4 @@ createdAt: "2026-12-22"
 3. Spread the batter evenly in the lined tray, making sure it reaches the edges. Bake in the preheated oven for 30–35 minutes.
 4. Meanwhile make the glaze: beat the egg yolks with the remaining honey and the vanilla until pale and thick and creamy.
 5. Take the tray out of the oven and pour the glaze over the still-warm cake, then smooth it out. Let it cool completely. The next day, cut it into roughly 5 × 3 cm slices.
-
-## Tips
-
-- You can use a mix of walnuts and hazelnuts, but let the walnuts dominate for a more characterful flavour.
+6. You can use a mix of walnuts and hazelnuts, but let the walnuts dominate for a more characterful flavour.

@@ -230,7 +230,4 @@ createdAt: "2026-12-22"
 2. Put the eggs in a small pan, cover with water and cook over medium heat for 7–8 minutes. Cool them in cold water, peel and quarter.
 3. Meanwhile, blend the basil, cashews, coconut milk, salt and pepper smooth in a tall container. Keep the pesto in the fridge until everything else is ready.
 4. Put the potatoes, pasta and green beans in a large bowl and pour over the pesto. Season with salt, pepper and lemon juice and mix well. Serve with the quartered eggs.
-
-## Tips
-
-- The pesto turns out even creamier if you soak the cashews in warm water for 15 minutes first.
+5. The pesto turns out even creamier if you soak the cashews in warm water for 15 minutes first.

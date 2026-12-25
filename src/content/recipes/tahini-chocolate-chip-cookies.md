@@ -210,7 +210,4 @@ createdAt: "2026-12-22"
 5. Work in the chocolate chips until evenly spread through.
 6. Shape into about 15 balls, set them 5 cm apart on the tray and press each down a little. Dot any leftover chips on top.
 7. Bake for about 15 minutes, until golden brown, and let them cool for 10–15 minutes before eating.
-
-## Tips
-
-- They keep in an airtight container for up to a week.
+8. They keep in an airtight container for up to a week.

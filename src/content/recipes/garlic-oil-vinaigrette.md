@@ -149,7 +149,4 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Put everything in a clean jar, screw on the lid and shake hard until the dressing turns cloudy and thick.
-
-## Tips
-
-- It keeps in the fridge for a week. The oil sets when cold, so stand the jar in warm water for a few minutes and shake again before using.
+2. It keeps in the fridge for a week. The oil sets when cold, so stand the jar in warm water for a few minutes and shake again before using.

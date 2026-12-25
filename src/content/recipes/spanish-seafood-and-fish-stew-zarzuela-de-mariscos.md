@@ -299,8 +299,5 @@ createdAt: "2026-12-22"
 5. Add the canned tomatoes and the vegetable broth. Season with a little salt and pepper, then stir in the almond and saffron picada, which gives the sauce a silky body and full aroma. Simmer over low heat for 10–12 minutes until the sauce thickens slightly.
 6. Return the seared sea bass and prawns to the pan and add the mussels. Cover and cook over low to medium heat for another 4–5 minutes, until the mussels have opened and the fish and seafood are heated through. Discard any mussels that stay closed.
 7. Take off the heat, scatter generously with the remaining parsley and leave to stand for 2–3 minutes before serving. Serve with crusty baguette or sourdough to mop up every drop of the sauce.
-
-## Tips
-
-- The soul of zarzuela is the picada: toasted almonds, garlic, saffron and herbs that naturally bind and thicken the juices released by the seafood.
-- Do not overcook the fish: a few minutes in the hot tomato stew is enough to keep it flaky and juicy.
+8. The soul of zarzuela is the picada: toasted almonds, garlic, saffron and herbs that naturally bind and thicken the juices released by the seafood.
+9. Do not overcook the fish: a few minutes in the hot tomato stew is enough to keep it flaky and juicy.

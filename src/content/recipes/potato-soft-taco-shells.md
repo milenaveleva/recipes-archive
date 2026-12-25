@@ -157,8 +157,5 @@ updatedAt: "2026-12-22"
 4. With a damp spatula, spread the mash on the parchment into 4 thin rounds.
 5. Bake for 15–20 minutes until lightly golden. Press the rounds flat with the spatula, turn the parchment over onto a board and peel it away carefully.
 6. Fill the shells with your chosen toppings, scatter with chopped cilantro and serve straight away.
-
-## Tips
-
-- Filling ideas: taco-seasoned potato cubes with potato nacho cheese sauce and salsa; cooked millet with salsa and black beans; or brown rice with refried beans, guacamole and salsa.
-- Finish any filling with a little chopped cilantro.
+7. Filling ideas: taco-seasoned potato cubes with potato nacho cheese sauce and salsa; cooked millet with salsa and black beans; or brown rice with refried beans, guacamole and salsa.
+8. Finish any filling with a little chopped cilantro.

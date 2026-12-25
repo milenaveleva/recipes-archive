@@ -159,7 +159,4 @@ createdAt: "2026-12-22"
 5. Take the hot pot out of the oven and, using the baking paper, carefully lift the loaf into it. Cover the pot and bake at 230 °C for 30 minutes.
 6. After 30 minutes, take the lid off the pot and bake the bread for another 10-12 minutes until the crust is golden and crisp.
 7. Take the finished bread out of the oven and leave it to cool on a rack for at least 30-60 minutes before slicing.
-
-## Tips
-
-- You can also let the dough rise overnight (8-12 hours) in the fridge. In that case, shape it straight from the fridge and bake it in the hot pot.
+8. You can also let the dough rise overnight (8-12 hours) in the fridge. In that case, shape it straight from the fridge and bake it in the hot pot.

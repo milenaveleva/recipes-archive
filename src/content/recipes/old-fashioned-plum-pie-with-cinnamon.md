@@ -242,8 +242,5 @@ createdAt: "2026-12-22"
 7. Prick the top layer all over with a fork so steam can escape while baking, then brush evenly with the lightly beaten reserved egg white.
 8. Bake in the preheated oven for 35–40 minutes until golden and crisp.
 9. Let the pie cool completely in the tin, as the shortcrust is fragile while warm. Before serving, cut into neat squares or slices and dust with a little cinnamon if you like.
-
-## Tips
-
-- The secret of plum pie is quick kneading and the semolina on the bottom layer: it invisibly soaks up the plum juices so the base stays crisp and baked through.
-- For extra crunch, scatter 2–3 tablespoons of ground walnuts on the bottom layer alongside or instead of the semolina; it goes beautifully with the cinnamon plums.
+10. The secret of plum pie is quick kneading and the semolina on the bottom layer: it invisibly soaks up the plum juices so the base stays crisp and baked through.
+11. For extra crunch, scatter 2–3 tablespoons of ground walnuts on the bottom layer alongside or instead of the semolina; it goes beautifully with the cinnamon plums.

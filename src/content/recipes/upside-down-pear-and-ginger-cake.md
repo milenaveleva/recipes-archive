@@ -191,9 +191,6 @@ createdAt: "2026-12-22"
 2. Peel and core the pears and cut each into six wedges. Arrange them evenly over the base of the tin.
 3. Beat the remaining olive oil with the remaining honey until smooth, then add the eggs one at a time. Sift in the flour, baking powder and ground ginger and mix thoroughly. Finally pour in the oat milk and work the batter until smooth. Pour the batter over the pears and level the top.
 4. Bake for about 35 minutes. Take the cake out, remove the side of the tin and carefully turn the cake out onto a plate. Peel the baking paper off the top.
-
-## Tips
-
-- Use ripe, soft pears for the best result.
-- Apples, plums or berries work instead of pears.
-- For a neat lining, cut a circle of baking paper for the base and a strip for the side.
+5. Use ripe, soft pears for the best result.
+6. Apples, plums or berries work instead of pears.
+7. For a neat lining, cut a circle of baking paper for the base and a strip for the side.

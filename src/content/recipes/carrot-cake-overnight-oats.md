@@ -229,7 +229,4 @@ createdAt: "2026-12-22"
 1. Whisk the oat milk, almond butter, honey, vanilla, cinnamon, allspice and salt together in a bowl.
 2. Stir in the oats, grated carrot, raisins and walnuts.
 3. Spoon into a jar, close it and refrigerate overnight. Eat it cold, or warm it gently in a pan or the microwave.
-
-## Tips
-
-- The jar keeps in the fridge for up to 5 days. Pecans or sunflower seeds can replace the walnuts.
+4. The jar keeps in the fridge for up to 5 days. Pecans or sunflower seeds can replace the walnuts.

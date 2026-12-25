@@ -217,8 +217,5 @@ updatedAt: "2026-12-22"
 3. Stir the wet mixture into the dry until just combined; the batter should be thick but still pourable. Fold in the cranberries and raisins.
 4. Pour into the pan and scatter a few more cranberries and raisins on top. Bake for 50–60 minutes, until browned and a skewer comes out clean, laying a sheet of parchment over the top if the fruit starts to scorch.
 5. Cool in the pan for 5 minutes, then lift onto a rack to cool completely before slicing.
-
-## Tips
-
-- To make your own purée, steam about 3 cups diced pumpkin for 10–15 minutes, blend until smooth and measure 1 cup.
-- Sultanas work in place of raisins.
+6. To make your own purée, steam about 3 cups diced pumpkin for 10–15 minutes, blend until smooth and measure 1 cup.
+7. Sultanas work in place of raisins.

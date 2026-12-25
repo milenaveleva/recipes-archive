@@ -279,8 +279,5 @@ createdAt: "2026-12-22"
 5. Halve or quarter the cherry tomatoes, dice the cucumber and slice the red onion thinly. Finely chop the fresh parsley and mint leaves.
 6. In a large salad bowl, combine the warm spiced pulses with the chopped vegetables and half of the herbs. Pour over the tahini-lemon dressing and toss gently.
 7. Before serving, sprinkle with the rest of the fresh parsley and mint. Serve lukewarm or at room temperature, with fresh pita.
-
-## Tips
-
-- Ful medames salad is best lukewarm, but keeps well in the fridge for 2 days, so it is a perfect make-ahead filling lunch.
-- For a richer dish, crumble a little salty feta on top or serve with a soft-boiled egg.
+8. Ful medames salad is best lukewarm, but keeps well in the fridge for 2 days, so it is a perfect make-ahead filling lunch.
+9. For a richer dish, crumble a little salty feta on top or serve with a soft-boiled egg.

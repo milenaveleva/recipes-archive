@@ -309,7 +309,4 @@ createdAt: "2026-12-22"
 4. Mix the chopped vegetables with the cooked lentils. Add the red wine vinegar, 4 tablespoons of olive oil and the finely chopped basil, chives and parsley. Season with salt and pepper.
 5. **Assembling the salad:** Roughly chop the iceberg lettuce. Halve the cherry tomatoes. Crumble the feta into smaller pieces.
 6. In a large bowl, toss the lettuce, tomatoes and cheese with the prepared lentils. Season with salt and pepper, then drizzle with the remaining 4 tablespoons of olive oil just before serving.
-
-## Tips
-
-- The salad tastes even better if you let the flavours meld in the fridge for a little while before serving.
+7. The salad tastes even better if you let the flavours meld in the fridge for a little while before serving.

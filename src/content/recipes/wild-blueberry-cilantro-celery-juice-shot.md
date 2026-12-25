@@ -181,8 +181,5 @@ updatedAt: "2026-12-22"
 1. Run the cilantro, arugula, cabbage, wild blueberries, celery and orange through a juicer in that order.
 2. Stir the spirulina into the juice until it dissolves.
 3. Pour into a small glass and drink straight away.
-
-## Tips
-
-- 2 tbsp pure wild blueberry juice or 1 tbsp wild blueberry powder can replace the berries; stir it in with the spirulina.
-- Blackberries can stand in for wild blueberries, and 1–2 tangerines for the orange.
+4. 2 tbsp pure wild blueberry juice or 1 tbsp wild blueberry powder can replace the berries; stir it in with the spirulina.
+5. Blackberries can stand in for wild blueberries, and 1–2 tangerines for the orange.

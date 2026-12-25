@@ -193,7 +193,4 @@ createdAt: "2026-12-22"
 
 1. Stir the honey, pumpkin, espresso and spices together in a mug until smooth.
 2. Heat the oat milk on the stove or with a steam wand until hot and frothy, pour it into the mug, stir and drink straight away.
-
-## Tips
-
-- A ready-made pumpkin pie spice blend can stand in for the four separate spices.
+3. A ready-made pumpkin pie spice blend can stand in for the four separate spices.

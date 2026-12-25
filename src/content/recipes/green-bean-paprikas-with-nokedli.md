@@ -285,8 +285,5 @@ createdAt: "2026-12-22"
 5. Bring a large pot of lightly salted water to the boil. For the dough, beat the eggs with a pinch of salt and about 150-180 ml water, then add the remaining 300 g flour. Mix quickly into a dumpling batter (it does not need to be smooth, just loosely combined).
 6. Press the batter through a nokedli maker into the rapidly boiling water. Once the dumplings rise to the surface, cook for another 1-2 minutes, then drain and rinse with a little lukewarm water.
 7. Pile the hot nokedli into deep plates, spoon plenty of the silky paprika green beans over them and finish with freshly chopped parsley.
-
-## Tips
-
-- For a more colourful plate, make the stew with a mix of green and yellow wax beans.
-- Mix the nokedli batter only just before you press it into the water, so the dumplings stay light and soft.
+8. For a more colourful plate, make the stew with a mix of green and yellow wax beans.
+9. Mix the nokedli batter only just before you press it into the water, so the dumplings stay light and soft.

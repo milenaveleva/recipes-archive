@@ -287,8 +287,5 @@ createdAt: "2026-12-22"
 5. Season the cleaned sea bream with salt and pepper inside and out, fill the cavities with lemon slices and parsley, then lay the fish on top of the vegetable bed. Drizzle with the remaining olive oil and broth.
 6. Return the tray to the oven and bake at 180 °C for 20–25 minutes, until the fish is tender and juicy and the skin is lightly browned.
 7. To serve, sprinkle with finely chopped fresh parsley and serve straight away, warm, with fresh lemon wedges.
-
-## Tips
-
-- The sweet, nutty character of raisins and pine nuts is a hallmark of Balearic cooking and complements the delicate flavour of sea fish beautifully.
-- Following the traditional Spanish recipe, you can use toasted flaked almonds instead of pine nuts.
+8. The sweet, nutty character of raisins and pine nuts is a hallmark of Balearic cooking and complements the delicate flavour of sea fish beautifully.
+9. Following the traditional Spanish recipe, you can use toasted flaked almonds instead of pine nuts.

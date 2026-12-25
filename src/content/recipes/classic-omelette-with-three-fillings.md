@@ -253,7 +253,4 @@ createdAt: "2026-12-22"
 5. Heat 1 tbsp olive oil in a frying pan over low heat. When it is warm, pour in the egg mixture.
 6. Using a flat wooden spatula, draw the mixture from the edge of the pan towards the centre. When it no longer runs but the surface is still soft, spread the prepared fillings evenly over it.
 7. Fold the omelette in half with the spatula, pressing the fold lightly against the pan and its edge, then cook for another 10–15 seconds. Slide the omelette onto a plate, sprinkle with chopped chives and serve immediately.
-
-## Tips
-
-- Cook the omelette slowly over low heat so it stays soft and airy.
+8. Cook the omelette slowly over low heat so it stays soft and airy.

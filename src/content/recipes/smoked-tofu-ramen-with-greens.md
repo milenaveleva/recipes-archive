@@ -220,7 +220,4 @@ createdAt: "2026-12-22"
 3. Pour in the water, crumble in the stock cube, add the hot sauce and soy sauce and bring to the boil over medium-high heat.
 4. Add the tofu and noodles and cook for as long as the noodle packet says, usually 3–4 minutes, then ladle into bowls.
 5. Taste the broth and add more soy sauce or hot sauce, or a little miso, if it needs more depth.
-
-## Tips
-
-- Any greens and hot sauce you have work here, and rice noodles or spaghetti can stand in for the ramen.
+6. Any greens and hot sauce you have work here, and rice noodles or spaghetti can stand in for the ramen.

@@ -235,8 +235,5 @@ createdAt: "2026-12-22"
 5. Dust the fish pieces thinly in the flour (shake off the excess), then dip them in the beaten egg so they are coated all over.
 6. Lay the coated hake pieces in the hot oil and fry for 2–3 minutes per side, until the coating is beautifully golden and crisp and the fish stays juicy and tender inside. Lift them onto a plate lined with kitchen paper to absorb the excess oil.
 7. Serve the hot, golden hake immediately with fresh lemon wedges and the cool garlic yogurt sauce. Sprinkle with finely chopped fresh parsley. A crisp green salad or fresh whole-wheat sourdough baguette goes well alongside.
-
-## Tips
-
-- The secret of the classic Spanish 'a la romana' coating is the loosely beaten egg and hot oil. Do not fry the fish too long: hake has a very delicate texture and cooks quickly; 2–3 minutes per side is plenty.
-- For an extra crisp result, pat the fish completely dry before frying, so the flour and egg form a perfect golden layer without going soggy.
+8. The secret of the classic Spanish 'a la romana' coating is the loosely beaten egg and hot oil. Do not fry the fish too long: hake has a very delicate texture and cooks quickly; 2–3 minutes per side is plenty.
+9. For an extra crisp result, pat the fish completely dry before frying, so the flour and egg form a perfect golden layer without going soggy.

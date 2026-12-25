@@ -194,8 +194,5 @@ createdAt: "2026-12-22"
 4. Dice the onion very finely and mix it into the aubergine, then add the sunflower oil gradually in a thin stream, stirring constantly, until the texture is creamy.
 5. Season with a pinch of salt and freshly ground black pepper. Chill for at least 30 minutes so the flavours come together.
 6. Serve with fresh sourdough bread and ripe tomatoes cut into wedges.
-
-## Tips
-
-- Traditionally the aubergine flesh is worked with a wooden spoon or a wooden aubergine chopper, which keeps its pale colour and natural flavour.
-- Vinete tastes even silkier the next day, so it is ideal to make ahead for summer barbecues or cool dinners.
+7. Traditionally the aubergine flesh is worked with a wooden spoon or a wooden aubergine chopper, which keeps its pale colour and natural flavour.
+8. Vinete tastes even silkier the next day, so it is ideal to make ahead for summer barbecues or cool dinners.

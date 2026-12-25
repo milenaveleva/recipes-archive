@@ -196,8 +196,5 @@ updatedAt: "2026-12-22"
 2. Set a steamer basket over at least 8 cm of water, add the artichokes, cover and steam for 35–45 minutes, until a knife slides easily into the stem and the outer leaves come away without effort.
 3. Let them cool a little, cut each one in half lengthways and spoon out the hairy choke. Lay the halves cut side up on a plate.
 4. Whisk the honey, lemon juice, mustard powder, garlic and thyme together until smooth, spoon over the artichokes and serve.
-
-## Tips
-
-- For a savoury dip instead, roast a whole head of garlic wrapped in parchment at 200°C for 40–50 minutes, then blend the soft cloves with 1 cup cooked cannellini beans, 1 tbsp lemon juice, 1 tsp chopped rosemary and 3–4 tbsp water.
-- 10 small artichokes can replace the 6 large ones; they need less time in the steamer.
+5. For a savoury dip instead, roast a whole head of garlic wrapped in parchment at 200°C for 40–50 minutes, then blend the soft cloves with 1 cup cooked cannellini beans, 1 tbsp lemon juice, 1 tsp chopped rosemary and 3–4 tbsp water.
+6. 10 small artichokes can replace the 6 large ones; they need less time in the steamer.

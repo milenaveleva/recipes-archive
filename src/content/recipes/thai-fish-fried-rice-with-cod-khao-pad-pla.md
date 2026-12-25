@@ -266,8 +266,5 @@ createdAt: "2026-11-14"
 6. Add the cold brown jasmine rice, then stir-fry over high heat, turning continuously, for 2 minutes so the grains separate and take on the toasted flavours. Drizzle the prepared seasoning sauce around the edge of the pan and toss thoroughly.
 7. Finally, gently fold the fried cod back in, sprinkle in the green part of the spring onion and the chopped red chilli. Toss for half a minute so the fish heats through but doesn't break up.
 8. **Serving:** Pile the hot fried rice into deep plates. Serve with fresh cucumber slices, fresh cilantro and lime wedges, whose fresh juice perfectly balances the rich flavours of the fried fish.
-
-## Tips
-
-- The secret of a loose, authentic texture is cooled, drier rice: freshly cooked, steaming rice can easily clump and go soft in the wok.
-- Fry the cod separately and only fold it back in at the end: that way the outside of the fish stays nicely golden, and the inside tender and juicy without falling apart while stirring.
+9. The secret of a loose, authentic texture is cooled, drier rice: freshly cooked, steaming rice can easily clump and go soft in the wok.
+10. Fry the cod separately and only fold it back in at the end: that way the outside of the fish stays nicely golden, and the inside tender and juicy without falling apart while stirring.

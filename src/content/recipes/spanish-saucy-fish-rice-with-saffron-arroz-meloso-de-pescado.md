@@ -277,7 +277,4 @@ createdAt: "2026-12-22"
 5. Add the rice and stir it in the sofrito for 1 minute so the grains take on the flavours and turn glassy. Pour in the 100 ml vegetable broth and the lemon juice and let it bubble for 1–2 minutes.
 6. Pour in the hot saffron broth, stir once and bring to the boil. Turn the heat to medium-low and cook uncovered until the rice is tender, about 35–40 minutes for brown rice, adding a splash of hot water if it gets dry. Shake the pan gently now and then, but don't stir too much, so the rice stays juicy and silky (arroz meloso).
 7. For the last 3 minutes, carefully arrange the reserved fish on top of the rice and let it finish cooking in the steam of the hot rice. Turn off the heat, scatter with parsley, squeeze over a little fresh lemon juice and let it rest for 2 minutes. Serve with lemon wedges.
-
-## Tips
-
-- Arroz meloso is all about its silky, creamy-brothy texture, halfway between a dry paella and a soupy rice. Add the fish only at the end so it stays whole and tender.
+8. Arroz meloso is all about its silky, creamy-brothy texture, halfway between a dry paella and a soupy rice. Add the fish only at the end so it stays whole and tender.

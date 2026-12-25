@@ -210,8 +210,5 @@ createdAt: "2026-11-14"
 4. Take off the heat, add the cream, then blend with a hand blender until completely smooth and velvety. Adjust the salt and pepper to taste.
 5. In a dry pan without any fat, toast the hazelnuts for 2-3 minutes until fragrant and golden brown, then chop them coarsely.
 6. Serve the hot shallot cream soup in deep bowls, generously topped with the freshly toasted crunchy hazelnuts and a few drops of cream.
-
-## Tips
-
-- For an even more intense texture, you can serve whole-wheat baguette slices fried in olive oil alongside the toasted hazelnuts.
-- Sweat the shallots patiently over low-medium heat so their natural sugars caramelise beautifully without turning bitter.
+7. For an even more intense texture, you can serve whole-wheat baguette slices fried in olive oil alongside the toasted hazelnuts.
+8. Sweat the shallots patiently over low-medium heat so their natural sugars caramelise beautifully without turning bitter.

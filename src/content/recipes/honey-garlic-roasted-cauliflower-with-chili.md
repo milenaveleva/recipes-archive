@@ -259,7 +259,4 @@ createdAt: "2026-12-22"
 2. Make the marinade: in a large bowl, beat the egg, then add the sunflower oil, cornstarch, smoked paprika, chili, honey, lemon juice and grated lemon zest. Season with salt and pepper, and finally add the crushed garlic. Whisk everything together thoroughly.
 3. Break the cauliflower into small florets, then toss them in the marinade so that every piece is evenly coated. Spread the seasoned florets on the tray and roast in the preheated oven for 30-33 minutes, until golden brown and crisp.
 4. Serve the roasted cauliflower hot. It is excellent on its own or with a light dip.
-
-## Tips
-
-- For a more Asian flavour, serve the cauliflower with a dressing of soy sauce, ginger, honey and vinegar.
+5. For a more Asian flavour, serve the cauliflower with a dressing of soy sauce, ginger, honey and vinegar.

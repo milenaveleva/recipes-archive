@@ -227,8 +227,5 @@ createdAt: "2026-12-22"
 5. Add the chopped garlic and chilli to the hot pan and fry for half a minute until fragrant. Add the green beans and stir-fry for 2–3 minutes, tossing, so they stay bright green and pleasantly crunchy.
 6. Return the tofu to the wok with the beans, then pour over the sauce. Toss over high heat for 1 minute so the silky glaze coats everything evenly. Turn off the heat, add the basil leaves and stir quickly: the residual heat wilts the basil and releases its aroma at once.
 7. Serve the hot, fragrant basil tofu with the freshly steamed jasmine rice. Add a squeeze of fresh lime juice if you like.
-
-## Tips
-
-- The tofu gets crispiest if you press out its moisture thoroughly before frying and do not crowd the cubes in the wok.
-- As in Thai street food, you can serve it with a crisp-edged fried egg on top of the rice.
+8. The tofu gets crispiest if you press out its moisture thoroughly before frying and do not crowd the cubes in the wok.
+9. As in Thai street food, you can serve it with a crisp-edged fried egg on top of the rice.

@@ -232,7 +232,4 @@ createdAt: "2026-12-22"
 6. Return the squash to the dish, sprinkle with the fresh thyme leaves, drizzle with half of the honey and chilli glaze, then season again with salt and pepper to taste.
 7. Return to the oven and roast for another 45–60 minutes, until meltingly soft and caramelised. Halfway through, brush with the remaining honey glaze and baste with the juices from the bottom of the dish (for an even better result, brush it once more 10 minutes before the end).
 8. Sprinkle the hot roasted squash with crumbled feta and roughly chopped walnuts. Serve warm as a light vegetarian main course or as a side dish.
-
-## Tips
-
-- The two chopsticks ensure an even cutting depth without accidentally cutting the squash in half. Honey and salty feta make a wonderful contrast to the sweet, creamy squash.
+9. The two chopsticks ensure an even cutting depth without accidentally cutting the squash in half. Honey and salty feta make a wonderful contrast to the sweet, creamy squash.

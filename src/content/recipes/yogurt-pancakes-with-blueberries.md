@@ -276,7 +276,4 @@ createdAt: "2026-12-22"
 3. Whisk the batter until smooth. Finally fold in the grated lemon zest and the fresh blueberries.
 4. Cook the pancakes in a non-stick frying pan without any fat until golden brown on both sides.
 5. Serve with quark or Greek yogurt and extra fruit if you like.
-
-## Tips
-
-- The pancakes are also great on their own as a mid-morning snack or a packed snack for children.
+6. The pancakes are also great on their own as a mid-morning snack or a packed snack for children.

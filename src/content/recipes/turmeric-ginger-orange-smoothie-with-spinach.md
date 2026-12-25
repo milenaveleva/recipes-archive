@@ -194,7 +194,4 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Put everything in a blender and blend on high for about 30 seconds until completely smooth.
-
-## Tips
-
-- If you add a scoop of protein powder, add a splash more water to keep it drinkable.
+2. If you add a scoop of protein powder, add a splash more water to keep it drinkable.

@@ -277,8 +277,5 @@ createdAt: "2026-12-22"
 4. Slice the red onion into paper-thin half-moons. Toast the flaked almonds in a dry frying pan over medium heat for 2–3 minutes until golden, then set aside to cool. Finely chop the parsley.
 5. Arrange the warm or lukewarm roasted beans on a wide serving platter. Scatter over the thinly sliced red onion and chopped parsley.
 6. Spoon the silky garlic-lemon tahini dressing evenly over the top. Crumble over the creamy feta and finish with the toasted almonds and the ruby-red pomegranate seeds.
-
-## Tips
-
-- With fresh beans, trim the ends; with frozen beans, pat them dry with a tea towel before roasting for a crunchier result.
-- It is a satisfying vegetarian main on its own, and even more filling with warm whole-wheat pita or fresh sourdough flatbread.
+7. With fresh beans, trim the ends; with frozen beans, pat them dry with a tea towel before roasting for a crunchier result.
+8. It is a satisfying vegetarian main on its own, and even more filling with warm whole-wheat pita or fresh sourdough flatbread.

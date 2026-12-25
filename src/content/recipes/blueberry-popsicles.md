@@ -169,7 +169,4 @@ createdAt: "2026-12-22"
 
 1. Blend all the ingredients until smooth.
 2. Pour into ice-block moulds, push in the sticks and freeze for about 4 hours, until solid.
-
-## Tips
-
-- Passionfruit or kiwi fruit blended in with the berries changes both the flavour and the colour.
+3. Passionfruit or kiwi fruit blended in with the berries changes both the flavour and the colour.

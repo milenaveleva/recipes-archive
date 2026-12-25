@@ -240,7 +240,4 @@ createdAt: "2026-12-22"
 5. Whisk the egg whites with a pinch of salt to stiff peaks, then fold them gently into the batter so it stays light and airy.
 6. Heat a frying pan and cook round pancakes without fat, a ladleful of batter at a time, until golden brown on both sides.
 7. Serve the pancakes with sliced banana, kiwi, mandarin segments and fresh blueberries. You can even arrange them into playful shapes for children.
-
-## Tips
-
-- This batter also works very well for waffles.
+8. This batter also works very well for waffles.

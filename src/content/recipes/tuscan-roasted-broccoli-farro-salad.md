@@ -241,8 +241,5 @@ createdAt: "2026-11-14"
 5. In a small bowl, mix the remaining 2 tablespoons of extra virgin olive oil, the freshly squeezed juice and finely grated zest of the organic lemon, the finely crushed garlic, and a pinch of salt and ground black pepper.
 6. **Assembly and serving:** In a spacious mixing bowl, toss the lukewarm or room-temperature cooked farro with the roasted broccoli florets, the sun-dried tomatoes cut into strips and the fresh rocket.
 7. Drizzle with the lemon-garlic dressing and toss gently so the flavours coat every grain. Divide between two deep plates and top with the toasted sliced almonds and shaved Parmesan. Eat immediately, while fresh!
-
-## Tips
-
-- The farro can be cooked ahead and keeps in the fridge for 2-3 days, so this salad is a perfect choice for meal-prep lunches or office lunch boxes.
-- If you want even more piquant Italian flavours, add half a teaspoon of dried oregano or chilli flakes to the dressing!
+8. The farro can be cooked ahead and keeps in the fridge for 2-3 days, so this salad is a perfect choice for meal-prep lunches or office lunch boxes.
+9. If you want even more piquant Italian flavours, add half a teaspoon of dried oregano or chilli flakes to the dressing!

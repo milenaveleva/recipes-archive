@@ -213,7 +213,4 @@ updatedAt: "2026-12-22"
 2. Push a wooden stick into the top of each apple.
 3. Turn each apple in the caramel, or spread it on with a small spatula, to coat evenly.
 4. Roll the coated apples in the nuts, coconut and mulberries and serve straight away.
-
-## Tips
-
-- ½ tsp alcohol-free vanilla extract can replace the vanilla bean; pecans work in place of almonds.
+5. ½ tsp alcohol-free vanilla extract can replace the vanilla bean; pecans work in place of almonds.

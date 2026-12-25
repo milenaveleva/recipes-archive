@@ -259,8 +259,5 @@ createdAt: "2026-12-22"
 3. Divide the hot, soft polenta between two bowls and crumble the sheep's curd over it so it melts into the polenta in the heat. Spoon over the remaining sour cream.
 4. Heat the olive oil in a frying pan and carefully crack in the 2 eggs. Fry over medium heat for 2–3 minutes until the whites have set but the yolks are still runny. Sprinkle the tops with a touch of salt and paprika to taste.
 5. Place the fried eggs on top of the polenta, scatter with the finely sliced spring onion and serve straight away, piping hot.
-
-## Tips
-
-- For an even silkier texture, soak the cornmeal in the milk for 10 minutes before cooking, so it cooks more evenly and faster.
-- For a heartier topping, fry some oyster mushrooms with smoked paprika in a little olive oil and pile them on top.
+6. For an even silkier texture, soak the cornmeal in the milk for 10 minutes before cooking, so it cooks more evenly and faster.
+7. For a heartier topping, fry some oyster mushrooms with smoked paprika in a little olive oil and pile them on top.

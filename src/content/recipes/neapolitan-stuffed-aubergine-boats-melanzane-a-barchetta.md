@@ -267,8 +267,5 @@ createdAt: "2026-12-22"
 5. Blot the moisture from the aubergine boats with kitchen paper and place them in a lined baking dish. Spoon the filling evenly into the boats, pressing it down lightly.
 6. In a small bowl, mix the remaining breadcrumbs with the grated Parmesan and sprinkle it over the stuffed aubergines. Drizzle with the remaining olive oil.
 7. Bake at 190 °C for about 30–35 minutes until the aubergine skins are soft, the filling is piping hot and the Parmesan crumb is crisp and golden. Scatter with the reserved basil before serving.
-
-## Tips
-
-- For an even richer filling, grate a little smoked provolone or caciocavallo into it alongside the Parmesan.
-- Also excellent cold or at room temperature as a Mediterranean antipasto the next day.
+8. For an even richer filling, grate a little smoked provolone or caciocavallo into it alongside the Parmesan.
+9. Also excellent cold or at room temperature as a Mediterranean antipasto the next day.

@@ -144,7 +144,4 @@ updatedAt: "2026-12-22"
 1. Blend the water and cranberries until the berries are completely broken up.
 2. Pour through a fine sieve or nut-milk bag into a bowl.
 3. Whisk in the lime juice and honey until the honey dissolves, then pour into glasses.
-
-## Tips
-
-- Frozen cranberries work too: thaw them first and use half the amount.
+4. Frozen cranberries work too: thaw them first and use half the amount.

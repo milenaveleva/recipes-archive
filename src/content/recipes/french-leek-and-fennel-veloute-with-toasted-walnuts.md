@@ -228,8 +228,5 @@ createdAt: "2026-12-22"
 3. Pour in 100 ml of the broth and the lemon juice and simmer for 2–3 minutes. Add the remaining hot vegetable broth, season with salt and pepper, cover and simmer gently over low heat for 15 minutes.
 4. When the vegetables are completely soft, take the pot off the heat and blend the soup with a stick blender until velvety smooth. Stir in the plant-based cream, return to the heat and bring back to a simmer for a minute.
 5. Toast the roughly chopped walnuts in a dry pan until fragrant. Ladle the hot soup into deep plates, scatter with the crunchy walnuts and the reserved fennel fronds, and finish with a few drops of olive oil if you like.
-
-## Tips
-
-- For an even silkier texture, pass the blended soup through a fine sieve.
-- Toast the walnuts over low to medium heat, shaking the pan, as their oils burn quickly.
+6. For an even silkier texture, pass the blended soup through a fine sieve.
+7. Toast the walnuts over low to medium heat, shaking the pan, as their oils burn quickly.

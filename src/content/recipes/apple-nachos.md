@@ -218,7 +218,4 @@ updatedAt: "2026-12-22"
 1. Blend the dates, almond milk, water and vanilla into a smooth caramel, adding a splash more water if the blender struggles.
 2. Fan the apple slices out on a platter.
 3. Dust with cinnamon, spoon over the date caramel, then scatter with walnuts and cranberries and drizzle with tahini. Serve at once.
-
-## Tips
-
-- Golden raisins can replace the cranberries, pecans the walnuts, and almond butter the tahini.
+4. Golden raisins can replace the cranberries, pecans the walnuts, and almond butter the tahini.

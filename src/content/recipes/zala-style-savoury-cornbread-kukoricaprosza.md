@@ -244,8 +244,5 @@ createdAt: "2026-12-22"
 6. Spoon the sour cream over the batter in dollops, then crumble the salty sheep cheese evenly over the top. As it bakes, the sour cream and cheese melt silkily onto the prósza and turn golden.
 7. Put the tin into the preheated oven and bake for 25–30 minutes, until the edges are golden and crisp and the middle is firm and cooked through.
 8. Take it out of the oven and rest for 5–10 minutes. Sprinkle with the sliced fresh spring onions, then cut into squares. Serve warm or lukewarm as a hearty, warming breakfast or brunch dish.
-
-## Tips
-
-- The secret of Zala corn prósza is the 10-minute rest after mixing: the cornmeal softens enough that the inside stays soft and creamy while the edges bake wonderfully crisp.
-- A little smoky flavour suits it well: scatter a few pieces of crisp-fried smoked tofu over the cheese if you like.
+9. The secret of Zala corn prósza is the 10-minute rest after mixing: the cornmeal softens enough that the inside stays soft and creamy while the edges bake wonderfully crisp.
+10. A little smoky flavour suits it well: scatter a few pieces of crisp-fried smoked tofu over the cheese if you like.

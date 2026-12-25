@@ -254,8 +254,5 @@ createdAt: "2026-12-22"
 5. Make 4 small hollows in the lecsó with a wooden spoon. Carefully crack the eggs one by one into the hollows so the yolks stay whole.
 6. Cover the pan, turn the heat to low and cook for 4–6 minutes, until the egg whites are completely set but the yolks are still pleasantly creamy and runny.
 7. Before serving, drizzle silky sour cream over the hot dish, scatter with freshly chopped parsley and serve with fresh, crusty sourdough bread for mopping up the rich juices.
-
-## Tips
-
-- If you like heat, slice a little hot pepper into the base along with the wax peppers.
-- For perfectly soft yolks, do not overcook: as soon as the whites turn white and set, take the pan off the heat.
+8. If you like heat, slice a little hot pepper into the base along with the wax peppers.
+9. For perfectly soft yolks, do not overcook: as soon as the whites turn white and set, take the pan off the heat.

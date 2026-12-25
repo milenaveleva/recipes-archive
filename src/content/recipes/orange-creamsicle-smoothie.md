@@ -160,8 +160,5 @@ updatedAt: "2026-12-22"
 1. Blend the coconut water and oranges until smooth.
 2. Add the frozen and fresh bananas and the vanilla seeds and blend again until thick and creamy.
 3. Pour into glasses and drink straight away.
-
-## Tips
-
-- Without a high-speed blender, use 1 cup of fresh orange juice instead of the whole oranges.
-- Fresh bananas in place of frozen give a thinner but still tasty smoothie.
+4. Without a high-speed blender, use 1 cup of fresh orange juice instead of the whole oranges.
+5. Fresh bananas in place of frozen give a thinner but still tasty smoothie.

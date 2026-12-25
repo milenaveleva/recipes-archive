@@ -214,8 +214,5 @@ createdAt: "2026-12-22"
 3. Place the halved plums cut side down in the hot spiced liquid. Turn the heat down low and poach the fruit at a gentle simmer for 8–10 minutes, until tender but still holding its shape.
 4. Carefully lift the plums into a bowl with a slotted spoon. Boil the remaining spiced liquid over high heat for another 5–8 minutes until it becomes a pleasantly thick, glossy syrup, remove the cinnamon sticks and cloves, then pour it back over the plums and leave to cool until lukewarm.
 5. Whip the well-chilled plant-based whipping cream with the vanilla extract and 2 teaspoons of honey until stiff. Divide the warm spiced plums between glasses or dessert bowls, drizzle generously with the ruby syrup and crown each with a spoonful of fresh vanilla whipped cream.
-
-## Tips
-
-- The dessert can be made ahead: the poached plums keep in the fridge for 2–3 days, and the flavours blend even better. Serve cold or gently reheated.
-- Instead of whipped cream, a scoop of vanilla ice cream or mascarpone cream also goes beautifully.
+6. The dessert can be made ahead: the poached plums keep in the fridge for 2–3 days, and the flavours blend even better. Serve cold or gently reheated.
+7. Instead of whipped cream, a scoop of vanilla ice cream or mascarpone cream also goes beautifully.

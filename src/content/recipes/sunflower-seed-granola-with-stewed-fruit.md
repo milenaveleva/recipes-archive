@@ -180,7 +180,4 @@ createdAt: "2026-12-22"
 3. Spread the mixture over the prepared tray and bake for 25–30 minutes at 180–185 °C until golden. Turn the granola after 10 and 20 minutes. Watch it in the last 5–10 minutes and turn again if needed. Leave to cool for at least 20 minutes after taking it out.
 4. While the granola bakes, put the forest fruits in a medium saucepan and bring to the boil. Lower the heat and cook for 8–10 minutes. Meanwhile mash the bananas with a fork, add them to the fruit and cook for another 5 minutes until it reaches the consistency you like. If it is too thick, add a little water. Leave to cool for at least 15 minutes.
 5. Serve the crunchy granola with the warm stewed fruit.
-
-## Tips
-
-- Kept in an airtight container, the granola stays crunchy for weeks.
+6. Kept in an airtight container, the granola stays crunchy for weeks.

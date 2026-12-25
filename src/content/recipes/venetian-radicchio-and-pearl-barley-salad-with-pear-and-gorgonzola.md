@@ -235,8 +235,5 @@ createdAt: "2026-12-22"
 4. Heat 2 tablespoons olive oil in a large frying pan. Add the radicchio and fry over high heat for 2 minutes until it wilts slightly but stays crisp. Pour in the balsamic vinegar and honey and toss for 1 minute until glossy and glazed, then season with salt and pepper. Take off the heat.
 5. In a large bowl, toss the lukewarm barley with the balsamic radicchio and the tasty juices left in the pan. Drizzle with the remaining tablespoon of olive oil.
 6. Divide the salad between plates or spread it on a large platter. Top with the fresh pear slices, crumble over the gorgonzola and sprinkle with the toasted walnuts. Serve lukewarm, so the cheese melts slightly into the warm grains.
-
-## Tips
-
-- The caramelised balsamic and honey soften the bitterness of the radicchio and balance it with the sweet pear.
-- Instead of gorgonzola dolce you can use a sharper gorgonzola piccante or another blue cheese for a stronger flavour.
+7. The caramelised balsamic and honey soften the bitterness of the radicchio and balance it with the sweet pear.
+8. Instead of gorgonzola dolce you can use a sharper gorgonzola piccante or another blue cheese for a stronger flavour.

@@ -236,7 +236,4 @@ createdAt: "2026-12-22"
 3. Stir in the cream and stock and let it bubble for 2 minutes, then add the chilli flakes and the teaspoon of olive oil and stir for another minute.
 4. If the sauce looks too thick, loosen it with a couple of spoonfuls of water. Stir in the parmesan, then add the pasta and toss until every piece is coated.
 5. Serve straight away with basil, spring onion greens, salt and pepper on top.
-
-## Tips
-
-- Use less chilli if you prefer a milder sauce.
+6. Use less chilli if you prefer a milder sauce.

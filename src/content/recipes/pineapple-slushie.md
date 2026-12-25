@@ -154,7 +154,4 @@ updatedAt: "2026-12-22"
 1. Put the frozen pineapple, ice, honey and pineapple juice in a high-speed blender or food processor.
 2. Start on low to break up the ice, then turn up to high and blend for 1 to 2 minutes, until slushy.
 3. Pour into glasses and serve with a straw or spoon.
-
-## Tips
-
-- Coconut water can replace the pineapple juice.
+4. Coconut water can replace the pineapple juice.

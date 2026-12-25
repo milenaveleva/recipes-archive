@@ -300,8 +300,5 @@ createdAt: "2026-12-22"
 6. Meanwhile, cook the brown basmati rice, covered, in twice its volume of lightly salted water until done, then let it rest covered for a few minutes.
 7. Turn off the heat under the curry. Taste and adjust with a pinch more salt or spice if needed, then squeeze in the lime juice for a fresh, balanced acidity.
 8. Divide the steaming rice between plates, spoon the rich carrot and lentil korma alongside, and scatter generously with the toasted almonds and fresh coriander leaves. Serve hot.
-
-## Tips
-
-- For an extra creamy result, ladle out a third of the korma at the end, blend it smooth with a stick blender and stir it back in.
-- The korma is even better the next day, once the spices have fully melded with the lentils and coconut milk.
+9. For an extra creamy result, ladle out a third of the korma at the end, blend it smooth with a stick blender and stir it back in.
+10. The korma is even better the next day, once the spices have fully melded with the lentils and coconut milk.

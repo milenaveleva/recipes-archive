@@ -233,8 +233,5 @@ createdAt: "2026-12-22"
 4. Heat the olive oil in a non-stick pan and fry the fish until golden on both sides, turning them only once and not moving or poking them in between.
 5. Once browned, take them out and put them in a hot oven on a tray for 5 minutes. Add the second batch of olive oil to the pan and let it warm until fragrant, then add the capers, the garlic, a little lemon juice, pepper and the freshly chopped herbs. You can also grate in a little lemon zest at the end.
 6. For looks, you can also sear the lemons served with the fish in a griddle pan or on the grill.
-
-## Tips
-
-- If you have a non-stick roasting tin, the fish can be cooked in the oven: heat the tin in a very hot oven, add the oil and the fish, roast at 220-250°C, and after about 5 minutes, once lightly browned, turn them and add the remaining oil and the other ingredients.
-- Brining does fish a lot of good, and is worth using in other recipes too. Any salad, vegetables (even grilled) or potatoes go well on the side.
+7. If you have a non-stick roasting tin, the fish can be cooked in the oven: heat the tin in a very hot oven, add the oil and the fish, roast at 220-250°C, and after about 5 minutes, once lightly browned, turn them and add the remaining oil and the other ingredients.
+8. Brining does fish a lot of good, and is worth using in other recipes too. Any salad, vegetables (even grilled) or potatoes go well on the side.

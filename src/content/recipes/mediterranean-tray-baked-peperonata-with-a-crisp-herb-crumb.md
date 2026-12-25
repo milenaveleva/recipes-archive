@@ -275,8 +275,5 @@ createdAt: "2026-12-22"
 4. Roast in the preheated oven at 200 °C for about 25 minutes until the vegetables are soft and the edges of the peppers begin to caramelise.
 5. Take the tray out, scatter the parmesan crumb evenly over the top, then return to the oven for another 10–12 minutes until golden and crisp.
 6. Leave the peperonata to rest for 5 minutes out of the oven, then scatter with fresh basil leaves before serving. Serve warm or lukewarm with crusty whole-grain sourdough, or as a light Mediterranean side.
-
-## Tips
-
-- Peperonata is also wonderful the next day, cold or at room temperature: the sweet roast peppers and the salty, tangy olives and capers come together even more as it rests.
-- For more heat, add a pinch of chilli flakes or dried peperoncino to the vegetables before roasting.
+7. Peperonata is also wonderful the next day, cold or at room temperature: the sweet roast peppers and the salty, tangy olives and capers come together even more as it rests.
+8. For more heat, add a pinch of chilli flakes or dried peperoncino to the vegetables before roasting.

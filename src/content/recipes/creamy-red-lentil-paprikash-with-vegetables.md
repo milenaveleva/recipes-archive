@@ -268,7 +268,4 @@ createdAt: "2026-12-22"
 5. Return to the heat, add the rinsed lentils, season with salt and pepper and pour in the rest of the broth. Bring to the boil, then lower the heat and simmer half-covered for 15–20 minutes, until the lentils and carrot are tender and the sauce has thickened slightly.
 6. Put the plant-based sour cream in a small bowl, stir in 1–2 ladles of the hot lentil sauce until smooth, then pour this back into the pot in a thin stream, stirring all the time. Simmer for another 2 minutes until creamy and silky.
 7. Take off the heat and sprinkle with finely chopped fresh parsley. Serve as a one-pot meal with fresh whole-grain bread.
-
-## Tips
-
-- Red lentils need no soaking and turn tender in just 15–20 minutes, thickening the stew naturally.
+8. Red lentils need no soaking and turn tender in just 15–20 minutes, thickening the stew naturally.

@@ -239,7 +239,4 @@ createdAt: "2026-12-22"
 1. Cook the rice following the packet instructions. Stir the first measure of honey into half of the rice vinegar, then mix it through the rice once it has cooled a little and leave it to cool completely.
 2. Whisk the soy sauce, wasabi, the second measure of honey and the remaining vinegar in a large bowl. Add the salmon, turn it gently to coat, cover and chill for at least 15 minutes.
 3. Share the rice between four bowls, spoon the salmon and its marinade on top, arrange the radish, cucumber and cabbage alongside and sprinkle with sesame seeds.
-
-## Tips
-
-- Shelled edamame, grated carrot, spring onion greens or cubes of firm tofu all make good extra toppings.
+4. Shelled edamame, grated carrot, spring onion greens or cubes of firm tofu all make good extra toppings.

@@ -236,8 +236,5 @@ createdAt: "2026-12-22"
 3. While the pasta cooks, make the fresh pesto: toast the pine nuts in a dry frying pan over low heat until golden, then leave to cool. Put the fresh basil leaves, the peeled garlic, the toasted pine nuts, the grated Parmesan, a pinch of salt and freshly ground black pepper into a food processor. Pour in the olive oil and blitz until creamy but still slightly rustic.
 4. Before draining the pasta, scoop out a small cupful (about 100 ml) of the cooking water. Drain the pasta and vegetables together, then return them to the pot or a large mixing bowl.
 5. Add the fresh pesto to the pasta and mix well, loosening with 2–3 tablespoons of the hot cooking water as needed so the sauce coats the penne silkily. Serve warm straight away, sprinkled with a little more grated Parmesan and garnished with basil leaves.
-
-## Tips
-
-- When making the pesto, make sure the processor blade does not overheat, so the basil keeps its bright green colour and fresh aroma.
-- The starch released from the potatoes makes the cooking water wonderfully silky and helps the sauce cling.
+6. When making the pesto, make sure the processor blade does not overheat, so the basil keeps its bright green colour and fresh aroma.
+7. The starch released from the potatoes makes the cooking water wonderfully silky and helps the sauce cling.

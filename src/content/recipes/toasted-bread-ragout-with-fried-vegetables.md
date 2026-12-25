@@ -250,7 +250,4 @@ createdAt: "2026-12-22"
 4. Take the pan off the heat, sprinkle with the sweet paprika and add the crushed garlic. Stir quickly so the paprika does not burn, then add 2–3 tablespoons water to make a rich, glossy coating on the fried vegetables.
 5. Return the toasted bread cubes to the pan and mix well with the spiced vegetable base so the bread takes on the Hungarian flavours and juices while staying crisp outside.
 6. Spoon the bread ragout into deep plates, sprinkle generously with fresh parsley and serve with cold, creamy sour cream. Serve straight away, hot and fresh.
-
-## Tips
-
-- It works with any leftover vegetables: celeriac, parsnip, Brussels sprouts or even roasted squash cubes can go in.
+7. It works with any leftover vegetables: celeriac, parsnip, Brussels sprouts or even roasted squash cubes can go in.

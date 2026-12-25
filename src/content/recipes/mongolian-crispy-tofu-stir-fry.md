@@ -265,8 +265,5 @@ createdAt: "2026-12-22"
 5. Add the grated garlic and ginger to the hot wok and fry for 30 seconds until fragrant. Add the pepper strips and the cut spring onions and stir-fry over high heat, shaking the pan, for another 2 minutes so they stay crunchy.
 6. Pour the prepared sauce over the vegetables and bring to the boil until it turns into a thick glaze (about 1 minute). Toss the crisp tofu back into the sauce so that the glossy glaze coats every piece.
 7. Serve straight away piled on the warm jasmine rice, sprinkled with toasted sesame seeds and the reserved fresh spring onion greens.
-
-## Tips
-
-- The secret of the crispiest tofu is thorough pressing: do not skip drying it with paper towels before coating it in cornflour.
-- Add a teaspoon of chilli flakes or fresh chilli to the sauce if you like it hotter.
+8. The secret of the crispiest tofu is thorough pressing: do not skip drying it with paper towels before coating it in cornflour.
+9. Add a teaspoon of chilli flakes or fresh chilli to the sauce if you like it hotter.

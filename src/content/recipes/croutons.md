@@ -124,9 +124,6 @@ createdAt: "2026-12-22"
 1. Heat the oven to 170 °C and line a baking tray with baking paper.
 2. Spread the bread cubes over the tray in one layer, drizzle with the oil and turn them so every side is lightly coated.
 3. Bake for about 10 minutes, stirring them around halfway, until evenly golden and crisp.
-
-## Tips
-
-- Bread a few days old is easier to cut neatly; use a very sharp knife.
-- For pan-fried croutons, fry them a handful at a time in hot oil for about 3 minutes, turning constantly, then drain well on paper towel.
-- Once completely cold they keep in an airtight jar lined with paper towel. Herbs or spices can be sprinkled over before baking.
+4. Bread a few days old is easier to cut neatly; use a very sharp knife.
+5. For pan-fried croutons, fry them a handful at a time in hot oil for about 3 minutes, turning constantly, then drain well on paper towel.
+6. Once completely cold they keep in an airtight jar lined with paper towel. Herbs or spices can be sprinkled over before baking.

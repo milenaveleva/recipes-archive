@@ -146,8 +146,5 @@ createdAt: "2026-12-22"
 
 1. Thaw the chestnut purée, then work it together with the ground oats and the plum purée. Shape the mixture into balls, then roll them in desiccated coconut.
 2. Important: if you offer these to a baby under 2-3 years, make balls of 5-6 cm diameter that they can bite from but cannot put in their mouth whole, as small balls are a choking hazard.
-
-## Tips
-
-- Suitable for babies under one year too.
-- Makes 20 balls; a serving is 2.
+3. Suitable for babies under one year too.
+4. Makes 20 balls; a serving is 2.

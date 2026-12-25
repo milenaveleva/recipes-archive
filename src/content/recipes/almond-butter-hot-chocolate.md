@@ -173,7 +173,4 @@ createdAt: "2026-12-22"
 1. Warm the almond milk gently in a small pan until steaming.
 2. Pour it into a blender with the cocoa, almond butter, honey, cinnamon and vanilla, or combine everything in a tall jug and use a stick blender.
 3. Blend until smooth and foamy, holding the lid down under a folded tea towel, since hot liquids push up as they blend. Pour into a mug.
-
-## Tips
-
-- For a whipped topping, chill a can of full-fat coconut milk overnight, scoop off the thick layer of cream and whisk it until fluffy.
+4. For a whipped topping, chill a can of full-fat coconut milk overnight, scoop off the thick layer of cream and whisk it until fluffy.

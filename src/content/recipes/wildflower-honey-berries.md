@@ -160,7 +160,4 @@ updatedAt: "2026-12-22"
 
 1. Put all the berries in a bowl, drizzle over the honey and fold gently until glossy.
 2. Serve straight away.
-
-## Tips
-
-- Ordinary blueberries work if wild ones are hard to find.
+3. Ordinary blueberries work if wild ones are hard to find.

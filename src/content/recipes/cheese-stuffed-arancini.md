@@ -236,7 +236,4 @@ createdAt: "2026-12-22"
 4. Set out three bowls: one with the flour, one with the beaten eggs and one with the breadcrumbs. Roll the balls first in the flour, then in the egg, and finally in the breadcrumbs.
 5. Heat plenty of oil in a deep frying pan or saucepan. When the oil is hot, fry the balls over medium heat for 2-3 minutes until golden brown and crisp on all sides.
 6. Lift the balls onto paper towels to absorb the excess oil. Serve hot with your favourite dip, such as marinara sauce.
-
-## Tips
-
-- Shape the rice with wet hands so it sticks less. For a more intense flavour, mix finely chopped sun-dried tomatoes into the rice.
+7. Shape the rice with wet hands so it sticks less. For a more intense flavour, mix finely chopped sun-dried tomatoes into the rice.

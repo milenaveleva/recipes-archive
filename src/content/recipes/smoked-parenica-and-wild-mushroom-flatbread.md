@@ -282,8 +282,5 @@ createdAt: "2026-12-22"
 7. Spread the dough with the garlic sour cream. Scatter the seared mushrooms and the onion evenly on top, then cover generously with the strips of smoked parenica.
 8. Bake in the hot oven for 15–18 minutes, until the base and edges are crisp and golden and the cheese has melted and browned.
 9. Take out of the oven, sprinkle with a few fresh thyme leaves, rest for 3–4 minutes, then cut into rustic wedges and serve hot.
-
-## Tips
-
-- Smoked parenica melts beautifully into strings while baking and gives the mushrooms an intense smoky aroma.
-- For heat, slice a little fresh hot pepper over the top before serving.
+10. Smoked parenica melts beautifully into strings while baking and gives the mushrooms an intense smoky aroma.
+11. For heat, slice a little fresh hot pepper over the top before serving.

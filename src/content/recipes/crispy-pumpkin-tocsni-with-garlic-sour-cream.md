@@ -249,8 +249,5 @@ createdAt: "2026-12-22"
 6. Heat a finger-deep layer of sunflower oil in a heavy frying pan until medium-hot.
 7. Drop spoonfuls of the pumpkin mixture into the hot oil, flatten them into 1–1.5 cm thick fritters and fry for 3–4 minutes on each side until golden brown and crisp.
 8. Lift the fritters onto kitchen paper to drain off excess fat. Serve hot straight away, drizzled with the cold garlic sour cream and garnished with the remaining parsley.
-
-## Tips
-
-- The key to crisp tócsni is squeezing the grated vegetables thoroughly: drier ingredients guarantee a perfectly crisp crust.
-- For a heartier version, mix 50 g grated smoked cheese or trappista into the batter before frying.
+9. The key to crisp tócsni is squeezing the grated vegetables thoroughly: drier ingredients guarantee a perfectly crisp crust.
+10. For a heartier version, mix 50 g grated smoked cheese or trappista into the batter before frying.

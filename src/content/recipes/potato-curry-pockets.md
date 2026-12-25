@@ -290,7 +290,4 @@ updatedAt: "2026-12-22"
 3. Steam the cauliflower until tender, then mix it with the peas, cumin, coriander, turmeric, curry powder, fresh cilantro, salt, pepper and lemon juice.
 4. Roll a portion of dough into a ball, press a hollow into the middle, spoon in about a tablespoon of filling and close the dough around it, smoothing any cracks. Repeat with the rest.
 5. Cook the pockets in a non-stick pan over medium-low heat for 5–10 minutes per side until browned and crisp.
-
-## Tips
-
-- For extra crunch, finish them in a 180°C (350°F) oven for 20 minutes.
+6. For extra crunch, finish them in a 180°C (350°F) oven for 20 minutes.

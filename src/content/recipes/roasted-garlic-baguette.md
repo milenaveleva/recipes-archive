@@ -215,7 +215,4 @@ createdAt: "2026-12-22"
 5. Cut into the baguette every 2–3 cm without cutting all the way through, so the base stays in one piece. Fill the cuts with the garlic spread and brush the rest over the top of the baguette.
 6. Put the baguette on a baking tray lined with baking paper and bake for 10–12 minutes at 185–190 °C, until golden and crisp.
 7. Serve warm.
-
-## Tips
-
-- If you are short of time, skip roasting the garlic and use more fresh garlic and a little extra olive oil. In wild garlic season you can make it with wild garlic pesto too.
+8. If you are short of time, skip roasting the garlic and use more fresh garlic and a little extra olive oil. In wild garlic season you can make it with wild garlic pesto too.

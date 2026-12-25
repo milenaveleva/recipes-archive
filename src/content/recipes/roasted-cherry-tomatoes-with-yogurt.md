@@ -265,7 +265,4 @@ createdAt: "2026-12-22"
 1. Preheat the oven to 195–200 °C and get an ovenproof dish of at least 20 cm × 25 cm ready.
 2. Put the cherry tomatoes and the unpeeled garlic cloves in the dish. In a small bowl, mix the olive oil, oregano, thyme, honey, lemon zest and juice, salt and pepper. Pour the mixture over the tomatoes and garlic, toss, then roast for 20–22 minutes in the preheated oven.
 3. Divide the Greek yogurt between two bowls and pile the roasted tomatoes on top. Squeeze the roasted garlic cloves out of their skins (3 cloves per bowl), then drizzle the bowls with the spiced juices left in the dish. Garnish with fresh basil and oregano and serve.
-
-## Tips
-
-- The creamy texture and sweetish flavour of roasted garlic go wonderfully with the yogurt, so do not leave it out!
+4. The creamy texture and sweetish flavour of roasted garlic go wonderfully with the yogurt, so do not leave it out!

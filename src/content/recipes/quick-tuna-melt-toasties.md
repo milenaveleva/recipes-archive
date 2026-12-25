@@ -228,7 +228,4 @@ createdAt: "2026-12-22"
 2. Drain the tuna and put it in a medium bowl. Mix in the cream cheese, Dijon mustard, grated Edam, thawed spinach and sweetcorn. Season with salt and pepper and mix well. Wash the tomato and cut it into thin slices.
 3. Divide the tuna cream between 4 slices of bread. Place 1-2 tomato slices on each, then cover with the remaining 4 slices of bread.
 4. Put the sandwiches in the grill and toast for 2-3 minutes until the bread is crisp and the cheese has melted. Serve immediately.
-
-## Tips
-
-- If you do not have a contact grill, you can make them in a frying pan: toast both sides golden in a little olive oil, pressing the sandwiches down with a heavy lid.
+5. If you do not have a contact grill, you can make them in a frying pan: toast both sides golden in a little olive oil, pressing the sandwiches down with a heavy lid.

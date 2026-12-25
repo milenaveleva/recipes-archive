@@ -254,7 +254,4 @@ createdAt: "2026-12-22"
 5. Bake for about 50 minutes, until golden and a skewer comes out clean.
 6. Scatter over the cheese and bake for 10 minutes more, until melted and browned.
 7. Cut into 6 pieces and serve with a drizzle of balsamic glaze.
-
-## Tips
-
-- Check the balsamic glaze label for honey or other high-FODMAP additions.
+8. Check the balsamic glaze label for honey or other high-FODMAP additions.

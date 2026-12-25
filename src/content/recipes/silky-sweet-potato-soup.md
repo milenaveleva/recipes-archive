@@ -207,8 +207,5 @@ updatedAt: "2026-12-22"
 1. Steam the sweet potato, onion, garlic and ginger together until very soft, about 45 minutes.
 2. While everything is hot, tip it into a blender with 240 ml of the water from the steamer and blend until velvety. Add a little more of the water if you want it thinner.
 3. Season with a pinch of cinnamon, salt and pepper and finish with chopped rosemary.
-
-## Tips
-
-- Nutmeg or cardamom can stand in for the cinnamon, and thyme or parsley for the rosemary.
-- A spoonful of coconut or cashew cream on top makes it richer.
+4. Nutmeg or cardamom can stand in for the cinnamon, and thyme or parsley for the rosemary.
+5. A spoonful of coconut or cashew cream on top makes it richer.

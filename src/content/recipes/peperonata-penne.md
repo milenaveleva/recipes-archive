@@ -254,8 +254,5 @@ createdAt: "2026-12-22"
 5. When the peppers are soft, stir in the olives and capers and cook together for 2 more minutes. Add about 50 ml of the pasta water to make a silky sauce.
 6. Tip the drained hot penne straight into the pepper ragout. Add the basil leaves, torn by hand, and a little more pasta water if needed. Toss over the heat for 1–2 minutes so the sauce coats every piece.
 7. Serve straight away in deep plates, topped with plenty of freshly grated parmesan and a few extra basil leaves.
-
-## Tips
-
-- The peperonata tastes even better if the peppers caramelise slowly over gentle heat, which brings out their natural sweetness.
-- For a vegan version, leave out the parmesan or use toasted pine nuts or a vegan cheese.
+8. The peperonata tastes even better if the peppers caramelise slowly over gentle heat, which brings out their natural sweetness.
+9. For a vegan version, leave out the parmesan or use toasted pine nuts or a vegan cheese.

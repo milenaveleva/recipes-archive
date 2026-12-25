@@ -182,7 +182,4 @@ createdAt: "2026-12-22"
 1. Take the fish out of the fridge an hour before cooking so it comes to room temperature.
 2. Clean the sea bream, then make a few shallow cuts in the skin. Peel and crush the garlic and mix it with the olive oil. Season the fish inside and out with salt and pepper, then brush with the garlic oil so it gets into the cuts too.
 3. Heat the grill and place the fish on the rack. Grill for about 8 minutes on each side, until the flesh flakes and the skin is crisp. Serve with fresh lemon juice squeezed over.
-
-## Tips
-
-- Don't move the fish too often on the grill: wait until the skin releases from the rack on its own, and it won't stick.
+4. Don't move the fish too often on the grill: wait until the skin releases from the rack on its own, and it won't stick.

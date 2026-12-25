@@ -282,8 +282,5 @@ updatedAt: "2026-12-22"
 3. Meanwhile mix the avocado, tomato, onion, cilantro and jalapeño in a bowl with the lime juice.
 4. For the sauce, blend the cashews, olive oil, garlic, lemon juice and salt with the water until smooth, adding a little more water for a thinner drizzle.
 5. Pile the potatoes on a platter, spoon the salsa over, drizzle with the cashew sauce and finish with the remaining salt.
-
-## Tips
-
-- The sauce quantities make a small batch for this dish; scale them up fourfold for a jar to use on other meals.
-- Peeled, sliced potatoes keep for up to three days in the fridge under cold water; change the water daily.
+6. The sauce quantities make a small batch for this dish; scale them up fourfold for a jar to use on other meals.
+7. Peeled, sliced potatoes keep for up to three days in the fridge under cold water; change the water daily.

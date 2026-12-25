@@ -225,9 +225,6 @@ updatedAt: "2026-12-22"
 2. Open the can and scoop the thick, set cream into a bowl, leaving the watery liquid behind. Add the honey and vanilla and whip with a hand or stand mixer until light and fluffy.
 3. Blend the bananas, almond milk, spirulina, vanilla powder, honey and mint on high until smooth and thick. Taste and add a little more honey if needed.
 4. Pour into two glasses, top each with a cloud of coconut cream and a cherry, and serve.
-
-## Tips
-
-- Coconut water makes a lighter shake than almond milk.
-- ½ tsp alcohol-free peppermint extract can replace the fresh mint.
-- Skip the coconut cream for a lower-fat shake.
+5. Coconut water makes a lighter shake than almond milk.
+6. ½ tsp alcohol-free peppermint extract can replace the fresh mint.
+7. Skip the coconut cream for a lower-fat shake.

@@ -244,8 +244,5 @@ createdAt: "2026-12-22"
 4. In a small bowl, whisk the remaining olive oil with the honey, the lemon juice and grated zest, and the rest of the salt and pepper into a silky dressing.
 5. In a large bowl, toss the warm bulgur, the roasted carrots and the fresh rocket with the lemon and honey dressing.
 6. Serve the salad in deep plates, spoon plenty of fresh ricotta on top and scatter with the toasted pumpkin seeds.
-
-## Tips
-
-- Season the carrots with a pinch of ground cumin or chilli flakes before roasting for a spicier kick.
-- The salad also makes a great packed lunch the next day; add the ricotta and the crunchy pumpkin seeds just before eating.
+7. Season the carrots with a pinch of ground cumin or chilli flakes before roasting for a spicier kick.
+8. The salad also makes a great packed lunch the next day; add the ricotta and the crunchy pumpkin seeds just before eating.

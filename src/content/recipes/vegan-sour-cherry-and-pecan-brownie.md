@@ -203,7 +203,4 @@ createdAt: "2026-12-22"
 4. Add the egg replacer (mixed with water as the packet directs), the honey and the melted chocolate mixture to the dry ingredients and work everything together well.
 5. Finally, fold in the roughly chopped pecans and the drained sour cherries.
 6. Pour the batter into the prepared tin and bake for 25–30 minutes. Take care not to overbake: the centre should stay fudgy.
-
-## Tips
-
-- Leave to cool completely before serving so it slices neatly.
+7. Leave to cool completely before serving so it slices neatly.

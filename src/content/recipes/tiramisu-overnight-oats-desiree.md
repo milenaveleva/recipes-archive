@@ -201,7 +201,4 @@ createdAt: "2026-12-22"
 1. Combine the oats, hemp seeds, cocoa and instant coffee in a jar of about 500 ml.
 2. Add the almond milk, honey and vanilla, stir, close the jar and chill for 4–8 hours.
 3. Spoon the coconut yoghurt over the top and finish with a light dusting of cocoa.
-
-## Tips
-
-- Kept closed in the fridge, the jar lasts up to 4 days.
+4. Kept closed in the fridge, the jar lasts up to 4 days.

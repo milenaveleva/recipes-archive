@@ -267,8 +267,5 @@ updatedAt: "2026-12-22"
 1. Toss the parsley, cilantro, spinach, kale, arugula, lettuce, peas, cucumber and sprouts together in a large bowl.
 2. Blend the orange juice, lemon juice, honey, rosemary and cayenne until smooth, then pour through a fine sieve.
 3. Pour the dressing over the greens, toss lightly and serve at once.
-
-## Tips
-
-- Steam the peas briefly if you prefer them softer.
-- Microgreens work in place of the sprouts.
+4. Steam the peas briefly if you prefer them softer.
+5. Microgreens work in place of the sprouts.

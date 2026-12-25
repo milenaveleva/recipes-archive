@@ -287,8 +287,5 @@ createdAt: "2026-12-22"
 6. Pour in the chopped tomatoes and add the salt. Stir and simmer for 5 minutes until the tomato sauce thickens slightly into a creamy base.
 7. Add the drained chickpeas and the fried, crunchy peppers and onion to the sauce. Toss over low heat for 4–5 minutes so the flavours come together while the peppers stay crisp.
 8. Serve the hot, fragrant chickpea curry with the freshly steamed rice, generously sprinkled with roughly chopped fresh coriander.
-
-## Tips
-
-- If you like it spicy, add a pinch of chilli flakes or a thinly sliced fresh green chilli when frying the spices.
-- Crunchy vegetables are the essence of the kadai style: fry the peppers only briefly over high heat so they keep their sweet, fresh crunch in the rich sauce.
+9. If you like it spicy, add a pinch of chilli flakes or a thinly sliced fresh green chilli when frying the spices.
+10. Crunchy vegetables are the essence of the kadai style: fry the peppers only briefly over high heat so they keep their sweet, fresh crunch in the rich sauce.

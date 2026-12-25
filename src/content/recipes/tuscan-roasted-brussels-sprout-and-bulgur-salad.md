@@ -272,8 +272,5 @@ createdAt: "2026-12-22"
 4. In a small bowl, whisk the remaining 2 tablespoons of olive oil with the balsamic vinegar, the honey and a pinch of salt and pepper into a silky dressing.
 5. In a large bowl, toss the warm bulgur with the caramelised sprouts, the sun-dried tomatoes cut into strips and half of the arugula. Pour over the honey-balsamic dressing and mix well.
 6. Divide the salad between plates, top with the remaining arugula, sprinkle with the toasted walnuts and finish generously with shaved Parmesan. Serve warm or at room temperature.
-
-## Tips
-
-- Brussels sprouts taste best when the cut side is left to brown in the pan rather than steamed: the caramelised layer gives the salad a deep, nutty flavour.
-- The salad is excellent the next day as a cold lunch, as the bulgur soaks up the dressing.
+7. Brussels sprouts taste best when the cut side is left to brown in the pan rather than steamed: the caramelised layer gives the salad a deep, nutty flavour.
+8. The salad is excellent the next day as a cold lunch, as the bulgur soaks up the dressing.

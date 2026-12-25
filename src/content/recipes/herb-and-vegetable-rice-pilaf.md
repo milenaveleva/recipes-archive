@@ -271,8 +271,5 @@ createdAt: "2026-12-22"
 4. Cover tightly and either bake at 180 °C (160 °C fan) or cook on the lowest heat on the hob for about 40 minutes, until the rice is tender and the liquid absorbed.
 5. Leave the pan covered off the heat for 15 minutes.
 6. Fluff the rice with a fork and fold through the basil and chives. Serve with a spoonful of yoghurt and a squeeze of lemon.
-
-## Tips
-
-- Check the curry powder contains no onion or garlic.
-- Any other vegetables you have, such as carrot or leek greens, can go in with the eggplant.
+7. Check the curry powder contains no onion or garlic.
+8. Any other vegetables you have, such as carrot or leek greens, can go in with the eggplant.

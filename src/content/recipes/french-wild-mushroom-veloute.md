@@ -256,8 +256,5 @@ createdAt: "2026-12-22"
 6. Take the thyme sprigs out of the soup. Blend the soup with a stick blender until completely silky and velvety. Pour in the cream, bring briefly to the boil once more and adjust the seasoning if needed.
 7. In a small frying pan, heat the remaining olive oil, then fry the reserved mushroom slices for 2–3 minutes until crisp and golden.
 8. Ladle the hot, silky velouté into deep plates, garnish with the fried mushroom slices, a few drops of olive oil and fresh thyme leaves. Serve warm with a crusty baguette.
-
-## Tips
-
-- For an even more intense wild mushroom flavour, use a mix of porcini, shiitake or chanterelles.
-- Before serving you can drizzle the velouté with a few drops of white truffle oil for a more luxurious French bistro experience.
+9. For an even more intense wild mushroom flavour, use a mix of porcini, shiitake or chanterelles.
+10. Before serving you can drizzle the velouté with a few drops of white truffle oil for a more luxurious French bistro experience.

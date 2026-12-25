@@ -277,8 +277,5 @@ updatedAt: "2026-12-22"
 1. Put the asparagus, spinach, tomatoes, garlic, lemon juice, cilantro, basil, honey and cayenne in a food processor.
 2. Process for 2–3 minutes, scraping down the sides, until creamy with a little texture left.
 3. Serve with the vegetables and lettuce for dipping, or chill until needed.
-
-## Tips
-
-- A blender works too, though the dip comes out smoother.
-- It also makes a chilled soup, or a filling for halved bell peppers, hollowed tomatoes or baked potatoes.
+4. A blender works too, though the dip comes out smoother.
+5. It also makes a chilled soup, or a filling for halved bell peppers, hollowed tomatoes or baked potatoes.

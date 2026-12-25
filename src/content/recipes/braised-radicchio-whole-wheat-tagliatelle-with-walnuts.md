@@ -231,8 +231,5 @@ createdAt: "2026-11-14"
 8. Tip the drained pasta straight onto the braised radicchio. Add the remaining extra virgin olive oil and half of the reserved cooking water and, over lively heat, stir and toss continuously for 1-2 minutes until it emulsifies into a silky sauce.
 9. Take off the heat, stir in two thirds of the freshly grated Parmesan, taste and, if needed, season with another pinch of pepper.
 10. Pile onto plates, sprinkle with the coarsely chopped fragrant toasted walnuts and the remaining grated Parmesan, and serve immediately, piping hot.
-
-## Tips
-
-- The pasta cooking water is a treasure: its starch forms a perfect, glossy emulsion with the olive oil and broth reduction that coats the long noodles beautifully.
-- If you want to tone down the radicchio's slightly bitter taste even more, soak the strips in cold water for 5 minutes after cutting, then drain thoroughly before frying.
+11. The pasta cooking water is a treasure: its starch forms a perfect, glossy emulsion with the olive oil and broth reduction that coats the long noodles beautifully.
+12. If you want to tone down the radicchio's slightly bitter taste even more, soak the strips in cold water for 5 minutes after cutting, then drain thoroughly before frying.

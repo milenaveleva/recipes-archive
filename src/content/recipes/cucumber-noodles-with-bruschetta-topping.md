@@ -208,7 +208,4 @@ updatedAt: "2026-12-22"
 1. Spiralise the cucumber, or shave it into ribbons with a peeler, and pile it into a bowl.
 2. Stir together the tomatoes, garlic, basil, red onion, pepper flakes, lemon juice and honey.
 3. Spoon the tomato mixture over the cucumber and eat right away.
-
-## Tips
-
-- Any cucumber can be used; peel thick-skinned ones first for neater noodles.
+4. Any cucumber can be used; peel thick-skinned ones first for neater noodles.

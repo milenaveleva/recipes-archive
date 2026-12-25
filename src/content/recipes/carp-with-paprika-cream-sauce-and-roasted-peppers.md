@@ -228,8 +228,5 @@ createdAt: "2026-12-22"
 4. Heat the 4.5 tablespoons of olive oil in a frying pan over medium heat and fry the fillets for 1 minute on each side. Transfer them to an ovenproof dish and finish them in the 180 °C oven for 7 minutes.
 5. Finely chop the onion. Heat the remaining 2 tablespoons of olive oil in a frying pan over medium heat, add the onion and fry for 1.5 minutes, stirring constantly. Turn down the heat, add the remaining teaspoon of paprika and fry for another half minute with the onion.
 6. Pour in the cream, bring to the boil, then turn the heat to the lowest setting and cook for 2 minutes. Strain the sauce through a fine sieve into a small pan, season with salt and stir. To serve, spoon the sauce over the roasted peppers and the fish.
-
-## Tips
-
-- A few drops of lemon juice lift the sauce.
-- Roast potatoes go well on the side.
+7. A few drops of lemon juice lift the sauce.
+8. Roast potatoes go well on the side.

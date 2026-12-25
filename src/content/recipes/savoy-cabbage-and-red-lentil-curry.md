@@ -295,8 +295,5 @@ createdAt: "2026-12-22"
 4. Add the shredded savoy cabbage and cook for 2–3 minutes until it wilts a little. Add the rinsed lentils, the chopped tomatoes, the coconut milk and 150 ml water. Season with 1 tsp salt.
 5. Bring the curry to the boil, then lower the heat to medium-low. Cover and simmer for 15–18 minutes, stirring now and then, until the lentils are soft and the sauce has thickened to a creamy consistency.
 6. Serve the hot, creamy curry with the basmati rice, scattered generously with roughly chopped fresh coriander and a squeeze of fresh lime juice.
-
-## Tips
-
-- For extra substance, top with cashews or flaked almonds toasted in a dry pan.
-- The curry tastes even better the next day once the flavours have mingled. It keeps for 3–4 days in an airtight container in the fridge.
+7. For extra substance, top with cashews or flaked almonds toasted in a dry pan.
+8. The curry tastes even better the next day once the flavours have mingled. It keeps for 3–4 days in an airtight container in the fridge.

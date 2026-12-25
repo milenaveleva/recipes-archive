@@ -147,7 +147,4 @@ updatedAt: "2026-12-22"
 1. Put the mint leaves in a tall jug and fill it with the water.
 2. Leave it to steep for at least 2 hours, or overnight in the fridge for the strongest flavor.
 3. Stir in lemon juice and honey if you like, and pour over the leaves into glasses.
-
-## Tips
-
-- Top the jug up with up to another litre of water for a lighter mint flavor.
+4. Top the jug up with up to another litre of water for a lighter mint flavor.

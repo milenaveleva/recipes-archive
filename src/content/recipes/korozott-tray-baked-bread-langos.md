@@ -292,8 +292,5 @@ createdAt: "2026-12-22"
 7. Spread the körözött evenly over the dough, scatter over the onion slices, then cover everything with the grated trappista cheese.
 8. Bake in an oven preheated to 220 °C (top and bottom heat if possible) for 18–22 minutes, until the edges of the dough are golden and the cheese on top has melted and browned.
 9. Let it cool for 3–4 minutes out of the oven, sprinkle generously with the chopped chives, cut into neat squares and serve warm.
-
-## Tips
-
-- Adjust the seasoning of the körözött to taste: for more heat, add a pinch of hot paprika or a little crumbled marjoram.
-- The dough can also rise slowly in the fridge, in a closed container, for up to 24 hours, which gives it an even deeper flavour and a crisper, bubblier texture when baked.
+10. Adjust the seasoning of the körözött to taste: for more heat, add a pinch of hot paprika or a little crumbled marjoram.
+11. The dough can also rise slowly in the fridge, in a closed container, for up to 24 hours, which gives it an even deeper flavour and a crisper, bubblier texture when baked.

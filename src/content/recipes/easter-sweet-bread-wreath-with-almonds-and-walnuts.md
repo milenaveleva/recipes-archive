@@ -253,8 +253,5 @@ createdAt: "2026-12-22"
 8. Brush the wreath with the egg white, then scatter over the sliced almonds and the roughly broken walnuts.
 9. Bake in an oven preheated to 180 °C for about 40 minutes until golden brown.
 10. Let the wreath cool completely, then decorate it with a pretty ribbon for festive serving.
-
-## Tips
-
-- The dough is best when every ingredient is at room temperature when you start.
-- For a richer flavour, soak the raisins in a little orange juice before baking.
+11. The dough is best when every ingredient is at room temperature when you start.
+12. For a richer flavour, soak the raisins in a little orange juice before baking.

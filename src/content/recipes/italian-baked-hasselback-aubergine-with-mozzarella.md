@@ -239,8 +239,5 @@ createdAt: "2026-12-22"
 6. Brush the stuffed aubergine fans thoroughly with the seasoned garlic-oregano oil, making sure some gets between the slices.
 7. Sprinkle the tops with the finely grated Parmesan. Bake at 200 °C for 30–35 minutes, until the aubergine is meltingly soft, the mozzarella has melted and the Parmesan is golden.
 8. Take out of the oven and leave to rest for 5 minutes. Scatter generously with fresh basil leaves before serving, with whole-wheat sourdough or ciabatta alongside.
-
-## Tips
-
-- Medium-sized, straight aubergines make the neatest fans.
-- For extra bite, tuck a few black olives or capers between the slices with the tomato and mozzarella.
+9. Medium-sized, straight aubergines make the neatest fans.
+10. For extra bite, tuck a few black olives or capers between the slices with the tomato and mozzarella.

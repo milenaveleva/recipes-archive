@@ -268,7 +268,4 @@ createdAt: "2026-12-22"
 6. Pour the quark filling into the tin and arrange the pear slices on top in a fan.
 7. Bake on the bottom shelf for about 75–80 minutes. If it browns too fast, cover with foil. For the last stretch you can switch to bottom heat only.
 8. Let it cool completely in the tin on a rack. It may still wobble after baking, but it firms up as it cools.
-
-## Tips
-
-- For the best result use a full-fat, crumbly quark, pushed through a sieve first for an even creamier filling.
+9. For the best result use a full-fat, crumbly quark, pushed through a sieve first for an even creamier filling.

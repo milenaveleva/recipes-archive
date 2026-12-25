@@ -280,7 +280,4 @@ createdAt: "2026-12-22"
 3. For the pesto, put the rocket, garlic, spinach, the remaining Parmesan, the pecorino, the basil and most of the olive oil in a food processor. Blend until creamy, then spread a thick layer on the bread.
 4. Place the burrata on top of the pesto and sprinkle with pine nuts toasted until fragrant in a dry frying pan.
 5. Finally drizzle with a little more olive oil, garnish with pan-roasted cherry tomatoes and grate over a little more Parmesan.
-
-## Tips
-
-- Toast the pine nuts over very low heat, as they can burn in moments!
+6. Toast the pine nuts over very low heat, as they can burn in moments!

@@ -237,7 +237,4 @@ updatedAt: "2026-12-22"
 3. Peel them, grate on the coarse side of a box grater into a bowl and mix in the herbs.
 4. Scoop up tablespoons of the mixture and shape each into a small cylinder. Set them on a parchment-lined sheet and bake for 40–45 minutes, turning halfway, until browned; for extra crunch, raise the heat to 200°C (400°F) for the last 10 minutes. Let them cool for 5–10 minutes.
 5. Whisk all the ketchup ingredients together until smooth and serve with the tots.
-
-## Tips
-
-- Dried thyme or rosemary work in place of the oregano.
+6. Dried thyme or rosemary work in place of the oregano.

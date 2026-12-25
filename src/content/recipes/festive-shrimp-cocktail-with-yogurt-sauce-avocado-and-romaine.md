@@ -260,8 +260,5 @@ createdAt: "2026-11-14"
 3. Peel the avocados, cut them into wedges and sprinkle with citrus juice to keep them green.
 4. Wash the lettuce and separate it into leaves.
 5. To serve, spoon some sauce into the bottom of a glass, add a layer of avocado, a few lettuce leaves, a little more sauce, then the shrimp. Serve as a starter with a lime or lemon wedge and a little extra sauce on the side.
-
-## Tips
-
-- Works with any kind of shrimp.
-- If you don't like heat, leave out the Tabasco.
+6. Works with any kind of shrimp.
+7. If you don't like heat, leave out the Tabasco.

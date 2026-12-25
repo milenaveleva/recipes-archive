@@ -162,7 +162,4 @@ updatedAt: "2026-12-22"
 
 1. Put the bananas, celery, spinach and water in a blender and blend until completely smooth.
 2. Drink straight away.
-
-## Tips
-
-- Diced mango (about 3 cups) can stand in for the bananas, and romaine for the spinach.
+3. Diced mango (about 3 cups) can stand in for the bananas, and romaine for the spinach.

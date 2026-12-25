@@ -157,7 +157,4 @@ createdAt: "2026-12-22"
 3. Scatter the strawberries, chocolate and pumpkin seeds over the top.
 4. Freeze until solid, at least 90 minutes or overnight for a thick layer.
 5. Break or cut into pieces and keep them in a sealed container in the freezer for up to a week.
-
-## Tips
-
-- Kiwi, coconut and goji berries make another good topping.
+6. Kiwi, coconut and goji berries make another good topping.

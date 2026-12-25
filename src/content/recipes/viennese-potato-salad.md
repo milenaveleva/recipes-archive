@@ -205,7 +205,4 @@ createdAt: "2026-12-22"
 4. Pour the hot seasoned stock over the still-warm potato slices. Turn them gently from the bottom up with a large spoon. After 10–20 turns the dressing is partly absorbed, and the rest starts to thicken from the potato starch, which gives the salad its typical texture.
 5. Cut the onion and gherkins into small dice or thin slices and add them to the potatoes. Mix once more, then leave to rest for 15–20 minutes at room temperature.
 6. Taste again before serving and add more salt if needed; the potatoes absorb a lot of salt as they rest.
-
-## Tips
-
-- The salad is best served lukewarm, but it is excellent cold too.
+7. The salad is best served lukewarm, but it is excellent cold too.

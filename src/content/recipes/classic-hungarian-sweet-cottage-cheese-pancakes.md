@@ -255,8 +255,5 @@ createdAt: "2026-12-22"
 4. Mix thoroughly until you have a soft, creamy but still pleasantly textured quark cream. Add a few drops of fresh lemon juice to taste.
 5. Heat a pancake pan over medium heat and grease it thinly with sunflower oil. Ladle in a small ladleful of batter, swirl it evenly around the pan and cook for 1–1.5 minutes until the underside is golden. Carefully turn it over and cook the other side for about 30 seconds. Repeat with the remaining batter.
 6. Spread 2–3 tablespoons of the fresh quark cream in the middle of each warm pancake, then roll it up tightly or fold it into a triangle. Serve with a little extra sour cream.
-
-## Tips
-
-- Soda water or sparkling mineral water makes the batter really light, airy and elastic, so the pancakes will not tear when you flip them.
-- For an even silkier filling, blend a third of the quark with a stick blender before folding it into the rest.
+7. Soda water or sparkling mineral water makes the batter really light, airy and elastic, so the pancakes will not tear when you flip them.
+8. For an even silkier filling, blend a third of the quark with a stick blender before folding it into the rest.

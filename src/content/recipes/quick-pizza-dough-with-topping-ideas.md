@@ -169,12 +169,9 @@ createdAt: "2026-12-22"
 4. Cut into four pieces and press each one out with your hands into a small round base on a tray lined with baking paper.
 5. Bake at 180 °C for about 10 minutes, until lightly coloured.
 6. Add your toppings and return to the oven for about 10 minutes more.
-
-## Tips
-
-- Greens: kale or silverbeet wilted in garlic-infused olive oil, broccoli, a squeeze of lemon, parmesan and mozzarella.
-- Vegan: tomato paste, eggplant, black olives, basil and a plant-based cheese.
-- Mushroom: sliced mushrooms, spinach, pecorino and mozzarella, finished with garlic-infused oil, lemon zest and thyme.
-- Potato and rosemary: very thinly sliced potato, garlic-infused olive oil, rosemary and shredded mozzarella.
-- Prawn: tomato paste, prawns marinated in garlic-infused oil and lemon, tomato, green capsicum and mozzarella, with rocket added after baking.
-- Pumpkin: tomato paste, roasted kabocha, baby spinach, pine nuts and feta, with a drizzle of balsamic vinegar.
+7. Greens: kale or silverbeet wilted in garlic-infused olive oil, broccoli, a squeeze of lemon, parmesan and mozzarella.
+8. Vegan: tomato paste, eggplant, black olives, basil and a plant-based cheese.
+9. Mushroom: sliced mushrooms, spinach, pecorino and mozzarella, finished with garlic-infused oil, lemon zest and thyme.
+10. Potato and rosemary: very thinly sliced potato, garlic-infused olive oil, rosemary and shredded mozzarella.
+11. Prawn: tomato paste, prawns marinated in garlic-infused oil and lemon, tomato, green capsicum and mozzarella, with rocket added after baking.
+12. Pumpkin: tomato paste, roasted kabocha, baby spinach, pine nuts and feta, with a drizzle of balsamic vinegar.

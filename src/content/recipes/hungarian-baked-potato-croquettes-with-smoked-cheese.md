@@ -271,8 +271,5 @@ createdAt: "2026-12-22"
 6. Preheat the oven to 200 °C (180 °C fan). Line a large baking tray with baking paper and brush it with half of the olive oil. Arrange the breaded croquettes on the tray with space between them so they do not touch.
 7. Brush or drizzle the tops of the croquettes with the remaining olive oil. Bake in the hot oven for 22–25 minutes, carefully turning them once halfway, until golden and crisp on all sides.
 8. While the croquettes bake, stir the finely crushed garlic, the freshly chopped parsley and the remaining salt into the cold sour cream. Serve the hot, crisp croquettes with the cold dip.
-
-## Tips
-
-- Letting the boiled potatoes steam dry is the key to the right texture: if they stay wet they take up too much flour and the croquettes turn heavy.
-- Brushing the croquettes with oil before baking gives them a crisp golden crust without soaking them in fat.
+9. Letting the boiled potatoes steam dry is the key to the right texture: if they stay wet they take up too much flour and the croquettes turn heavy.
+10. Brushing the croquettes with oil before baking gives them a crisp golden crust without soaking them in fat.

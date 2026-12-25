@@ -233,8 +233,5 @@ createdAt: "2026-12-22"
 6. Preheat the oven to 180 °C (top and bottom heat). Grease a medium ovenproof dish with the remaining olive oil.
 7. Spread half of the poppy seed bread in the bottom of the dish. Spread the spiced plums evenly over it with their cinnamon juices and sprinkle with some of the remaining poppy seed mixture, then cover with the rest of the bread and scatter the last of the poppy seeds over the top layer.
 8. Bake at 180 °C for 20–25 minutes, until the top turns slightly crisp while the inside stays pleasantly moist. Serve warm or lukewarm.
-
-## Tips
-
-- For the best result use rolls that are a day or two old: they soak up the vanilla milk much better and the layers hold their shape.
-- A teaspoon of plum jam or a pinch of ground cloves in the plum layer gives an even more intense, spicy autumn character.
+9. For the best result use rolls that are a day or two old: they soak up the vanilla milk much better and the layers hold their shape.
+10. A teaspoon of plum jam or a pinch of ground cloves in the plum layer gives an even more intense, spicy autumn character.

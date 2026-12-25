@@ -238,7 +238,4 @@ createdAt: "2026-12-22"
 3. For the dip, blend the stoned and peeled avocado half with the dill, yogurt, most of the olive oil and most of the lemon juice, plus a pinch each of salt and pepper.
 4. Wash and dry the rocket, then drizzle with the rest of the olive oil and lemon juice. Add a pinch of salt and toss.
 5. Divide the cooked quinoa between plates and top with the rocket, the baked salmon and the sliced cucumber. Drizzle with the avocado dip, or serve it on the side in a small bowl.
-
-## Tips
-
-- Do not overbake the salmon so it stays juicy: 15 minutes is usually enough for an average fillet.
+6. Do not overbake the salmon so it stays juicy: 15 minutes is usually enough for an average fillet.

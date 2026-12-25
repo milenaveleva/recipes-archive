@@ -274,8 +274,5 @@ createdAt: "2026-12-22"
 5. Add the drained noodles and the sauce. Toss the noodles quickly with the egg and the sauce over high heat for 1–2 minutes, until the noodles soak up the flavours.
 6. Return the fried shrimp to the wok, then add three quarters of the bean sprouts and the spring onions. Shake and toss for 1 more minute so the vegetables stay crunchy.
 7. Pile the hot Pad Thai onto plates. Scatter over the chopped peanuts, the remaining fresh bean sprouts, chopped fresh coriander and sliced red chilli to taste. Serve with fresh lime wedges for a tangy, citrusy lift.
-
-## Tips
-
-- The secret of a great Pad Thai is high heat and quick movements. Do not oversoak the noodles: they reach their final juicy texture in the wok with the sauce.
-- Squeeze the lime over just before eating: the acidity instantly brings out the depth of the sweet-salty sauce and the freshness of the shrimp.
+8. The secret of a great Pad Thai is high heat and quick movements. Do not oversoak the noodles: they reach their final juicy texture in the wok with the sauce.
+9. Squeeze the lime over just before eating: the acidity instantly brings out the depth of the sweet-salty sauce and the freshness of the shrimp.

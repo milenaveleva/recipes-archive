@@ -222,8 +222,5 @@ createdAt: "2026-12-22"
 4. Put the chickpeas in a food processor with the garlic-infused oil, the tablespoon of water, the lemon juice and cumin, and season with salt and pepper.
 5. Add the roasted pepper with its oil and the pumpkin and process for 3–4 minutes until smooth.
 6. Spoon into a bowl, sprinkle with chilli flakes if you like and serve with crackers or carrot sticks.
-
-## Tips
-
-- It keeps in the fridge for up to 5 days.
-- Butternut squash works too but is higher in FODMAPs, so keep portions small.
+7. It keeps in the fridge for up to 5 days.
+8. Butternut squash works too but is higher in FODMAPs, so keep portions small.

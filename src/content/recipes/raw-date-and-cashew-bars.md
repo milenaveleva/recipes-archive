@@ -152,7 +152,4 @@ createdAt: "2026-12-22"
 1. Cover the dates with water and leave them overnight to soften. Then drain off the water, chop the dates into smaller pieces and purée them in a food processor. Add the cashews and the cocoa powder and blend briefly again, until the mixture can be shaped.
 2. Press the mixture into a muesli-bar mould. If you do not have one, a small loaf tin lined with baking paper works perfectly: spread the mixture in and press it down firmly by hand so no gaps remain.
 3. Chill for at least 1 hour, then cut into 6 equal bars. Wrap them in baking paper or cling film so they do not dry out.
-
-## Tips
-
-- Kept in an airtight box in the fridge, the bars last up to a week.
+4. Kept in an airtight box in the fridge, the bars last up to a week.

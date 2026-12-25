@@ -313,8 +313,5 @@ updatedAt: "2026-12-22"
 4. Heat a non-stick waffle iron on high. Spread a layer of the mash over the base, close the lid and cook for 10–15 minutes until crisp. Repeat with the rest.
 5. For the sauce, steam the cauliflower for 4–8 minutes until tender, then blend with the garlic powder, onion powder, paprika, lemon juice and water until smooth.
 6. Serve the waffles hot with the sauce, cherry tomatoes, a pinch of pepper flakes and more fresh herbs.
-
-## Tips
-
-- Use 3 tbsp unsweetened almond milk in place of the water for a richer sauce.
-- Sliced cucumber is good alongside the tomatoes.
+7. Use 3 tbsp unsweetened almond milk in place of the water for a richer sauce.
+8. Sliced cucumber is good alongside the tomatoes.

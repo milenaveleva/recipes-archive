@@ -267,7 +267,4 @@ createdAt: "2026-12-22"
 8. Toast the flaked almonds in a dry frying pan over medium heat, shaking the pan, for 2–3 minutes until golden and fragrant, then tip them straight into a bowl so they do not burn.
 9. Slice the baguette on the diagonal and toast it crisp in a frying pan or the oven.
 10. Ladle the hot garlic soup into deep plates, drizzle a few drops of extra virgin olive oil or plant-based cream on top, sprinkle generously with the toasted almonds and fresh thyme, and serve with the crisp baguette.
-
-## Tips
-
-- The garlic can be roasted ahead: covered with olive oil in a clean jar, it keeps for 4–5 days in the fridge.
+11. The garlic can be roasted ahead: covered with olive oil in a clean jar, it keeps for 4–5 days in the fridge.

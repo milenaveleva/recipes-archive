@@ -184,7 +184,4 @@ createdAt: "2026-11-22"
 4. Heat the olive oil in a frying pan and briefly fry the sage leaves in it until fragrant and crisp.
 5. Bring 2.5 litres of water to the boil in a large pot and salt it. When the water is boiling, reduce the heat, add half of the gnocchi and cook for about 3 minutes (until they float to the surface). Lift them out with a slotted spoon, then cook the second batch.
 6. Toss the drained gnocchi with the sage oil. When serving, you can sprinkle with extra Parmesan. Also an excellent side dish for baked salmon.
-
-## Tips
-
-- The gnocchi dough is best when it is not kneaded for too long, so that it stays light and soft.
+7. The gnocchi dough is best when it is not kneaded for too long, so that it stays light and soft.

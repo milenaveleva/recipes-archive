@@ -157,7 +157,4 @@ createdAt: "2026-12-22"
 1. Put the water, hemp seeds, honey, vanilla and salt in a high-speed blender.
 2. Blend on full speed for 1–2 minutes, until the seeds have disappeared and the milk is pale and frothy.
 3. Pour into jars and refrigerate; shake before pouring.
-
-## Tips
-
-- It keeps for up to 5 days in the fridge. Adjust the honey to taste, or leave it out for an unsweetened milk.
+4. It keeps for up to 5 days in the fridge. Adjust the honey to taste, or leave it out for an unsweetened milk.

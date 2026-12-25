@@ -171,7 +171,4 @@ updatedAt: "2026-12-22"
 2. Stir the cinnamon, ginger, nutmeg, cloves and orange zest into the juice.
 3. To serve cold, let it stand for at least 10 minutes, then pour through a fine sieve.
 4. To serve warm, bring the juice just to a simmer in a small pan, turn off the heat and let it infuse for 5–10 minutes before straining.
-
-## Tips
-
-- 1 tsp finely grated fresh ginger can replace the ground ginger.
+5. 1 tsp finely grated fresh ginger can replace the ground ginger.

@@ -214,7 +214,4 @@ createdAt: "2026-12-22"
 1. Have a tall blending container ready. Peel the garlic and put it in the container. Grate the parmesan finely and add it too.
 2. Add the fresh basil, the pine nuts, the olive oil, a little water (about 20 ml) and a pinch of salt. Blend everything with a stick blender until smooth and creamy.
 3. Cook the pasta in salted water until al dente, drain it and toss it with the freshly made pesto. Any pesto you do not use keeps for 1-2 weeks in a tightly closed jar in the fridge.
-
-## Tips
-
-- Instead of a stick blender you can crush the ingredients in a mortar for a truly rustic texture. Serve the pasta with extra parmesan shavings and garnish with fresh basil leaves.
+4. Instead of a stick blender you can crush the ingredients in a mortar for a truly rustic texture. Serve the pasta with extra parmesan shavings and garnish with fresh basil leaves.

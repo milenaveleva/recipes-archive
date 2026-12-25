@@ -224,8 +224,5 @@ createdAt: "2026-12-22"
 4. Divide the creamy filling between the four rolls, leaving a small hollow in the middle of each. Carefully crack a whole egg into each hollow, then sprinkle the tops with the remaining cheese.
 5. Place the filled rolls and their lids on a baking tray lined with baking paper, brush the lids with the rest of the olive oil and bake in the preheated oven for 15–18 minutes, until the cheese is golden, the rolls are crisp and the egg whites are set but the yolks still soft.
 6. Let the hot rolls cool for 2 minutes, then scatter with the remaining spring onion, set the crisp lids alongside and serve warm straight away.
-
-## Tips
-
-- Don't throw away the soft crumb from the rolls: dry it for homemade breadcrumbs, or freeze it for later.
-- For a spicier filling, stir a little finely chopped hot pepper or a drop of hot paprika paste into the sour cream.
+7. Don't throw away the soft crumb from the rolls: dry it for homemade breadcrumbs, or freeze it for later.
+8. For a spicier filling, stir a little finely chopped hot pepper or a drop of hot paprika paste into the sour cream.

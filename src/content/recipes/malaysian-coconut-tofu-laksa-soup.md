@@ -275,8 +275,5 @@ createdAt: "2026-11-14"
 4. Pour in the vegetable broth and coconut milk and stir until smooth. Add the soy sauce and a pinch of salt. Bring to a boil, then reduce the heat and simmer gently for 10 minutes so the flavours meld. At the end, squeeze in the lime juice.
 5. **Serving:** Divide the drained whole-wheat thin noodles and the crispy fried tofu cubes between two deep bowls. Ladle the hot, aromatic coconut laksa soup over them.
 6. Garnish the soup with sliced spring onions, thinly sliced red chilli and fresh coriander leaves. Serve immediately while hot!
-
-## Tips
-
-- For a more substantial soup, you can add fresh pak choi, bean sprouts or sliced mushrooms while cooking the soup.
-- Toss the tofu cubes in 1 teaspoon of cornstarch before frying for an extra crispy crust.
+7. For a more substantial soup, you can add fresh pak choi, bean sprouts or sliced mushrooms while cooking the soup.
+8. Toss the tofu cubes in 1 teaspoon of cornstarch before frying for an extra crispy crust.

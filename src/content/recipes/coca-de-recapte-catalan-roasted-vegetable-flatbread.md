@@ -242,8 +242,5 @@ createdAt: "2026-12-22"
 5. On a floured surface roll the risen dough out into a thin oval or rectangle about 5 mm thick and transfer it carefully to a lined baking tray.
 6. Arrange the roasted aubergine, pepper and onion strips on top and drizzle with the remaining olive oil.
 7. Bake at 200 °C for 18–22 minutes, until the edges are golden and crisp and the vegetables are well roasted. Slice and serve warm or lukewarm.
-
-## Tips
-
-- Add a few black olives to the topping for an even more intense flavour.
-- It is also delicious cold or gently reheated the next day, as a snack or picnic dish.
+8. Add a few black olives to the topping for an even more intense flavour.
+9. It is also delicious cold or gently reheated the next day, as a snack or picnic dish.

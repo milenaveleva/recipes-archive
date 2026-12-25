@@ -234,7 +234,4 @@ updatedAt: "2026-12-22"
 4. Divide the batter between the 12 cups of a nonstick muffin tin, about ¼ cup each.
 5. Bake for 30–35 minutes until a toothpick comes out clean. Leave them in the tin for 10 minutes, then lift them onto a rack.
 6. Eat warm or keep in an airtight container at room temperature.
-
-## Tips
-
-- Broccoli, cauliflower or mushrooms can replace the zucchini.
+7. Broccoli, cauliflower or mushrooms can replace the zucchini.

@@ -280,8 +280,5 @@ createdAt: "2026-12-22"
 5. With wet hands, shape the mixture into flat, palm-sized patties, then gently coat them in the remaining 50 g of breadcrumbs.
 6. Heat the sunflower oil in a frying pan over medium heat. Fry the patties for 3–4 minutes on each side until evenly golden and crisp.
 7. Drain the patties on kitchen paper and serve hot straight away with cool sour cream.
-
-## Tips
-
-- For more flavour, stir a little crushed garlic or chopped fresh chives into the sour cream dip.
-- The patties can also be baked: place them on a lined baking tray, spray lightly with sunflower oil and bake in a 200 °C oven for 20–25 minutes until crisp.
+8. For more flavour, stir a little crushed garlic or chopped fresh chives into the sour cream dip.
+9. The patties can also be baked: place them on a lined baking tray, spray lightly with sunflower oil and bake in a 200 °C oven for 20–25 minutes until crisp.

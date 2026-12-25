@@ -243,7 +243,4 @@ createdAt: "2026-12-22"
 4. Pour in 150 ml of the broth and the lemon juice and simmer for 2–3 minutes, scraping up the browned bits from the bottom of the pot. Add the thyme and bay leaves.
 5. Pour in the remaining broth, bring to the boil, then simmer gently for 15 minutes. Add the cooked white beans and cook for another 5 minutes until the flavours come together. Season with salt and freshly ground black pepper, and remove the bay leaves.
 6. Slice the baguette and toast it in a dry pan or in the oven until crisp. Serve the hot soup with the toasted baguette slices.
-
-## Tips
-
-- The slow caramelising of the shallots is the key: low heat brings out their sweet, full French flavour.
+7. The slow caramelising of the shallots is the key: low heat brings out their sweet, full French flavour.

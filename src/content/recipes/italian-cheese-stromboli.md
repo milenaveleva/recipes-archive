@@ -270,8 +270,5 @@ createdAt: "2026-12-22"
 7. Bake in the preheated oven for 20–25 minutes, until the crust is golden brown and crisp and the cheese is bubbling at the cuts.
 8. While the stromboli bakes, simmer the passata with a pinch of salt and the chopped basil over low heat for 5 minutes until creamy.
 9. Let the stromboli rest for 5–8 minutes after it comes out of the oven so the cheese sets a little and it slices cleanly. Cut into thick slices and serve with the warm tomato dip, garnished with fresh basil leaves.
-
-## Tips
-
-- Fold both ends of the roll inwards like a burrito so the hot cheese stays inside and does not run out onto the tray.
-- It reheats very well: a few minutes in a 180 °C oven the next day brings back the crunch without drying it out.
+10. Fold both ends of the roll inwards like a burrito so the hot cheese stays inside and does not run out onto the tray.
+11. It reheats very well: a few minutes in a 180 °C oven the next day brings back the crunch without drying it out.

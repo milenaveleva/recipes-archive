@@ -241,9 +241,6 @@ createdAt: "2026-12-22"
 4. Spread the inside of the hollowed baguettes thinly with Greek yogurt, then spread the mushroom and onion mixture evenly over them.
 5. Sprinkle generously with the grated gouda and bake in an oven preheated to 200 °C (or under the grill) for about 8–10 minutes, until the cheese has melted and turned golden on top.
 6. Take out of the oven, sprinkle with finely chopped fresh parsley and serve hot.
-
-## Tips
-
-- For a spicier version, sprinkle chilli flakes or hot paprika paste over the mushroom filling before baking.
-- Zapiekanka is a classic of Polish street stalls; it is traditionally made with sliced bread, but a baguette gives an even crisper result.
-- Leftovers crisp up again the next day, warmed in the oven or wrapped in foil.
+7. For a spicier version, sprinkle chilli flakes or hot paprika paste over the mushroom filling before baking.
+8. Zapiekanka is a classic of Polish street stalls; it is traditionally made with sliced bread, but a baguette gives an even crisper result.
+9. Leftovers crisp up again the next day, warmed in the oven or wrapped in foil.

@@ -162,7 +162,4 @@ createdAt: "2026-12-22"
 4. When the chocolate has melted completely, take it off the steam. Add the toasted hazelnuts, the coconut milk and the vanilla extract and mix everything well.
 5. Pour the chocolate mixture into the lined dish, level it and freeze for at least 4 hours.
 6. Once set, lift the fudge out using the cling film, cut it into squares of any size and serve. It keeps in the freezer for 1–2 months.
-
-## Tips
-
-- Instead of hazelnuts, try 100 g walnuts, 100 g almonds or 50 g pine nuts for variety.
+7. Instead of hazelnuts, try 100 g walnuts, 100 g almonds or 50 g pine nuts for variety.

@@ -266,8 +266,5 @@ createdAt: "2026-12-22"
 4. Wash the zucchini and cut into small cubes. Add to the pan, season with salt and pepper and sauté for 4–5 minutes. Pour in the hot vegetable stock, cover and simmer over medium heat for 10–12 minutes, until the zucchini is tender.
 5. Wash the lime, grate the zest and squeeze the juice. Add half of the zest, 1–2 tablespoons of fresh lime juice and the cooking cream to the soup. Blend with a stick blender until completely silky and creamy.
 6. Ladle the hot or lukewarm soup into deep plates and place the freshly cooked dill dumplings in the centre. Garnish with the remaining chopped dill and a few drops of olive oil or extra lime zest.
-
-## Tips
-
-- In summer the soup can also be served chilled, which makes it even more refreshing on hot days.
-- For an even silkier texture, pass the soup through a fine sieve after blending.
+7. In summer the soup can also be served chilled, which makes it even more refreshing on hot days.
+8. For an even silkier texture, pass the soup through a fine sieve after blending.

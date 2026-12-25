@@ -284,7 +284,4 @@ createdAt: "2026-12-22"
 4. Return the pot to the heat, add the bay leaves and thyme and season with salt and pepper. Cover and simmer gently over low heat for about 25–30 minutes, until the lentils and carrots are tender but not falling apart.
 5. When the lentils are almost tender, gently fold in the whole or halved chestnuts. Simmer together for another 6–8 minutes so the sweet, nutty chestnuts take on the spiced flavours and the ragout thickens. Adjust the seasoning with salt and freshly ground black pepper if needed.
 6. Ladle the ragout into deep bowls, crown each with a spoonful of cool sour cream and scatter generously with finely chopped parsley. Serve with crusty whole-wheat bread.
-
-## Tips
-
-- For an even richer flavour, fry 1 tablespoon of tomato purée or a little Dijon mustard with the onion base: it brings out the sweetness of the chestnuts.
+7. For an even richer flavour, fry 1 tablespoon of tomato purée or a little Dijon mustard with the onion base: it brings out the sweetness of the chestnuts.

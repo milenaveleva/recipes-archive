@@ -159,7 +159,4 @@ createdAt: "2026-12-22"
 
 1. Whisk the matcha, vanilla and honey together in a small bowl until no lumps remain.
 2. Bruise the mint leaves in the bottom of a tall glass, add the ice, pour in the soda water and stir in the matcha syrup.
-
-## Tips
-
-- For a crowd, whisk 2 tbsp matcha with 60 ml honey and 2 tbsp vanilla; stir 1½ tsp of this into each glass of soda over mint and ice (enough for about 12 drinks).
+3. For a crowd, whisk 2 tbsp matcha with 60 ml honey and 2 tbsp vanilla; stir 1½ tsp of this into each glass of soda over mint and ice (enough for about 12 drinks).

@@ -225,9 +225,6 @@ createdAt: "2026-12-22"
 3. Pour in the cream and cook for another minute. Then blend the soup thoroughly with a stick blender and press it through a sieve into a clean saucepan. Season with more salt and pepper if needed.
 4. Cut the porcini into roughly 2 cm cubes. Heat the remaining olive oil in a large non-stick frying pan and fry the mushrooms over a high heat, stirring often, until golden brown. Season with salt and pepper.
 5. Ladle the soup into bowls and divide the fried porcini between them. Garnish with finely chopped chives.
-
-## Tips
-
-- Always fry porcini in a large pan; if the pan is too small, the mushrooms release their juices and stew instead of browning.
-- If the soup is too thick, thin it with a little water or broth.
-- A stick blender and sieving are essential for a silky texture.
+6. Always fry porcini in a large pan; if the pan is too small, the mushrooms release their juices and stew instead of browning.
+7. If the soup is too thick, thin it with a little water or broth.
+8. A stick blender and sieving are essential for a silky texture.

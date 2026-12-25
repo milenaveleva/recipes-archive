@@ -193,7 +193,4 @@ updatedAt: "2026-12-22"
 1. Rinse the mushroom well under warm water before chopping.
 2. Feed the ingredients through a juicer one after another, in the order listed.
 3. Pour into a small glass and drink straight away.
-
-## Tips
-
-- A teaspoon of pure wild blueberry juice or powder, stirred in after juicing, can replace the berries; blackberries work if wild blueberries are unavailable.
+4. A teaspoon of pure wild blueberry juice or powder, stirred in after juicing, can replace the berries; blackberries work if wild blueberries are unavailable.

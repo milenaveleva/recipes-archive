@@ -193,7 +193,4 @@ createdAt: "2026-12-22"
 1. In a bowl, whisk the eggs with the oat milk by hand, add the olive oil and the salt, then gradually stir in the flour until the batter is smooth. Leave it to rest for at least an hour.
 2. Brush a non-stick frying pan thinly with oil and heat it over a medium heat. Pour a little batter into the pan with a ladle and swirl it round to spread it evenly. Fry the pancakes golden brown on both sides.
 3. Put the finished pancakes on a plate, spread them with the fruit spread, roll them up and drizzle the tops with honey.
-
-## Tips
-
-- Brush the pan with a pastry brush so the fat spreads evenly and the pancakes don't get too greasy. A dedicated pancake pan gives the best results.
+4. Brush the pan with a pastry brush so the fat spreads evenly and the pancakes don't get too greasy. A dedicated pancake pan gives the best results.

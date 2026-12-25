@@ -283,8 +283,5 @@ createdAt: "2026-12-22"
 3. Put the roast salmon, without its skin, in a bowl and flake it finely with a fork. Mix in 60 g of the Greek yogurt, the cream cheese and 1 tablespoon of the sriracha until evenly creamy.
 4. Spoon the seasoned rice into a baking dish of about 20 × 25 cm, smooth it out and press down lightly. Spread the spicy salmon mixture over the top, then return to the oven for another 10 minutes.
 5. After baking, drizzle the top with the remaining Greek yogurt and sriracha. Arrange the sliced ripe avocado and cucumber on top, then scatter with thinly sliced spring onion and toasted sesame seeds. Serve warm with crisp nori sheets cut into small squares for scooping up each bite.
-
-## Tips
-
-- Cut the nori sheets with scissors into small rectangles (about 5 × 8 cm) so you can easily pick up a warm, creamy bite of sushi by hand.
-- For extra crunch, sprinkle the top with a few crispy fried onions.
+6. Cut the nori sheets with scissors into small rectangles (about 5 × 8 cm) so you can easily pick up a warm, creamy bite of sushi by hand.
+7. For extra crunch, sprinkle the top with a few crispy fried onions.

@@ -219,7 +219,4 @@ createdAt: "2026-12-22"
 4. Preheat the oven to 200 °C (180 °C fan). Grease a baking tray or ovenproof dish with half of the spiced onion oil. Dip a tablespoon into the hot onion oil and scoop large dumplings from the potato mixture straight into the tray, side by side.
 5. Spoon the rest of the fried onions and spiced oil evenly over the dumplings. Bake in the preheated oven for 25–30 minutes, until the outsides of the dumplings are wonderfully crisp and golden.
 6. Let cool for a few minutes after taking out of the oven, then serve hot, drizzled with plenty of cold sour cream and sprinkled with freshly chopped parsley.
-
-## Tips
-
-- The secret of perfect dödölle is kneading the flour thoroughly into the potatoes on the stove: keep stirring until the mixture is completely smooth and springy.
+7. The secret of perfect dödölle is kneading the flour thoroughly into the potatoes on the stove: keep stirring until the mixture is completely smooth and springy.

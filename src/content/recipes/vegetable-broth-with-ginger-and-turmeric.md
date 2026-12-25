@@ -228,10 +228,7 @@ updatedAt: "2026-12-22"
 1. Put all the ingredients in a large pot and bring slowly to a gentle boil.
 2. Lower the heat and simmer for about 1 hour.
 3. Strain and sip the clear broth, or leave the vegetables in and serve it as a light soup.
-
-## Tips
-
-- A cubed sweet potato can replace the carrots.
-- If you have no fresh roots, use ½ tsp each of ground ginger and ground turmeric.
-- The broth keeps for 5–7 days in the fridge and freezes well.
-- Blend the vegetables into the broth for a smooth soup.
+4. A cubed sweet potato can replace the carrots.
+5. If you have no fresh roots, use ½ tsp each of ground ginger and ground turmeric.
+6. The broth keeps for 5–7 days in the fridge and freezes well.
+7. Blend the vegetables into the broth for a smooth soup.

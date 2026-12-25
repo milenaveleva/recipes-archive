@@ -324,7 +324,4 @@ createdAt: "2026-11-29"
 6. Boil the eggs for 6½ minutes, cool them in cold water, peel and halve. Blanch the bean sprouts and bok choy in boiling water for 1–2 minutes and drain.
 7. Cook the noodles in a large pot of unsalted boiling water as the packet directs, keeping them slightly firm. Drain well.
 8. Divide the noodles between two warmed bowls, ladle over the hot broth and top with the egg, bean sprouts, bok choy, corn, nori and green onion.
-
-## Tips
-
-- Other good toppings are menma (seasoned bamboo shoots), wakame, blanched spinach, sliced tofu, a whole shiitake, chili oil or pickled red ginger.
+9. Other good toppings are menma (seasoned bamboo shoots), wakame, blanched spinach, sliced tofu, a whole shiitake, chili oil or pickled red ginger.

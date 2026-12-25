@@ -128,8 +128,5 @@ updatedAt: "2026-12-22"
 
 1. Run the apples and ginger through a juicer, then strain the juice.
 2. Drink right away.
-
-## Tips
-
-- For a less sweet juice, press a cucumber, 8 celery stalks or about 120 g spinach along with the apples.
-- Add more ginger to taste.
+3. For a less sweet juice, press a cucumber, 8 celery stalks or about 120 g spinach along with the apples.
+4. Add more ginger to taste.

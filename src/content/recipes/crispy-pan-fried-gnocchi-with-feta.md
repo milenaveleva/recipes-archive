@@ -217,8 +217,5 @@ createdAt: "2026-12-22"
 3. Add the crushed garlic and the halved tomatoes. Fry for another 2–3 minutes, until the tomatoes soften slightly and release their juices.
 4. Season with a pinch of salt and freshly ground black pepper. Scatter over the feta and cover the pan for 1 minute so the feta melts slightly.
 5. Off the heat, toss through the fresh basil leaves and serve hot straight away.
-
-## Tips
-
-- There is no need to boil the gnocchi first: fried from raw it turns wonderfully crisp outside and soft inside.
-- Sprinkle with toasted pine nuts or stir in a handful of baby spinach.
+6. There is no need to boil the gnocchi first: fried from raw it turns wonderfully crisp outside and soft inside.
+7. Sprinkle with toasted pine nuts or stir in a handful of baby spinach.

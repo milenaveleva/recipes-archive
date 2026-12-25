@@ -304,7 +304,4 @@ createdAt: "2026-12-22"
 4. Heat the oil in a deep frying pan. Add the onion, garlic and ginger and fry over medium heat for 3-4 minutes. Sprinkle in the garam masala, the ground coriander, the cumin and the paprika and fry for another 30-60 seconds until fragrant.
 5. Pour 400 ml of water into the pan and add the cooked chickpeas and the tomatoes. Stir, turn the heat down and cook for 15-20 minutes until the sauce thickens. Meanwhile chop the parsley finely.
 6. Take the pan off the heat. Stir in the salt, the lemon juice and the chopped parsley. Divide between 2 plates and serve with the basmati rice and a spoonful of yogurt each.
-
-## Tips
-
-- The plain yogurt served alongside balances the heat of the spices well.
+7. The plain yogurt served alongside balances the heat of the spices well.

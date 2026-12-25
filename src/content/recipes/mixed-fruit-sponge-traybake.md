@@ -233,7 +233,4 @@ createdAt: "2026-12-22"
 7. Scatter the fruit evenly over the top and sprinkle with the walnuts.
 8. Preheat the oven to 200 °C, slide in the tin, then lower the temperature to 180 °C and bake for 20-25 minutes. Check with a skewer that the cake is baked through.
 9. When done, take it out, let it cool a little, then slice and serve.
-
-## Tips
-
-- Suitable from 12 months of age.
+10. Suitable from 12 months of age.

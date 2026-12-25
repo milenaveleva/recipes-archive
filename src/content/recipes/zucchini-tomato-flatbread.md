@@ -333,7 +333,4 @@ updatedAt: "2026-12-22"
 5. Turn the oven up to 200°C (400°F) and line a large baking tray with baking paper. Press the dough out on it to about 5 mm thick.
 6. Spread the cheese over the dough, arrange the zucchini, red onion and roasted tomatoes on top and sprinkle with the oregano.
 7. Bake for 25–35 minutes until browned at the edges, then cut and serve.
-
-## Tips
-
-- Vegetable broth can replace the water in the cheese for a deeper flavour.
+8. Vegetable broth can replace the water in the cheese for a deeper flavour.

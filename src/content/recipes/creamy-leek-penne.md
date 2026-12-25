@@ -238,8 +238,5 @@ createdAt: "2026-11-22"
 4. Pour the plant-based cooking cream and 1 ladleful of cooking water into the pan and simmer over low heat for 2 minutes, until the sauce thickens creamily. Season with the lemon zest, 1 tablespoon of lemon juice, freshly ground black pepper and a little more salt if needed.
 5. Toss the cooked penne and the remaining extra olive oil (15 g) into the silky leek sauce. Turn off the heat, sprinkle in most of the grated Parmesan and toss energetically until the sauce coats the pasta as a glossy emulsion. If needed, add a little more pasta water for the perfect juicy texture.
 6. Serve the hot pasta in deep plates, topped with the remaining Parmesan, freshly ground black pepper and a little extra lemon zest.
-
-## Tips
-
-- Always cook leeks slowly and patiently: in a mixture of oil and a little extra olive oil, the natural sugar of the vegetable caramelises beautifully without burning.
-- The reserved starchy pasta water is key in Italian pasta: combined with the plant-based cooking cream, olive oil and Parmesan it forms a perfect emulsion, so the sauce does not split and clings flawlessly to the penne.
+7. Always cook leeks slowly and patiently: in a mixture of oil and a little extra olive oil, the natural sugar of the vegetable caramelises beautifully without burning.
+8. The reserved starchy pasta water is key in Italian pasta: combined with the plant-based cooking cream, olive oil and Parmesan it forms a perfect emulsion, so the sauce does not split and clings flawlessly to the penne.

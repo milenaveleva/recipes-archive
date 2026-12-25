@@ -247,7 +247,4 @@ createdAt: "2026-12-22"
 4. Repeat with the remaining sheets and filling to make 6 dumplings.
 5. Heat enough oil to film the base of a frying pan over a medium-high heat and fry the dumplings for about 3 minutes a side, until golden and crisp. Drain briefly on paper towel.
 6. Serve with soy sauce and rice vinegar for dipping.
-
-## Tips
-
-- To air-fry, brush the dumplings lightly with oil on both sides and cook at 200 °C for 12–14 minutes, turning halfway.
+7. To air-fry, brush the dumplings lightly with oil on both sides and cook at 200 °C for 12–14 minutes, turning halfway.

@@ -276,8 +276,5 @@ createdAt: "2026-12-22"
 5. Preheat the oven to 200 °C. Ladle the soup into 4 ovenproof ceramic ramekins, leaving about 1.5 cm free below the rim.
 6. Unroll the puff pastry and cut out 4 circles about 2 cm wider than the ramekins. Brush the rims with beaten egg, lay the pastry circles carefully on top, press them firmly onto the rims, then brush the tops with egg too.
 7. Put the ramekins on a baking tray and bake in the preheated oven for 15–18 minutes until the pastry has puffed up, crisp and deep golden. Serve hot, straight from the oven.
-
-## Tips
-
-- Make sure the soup isn't piping hot when you put the pastry on, or the fat in the pastry softens quickly and it won't rise as well in the oven.
-- Break the crisp pastry dome with a spoon at the table: the fragrant mushroom and thyme steam that escapes is part of the experience.
+8. Make sure the soup isn't piping hot when you put the pastry on, or the fat in the pastry softens quickly and it won't rise as well in the oven.
+9. Break the crisp pastry dome with a spoon at the table: the fragrant mushroom and thyme steam that escapes is part of the experience.

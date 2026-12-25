@@ -213,9 +213,6 @@ updatedAt: "2026-12-22"
 4. Mix the warm mash with the broth, cassava flour, parsley, onion powder, garlic powder, thyme and salt until smooth.
 5. Scoop into 12 mounds on the sheet and shape them gently into balls.
 6. Bake for 30–35 minutes until set and golden underneath. Cool for 5 minutes before serving.
-
-## Tips
-
-- Cassava flours vary by brand; if the bites spread, try another brand.
-- Water works in place of the broth.
-- Keep leftovers in the fridge for up to 3 days and reheat covered in the oven.
+7. Cassava flours vary by brand; if the bites spread, try another brand.
+8. Water works in place of the broth.
+9. Keep leftovers in the fridge for up to 3 days and reheat covered in the oven.

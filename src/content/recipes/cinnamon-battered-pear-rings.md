@@ -243,8 +243,5 @@ createdAt: "2026-12-22"
 5. Spear the pear rings on a fork, dip them thoroughly in the thick batter so they are evenly coated, then lower them carefully into the hot oil.
 6. Fry for about 2–3 minutes on each side until golden brown. Lift the battered pears onto kitchen paper to soak up the excess oil.
 7. In a small bowl, mix the honey with the ground cinnamon and dust it generously over the golden pear rings while still hot. Serve fresh and warm.
-
-## Tips
-
-- For crispness, use ripe but still firm pears (such as Abate or Bosc), so the slices hold together while frying, with a crisp coating and a silky, juicy centre.
-- A scoop of vanilla ice cream or a little warm vanilla custard alongside makes this nostalgic autumn dessert even richer.
+8. For crispness, use ripe but still firm pears (such as Abate or Bosc), so the slices hold together while frying, with a crisp coating and a silky, juicy centre.
+9. A scoop of vanilla ice cream or a little warm vanilla custard alongside makes this nostalgic autumn dessert even richer.

@@ -145,7 +145,4 @@ createdAt: "2026-12-22"
 2. Heat the waffle iron (or a non-stick frying pan).
 3. Pour part of the mixture into the hot waffle iron and cook for about 4–5 minutes, until the cheese is a lovely golden colour and extra crisp.
 4. Cook the rest of the mixture the same way to make the other waffles. Put them on a rack after cooking and let them cool a little so they stay perfectly crisp.
-
-## Tips
-
-- For a school snack: best made fresh in the morning. They keep for 1–2 days in a sealed box in the fridge and crisp up again when reheated in a toaster or sandwich maker.
+5. For a school snack: best made fresh in the morning. They keep for 1–2 days in a sealed box in the fridge and crisp up again when reheated in a toaster or sandwich maker.

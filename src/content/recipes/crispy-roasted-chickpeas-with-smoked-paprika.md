@@ -155,8 +155,5 @@ createdAt: "2026-12-22"
 4. Put the dry chickpeas in a bowl, add the smoked paprika, oil and salt, and toss well so that the spices coat every chickpea.
 5. Spread the spiced chickpeas evenly on the prepared tray. Roast at 200-210 °C for 20-30 minutes until golden and crisp. Shake the tray once halfway through.
 6. After roasting, let them cool for 4-5 minutes; this is when they become really crunchy. Serve on their own as a snack, or use them as a topping for your favourite dishes.
-
-## Tips
-
-- Dry the chickpeas really thoroughly, otherwise they will steam instead of roasting and will not become crisp.
-- Feel free to experiment with other spices: cumin, garlic powder or a little chilli also go very well.
+7. Dry the chickpeas really thoroughly, otherwise they will steam instead of roasting and will not become crisp.
+8. Feel free to experiment with other spices: cumin, garlic powder or a little chilli also go very well.

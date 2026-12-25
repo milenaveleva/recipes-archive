@@ -181,7 +181,4 @@ createdAt: "2026-12-22"
 3. Turn the dough out onto a floured surface, cover with a clean tea towel and leave to rise for 30–45 minutes until doubled in size.
 4. Roll the risen dough out about 0.5 cm thick, then cut it into 0.5 cm wide strips. Place them on baking trays lined with baking paper and leave to rise for another 30 minutes.
 5. Preheat the oven to 180 °C. When it is hot, spray water on the walls of the oven to create steam, then put the trays in straight away. Bake for 2 minutes, then lower the temperature to 160 °C and bake for about 25 minutes until golden brown.
-
-## Tips
-
-- The grissini are perfect when they snap with a crunch as you break them in half.
+6. The grissini are perfect when they snap with a crunch as you break them in half.

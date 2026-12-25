@@ -332,7 +332,4 @@ updatedAt: "2026-12-22"
 5. For the hot sauce, blend the chilies, garlic, tomato paste, lemon juice, paprika, honey, water and arrowroot until smooth.
 6. Warm the hot sauce in a large saucepan over medium-high heat until it simmers and thickens, thinning with water if needed. Add the baked cauliflower and toss to coat.
 7. Pile the cauliflower onto a platter with the celery sticks and serve with the ranch for dipping.
-
-## Tips
-
-- An air fryer makes the battered florets extra crisp.
+8. An air fryer makes the battered florets extra crisp.

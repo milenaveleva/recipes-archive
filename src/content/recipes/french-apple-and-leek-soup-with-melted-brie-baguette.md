@@ -247,8 +247,5 @@ createdAt: "2026-12-22"
 4. Take off the heat, add the cream and blend the soup with a stick blender until completely smooth and velvety. Adjust the seasoning with salt and freshly ground black pepper if needed.
 5. Preheat the oven to 200 °C (grill setting). Slice the baguette diagonally and lay the slices on a tray lined with baking paper. Top each with a thick slice of brie and, if you like, a little thyme. Put in the hot oven for 4–6 minutes, until the cheese melts and browns lightly.
 6. Ladle the hot, silky apple and leek soup into deep bowls and serve at once with the warm brie baguette slices.
-
-## Tips
-
-- For an even silkier soup, pass it through a fine sieve after blending.
-- Choose a tart apple variety (such as Jonathan or Idared): its fruity acidity balances the natural sweetness of the leeks and the creaminess of the brie.
+7. For an even silkier soup, pass it through a fine sieve after blending.
+8. Choose a tart apple variety (such as Jonathan or Idared): its fruity acidity balances the natural sweetness of the leeks and the creaminess of the brie.

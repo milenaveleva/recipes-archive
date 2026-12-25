@@ -153,7 +153,4 @@ createdAt: "2026-12-22"
 2. Lower the heat and cook until the carrots are soft and the liquid has reduced to a syrupy consistency.
 3. Blend everything thoroughly with a stick blender, then press it through a fine sieve into a clean pan.
 4. Season with salt as needed, or thin it with warm vegetable stock to the consistency you like.
-
-## Tips
-
-- You can use water instead of vegetable stock, and a little honey rounds out the flavour.
+5. You can use water instead of vegetable stock, and a little honey rounds out the flavour.

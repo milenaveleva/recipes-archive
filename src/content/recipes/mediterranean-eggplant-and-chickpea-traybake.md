@@ -249,8 +249,5 @@ createdAt: "2026-11-14"
 2. Preheat the oven to 200 °C (180 °C with fan). Wash the eggplants and cut them into cubes of about 2–3 cm. Cut the red onion into thin wedges or rings and finely chop or crush the garlic cloves. Halve the cherry tomatoes.
 3. **Assembly and baking:** In a large baking tray or ovenproof dish, mix the diced eggplant, cooked chickpeas, red onion, garlic and halved cherry tomatoes. Pour over the can of chopped tomatoes and the 4 tablespoons of extra virgin olive oil. Sprinkle with the dried oregano, ground cumin, 1 teaspoon of salt and 1 teaspoon of freshly ground black pepper, then toss thoroughly so the spices and oil evenly coat the vegetables. Place the tray in the preheated oven and bake for 35–40 minutes, until the eggplant is completely soft and lightly browned at the edges and the tomato sauce has pleasantly thickened. Stir carefully once halfway through.
 4. **Serving:** Take the tray out of the oven, sprinkle with finely chopped fresh parsley and let it rest for a few minutes. Serve warm with fresh whole-wheat sourdough bread, whole-wheat pita or steamed brown basmati rice.
-
-## Tips
-
-- For richer flavours, crumble 100 g of feta or add olives on top for the last 10 minutes of baking.
-- The eggplant traybake is also excellent the next day, eaten cold as a dip or a salad.
+5. For richer flavours, crumble 100 g of feta or add olives on top for the last 10 minutes of baking.
+6. The eggplant traybake is also excellent the next day, eaten cold as a dip or a salad.

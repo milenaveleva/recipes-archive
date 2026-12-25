@@ -290,8 +290,5 @@ createdAt: "2026-12-22"
 6. Add the diced parsnip and the drained chickpeas. Pour in the chopped tomatoes and the coconut milk, season with salt and mix well.
 7. Bring to the boil, then cover and simmer over low heat for 20–25 minutes, until the parsnip is tender and the sauce is silky and creamy.
 8. Serve the curry with the warm basmati rice, sprinkled generously with chopped fresh coriander and a squeeze of fresh lime juice.
-
-## Tips
-
-- The natural sweetness of parsnip goes beautifully with warm Indian spices and creamy coconut milk.
-- For heat, fry a finely chopped fresh chilli with the onion.
+9. The natural sweetness of parsnip goes beautifully with warm Indian spices and creamy coconut milk.
+10. For heat, fry a finely chopped fresh chilli with the onion.

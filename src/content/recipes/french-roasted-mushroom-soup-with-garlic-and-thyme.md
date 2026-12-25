@@ -275,8 +275,5 @@ createdAt: "2026-12-22"
 3. Take the tray out of the oven. Squeeze the soft roasted garlic cloves out of their skins straight into the pan. Add the roasted mushrooms (remove the woody thyme stalks) and all the juices from the tray. Pour in the vegetable broth, bring to the boil, then simmer gently for 10 minutes so the flavours come together.
 4. Take the soup off the heat. Add the cream and the remaining olive oil, then blend completely smooth and silky with a stick blender. Taste and season with a little more salt and pepper if needed.
 5. Cut the baguette into thin slices or cubes and toast them in a hot frying pan with the reserved mushroom slices until golden and crisp. Ladle the hot soup into bowls, add a few drops of good olive oil, sprinkle with finely chopped parsley and thyme leaves, and serve with the crisp baguette croutons.
-
-## Tips
-
-- Roasting the mushrooms concentrates their flavour and, through the Maillard reaction, builds a far richer, deeper umami base than a classic simmered mushroom soup.
-- Roasted garlic loses its sharpness and turns sweet and nutty, so don't be afraid to use a whole head: it won't overpower the mushrooms.
+6. Roasting the mushrooms concentrates their flavour and, through the Maillard reaction, builds a far richer, deeper umami base than a classic simmered mushroom soup.
+7. Roasted garlic loses its sharpness and turns sweet and nutty, so don't be afraid to use a whole head: it won't overpower the mushrooms.

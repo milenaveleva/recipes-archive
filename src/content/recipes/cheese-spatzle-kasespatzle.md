@@ -225,7 +225,4 @@ createdAt: "2026-12-22"
 6. Heat the olive oil in a frying pan over high heat and fry the onion until golden.
 7. Add the spätzle and fry them, stirring now and then. Take the pan off the heat.
 8. Stir in the grated cheese, sprinkle with the chopped chives and serve straight away.
-
-## Tips
-
-- You will need a spätzle press or grater for the dough and a large non-stick frying pan for frying.
+9. You will need a spätzle press or grater for the dough and a large non-stick frying pan for frying.

@@ -251,8 +251,5 @@ createdAt: "2026-12-22"
 4. In a small bowl whisk the remaining 2 tbsp olive oil with the balsamic vinegar, honey and a pinch of salt and pepper.
 5. In a large salad bowl toss the warm bulgur with the roasted celeriac and the rocket. Pour over the dressing and mix gently.
 6. Crumble the gorgonzola over the salad and scatter with the toasted walnuts. Serve warm.
-
-## Tips
-
-- For more bite, whisk a teaspoon of wholegrain Dijon mustard into the dressing.
-- The salad makes a great packed lunch the next day, as the bulgur soaks up the dressing.
+7. For more bite, whisk a teaspoon of wholegrain Dijon mustard into the dressing.
+8. The salad makes a great packed lunch the next day, as the bulgur soaks up the dressing.

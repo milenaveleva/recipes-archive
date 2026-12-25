@@ -205,7 +205,4 @@ createdAt: "2026-12-22"
 3. Add the honey, almond milk, water, espresso, yogurt, mascarpone and vanilla extract. Stir everything until smooth.
 4. Divide the mixture between the prepared glasses, cover them and leave in the fridge overnight (or for at least 6 hours).
 5. Before serving, dust the tops with the remaining 5 g of cocoa powder.
-
-## Tips
-
-- For an even creamier result, top each glass with a little yogurt mixed with extra mascarpone when serving.
+6. For an even creamier result, top each glass with a little yogurt mixed with extra mascarpone when serving.

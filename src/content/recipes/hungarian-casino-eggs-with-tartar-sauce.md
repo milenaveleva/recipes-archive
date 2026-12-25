@@ -247,8 +247,5 @@ createdAt: "2026-12-22"
 5. Spread the cool tartar sauce evenly over the bottom of a serving platter.
 6. Put the yolk cream into a piping bag (or use two teaspoons) and fill the hollows of the egg whites generously. Arrange the filled eggs on the bed of tartar sauce.
 7. Sprinkle the tops with a pinch of sweet paprika, garnish with finely chopped fresh parsley and serve straight away with fresh whole-wheat rolls for the perfect Hungarian brunch.
-
-## Tips
-
-- For a perfectly smooth, bubble-free filling, push the yolks through a fine sieve before mixing.
-- You can make it the evening before: covered in the fridge, the flavours come together, so in the morning you only need to serve the fresh rolls alongside.
+8. For a perfectly smooth, bubble-free filling, push the yolks through a fine sieve before mixing.
+9. You can make it the evening before: covered in the fridge, the flavours come together, so in the morning you only need to serve the fresh rolls alongside.

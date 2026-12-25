@@ -183,7 +183,4 @@ updatedAt: "2026-12-22"
 2. Press the mixture evenly over the base of a 25 cm (10 in) tart tin and freeze for 30 minutes.
 3. Blend 2 cups of raspberries with the remaining dates and the lemon juice until smooth, then pour into the crust.
 4. Cover with the rest of the raspberries and chill for 30 minutes before slicing.
-
-## Tips
-
-- The tart keeps for 3 days in the fridge; an unfilled crust keeps for up to 4 weeks in the freezer.
+5. The tart keeps for 3 days in the fridge; an unfilled crust keeps for up to 4 weeks in the freezer.

@@ -247,7 +247,4 @@ updatedAt: "2026-12-22"
 1. Steam the sweet potato in a covered steamer basket over boiling water for 15–18 minutes until tender, then let it cool for 5 minutes.
 2. Put it in a high-speed blender with the hot broth, chili, garlic, onion powder, paprika, cayenne, oregano, lime juice and tomato paste, and blend on high for 2–3 minutes until completely smooth.
 3. Ladle into bowls, scatter over the cilantro and green onion and serve hot.
-
-## Tips
-
-- Hot water can replace the broth for a lighter soup.
+4. Hot water can replace the broth for a lighter soup.

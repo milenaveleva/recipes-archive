@@ -211,7 +211,4 @@ createdAt: "2026-11-14"
 3. Heat a grill (or grill pan) to about 230 °C. Place the eggplant slices on it and grill for about 5 minutes per side until nicely striped and soft.
 4. Lightly salt the grilled eggplant slices and arrange on a serving dish. Pile the chilled tomato mixture on top (making sure the excess liquid stays in the bowl).
 5. Sprinkle with fresh basil leaves, drizzle with a little more olive oil and serve immediately.
-
-## Tips
-
-- For a more filling dish, serve with fresh whole-wheat baguette or sprinkle with a little crumbled feta.
+6. For a more filling dish, serve with fresh whole-wheat baguette or sprinkle with a little crumbled feta.

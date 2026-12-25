@@ -221,7 +221,4 @@ createdAt: "2026-12-22"
 9. Pour the pumpkin mixture into the lined dish and bake for 15 minutes.
 10. After 15 minutes turn the oven down to 175 °C and bake for about another 40 minutes.
 11. Let the pie cool completely before serving. Dust with a little ground cinnamon.
-
-## Tips
-
-- For a festive touch, serve each slice with plant-based whipped cream and a pinch of cinnamon.
+12. For a festive touch, serve each slice with plant-based whipped cream and a pinch of cinnamon.

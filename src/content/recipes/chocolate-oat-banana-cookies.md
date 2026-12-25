@@ -204,7 +204,4 @@ createdAt: "2026-12-22"
 2. In a large bowl, mash the peeled banana with a fork. Chop the dark chocolate into small pieces and add it to the banana. Add the oats, egg, honey, cinnamon, baking soda, vanilla extract, cornstarch and a pinch of salt and mix everything well.
 3. With a spoon, shape the mixture into discs about 5 cm across on the tray; it makes about 12 cookies. Bake in the preheated oven for 20–22 minutes.
 4. Take the tray out of the oven and let the cookies cool on it for at least 30 minutes before serving.
-
-## Tips
-
-- The cookies are still soft when they come out of the oven; they firm up as they cool.
+5. The cookies are still soft when they come out of the oven; they firm up as they cool.

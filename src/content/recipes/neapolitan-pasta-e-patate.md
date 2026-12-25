@@ -276,8 +276,5 @@ createdAt: "2026-12-22"
 6. Tip the dry penne straight into the bubbling potato base (the Neapolitan risottata method). Cook over low-medium heat, stirring constantly, for the time on the pasta packet (about 9–11 minutes). If the pasta absorbs the liquid before it is cooked, add 1–2 more ladles of hot water a little at a time. The result should be a rich, thick, creamy ragù.
 7. Take the pot off the heat (it is important that it does not keep boiling). Add the diced mozzarella and the freshly grated Parmesan and stir vigorously for 1 minute, until the cheeses melt into a beautiful, stretchy, creamy emulsion with the potato sauce.
 8. Rest for 2 minutes, then ladle into deep plates. Finish with a little more black pepper, grated Parmesan and a few drops of good olive oil if you like. Serve hot.
-
-## Tips
-
-- The real secret of the Neapolitan dish is cooking the pasta right in the potato base: its starch stays in the pot and gives an inimitably thick, silky cream.
-- If you like smoky flavours, replace part of the mozzarella with a smoked cheese such as scamorza or smoked parenica: in Naples this is the traditional pasta e patate con provola.
+9. The real secret of the Neapolitan dish is cooking the pasta right in the potato base: its starch stays in the pot and gives an inimitably thick, silky cream.
+10. If you like smoky flavours, replace part of the mozzarella with a smoked cheese such as scamorza or smoked parenica: in Naples this is the traditional pasta e patate con provola.

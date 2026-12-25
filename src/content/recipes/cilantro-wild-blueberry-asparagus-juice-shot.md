@@ -174,7 +174,4 @@ updatedAt: "2026-12-22"
 1. Feed the cilantro, wild blueberries, asparagus and celery through a juicer in that order.
 2. Stir the spirulina and barley grass powder into the juice.
 3. Pour into a small glass and drink straight away.
-
-## Tips
-
-- 2 tbsp pure wild blueberry juice or 1 tbsp wild blueberry powder can replace the berries; stir it in with the powders.
+4. 2 tbsp pure wild blueberry juice or 1 tbsp wild blueberry powder can replace the berries; stir it in with the powders.

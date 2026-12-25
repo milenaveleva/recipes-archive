@@ -219,7 +219,4 @@ createdAt: "2026-12-22"
 1. Preheat the oven to 180 °C (top and bottom heat). Cut the squash into cubes and spread them on a baking tray lined with baking paper. Sprinkle with the cinnamon, mace and vanilla. Pour 50 ml of the apple juice underneath and roast for about 20-25 minutes until soft.
 2. When the squash is done, let it cool a little, then blend it with the coconut flour, baking powder, eggs and honey. Thin with the remaining apple juice if needed. The batter should be thick, not runny.
 3. Fill paper muffin cases three-quarters full with the batter. Press a few blackberries into each muffin, then bake for about 40 minutes. Check with a skewer that they are cooked through. To serve, dust with a little coconut flour.
-
-## Tips
-
-- Hokkaido squash does not need peeling: the skin softens completely during roasting and is edible.
+4. Hokkaido squash does not need peeling: the skin softens completely during roasting and is edible.

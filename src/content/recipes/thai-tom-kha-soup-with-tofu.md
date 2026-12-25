@@ -275,8 +275,5 @@ createdAt: "2026-12-22"
 6. Turn off the heat, squeeze in the fresh lime juice and season with salt to taste. (Add the lime juice at the end so it keeps its fresh aroma and does not turn bitter.)
 7. Ladle the hot, fragrant soup into deep bowls, making sure each portion gets creamy broth, tofu cubes and mushroom slices. Leave the woody lemongrass and ginger pieces in the pot or the bowl: they are only there for flavour.
 8. Sprinkle with freshly chopped coriander leaves, the reserved spring onion greens and the remaining chilli. Serve with fresh lime wedges on the side.
-
-## Tips
-
-- For crispier tofu, fry the cubes in a little oil until golden before cooking and place them on top of the soup only when serving.
-- The woody lemongrass stalks are not edible, but they give a wonderful citrus aroma while cooking: you can lift them out before serving.
+9. For crispier tofu, fry the cubes in a little oil until golden before cooking and place them on top of the soup only when serving.
+10. The woody lemongrass stalks are not edible, but they give a wonderful citrus aroma while cooking: you can lift them out before serving.

@@ -217,8 +217,5 @@ updatedAt: "2026-12-22"
 2. Blend them with the turmeric, garlic powder, onion powder, paprika, lemon juice and water until very smooth. Pour into a pot and bring to a gentle simmer.
 3. Steam the broccoli for 5–10 minutes until tender but still holding its shape, then stir it into the soup.
 4. Ladle into bowls and serve.
-
-## Tips
-
-- Cauliflower or asparagus can replace the broccoli.
-- Vegetable broth gives a richer soup than water.
+5. Cauliflower or asparagus can replace the broccoli.
+6. Vegetable broth gives a richer soup than water.

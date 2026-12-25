@@ -190,7 +190,4 @@ createdAt: "2026-12-22"
 4. Add the red curry paste to the onion and fry for another minute until fragrant. Pour in the coconut milk and vegetable stock and bring to the boil.
 5. Add the hot roasted pumpkin to the soup base. Simmer uncovered over low heat for 15 more minutes.
 6. Blend the soup completely smooth with a stick blender. Add salt if needed. Serve hot, as it thickens as it cools.
-
-## Tips
-
-- Garnish with fresh coriander, toasted pumpkin seeds or a little extra coconut milk.
+7. Garnish with fresh coriander, toasted pumpkin seeds or a little extra coconut milk.

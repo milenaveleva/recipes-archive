@@ -226,7 +226,4 @@ createdAt: "2026-12-22"
 2. Preheat the oven to 200 °C and line a baking tray with baking paper. Split the pita in half horizontally, then cut it into small cubes of about 1 × 1 cm. Spread the pita cubes on the tray and bake for 4–5 minutes at 190–200 °C. Stir them, then bake for another 4–5 minutes until golden and crisp.
 3. While the pita bakes, make the dressing: shake the olive oil, lemon juice, honey and salt together in a jar with a tight lid until fully combined. Pour it over the vegetables and toss well.
 4. Finally, add the crisp pita cubes to the salad and toss once more. Serve at once so the pita stays crunchy.
-
-## Tips
-
-- You can also toast the pita in a frying pan with a little olive oil if you'd rather not turn on the oven.
+5. You can also toast the pita in a frying pan with a little olive oil if you'd rather not turn on the oven.

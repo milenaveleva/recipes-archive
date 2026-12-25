@@ -294,8 +294,5 @@ createdAt: "2026-11-14"
 4. **Assembly and serving:** In a large salad bowl, mix the cooled mung beans with the chopped red onion, cucumber, cherry tomatoes and two thirds of the finely chopped herbs.
 5. Pour the lemon-cumin dressing over the salad and toss gently so that the spicy flavours permeate every ingredient evenly. Let it stand for 5-10 minutes.
 6. Before serving, sprinkle the top with crumbled feta, toasted walnuts, fresh pomegranate seeds and the remaining herbs. Serve with soft pita warmed in a pan or the oven.
-
-## Tips
-
-- Mung beans do not need to be soaked in advance, but if soaked in cold water for a few hours, the cooking time drops to 15-20 minutes.
-- The salad is excellent both cold and at room temperature; covered in the fridge it keeps fresh for 2 days, so it is also perfect for meal prep.
+7. Mung beans do not need to be soaked in advance, but if soaked in cold water for a few hours, the cooking time drops to 15-20 minutes.
+8. The salad is excellent both cold and at room temperature; covered in the fridge it keeps fresh for 2 days, so it is also perfect for meal prep.

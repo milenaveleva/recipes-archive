@@ -147,7 +147,4 @@ updatedAt: "2026-12-22"
 1. Blend the fruit with 2 tbsp water, then pour into small moulds. An ice-cube tray works perfectly, so you can give your dog smaller cooling bites.
 2. You can also spread it into a LickiMat; what matters is that it comes out easily.
 3. Then put it in the freezer.
-
-## Tips
-
-- For dogs that are not lactose intolerant, the water can be replaced with plain yogurt.
+4. For dogs that are not lactose intolerant, the water can be replaced with plain yogurt.

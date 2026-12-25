@@ -223,8 +223,5 @@ createdAt: "2026-12-22"
 3. While the aubergine roasts, wash and core the pears, then cut into thin wedges. Roughly chop the walnuts and crumble the gorgonzola into smaller pieces.
 4. Take the part-roasted aubergine out of the oven. Arrange the thin pear slices on top, crumble over the creamy gorgonzola, and sprinkle with the chopped walnuts, fresh thyme and freshly ground black pepper.
 5. Drizzle a little honey over the slices, then return to the oven for another 8–10 minutes, until the cheese has melted and browned nicely and the walnuts are fragrant. Serve fresh and warm, on its own or with a crusty baguette.
-
-## Tips
-
-- In place of gorgonzola you can also use another blue cheese or a creamy camembert if you prefer a milder cheese.
-- When serving, a few drops of balsamic glaze make the contrast between the roasted pear and the salty cheese even more intense.
+6. In place of gorgonzola you can also use another blue cheese or a creamy camembert if you prefer a milder cheese.
+7. When serving, a few drops of balsamic glaze make the contrast between the roasted pear and the salty cheese even more intense.

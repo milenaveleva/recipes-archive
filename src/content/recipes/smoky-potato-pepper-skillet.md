@@ -231,7 +231,4 @@ updatedAt: "2026-12-22"
 2. Stir in the cayenne, paprika and cumin until everything is coated.
 3. Pour in the water, cover, turn the heat down and simmer for 10–15 minutes, stirring every few minutes, until the potatoes are nearly tender.
 4. Add the bell pepper and lime juice and cook for 5–10 minutes more until everything is tender. Serve hot, topped with cilantro.
-
-## Tips
-
-- Sweet potato works in place of potato, and chipotle powder in place of cayenne.
+5. Sweet potato works in place of potato, and chipotle powder in place of cayenne.

@@ -234,8 +234,5 @@ createdAt: "2026-11-14"
 6. **Assembly and serving:** In a large salad bowl, whisk the remaining extra virgin olive oil with the balsamic vinegar, a pinch of salt and pepper until smooth.
 7. Add the cooled orzo, the roasted beetroot cubes and the fresh, washed rocket to the dressing. Fold together gently so the beetroot juice gives the orzo a lovely ruby colour without the rocket leaves collapsing.
 8. Crumble the creamy feta over the salad, sprinkle with the fragrant toasted pine nuts, and serve lukewarm or as a fresh cold main-course salad.
-
-## Tips
-
-- Even quicker with pre-cooked beetroot: if you're in a hurry, you can use vacuum-packed pre-cooked beetroot. In that case the roasting time drops to 15 minutes, just enough for the edges to brown nicely.
-- Great for the next day too: this grain salad keeps well in the fridge, so it's ideal for a work lunch or picnic. If making it ahead, add the rocket and toasted nuts only right before serving so they stay crisp.
+9. Even quicker with pre-cooked beetroot: if you're in a hurry, you can use vacuum-packed pre-cooked beetroot. In that case the roasting time drops to 15 minutes, just enough for the edges to brown nicely.
+10. Great for the next day too: this grain salad keeps well in the fridge, so it's ideal for a work lunch or picnic. If making it ahead, add the rocket and toasted nuts only right before serving so they stay crisp.

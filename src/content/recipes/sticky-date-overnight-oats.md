@@ -200,8 +200,5 @@ createdAt: "2026-12-22"
 1. Blend the almond milk with one of the dates, the almond butter, vanilla, cinnamon and salt until mostly smooth; a few flecks of date are fine.
 2. Chop the second date. Pour the date milk into a jar, add the chopped date, oats and chia seeds, stir well, close the lid and refrigerate for at least 4 hours.
 3. Eat cold, or warm it in a small pan over a medium heat, or in the microwave in short bursts, until steaming.
-
-## Tips
-
-- Use 240 ml milk if you plan to heat it in the morning.
-- The oats keep in the fridge for up to 4 days.
+4. Use 240 ml milk if you plan to heat it in the morning.
+5. The oats keep in the fridge for up to 4 days.

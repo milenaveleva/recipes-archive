@@ -190,7 +190,4 @@ updatedAt: "2026-12-22"
 2. Pulse the apricots until broken down, then return the almonds and add the coconut, orange zest, ginger, orange juice and cinnamon. Process until the mixture holds together in a ball.
 3. Roll small spoonfuls into balls, wetting your hands lightly if the mixture sticks.
 4. Roll each ball in the crushed almonds to coat, and serve.
-
-## Tips
-
-- Coconut flakes make a good alternative coating to the almonds.
+5. Coconut flakes make a good alternative coating to the almonds.

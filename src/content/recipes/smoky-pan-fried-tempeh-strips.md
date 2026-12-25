@@ -195,7 +195,4 @@ createdAt: "2026-12-22"
 2. Lay the tempeh slices in the marinade, close the lid and turn the container over gently a few times so every slice is coated.
 3. Leave to soak for up to an hour at room temperature, or up to a day in the fridge.
 4. Warm the avocado oil in a non-stick frying pan over a medium heat, lift the slices out of the marinade and fry them for 2–4 minutes on each side until deep golden.
-
-## Tips
-
-- As a protein for a meal this serves two; as a few strips alongside breakfast it stretches to four.
+5. As a protein for a meal this serves two; as a few strips alongside breakfast it stretches to four.

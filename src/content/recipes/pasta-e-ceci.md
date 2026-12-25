@@ -232,8 +232,5 @@ createdAt: "2026-11-22"
 5. Remove the cooked rosemary sprigs. Take a ladleful of chickpeas into a deep bowl, mash it creamy with a stick blender or a fork, and pour it back into the pot; this is the secret of the characteristic creamy Roman sauce.
 6. **Cooking the pasta and serving:** Add the dry pasta directly to the bubbling chickpea broth. Cook over low-medium heat, stirring often, for 8-10 minutes until the pasta is "al dente" and has absorbed the rich flavours (if it gets too thick, add 1-2 dl of hot water).
 7. Take off the heat and stir in half of the grated Parmesan and the remaining 1 tablespoon of extra virgin olive oil for a silky shine. Serve immediately in deep bowls, topped with fresh Parmesan, freshly ground black pepper and a fine sprig of fresh rosemary leaves.
-
-## Tips
-
-- Cooking the pasta directly in the chickpea broth (the risottata technique) gives an incredibly thick, creamy texture, because the starch of the pasta dissolves straight into the sauce.
-- Just before serving, drizzle over a little high-quality raw extra virgin olive oil, which highlights the woody, aromatic freshness of the rosemary.
+8. Cooking the pasta directly in the chickpea broth (the risottata technique) gives an incredibly thick, creamy texture, because the starch of the pasta dissolves straight into the sauce.
+9. Just before serving, drizzle over a little high-quality raw extra virgin olive oil, which highlights the woody, aromatic freshness of the rosemary.

@@ -156,7 +156,4 @@ createdAt: "2026-12-22"
 1. Wash the fresh basil leaves and chop them finely, then crush the garlic cloves.
 2. Add the chopped basil, the crushed garlic and a pinch of salt to the olive oil in a bowl. Stir well until the seasonings are evenly distributed.
 3. Put it in the fridge so the flavours can come together. Serve with fresh baguette or your favourite bread.
-
-## Tips
-
-- It goes very well with grilled vegetables too.
+4. It goes very well with grilled vegetables too.

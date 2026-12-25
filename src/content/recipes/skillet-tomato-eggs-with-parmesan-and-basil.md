@@ -250,7 +250,4 @@ createdAt: "2026-12-22"
 6. Crack the eggs one by one into the wells, then season them lightly with salt and pepper. Cover the pan with a lid and cook over low heat for 5-7 minutes, until the whites are set but the yolks are still soft.
 7. Meanwhile, finely chop the fresh basil. When the eggs are done, sprinkle the pan with the grated parmesan. Cover again for 30-60 seconds so the cheese melts nicely.
 8. Take the pan off the heat and scatter over the fresh basil and the chilli flakes. Serve straight away, ideally with crisply toasted slices of bread.
-
-## Tips
-
-- For an even richer meal, serve with freshly toasted whole-wheat sourdough.
+9. For an even richer meal, serve with freshly toasted whole-wheat sourdough.

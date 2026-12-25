@@ -229,8 +229,5 @@ createdAt: "2026-12-22"
 3. Spread the creamy ricotta mixture inside the scored border. Scatter the diced fresh salmon evenly over the cream.
 4. Brush the free edges of the pastry with the remaining beaten egg. Bake for 20–25 minutes, until the pastry edge is golden and crisp and the salmon is cooked through.
 5. Take the tart out of the oven, sprinkle with the remaining dill, drizzle with a little more fresh lemon juice, then slice and serve warm.
-
-## Tips
-
-- For extra silkiness, drizzle the salmon pieces with a few drops of extra virgin olive oil before baking.
-- Serve with a green salad tossed in a lemon and olive oil dressing for a light, elegant summer meal.
+6. For extra silkiness, drizzle the salmon pieces with a few drops of extra virgin olive oil before baking.
+7. Serve with a green salad tossed in a lemon and olive oil dressing for a light, elegant summer meal.

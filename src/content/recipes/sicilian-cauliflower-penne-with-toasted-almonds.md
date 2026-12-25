@@ -252,8 +252,5 @@ createdAt: "2026-12-22"
 5. Add the sliced garlic and the chilli flakes to the cauliflower and fry for another minute until fragrant. Pour in a little of the reserved pasta water to make a juicy base.
 6. Toss the drained pasta into the pan with the cauliflower. Stir in the chopped parsley and half of the grated parmesan, adding a little more pasta water as needed so that a creamy emulsion coats the pasta.
 7. Serve in deep plates, sprinkled generously with the golden toasted almonds and the remaining grated parmesan, and drizzled with a few drops of good extra virgin olive oil.
-
-## Tips
-
-- For an even more intense Sicilian flavour, fry 2–3 anchovy fillets in oil with the garlic, or add a handful of raisins and capers to the sauce.
-- The pasta water is key: its starch combines with the olive oil and cheese to create a silky, restaurant-quality sauce.
+8. For an even more intense Sicilian flavour, fry 2–3 anchovy fillets in oil with the garlic, or add a handful of raisins and capers to the sauce.
+9. The pasta water is key: its starch combines with the olive oil and cheese to create a silky, restaurant-quality sauce.

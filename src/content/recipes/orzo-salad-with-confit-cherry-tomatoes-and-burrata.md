@@ -250,8 +250,5 @@ createdAt: "2026-12-22"
 5. In a large bowl, mix the cooled orzo with the warm confit tomatoes and their garlicky oil. Add the balsamic vinegar, taste and season with more salt and pepper.
 6. Gently fold in the rocket and the torn basil leaves.
 7. Divide the salad between deep plates. Set the burrata on top, tear it open in the middle, scatter with the toasted pine nuts and finish with a few more drops of balsamic vinegar.
-
-## Tips
-
-- Do not pour away the garlicky oil left from the confit: it is the best dressing for the salad.
-- Take the burrata out of the fridge 20 minutes before serving so it is at its creamiest at room temperature.
+8. Do not pour away the garlicky oil left from the confit: it is the best dressing for the salad.
+9. Take the burrata out of the fridge 20 minutes before serving so it is at its creamiest at room temperature.

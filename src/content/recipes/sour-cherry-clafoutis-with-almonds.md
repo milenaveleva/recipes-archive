@@ -243,8 +243,5 @@ createdAt: "2026-12-22"
 6. Bake in the preheated oven for 35–40 minutes, until the clafoutis rises nicely, the top is golden brown and the centre is softly set.
 7. Take it out of the oven and leave it to cool to lukewarm for 10–15 minutes.
 8. Before serving, drizzle the top with the teaspoon of honey, then slice and serve while still warm. It is a lovely summer dessert on its own or with a scoop of ice cream.
-
-## Tips
-
-- Clafoutis works with both fresh and frozen sour cherries. It sinks a little as it cools, which is quite normal for a traditional French custard pudding.
-- Sprinkle the flaked almonds on before baking, so they toast and add a crunchy texture to the soft, creamy pudding.
+9. Clafoutis works with both fresh and frozen sour cherries. It sinks a little as it cools, which is quite normal for a traditional French custard pudding.
+10. Sprinkle the flaked almonds on before baking, so they toast and add a crunchy texture to the soft, creamy pudding.

@@ -171,7 +171,4 @@ updatedAt: "2026-12-22"
 
 1. Put everything in a blender and blend until smooth and thick.
 2. Pour into a glass and drink straight away.
-
-## Tips
-
-- Water, oat milk, coconut milk or unsweetened almond milk can replace the coconut water.
+3. Water, oat milk, coconut milk or unsweetened almond milk can replace the coconut water.

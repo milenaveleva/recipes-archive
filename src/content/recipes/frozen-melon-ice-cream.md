@@ -157,7 +157,4 @@ createdAt: "2026-12-22"
 3. Pour half the cream into the hollow of the frozen watermelon half. Keep stirring the cream with a spoon while scraping the frozen inner wall of the melon, to make a soft, creamy melon ice cream straight away.
 4. Repeat with the cantaloupe and the rest of the cream.
 5. Serve in small bowls or straight from the frozen melon shells, drizzled with a little honey.
-
-## Tips
-
-- Use a rich whipping cream: it freezes creamiest as you scrape the frozen melon flesh.
+6. Use a rich whipping cream: it freezes creamiest as you scrape the frozen melon flesh.

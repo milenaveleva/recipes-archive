@@ -231,7 +231,4 @@ updatedAt: "2026-12-22"
 2. Mash the chickpeas in a bowl until almost smooth.
 3. Mix in the red onion, celery, mustard, tahini, lemon juice, dill, salt and nori.
 4. Spread the salad over each tortilla, roll up tightly and cut into pinwheels. Serve straight away.
-
-## Tips
-
-- For a grain-free version, spread the salad on long zucchini ribbons cut with a peeler and roll them up.
+5. For a grain-free version, spread the salad on long zucchini ribbons cut with a peeler and roll them up.

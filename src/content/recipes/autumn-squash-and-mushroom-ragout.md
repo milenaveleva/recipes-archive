@@ -246,8 +246,5 @@ createdAt: "2026-12-22"
 4. Add the carrots and mushrooms. Season with salt and pepper and simmer, covered, over moderate heat for 8–10 minutes until the mushrooms release their juices and shrink a little.
 5. Add the squash cubes. If needed, add a little more water (about 100–150 ml), cover and simmer gently for another 12–15 minutes until the squash is creamy-soft but not falling apart and the sauce is thick and rich.
 6. Turn off the heat and scatter the hot ragout with finely chopped fresh parsley. Serve on its own as a filling plant-based main, or with crusty whole-grain bread or boiled pearl barley.
-
-## Tips
-
-- For a richer dish, serve with a spoonful of plant-based sour cream and scatter with pumpkin seeds toasted in a dry pan.
-- It keeps for 2–3 days in a closed container in the fridge; reheated, the autumn spices meld even more.
+7. For a richer dish, serve with a spoonful of plant-based sour cream and scatter with pumpkin seeds toasted in a dry pan.
+8. It keeps for 2–3 days in a closed container in the fridge; reheated, the autumn spices meld even more.

@@ -174,7 +174,4 @@ createdAt: "2026-12-22"
 2. Choose a suitable dish: for one portion a wide glass works, for several portions a glass baking dish.
 3. Dip a biscuit in the coffee for about 2 seconds, then lay it in the bottom of the glass. Top with sliced banana and spread with quark. Repeat the layers with the next soaked biscuit, banana and quark until you reach the number of layers you want (three in this recipe).
 4. Dust the top quark layer with cocoa powder. Chill before serving so the flavours come together.
-
-## Tips
-
-- For a creamier texture, stir a little plain yogurt into the quark.
+5. For a creamier texture, stir a little plain yogurt into the quark.

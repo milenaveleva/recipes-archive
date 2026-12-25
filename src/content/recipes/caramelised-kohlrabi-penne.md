@@ -237,8 +237,5 @@ createdAt: "2026-12-22"
 4. Meanwhile cook the penne in the boiling water until al dente, as the packet says (about 9–10 minutes). Before draining, scoop out a mugful of the pasta water for the sauce.
 5. Toss the drained hot pasta straight into the kohlrabi pan. Add the rest of the olive oil, the grated lemon zest, a little fresh lemon juice, two thirds of the freshly grated Parmesan and half a ladleful of the starchy pasta water. Shake and toss over medium heat for 1 minute until the oil and Parmesan form a silky, glossy coating on the pasta. Add a little more pasta water if needed.
 6. Divide between warm deep plates and top with the remaining Parmesan, a few fresh thyme leaves and freshly ground pepper. Serve at once, piping hot.
-
-## Tips
-
-- The pasta water is worth its weight in gold: its starch, cooked with the oil and Parmesan, makes the classic creamy Italian coating without any cream.
-- If you like it spicy, fry a pinch of dried chilli flakes in the oil with the garlic.
+7. The pasta water is worth its weight in gold: its starch, cooked with the oil and Parmesan, makes the classic creamy Italian coating without any cream.
+8. If you like it spicy, fry a pinch of dried chilli flakes in the oil with the garlic.

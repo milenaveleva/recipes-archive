@@ -259,8 +259,5 @@ createdAt: "2026-12-22"
 5. Arrange the roasted eggplant rounds over the cream in a neat circular pattern. Fold the free edges of the pastry over the filling, making rustic pleats.
 6. Brush the pastry rim with the beaten egg and sprinkle with the remaining grated Parmesan. Bake in an oven preheated to 190 °C for 30–35 minutes, until the pastry is crisp and golden brown.
 7. After baking, drizzle the roasted eggplant with the remaining olive oil, garnish with fresh basil leaves, then slice and serve lukewarm.
-
-## Tips
-
-- Work quickly and keep the dough cold so the pastry stays tender and flaky.
-- The galette is excellent lukewarm or at room temperature, with a crisp autumn green salad.
+8. Work quickly and keep the dough cold so the pastry stays tender and flaky.
+9. The galette is excellent lukewarm or at room temperature, with a crisp autumn green salad.

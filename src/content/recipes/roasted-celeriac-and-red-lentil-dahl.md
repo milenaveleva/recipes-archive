@@ -298,8 +298,5 @@ createdAt: "2026-12-22"
 5. Pour the chopped tomatoes and coconut milk over the spiced base, add the rinsed lentils, season with salt and pour in 300 ml water. Bring to the boil, then lower the heat and simmer, covered, for 12–15 minutes. Stir in the browned celeriac and cook for another 8–10 minutes, until the lentils are creamy and the celeriac is butter-soft.
 6. While the dahl cooks, cook the brown basmati rice in twice its volume of lightly salted water until tender, then let it rest covered for a few minutes.
 7. Take the dahl off the heat and squeeze in the juice of half the lime. Serve with the warm rice, scatter generously with chopped coriander and offer the remaining lime in wedges.
-
-## Tips
-
-- Browning the celeriac first is key: the caramelised crust gives it a deep, nutty aroma that balances the spicy, creamy lentils.
-- If you like real Indian heat, fry a finely chopped green chilli with the onion.
+8. Browning the celeriac first is key: the caramelised crust gives it a deep, nutty aroma that balances the spicy, creamy lentils.
+9. If you like real Indian heat, fry a finely chopped green chilli with the onion.

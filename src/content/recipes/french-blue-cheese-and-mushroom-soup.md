@@ -268,8 +268,5 @@ createdAt: "2026-12-22"
 6. Take the soup off the heat, add the plant-based cooking cream and 60 g of the crumbled blue cheese (keep the remaining 20 g for serving). Blend with a powerful stick blender until completely smooth and velvety.
 7. Toast the walnuts in a dry frying pan for 2–3 minutes until fragrant, then chop roughly. In the same pan, fry the reserved mushroom slices in the remaining olive oil until golden. Slice and toast the baguette.
 8. Ladle the hot soup into deep bowls and top with the fried mushrooms, the remaining crumbled blue cheese and the toasted walnuts. Serve with the warm, crisp baguette slices.
-
-## Tips
-
-- French blue cheeses such as Roquefort or Bleu d'Auvergne paired with earthy chestnut mushrooms are a classic of autumn bistro cooking.
-- Always toast the walnuts dry just before serving: the heat releases their oils and gives a crunchy, nutty contrast to the creamy soup.
+9. French blue cheeses such as Roquefort or Bleu d'Auvergne paired with earthy chestnut mushrooms are a classic of autumn bistro cooking.
+10. Always toast the walnuts dry just before serving: the heat releases their oils and gives a crunchy, nutty contrast to the creamy soup.

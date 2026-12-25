@@ -150,7 +150,4 @@ createdAt: "2026-11-29"
 4. Heat the almond milk in a pan to a gentle simmer, without letting it boil, and keep it there for 5–10 minutes, stirring all the time.
 5. Take the pan off the heat, gently stir in the lemon juice and leave to cool for about 2 hours, until curds form.
 6. Tip the curds into a cheesecloth-lined sieve, put a light weight on top and leave for about 1 hour to drain. Press into a mould if you want a firmer ricotta, and keep chilled.
-
-## Tips
-
-- The leftover almond pulp can go into baking in place of some almond flour.
+7. The leftover almond pulp can go into baking in place of some almond flour.

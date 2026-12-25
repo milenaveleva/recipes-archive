@@ -195,7 +195,4 @@ createdAt: "2026-12-22"
 5. Beat the egg in a small bowl and brush the tops of the strudels generously with it.
 6. Put the tray in an oven preheated to 200 °C and bake for about 40 minutes, until golden brown.
 7. After baking, let it cool completely, then glaze with a little honey before serving and cut into 12 slices.
-
-## Tips
-
-- For an even crisper result, scatter a few whole-wheat breadcrumbs on the pastry under the apple filling: they soak up the remaining moisture.
+8. For an even crisper result, scatter a few whole-wheat breadcrumbs on the pastry under the apple filling: they soak up the remaining moisture.

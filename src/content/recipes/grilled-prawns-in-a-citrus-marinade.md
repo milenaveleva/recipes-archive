@@ -207,7 +207,4 @@ createdAt: "2026-12-22"
 2. Heat the olive oil in a frying pan over a medium heat, then add the prawns (keep the marinade). Sear for half a minute, then turn them over. Add the finely chopped ginger, the chopped chili and the crushed garlic. Fry for another half minute.
 3. Add the juices from the prawn heads to the citrus marinade the prawns rested in.
 4. Pour the marinade into the pan and cook for 1 minute, stirring now and then. Take off the heat and stir in the fresh coriander. Serve with lime wedges and fresh whole-wheat bread or baguette.
-
-## Tips
-
-- Edible yield: 24 head-on prawns of 16–20 count weigh about 32 g each whole; about 18 g of each (55 %) is meat, so 430 g of prawn meat is counted.
+5. Edible yield: 24 head-on prawns of 16–20 count weigh about 32 g each whole; about 18 g of each (55 %) is meat, so 430 g of prawn meat is counted.

@@ -265,7 +265,4 @@ createdAt: "2026-12-22"
 4. Slice the cooled sponge in half horizontally and chill for 30 minutes.
 5. Make the cream: beat the cream cheese, olive oil, the remaining 50 g honey and the vanilla extract for 2–3 minutes until fluffy. Spread half the cream over the bottom layer, smooth it, then place the top layer on it. Spread the rest of the cream over the top. Coat the sides only thinly, then scrape off the excess with a bench scraper or spatula so the layers stay visible (this gives the naked look).
 6. Chill the cake for at least 1 hour before cutting it into 10 slices and serving.
-
-## Tips
-
-- Decorate the top with thinly sliced pineapple and fresh lemon balm leaves for an even fresher look.
+7. Decorate the top with thinly sliced pineapple and fresh lemon balm leaves for an even fresher look.

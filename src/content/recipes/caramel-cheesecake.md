@@ -233,7 +233,4 @@ createdAt: "2026-12-22"
 4. After baking, leave the cheesecake to cool in the open oven for 2 hours. Then take it out and let it cool for another 1-2 hours at room temperature.
 5. Meanwhile, make the caramel sauce. Put the 100 g of honey for the sauce in a medium frying pan and heat it over low to medium heat for 4-6 minutes until it darkens and caramelises. Do not stir, just watch it so it does not burn. Meanwhile, warm the plant-based cream in a small saucepan. When the honey has caramelised, pour in the warm cream and stir until smooth. Add the olive oil for the sauce and stir it in. Cook over low heat for another 1-2 minutes. Take it off the heat, stir in the salt and leave to cool for at least 10-15 minutes.
 6. Pour the caramel sauce over the cooled cheesecake and serve.
-
-## Tips
-
-- If you would rather not make a sauce at all, add another 50 g of honey to the cheesecake filling.
+7. If you would rather not make a sauce at all, add another 50 g of honey to the cheesecake filling.

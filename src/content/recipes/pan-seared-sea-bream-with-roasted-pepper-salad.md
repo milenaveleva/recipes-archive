@@ -266,8 +266,5 @@ createdAt: "2026-12-22"
 5. Pour this dressing over the peeled pepper strips.
 6. Dry the fish and sear it skin-side down in a hot frying pan until the skin is golden, then turn it over and move the pan off the heat so the other side gets a little heat without overcooking.
 7. Serve the freshly cooked fish with the pepper salad and fresh herbs.
-
-## Tips
-
-- Any fish fillet works.
-- The pepper salad is a great side for anything grilled and keeps for several days in a jar in the fridge.
+8. Any fish fillet works.
+9. The pepper salad is a great side for anything grilled and keeps for several days in a jar in the fridge.

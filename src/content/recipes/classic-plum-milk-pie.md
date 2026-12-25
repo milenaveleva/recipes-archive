@@ -231,8 +231,5 @@ createdAt: "2026-12-22"
 5. Arrange the prepared plums cut side up in the greased dish, then carefully pour the runny batter over them.
 6. Bake in the preheated oven for 40–45 minutes, until the pie has set and the top is an appetising golden brown.
 7. Take it out of the oven and let it cool and rest in the dish for at least 15–20 minutes so the custard sets enough to slice. Before serving, drizzle with a little honey and serve warm, in slices.
-
-## Tips
-
-- The batter is very runny; don't worry, the eggs and flour set it into a creamy, silky layer as it bakes.
-- Frozen plums work too: layer them straight into the dish without thawing.
+8. The batter is very runny; don't worry, the eggs and flour set it into a creamy, silky layer as it bakes.
+9. Frozen plums work too: layer them straight into the dish without thawing.

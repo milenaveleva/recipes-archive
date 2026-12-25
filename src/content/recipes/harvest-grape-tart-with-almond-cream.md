@@ -213,7 +213,4 @@ createdAt: "2026-12-22"
 5. Spread the almond cream evenly over the pastry, then scatter the washed grapes thickly on top.
 6. Bake in an oven preheated to 180 °C for about 35–40 minutes, until the pastry is golden and crisp and the grapes have roasted and lightly caramelised.
 7. Let the tart cool to lukewarm in the tin before slicing and serving.
-
-## Tips
-
-- A mix of crisp white and dark purple table grapes makes the tart especially pretty and juicy.
+8. A mix of crisp white and dark purple table grapes makes the tart especially pretty and juicy.

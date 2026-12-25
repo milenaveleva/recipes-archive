@@ -164,7 +164,4 @@ createdAt: "2026-12-22"
 2. Add the cranberries, peanut butter and honey and keep processing until the mixture clumps into a dough.
 3. Add the puffed quinoa and chocolate chips and pulse a few times to spread them through.
 4. Scoop out spoonfuls and roll into 12 neat balls. Store them in an airtight container in the fridge.
-
-## Tips
-
-- For a nut-free batch, blend 64 g sunflower seeds to a paste and use that with the same method.
+5. For a nut-free batch, blend 64 g sunflower seeds to a paste and use that with the same method.

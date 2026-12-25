@@ -217,7 +217,4 @@ createdAt: "2026-12-22"
 2. Put all the batter ingredients in a tall container and blend smooth with a stick blender. If the batter seems too thick, add 50–100 ml water as needed.
 3. Heat a large non-stick frying pan (about 22 cm). Pour in the batter one pancake at a time and cook for 1–2 minutes on each side. This amount makes about 6 pancakes.
 4. Fill the pancakes with the chilled strawberry mixture and serve fresh, 2 per person.
-
-## Tips
-
-- Garnish with extra mint when serving.
+5. Garnish with extra mint when serving.

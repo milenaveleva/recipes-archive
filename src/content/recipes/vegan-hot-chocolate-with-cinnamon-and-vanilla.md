@@ -191,7 +191,4 @@ createdAt: "2026-12-22"
 1. Pour the oat milk into a small pan. Add the halved vanilla pod and the cinnamon stick. Bring to the boil, then take off the heat and leave the spices to infuse in the milk for about 25 minutes.
 2. After resting, remove the cinnamon and the vanilla pod. Reheat the milk, then add the finely broken dark chocolate, the cocoa powder, the honey and a pinch of salt. Whisk until smooth and the chocolate has completely melted.
 3. For an even creamier, frothier drink, blend it with a stick blender. Finally add a pinch of ground chilli to taste for a little heat, and serve hot.
-
-## Tips
-
-- Top with vegan whipped cream or a little grated dark chocolate.
+4. Top with vegan whipped cream or a little grated dark chocolate.

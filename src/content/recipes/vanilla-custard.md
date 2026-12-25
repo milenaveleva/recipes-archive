@@ -177,8 +177,5 @@ createdAt: "2026-12-22"
 3. Pour the hot liquid onto the yolks in a slow, steady stream, whisking all the time.
 4. Return the mixture to the pan and whisk constantly over a medium heat until it thickens and just begins to bubble.
 5. Take it off the heat at once, whisk in the remaining 100 ml of cream and keep whisking for a minute so it is perfectly smooth. Serve warm.
-
-## Tips
-
-- It keeps for up to 3 days in the fridge; bring it almost to the boil again before serving.
-- A good way to use the yolks left over from lemon raspberry friands.
+6. It keeps for up to 3 days in the fridge; bring it almost to the boil again before serving.
+7. A good way to use the yolks left over from lemon raspberry friands.

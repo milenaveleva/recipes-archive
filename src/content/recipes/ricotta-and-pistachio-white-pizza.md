@@ -243,8 +243,5 @@ createdAt: "2026-12-22"
 7. Lay the base on a baking tray lined with baking paper. Spread the ricotta evenly over it, then scatter with the torn mozzarella and half of the crushed pistachios.
 8. Bake in the hot oven for 10–12 minutes, until golden, with a crisp rim and bubbling cheese.
 9. Out of the oven, scatter with the remaining crunchy pistachios and the rest of the Parmesan and garnish with fresh basil leaves. Serve warm, cut into wedges.
-
-## Tips
-
-- Drain the ricotta well before using it, so the base stays crisp and doesn't go soggy while baking.
-- To intensify the pistachio flavour, toast the chopped nuts in a dry frying pan for 1–2 minutes before scattering them.
+10. Drain the ricotta well before using it, so the base stays crisp and doesn't go soggy while baking.
+11. To intensify the pistachio flavour, toast the chopped nuts in a dry frying pan for 1–2 minutes before scattering them.

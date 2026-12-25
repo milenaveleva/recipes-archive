@@ -336,8 +336,5 @@ createdAt: "2026-11-14"
 6. Remove the woody outer layer of the lemongrass and chop the white inner part finely together with the garlic and chilli. In a hot frying pan, heat sunflower oil, fry the fragrant aromatics for 1 minute, then add the cleaned prawns. Drizzle with the fish sauce, soy sauce and sesame oil, then fry over high heat for 3-4 minutes until the prawns are pink and crisp-tender.
 7. **Assembly and serving:** Open up the warm steamed bao buns and spread the insides with the spicy sriracha yogurt sauce.
 8. Fill with the lemongrass prawns, pile on the crunchy pickled carrot and cucumber, and sprinkle with fresh coriander and thinly sliced spring onions. Serve immediately, hot!
-
-## Tips
-
-- The secret to perfectly soft bao buns is finely milled whole-wheat flour and resting after steaming: after turning off the heat, leave the steamer covered for another 2-3 minutes so the buns do not collapse.
-- If you want an even juicier result, add the freshly squeezed juice of half a lime to the pan at the last moment when frying the prawns.
+9. The secret to perfectly soft bao buns is finely milled whole-wheat flour and resting after steaming: after turning off the heat, leave the steamer covered for another 2-3 minutes so the buns do not collapse.
+10. If you want an even juicier result, add the freshly squeezed juice of half a lime to the pan at the last moment when frying the prawns.

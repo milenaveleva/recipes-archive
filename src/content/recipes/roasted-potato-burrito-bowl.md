@@ -378,9 +378,6 @@ updatedAt: "2026-12-22"
 5. For the sauce, steam the diced potato and carrot for 10–12 minutes until soft, then blend with the lime juice, onion powder, garlic powder and paprika until smooth.
 6. For the salsa, stir the tomatoes, red onion, lime juice, garlic, serrano, cilantro and cumin together in a bowl.
 7. Share the rice between two bowls and top with the potatoes, salsa and cheese sauce. Finish with cilantro leaves and hot peppers.
-
-## Tips
-
-- Gold potatoes work as well as red ones.
-- Cauliflower rice makes a lighter base than brown rice.
-- A jalapeño can stand in for the serrano.
+8. Gold potatoes work as well as red ones.
+9. Cauliflower rice makes a lighter base than brown rice.
+10. A jalapeño can stand in for the serrano.

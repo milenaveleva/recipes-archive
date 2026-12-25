@@ -184,7 +184,4 @@ updatedAt: "2026-12-22"
 4. Press the mixture onto the sheet in an even layer about 5 mm thick.
 5. Bake for 25–35 minutes until golden.
 6. Leave untouched for 10 minutes, then break into clusters and cool completely. Keeps for a week in an airtight jar.
-
-## Tips
-
-- Serve with banana milk or any plant milk.
+7. Serve with banana milk or any plant milk.

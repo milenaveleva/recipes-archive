@@ -164,7 +164,4 @@ updatedAt: "2026-12-22"
 1. Halve the cantaloupe and scoop out the seeds.
 2. Squeeze the lime over both halves and dust them with spirulina.
 3. Fill the hollows with berries, drizzle with honey and serve.
-
-## Tips
-
-- Any berries work: raspberries, blackberries or chopped strawberries.
+4. Any berries work: raspberries, blackberries or chopped strawberries.

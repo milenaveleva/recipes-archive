@@ -254,8 +254,5 @@ createdAt: "2026-12-22"
 5. Put the aubergines in a baking dish. Gently prise open the slits with a spoon and fill them generously with the fragrant caramelised onion and tomato filling.
 6. Drizzle the tops with the remaining 30 ml of olive oil, pour about 50 ml of water into the bottom of the dish and cover with foil. Bake in an oven preheated to 180 °C for 40 minutes, then remove the foil and bake for another 15 minutes, until the aubergine is meltingly soft and creamy.
 7. Sprinkle with fresh lemon juice before serving. Delicious hot, lukewarm or cold, with crusty bread.
-
-## Tips
-
-- Imam bayildi is traditionally best at room temperature or cold, when the flavours have fully melded.
-- For a richer dish, crumble a little feta over it when serving or offer cold Greek yogurt alongside.
+8. Imam bayildi is traditionally best at room temperature or cold, when the flavours have fully melded.
+9. For a richer dish, crumble a little feta over it when serving or offer cold Greek yogurt alongside.

@@ -259,7 +259,4 @@ createdAt: "2026-12-22"
 5. Whisk the cream, oat milk, eggs and grated Gruyère in a bowl. Season with salt and pepper. Pour the mixture into the pastry-lined tin.
 6. Arrange the peeled white asparagus spears and halved cherry tomatoes on top. Fold back the overhanging pastry edges and brush with olive oil.
 7. Bake for 45–50 minutes until the pastry is golden and crisp and the filling has set. Leave to rest for 10 minutes before serving.
-
-## Tips
-
-- Always snap or cut off the woody bottom of white asparagus and peel the spears thoroughly from the tip downwards.
+8. Always snap or cut off the woody bottom of white asparagus and peel the spears thoroughly from the tip downwards.

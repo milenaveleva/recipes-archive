@@ -232,7 +232,4 @@ createdAt: "2026-12-22"
 5. Pour in the cold vegetable stock, the olive oil and the lime juice.
 6. Season with salt and black pepper and blend until completely smooth and creamy.
 7. Chill in the fridge for at least 30 minutes. Serve garnished with fresh dill, diced cucumber and a few drops of olive oil.
-
-## Tips
-
-- For an even more refreshing soup, drop a few ice cubes into the bowls just before serving.
+8. For an even more refreshing soup, drop a few ice cubes into the bowls just before serving.

@@ -180,8 +180,5 @@ createdAt: "2026-12-22"
 5. Heat the oven to 175 °C and line a baking tray with baking paper.
 6. Cut the logs into 1 cm slices and set them on the tray with a little room between them. Bake for 10–13 minutes, until golden underneath; they will still be soft.
 7. Slide the paper with the cookies onto a wire rack and let them cool completely, which is when they firm up.
-
-## Tips
-
-- Well wrapped, the dough logs keep for 5 days in the fridge or 3 months in the freezer.
-- Baked cookies keep in an airtight tin for about 4 days.
+8. Well wrapped, the dough logs keep for 5 days in the fridge or 3 months in the freezer.
+9. Baked cookies keep in an airtight tin for about 4 days.

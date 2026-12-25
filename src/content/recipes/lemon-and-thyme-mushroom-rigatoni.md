@@ -228,8 +228,5 @@ createdAt: "2026-11-22"
 4. Stir in the finely chopped garlic and the fresh thyme, then fry for another minute. Season with salt and freshly ground black pepper.
 5. Pour the lemon juice, the grated lemon zest and half of the reserved pasta water over the mushrooms. Add the drained rigatoni and half of the grated Parmesan.
 6. Toss gently for 1-2 minutes, until the creamy sauce coats the pasta nicely. Serve immediately, garnished with the remaining grated Parmesan and fresh thyme.
-
-## Tips
-
-- Before grating the zest of the organic lemon, wash the fruit thoroughly with warm water and make sure to grate only the yellow part of the peel.
-- If you would like an even creamier texture, you can stir 2-3 tablespoons of fresh ricotta or plant-based cooking cream into the sauce at the end of cooking.
+7. Before grating the zest of the organic lemon, wash the fruit thoroughly with warm water and make sure to grate only the yellow part of the peel.
+8. If you would like an even creamier texture, you can stir 2-3 tablespoons of fresh ricotta or plant-based cooking cream into the sauce at the end of cooking.

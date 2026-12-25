@@ -170,7 +170,4 @@ createdAt: "2026-12-22"
 4. In another bowl, whip the cream just until it holds soft peaks.
 5. Fold the cream gently into the chocolate with a large metal spoon, keeping in as much air as possible.
 6. Spoon into six glasses and chill for at least an hour. Take them out of the fridge 15 minutes before serving.
-
-## Tips
-
-- Top with a few strawberries or some grated chocolate.
+7. Top with a few strawberries or some grated chocolate.

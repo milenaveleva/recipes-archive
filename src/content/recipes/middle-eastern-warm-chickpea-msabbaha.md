@@ -259,8 +259,5 @@ createdAt: "2026-12-22"
 5. Gently crush a third of the hot chickpeas with a fork or potato masher right in the pan, leaving two-thirds whole. Pour the warm chickpeas with their liquid into the creamy tahini and fold together carefully so the soft sauce and whole chickpeas make a rustic, creamy warm salad.
 6. Spoon the warm chickpea msabbaha into deep plates or bowls. Make a small well in the centre, drizzle generously with the olive oil, then scatter with the diced cherry tomatoes, the golden toasted pine nuts and plenty of fresh parsley.
 7. Warm the pitas for a few minutes in a frying pan or toaster, cut into wedges and serve straight away with the steaming warm salad.
-
-## Tips
-
-- The warm cooking liquid is the key: whisked into the tahini it emulsifies perfectly into a silky, light sauce that never feels heavy.
-- If you like more spice and heat, sprinkle the top with a pinch of sumac or Aleppo chilli flakes when serving.
+8. The warm cooking liquid is the key: whisked into the tahini it emulsifies perfectly into a silky, light sauce that never feels heavy.
+9. If you like more spice and heat, sprinkle the top with a pinch of sumac or Aleppo chilli flakes when serving.

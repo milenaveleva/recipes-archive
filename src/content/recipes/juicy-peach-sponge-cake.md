@@ -239,8 +239,5 @@ createdAt: "2026-12-22"
 6. Spread the soft batter in the prepared tin, arrange the peach wedges on top and sprinkle with the flaked almonds.
 7. Bake in the preheated oven for about 30-35 minutes, until the sponge is golden and a toothpick inserted comes out clean.
 8. Leave the cake to cool completely in the tin, then drizzle the top with honey before slicing and serve fresh.
-
-## Tips
-
-- If the peaches are really sweet and juicy, there is no need to peel them; the skins give the cake a lovely colour.
-- For an even richer treat, serve with a scoop of vanilla ice cream.
+9. If the peaches are really sweet and juicy, there is no need to peel them; the skins give the cake a lovely colour.
+10. For an even richer treat, serve with a scoop of vanilla ice cream.

@@ -220,7 +220,4 @@ createdAt: "2026-12-22"
 3. Add the potatoes to the soup, put the lid back on and cook for another 10 minutes. It does not matter if some of the vegetables break down; it only thickens the soup.
 4. Take two ladlefuls of vegetables and potato out of the soup (with as little liquid as possible) and set them aside. Blend what is left in the pot with a stick blender or food processor until completely smooth.
 5. Return the reserved vegetable pieces to the soup. Taste and add more salt if needed. Serve sprinkled generously with fresh chopped parsley.
-
-## Tips
-
-- For a richer flavour, add a little crushed garlic or a teaspoon of crumbled marjoram at the end of cooking.
+6. For a richer flavour, add a little crushed garlic or a teaspoon of crumbled marjoram at the end of cooking.

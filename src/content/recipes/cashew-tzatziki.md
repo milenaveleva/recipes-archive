@@ -185,7 +185,4 @@ updatedAt: "2026-12-22"
 2. Blend the cashews with the 120 ml fresh water, the garlic and the lemon juice until very smooth.
 3. Scrape into a bowl and stir in the cucumber, dill and salt, if using.
 4. Chill for at least 1 hour before serving.
-
-## Tips
-
-- Fresh mint works in place of the dill.
+5. Fresh mint works in place of the dill.

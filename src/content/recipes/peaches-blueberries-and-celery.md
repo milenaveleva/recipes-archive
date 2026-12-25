@@ -135,7 +135,4 @@ updatedAt: "2026-12-22"
 
 1. Lay the peach slices, celery and blueberries out on a plate or in a shallow bowl.
 2. Serve right away, while everything is cold and crisp.
-
-## Tips
-
-- Ordinary blueberries work just as well as wild ones.
+3. Ordinary blueberries work just as well as wild ones.

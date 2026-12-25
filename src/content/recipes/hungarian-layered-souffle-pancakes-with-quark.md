@@ -240,8 +240,5 @@ createdAt: "2026-12-22"
 4. Heat a 20–22 cm frying pan over medium heat and brush it with a little of the remaining olive oil. Ladle in a generous, thick layer of the fluffy batter, cover and cook for 2–3 minutes, until the underside is golden and the top has just set. Do not turn it over.
 5. Slide the pancake onto a round plate with the pale, uncooked side up. Spread it evenly with 2–3 tbsp of the lemon vanilla quark cream. Cook the next pancake, slide it onto the first and repeat the layering.
 6. Slide the last pancake on top with its golden side facing up. Drizzle with honey and cut into wedges like a cake while still warm.
-
-## Tips
-
-- The point of this pancake is that it is cooked slowly on one side only, so the layers stay soft, juicy and almost mousse-like with the warm quark filling.
-- For a special finish, slide the finished stack under a 200 °C grill for 3 minutes so the honey caramelises lightly on top.
+7. The point of this pancake is that it is cooked slowly on one side only, so the layers stay soft, juicy and almost mousse-like with the warm quark filling.
+8. For a special finish, slide the finished stack under a 200 °C grill for 3 minutes so the honey caramelises lightly on top.

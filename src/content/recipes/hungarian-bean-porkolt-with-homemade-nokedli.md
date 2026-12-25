@@ -279,8 +279,5 @@ createdAt: "2026-12-22"
 8. While the stew simmers, mix the flour, eggs and remaining salt in a bowl. Gradually add about 150–200 ml cold water and beat quickly with a wooden spoon into a smooth, nokedli-style batter (no need to overwork it).
 9. Bring a large pot of lightly salted water to a rolling boil. Press the batter through a nokedli maker into the water and cook for 2–3 minutes until the dumplings rise to the surface. Lift them out with a slotted spoon and rinse with cold water.
 10. Spoon the hot dumplings into deep plates and ladle plenty of the thick, fragrant bean pörkölt on top. Serve with pickles and a spoonful of plant-based sour cream.
-
-## Tips
-
-- For a fuller, silkier sauce, lightly crush a ladleful of beans with a fork against the side of the pan at the end of cooking.
-- If you start from dried beans, soak them overnight in cold water and pre-cook them with a bay leaf before adding them to the stew base.
+11. For a fuller, silkier sauce, lightly crush a ladleful of beans with a fork against the side of the pan at the end of cooking.
+12. If you start from dried beans, soak them overnight in cold water and pre-cook them with a bay leaf before adding them to the stew base.

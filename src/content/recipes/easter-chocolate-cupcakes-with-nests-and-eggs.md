@@ -269,8 +269,5 @@ createdAt: "2026-12-22"
 8. Whip the plant-based cream to stiff peaks. Add the mascarpone a spoonful at a time and keep whisking until smooth.
 9. Finally add the honey and the remaining 20 g cocoa and whisk briefly until combined.
 10. Spoon the cream into a piping bag and pipe nests onto the cupcakes. Place 3 mini chocolate eggs in the centre of each.
-
-## Tips
-
-- Have all the ingredients at room temperature when you make the batter.
-- No piping bag? A freezer bag with a corner snipped off pipes nests just as nicely.
+11. Have all the ingredients at room temperature when you make the batter.
+12. No piping bag? A freezer bag with a corner snipped off pipes nests just as nicely.

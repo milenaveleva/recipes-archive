@@ -83,7 +83,7 @@ describe('facetsOf', () => {
       doc('c', { balanceBand: 'moderate' }),
     ]);
     const balance = groups.find((g) => g.key === 'balance')!;
-    expect(balance.label).toBe('Nutrient balance');
+    expect(balance.label).toBe('Nutrient density');
     expect(balance.values.map((v) => v.label)).toEqual(['Excellent', 'Moderate', 'Low']);
   });
 });

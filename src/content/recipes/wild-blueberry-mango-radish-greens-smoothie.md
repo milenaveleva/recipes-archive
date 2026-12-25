@@ -204,10 +204,7 @@ updatedAt: "2026-12-22"
 
 1. Put everything except the water in a blender and blend until smooth.
 2. Add the water a little at a time until the smoothie is as thin as you like, then serve.
-
-## Tips
-
-- Coconut water or pure apple juice can stand in for the water.
-- A banana can replace the mango.
-- Mustard greens work if you cannot find radish greens.
-- Start with 1 tsp mustard powder and ½ cup parsley if the flavour is too strong.
+3. Coconut water or pure apple juice can stand in for the water.
+4. A banana can replace the mango.
+5. Mustard greens work if you cannot find radish greens.
+6. Start with 1 tsp mustard powder and ½ cup parsley if the flavour is too strong.

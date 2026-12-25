@@ -255,8 +255,5 @@ createdAt: "2026-12-22"
 4. Pour in the coconut milk and add the fish sauce and honey. Stir until smooth, bring to the boil, then lower the heat and simmer for 3–4 minutes until the sauce thickens slightly.
 5. Place the cod pieces in the simmering curry sauce. Cover and cook over low heat for 5–6 minutes until the fish is just cooked through but still juicy and flaky. Stir gently so the pieces don't break up.
 6. Take off the heat and season with fresh lime juice. Serve in deep plates with the rice, garnished with finely chopped fresh coriander, the chilli and lime wedges.
-
-## Tips
-
-- Cod cooks very quickly, so take care not to overcook it and it stays pleasantly soft and flaky.
-- If you like a stronger citrus note, grate a little unwaxed lime zest over the finished curry before serving.
+7. Cod cooks very quickly, so take care not to overcook it and it stays pleasantly soft and flaky.
+8. If you like a stronger citrus note, grate a little unwaxed lime zest over the finished curry before serving.

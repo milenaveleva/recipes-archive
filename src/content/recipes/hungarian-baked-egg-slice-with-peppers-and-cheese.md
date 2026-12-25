@@ -219,8 +219,5 @@ createdAt: "2026-12-22"
 5. Pour over the seasoned egg mixture so it reaches everywhere, then sprinkle the top evenly with the grated cheese.
 6. Bake in the hot oven for 20–25 minutes until golden and well risen, the cheese has melted and started to brown, and the centre is set but still moist.
 7. Leave to cool for 3–4 minutes out of the oven so it slices easily. Sprinkle with the chopped parsley and the reserved spring onions. Cut into squares or wedges and serve with fresh whole-grain bread.
-
-## Tips
-
-- The sour cream in the egg mixture keeps the slice soft and moist inside rather than drying out in the oven.
-- For a spicier Hungarian flavour, add a little hot pepper or hot smoked paprika to the vegetable layer.
+8. The sour cream in the egg mixture keeps the slice soft and moist inside rather than drying out in the oven.
+9. For a spicier Hungarian flavour, add a little hot pepper or hot smoked paprika to the vegetable layer.

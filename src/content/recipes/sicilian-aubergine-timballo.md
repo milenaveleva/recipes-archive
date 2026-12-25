@@ -267,8 +267,5 @@ createdAt: "2026-12-22"
 5. Brush a 22–24 cm springform tin or round baking dish thinly with olive oil and sprinkle it evenly with 20 g breadcrumbs so the layers do not stick. Line the tin with the roasted aubergine slices, overlapping them from the centre out towards the rim, with their ends hanging loosely over the edge.
 6. Spoon the tomato and mozzarella pasta into the lined tin and press it down lightly with a spoon so it is compact. Fold the overhanging aubergine ends over the filling, and close the top with any remaining slices. Sprinkle with the rest of the Parmesan and the remaining 10 g breadcrumbs, then drizzle with a few drops of olive oil for a crisp crust.
 7. Bake the timballo in the oven preheated to 190 °C for about 25–30 minutes, until the cheesy crumb topping is golden and crisp. Let it rest on the counter for 10–15 minutes after baking so the cheese sets a little and the timballo slices neatly. Garnish with fresh basil leaves, cut into wedges and serve warm.
-
-## Tips
-
-- Cook the pasta firmly al dente (2 minutes less than the packet says): it finishes softening in the juicy sauce in the oven without going mushy.
-- Always let it rest in the tin for 10–15 minutes before slicing so the slices keep their layered, cake-like shape.
+8. Cook the pasta firmly al dente (2 minutes less than the packet says): it finishes softening in the juicy sauce in the oven without going mushy.
+9. Always let it rest in the tin for 10–15 minutes before slicing so the slices keep their layered, cake-like shape.

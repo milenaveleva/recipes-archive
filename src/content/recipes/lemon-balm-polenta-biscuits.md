@@ -190,7 +190,4 @@ createdAt: "2026-12-22"
 1. Beat the olive oil with the honey, then gradually add all the other ingredients: the flour, polenta, egg yolks, grated lemon zest and juice, chopped lemon balm and a pinch of salt. Knead into a firm dough.
 2. Divide the dough in two and shape each half into a log about 5 cm across. Wrap in cling film and chill for at least an hour (or overnight) until firm.
 3. Heat the oven to 180 °C. Cut the chilled logs into slices about 5 mm thick and place on a lined baking tray, leaving room for them to spread. Bake for about 15 minutes, until the edges are golden.
-
-## Tips
-
-- The biscuits taste even better if the dough rests in the fridge overnight so the flavours come together.
+4. The biscuits taste even better if the dough rests in the fridge overnight so the flavours come together.

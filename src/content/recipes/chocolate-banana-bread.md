@@ -206,7 +206,4 @@ createdAt: "2026-12-22"
 3. Add the spelt flour, oats, baking soda, cinnamon and a pinch of salt and mix to a smooth batter. Chop the dark chocolate into small pieces and fold it in.
 4. Pour the batter into the prepared tin and bake at 180–185 °C for 45–50 minutes, until a skewer comes out clean.
 5. Leave the loaf to cool in the tin for 10 minutes, then lift it out and let it cool completely on a rack (about 30–60 minutes). Serve sliced.
-
-## Tips
-
-- The riper (browner) the bananas, the sweeter and moister the bread.
+6. The riper (browner) the bananas, the sweeter and moister the bread.

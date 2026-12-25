@@ -187,7 +187,4 @@ updatedAt: "2026-12-22"
 1. Blend the peach, mango and orange juice until very smooth. Set aside and rinse the blender.
 2. Blend the raspberries, banana and coconut water until smooth.
 3. Half-fill two glasses with the orange layer, top up with the pink layer and serve.
-
-## Tips
-
-- A fresh banana works too, though the smoothie will be thinner; water can replace the coconut water.
+4. A fresh banana works too, though the smoothie will be thinner; water can replace the coconut water.

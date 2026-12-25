@@ -210,8 +210,5 @@ createdAt: "2026-12-22"
 3. In a large deep pan or bowl, mix the olive oil with the garlic, chilli and three quarters of the parsley. Leave it for a few minutes so the oil takes on the fresh flavours.
 4. Before draining the pasta, scoop out a small cup (about 100 ml) of the cooking water. Drain the spaghetti and toss it, while still hot, with the fragrant garlic oil and a little pasta water to form a creamy emulsion.
 5. Sprinkle with the freshly grated aged pecorino and freshly ground black pepper. Toss well, garnish with the reserved parsley and serve straight away, piping hot.
-
-## Tips
-
-- In the traditional Sicilian recipe the garlic is not fried: the heat of the pasta mellows it in the oil, so its aroma stays fresh and clean.
-- The salty pasta water is essential for a silky sauce, so don't pour it all away when draining.
+6. In the traditional Sicilian recipe the garlic is not fried: the heat of the pasta mellows it in the oil, so its aroma stays fresh and clean.
+7. The salty pasta water is essential for a silky sauce, so don't pour it all away when draining.

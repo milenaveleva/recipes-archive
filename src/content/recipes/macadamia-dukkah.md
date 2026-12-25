@@ -192,8 +192,5 @@ createdAt: "2026-12-22"
 2. Toast the coriander and cumin seeds separately in a dry pan, stirring, until fragrant. Cool, then grind them coarsely.
 3. Crush the macadamias roughly in a mortar or in a strong bag with a rolling pin, keeping them chunky.
 4. Mix the nuts and ground seeds with the sesame seeds, cinnamon, chilli powder, pepper and salt.
-
-## Tips
-
-- Store it in a sealed bag in the freezer so the nuts and spices stay fresh, and take out what you need.
-- Scatter it over eggs, rice, soups and roasted vegetables, or serve with bread and olive oil for dipping.
+5. Store it in a sealed bag in the freezer so the nuts and spices stay fresh, and take out what you need.
+6. Scatter it over eggs, rice, soups and roasted vegetables, or serve with bread and olive oil for dipping.

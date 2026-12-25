@@ -198,8 +198,5 @@ createdAt: "2026-12-22"
 3. Heat a griddle pan over a medium heat. Drizzle the apricot halves with the honey and the remaining olive oil, then grill them cut side down for 2–3 minutes, until caramelised stripes appear.
 4. Toast the sourdough slices in the pan on both sides until golden and crisp.
 5. Spread the whipped quark generously on the warm toast, lay the warm grilled apricots on top and garnish with fresh basil leaves.
-
-## Tips
-
-- The quark cream is even silkier with a tablespoon of Greek yogurt mixed in.
-- At summer barbecues you can grill the apricots directly over the charcoal for a smoky flavour.
+6. The quark cream is even silkier with a tablespoon of Greek yogurt mixed in.
+7. At summer barbecues you can grill the apricots directly over the charcoal for a smoky flavour.

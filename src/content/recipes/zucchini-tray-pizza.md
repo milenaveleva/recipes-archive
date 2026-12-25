@@ -283,7 +283,4 @@ createdAt: "2026-12-22"
 4. Roll or press the risen dough out on the tray, then pre-bake it for 10 minutes at 200-210 °C. Take it out, spread it with the garlic cream cheese, arrange the zucchini slices on top and drizzle with 2 tbsp olive oil. Return to the oven for another 12 minutes. Meanwhile, tear the mozzarella into small pieces.
 5. When the time is up, take out the pizza, scatter over the mozzarella and return it for another 2-3 minutes until the cheese has melted nicely.
 6. Drizzle the finished pizza with lemon juice to taste, garnish with fresh basil and serve. If you use dried basil, stir it into the cream cheese base.
-
-## Tips
-
-- Slice the zucchini very thinly so that it softens perfectly in the short baking time.
+7. Slice the zucchini very thinly so that it softens perfectly in the short baking time.

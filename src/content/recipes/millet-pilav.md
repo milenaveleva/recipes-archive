@@ -278,7 +278,4 @@ updatedAt: "2026-12-22"
 4. Stir in the millet and broth and bring to a boil, then cover, turn the heat to low and simmer for 10 to 15 minutes, until the millet is tender and the liquid has been absorbed.
 5. Take the pot off the heat and stir through the peas, lemon juice and salt, if using.
 6. Serve sprinkled with parsley.
-
-## Tips
-
-- Lime juice and cilantro make a good swap for the lemon and parsley.
+7. Lime juice and cilantro make a good swap for the lemon and parsley.

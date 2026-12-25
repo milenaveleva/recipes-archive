@@ -252,8 +252,5 @@ createdAt: "2026-12-22"
 3. Heat the sunflower oil in a wok or small deep frying pan over high heat. The oil must be very hot: a drop of egg should puff up instantly. Pour the egg and prawn mixture into the centre of the hot oil all at once.
 4. The egg puffs up dramatically straight away. Fry over high heat for 1–2 minutes, until the underside and edges are golden and crisp. Carefully flip the omelette with a wide spatula and fry the other side for 1 minute, so the prawns cook through and stay juicy. Lift out with a slotted spoon and drain on paper towels.
 5. Pile steaming jasmine rice onto plates and top with the hot, crisp omelette. Sprinkle with the reserved spring onion and serve with cool cucumber slices and lime wedges. (About a fifth of the frying oil is absorbed.)
-
-## Tips
-
-- The secret of khai jiao is very hot oil and a little cornstarch: they make the edges irresistibly crisp and bubbly while the centre stays soft.
-- In Thai style, serve with a little bowl of sriracha alongside.
+6. The secret of khai jiao is very hot oil and a little cornstarch: they make the edges irresistibly crisp and bubbly while the centre stays soft.
+7. In Thai style, serve with a little bowl of sriracha alongside.

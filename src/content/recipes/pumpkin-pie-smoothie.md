@@ -180,7 +180,4 @@ updatedAt: "2026-12-22"
 
 1. Put everything in a blender and blend until completely smooth.
 2. Pour into glasses, dust with a little cinnamon and drink straight away.
-
-## Tips
-
-- Coconut milk can stand in for the almond milk for a richer shake.
+3. Coconut milk can stand in for the almond milk for a richer shake.

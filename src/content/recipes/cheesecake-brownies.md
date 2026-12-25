@@ -223,7 +223,4 @@ createdAt: "2026-12-22"
 3. In the other bowl, mix the quark, the remaining egg, the vanilla extract, the remaining 100 ml oat milk and the 3 tbsp honey. Spoon the quark mixture irregularly over the cocoa batter, then gently drag the handle of a spoon through it to make a marbled pattern.
 4. Bake in the preheated oven at 175–180 °C for 35–40 minutes.
 5. Take the cheesecake brownie out of the tray, leave it to cool for at least 30 minutes, then slice and serve.
-
-## Tips
-
-- Do not overmix the two layers when marbling: draw the spoon through just a few times so the pattern stays clearly contrasted.
+6. Do not overmix the two layers when marbling: draw the spoon through just a few times so the pattern stays clearly contrasted.

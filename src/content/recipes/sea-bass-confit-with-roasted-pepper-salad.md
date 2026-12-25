@@ -290,7 +290,4 @@ createdAt: "2026-12-22"
 3. Put the roasted peppers in a bag or cover them with a bowl and leave to cool. The skins will then pull off easily. Remove the seeds and cut the flesh into cubes.
 4. Preheat the oven to 150 °C (top and bottom heat). Pour the fish and its marinade into a small ovenproof dish and bake (confit) for 30 minutes.
 5. Meanwhile, finish the salad: mix the pepper cubes with the sliced olives, parsley, lemon juice and the remaining tablespoon of olive oil. Season with salt and pepper to taste and chill. Serve the freshly cooked, tender fish with the cold pepper salad.
-
-## Tips
-
-- Pepper skins come off most easily if you cover the peppers straight after roasting and let them soften in their own steam.
+6. Pepper skins come off most easily if you cover the peppers straight after roasting and let them soften in their own steam.

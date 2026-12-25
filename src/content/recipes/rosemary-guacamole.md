@@ -206,7 +206,4 @@ updatedAt: "2026-12-22"
 1. Put the avocados, rosemary, lime juice, onion, garlic, cilantro and salt in a wide bowl.
 2. Mash with a fork until mostly smooth with a few small chunks left. Taste and add more lime or salt if needed.
 3. Spoon into a serving bowl, scatter the diced tomato on top and serve, or chill until needed.
-
-## Tips
-
-- Lemon juice can replace the lime.
+4. Lemon juice can replace the lime.

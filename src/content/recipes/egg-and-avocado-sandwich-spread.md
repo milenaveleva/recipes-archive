@@ -233,7 +233,4 @@ createdAt: "2026-12-22"
 4. Finely chop the egg whites and fold them into the yolk cream.
 5. Add the chopped celery, the avocado and the chives, season with salt and pepper, and stir gently. Chill in the fridge. Add more salt later if needed.
 6. Cut the tomatoes into 1 cm thick slices. Toast the bread, put a slice of tomato on each, then pile the egg and avocado spread on top.
-
-## Tips
-
-- Instead of dicing the avocado you can roughly mash it with a fork for a different texture, or mash half and dice the other half. A few drops of Tabasco make the spread spicier.
+7. Instead of dicing the avocado you can roughly mash it with a fork for a different texture, or mash half and dice the other half. A few drops of Tabasco make the spread spicier.

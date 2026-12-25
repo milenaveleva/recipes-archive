@@ -136,7 +136,4 @@ updatedAt: "2026-12-22"
 
 1. Pour the grapefruit juice and water into a glass.
 2. Stir in the honey, if using, until it dissolves, and drink straight away.
-
-## Tips
-
-- Add more water for a lighter drink.
+3. Add more water for a lighter drink.

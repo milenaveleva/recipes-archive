@@ -262,9 +262,6 @@ createdAt: "2026-12-22"
 7. Spread half the curd and noodle filling in the tin, then arrange the cinnamon plum wedges evenly on top. Cover with the rest of the curd cream.
 8. Fold back the overhanging filo edges, then cover the top with the remaining 4 sheets of filo, brushing each thinly with olive oil. Brush the top sheet well with olive oil.
 9. Bake in the preheated oven for 35–40 minutes until golden and crisp. Leave to cool until lukewarm, then drizzle with honey and cut into squares.
-
-## Tips
-
-- Do not cook the vermicelli fully soft: 2–3 minutes in rapidly boiling water is enough, as it finishes softening in the oven while soaking up the juices of the curd cream.
-- Whisk the egg whites to stiff peaks with a pinch of salt, then fold them gently into the curd mixture so the pastry stays light and soft.
-- Slice it while lukewarm so the layers hold together nicely.
+10. Do not cook the vermicelli fully soft: 2–3 minutes in rapidly boiling water is enough, as it finishes softening in the oven while soaking up the juices of the curd cream.
+11. Whisk the egg whites to stiff peaks with a pinch of salt, then fold them gently into the curd mixture so the pastry stays light and soft.
+12. Slice it while lukewarm so the layers hold together nicely.

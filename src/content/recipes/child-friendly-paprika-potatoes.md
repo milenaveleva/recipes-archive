@@ -245,7 +245,4 @@ createdAt: "2026-12-22"
 2. After 10 minutes, mash it a little with a fork or blender (take out the bay leaf and marjoram stalk first).
 3. Now add the rest of the potato, cut into larger cubes. Add some water if needed.
 4. When the larger potato pieces are tender too, it is ready.
-
-## Tips
-
-- You can serve it topped with a spoonful of plant-based sour cream.
+5. You can serve it topped with a spoonful of plant-based sour cream.

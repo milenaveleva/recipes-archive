@@ -266,8 +266,5 @@ createdAt: "2026-12-22"
 5. Pour in the 100 ml broth and the lemon juice and scrape up the tasty browned bits from the bottom of the pot with a wooden spoon. Let it bubble for 2 minutes.
 6. Add the rinsed pearl barley and pour in the hot vegetable stock. Season with salt and pepper. Bring to the boil, then turn the heat down, cover and simmer gently for 35–40 minutes, until the barley is tender but still pleasantly chewy.
 7. Turn off the heat, taste and adjust the seasoning with salt and freshly ground black pepper. Ladle into deep bowls and sprinkle generously with finely chopped fresh parsley. Serve with a crusty whole-wheat baguette.
-
-## Tips
-
-- As it simmers slowly, the barley soaks up the deep, earthy flavour of the mushrooms and gives the soup a silky, rich body.
-- For an even more indulgent bistro feel, grate a little aged Gruyère over the hot soup when serving.
+8. As it simmers slowly, the barley soaks up the deep, earthy flavour of the mushrooms and gives the soup a silky, rich body.
+9. For an even more indulgent bistro feel, grate a little aged Gruyère over the hot soup when serving.

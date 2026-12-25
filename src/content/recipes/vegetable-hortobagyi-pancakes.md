@@ -286,8 +286,5 @@ createdAt: "2026-12-22"
 8. Divide the vegetable filling between the pancakes, fold in the sides and roll them up.
 9. Lay the filled pancakes side by side in a lightly oiled ovenproof dish and pour the creamy paprika sauce generously over them.
 10. Bake in an oven preheated to 190 °C for 15 minutes, until hot and lightly golden. Serve hot, with a few dots of sour cream and a sprinkle of parsley.
-
-## Tips
-
-- This is the best way to use up the carrot, parsley root and celeriac left over from a vegetable broth. A little leftover boiled potato or some mushrooms can go into the ragout too.
-- The sauce stays velvety if you first temper the sour cream and flour with a little hot sauce, so it cannot curdle.
+11. This is the best way to use up the carrot, parsley root and celeriac left over from a vegetable broth. A little leftover boiled potato or some mushrooms can go into the ragout too.
+12. The sauce stays velvety if you first temper the sour cream and flour with a little hot sauce, so it cannot curdle.

@@ -320,8 +320,5 @@ updatedAt: "2026-12-22"
 3. Thread the vegetables onto the skewers and lay them on a lined baking tray. Roast for 10–15 minutes until tender and browned at the edges.
 4. Blend all the sauce ingredients until very smooth, adding a splash more water if it is too thick.
 5. Drizzle the sauce over the skewers, scatter with cilantro and serve straight away.
-
-## Tips
-
-- The skewers can also be cooked in a grill pan for 15–20 minutes, turning as they colour.
-- Almond butter works in place of peanut butter.
+6. The skewers can also be cooked in a grill pan for 15–20 minutes, turning as they colour.
+7. Almond butter works in place of peanut butter.

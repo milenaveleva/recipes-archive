@@ -213,7 +213,4 @@ createdAt: "2026-12-22"
 2. Crumble the quark or grate it on the coarse side of a grater. Finely grate the parmesan and chop the chives. Mix the cheese, chives and shallot mixture into the quark. Season with salt and white pepper.
 3. Cut the tops off the tomatoes and scoop out the insides. Trim a very thin slice off the bottoms too so they stand steadily. Fill each tomato with the quark mixture.
 4. Preheat the grill and cook the tomatoes under the closed lid at 300–400 °C (or over medium heat) for 30–35 minutes, depending on their size. At the end you can sprinkle them with a little more parmesan. Serve straight from the grill or cold.
-
-## Tips
-
-- Without a grill, bake the tomatoes in the oven at 200 °C until the filling is golden brown.
+5. Without a grill, bake the tomatoes in the oven at 200 °C until the filling is golden brown.

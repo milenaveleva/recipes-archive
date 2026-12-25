@@ -202,10 +202,7 @@ createdAt: "2026-12-22"
 1. **Tangzhong:** Take 40 g of the flour and put it in a small saucepan. Add the water and cook into a thick paste, stirring constantly. Let it cool, then refrigerate for at least 5 hours. Take it out of the fridge an hour before making the dough so that it comes to room temperature.
 2. Put all the dry ingredients into the bowl of a stand mixer. In another bowl, mix the oat milk, the honey and the egg. Switch on the mixer and combine the dry ingredients. Add the oat-milk mixture and the cooled tangzhong and mix on medium speed until everything comes together. Finally add the olive oil and work it into a smooth, elastic dough. Transfer to a clean bowl, cover with cling film and leave to rise for 40–60 minutes, or until doubled in size.
 3. After rising, divide the dough into 10 equal pieces and shape them into balls. Place them on a tray lined with baking paper, cover with cling film and leave to rise for another 30 minutes. Brush them with beaten egg and bake in an oven preheated to 200 °C for about 20 minutes. The tops should be deep golden brown.
-
-## Tips
-
-- Do not let the tangzhong catch: cook it over low heat, stirring, until it is as thick as pudding.
-- Add the oil only after the dough has come together, otherwise gluten development is interrupted and the dough will not be elastic.
-- Judge the rise by volume, not by time: ideally the dough doubles in size.
-- Brush the buns with a little olive oil right after baking to soften the crust.
+4. Do not let the tangzhong catch: cook it over low heat, stirring, until it is as thick as pudding.
+5. Add the oil only after the dough has come together, otherwise gluten development is interrupted and the dough will not be elastic.
+6. Judge the rise by volume, not by time: ideally the dough doubles in size.
+7. Brush the buns with a little olive oil right after baking to soften the crust.

@@ -237,8 +237,5 @@ createdAt: "2026-11-14"
 4. Put the roasted peppers and garlic into a food processor or blender. Add the ricotta, the remaining 15 ml extra virgin olive oil, half of the chilli flakes, half of the Parmesan, half of the fresh basil leaves, and the remaining fine salt and ground black pepper. Blend into a velvety smooth, creamy sauce. If needed, add 50 ml warm pasta water to reach the desired consistency.
 5. Pour the creamy pepper sauce over the hot, drained fusilli and toss thoroughly over low heat for 1 minute so the spiral ridges of the fusilli trap the sauce perfectly.
 6. Serve the fusilli warm in deep plates. Garnish with the reserved toasted pine nuts, the remaining Parmesan, fresh basil leaves and a pinch of chilli flakes.
-
-## Tips
-
-- If you want to peel the peppers more easily, cover them in a bowl or with foil for 5 minutes while still warm after roasting; but blended with the skins on they also give the sauce a lovely full, sweet, silky flavour.
-- The starchy pasta cooking water is a treasure in Italian cooking: always use it to adjust the silkiness of the pepper-ricotta sauce.
+7. If you want to peel the peppers more easily, cover them in a bowl or with foil for 5 minutes while still warm after roasting; but blended with the skins on they also give the sauce a lovely full, sweet, silky flavour.
+8. The starchy pasta cooking water is a treasure in Italian cooking: always use it to adjust the silkiness of the pepper-ricotta sauce.

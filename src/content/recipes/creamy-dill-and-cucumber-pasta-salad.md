@@ -246,8 +246,5 @@ createdAt: "2026-12-22"
 3. In a large mixing bowl, stir the Greek yogurt, sour cream, olive oil, fresh lemon juice and crushed garlic until smooth. Season with salt and freshly ground black pepper.
 4. Add the cooled pasta, the chopped cucumber and the chopped dill to the creamy dressing, then crumble the feta over. Toss gently so the dressing coats all the pasta evenly.
 5. Chill the pasta salad for at least 15–20 minutes before serving so the flavours come together and it cools nicely. Serve garnished with fresh dill and a few drops of olive oil.
-
-## Tips
-
-- For an even creamier texture, stir in a little extra Greek yogurt just before serving.
-- Kept in an airtight box in the fridge, it stays fresh and crunchy for 2 days.
+6. For an even creamier texture, stir in a little extra Greek yogurt just before serving.
+7. Kept in an airtight box in the fridge, it stays fresh and crunchy for 2 days.

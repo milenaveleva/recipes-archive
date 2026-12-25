@@ -285,7 +285,4 @@ createdAt: "2026-12-22"
 4. When the tomato base has thickened, add the baby spinach and the grated garlic and cook for another 3-4 minutes. Then take it off the heat. In a bowl, mix the grated Edam, the egg and the cottage cheese, and season with salt and pepper.
 5. Layer the lasagne: put half of the sheets in the bottom of the dish, spread half of the mushroom and spinach ragù over them, then spread half of the cheese mixture on top. Repeat the layers with the remaining ingredients. Bake in the preheated oven for 40-45 minutes.
 6. After baking, let it rest for a few minutes, then cut it into 5 portions and serve garnished with fresh basil or oregano.
-
-## Tips
-
-- Garnish the lasagne with fresh oregano or basil before serving for an even more intense flavour.
+7. Garnish the lasagne with fresh oregano or basil before serving for an even more intense flavour.

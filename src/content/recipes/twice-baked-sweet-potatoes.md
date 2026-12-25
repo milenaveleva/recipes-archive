@@ -223,8 +223,5 @@ updatedAt: "2026-12-22"
 4. Slice the top quarter off each sweet potato and scoop out most of the flesh, leaving a thin wall inside the skin.
 5. Process the scooped flesh with about 120 ml of the cashew cream and the remaining lemon juice until smooth, then stir in the raisins.
 6. Spoon the filling back into the skins, sprinkle with the pecan crumble and bake for 15 minutes until the nuts are golden.
-
-## Tips
-
-- Three large sweet potatoes, halved lengthwise, work just as well.
-- Any leftover cashew cream keeps in the fridge for a few days and makes a good dip.
+7. Three large sweet potatoes, halved lengthwise, work just as well.
+8. Any leftover cashew cream keeps in the fridge for a few days and makes a good dip.

@@ -241,8 +241,5 @@ createdAt: "2026-11-22"
 4. Turn the sprouts, add the thinly sliced garlic and the pinch of chili flakes. Fry for another 1-2 minutes over low heat, taking care that the garlic does not burn but only becomes fragrant. Season with salt and pepper to taste.
 5. **Assembly and serving:** Add the drained tagliatelle, the remaining olive oil, the grated lemon zest, 1-2 tablespoons of lemon juice and 1 ladle of the reserved pasta water to the seared sprouts. Toss and shake the pan over high heat for 1-2 minutes until the oil and the starchy cooking water form a glossy, silky emulsion on the pasta.
 6. Take the pan off the heat, sprinkle in half of the freshly grated Parmesan and mix. Serve immediately in deep bowls, topped with the remaining Parmesan, a few drops of fresh lemon juice and freshly ground black pepper.
-
-## Tips
-
-- Caramelising the sprouts is key: the crust browned at high heat adds a sweet, nutty aroma to the vegetable and completely removes any bitter aftertaste.
-- Do not skip adding the pasta water! The starch in the water combines with the olive oil to give a creamy, glossy coating on the tagliatelle even without cream.
+7. Caramelising the sprouts is key: the crust browned at high heat adds a sweet, nutty aroma to the vegetable and completely removes any bitter aftertaste.
+8. Do not skip adding the pasta water! The starch in the water combines with the olive oil to give a creamy, glossy coating on the tagliatelle even without cream.

@@ -232,7 +232,4 @@ createdAt: "2026-12-22"
 3. Add the chopped tomatoes and the cooked kidney beans and bring to the boil. Lower the heat and simmer, stirring now and then, for 5–10 minutes until the sauce thickens. Season with salt to taste.
 4. Spread a little of the bean sauce over the base of a large ovenproof dish. Fill each tortilla with a few spoonfuls of the ragù, fold in the ends and roll up tightly. Lay the rolls in the dish and spoon the remaining sauce over the top.
 5. Mix the yogurt with the grated cheddar and a little chilli and spread it evenly over the enchiladas. Put them into an oven preheated to 250 °C for a few minutes until the cheese melts and bubbles golden. Serve with extra enchilada sauce.
-
-## Tips
-
-- Sprinkle with fresh coriander or serve with a little avocado for an even more authentic touch.
+6. Sprinkle with fresh coriander or serve with a little avocado for an even more authentic touch.

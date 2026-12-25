@@ -177,9 +177,6 @@ updatedAt: "2026-12-22"
 
 1. Feed the wild blueberries, blackberries, sage, oregano, wheatgrass and squash through a juicer in that order.
 2. Stir the spirulina into the juice, pour into a small glass and drink straight away.
-
-## Tips
-
-- 1 tsp pure wild blueberry juice or powder can replace the berries; stir it in with the spirulina.
-- 2 tsp thawed frozen wheatgrass juice can replace the fresh wheatgrass; stir it in at the end.
-- Without wild blueberries, add three or four extra blackberries.
+3. 1 tsp pure wild blueberry juice or powder can replace the berries; stir it in with the spirulina.
+4. 2 tsp thawed frozen wheatgrass juice can replace the fresh wheatgrass; stir it in at the end.
+5. Without wild blueberries, add three or four extra blackberries.

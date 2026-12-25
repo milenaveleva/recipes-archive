@@ -241,8 +241,5 @@ createdAt: "2026-12-22"
 4. Toast the breadcrumbs in a dry frying pan until golden brown.
 5. Pre-bake the chilled base for 15 minutes in an oven preheated to 180 °C. Scatter the toasted breadcrumbs over the pre-baked base, pile the cinnamon apples on top and press down gently.
 6. Take the other half of the dough out of the freezer and grate it evenly over the apples on the coarse side of a grater. Bake for another hour in a fan oven at 160 °C. Leave to cool completely in the tin after baking.
-
-## Tips
-
-- Use a tart apple variety (such as Granny Smith or Idared) for a balanced flavour.
-- Freezing the dough is essential so it grates neatly over the top.
+7. Use a tart apple variety (such as Granny Smith or Idared) for a balanced flavour.
+8. Freezing the dough is essential so it grates neatly over the top.

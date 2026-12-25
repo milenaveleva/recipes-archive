@@ -178,7 +178,4 @@ updatedAt: "2026-12-22"
 1. Grind the sunflower seeds finely, then mix them with the water and a pinch of salt. Press the mixture into a pie dish lined with baking paper and prick it with a fork. If it sticks, wet your hands; it is easier to work with that way.
 2. Pre-bake the crust in an oven preheated to 180 °C for about 7 minutes.
 3. Meanwhile grate the beetroot and mix it with the plant-based sour cream, a pinch of salt and two-thirds (100 g) of the crumbled feta. Keep the rest of the cheese for the top. Spread the mixture over the pre-baked crust, scatter the remaining cheese on top and bake for another 30 minutes.
-
-## Tips
-
-- Let the quiche cool a little before serving so the filling sets nicely and slices more easily.
+4. Let the quiche cool a little before serving so the filling sets nicely and slices more easily.

@@ -200,7 +200,4 @@ createdAt: "2026-12-22"
 1. Put the oats in a medium saucepan with the chia seeds, vanilla extract, oat milk and water. Cook over medium heat for 9–10 minutes, stirring now and then. As soon as the porridge thickens, turn off the heat, cover and let it rest for 2–3 minutes.
 2. Meanwhile, heat a non-stick frying pan over medium heat. Peel the banana, halve it lengthways and then crossways (4 pieces). Drizzle with the honey and fry in the pan for 1–2 minutes until golden.
 3. Divide the porridge between two bowls and top with the caramelised banana.
-
-## Tips
-
-- You can also caramelise the banana in the oven: bake at 215–220 °C for about 8–9 minutes.
+4. You can also caramelise the banana in the oven: bake at 215–220 °C for about 8–9 minutes.

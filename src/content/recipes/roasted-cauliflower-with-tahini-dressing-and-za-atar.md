@@ -262,7 +262,4 @@ createdAt: "2026-12-22"
 2. Brush the cauliflower with olive oil, sprinkle with the za'atar and salt. Pour about 100 ml of water underneath, cover with foil and bake for 30–35 minutes. Then remove the foil, brush with a little more olive oil and bake uncovered for another 5 minutes until golden.
 3. For the dressing, mix the tahini, lemon juice, 4 tbsp water, 2 tbsp olive oil, the crushed garlic and a pinch of salt until silky.
 4. To serve, sprinkle the roasted cauliflower with fresh parsley and chives and drizzle with the creamy tahini dressing.
-
-## Tips
-
-- If the tahini dressing is too thick, add a little more water until it reaches the consistency you like.
+5. If the tahini dressing is too thick, add a little more water until it reaches the consistency you like.

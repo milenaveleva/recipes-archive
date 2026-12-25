@@ -284,7 +284,4 @@ createdAt: "2026-12-22"
 6. Drain and rinse the beans. Pour boiling water over the frozen corn, then drain. Quarter the cherry tomatoes and cut the remaining 150 g of cucumber into small cubes.
 7. Stir the beans into the cooked rice. Peel the avocado, remove the stone and slice it thinly.
 8. To serve, divide the rice base, roasted sweet potato, corn, tomatoes and cucumber between three bowls. Drizzle with the dressing, garnish with the avocado slices and serve.
-
-## Tips
-
-- You can also garnish the bowl with fresh basil. To eat it on the go, wrap the ingredients in a tortilla like a burrito.
+9. You can also garnish the bowl with fresh basil. To eat it on the go, wrap the ingredients in a tortilla like a burrito.

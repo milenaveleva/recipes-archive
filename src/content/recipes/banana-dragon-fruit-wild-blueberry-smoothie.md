@@ -157,8 +157,5 @@ updatedAt: "2026-12-22"
 
 1. Blend the bananas, dragon fruit and blueberries until smooth, adding up to 120 ml water to reach the consistency you like.
 2. Drink straight away.
-
-## Tips
-
-- Half a cubed Maradol papaya can replace the bananas.
-- Another version: blend 1 banana, 1 mango, the dragon fruit, a celery stalk, ½ cup sprouts and the juice of ½ lime.
+3. Half a cubed Maradol papaya can replace the bananas.
+4. Another version: blend 1 banana, 1 mango, the dragon fruit, a celery stalk, ½ cup sprouts and the juice of ½ lime.

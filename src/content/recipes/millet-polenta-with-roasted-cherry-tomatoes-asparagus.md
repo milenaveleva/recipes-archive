@@ -252,7 +252,4 @@ updatedAt: "2026-12-22"
 5. Pour in the broth, bring it to a boil and stir in the ground millet. Cook for 12–15 minutes, stirring every few minutes, until the grains are soft and the liquid is absorbed. Season with salt if you like.
 6. Steam the asparagus over boiling water for 4–5 minutes until just tender.
 7. Spoon the polenta into two bowls, top with the tomatoes and asparagus, squeeze over the lemon and sprinkle with red pepper flakes if you like.
-
-## Tips
-
-- Rosemary can replace the thyme; use 1 tsp if dried.
+8. Rosemary can replace the thyme; use 1 tsp if dried.

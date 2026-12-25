@@ -292,8 +292,5 @@ createdAt: "2026-12-22"
 5. Add the remaining 15 ml of oil to the hot wok, add the chopped garlic and ginger and fry for 30 seconds. Add the pepper and pineapple and stir-fry over high heat for another 2 minutes, so the pepper stays crunchy and the pineapple caramelises slightly.
 6. Pour the prepared sweet-and-sour sauce over the vegetables and boil for 1 minute until it thickens into a glossy glaze. Return the crisp tofu to the sauce and toss so every cube is coated.
 7. Serve hot on a bed of steaming jasmine rice, sprinkled with toasted sesame seeds and the reserved spring onion greens.
-
-## Tips
-
-- The tofu gets really crisp if you press out the moisture thoroughly and don't overcrowd the wok while frying.
-- For a bit of heat, add a pinch of chilli flakes or some fresh chilli to the sauce.
+8. The tofu gets really crisp if you press out the moisture thoroughly and don't overcrowd the wok while frying.
+9. For a bit of heat, add a pinch of chilli flakes or some fresh chilli to the sauce.

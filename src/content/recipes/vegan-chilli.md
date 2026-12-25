@@ -286,7 +286,4 @@ createdAt: "2026-11-29"
 4. Warm the remaining oil in a large pan over medium heat and cook the onion, carrot and celery for 8–10 minutes, until soft. Add the garlic for a minute, then stir in the rest of the paprika and cumin, the chilli powder, oregano and tomato purée and cook for 1 minute more.
 5. Add the red pepper, chopped tomatoes and 200 ml water, bring to the boil and simmer for 20 minutes.
 6. Stir in the beans and simmer for 10 minutes, then fold in the roasted sweet potato and season to taste.
-
-## Tips
-
-- Serve with lime wedges, guacamole, brown rice and fresh coriander. It freezes well for up to three months.
+7. Serve with lime wedges, guacamole, brown rice and fresh coriander. It freezes well for up to three months.

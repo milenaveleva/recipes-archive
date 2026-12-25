@@ -156,7 +156,4 @@ createdAt: "2026-12-22"
 2. Gently fold the lukewarm chocolate and the coffee into the whipped mascarpone with a spatula. Chill the mixture for at least 2 hours until firm.
 3. Scoop pieces of the cold mixture with a small spoon and quickly roll into balls; work fast, as the mixture softens from the warmth of your hands. Chill the balls for another 2 hours (or overnight).
 4. Coat the balls in melted dark chocolate or roll them in cocoa powder. For chocolate, melt it over simmering water, let it cool slightly, then dip the pralines and leave them on a rack so the excess can drip off. They keep in the fridge for 4–5 days.
-
-## Tips
-
-- Decorate the pralines with chopped hazelnuts or pieces of freeze-dried raspberry for an even more elegant finish.
+5. Decorate the pralines with chopped hazelnuts or pieces of freeze-dried raspberry for an even more elegant finish.

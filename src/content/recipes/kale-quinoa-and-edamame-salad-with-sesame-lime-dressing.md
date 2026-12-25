@@ -240,7 +240,4 @@ createdAt: "2026-12-22"
 2. Put the quinoa in the same pan with 240 ml water, bring to the boil, then lower the heat, set the lid ajar and simmer for 12–15 minutes until the water is absorbed. Leave to cool.
 3. Meanwhile shake the lime juice, sesame oil, soy sauce, honey and ginger together in a jar.
 4. Combine the kale, coriander, hemp hearts, edamame and quinoa in a large bowl, pour over half the dressing and toss well, then add as much of the rest as you like.
-
-## Tips
-
-- Roasted spiced pumpkin seeds make a good crunchy topping.
+5. Roasted spiced pumpkin seeds make a good crunchy topping.

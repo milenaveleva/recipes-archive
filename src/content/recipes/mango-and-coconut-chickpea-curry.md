@@ -285,7 +285,4 @@ createdAt: "2026-12-22"
 7. Pour in the coconut milk, the mango purée and the rinsed chickpeas. Season with salt, bring to the boil, then simmer gently over low heat for 10 minutes until the sauce thickens and turns creamy.
 8. Finally stir in the mango cubes and the fresh spinach leaves. Cook for another 2 minutes until the spinach just wilts and the mango is heated through. Turn off the heat and season with freshly squeezed lime juice.
 9. Spoon the rice into deep plates, ladle the creamy mango chickpea curry over it and sprinkle with chopped fresh coriander. Serve with lime wedges.
-
-## Tips
-
-- For a richer texture, sprinkle with toasted cashews or coconut chips when serving.
+10. For a richer texture, sprinkle with toasted cashews or coconut chips when serving.

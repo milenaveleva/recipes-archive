@@ -271,8 +271,5 @@ createdAt: "2026-12-22"
 5. Pour the batter into the prepared tin and smooth it out. Scatter the cinnamon pears over the top, then spoon dollops of the plant-based sour cream over it.
 6. Bake for 30–35 minutes until the edges are golden brown and the middle is set (check with a skewer).
 7. Let it cool in the tin until lukewarm. Drizzle with a little honey before serving and cut into squares.
-
-## Tips
-
-- The 10-minute rest is key: in that time the cornmeal soaks up the moisture of the yogurt, which keeps the inside silky and soft.
-- It also works with other autumn fruit such as plums or apples; the sour cream dolloped on top caramelises beautifully as it bakes.
+8. The 10-minute rest is key: in that time the cornmeal soaks up the moisture of the yogurt, which keeps the inside silky and soft.
+9. It also works with other autumn fruit such as plums or apples; the sour cream dolloped on top caramelises beautifully as it bakes.

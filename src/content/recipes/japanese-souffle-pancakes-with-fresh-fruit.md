@@ -252,8 +252,5 @@ createdAt: "2026-12-22"
 2. Add the honey and the vanilla extract to the egg yolks and beat until pale. Gradually sift in the flour mixed with the baking powder, then add the oat milk and the olive oil. Stir until smooth, then gently fold in the whisked egg whites in several batches, taking care to keep the batter airy.
 3. For cooking you need round metal rings about 6 cm across. Oil them and set them in a preheated, lightly oiled non-stick frying pan. Fill the rings halfway with batter, cover with a lid and cook over a low heat for 6-7 minutes.
 4. When the batter has set, carefully turn the rings over and cook the other side for another 5 minutes. Serve the pancakes with diced fresh dragon fruit, blueberries and raspberries, then drizzle with honey.
-
-## Tips
-
-- Instead of dragon fruit you can serve them with fresh strawberries or mango.
-- Add a few drops of water to the pan under the lid: the steam helps the pancakes rise even taller and softer.
+5. Instead of dragon fruit you can serve them with fresh strawberries or mango.
+6. Add a few drops of water to the pan under the lid: the steam helps the pancakes rise even taller and softer.

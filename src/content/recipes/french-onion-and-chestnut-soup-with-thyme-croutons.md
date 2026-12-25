@@ -225,8 +225,5 @@ createdAt: "2026-11-14"
 1. **Preparation and caramelisation:** Peel the red onions and cut them into thin slices. In a heavy-bottomed saucepan, warm half of the additional olive oil with the olive oil, then add the onion slices and a pinch of salt. Cook and caramelise the onions over medium-low heat, stirring often, for about 20–25 minutes, until deep golden brown and naturally sweet.
 2. **Cooking and puréeing:** Add the cooked, peeled chestnuts to the caramelised onions (set aside a few for serving). Sprinkle in half of the thyme, then pour in the warm vegetable broth. Bring to the boil, then simmer gently, covered, for 15 minutes so the flavours come together perfectly. Take off the heat, add the plant-based cooking cream, season with freshly ground black pepper, then blend completely smooth with a hand blender into a velvety texture. Adjust the seasoning with salt if needed.
 3. **Making the croutons and serving:** Cut the baguette into bite-sized cubes. In a frying pan, warm the remaining olive oil, add the remaining thyme and fry the bread cubes in it until golden brown and crisp. Ladle the hot onion and chestnut soup into bowls, sprinkle with the crispy thyme croutons and the reserved chopped chestnut pieces, and serve immediately.
-
-## Tips
-
-- Do not rush the caramelisation: slow frying at low heat is what coaxes out the onion's finest natural sugars.
-- When serving, a few drops of walnut oil or cream make the surface of the soup even more elegant and glossy.
+4. Do not rush the caramelisation: slow frying at low heat is what coaxes out the onion's finest natural sugars.
+5. When serving, a few drops of walnut oil or cream make the surface of the soup even more elegant and glossy.

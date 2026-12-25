@@ -229,7 +229,4 @@ updatedAt: "2026-12-22"
 4. Roll the dough out on a floured surface to about 1 cm thick, stamp out rounds with a cutter and set them on the sheet. Bake for 12–15 minutes until browned, then cool for 15–20 minutes.
 5. Chill a mixing bowl in the freezer for 10 minutes. Spoon only the thick cream from the top of the can into it, leaving the watery part behind, and whisk with an electric mixer for 2–3 minutes to soft peaks. Add the honey and whisk for 2 minutes more.
 6. Top each biscuit with a spoonful of cream and some strawberries, adding a second layer of each if you like, and serve at once.
-
-## Tips
-
-- Full-fat coconut milk chilled overnight works in place of coconut cream; use only the solid top.
+7. Full-fat coconut milk chilled overnight works in place of coconut cream; use only the solid top.

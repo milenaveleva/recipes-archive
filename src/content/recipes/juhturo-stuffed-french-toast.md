@@ -234,7 +234,4 @@ createdAt: "2026-12-22"
 3. In a shallow dish, beat the eggs with a fork with a pinch of salt, pepper and the sweet paprika.
 4. Turn both sides and the edges of the filled sandwiches in the seasoned beaten egg so they soak it up evenly.
 5. Heat the olive oil in a frying pan over medium heat, then add the French toasts. Fry for 3-4 minutes per side until golden and crisp and the juhtúró cream inside is warm and silky. Serve with fresh spring onion.
-
-## Tips
-
-- Sourdough or a rustic loaf works best, as the thicker crust keeps the inside of the French toast soft and juicy.
+6. Sourdough or a rustic loaf works best, as the thicker crust keeps the inside of the French toast soft and juicy.

@@ -199,7 +199,4 @@ createdAt: "2026-12-22"
 4. Pour about 2 cm of water into a saucepan, bring it to the boil, then turn the heat to the minimum. Set the bowl of egg yolks over the pan (over the steam) so that its base does not touch the water. Whisk continuously until the yolks begin to thicken. Then take off the heat.
 5. Gradually pour the hot olive oil into the egg mixture while whisking constantly: drop by drop at first, then in a thin stream.
 6. Stir in the remaining lemon juice and season with salt to taste.
-
-## Tips
-
-- Use a flat whisk. This sauce does not reheat well or keep for long, so make it just before serving. At most, you can keep it warm briefly over the water bath it was made in.
+7. Use a flat whisk. This sauce does not reheat well or keep for long, so make it just before serving. At most, you can keep it warm briefly over the water bath it was made in.

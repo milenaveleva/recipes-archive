@@ -166,8 +166,5 @@ createdAt: "2026-12-22"
 2. Place a tablespoon of coconut cream in the centre of the salmon and sprinkle with fresh dill to taste.
 3. Decorate the plate with balsamic glaze, drawing thin lines over the fish.
 4. Finally grate the lime zest over the salmon and squeeze over a few drops of fresh lime juice.
-
-## Tips
-
-- For the best result, use top-quality fresh or sashimi-grade salmon.
-- Chill the plate well before serving so the carpaccio stays fresh.
+5. For the best result, use top-quality fresh or sashimi-grade salmon.
+6. Chill the plate well before serving so the carpaccio stays fresh.

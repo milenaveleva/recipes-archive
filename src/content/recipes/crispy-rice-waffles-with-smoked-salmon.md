@@ -265,7 +265,4 @@ createdAt: "2026-12-22"
 4. Pour about half a cup of batter into the iron and bake until golden and crisp, following the appliance instructions.
 5. While the waffles bake, mix the finely chopped smoked salmon, the finely chopped cilantro, the Greek yogurt and the sriracha in a small bowl.
 6. Divide the freshly baked waffles among the plates and pile the salmon cream on top of each. Serve immediately.
-
-## Tips
-
-- Increase the sriracha to taste if you like more heat.
+7. Increase the sriracha to taste if you like more heat.

@@ -232,8 +232,5 @@ createdAt: "2026-11-14"
 5. Add the thinly sliced garlic to the fat left in the pan and fry gently for half a minute, taking care it does not burn and turn bitter. Then add the cooked white beans. With a wooden spoon or fork gently mash about a third of the beans, so they form a creamy, thick base. Season with salt and freshly ground black pepper.
 6. **Assembly and serving:** Pour about 100-150 ml of the reserved hot pasta water into the pan and simmer together with the bean base for 1 minute. Add the cooked penne directly to the pan. Stir vigorously and shake the pan until the starchy cooking water, fat and mashed beans form a silky, creamy coating on the pasta.
 7. Take the pan off the heat. Stir in half of the freshly grated Parmesan and a little fresh organic lemon juice, which gives the rich flavours perfect freshness. Divide the pasta among deep plates, sprinkle with the remaining Parmesan and the reserved crisp sage leaves, and finish with a few drops of extra virgin olive oil.
-
-## Tips
-
-- The great secret of Tuscan pasta is the pasta water: its starch emulsifies perfectly with the olive oil and the slightly mashed beans, so you get an irresistibly silky sauce without cream.
-- If you like it spicier, fry a pinch of dried chili flakes in the oil along with the garlic.
+8. The great secret of Tuscan pasta is the pasta water: its starch emulsifies perfectly with the olive oil and the slightly mashed beans, so you get an irresistibly silky sauce without cream.
+9. If you like it spicier, fry a pinch of dried chili flakes in the oil along with the garlic.

@@ -223,8 +223,5 @@ createdAt: "2026-12-22"
 4. Turn the risen dough onto a floured surface and roll it out into a rectangle of about 60 × 30 cm. Spread the filling evenly over it. Fold one third of the dough into the middle, then fold the other third over it (like a letter). Cut the dough into strips about 2 cm wide and 20 cm long. Twist each strip into a spiral, then roll it up into a knot or swirl and tuck the end underneath. Place the knots on baking trays lined with baking paper (you will need two trays). Cover and leave to rise for another 30 minutes.
 5. Meanwhile preheat the oven to 170 °C (fan).
 6. Brush the risen knots with the other beaten egg and sprinkle with chopped pistachios. Bake for about 20 minutes, until golden brown. Swap the trays halfway through for even browning.
-
-## Tips
-
-- The knots are best fresh, but kept in an airtight box they stay soft until the next day.
-- If you do not like pistachios, decorate with sliced almonds instead.
+7. The knots are best fresh, but kept in an airtight box they stay soft until the next day.
+8. If you do not like pistachios, decorate with sliced almonds instead.

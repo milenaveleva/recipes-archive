@@ -313,7 +313,4 @@ updatedAt: "2026-12-22"
 6. Roll the nori up tightly away from you, dab the bare edge with a little dipping sauce and press to seal. Slice into pieces with a sharp knife and repeat with the remaining sheets.
 7. Stir the wasabi powder with the water into a smooth paste.
 8. Serve the rolls straight away with the dipping sauce and wasabi.
-
-## Tips
-
-- Tangerine juice works in place of orange juice in the sauce.
+9. Tangerine juice works in place of orange juice in the sauce.

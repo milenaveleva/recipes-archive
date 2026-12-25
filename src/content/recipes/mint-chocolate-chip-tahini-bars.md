@@ -194,8 +194,5 @@ createdAt: "2026-12-22"
 2. Stir together the dry ingredients (protein powder, oats, cocoa, salt) in a bowl. Work in the tahini, honey, peppermint extract and chocolate chips with a fork, then finish by hand until the dough holds together evenly.
 3. Press the dough firmly and flat into the tin and freeze for at least an hour.
 4. Lift the slab out by the paper and cut it into 4 large bars.
-
-## Tips
-
-- Stored frozen in a sealed bag they keep for about 3 months; give a bar 5–30 minutes at room temperature so the tahini softens before eating.
-- Cut into 8 for snack-sized pieces.
+5. Stored frozen in a sealed bag they keep for about 3 months; give a bar 5–30 minutes at room temperature so the tahini softens before eating.
+6. Cut into 8 for snack-sized pieces.

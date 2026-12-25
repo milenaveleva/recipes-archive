@@ -185,7 +185,4 @@ createdAt: "2026-12-22"
 2. Mix the olive oil with the honey (warm it gently if the olive oil is solid). Pour the liquid over the dry ingredients and work everything together well; your hands do this best.
 3. When the mixture starts to clump and stick, spread it on a baking tray lined with baking paper. Bake at 170 °C for about 15 minutes, stirring at least once so it browns evenly.
 4. Leave to cool completely, then store in an airtight jar or box.
-
-## Tips
-
-- Serve with Greek yogurt and fresh pomegranate seeds for a real festive feel.
+5. Serve with Greek yogurt and fresh pomegranate seeds for a real festive feel.

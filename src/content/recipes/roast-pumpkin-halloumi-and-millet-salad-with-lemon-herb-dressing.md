@@ -314,7 +314,4 @@ createdAt: "2026-12-22"
 5. Toast the pumpkin seeds in a dry frying pan, stirring, until golden, and add them to the bowl.
 6. Heat a non-stick frying pan over a high heat and sear the halloumi for about a minute on the first side and 1–2 minutes on the second, until golden outside and soft within. Add to the bowl with the roasted pumpkin.
 7. Shake all the dressing ingredients together in a jar, pour over the salad and toss gently.
-
-## Tips
-
-- Look for a reduced-salt halloumi, or leave the cheese out for a dairy-free bowl.
+8. Look for a reduced-salt halloumi, or leave the cheese out for a dairy-free bowl.

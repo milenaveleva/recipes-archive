@@ -279,8 +279,5 @@ createdAt: "2026-12-22"
 6. Pour in the chopped tomatoes and the coconut milk, add salt, then stir in the rinsed chickpeas. Simmer gently over low heat for 12–15 minutes from boiling, so the flavours come together and the sauce thickens slightly.
 7. Finally add the fresh spinach leaves a handful at a time and let them just wilt in the hot curry for 2–3 minutes.
 8. Serve the creamy spinach and chickpea curry hot with the fresh basmati rice, generously sprinkled with fresh coriander. Add a little fresh lemon or lime juice to taste.
-
-## Tips
-
-- For an even creamier texture, lightly crush some of the chickpeas in the sauce with a fork or potato masher at the end of cooking.
-- Frozen leaf spinach can be used instead of fresh, but thaw it fully and squeeze out the excess water first.
+9. For an even creamier texture, lightly crush some of the chickpeas in the sauce with a fork or potato masher at the end of cooking.
+10. Frozen leaf spinach can be used instead of fresh, but thaw it fully and squeeze out the excess water first.

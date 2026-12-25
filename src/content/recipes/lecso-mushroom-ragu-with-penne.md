@@ -241,7 +241,4 @@ createdAt: "2026-12-22"
 4. Add the sliced mushrooms to the lecsó base and cook uncovered over medium heat for another 6–8 minutes, until the mushrooms soften and the sauce thickens slightly.
 5. Meanwhile, cook the penne in plenty of salted boiling water until al dente, following the packet instructions, then drain, keeping back a ladleful of the cooking water.
 6. Stir the cooked pasta into the mushroom lecsó ragù (adding a little pasta water if needed for a saucier result), sprinkle with freshly chopped parsley and serve hot.
-
-## Tips
-
-- Grate a little Parmesan or smoked cheese on top when serving for an even richer flavour.
+7. Grate a little Parmesan or smoked cheese on top when serving for an even richer flavour.

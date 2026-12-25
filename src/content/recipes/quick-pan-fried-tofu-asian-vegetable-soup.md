@@ -228,7 +228,4 @@ createdAt: "2026-11-14"
 3. Into the hot oil left behind throw the grated ginger and garlic and stir-fry quickly for 30 seconds until fragrant. Add the sliced shiitake, carrot and broccoli florets and toss-fry for another 2 minutes.
 4. **Simmering and serving:** Pour the vegetable broth and soy sauce over the vegetables. Bring quickly to the boil, then lower the heat and simmer for 4-5 minutes until the vegetables are still pleasantly crunchy.
 5. In the last minute stir the golden-fried tofu cubes back into the hot soup to warm through. Serve in deep bowls, generously sprinkled with fresh spring onion rings.
-
-## Tips
-
-- If you like it spicy, drizzle a little chili sesame oil over the soup or add fresh chili slices when serving.
+6. If you like it spicy, drizzle a little chili sesame oil over the soup or add fresh chili slices when serving.

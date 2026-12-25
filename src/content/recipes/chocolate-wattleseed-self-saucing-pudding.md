@@ -206,8 +206,5 @@ createdAt: "2026-12-22"
 2. Mix the flour, the first measure of honey and 2 tablespoons of the cocoa in a bowl, then stir in the oat milk, vanilla, drained wattleseed and oil. Spread the batter evenly in the dish or ramekins.
 3. Stir the rest of the cocoa into the second measure of honey, spoon it over the batter, then gently pour the boiling water over the top.
 4. Bake for 30–35 minutes, until the top feels firm. Leave for about 10 minutes before serving, with a little extra cocoa dusted over.
-
-## Tips
-
-- Without wattleseed, 1–2 tablespoons of instant coffee gives a similar roasted flavour.
-- Good with a spoonful of thick yoghurt.
+5. Without wattleseed, 1–2 tablespoons of instant coffee gives a similar roasted flavour.
+6. Good with a spoonful of thick yoghurt.

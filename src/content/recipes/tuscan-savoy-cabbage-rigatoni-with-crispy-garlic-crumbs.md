@@ -245,8 +245,5 @@ createdAt: "2026-12-22"
 5. While the pasta cooks, heat the rest of the olive oil in the emptied frying pan. Add the remaining garlic and the chilli flakes and fry for half a minute until fragrant (take care not to burn them). Add the shredded cabbage, season with salt and pepper and fry over high heat for 4–5 minutes, until it wilts a little and the edges turn golden.
 6. Tip the hot drained rigatoni straight onto the fried cabbage in the pan. Add about 100 ml of the pasta water, squeeze in a little fresh lemon juice, sprinkle with three quarters of the grated Parmesan and keep stirring and shaking for 1–2 minutes over the heat until a silky, creamy sauce coats the pasta tubes. Add a little more cooking water if needed.
 7. Spoon the hot, silky cabbage rigatoni into deep plates. Scatter generously with the crisp garlic and lemon crumbs, sprinkle with the remaining Parmesan and drizzle with a few drops of good extra virgin olive oil. Serve immediately.
-
-## Tips
-
-- Do not cook the cabbage until soft: it is best when the stems stay crunchy and the leaf tips catch a little colour in the hot pan.
-- The crispy crumbs (pangrattato, Italy's 'poor man's Parmesan') are an essential part of the dish, so scatter them over just before serving to keep them perfectly crunchy.
+8. Do not cook the cabbage until soft: it is best when the stems stay crunchy and the leaf tips catch a little colour in the hot pan.
+9. The crispy crumbs (pangrattato, Italy's 'poor man's Parmesan') are an essential part of the dish, so scatter them over just before serving to keep them perfectly crunchy.

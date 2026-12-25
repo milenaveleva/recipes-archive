@@ -179,7 +179,4 @@ createdAt: "2026-12-22"
 1. Preheat the oven to 200 °C.
 2. Brush the pepper with a little of the oil, place it on a baking tray and roast in the preheated oven for 15 minutes. As soon as it is done, put it in a bowl, cover tightly with cling film and leave to steam for 30 minutes. Then carefully peel off the skin, halve it, and remove the stalk and seeds.
 3. Finely chop the pepper flesh and mix it with the cream cheese, the remaining olive oil, the Tabasco, salt and pepper. Chill in the fridge before serving.
-
-## Tips
-
-- Serve with freshly baked whole-wheat baguette or toast for the best flavour.
+4. Serve with freshly baked whole-wheat baguette or toast for the best flavour.

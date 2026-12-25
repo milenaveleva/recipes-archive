@@ -248,7 +248,4 @@ createdAt: "2026-12-22"
 5. Pour in the apple juice and the vegetable broth. Bring to the boil over high heat and bubble for 3–4 minutes so the flavours come together. Stir in the olive oil to make the sauce silky.
 6. Return the fillets to the pan on top of the leek and apple sauce, crisp skin side up. Place in an oven preheated to 180 °C for 8–10 minutes, until the fish is tender and juicy.
 7. Sprinkle with finely chopped fresh parsley before serving. Serve on its own or with crusty whole-wheat bread or boiled new potatoes.
-
-## Tips
-
-- Always put the fillets skin side down into the hot pan first and fry for only 2–3 minutes so the skin stays crisp, then finish them gently in the oven in the sauce.
+8. Always put the fillets skin side down into the hot pan first and fry for only 2–3 minutes so the skin stays crisp, then finish them gently in the oven in the sauce.

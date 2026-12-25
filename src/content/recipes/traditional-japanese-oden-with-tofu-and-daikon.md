@@ -231,7 +231,4 @@ createdAt: "2026-12-22"
 6. Add the tofu and the peeled whole boiled eggs. Simmer gently for another 15 minutes so the flavours soak deep into the tofu and eggs.
 7. Lift the oden pieces (the marbled tofu, the soft daikon, the eggs and the mushrooms) into deep bowls and ladle over the hot, clear, aromatic broth.
 8. Sprinkle with thinly sliced spring onion and put a little mustard on the rim of each bowl (standing in for Japanese karashi) to dip each bite into.
-
-## Tips
-
-- Oden is even better reheated the next day, as the daikon and tofu soak up more of the seasoned broth overnight.
+9. Oden is even better reheated the next day, as the daikon and tofu soak up more of the seasoned broth overnight.

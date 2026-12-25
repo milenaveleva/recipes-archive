@@ -234,7 +234,4 @@ updatedAt: "2026-12-22"
 3. Add the lemon juice, honey, olive oil and vanilla and stir to a smooth, even dough. If it feels too soft to roll, work in a little more coconut flour.
 4. Roll heaped tablespoons of dough into balls, brush them all over with the cinnamon honey and set them on the sheet. Press each one down lightly with your palm or the base of a glass.
 5. Bake for about 10 minutes, until the undersides are lightly golden, then let the cookies cool completely on the sheet.
-
-## Tips
-
-- The dough makes 10–12 cookies.
+6. The dough makes 10–12 cookies.

@@ -204,8 +204,5 @@ createdAt: "2026-12-22"
 2. Lower the heat, cover and simmer for about 10 minutes, until the blueberries start to burst.
 3. Stir the rice flour and water into a smooth paste, then trickle it into the pan while stirring and keep stirring for about 1½ minutes until the sauce thickens. Stir in the lime juice.
 4. Let it cool in a covered container, then refrigerate until needed.
-
-## Tips
-
-- It keeps for about a week in the fridge and freezes well.
-- Good on toast with peanut butter or stirred through a bowl of yoghurt.
+5. It keeps for about a week in the fridge and freezes well.
+6. Good on toast with peanut butter or stirred through a bowl of yoghurt.

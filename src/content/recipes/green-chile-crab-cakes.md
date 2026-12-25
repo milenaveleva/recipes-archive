@@ -257,7 +257,4 @@ createdAt: "2026-12-22"
 4. Heat the oil in a large non-stick frying pan over a medium-high heat. Add the patties, cover and cook without moving them for 3–4 minutes until the underside is golden.
 5. Turn them carefully, lower the heat to medium-low, cover again and cook for about 4 minutes more, until crisp outside and soft inside. Let them rest for a few minutes.
 6. Divide the lettuce between four plates, set a crab cake on each and top with the reserved crab. Sprinkle the rest of the lime juice over the cakes and leaves, dust with smoked paprika and serve straight away.
-
-## Tips
-
-- Canned chiles and crab are often salty already, so taste before salting the flour.
+7. Canned chiles and crab are often salty already, so taste before salting the flour.

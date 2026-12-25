@@ -240,9 +240,6 @@ createdAt: "2026-12-22"
 4. Stir in the plant-based cream, season with the honey and about 45 ml of the vinegar, then bring back to the boil. Cook for 3 minutes, take off the heat, add the finely chopped dill and stir. Season with salt and pepper to taste.
 5. **Poached eggs:** Bring 1.5 l of water to the boil in a pan and add the rest of the vinegar. Crack the eggs one by one into small cups. Stir the boiling water quickly to make a whirlpool in the middle and gently tip an egg into its centre; the whirlpool helps the white wrap around the yolk. Cook for 3 minutes.
 6. When the white has set, lift the egg out with a slotted spoon, dip it in clean water and drain. Repeat with the other eggs. Ladle the soup into bowls and set a poached egg in the middle of each.
-
-## Tips
-
-- Don't salt the mushrooms at the start of frying, so they don't release their water.
-- Don't cook the dill any further in the soup, so it keeps its bright colour.
-- The vinegar in the poaching water helps the eggs hold together.
+7. Don't salt the mushrooms at the start of frying, so they don't release their water.
+8. Don't cook the dill any further in the soup, so it keeps its bright colour.
+9. The vinegar in the poaching water helps the eggs hold together.

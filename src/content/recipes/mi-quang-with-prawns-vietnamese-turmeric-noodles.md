@@ -280,7 +280,4 @@ createdAt: "2026-12-22"
 5. Meanwhile, cook the brown rice noodles in plenty of boiling water according to the packet instructions, then drain and rinse in lukewarm water.
 6. Divide the drained noodles between deep bowls. Spoon the hot turmeric prawns and the concentrated broth over them so the broth soaks into the bottom of the noodles.
 7. Garnish generously with roughly crushed unsalted peanuts, coriander, mint and spring onion. Serve with lime wedges and fresh chilli so everyone can season their own bowl.
-
-## Tips
-
-- Mì Quảng is not a soup: only a little intense, aromatic broth goes under the noodles. Served with crisp sesame rice crackers (bánh tráng) it is even more authentic.
+8. Mì Quảng is not a soup: only a little intense, aromatic broth goes under the noodles. Served with crisp sesame rice crackers (bánh tráng) it is even more authentic.

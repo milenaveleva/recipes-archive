@@ -227,7 +227,4 @@ createdAt: "2026-12-22"
 6. With wet hands, shape small bite-sized dumplings. Cook them in gently simmering water until they rise to the surface, then cook for 2 more minutes.
 7. Lift the dumplings out with a slotted spoon and leave them to cool until lukewarm.
 8. Ladle the ice-cold strawberry soup into bowls, place 3–4 basil quark dumplings in the middle and garnish with a fresh basil leaf and a slice of lime.
-
-## Tips
-
-- For an even more refreshing result, add 1–2 ice cubes or a few frozen strawberries to the soup when serving.
+9. For an even more refreshing result, add 1–2 ice cubes or a few frozen strawberries to the soup when serving.

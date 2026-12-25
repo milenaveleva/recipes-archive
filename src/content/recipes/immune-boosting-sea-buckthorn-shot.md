@@ -168,7 +168,4 @@ createdAt: "2026-12-22"
 1. Quarter the apples and remove the cores. Cut the carrots and celery into smaller pieces. Peel the ginger and chop it too.
 2. Gradually press all the ingredients through a juicer. Pour the juice into a bottle and keep it in the fridge, where it lasts 2–3 days. Alternatively, portion it into small bottles and freeze it to keep it fresh even longer; thaw in the fridge before drinking.
 3. Drink a small glass (a shot) every morning before breakfast to start the day. This shot is not too fiery, so children enjoy it too.
-
-## Tips
-
-- For a stronger, punchier taste, stir a teaspoon of cayenne pepper into the finished shot, or blend in a little chilli. Adjust the amount of sea buckthorn or ginger to taste.
+4. For a stronger, punchier taste, stir a teaspoon of cayenne pepper into the finished shot, or blend in a little chilli. Adjust the amount of sea buckthorn or ginger to taste.

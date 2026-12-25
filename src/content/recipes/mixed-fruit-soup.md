@@ -232,7 +232,4 @@ createdAt: "2026-11-14"
 6. Strain the remaining stock and cook the apple pieces and sour cherries in it for 10 minutes.
 7. Add the creamy blended mixture to the cooked fruit base and cook for a few more minutes. Sweeten to taste.
 8. Chill before serving.
-
-## Tips
-
-- The fruits can easily be varied.
+9. The fruits can easily be varied.

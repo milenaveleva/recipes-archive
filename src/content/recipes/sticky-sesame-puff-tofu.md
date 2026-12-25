@@ -302,7 +302,4 @@ createdAt: "2026-11-29"
 4. Pour in the soy sauce, then add the hoisin, honey and tahini and stir gently to coat the tofu without breaking it. Let the sauce bubble for 4–5 minutes, stirring often, until thick and glossy.
 5. Meanwhile steam the pak choi and broccoli for 3–4 minutes, until just tender.
 6. Stir the sesame seeds through the tofu and serve with the greens, finished with extra sesame seeds.
-
-## Tips
-
-- Serve over brown rice. Kale or sliced spring onion can join or replace the broccoli; ponzu can replace the soy sauce.
+7. Serve over brown rice. Kale or sliced spring onion can join or replace the broccoli; ponzu can replace the soy sauce.

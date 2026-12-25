@@ -201,8 +201,5 @@ createdAt: "2026-12-22"
 2. Drain the tofu without pressing it. Blend it with the yogurt, hot sauce, garlic-infused oil, salt and the finely sliced spring onion greens, starting on a low speed and working up to medium, for about 2 minutes until completely smooth. If the blender stalls, add a tablespoon or two of water.
 3. Scrape the mixture into the dish, stir in the artichokes and celery, scatter the vegan cheese over the top and bake for 25–30 minutes, until bubbling and lightly set round the edges.
 4. Finish with the remaining sliced spring onion greens and serve.
-
-## Tips
-
-- Serve with carrot and celery sticks or whole-grain crackers for dipping.
-- It is good hot, warm or cold, and leftovers keep covered in the fridge for 3–4 days.
+5. Serve with carrot and celery sticks or whole-grain crackers for dipping.
+6. It is good hot, warm or cold, and leftovers keep covered in the fridge for 3–4 days.

@@ -261,7 +261,4 @@ createdAt: "2026-12-22"
 4. Pour in the vegetable broth and lemon juice and scrape up the tasty bits from the bottom of the pan. Boil briskly for 2–3 minutes until reduced by half. Add the cooking cream, lower the heat and simmer for another 2–3 minutes, until the sauce is velvety and creamy. Taste and season with salt and freshly ground black pepper if needed.
 5. Return the fillets to the pan, crisp skin side up so it stays crunchy, and let them warm through in the sauce for 1 minute.
 6. To serve, spoon the silky leek sauce onto the plates, place the crisp sea bass on top and scatter generously with fresh parsley. Serve with toasted whole-wheat sourdough to mop up every drop of sauce.
-
-## Tips
-
-- Make sure the skin is completely dry when the fish goes into the pan: that is what makes it blister and turn irresistibly crisp.
+7. Make sure the skin is completely dry when the fish goes into the pan: that is what makes it blister and turn irresistibly crisp.

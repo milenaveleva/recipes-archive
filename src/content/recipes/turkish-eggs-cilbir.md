@@ -234,7 +234,4 @@ createdAt: "2026-12-22"
 2. Poach the eggs. When the water is simmering, add the vinegar. Crack an egg into a small bowl. Stir a whirlpool into the water with a spoon, then gently pour the egg into the centre, close to the surface. Cook in simmering water for exactly 3 minutes so the yolk stays creamy. Repeat with the other eggs (it is best to make one at a time, or use two pans).
 3. Meanwhile make the chilli oil. Warm the remaining olive oil in a small frying pan. When it is hot, take it off the heat and stir in the smoked paprika and chilli flakes. Leave for 30 seconds so the flavours infuse.
 4. Place the warm poached eggs on the yogurt in the bowls, then drizzle with the spiced chilli oil. Garnish with fresh dill and serve immediately, ideally with fresh toast.
-
-## Tips
-
-- Serve with fresh, crusty sourdough bread or pitta to enjoy every drop of the spiced oil and yogurt!
+5. Serve with fresh, crusty sourdough bread or pitta to enjoy every drop of the spiced oil and yogurt!

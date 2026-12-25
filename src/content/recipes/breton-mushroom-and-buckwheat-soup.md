@@ -260,8 +260,5 @@ createdAt: "2026-11-14"
 6. Pour the vegetable broth with a squeeze of lemon juice over the vegetables, loosen the flavourful browned bits from the bottom of the pan with a wooden spoon, and boil for 2 minutes until slightly reduced.
 7. Add the toasted buckwheat to the mushrooms, pour in the hot vegetable broth, and season with salt and freshly ground black pepper. Bring to the boil, then simmer covered over very low heat for 20-25 minutes until the buckwheat is tender but still holds its pleasant bite.
 8. **Serving:** Turn off the heat, taste the soup and adjust the seasoning with a little more salt or pepper if needed. Ladle into deep bowls, sprinkle generously with fresh chopped parsley, and serve with a crusty French baguette.
-
-## Tips
-
-- Dry-toasting the buckwheat is the secret of Breton cooking: it not only intensifies the grain's natural nutty aroma but also keeps the groats from overcooking and falling apart in the soup.
-- For an even richer autumn experience, drizzle a few drops of extra virgin olive oil and freshly ground pepper over the hot mushroom soup when serving.
+9. Dry-toasting the buckwheat is the secret of Breton cooking: it not only intensifies the grain's natural nutty aroma but also keeps the groats from overcooking and falling apart in the soup.
+10. For an even richer autumn experience, drizzle a few drops of extra virgin olive oil and freshly ground pepper over the hot mushroom soup when serving.

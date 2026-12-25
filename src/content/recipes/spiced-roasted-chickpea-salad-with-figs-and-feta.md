@@ -253,8 +253,5 @@ createdAt: "2026-12-22"
 5. Make the dressing: in a small bowl, whisk the remaining olive oil with the freshly squeezed lemon juice, the honey and a pinch of salt and pepper.
 6. Cut the figs into wedges or quarters.
 7. In a large bowl, toss the washed baby spinach with half the dressing, then arrange on plates. Pile on the warm spiced chickpeas and the fig wedges, crumble over the salty feta and scatter with the toasted walnuts. Drizzle with the remaining dressing and serve straight away.
-
-## Tips
-
-- For deeper flavour, add the figs to the oven next to the chickpeas for the last 4–5 minutes so they caramelise lightly.
-- Grilled halloumi makes a great alternative to the feta.
+8. For deeper flavour, add the figs to the oven next to the chickpeas for the last 4–5 minutes so they caramelise lightly.
+9. Grilled halloumi makes a great alternative to the feta.

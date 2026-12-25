@@ -200,7 +200,4 @@ updatedAt: "2026-12-22"
 2. Meanwhile, stir the arrowroot into the 2 tbsp cold water until smooth.
 3. Pour the arrowroot mixture into the pan and cook for about 2 minutes more, stirring, until the soup thickens slightly.
 4. Take it off the heat, let it cool for 10 minutes, then stir in the honey. Serve warm or chilled, topped with mint.
-
-## Tips
-
-- Ground cardamom is a good swap for the cinnamon.
+5. Ground cardamom is a good swap for the cinnamon.

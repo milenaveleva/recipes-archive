@@ -217,7 +217,4 @@ createdAt: "2026-12-22"
 4. Just before the pasta is ready, scoop out a mugful of its cooking water. Pour about a third of it into the blender and blend on high for about a minute until completely smooth. Taste and sharpen with more lemon, salt or nutritional yeast; it should taste punchy.
 5. Drain the pasta, give it a quick rinse under cool water and tip it back into the empty pot off the heat. Stir through the green sauce, loosening it with a spoonful or two of the reserved water if needed.
 6. Serve with flaky salt, chilli flakes or extra nutritional yeast.
-
-## Tips
-
-- A smaller bunch of kale gives a creamier, cheesier-tasting sauce; a bigger one makes it more strongly green.
+7. A smaller bunch of kale gives a creamier, cheesier-tasting sauce; a bigger one makes it more strongly green.

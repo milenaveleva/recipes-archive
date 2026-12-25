@@ -247,8 +247,5 @@ createdAt: "2026-12-22"
 4. Lay a tortilla on a clean board. Sprinkle grated cheddar over one half, spoon on a quarter of the spiced bean and corn filling, cover with another layer of cheddar and fold the tortilla in half. Repeat with the remaining tortillas.
 5. Heat a dry frying pan (or one brushed with the remaining olive oil) over medium heat. Add the folded quesadillas and cook for about 2–3 minutes on each side until golden and crisp and the cheese has fully melted.
 6. Transfer the crisp quesadillas to a board and cut each into wedges. Serve hot straight away with plant-based sour cream, chopped fresh coriander and lime wedges.
-
-## Tips
-
-- If you like it hot, slice a little fresh or pickled jalapeño into the filling.
-- Brushing the outside of the tortillas thinly with olive oil before cooking makes them even crisper.
+7. If you like it hot, slice a little fresh or pickled jalapeño into the filling.
+8. Brushing the outside of the tortillas thinly with olive oil before cooking makes them even crisper.

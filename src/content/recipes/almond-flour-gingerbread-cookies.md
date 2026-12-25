@@ -209,7 +209,4 @@ createdAt: "2026-12-22"
 3. For simple rounds, skip the chilling: roll tablespoons of dough into balls and flatten them with your palm.
 4. Heat the oven to 175 °C and lay the cookies on a tray lined with baking paper.
 5. Bake for 9–12 minutes, until set at the edges but still soft in the middle. Let them cool completely on the tray before moving or decorating them, as they firm up while they cool.
-
-## Tips
-
-- Keep them uncovered at room temperature for up to 3 days, airtight in the fridge for 2 weeks, or frozen for 3 months.
+6. Keep them uncovered at room temperature for up to 3 days, airtight in the fridge for 2 weeks, or frozen for 3 months.

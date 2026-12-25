@@ -241,7 +241,4 @@ createdAt: "2026-12-22"
 6. Line two baking trays with baking paper. Divide the risen dough into 6 equal pieces, shape them into neat round buns and set them on the trays. Leave to rise for another 15 minutes.
 7. Preheat the oven to 200 °C. Brush the tops of the buns generously with beaten egg and sprinkle with plenty of sesame seeds.
 8. Bake for about 15 minutes, until golden brown. Cool on a rack.
-
-## Tips
-
-- Flatten the buns gently before baking so they don't rise too tall and are easier to use for burgers.
+9. Flatten the buns gently before baking so they don't rise too tall and are easier to use for burgers.

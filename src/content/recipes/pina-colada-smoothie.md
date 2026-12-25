@@ -180,7 +180,4 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Put everything in a blender and blend for about a minute until smooth and frothy, then pour into a tall glass.
-
-## Tips
-
-- With frozen pineapple, leave out the ice. A handful of baby spinach can go in too, and the honey can be skipped if the fruit is very sweet.
+2. With frozen pineapple, leave out the ice. A handful of baby spinach can go in too, and the honey can be skipped if the fruit is very sweet.

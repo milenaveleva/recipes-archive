@@ -184,9 +184,6 @@ createdAt: "2026-12-22"
 2. Turn the heat to low and cook for about an hour, stirring often, until thick and glossy.
 3. Spoon the hot chutney into sterilised jars (about 1.4 litres in total) and seal straight away.
 4. Let the jars cool, then label them. Keep in a cool, dark place for up to a month and refrigerate once opened.
-
-## Tips
-
-- Ground cloves, cinnamon, allspice, cumin or coriander add warmth.
-- Some red pepper can make up part of the tomato or eggplant weight.
-- Any tomatoes work, including misshapen or bruised ones; go by the total weight.
+5. Ground cloves, cinnamon, allspice, cumin or coriander add warmth.
+6. Some red pepper can make up part of the tomato or eggplant weight.
+7. Any tomatoes work, including misshapen or bruised ones; go by the total weight.

@@ -230,8 +230,5 @@ updatedAt: "2026-12-22"
 4. Add the broth and almond milk, bring to a simmer and cook for 5 minutes. Stir in the lemon juice and take off the heat.
 5. Blend until smooth with a stick blender or in batches in a jug blender, loosening with a little more broth or almond milk if you like.
 6. Taste for seasoning and serve topped with the reserved vegetables and a grind of pepper.
-
-## Tips
-
-- Leek can replace the onion.
-- Use another cup of broth instead of the almond milk for a lighter soup.
+7. Leek can replace the onion.
+8. Use another cup of broth instead of the almond milk for a lighter soup.

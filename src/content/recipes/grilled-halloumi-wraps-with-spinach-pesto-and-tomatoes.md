@@ -247,8 +247,5 @@ createdAt: "2026-12-22"
 4. Spread the tortillas with the spinach pesto, pile on the salad and tomatoes, and finally lay the warm grilled halloumi on top.
 5. Fold in both ends of each tortilla so the filling doesn't fall out, then roll up tightly. Cut the wraps in half before serving.
 6. For extra crunch, toast the rolled wraps briefly in the pan once more.
-
-## Tips
-
-- Use toasted almonds in the pesto for a more intense flavour.
-- Serve the wraps with fresh lime wedges.
+7. Use toasted almonds in the pesto for a more intense flavour.
+8. Serve the wraps with fresh lime wedges.

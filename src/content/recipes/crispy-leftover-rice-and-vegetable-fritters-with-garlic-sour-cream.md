@@ -277,8 +277,5 @@ createdAt: "2026-12-22"
 5. Add the eggs, the flour and the breadcrumbs, then season with salt and freshly ground black pepper. Mix well and shape the mixture into flat, palm-sized patties.
 6. Heat the sunflower oil in a frying pan over medium heat. Add the patties and fry for 3–4 minutes on each side until nicely golden and crisp. Lift onto kitchen paper to drain the excess oil.
 7. For the dip, mix the sour cream with the reserved crushed garlic clove and a pinch of salt. Serve the hot, crisp rice fritters with the refreshing garlic sour cream.
-
-## Tips
-
-- If the cooked rice is a little dry from the fridge, it gives the fritters an even better texture.
-- You can also bake them: place the patties on a tray lined with baking paper, spray with a little oil and bake in an oven preheated to 200 °C for 20–25 minutes until golden.
+8. If the cooked rice is a little dry from the fridge, it gives the fritters an even better texture.
+9. You can also bake them: place the patties on a tray lined with baking paper, spray with a little oil and bake in an oven preheated to 200 °C for 20–25 minutes until golden.

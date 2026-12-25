@@ -179,7 +179,4 @@ updatedAt: "2026-12-22"
 
 1. Layer the fruit in a glass bowl.
 2. Squeeze the lime juice over the top and serve.
-
-## Tips
-
-- Pineapple can stand in for the mango.
+3. Pineapple can stand in for the mango.

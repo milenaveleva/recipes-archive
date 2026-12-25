@@ -253,7 +253,4 @@ createdAt: "2026-12-22"
 3. Pour the batter into the prepared tin and bake at 170–180 °C for about 30–35 minutes.
 4. While the cake bakes, make the fruit sauce. In a small saucepan, bring the forest fruits to the boil with 2 tbsp water and the honey, then simmer over low to medium heat for about 5 minutes until thickened.
 5. Take the cake out of the oven and let it cool for at least 30 minutes. To serve, pour the warm fruit sauce over it.
-
-## Tips
-
-- Before serving, scatter finely chopped fresh mint over the cake for extra freshness.
+6. Before serving, scatter finely chopped fresh mint over the cake for extra freshness.

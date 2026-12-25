@@ -240,8 +240,5 @@ createdAt: "2026-12-22"
 4. Bring a large pot of salted water to the boil and cook the spaghetti al dente according to the packet. Before draining, scoop out a small mug (about 100–150 ml) of the cooking water.
 5. Warm the pepper cream in a deep frying pan. Add the drained hot spaghetti and gradually add 50–100 ml of the starchy cooking water. Toss well over medium heat for 1–2 minutes, until the glossy, creamy sauce coats the pasta beautifully.
 6. Divide the pasta between deep plates. Sprinkle with the remaining Parmesan and the reserved toasted walnuts and garnish with fresh basil leaves. Serve straight away.
-
-## Tips
-
-- The starch in the pasta water helps the roasted pepper and walnut sauce emulsify and coat the spaghetti like velvet.
-- For an even quicker version, slice the kapia peppers into strips and fry them over high heat in a little olive oil for 8–10 minutes before blending.
+7. The starch in the pasta water helps the roasted pepper and walnut sauce emulsify and coat the spaghetti like velvet.
+8. For an even quicker version, slice the kapia peppers into strips and fry them over high heat in a little olive oil for 8–10 minutes before blending.

@@ -172,7 +172,4 @@ createdAt: "2026-12-22"
 2. Cut the mozzarella and tomatoes into small cubes. Drain the tuna.
 3. Spread the tuna, mozzarella and tomato evenly over two slices of whole-wheat bread.
 4. Scatter with fresh basil, then cover with the remaining two slices. Toast in the sandwich press until golden brown. Without a press, cook them in a frying pan over medium heat until the cheese has melted inside.
-
-## Tips
-
-- A few olives or capers make the toastie even more interesting.
+5. A few olives or capers make the toastie even more interesting.

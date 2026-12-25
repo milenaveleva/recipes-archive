@@ -225,8 +225,5 @@ createdAt: "2026-12-22"
 4. In a small bowl, whisk the remaining olive oil with the balsamic vinegar, a little salt and freshly ground black pepper into a smooth emulsion.
 5. In a large salad bowl, combine the still-warm barley, the roasted squash and the fresh rocket. Drizzle with the balsamic dressing and toss gently so the squash doesn't break up.
 6. Divide the salad between plates and scatter with the toasted walnuts and thinly shaved parmesan. It is best lukewarm.
-
-## Tips
-
-- You can roast the squash ahead: straight from the fridge, lukewarm or at room temperature, it still goes beautifully with the barley.
-- For an even creamier flavour, crumble a little soft goat's cheese on top alongside or instead of the parmesan.
+7. You can roast the squash ahead: straight from the fridge, lukewarm or at room temperature, it still goes beautifully with the barley.
+8. For an even creamier flavour, crumble a little soft goat's cheese on top alongside or instead of the parmesan.

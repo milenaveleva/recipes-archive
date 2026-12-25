@@ -257,8 +257,5 @@ createdAt: "2026-12-22"
 4. Meanwhile, make the mango salsa: dice the mango and red onion finely and mix with the finely chopped fresh coriander and the juice of half the lime.
 5. Mash the avocado smooth with a fork and season with a pinch of salt, pepper and the rest of the lime juice.
 6. Warm the corn tortillas in a dry frying pan for a few seconds. Spread them with the creamy avocado, pile on the crisp spiced chickpeas and top with the fresh mango salsa.
-
-## Tips
-
-- For even crisper chickpeas, dry them thoroughly with a tea towel before cooking.
-- Add finely chopped fresh chilli to the mango salsa for more heat.
+7. For even crisper chickpeas, dry them thoroughly with a tea towel before cooking.
+8. Add finely chopped fresh chilli to the mango salsa for more heat.

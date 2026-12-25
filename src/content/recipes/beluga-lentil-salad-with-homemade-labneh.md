@@ -297,8 +297,5 @@ createdAt: "2026-12-22"
 3. Finely dice the cucumber, halve the cherry tomatoes and slice the red onion into thin half-moons. Chop the fresh parsley and mint, toast the pistachios in a dry frying pan for 2–3 minutes until fragrant, then chop them roughly.
 4. In a large bowl combine the cooled lentils with the chopped vegetables and herbs. Toss with the olive oil, fresh lemon juice, ground cumin, the remaining garlic, and salt and freshly ground black pepper.
 5. To serve, spread the thick garlicky labneh over a flat serving plate with the back of a spoon. Pile the lentil salad on top, then sprinkle with the toasted pistachios and fresh pomegranate seeds. Drizzle with a little extra olive oil and serve with fresh whole-wheat flatbread.
-
-## Tips
-
-- To save time, drain the labneh the evening before in the fridge; the longer it stands, the thicker and more shapeable it becomes.
-- Beluga lentils hold their shape especially well and do not turn mushy, which makes them a perfect base for hearty salads you can prepare ahead and serve cold or lukewarm.
+6. To save time, drain the labneh the evening before in the fridge; the longer it stands, the thicker and more shapeable it becomes.
+7. Beluga lentils hold their shape especially well and do not turn mushy, which makes them a perfect base for hearty salads you can prepare ahead and serve cold or lukewarm.

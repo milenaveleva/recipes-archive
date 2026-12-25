@@ -165,7 +165,4 @@ createdAt: "2026-12-22"
 1. Blend the fruit (for example, strawberries) with the honey until smooth.
 2. Whip the chilled plant-based whipping cream until stiff. Then gently fold in the quark and the honeyed fruit purée. Mix well until the cream is even.
 3. Spoon the cream into small bowls. Decorate the tops with fresh strawberries and blueberries, shaping them into cute animal faces (such as a cat, a bear or a piglet). Serve straight away, or chill briefly first.
-
-## Tips
-
-- For an even creamier texture, press the quark through a sieve before folding it in.
+4. For an even creamier texture, press the quark through a sieve before folding it in.

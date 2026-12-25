@@ -205,7 +205,4 @@ createdAt: "2026-12-22"
 2. Over a pan of simmering water, whisk the egg yolks with all but 1 tablespoon of the remaining honey into a thick cream. Heat and whisk until it reaches 55 °C (pasteurisation). Take it off the heat and keep whisking until it cools. Mix the remaining mascarpone (250 g) with the remaining whipped cream (125 g), then gently fold it into the egg mixture.
 3. Take 200 g of the strawberries and blend them with the reserved tablespoon of honey. Dip the ladyfingers into this strawberry sauce and lay them in the bottom of the glasses. Pour the remaining sauce over the ladyfingers.
 4. Slice the remaining strawberries and layer them over the ladyfingers. Spoon the cream into a piping bag and pipe small mounds over the strawberry layer. Decorate with fresh strawberries, then chill for at least 4 hours before serving.
-
-## Tips
-
-- For the best result use ripe, sweet strawberries and good-quality mascarpone.
+5. For the best result use ripe, sweet strawberries and good-quality mascarpone.

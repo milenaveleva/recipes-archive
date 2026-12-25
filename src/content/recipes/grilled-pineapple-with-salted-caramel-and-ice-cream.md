@@ -184,8 +184,5 @@ createdAt: "2026-12-22"
 4. Peel the pineapple, cut it into quarters and cut out some of the core, which is often woody.
 5. Brush with a little of the caramel and grill it, or cook it in a hot frying pan for a few minutes on each side until nicely browned.
 6. Serve the pineapple with the salted caramel and a scoop of ice cream.
-
-## Tips
-
-- Any ice cream works.
-- The caramel sauce keeps for a long time in a closed jar in the fridge and goes with almost any dessert.
+7. Any ice cream works.
+8. The caramel sauce keeps for a long time in a closed jar in the fridge and goes with almost any dessert.

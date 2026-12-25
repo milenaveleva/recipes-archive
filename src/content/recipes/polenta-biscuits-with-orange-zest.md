@@ -161,7 +161,4 @@ createdAt: "2026-12-22"
 2. In a bowl, mix the flour, polenta, honey and the pinch of salt. Add the olive oil and work everything into a smooth dough. Finally fold in the orange zest.
 3. Take small pieces of dough with a teaspoon and roll them into balls. Place them well apart on the trays, as they spread while baking, and flatten them slightly.
 4. Bake for about 10 minutes in the preheated oven. Leave them to cool completely on the tray, then carefully peel them off the paper.
-
-## Tips
-
-- The biscuits are best once completely cool, when they turn crisp. They keep for days in an airtight container.
+5. The biscuits are best once completely cool, when they turn crisp. They keep for days in an airtight container.

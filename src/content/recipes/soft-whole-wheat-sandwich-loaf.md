@@ -176,7 +176,4 @@ createdAt: "2026-12-22"
 4. Preheat the oven to 250 °C.
 5. Spray water onto the oven walls to create steam (work quickly). Put the tin in straight away, close the oven and bake for 3 minutes. Then open the oven to let the excess steam out, lower the temperature to 175 °C and bake for another 35 minutes until light brown.
 6. Turn the loaf out of the tin and let it cool completely on a rack.
-
-## Tips
-
-- Without a spray bottle, flick water onto the hot oven walls with your fingers to create steam. Work quickly so the oven does not cool too much.
+7. Without a spray bottle, flick water onto the hot oven walls with your fingers to create steam. Work quickly so the oven does not cool too much.

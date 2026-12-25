@@ -260,8 +260,5 @@ createdAt: "2026-12-22"
 4. In a small bowl, whisk the remaining 3 tablespoons of olive oil with the balsamic vinegar and honey, then season with salt and freshly ground black pepper until you have a silky emulsion.
 5. In a large salad bowl, toss the warm bulgur with the fresh rocket, the thinly sliced red onion and the honey-balsamic dressing.
 6. Gently fold in the juicy roasted grapes together with their sweet, herby roasting juices. Top with the toasted walnuts and freshly shaved Parmesan. Serve warm or at room temperature.
-
-## Tips
-
-- Roast the grapes at a high temperature (200 °C) so they burst slightly and caramelise while staying juicy.
-- Instead of Parmesan, it also pairs beautifully with punchy aged pecorino or salty feta.
+7. Roast the grapes at a high temperature (200 °C) so they burst slightly and caramelise while staying juicy.
+8. Instead of Parmesan, it also pairs beautifully with punchy aged pecorino or salty feta.

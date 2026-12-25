@@ -176,7 +176,4 @@ updatedAt: "2026-12-22"
 
 1. Blend the pumpkin, banana, coconut milk, honey, pie spice and vanilla until smooth, adding up to another ½ cup of coconut milk for a looser bowl.
 2. Spoon into a bowl and finish with your choice of toppings.
-
-## Tips
-
-- Good toppings: blueberries, unsweetened dried cranberries, raw pumpkin seeds, pecans, chia seeds or coconut.
+3. Good toppings: blueberries, unsweetened dried cranberries, raw pumpkin seeds, pecans, chia seeds or coconut.

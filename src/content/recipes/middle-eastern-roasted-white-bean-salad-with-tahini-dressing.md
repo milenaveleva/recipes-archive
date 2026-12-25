@@ -300,8 +300,5 @@ createdAt: "2026-12-22"
 5. Halve or quarter the cherry tomatoes, cut the cucumber into half-moons or small cubes and slice the red onion into thin strips. Finely chop the fresh parsley and mint.
 6. In a large bowl, toss together the fresh vegetables and herbs. Pile the still-warm crisp spiced beans from the oven on top.
 7. Crumble over the creamy feta, sprinkle with the toasted almonds, then drizzle generously with the lemon-tahini dressing. Serve straight away, while still warm.
-
-## Tips
-
-- The key to crisp beans is drying them well: the drier they are before roasting, the better the crust they get.
-- Served with warm pita or sourdough for mopping up, it becomes a complete, hearty main course.
+8. The key to crisp beans is drying them well: the drier they are before roasting, the better the crust they get.
+9. Served with warm pita or sourdough for mopping up, it becomes a complete, hearty main course.

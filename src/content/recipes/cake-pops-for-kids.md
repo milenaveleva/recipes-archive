@@ -274,7 +274,4 @@ createdAt: "2026-12-22"
 4. Crumble the cooled sponge finely by hand or in a food processor. Mix the mascarpone with the hazelnut butter, then work it into the crumbs. Shape into small balls, put them on a plate covered with cling film and chill for an hour.
 5. Melt 10 g of the white chocolate over simmering water. Dip the ends of 20 skewers in the chocolate and push them into the balls. Freeze for 30 minutes.
 6. Melt the rest of the white chocolate and tint it with food colouring (if using powder, first mix it with a little oil). Dip the balls in the chocolate, turning them so they are evenly coated, then gently tap off the excess. Sprinkle with the chopped pistachios, stand them upright in a block of florist's foam and return to the freezer for 30 minutes before serving.
-
-## Tips
-
-- Melt the chocolate in a tall container so the pops are easier to dip.
+7. Melt the chocolate in a tall container so the pops are easier to dip.

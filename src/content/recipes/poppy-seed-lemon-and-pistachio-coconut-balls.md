@@ -211,8 +211,5 @@ createdAt: "2026-12-22"
 1. Poppy seed and lemon balls: in a bowl mix the desiccated coconut, the ground poppy seeds and the lemon zest. Add part of the honey, the lemon juice, the olive oil and the coconut cream and mix well until it comes together. Chill for 10 minutes before shaping. With wet hands roll into balls and coat them in desiccated coconut.
 2. Pistachio balls (10–15 minutes): mix the dry ingredients, the desiccated coconut and the ground pistachios. Add the rest of the olive oil, the coconut cream, the honey and the vanilla. Work together well until it forms a mass.
 3. Chill for a few minutes before shaping, then roll into small balls, pressing a whole pistachio into the centre if you like. Roll them in ground pistachio or desiccated coconut and keep them in the fridge.
-
-## Tips
-
-- Roll the balls alternately in ground pistachio, desiccated coconut and a few edible petals (dried rose or cornflower) so each one looks a little different. Packed in small paper cases or a small reusable jar tied with string, they make a lovely food gift.
-- Source: Mentes Anyu's express cookbook.
+4. Roll the balls alternately in ground pistachio, desiccated coconut and a few edible petals (dried rose or cornflower) so each one looks a little different. Packed in small paper cases or a small reusable jar tied with string, they make a lovely food gift.
+5. Source: Mentes Anyu's express cookbook.

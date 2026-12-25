@@ -267,8 +267,5 @@ createdAt: "2026-11-14"
 6. Return the toasted pasta to the sofrito so every piece is coated in the flavourful sauce. Pour in the hot vegetable broth, season to taste with salt and pepper, and shake the pan to distribute evenly. Cook over moderate heat for 10-12 minutes until the pasta has absorbed most of the liquid and stands upright in the pan.
 7. **Finishing and serving:** In the last 3 minutes of cooking, place the pre-seared sea bass pieces on top of the pan, gently pressing them into the pasta so they warm through and steam until tender. Leave the pan for another minute without moving so the bottom crisps and forms the famous crunchy 'socarrat' pasta crust.
 8. For the quick garlic yogurt sauce, mix the Greek yogurt with the reserved crushed garlic and a few drops of fresh lemon juice. Sprinkle the fideuà with freshly chopped parsley and serve straight from the hot pan with lemon wedges and the creamy garlic yogurt sauce.
-
-## Tips
-
-- The essence of fideuà is thoroughly toasting the dry pasta in olive oil: this gives it a nutty, full aroma and keeps it springy and firm instead of getting soggy while cooking.
-- Don't stir the pasta after pouring in the broth! Just shake the pan, so the strands on the bottom caramelise to a crisp (this is the pinnacle of Spanish cooking, the 'socarrat').
+9. The essence of fideuà is thoroughly toasting the dry pasta in olive oil: this gives it a nutty, full aroma and keeps it springy and firm instead of getting soggy while cooking.
+10. Don't stir the pasta after pouring in the broth! Just shake the pan, so the strands on the bottom caramelise to a crisp (this is the pinnacle of Spanish cooking, the 'socarrat').

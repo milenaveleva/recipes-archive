@@ -136,7 +136,4 @@ createdAt: "2026-12-22"
 4. Whip the chilled plant-based whipping cream and fold it lightly into the mixture in two batches.
 5. Quickly spoon it into moulds and put them in the freezer.
 6. As soon as it has frozen, this lovely cooling dessert is ready to eat.
-
-## Tips
-
-- Whipped cream from a spray can collapses quickly, so for a larger batch or intricate moulds whip the cream by hand or machine. Chill it thoroughly; a little whipped-cream stabiliser helps too.
+7. Whipped cream from a spray can collapses quickly, so for a larger batch or intricate moulds whip the cream by hand or machine. Chill it thoroughly; a little whipped-cream stabiliser helps too.

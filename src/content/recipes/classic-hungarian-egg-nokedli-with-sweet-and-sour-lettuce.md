@@ -244,8 +244,5 @@ createdAt: "2026-12-22"
 5. Heat the olive oil in a large frying pan over medium heat. Add the freshly cooked nokedli and toss for 2–3 minutes until hot through and coated in the oil.
 6. Beat the remaining 6 eggs with a pinch of salt in a small bowl and pour them straight over the hot nokedli. Stir gently and continuously over low heat for just 1–2 minutes, until the egg coats the dumplings softly and creamily; do not let it dry out.
 7. Sprinkle with finely chopped chives and serve straight away, piping hot, with the ice-cold, crisp lettuce salad on the side.
-
-## Tips
-
-- The secret of good egg nokedli is keeping it soft: take the pan off the heat while the egg still looks slightly creamy, because it keeps setting in the heat of the dumplings, even on the plate.
-- For extra light, airy nokedli, mix the batter with sparkling mineral water instead of still water.
+8. The secret of good egg nokedli is keeping it soft: take the pan off the heat while the egg still looks slightly creamy, because it keeps setting in the heat of the dumplings, even on the plate.
+9. For extra light, airy nokedli, mix the batter with sparkling mineral water instead of still water.

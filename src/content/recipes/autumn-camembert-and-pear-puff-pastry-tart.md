@@ -228,7 +228,4 @@ createdAt: "2026-12-22"
 2. With a knife, carefully score a border about 1 cm in from the edges of the pastry (do not cut all the way through). Sprinkle the edges with sesame seeds.
 3. Cut the camembert and the cored pears into thin slices. Arrange the cheese and pear slices alternately on the inner part of the pastry. When done, drizzle with the honey, then sprinkle with the crushed pink pepper, dried cranberries and sliced almonds.
 4. Bake in an oven preheated to 180 °C for 30-35 minutes. Scatter the fresh thyme leaves over it for the last 5 minutes. It is best warm and crisp, but it is also delicious cold.
-
-## Tips
-
-- Serve with a light green salad dressed with balsamic vinegar, which balances the creaminess of the cheese nicely.
+5. Serve with a light green salad dressed with balsamic vinegar, which balances the creaminess of the cheese nicely.

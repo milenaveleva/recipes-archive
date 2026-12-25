@@ -126,7 +126,4 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Blend the papaya until completely smooth and serve at once.
-
-## Tips
-
-- Use a papaya that is fully ripe: the skin shows patches of yellow or orange and gives slightly when pressed, and the flesh is soft enough to spoon.
+2. Use a papaya that is fully ripe: the skin shows patches of yellow or orange and gives slightly when pressed, and the flesh is soft enough to spoon.

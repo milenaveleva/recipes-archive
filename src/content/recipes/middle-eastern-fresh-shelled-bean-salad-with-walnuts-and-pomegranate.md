@@ -291,8 +291,5 @@ createdAt: "2026-12-22"
 4. In a large salad bowl, toss the cooked beans with the sliced onion and half of the fresh herbs. Pour over the silky tahini dressing and fold gently so the sauce coats every bean.
 5. Leave the salad to rest at room temperature for 10 minutes so the tender beans soak up the lemony, spiced flavours.
 6. Before serving, scatter over the crumbled feta, the toasted walnuts, the ruby pomegranate seeds and the remaining fresh herbs. Serve as a hearty main with warm whole-wheat pitta.
-
-## Tips
-
-- The salad is delicious lukewarm or cold, and the flavours meld even better by the next day in the fridge.
-- For a more vivid Middle Eastern note, sprinkle with a little za'atar or lemony sumac before serving.
+7. The salad is delicious lukewarm or cold, and the flavours meld even better by the next day in the fridge.
+8. For a more vivid Middle Eastern note, sprinkle with a little za'atar or lemony sumac before serving.

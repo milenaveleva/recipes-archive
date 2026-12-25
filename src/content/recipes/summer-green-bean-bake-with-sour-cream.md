@@ -260,8 +260,5 @@ createdAt: "2026-12-22"
 6. Pour the egg and sour cream mixture evenly over the top, then sprinkle with the grated trappista cheese.
 7. Bake in an oven preheated to 180 °C for 30–35 minutes, until the sour cream layer has set and the cheese on top is a lovely golden brown.
 8. After baking, leave it to rest for 10 minutes so it slices neatly. Before serving, sprinkle with freshly chopped parsley and serve with extra cold sour cream.
-
-## Tips
-
-- For a richer flavour, stir a little fresh dill into the sour cream, or make it with a mix of yellow wax beans and green beans for an eye-catching contrast.
-- Leftovers: the bake is excellent the next day, cold or reheated, and keeps well in the fridge for 2–3 days.
+9. For a richer flavour, stir a little fresh dill into the sour cream, or make it with a mix of yellow wax beans and green beans for an eye-catching contrast.
+10. Leftovers: the bake is excellent the next day, cold or reheated, and keeps well in the fridge for 2–3 days.

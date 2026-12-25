@@ -247,7 +247,4 @@ updatedAt: "2026-12-22"
 3. Drain the cashews and blend them with the cauliflower, lemon zest, lemon juice, garlic powder, fresh thyme and salt until smooth and creamy.
 4. Toast the baguette slices until crisp and golden.
 5. Spread each toast with a little ricotta, pile on the onions, top with fig slices and serve.
-
-## Tips
-
-- For a bread-free base, roast thin slices of 2–3 large potatoes at 200°C (400°F) for 25–30 minutes, turning once.
+6. For a bread-free base, roast thin slices of 2–3 large potatoes at 200°C (400°F) for 25–30 minutes, turning once.

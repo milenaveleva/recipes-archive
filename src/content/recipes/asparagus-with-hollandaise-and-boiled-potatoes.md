@@ -235,8 +235,5 @@ createdAt: "2026-11-14"
 6. In another saucepan, pour in the vinegar and the vegetable broth with a squeeze of lemon juice and add the pepper. Boil until about 2 tablespoons of liquid remain, then add it to the egg yolks, stirring constantly.
 7. Pour 2 cm of water into a pan, bring to a boil, then reduce the heat to the minimum. Set the egg yolk bowl over it so that the bottom does not touch the water. Whisk constantly until the sauce starts to thicken. Take it off the heat.
 8. Gradually pour the warm olive oil into the egg mixture, whisking constantly. At first only drop by drop, then in a thin stream. Finally stir in the lemon juice and season with salt.
-
-## Tips
-
-- Peel asparagus with an asparagus peeler or potato peeler, working from the tip downward. You can also snap off the woody part: if you bend the stalk, it breaks where the woody part begins. Do not throw away the trimmings, as they make excellent stock or soup.
-- Fresh asparagus has a high water content. To check freshness, rub the stalks together: they squeak. When cooking, ideally only the stalks sit in the water while the tips soften in the steam. Submerge the tips for the last minute.
+9. Peel asparagus with an asparagus peeler or potato peeler, working from the tip downward. You can also snap off the woody part: if you bend the stalk, it breaks where the woody part begins. Do not throw away the trimmings, as they make excellent stock or soup.
+10. Fresh asparagus has a high water content. To check freshness, rub the stalks together: they squeak. When cooking, ideally only the stalks sit in the water while the tips soften in the steam. Submerge the tips for the last minute.

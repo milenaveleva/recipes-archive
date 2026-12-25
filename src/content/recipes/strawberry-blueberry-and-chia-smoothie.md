@@ -186,7 +186,4 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Blend everything until smooth and drink right away, before the chia and berries start to thicken it.
-
-## Tips
-
-- Taste before pouring and blend in a little honey if the berries are tart.
+2. Taste before pouring and blend in a little honey if the berries are tart.

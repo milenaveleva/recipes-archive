@@ -266,8 +266,5 @@ createdAt: "2026-12-22"
 5. Strain the rich stock first through a fine sieve, then, in the classic French way, line a sieve with a clean cloth (or several layers of muslin) and let the stock drip through slowly without pressing. Discard the vegetables and thyme. You will have a golden, crystal-clear consommé.
 6. Heat the rest of the olive oil in a frying pan, add the reserved sliced shiitake and fry briskly for 3–4 minutes until golden and crisp. Season lightly with salt.
 7. Place the hot shiitake slices in the centre of warmed soup plates, ladle the steaming consommé around them and finish with finely chopped fresh parsley.
-
-## Tips
-
-- Patience is the secret of a clear consommé: never press the cooked vegetables through the cloth; let the stock drip through on its own so it stays completely transparent.
-- For an even deeper woodland note, add a few drops of truffle oil to each bowl when serving.
+8. Patience is the secret of a clear consommé: never press the cooked vegetables through the cloth; let the stock drip through on its own so it stays completely transparent.
+9. For an even deeper woodland note, add a few drops of truffle oil to each bowl when serving.

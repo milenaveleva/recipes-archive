@@ -299,8 +299,5 @@ createdAt: "2026-11-14"
 5. Put it in the oven preheated to 220 °C and roast for about 45 minutes until the outside is deep red and crisp, and the inside is tender. Once or twice during roasting brush with the spiced fat collected in the tray.
 6. **Tahini cream and serving:** While the cauliflower roasts, make the dip: mix the plain yogurt, tahini, freshly squeezed lemon juice and finely grated garlic until you get a completely silky cream. Enrich with a pinch of salt to taste.
 7. To serve, spread the tahini yogurt cream on a large flat serving plate. Set the hot roasted cauliflower in the middle, then sprinkle with coarsely chopped pistachios, fresh pomegranate seeds and finely chopped parsley. Serve immediately!
-
-## Tips
-
-- For a vegan version, simply replace the yogurt with plain plant-based yogurt.
-- The tart sweetness of the pomegranate and the crunch of plain roasted pistachios form a perfect harmony with the smoky-spicy roasted cauliflower and the creamy tahini.
+8. For a vegan version, simply replace the yogurt with plain plant-based yogurt.
+9. The tart sweetness of the pomegranate and the crunch of plain roasted pistachios form a perfect harmony with the smoky-spicy roasted cauliflower and the creamy tahini.

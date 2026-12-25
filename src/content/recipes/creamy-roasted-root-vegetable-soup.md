@@ -260,7 +260,4 @@ createdAt: "2026-12-22"
 3. About 10 minutes before the end of the roasting time, bring the 800 ml vegetable broth to the boil in a pot.
 4. Put the roasted vegetables in a blender, pour in the hot broth and the plant-based cooking cream, and add the olive oil. Blend until completely smooth.
 5. Divide the creamy soup between 4 bowls and serve straight away.
-
-## Tips
-
-- Drizzle a little olive oil over the soup before serving for an even richer flavour.
+6. Drizzle a little olive oil over the soup before serving for an even richer flavour.

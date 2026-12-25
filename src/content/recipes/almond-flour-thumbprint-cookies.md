@@ -177,7 +177,4 @@ createdAt: "2026-12-22"
 4. Roll level tablespoons of dough into tight balls so they crack less, flatten each into a disc about 1 cm thick and set them on the tray.
 5. Press a shallow well into the centre of each with your thumb or the back of a half-teaspoon measure and fill it with half a teaspoon of jam; a thick jam spreads less.
 6. Bake for 10–12 minutes, until the tops have just set and the bases are golden. Leave the tray on a rack until the cookies are completely cool, which is when they firm up.
-
-## Tips
-
-- They keep for 4–5 days in an airtight box and also freeze well; they can be eaten straight from the freezer.
+7. They keep for 4–5 days in an airtight box and also freeze well; they can be eaten straight from the freezer.

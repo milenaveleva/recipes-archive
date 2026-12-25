@@ -169,7 +169,4 @@ createdAt: "2026-12-22"
 1. Cut the 250 g fish fillet or prawns into bite-sized pieces, then fry them in a pan in 1 tbsp hot oil until golden.
 2. Pour in the curry sauce and simmer over a medium heat for another 3–4 minutes, until the fish is cooked through and the sauce has come together.
 3. To serve, drizzle with fresh coconut milk and scatter generously with chopped fresh coriander.
-
-## Tips
-
-- If you like it extra hot, add a few slices of fresh chilli when serving.
+4. If you like it extra hot, add a few slices of fresh chilli when serving.

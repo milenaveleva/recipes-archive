@@ -190,7 +190,4 @@ createdAt: "2026-12-22"
 3. Freeze for about 2 hours, until hard.
 4. Melt the chocolate with the oil, either in short bursts in the microwave, stirring between each, or in a heatproof bowl set over a pan of barely simmering water.
 5. Dip each frozen cluster quickly into the chocolate, or drizzle the chocolate over them, and return them to the freezer for 15–30 minutes to set.
-
-## Tips
-
-- Store in a sealed bag or box in the freezer, and give them a minute at room temperature before eating.
+6. Store in a sealed bag or box in the freezer, and give them a minute at room temperature before eating.

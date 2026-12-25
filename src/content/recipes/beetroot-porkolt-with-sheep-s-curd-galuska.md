@@ -307,8 +307,5 @@ createdAt: "2026-12-22"
 7. Bring a large pot of lightly salted water to the boil. Press the batter into it through a nokedli maker, and once the dumplings rise to the surface, cook for 2 more minutes. Drain well.
 8. Toss the hot, freshly cooked dumplings with the room-temperature sheep's curd and 2–3 tablespoons of sour cream, so the curd coats them creamily.
 9. Spoon the warm sheep's curd dumplings onto plates and top generously with the deep red beetroot stew. Finish with a spoonful of sour cream and finely chopped parsley.
-
-## Tips
-
-- Cut the beetroot into even, bite-sized cubes so it softens evenly and quickly in the sauce.
-- For more heat, slice a little hot pointed pepper into the stew base.
+10. Cut the beetroot into even, bite-sized cubes so it softens evenly and quickly in the sauce.
+11. For more heat, slice a little hot pointed pepper into the stew base.

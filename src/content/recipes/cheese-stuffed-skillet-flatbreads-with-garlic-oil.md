@@ -253,8 +253,5 @@ createdAt: "2026-12-22"
 5. Heat a dry frying pan over medium heat (brush it thinly with the oil for the pan only if needed). Cook the flatbreads one at a time, covered, for 3–4 minutes on each side until golden, crisp bubbles appear and the cheese inside has melted.
 6. While they cook, warm the remaining olive oil in a small pan and stir in the crushed garlic and the finely chopped parsley.
 7. Brush the hot flatbreads generously with the garlic and parsley oil straight away and serve warm while the cheese is still stretchy.
-
-## Tips
-
-- Always cook the flatbreads covered in a dry or barely oiled pan: the steam keeps the dough soft while the cheese melts perfectly.
-- For a more distinctly Hungarian flavour, mix a little smoked cheese or sheep curd in with the trappista.
+8. Always cook the flatbreads covered in a dry or barely oiled pan: the steam keeps the dough soft while the cheese melts perfectly.
+9. For a more distinctly Hungarian flavour, mix a little smoked cheese or sheep curd in with the trappista.

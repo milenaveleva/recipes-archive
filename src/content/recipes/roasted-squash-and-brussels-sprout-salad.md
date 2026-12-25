@@ -218,8 +218,5 @@ updatedAt: "2026-12-22"
 3. Roast for 15–25 minutes until tender, then set aside.
 4. In a bowl, toss the romaine and sage with the lemon juice and honey.
 5. Arrange the dressed greens on a platter, top with the roasted vegetables and spoon the cranberry-orange sauce over. Serve straight away.
-
-## Tips
-
-- Steaming the squash and sprouts for 15–20 minutes is a lighter alternative to roasting.
-- Parsley can replace the sage.
+6. Steaming the squash and sprouts for 15–20 minutes is a lighter alternative to roasting.
+7. Parsley can replace the sage.

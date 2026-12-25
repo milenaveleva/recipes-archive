@@ -294,8 +294,5 @@ createdAt: "2026-12-22"
 7. Pour in the chopped tomatoes and the coconut milk. Add the rinsed chickpeas and 1 tsp salt. Stir well, bring to the boil, then simmer gently for 12–15 minutes until the sauce thickens slightly.
 8. In the last few minutes, fold the roasted, caramelised sweet potato cubes into the thick sauce. Stir gently so the cubes stay whole and heat through for 2–3 minutes.
 9. Taste the curry and adjust with salt or freshly squeezed lime juice. Serve in deep plates with the basmati rice, scattered generously with fresh coriander, with extra lime wedges on the side.
-
-## Tips
-
-- Roasting the sweet potato first keeps its sweetness and texture, so it does not fall apart in the coconut sauce and gets a lovely caramelised crust.
-- The curry freezes well and is perfect for meal prep: by the next day the spices have soaked even deeper into the chickpeas and the sauce.
+10. Roasting the sweet potato first keeps its sweetness and texture, so it does not fall apart in the coconut sauce and gets a lovely caramelised crust.
+11. The curry freezes well and is perfect for meal prep: by the next day the spices have soaked even deeper into the chickpeas and the sauce.

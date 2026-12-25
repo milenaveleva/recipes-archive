@@ -243,8 +243,5 @@ createdAt: "2026-12-22"
 5. For the thickening, whisk the sour cream and the flour in a small bowl until completely smooth. Stir in 1–2 ladlefuls of the hot cooking liquid to temper it, then pour it back into the pan in a thin stream, stirring constantly.
 6. Bring the főzelék to the boil over medium heat and cook for another 2–3 minutes so the flour cooks through and the sauce becomes silky and creamy. For an even creamier texture, blend a third of the vegetables with a stick blender.
 7. Turn off the heat, stir in the freshly chopped parsley, taste and adjust the seasoning. Serve hot on its own, with crisp vegetable patties or with a fried egg.
-
-## Tips
-
-- If the kohlrabi is young and tender, keep its small inner leaves: wash, shred and stir them in with the parsley for extra freshness and colour.
-- The főzelék keeps for 2–3 days in the fridge; if it thickens too much when reheated, loosen it with a little hot broth or water.
+8. If the kohlrabi is young and tender, keep its small inner leaves: wash, shred and stir them in with the parsley for extra freshness and colour.
+9. The főzelék keeps for 2–3 days in the fridge; if it thickens too much when reheated, loosen it with a little hot broth or water.

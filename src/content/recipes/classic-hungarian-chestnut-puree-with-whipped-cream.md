@@ -162,7 +162,4 @@ createdAt: "2026-12-22"
 3. Whip the well-chilled plant-based cream with the remaining honey (about 20 g) to firm, stable peaks.
 4. Press the chestnut mixture through a potato ricer or chestnut press straight into elegant glasses or small bowls, so it falls in loose, airy strands.
 5. Pile plenty of whipped cream on top of each chestnut mound and finish with finely grated dark chocolate. Serve straight away.
-
-## Tips
-
-- For the prettiest texture, don't press the chestnut strands down in the glass: let them fall loosely straight from the press.
+6. For the prettiest texture, don't press the chestnut strands down in the glass: let them fall loosely straight from the press.

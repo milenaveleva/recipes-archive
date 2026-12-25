@@ -252,8 +252,5 @@ createdAt: "2026-11-14"
 1. **Preparation:** Rinse the brown jasmine rice thoroughly in cold water, then cook it in about 2-2.25 times its volume of lightly salted water for 30–40 minutes until tender, and let it rest covered for 10 minutes. Carefully pat the cod fillet dry with paper towels, then cut it into bite-sized cubes of about 3–4 cm. Crush the garlic and chillies coarsely in a mortar or chopper. Peel the ginger and cut it into thin matchsticks (julienne). Crush the black peppercorns coarsely in a mortar. In a small bowl, mix the oyster sauce, soy sauce, fish sauce and honey with a little water to make a smooth wok sauce.
 2. **Frying and tossing:** In a wok or deep frying pan, heat the sunflower oil over high heat. Add the crushed garlic-chilli and the ginger strips and fry for 30–45 seconds until intensely fragrant. Carefully place the cod pieces in the wok in a single layer. Leave them to brown for 1–2 minutes without moving so they get a nice crust, then turn gently. Pour the prepared wok sauce over the fish, add the coarsely crushed black pepper and bring to the boil for 1 minute, until the sauce thickens slightly and coats the fish. Turn off the heat, immediately stir in the fresh basil leaves and toss them in the residual heat of the pan until the basil has just wilted.
 3. **Serving:** Serve the spicy, steaming wok cod immediately and hot on a bed of fresh brown jasmine rice, drizzled generously with the sauce.
-
-## Tips
-
-- Heat the wok to a really high temperature: the classic Thai "wok hei" (the smoky power of the wok) is what brings out the incomparable harmony of the spices and cod.
-- Because of the delicate structure of cod, turn the fish carefully, preferably by shaking the pan or using a spatula, so the pieces stay whole.
+4. Heat the wok to a really high temperature: the classic Thai "wok hei" (the smoky power of the wok) is what brings out the incomparable harmony of the spices and cod.
+5. Because of the delicate structure of cod, turn the fish carefully, preferably by shaking the pan or using a spatula, so the pieces stay whole.

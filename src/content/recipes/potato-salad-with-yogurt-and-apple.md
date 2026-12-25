@@ -228,7 +228,4 @@ createdAt: "2026-12-22"
 2. Prepare the other ingredients: finely chop the gherkins and spring onion, cut the apple into 1 × 1 cm cubes, and coarsely grate the carrot and the hard-boiled eggs.
 3. Peel the cooled potatoes, dice them and put them in a large bowl. Add the Greek yogurt, peas, gherkins, spring onion, carrot, lemon juice, salt, pepper, apple and egg and mix well.
 4. Leave the salad in the fridge for at least 1 hour before serving so the flavours develop.
-
-## Tips
-
-- The salad is even better after a night in the fridge, when the flavours have fully melded.
+5. The salad is even better after a night in the fridge, when the flavours have fully melded.

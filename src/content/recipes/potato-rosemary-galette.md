@@ -184,8 +184,5 @@ updatedAt: "2026-12-22"
 4. Set the skillet over medium-high heat until it starts to sizzle, then move it to the middle of the oven.
 5. Bake for 25–30 minutes until golden on top and tender all the way through, then let it cool for 5–10 minutes.
 6. Serve from the pan, or run a knife around the edge, set a board over the skillet and flip the galette out.
-
-## Tips
-
-- Without an ovenproof skillet, turn the layered potatoes into a baking dish before they go in the oven.
-- Dried herbs work too: ½ tbsp each of thyme and rosemary.
+7. Without an ovenproof skillet, turn the layered potatoes into a baking dish before they go in the oven.
+8. Dried herbs work too: ½ tbsp each of thyme and rosemary.

@@ -229,8 +229,5 @@ createdAt: "2026-12-22"
 4. Slice the onions thinly into rings or half-moons. Heat most of the olive oil in a wide pan (keep a little back for frying the dödölle) and fry the onions slowly until golden brown and caramelised. Finally take the pan off the heat and sprinkle with the sweet paprika.
 5. Heat the remaining olive oil in another large pan. Dip a tablespoon into the hot oil and scoop large dumplings of the dough straight into the pan. Fry over medium heat until crisp and golden on all sides.
 6. Pile the freshly fried, hot dödölle onto plates, crown them generously with the paprika onions, add a good spoonful of cold plant-based sour cream and scatter with finely chopped fresh parsley.
-
-## Tips
-
-- Keep working the dough: the more thoroughly the flour is worked into the hot purée over the heat, the silkier and softer the dödölle inside, while the outside fries crisp.
-- For a richer version, sprinkle with a few toasted pumpkin seeds or a little crumbled sheep's cheese at the end.
+7. Keep working the dough: the more thoroughly the flour is worked into the hot purée over the heat, the silkier and softer the dödölle inside, while the outside fries crisp.
+8. For a richer version, sprinkle with a few toasted pumpkin seeds or a little crumbled sheep's cheese at the end.

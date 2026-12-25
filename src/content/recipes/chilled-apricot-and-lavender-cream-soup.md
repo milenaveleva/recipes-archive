@@ -203,7 +203,4 @@ createdAt: "2026-12-22"
 4. Chill the soup in the fridge for at least 1–2 hours so it gets cold and the flavours come together.
 5. Toast the flaked almonds in a dry frying pan for a few minutes until golden.
 6. Ladle the cold soup into bowls, sprinkle with the toasted almonds and garnish with fresh mint leaves.
-
-## Tips
-
-- Go easy on the lavender: its intense floral flavour can easily overpower the apricots.
+7. Go easy on the lavender: its intense floral flavour can easily overpower the apricots.

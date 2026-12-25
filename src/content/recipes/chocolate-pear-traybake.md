@@ -247,9 +247,6 @@ createdAt: "2026-12-22"
 5. Add the dry mixture and the milk alternately, in several portions, to the egg mixture, stirring to a smooth, lump-free batter.
 6. Gently fold the diced pear into the batter, then spread it in the tin. Cover the top closely with the cinnamon pear wedges.
 7. Bake in the preheated oven for 30–35 minutes (check with a skewer). Leave to cool until lukewarm, then drizzle with the 15 g honey before slicing.
-
-## Tips
-
-- Choose ripe but still firm pears (such as Williams), so they do not make the cake soggy but keep it beautifully moist.
-- For a more intense chocolate flavour, fold 50 g chopped dark chocolate into the batter.
-- Kept in an airtight box, the cake becomes even softer and moister by the next day.
+8. Choose ripe but still firm pears (such as Williams), so they do not make the cake soggy but keep it beautifully moist.
+9. For a more intense chocolate flavour, fold 50 g chopped dark chocolate into the batter.
+10. Kept in an airtight box, the cake becomes even softer and moister by the next day.

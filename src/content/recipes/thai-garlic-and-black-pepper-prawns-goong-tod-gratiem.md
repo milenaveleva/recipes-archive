@@ -248,8 +248,5 @@ createdAt: "2026-12-22"
 5. Add the rest of the garlic and the crushed black pepper to the hot garlic oil left in the pan, then add the dried prawns. Sear them over high heat for 1.5–2 minutes until pink.
 6. Pour the sauce over the prawns and keep tossing for 1 more minute until the thick, glossy glaze coats them.
 7. Spoon the hot rice into deep plates, pile the fragrant garlic-pepper prawns on top, scatter with the reserved crisp golden garlic and fresh coriander, and serve with fresh cucumber slices.
-
-## Tips
-
-- Always pat the prawns thoroughly dry before cooking so they sear in the hot garlic oil instead of steaming.
-- Don't burn the crisp garlic: take it out as soon as it turns pale golden, as it keeps cooking in the hot oil in the bowl.
+8. Always pat the prawns thoroughly dry before cooking so they sear in the hot garlic oil instead of steaming.
+9. Don't burn the crisp garlic: take it out as soon as it turns pale golden, as it keeps cooking in the hot oil in the bowl.

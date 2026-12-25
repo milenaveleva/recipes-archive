@@ -194,7 +194,4 @@ createdAt: "2026-12-22"
 6. Check the texture of the rice after about 35-40 minutes. It is ready when creamy but the centre of the grains is still slightly firm to the bite (al dente).
 7. Stir in the chopped cherry tomatoes and half of the parmesan shavings. Heat for another 2 minutes.
 8. Serve the risotto in deep plates and scatter the remaining parmesan shavings on top as a garnish.
-
-## Tips
-
-- The risotto is at its best if you stir in a splash of olive oil just before serving for an even creamier texture.
+9. The risotto is at its best if you stir in a splash of olive oil just before serving for an even creamier texture.

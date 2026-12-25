@@ -240,7 +240,4 @@ createdAt: "2026-12-22"
 4. Add the pak choi, cut into strips, to the boiling stock and cook for 3 minutes.
 5. Put the cooked udon noodles into bowls with the chopped spring onion, the halved eggs, the sweetcorn and the nori. Pour over the hot broth.
 6. Sprinkle the top with sesame seeds and chilli flakes to taste.
-
-## Tips
-
-- Cut the pak choi into julienne (thin strips) so that it softens quickly but keeps its crunch.
+7. Cut the pak choi into julienne (thin strips) so that it softens quickly but keeps its crunch.

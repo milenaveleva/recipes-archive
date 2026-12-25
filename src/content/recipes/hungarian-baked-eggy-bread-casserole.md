@@ -253,8 +253,5 @@ createdAt: "2026-12-22"
 5. Sprinkle over half of the chopped spring onion and a third of the grated trappista cheese. Lay the rest of the soaked bread on top, then pour over all the seasoned egg custard left in the bowl.
 6. Scatter the rest of the spring onion over the top, then sprinkle evenly with the remaining grated cheese.
 7. Put it in the preheated oven and bake at 180 °C for 25–30 minutes, until the inside is juicy and just set and the cheese on top is golden brown and crisp. Serve warm, with extra garlic sour cream if you like.
-
-## Tips
-
-- If you have leftover roast vegetables in the fridge (such as lecsó peppers, tomatoes or zucchini), layer them between the bread: they go perfectly with the flavours.
-- Day-old bread, 2–3 days old, is the best choice for this dish, because it soaks up plenty of liquid without falling apart.
+8. If you have leftover roast vegetables in the fridge (such as lecsó peppers, tomatoes or zucchini), layer them between the bread: they go perfectly with the flavours.
+9. Day-old bread, 2–3 days old, is the best choice for this dish, because it soaks up plenty of liquid without falling apart.

@@ -256,7 +256,4 @@ createdAt: "2026-12-22"
 2. Dip the cheese sticks first in the egg, then in the seasoned breadcrumbs. Freeze for 30 minutes. Then repeat the coating: dip again in egg, then in breadcrumbs, pressing the crumbs firmly onto the cheese so it does not leak while frying. Return to the freezer for another hour.
 3. Meanwhile make the dip. Mix the plant-based sour cream with the ketchup, crushed garlic and smoked paprika. Season with salt to taste and add the finely chopped chilli and basil. Chill until serving.
 4. Deep-fry the frozen cheese sticks in plenty of hot oil until golden. Lift out onto kitchen paper to absorb the excess oil. Serve with the cold dip.
-
-## Tips
-
-- About 60 % of the breadcrumbs end up on the sticks; about 10 % of the frying oil (≈ 46 g) is absorbed.
+5. About 60 % of the breadcrumbs end up on the sticks; about 10 % of the frying oil (≈ 46 g) is absorbed.

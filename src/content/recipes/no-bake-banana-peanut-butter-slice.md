@@ -219,7 +219,4 @@ createdAt: "2026-12-22"
 3. For the first layer, blend the remaining banana, 200 g peanut butter, 120 g honey, the coconut flour and the coconut milk. Pour it into the tin over the base.
 4. Finally, make the top cream: blend the avocado with the cocoa, the remaining 15 g honey, the pinch of salt and the vanilla until smooth. Spread it over the previous layer and smooth the top.
 5. Chill the slice for at least 2 hours before serving so the flavours meld and the layers set.
-
-## Tips
-
-- Use ripe bananas and a soft avocado for the best texture.
+6. Use ripe bananas and a soft avocado for the best texture.

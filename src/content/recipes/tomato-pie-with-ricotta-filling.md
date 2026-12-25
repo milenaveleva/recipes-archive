@@ -273,7 +273,4 @@ createdAt: "2026-12-22"
 2. Preheat the oven to 180 °C and make the filling. Mix the ricotta with the crushed garlic and the eggs, then add the chopped parsley, basil and oregano. Season with salt (1 pinch) and pepper to taste. Finally stir in the coarsely grated cheddar. Slice the tomatoes thinly.
 3. Pour the filling into the pastry case, then arrange the tomato slices evenly on top (they can overlap slightly). Bake in the preheated oven for about 60 minutes, or until the pie is golden and the tomatoes are soft.
 4. Let the pie cool a little, sprinkle with a little more salt and pepper, then garnish with fresh basil leaves. Cut into 8 slices.
-
-## Tips
-
-- Use tomatoes of different colours (red, yellow, orange) for an even more striking result!
+5. Use tomatoes of different colours (red, yellow, orange) for an even more striking result!

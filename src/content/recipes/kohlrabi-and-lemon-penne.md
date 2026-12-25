@@ -246,8 +246,5 @@ createdAt: "2026-12-22"
 3. Heat the 2 tablespoons olive oil in a large, deep frying pan over medium heat. Add the kohlrabi and fry for 4–5 minutes until it softens a little but is still pleasantly crunchy. Add the sliced garlic and the chilli flakes and fry for another minute, taking care the garlic does not burn.
 4. Pour about 100 ml of the reserved pasta water into the pan, add the remaining olive oil and bring to the boil so it forms a creamy emulsion. Season with a little more salt and freshly ground black pepper to taste.
 5. Toss the drained penne into the hot pan with the grated lemon zest and 1 tablespoon freshly squeezed lemon juice. Turn off the heat, sprinkle with the finely grated Parmesan and the parsley, and toss vigorously so the sauce coats the pasta creamily. Serve at once, piping hot.
-
-## Tips
-
-- Do not cook the kohlrabi too soft: it is at its best when it keeps its natural sweetness and a light crunch.
-- The starchy pasta water is essential for a silky, restaurant-quality sauce, so never pour it all down the drain.
+6. Do not cook the kohlrabi too soft: it is at its best when it keeps its natural sweetness and a light crunch.
+7. The starchy pasta water is essential for a silky, restaurant-quality sauce, so never pour it all down the drain.

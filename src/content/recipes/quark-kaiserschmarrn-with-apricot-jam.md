@@ -232,7 +232,4 @@ createdAt: "2026-12-22"
 4. Heat the olive oil in a large pan over medium heat. Pour in the quark mixture and cook the underside for a few minutes until it forms a golden-brown crust.
 5. When the underside is browned, turn it in large pieces with a wooden spoon or spatula, then break it into bite-sized crumbs. Keep stirring and cook for 8–10 minutes, until golden all over, crisp outside and soft inside.
 6. Drizzle the finished Kaiserschmarrn with the 23 g honey and serve with apricot jam.
-
-## Tips
-
-- For an even silkier texture, push the quark through a sieve or mash it completely with a fork before mixing it in.
+7. For an even silkier texture, push the quark through a sieve or mash it completely with a fork before mixing it in.

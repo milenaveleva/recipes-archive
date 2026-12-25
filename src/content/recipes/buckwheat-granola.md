@@ -209,7 +209,4 @@ createdAt: "2026-12-22"
 4. Spread the mixture evenly over the tray and bake for 15 minutes, then stir, moving the edges into the middle so they don't scorch.
 5. Bake for another 15–25 minutes, checking from the 15-minute mark, until golden, dry and toasted.
 6. Let it cool completely on the tray, then store in an airtight jar out of the sun for up to 2 weeks.
-
-## Tips
-
-- Serve a half-cup portion with fresh fruit and plant yoghurt or milk.
+7. Serve a half-cup portion with fresh fruit and plant yoghurt or milk.

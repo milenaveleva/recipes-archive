@@ -250,7 +250,4 @@ updatedAt: "2026-12-22"
 1. Rinse the millet and simmer it in twice its volume of water, covered, for about 15 minutes until the water is absorbed. Spread it out and let it cool completely.
 2. In a large bowl, whisk the lime juice, honey, garlic powder and red pepper flakes.
 3. Add the cooled millet, cilantro, parsley, mint, tomatoes, cucumber, celery, onion and spring onion and toss gently. Serve right away.
-
-## Tips
-
-- Leftover cooked millet makes this a five-minute salad; cooked brown rice or quinoa can stand in for it.
+4. Leftover cooked millet makes this a five-minute salad; cooked brown rice or quinoa can stand in for it.

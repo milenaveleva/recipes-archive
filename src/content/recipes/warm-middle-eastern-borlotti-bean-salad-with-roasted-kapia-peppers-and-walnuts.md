@@ -269,8 +269,5 @@ createdAt: "2026-12-22"
 5. Make the dressing: in a small bowl, mix the remaining olive oil with the freshly squeezed juice and grated zest of the lemon, the crushed garlic and a pinch of salt and pepper.
 6. Put the thinly sliced red onion and the finely chopped parsley and mint into a large bowl. Add the warm spiced beans and the roasted peppers.
 7. Pour over the dressing and toss gently. Before serving, scatter with the toasted walnuts and crumble the feta on top. Serve straight away while pleasantly warm.
-
-## Tips
-
-- For a more filling meal, serve with warm whole-wheat pita.
-- Swap the feta for goat's cheese, or leave the cheese out for a vegan version.
+8. For a more filling meal, serve with warm whole-wheat pita.
+9. Swap the feta for goat's cheese, or leave the cheese out for a vegan version.

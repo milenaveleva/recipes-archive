@@ -189,7 +189,4 @@ createdAt: "2026-12-22"
 1. Peel the banana, cut it into smaller pieces and put it in a blender. Add the frozen berries and the oat milk and blend until creamy and smooth.
 2. Divide the mixture between two bowls. Slice the strawberries thinly and top both bowls with the strawberry slices, oats, fresh blueberries and chia seeds.
 3. Serve the smoothie bowls straight away, while they are fresh and cold.
-
-## Tips
-
-- For a sweeter bowl, blend in a tablespoon of honey.
+4. For a sweeter bowl, blend in a tablespoon of honey.

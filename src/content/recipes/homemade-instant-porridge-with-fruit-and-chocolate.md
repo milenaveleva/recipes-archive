@@ -172,7 +172,4 @@ createdAt: "2026-12-22"
 2. Mix the oats, the coconut milk powder, the chopped chocolate, the nuts and the fruit thoroughly in a bowl.
 3. Store the mix in an airtight jar or box.
 4. To serve, take out one portion, pour over hot water to taste, stir and leave to stand for 2–3 minutes until the oats soften.
-
-## Tips
-
-- Stir in chia or hemp seeds for extra fibre.
+5. Stir in chia or hemp seeds for extra fibre.

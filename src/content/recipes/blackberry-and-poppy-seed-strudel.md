@@ -222,8 +222,5 @@ createdAt: "2026-12-22"
 8. Bake in the preheated oven for 25–30 minutes until golden brown and crisp.
 9. Take the strudel out of the oven and leave it to cool on the tray for at least 15–20 minutes, so the filling sets and it slices neatly.
 10. Cut into finger-thick slices, drizzle the top with the 15 g honey and serve warm.
-
-## Tips
-
-- For an even juicier filling, spread 2–3 tablespoons of plant-based sour cream or Greek yogurt under the poppy seed layer.
-- It also works with frozen blackberries: add them to the poppy seeds without thawing and bake for 3–5 minutes longer.
+11. For an even juicier filling, spread 2–3 tablespoons of plant-based sour cream or Greek yogurt under the poppy seed layer.
+12. It also works with frozen blackberries: add them to the poppy seeds without thawing and bake for 3–5 minutes longer.

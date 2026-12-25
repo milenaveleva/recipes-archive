@@ -248,7 +248,4 @@ createdAt: "2026-11-22"
 5. Throw the whole cherry tomatoes into the pan. Leave them to cook for a few minutes, stirring occasionally, until the skins burst slightly and the tomatoes collapse but do not fall apart completely. Then take the pan off the heat.
 6. Transfer the cooked pasta straight from the cooking water to the tomato base. Add about 150 ml of the pasta cooking water and the mascarpone. Toss thoroughly with tongs or a wooden spoon until the mascarpone melts and, with the cooking water and the tomato juices, forms a silky, creamy sauce. If it seems too thick, add a little more cooking water.
 7. Serve immediately, sprinkled with freshly grated Parmesan, garnished with fresh basil leaves and seasoned with freshly ground black pepper.
-
-## Tips
-
-- Do not heat the mascarpone over too high a flame, as it can split. It is best to stir it into the pasta off the heat.
+8. Do not heat the mascarpone over too high a flame, as it can split. It is best to stir it into the pasta off the heat.

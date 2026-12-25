@@ -242,8 +242,5 @@ createdAt: "2026-12-22"
 3. In the same pan, fry the grated ginger, crushed garlic and the white parts of the spring onions in the remaining sesame oil for 1 minute until fragrant. Stir in the tahini, the rest of the soy sauce and the chilli flakes, then gradually pour in the hot vegetable broth so the tahini dissolves silkily.
 4. Bring the soup to the boil, lower the heat and simmer for 5 minutes. Add the pak choi and cook for exactly 2 minutes so it stays crisp.
 5. Ladle the rich sesame soup into deep bowls. Arrange the crispy tofu and the pak choi in it, then sprinkle with the toasted sesame seeds and the spring onion greens. Serve hot.
-
-## Tips
-
-- For a spicier tantan soup, drizzle a few drops of chilli oil or Sichuan pepper over the top when serving.
-- Press the tofu under a heavy board on paper towels for a few minutes before frying: the drier the surface, the crisper the crust.
+6. For a spicier tantan soup, drizzle a few drops of chilli oil or Sichuan pepper over the top when serving.
+7. Press the tofu under a heavy board on paper towels for a few minutes before frying: the drier the surface, the crisper the crust.

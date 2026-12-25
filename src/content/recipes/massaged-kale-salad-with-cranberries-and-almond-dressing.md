@@ -246,7 +246,4 @@ updatedAt: "2026-12-22"
 2. Strip the kale leaves from their stems, chop them finely and put them in a large bowl.
 3. Pour over the dressing and massage it into the kale with your hands until the leaves soften and shrink.
 4. Toss in the cabbage, spring onion, cranberries and sunflower seeds. It keeps well in the fridge for up to 3 days.
-
-## Tips
-
-- Dried cranberries can replace fresh ones.
+5. Dried cranberries can replace fresh ones.

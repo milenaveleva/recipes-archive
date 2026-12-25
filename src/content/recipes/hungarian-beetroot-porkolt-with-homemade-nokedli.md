@@ -298,8 +298,5 @@ createdAt: "2026-12-22"
 7. For the dumplings, mix the flour with the eggs, a pinch of salt and about 150–200 ml water with a wooden spoon into a loose, lump-free batter. Do not overwork it, so the dumplings stay light and soft.
 8. Press the dough through a dumpling maker into a large pot of boiling salted water. Once they float to the surface, cook for 1–2 more minutes, then lift out with a slotted spoon and drain.
 9. Spoon plenty of the saucy beetroot stew over the warm dumplings, top each portion with a spoonful of cool sour cream, garnish with freshly chopped parsley and serve straight away.
-
-## Tips
-
-- The natural sweetness of the beetroot is beautifully balanced by the classic Hungarian stew base and the creamy tang of the sour cream.
-- Mix the dumpling dough only just before pressing it into the water, so the cooked dumplings are guaranteed to be soft and airy.
+10. The natural sweetness of the beetroot is beautifully balanced by the classic Hungarian stew base and the creamy tang of the sour cream.
+11. Mix the dumpling dough only just before pressing it into the water, so the cooked dumplings are guaranteed to be soft and airy.

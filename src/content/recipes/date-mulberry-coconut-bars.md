@@ -152,8 +152,5 @@ updatedAt: "2026-12-22"
 2. Add the mulberries and coconut and process until evenly mixed and starting to clump, scraping down the sides as needed.
 3. Fold in the dried blueberries by hand so they stay whole.
 4. Press the mixture firmly and evenly into a 20–23 cm square dish lined with baking paper. Chill for at least 2 hours, then cut into bars.
-
-## Tips
-
-- ⅔ cup gluten-free rolled oats can replace the coconut.
-- Choose coconut and dried berries with no added ingredients.
+5. ⅔ cup gluten-free rolled oats can replace the coconut.
+6. Choose coconut and dried berries with no added ingredients.

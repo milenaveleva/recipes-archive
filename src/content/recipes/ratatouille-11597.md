@@ -230,7 +230,4 @@ createdAt: "2026-12-22"
 5. Remove the lid, raise the heat and cook off all the excess liquid in the pan, then take it off the heat.
 6. Heat 4 tablespoons of olive oil in a frying pan over high heat and fry the zucchini for 5 minutes until golden. Tip it into a sieve so the excess oil drains off.
 7. Pour another 4 tablespoons of olive oil into the pan and fry the aubergine golden in 5 minutes too. Drain it as well. Finally, fold the fried zucchini and aubergine into the other vegetables in the saucepan, season with salt and pepper, and serve warm.
-
-## Tips
-
-- Ratatouille is even better the next day, reheated, because the flavours have had time to meld. It is an excellent accompaniment to grilled fish.
+8. Ratatouille is even better the next day, reheated, because the flavours have had time to meld. It is an excellent accompaniment to grilled fish.

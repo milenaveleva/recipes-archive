@@ -171,7 +171,4 @@ createdAt: "2026-12-22"
 3. Gently fold the almond flour into the meringue with a spatula, taking care not to knock out the air. Smooth the mixture into the prepared tin.
 4. Bake for 30–40 minutes in the preheated oven. Turn out onto a rack, leave to cool completely, then let it dry overnight.
 5. The next day cut the loaf into the thinnest possible slices with a sharp knife. Lay the slices on a lined baking tray and dry (toast) them in a 120 °C oven for about 10 minutes.
-
-## Tips
-
-- Use a serrated or very sharp plain knife for slicing so the almonds are cut cleanly rather than breaking apart.
+6. Use a serrated or very sharp plain knife for slicing so the almonds are cut cleanly rather than breaking apart.

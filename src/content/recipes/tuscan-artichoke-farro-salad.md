@@ -247,8 +247,5 @@ createdAt: "2026-12-22"
 4. In a small bowl, mix the olive oil with the juice and finely grated zest of the lemon, the crushed garlic, the sea salt and freshly ground black pepper.
 5. In a large bowl, toss the cooled farro with the artichokes and sun-dried tomatoes, pour over the lemon dressing and mix well.
 6. Just before serving, fold in the fresh rocket. Pile onto plates and scatter with the toasted pine nuts and the pecorino shavings. Serve lukewarm or at room temperature.
-
-## Tips
-
-- If making the salad ahead, add the rocket and pecorino just before serving, so the leaves stay fresh and crisp.
-- A teaspoon or two of the spiced oil from the artichoke jar adds even richer Tuscan flavour to the dressing.
+7. If making the salad ahead, add the rocket and pecorino just before serving, so the leaves stay fresh and crisp.
+8. A teaspoon or two of the spiced oil from the artichoke jar adds even richer Tuscan flavour to the dressing.

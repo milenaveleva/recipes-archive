@@ -325,7 +325,4 @@ createdAt: "2026-11-14"
 5. Line a baking tray with baking paper. Shape balls from the lentil mixture and pack them tightly so they hold together. Place them on the baking paper about an inch apart. Repeat with the rest. If the mixture is too hot, let it cool a little first, then continue.
 6. Bake the lentil balls at 175 °C for 15 minutes. Remove from the oven, carefully turn them over and bake for another 11-13 minutes until golden and firm on the outside.
 7. **For the cranberry sauce:** Put the cranberries, pear and honey into a medium saucepan. Bring to a boil over high heat, then reduce to medium. Simmer uncovered for 10-20 minutes until the mixture thickens. Mash the pear with a potato masher.
-
-## Tips
-
-- If the mixture seems dry (this can happen if the lentils were cooked too long), feel free to add a little water so the mixture is moist enough to hold together.
+8. If the mixture seems dry (this can happen if the lentils were cooked too long), feel free to add a little water so the mixture is moist enough to hold together.

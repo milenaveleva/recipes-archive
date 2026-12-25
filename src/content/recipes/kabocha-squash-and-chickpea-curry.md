@@ -285,7 +285,4 @@ createdAt: "2026-12-22"
 4. Pour in the coconut milk and water, add the squash and chickpeas and bring to the boil over a high heat.
 5. Turn the heat back to medium and simmer for 15–18 minutes, until the squash is soft and the sauce has thickened slightly.
 6. Squeeze in the lime juice, add the salt, then taste and add a little more salt if it needs it.
-
-## Tips
-
-- Serve with brown basmati rice or warm whole-wheat flatbreads.
+7. Serve with brown basmati rice or warm whole-wheat flatbreads.

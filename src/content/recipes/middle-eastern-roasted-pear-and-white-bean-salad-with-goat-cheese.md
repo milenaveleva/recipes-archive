@@ -268,8 +268,5 @@ createdAt: "2026-12-22"
 5. Rinse the white beans well in a sieve under cold water and drain. Slice the red onion into thin half-moons. In a mixing bowl, toss the beans and onion with half of the dressing so the spices soak in.
 6. Spread the baby spinach over the base of a large salad bowl. Pile on the marinated beans and the caramelised pear wedges.
 7. Crumble the soft goat cheese over the top, scatter with the toasted walnuts and the ruby pomegranate seeds. Drizzle with the remaining cumin dressing and serve at once, while still warm.
-
-## Tips
-
-- Choose a firm, ripe pear (such as Williams or Abate) so it keeps its shape while frying.
-- For a stronger Middle Eastern note, sprinkle a little za'atar or sumac over the goat cheese before serving.
+8. Choose a firm, ripe pear (such as Williams or Abate) so it keeps its shape while frying.
+9. For a stronger Middle Eastern note, sprinkle a little za'atar or sumac over the goat cheese before serving.

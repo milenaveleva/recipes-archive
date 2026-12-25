@@ -201,7 +201,4 @@ updatedAt: "2026-12-22"
 2. Cut the potatoes lengthwise into ovals about 6 mm thick, lay them on the tray and bake for about 30 minutes, until golden on top.
 3. Meanwhile, whisk the lemon juice, salt, garlic and honey in a small bowl and toss the tomatoes through it.
 4. Arrange the potato slices on a platter, spoon the tomatoes over them and finish with the basil and a little more salt, dulse or pepper.
-
-## Tips
-
-- Use grape tomatoes when cherry tomatoes are not around.
+5. Use grape tomatoes when cherry tomatoes are not around.

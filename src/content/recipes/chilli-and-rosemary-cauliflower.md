@@ -225,7 +225,4 @@ createdAt: "2026-12-22"
 5. Add the tomato paste, chilli and rosemary and fry for another 2 minutes over medium heat.
 6. Pour in the coconut milk and let it simmer together for another 5 minutes.
 7. Season with salt to taste.
-
-## Tips
-
-- Serve on its own, or as a side with brown rice or whole-wheat pasta. Garnish with a few leaves of fresh parsley.
+8. Serve on its own, or as a side with brown rice or whole-wheat pasta. Garnish with a few leaves of fresh parsley.

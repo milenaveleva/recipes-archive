@@ -243,7 +243,4 @@ createdAt: "2026-11-29"
 5. Squeeze the garlic out of its skins into a blender and add the remaining mushrooms, shallots, herbs and pan juices, the beans, broth, drained cashews and dissolved miso.
 6. Blend on high until smooth, adding a little more broth if it is too thick.
 7. Warm the soup in a saucepan over medium heat, stir in the lemon juice, season to taste and serve topped with the reserved mushrooms.
-
-## Tips
-
-- Cannellini, navy or Great Northern beans work in place of the butter beans; shiitake or oyster mushrooms can replace part of the cremini.
+8. Cannellini, navy or Great Northern beans work in place of the butter beans; shiitake or oyster mushrooms can replace part of the cremini.

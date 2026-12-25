@@ -170,7 +170,4 @@ createdAt: "2026-11-29"
 1. Blend the oat milk, dates, spirulina and cinnamon until smooth.
 2. Pour into a bowl and whisk in the chia seeds thoroughly, then whisk again after a few minutes to break up any clumps.
 3. Divide between 6 jars or leave in the bowl, cover and chill for at least 6 hours or overnight until thick.
-
-## Tips
-
-- Powdered spirulina is stronger than fresh: use half the amount and add more to taste.
+4. Powdered spirulina is stronger than fresh: use half the amount and add more to taste.

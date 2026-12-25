@@ -202,7 +202,4 @@ createdAt: "2026-12-22"
 3. In a large bowl, combine the chopped broccoli, the pepper, the grated garlic, 2 tablespoons of olive oil and the 6 eggs. Season with salt and pepper, then whisk everything together thoroughly with a hand whisk.
 4. Fill the holes of the muffin tin about ¾ full with the mixture. Slide the tin into the hot oven and bake the muffins for 30–35 minutes at 180–185°C.
 5. After baking, take them out of the oven, leave them to cool in the tin for a few minutes, then serve. They are excellent both warm and cold!
-
-## Tips
-
-- You can enrich the muffins with grated cheese for an even more filling result.
+6. You can enrich the muffins with grated cheese for an even more filling result.

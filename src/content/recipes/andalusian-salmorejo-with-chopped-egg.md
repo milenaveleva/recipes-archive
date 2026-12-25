@@ -207,7 +207,4 @@ createdAt: "2026-12-22"
 5. Switch the blender to low–medium and slowly pour in the extra virgin olive oil in a thin, steady stream until you have a silky, orange-red, velvety emulsion. If needed, pass it through a fine sieve for a perfectly smooth texture.
 6. Pour the salmorejo into a bowl, cover and chill for at least 1–2 hours, so it is well chilled and the flavours come together.
 7. Ladle into chilled bowls, sprinkle with the chopped boiled egg and finish with a few drops of extra virgin olive oil.
-
-## Tips
-
-- The secret of salmorejo is adding good extra virgin olive oil slowly: that is what makes the soup wonderfully creamy and thick without any dairy.
+8. The secret of salmorejo is adding good extra virgin olive oil slowly: that is what makes the soup wonderfully creamy and thick without any dairy.

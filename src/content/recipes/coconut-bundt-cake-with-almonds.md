@@ -206,7 +206,4 @@ createdAt: "2026-12-22"
 3. Finally fold in the coconut milk and the dry ingredients gently. Take care not to knock the air out, but make sure the batter is smooth.
 4. Pour the batter into the prepared tin and bake for about 45 minutes. Check with a toothpick: if it comes out clean, the cake is done.
 5. Leave the cake to cool in the tin for about 10 minutes, then carefully turn it out onto a rack and let it cool completely.
-
-## Tips
-
-- For an even richer flavour, lightly toast the almonds in a dry pan before baking.
+6. For an even richer flavour, lightly toast the almonds in a dry pan before baking.

@@ -302,7 +302,4 @@ createdAt: "2026-11-29"
 3. Add the onion, parsley root, peppers, broccoli, mushrooms, peas and tofu and simmer for about 10 minutes, until the vegetables are just tender.
 4. Stir in the vegan fish sauce and the cherry tomatoes, warm through, then taste and balance the sweet, sour and salty notes with a squeeze of lime.
 5. Serve hot, scattered with coriander and sliced chili, with lime halves on the side. The flavours deepen if the soup is kept until the next day.
-
-## Tips
-
-- Without vegan fish sauce, mix a little seaweed powder into tamari.
+6. Without vegan fish sauce, mix a little seaweed powder into tamari.

@@ -299,8 +299,5 @@ createdAt: "2026-12-22"
 6. Heat the remaining 2 tbsp sunflower oil in a large frying pan or wok over medium-high heat. Add the marinated cod and fry for about 2-3 minutes per side until it has a nice golden crust.
 7. Add all the chopped dill and spring onions to the pan beside the fish and toss gently for 1-2 minutes, until the greens wilt slightly but keep their freshness and aroma.
 8. To serve, put the rice noodles into bowls, spoon the hot dill and turmeric cod with the spring onions on top, sprinkle with the roughly chopped peanuts and fresh coriander, then drizzle with the spicy chilli-lime dipping sauce.
-
-## Tips
-
-- In Vietnam this dish is traditionally cooked and served at the table in a hot pan; at home it is also best served piping hot, straight from the stove.
-- For extra depth you can add a little fermented shrimp paste to the marinade, but fresh dill and turmeric are what matter most for the authentic experience.
+9. In Vietnam this dish is traditionally cooked and served at the table in a hot pan; at home it is also best served piping hot, straight from the stove.
+10. For extra depth you can add a little fermented shrimp paste to the marinade, but fresh dill and turmeric are what matter most for the authentic experience.

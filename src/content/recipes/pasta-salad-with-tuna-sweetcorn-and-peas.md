@@ -233,7 +233,4 @@ createdAt: "2026-12-22"
 2. Drain the pasta and peas, rinse them with cold water, let them drain thoroughly, then put them in a large bowl.
 3. Add the finely chopped spring onions, tuna, sweetcorn, yogurt and lemon juice to the pasta. Season with salt and pepper to taste.
 4. Mix everything thoroughly and serve fresh, sprinkled with the chives.
-
-## Tips
-
-- Sprinkle each portion with finely chopped spring onion greens or fresh chives before serving for an even fresher taste.
+5. Sprinkle each portion with finely chopped spring onion greens or fresh chives before serving for an even fresher taste.

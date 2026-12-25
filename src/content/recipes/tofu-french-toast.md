@@ -200,7 +200,4 @@ createdAt: "2026-12-22"
 2. Pour into a shallow dish, lay the bread in it for about a minute, then turn it over so both sides are soaked.
 3. Heat the oil in a non-stick frying pan over a medium-high heat and fry the bread for a few minutes a side, until golden brown.
 4. Serve drizzled with honey.
-
-## Tips
-
-- Sliced banana, blueberries or a spoonful of yoghurt make good toppings.
+5. Sliced banana, blueberries or a spoonful of yoghurt make good toppings.

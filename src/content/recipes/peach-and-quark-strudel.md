@@ -243,8 +243,5 @@ createdAt: "2026-12-22"
 6. Fold in the two sides of the pastry, then use the tea towel to roll the strudel up tightly. Transfer it to the prepared tray, seam side down.
 7. Brush the top with the remaining olive oil, then bake in the preheated oven for about 25–30 minutes, until beautifully golden and crisp.
 8. Let the strudel cool until lukewarm, then drizzle with honey, slice on the diagonal and serve.
-
-## Tips
-
-- The semolina absorbs the excess moisture of the quark and the juicy peaches, so the filo stays perfectly crisp.
-- In summer it is just as good with nectarines or apricots in place of peaches.
+9. The semolina absorbs the excess moisture of the quark and the juicy peaches, so the filo stays perfectly crisp.
+10. In summer it is just as good with nectarines or apricots in place of peaches.

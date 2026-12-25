@@ -259,7 +259,4 @@ createdAt: "2026-12-22"
 1. Chop the onion finely and slice the garlic, then soften them in a tablespoon of olive oil until translucent. Add the shrimp and fry for 8-10 minutes. When the shrimp are done, pour in the plant-based cooking cream and add the grated parmesan. Simmer over a low heat for 1-2 minutes until it comes together into a smooth sauce.
 2. Meanwhile bring a pan of salted water to the boil for the asparagus. Get a bowl of cold water ready (you can add ice cubes too). Snap off the woody ends of the asparagus and put the spears into the boiling water. Lower the heat and cook for 2-4 minutes depending on thickness; the asparagus should stay crisp. Then plunge it straight into the cold water, cut it into 2-3 cm pieces and stir it into the shrimp sauce.
 3. Finally cook the orzo according to the packet instructions. Drain and add it to the sauce straight away. Mix well and season with salt, pepper and chili flakes. Serve with fresh lemon.
-
-## Tips
-
-- You can check that asparagus is fresh by snapping it: it should break with a crack. If it bends, it is no longer at its freshest.
+4. You can check that asparagus is fresh by snapping it: it should break with a crack. If it bends, it is no longer at its freshest.

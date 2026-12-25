@@ -231,7 +231,4 @@ createdAt: "2026-12-22"
 3. In another bowl, beat the 4 eggs with a pinch of salt and the paprika. Heat the olive oil in a medium frying pan over medium heat, add the sliced spring onions and soften for 1-2 minutes.
 4. Pour the beaten eggs into the pan. When the underside of the omelette has set but the top is still silky and soft, spoon the dill quark cream into the middle and sprinkle with the grated cheese.
 5. Fold the omelette in half with a spatula, then cover the pan for 1 minute so the cheese melts. Serve warm, sprinkled with the remaining fresh dill and a little paprika.
-
-## Tips
-
-- A slice of crisp whole-grain sourdough bread and fresh summer tomatoes or peppers go perfectly with it.
+6. A slice of crisp whole-grain sourdough bread and fresh summer tomatoes or peppers go perfectly with it.

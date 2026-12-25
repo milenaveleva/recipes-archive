@@ -312,8 +312,5 @@ createdAt: "2026-12-22"
 4. Put the couscous in a large bowl.
 5. Bring 600 ml water to the boil with the star anise, cinnamon stick and 1 tablespoon of salt. As soon as it boils, pour it over the couscous. Add 2 tablespoons of olive oil, mix well, then cover with a lid or plate. Let it stand until the couscous has absorbed all the water and is tender. Remove and discard the star anise and cinnamon.
 6. Halve the pomegranate and tap out the seeds with a spoon, removing the white membranes. Chop the apricots finely and the pistachios roughly. Mix the pine nuts, pistachios, almonds, dried fruit, toasted coconut, chopped herbs, pomegranate seeds, lemon zest and lemon juice into the couscous. Finally toss with the remaining olive oil, season with salt and pepper and mix well.
-
-## Tips
-
-- Grate only the yellow part of the lemon; the white pith is bitter.
-- Dried cranberries can be used in place of the raisins.
+7. Grate only the yellow part of the lemon; the white pith is bitter.
+8. Dried cranberries can be used in place of the raisins.

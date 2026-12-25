@@ -281,8 +281,5 @@ createdAt: "2026-12-22"
 6. Pour in the coconut milk and chopped tomatoes, then stir in the chickpeas. Season with the salt.
 7. Bring to the boil, then simmer over low heat, stirring now and then, for 15–18 minutes until the leeks are meltingly soft and the curry has thickened to a silky sauce.
 8. Take the curry off the heat and squeeze in the fresh lime juice for a bright citrus note. Spoon the warm rice onto plates, top with the creamy leek and chickpea curry and finish with plenty of chopped fresh coriander.
-
-## Tips
-
-- The gentle, natural sweetness of the leeks complements the warm spices beautifully. For more heat, add a pinch of chilli flakes when frying the spices.
-- This plant-based, gluten-free dish tastes even better the next day, so it is ideal for meal prep.
+9. The gentle, natural sweetness of the leeks complements the warm spices beautifully. For more heat, add a pinch of chilli flakes when frying the spices.
+10. This plant-based, gluten-free dish tastes even better the next day, so it is ideal for meal prep.

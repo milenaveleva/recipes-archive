@@ -267,8 +267,5 @@ createdAt: "2026-12-22"
 4. In a small bowl, stir the sour cream with the whole-wheat flour and a few tablespoons of cold water until smooth. Temper it with a ladle of the hot liquid from the pan, mix well, then pour it into the stew in a thin stream while stirring constantly. Bring back to the boil and simmer gently for another 2–3 minutes, until the főzelék is velvety and thick.
 5. While the stew thickens, heat the olive oil in a frying pan. Add the bread cubes, season lightly with salt and pepper and toast over medium heat, shaking the pan often, for 4–5 minutes until evenly golden and crisp.
 6. Ladle the hot stew into deep plates. Pile the freshly toasted bread cubes on top and sprinkle generously with chopped fresh parsley. Serve immediately.
-
-## Tips
-
-- Cooked vegetables left over from a soup work too: add them in the last 5 minutes, before thickening.
-- Toss the bread cubes with a clove of garlic or a pinch of smoked paprika in the pan for extra character.
+7. Cooked vegetables left over from a soup work too: add them in the last 5 minutes, before thickening.
+8. Toss the bread cubes with a clove of garlic or a pinch of smoked paprika in the pan for extra character.

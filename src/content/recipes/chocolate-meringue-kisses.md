@@ -137,7 +137,4 @@ createdAt: "2026-12-22"
 3. While whisking, melt the chocolate in another bowl over simmering water, then let it cool a little.
 4. Fill a piping bag fitted with a nozzle with the meringue, then drizzle the melted chocolate down one side of the bag. Pipe larger mounds (kisses) onto a baking sheet lined with baking paper, leaving a little space between them.
 5. Bake (dry) for 90 minutes in an oven preheated to 120 °C, without the fan. Leave them to cool completely on the tray, then carefully lift them off the paper.
-
-## Tips
-
-- Stored in an airtight container, they stay crisp for days.
+6. Stored in an airtight container, they stay crisp for days.

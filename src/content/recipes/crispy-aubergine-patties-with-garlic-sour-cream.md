@@ -267,8 +267,5 @@ createdAt: "2026-12-22"
 2. Put the cooled aubergine mixture into a bowl and lightly mash it with a fork. Add the beaten eggs, grated Trappista cheese, chopped parsley, sweet paprika, salt and pepper, then mix in the breadcrumbs until you have a mixture that holds its shape well.
 3. With wet hands, shape the mixture into palm-sized patties. Heat the frying oil in a large frying pan and fry the patties over medium heat until golden and crisp on both sides (3–4 minutes per side).
 4. Stir the plant-based sour cream smooth with the remaining clove of crushed garlic and a pinch of salt and pepper. Serve the hot, crispy aubergine patties with the cold garlic dip, a fresh seasonal salad and crusty whole-wheat bread.
-
-## Tips
-
-- For a lighter version, bake the patties on a tray lined with baking paper in an oven preheated to 200 °C for 20–25 minutes, turning them halfway.
-- A pinch of ground caraway or some fresh dill in the mixture gives an extra homely Hungarian flavour.
+5. For a lighter version, bake the patties on a tray lined with baking paper in an oven preheated to 200 °C for 20–25 minutes, turning them halfway.
+6. A pinch of ground caraway or some fresh dill in the mixture gives an extra homely Hungarian flavour.

@@ -329,10 +329,7 @@ updatedAt: "2026-12-22"
 7. Season with the lemon juice, salt and pepper and take the pan off the heat.
 8. Pack the stuffing into the squash halves, mounding it high, and return them to the oven for 10–15 minutes to heat through.
 9. Rest for 5 minutes, scatter with thyme and serve warm.
-
-## Tips
-
-- Large hollowed-out yellow or white onions (4–6) can hold the stuffing instead of squash: trim the top, scoop out the centre leaving a shell two or three layers thick, and roast for 40–50 minutes before filling.
-- Raisins can replace the cranberries, and 3 tsp dried thyme and 2 tsp dried rosemary can replace the fresh herbs.
-- Water works in place of broth, with a milder result.
-- Stuff the roasted squash up to a day ahead and chill; reheat at 175°C (350°F) for 20–25 minutes.
+10. Large hollowed-out yellow or white onions (4–6) can hold the stuffing instead of squash: trim the top, scoop out the centre leaving a shell two or three layers thick, and roast for 40–50 minutes before filling.
+11. Raisins can replace the cranberries, and 3 tsp dried thyme and 2 tsp dried rosemary can replace the fresh herbs.
+12. Water works in place of broth, with a milder result.
+13. Stuff the roasted squash up to a day ahead and chill; reheat at 175°C (350°F) for 20–25 minutes.

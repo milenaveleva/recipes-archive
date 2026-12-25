@@ -207,8 +207,5 @@ createdAt: "2026-12-22"
 1. Quickly work the pastry ingredients together so the dough stays as cool as possible, then chill it for 30 minutes.
 2. Roll it out between two sheets of baking paper to about 0.5 cm thick, then spread it with the yogurt, leaving a border of about 5 cm. Arrange the fruit on top.
 3. Fold the border up over the edge of the fruit and bake at 180 °C for about 30 minutes, until the pastry is golden.
-
-## Tips
-
-- Suitable from 10 months of age.
-- The best thing about a galette is that it works with any seasonal fruit: peaches and figs in late summer, then plums and pears.
+4. Suitable from 10 months of age.
+5. The best thing about a galette is that it works with any seasonal fruit: peaches and figs in late summer, then plums and pears.

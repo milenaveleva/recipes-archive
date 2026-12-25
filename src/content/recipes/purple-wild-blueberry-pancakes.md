@@ -225,7 +225,4 @@ updatedAt: "2026-12-22"
 1. Blend the oats, baking powder, blueberry powder, applesauce, almond milk, honey and cinnamon until smooth and thick but pourable.
 2. Heat a large non-stick pan over medium-low heat. Pour in ¼ cup of batter per pancake and cook for 2–3 minutes, until bubbles appear on top, then flip and cook for another 30 seconds.
 3. Serve hot with berries and a drizzle of honey.
-
-## Tips
-
-- Water can replace the almond milk; strawberries or raspberries work as a topping too.
+4. Water can replace the almond milk; strawberries or raspberries work as a topping too.

@@ -236,7 +236,7 @@ export function buildRows(en, addLib, units) {
 /**
  * Compile one translated recipe: house-rule fixes, engine rows, nutrition, validation and the
  * draft. `form` holds the importer's own fields (source, list, image, times); groups ride along
- * on the stored lines and `tips` become a `## Tips` list.
+ * on the stored lines and `tips` follow the steps as the method's last steps.
  */
 export function compileRecipe(enIn, form, engine, foodById, { createdAt, replaces, today }) {
   const { addLib, house, units } = engine;
@@ -255,13 +255,13 @@ export function compileRecipe(enIn, form, engine, foodById, { createdAt, replace
     servings,
     nutriCategory: en.nutriCategory ?? 'general',
     redMeat: Boolean(en.redMeat),
-    instructions: (en.steps ?? []).join('\n'),
+    instructions: [...(en.steps ?? []), ...(en.tips ?? []).map((t) => t.trim()).filter(Boolean)].join('\n'),
     ...form,
   };
   const resolved = addLib.rowsToResolved(rows);
   const macro = addLib.computeNutrition(rows, servings, resolved);
   const validation = addLib.validateRows(rows, fullForm, resolved, macro);
-  const method = addLib.validateMethod([...(en.steps ?? []), ...(en.tips ?? [])].join('\n'));
+  const method = addLib.validateMethod(fullForm.instructions);
   validation.errors.push(...method.errors);
   const houseErrors = validation.errors.filter((e) => HOUSE_CODES.has(e.code));
   const draft = addLib.buildDraft(fullForm, rows, macro, createdAt, replaces ? { computedAt: today, updatedAt: today } : {});
@@ -270,8 +270,6 @@ export function compileRecipe(enIn, form, engine, foodById, { createdAt, replace
     const group = en.ingredients[rows.indexOf(r)].group;
     if (group) draft.ingredients[i].group = group;
   });
-  const tips = (en.tips ?? []).map((t) => t.trim()).filter(Boolean);
-  if (tips.length) draft.bodyAfter = `## Tips\n\n${tips.map((t) => `- ${t}`).join('\n')}`;
   return { en, rows, macro, validation, houseErrors, fixes: fixed.changes, draft, form: fullForm };
 }
 

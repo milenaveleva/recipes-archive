@@ -241,7 +241,4 @@ createdAt: "2026-12-22"
 4. Make the savoury crumble: in a bowl, combine the whole-wheat flour, the finely grated Parmesan, the remaining salt and pepper and the 3½ tablespoons of olive oil. Rub it together quickly with your fingertips into rustic crumbs, then mix in the pine nuts.
 5. Scatter the crumble evenly over the vegetables and drizzle the top with the remaining tablespoon of olive oil.
 6. Bake in the preheated oven for 25–30 minutes, until the crumble is golden and crisp and the vegetables are bubbling underneath. Let it rest for 5–10 minutes and serve with a fresh green salad.
-
-## Tips
-
-- Roughly chopped almonds or walnuts can replace the pine nuts in the crumble for an equally crunchy topping.
+7. Roughly chopped almonds or walnuts can replace the pine nuts in the crumble for an equally crunchy topping.

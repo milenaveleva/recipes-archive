@@ -263,8 +263,5 @@ updatedAt: "2026-12-22"
 7. For the frosting, beat the cold coconut cream with the honey using an electric mixer until light and fluffy.
 8. Set one sponge on a plate and spread it with a layer of coconut cream. Put the second sponge on top and cover the top and sides with the rest, piping a few swirls on top if you like.
 9. Decorate with the sliced strawberries and keep the cake in the fridge until serving.
-
-## Tips
-
-- Natural-coloured sprinkles can replace the berries on top.
-- Light coconut milk works in place of the almond milk.
+10. Natural-coloured sprinkles can replace the berries on top.
+11. Light coconut milk works in place of the almond milk.

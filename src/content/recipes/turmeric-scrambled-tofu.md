@@ -187,7 +187,4 @@ createdAt: "2026-12-22"
 2. Crumble the tofu into the bowl with your fingers and add the carrot and zucchini.
 3. Heat the oil in a small frying pan over a medium heat, tip in the tofu mixture and fry gently for about 5 minutes, until the liquid has gone and the tofu is golden.
 4. Serve with rice or toast.
-
-## Tips
-
-- The turmeric turns the tofu yellow, so it looks like scrambled eggs.
+5. The turmeric turns the tofu yellow, so it looks like scrambled eggs.

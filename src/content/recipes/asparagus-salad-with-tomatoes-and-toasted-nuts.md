@@ -297,7 +297,4 @@ createdAt: "2026-12-22"
 6. Halve the cherry tomatoes. Cut out the hard core of the larger tomatoes, cut them into quarters, then halve the quarters too.
 7. In a bowl, mix the cooled nuts with the raisins, dried cranberries, olive oil, lemon juice and honey. Add the cut tomatoes and the asparagus. Season with a pinch of salt and toss gently.
 8. Scatter with torn fresh basil leaves before serving.
-
-## Tips
-
-- Only a little of the cooking water's honey and salt stays on the asparagus; about 5 % is counted.
+9. Only a little of the cooking water's honey and salt stays on the asparagus; about 5 % is counted.

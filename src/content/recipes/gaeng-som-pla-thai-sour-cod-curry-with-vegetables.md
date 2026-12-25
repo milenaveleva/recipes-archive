@@ -266,8 +266,5 @@ createdAt: "2026-12-22"
 5. Add the carrots and green beans to the boiling curry broth and cook over medium heat for 4–5 minutes. Then add the cabbage and cook for 2 more minutes, so the vegetables stay pleasantly crunchy.
 6. Lower the heat to a gentle simmer and carefully add the cod pieces. Poach gently without stirring (just shake the pan lightly so the fish does not break) for about 4–5 minutes, until the cod is opaque, tender and flaky.
 7. Ladle the hot, fragrant curry with plenty of vegetables and broth into deep bowls and serve straight away with the freshly steamed rice.
-
-## Tips
-
-- Gaeng som is traditionally made without coconut milk, so it is a light, clean-tasting curry. To soften its sourness, add a little more honey to taste.
-- Do not overcook the fish: as soon as it turns from translucent to white and flakes with a fork, take it off the heat.
+8. Gaeng som is traditionally made without coconut milk, so it is a light, clean-tasting curry. To soften its sourness, add a little more honey to taste.
+9. Do not overcook the fish: as soon as it turns from translucent to white and flakes with a fork, take it off the heat.

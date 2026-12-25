@@ -219,7 +219,4 @@ createdAt: "2026-12-22"
 2. Meanwhile prepare the other ingredients: peel the carrot and cut it into small dice (about the size of a lentil). Peel the onion and chop it finely together with the gherkins. Chop the parsley too.
 3. Put the chopped carrot, onion and gherkins in a medium bowl. Once the lentils are cooked, rinse them with cold water and add them to the vegetables.
 4. Finally add the chopped parsley, season the salad with salt, pepper and freshly squeezed lemon juice. Toss well and serve.
-
-## Tips
-
-- The salad is even better if you chill it for an hour before serving so the flavours can come together.
+5. The salad is even better if you chill it for an hour before serving so the flavours can come together.

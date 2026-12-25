@@ -206,8 +206,5 @@ createdAt: "2026-12-22"
 4. Crush two-thirds of the raspberries quickly with the lemon juice using a fork to make a fresh raspberry sauce.
 5. Set out 4 glasses. Spoon some of the raspberry sauce into the bottom of each, then layer the silky ricotta cream on top.
 6. Sprinkle the tops with coarsely chopped pistachios and decorate with the reserved whole raspberries and fresh mint leaves. Chill for at least 30 minutes before serving.
-
-## Tips
-
-- For extra crunch, crumble a little wholemeal biscuit into the bottom of the glasses.
-- The dessert can be made the day before; the flavours meld even better in the fridge.
+7. For extra crunch, crumble a little wholemeal biscuit into the bottom of the glasses.
+8. The dessert can be made the day before; the flavours meld even better in the fridge.

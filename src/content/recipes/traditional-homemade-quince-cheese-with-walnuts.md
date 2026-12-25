@@ -177,8 +177,5 @@ createdAt: "2026-12-22"
 5. Cook over medium, then low heat, stirring constantly and attentively, for 45–60 minutes. It is ready when it has darkened to a deep amber or reddish brown, turned glossy, and pulls away completely from the bottom of the pan when you draw a wooden spoon through it.
 6. Toast the walnuts in a dry frying pan for 2–3 minutes until fragrant, chop them roughly and stir them thoroughly into the hot, thickened quince paste.
 7. Line a silicone or loaf tin with baking paper, spread the paste in a 2–3 cm thick layer and leave at room temperature for 24–48 hours to cool and set completely. Serve cut into thin slices.
-
-## Tips
-
-- Don't peel the quinces: the skin holds most of the natural setting agent (pectin) that gives the cheese its perfect, sliceable texture.
-- For longer keeping, turn the quince cheese out onto a rack and let it dry in an airy place for 3–5 days, turning it daily. Wrapped in baking paper it keeps for months in a cool pantry.
+8. Don't peel the quinces: the skin holds most of the natural setting agent (pectin) that gives the cheese its perfect, sliceable texture.
+9. For longer keeping, turn the quince cheese out onto a rack and let it dry in an airy place for 3–5 days, turning it daily. Wrapped in baking paper it keeps for months in a cool pantry.

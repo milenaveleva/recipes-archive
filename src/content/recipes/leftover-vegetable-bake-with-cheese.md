@@ -276,7 +276,4 @@ createdAt: "2026-12-22"
 3. In a large mixing bowl, separate the eggs: mix the yolks with the sour cream, crushed garlic, salt, pepper and marjoram. Add the vegetables, the chopped parsley, the flour and two-thirds of the grated cheese. Whisk the egg whites with a pinch of salt to stiff peaks, then fold gently into the vegetable mixture so it stays light and airy.
 4. Spread the mixture in the prepared dish, sprinkle the top with the remaining 15 g of breadcrumbs and the rest of the cheese, then drizzle over the remaining 10 ml of oil.
 5. Bake in the preheated oven at 190 °C for about 30–35 minutes until risen, cooked through and the cheese on top is golden and crisp. Leave to cool for 10 minutes before slicing so it holds together. Serve with a fresh salad or extra cold sour cream.
-
-## Tips
-
-- This is the most efficient way to use up the carrots, celeriac and potatoes from a Sunday soup. Feel free to add other leftover vegetables too, such as cauliflower, broccoli or peas.
+6. This is the most efficient way to use up the carrots, celeriac and potatoes from a Sunday soup. Feel free to add other leftover vegetables too, such as cauliflower, broccoli or peas.

@@ -283,7 +283,4 @@ createdAt: "2026-12-22"
 3. Meanwhile, cook the rice: put it in another pan with about 750 ml water, salt it and simmer over low heat for about 25 minutes, until tender (brown rice may need a few minutes and a splash of water more).
 4. When the lentils are cooked and the sauce is thick, pour in the cream. Turn the heat to low and cook for another 5–10 minutes.
 5. Serve the tikka masala with the cooked basmati rice, sprinkled with freshly chopped coriander.
-
-## Tips
-
-- For an even creamier result, add a little coconut milk at the end of cooking.
+6. For an even creamier result, add a little coconut milk at the end of cooking.

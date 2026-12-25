@@ -266,7 +266,4 @@ updatedAt: "2026-12-22"
 1. Blend all the dressing ingredients until smooth. Taste, and add a little more lemon juice or honey if it needs it.
 2. Toss the leaves, cucumber, tomatoes and onion together in a large bowl.
 3. Divide between plates, spoon the dressing over and serve.
-
-## Tips
-
-- Use a tomato paste made from tomatoes alone, without added salt or citric acid.
+4. Use a tomato paste made from tomatoes alone, without added salt or citric acid.

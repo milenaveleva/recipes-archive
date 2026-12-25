@@ -149,9 +149,6 @@ createdAt: "2026-12-22"
 
 1. Put the lime juice, sesame oil, soy sauce, honey and ginger in a jar of about 250 ml.
 2. Close the lid tightly and shake hard until combined.
-
-## Tips
-
-- It keeps for up to a week in the fridge.
-- For a milder, more classic vinaigrette, shake in a neutral oil a tablespoon at a time until it tastes right to you.
-- Add a pinch of chilli flakes for heat.
+3. It keeps for up to a week in the fridge.
+4. For a milder, more classic vinaigrette, shake in a neutral oil a tablespoon at a time until it tastes right to you.
+5. Add a pinch of chilli flakes for heat.

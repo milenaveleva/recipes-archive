@@ -160,7 +160,4 @@ createdAt: "2026-12-22"
 4. Heat the oven to 175 °C and line a large baking tray with baking paper.
 5. For soft cookies, roll level tablespoons of dough into balls and flatten them to rounds 1 cm thick. For crisper ones, roll the dough out between two sheets of baking paper to 6–8 mm, dusting with a little rice flour if it sticks, and cut out shapes.
 6. Bake for 11–14 minutes, until the bottoms are golden; rolled cookies are done sooner than the thicker rounds. Let them cool completely on the tray before moving them, as they firm up as they cool.
-
-## Tips
-
-- Keep in a sealed tin for 3 days, or freeze for up to a month.
+7. Keep in a sealed tin for 3 days, or freeze for up to a month.

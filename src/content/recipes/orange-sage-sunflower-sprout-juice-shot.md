@@ -165,8 +165,5 @@ updatedAt: "2026-12-22"
 
 1. Feed the sage, sunflower sprouts, wheatgrass, garlic (if using) and orange through a juicer one after another.
 2. Pour into a small glass and drink straight away.
-
-## Tips
-
-- 2 tsp thawed frozen wheatgrass juice can replace the fresh wheatgrass; stir it into the finished juice.
-- One or two tangerines work in place of the orange.
+3. 2 tsp thawed frozen wheatgrass juice can replace the fresh wheatgrass; stir it into the finished juice.
+4. One or two tangerines work in place of the orange.

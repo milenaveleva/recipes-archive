@@ -129,7 +129,4 @@ updatedAt: "2026-12-22"
 1. Steep the hibiscus tea bags in the boiling water in a heatproof jug for 5 minutes, then lift them out.
 2. Meanwhile, warm the apple juice with the cinnamon stick in a small pan for 2–3 minutes, then remove the stick.
 3. Stir the tea into the warm apple juice and pour into a mug.
-
-## Tips
-
-- A raspberry-leaf or ginger tea bag steeped alongside the hibiscus adds another layer of flavour.
+4. A raspberry-leaf or ginger tea bag steeped alongside the hibiscus adds another layer of flavour.

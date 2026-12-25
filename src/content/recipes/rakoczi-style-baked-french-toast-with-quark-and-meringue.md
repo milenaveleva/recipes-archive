@@ -253,8 +253,5 @@ createdAt: "2026-12-22"
 7. Start whisking the 4 egg whites with a pinch of salt, then gradually add the remaining 30 g of honey and whisk to a stiff, glossy meringue that holds peaks.
 8. Spread the meringue over the quark cream and fruit spread (or pipe a lattice on top from a piping bag), then bake at 180 °C for 12–15 minutes until the peaks of the meringue are beautifully golden.
 9. Leave to cool for 5 minutes, drizzle with the 15 g honey and serve lukewarm with a little extra apricot fruit spread.
-
-## Tips
-
-- To pipe the lattice, fill a piping bag with a plain nozzle with the stiff meringue and pipe diagonal lines over the bread; fill the gaps with a little more apricot fruit spread for the authentic Rákóczi look.
-- A 1–2 day old, slightly dry loaf works even better: it soaks up the vanilla mixture without falling apart.
+10. To pipe the lattice, fill a piping bag with a plain nozzle with the stiff meringue and pipe diagonal lines over the bread; fill the gaps with a little more apricot fruit spread for the authentic Rákóczi look.
+11. A 1–2 day old, slightly dry loaf works even better: it soaks up the vanilla mixture without falling apart.

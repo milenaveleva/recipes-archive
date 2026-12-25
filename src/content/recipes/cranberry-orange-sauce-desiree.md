@@ -148,8 +148,5 @@ createdAt: "2026-12-22"
 1. Put everything in a small saucepan, bring to a full boil over a medium heat and let it bubble for 5 minutes, stirring often so the berries split and the pan doesn't boil over.
 2. Lower the heat to medium-low and simmer for 10–15 minutes, stirring now and then, until the sauce has thickened.
 3. Fish out the cinnamon stick and leave the sauce to cool to room temperature; it sets further as it cools, to a soft jam.
-
-## Tips
-
-- It makes about 375 ml and keeps for a week in a sealed container in the fridge.
-- For a 340 g bag of cranberries, raise the orange juice to 360 ml and sweeten to taste, keeping the vanilla and cinnamon the same.
+4. It makes about 375 ml and keeps for a week in a sealed container in the fridge.
+5. For a 340 g bag of cranberries, raise the orange juice to 360 ml and sweeten to taste, keeping the vanilla and cinnamon the same.

@@ -215,7 +215,4 @@ createdAt: "2026-12-22"
 4. Thread the salmon, zucchini and lemon wedges alternately onto skewers.
 5. Drizzle with the remaining olive oil and cook on a hot grill pan or barbecue for 2–3 minutes per side, until the salmon is cooked through and nicely browned.
 6. Serve straight away with a squeeze of lemon and a green salad.
-
-## Tips
-
-- If you use wooden skewers, soak them in cold water for 20 minutes before grilling so they do not burn.
+7. If you use wooden skewers, soak them in cold water for 20 minutes before grilling so they do not burn.

@@ -190,8 +190,5 @@ updatedAt: "2026-12-22"
 2. Heat the oven to 220°C (425°F) and line a baking sheet with parchment.
 3. Spread the potatoes on the sheet and press each one flat with the base of a glass or the back of a spoon. Drizzle with the olive oil and scatter over the garlic and rosemary.
 4. Roast for 20–35 minutes until golden and crisp at the edges. Season with salt, sprinkle with parsley and serve hot.
-
-## Tips
-
-- Leave out the oil for an oil-free version; the potatoes still brown.
-- Chives can replace the parsley.
+5. Leave out the oil for an oil-free version; the potatoes still brown.
+6. Chives can replace the parsley.

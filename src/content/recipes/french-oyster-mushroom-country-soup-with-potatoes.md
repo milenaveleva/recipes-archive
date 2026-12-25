@@ -267,8 +267,5 @@ createdAt: "2026-11-14"
 5. Bring the soup to a boil, then reduce the heat and simmer half covered for about 15-18 minutes until the potato cubes are perfectly tender but still hold together nicely.
 6. **Finishing and serving:** At the end of cooking, remove the thyme sprigs from the soup. Add the remaining 11 g of extra virgin olive oil and stir gently so the clear soup base gets a velvety shine. Sprinkle generously with finely chopped fresh parsley.
 7. Cut the baguette into diagonal slices and toast in a pan or the oven until crispy golden brown. Ladle the hot, rustic oyster mushroom soup into deep bowls and serve with the freshly toasted baguette.
-
-## Tips
-
-- Clean oyster mushrooms with a dry paper towel or a brush and never soak them in water; that way they do not release excess steam when fried but give the soup a beautiful, deep caramelised flavour.
-- If you want a richer flavour, grate a little aged French Comté or Gruyère over the finished soup when serving.
+8. Clean oyster mushrooms with a dry paper towel or a brush and never soak them in water; that way they do not release excess steam when fried but give the soup a beautiful, deep caramelised flavour.
+9. If you want a richer flavour, grate a little aged French Comté or Gruyère over the finished soup when serving.

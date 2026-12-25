@@ -220,8 +220,5 @@ createdAt: "2026-12-22"
 4. Bring a large pot of lightly salted water to a rolling boil and carefully drop in the derelye. Once they float to the surface, cook for another 2–3 minutes, then lift them out with a slotted spoon and drain well.
 5. Meanwhile heat the olive oil in a frying pan, add the breadcrumbs and toast, stirring constantly, until golden brown. Roll the cooked, drained derelye in the toasted crumbs so they are coated all over.
 6. Stir the cinnamon into the honey. Serve the warm crumbed derelye straight away, drizzled generously with the cinnamon honey.
-
-## Tips
-
-- Choose a thick, traditional Szatmár-style plum jam: softer jams can leak out during cooking.
-- Press the edges with a fork before cooking, or lightly wet the dough before folding, so the pockets do not open in the boiling water.
+7. Choose a thick, traditional Szatmár-style plum jam: softer jams can leak out during cooking.
+8. Press the edges with a fork before cooking, or lightly wet the dough before folding, so the pockets do not open in the boiling water.

@@ -226,7 +226,4 @@ createdAt: "2026-12-22"
 2. Put the squeezed zucchini, the chopped onion, the dill and the parsley in a large bowl. Add the oats, the eggs, the salt and the pepper, then crumble in the cheese. Mix everything together well.
 3. Heat a tablespoon of oil in a large non-stick frying pan. Spoon the mixture into the pan to form fritters about 1 cm thick. Fry over moderate heat for 4-5 minutes per side until golden brown. Take out the cooked fritters, add more oil and fry the next batch. Drain the fritters on paper towels to absorb the excess fat.
 4. Serve the fritters straight away while warm, with garlic yogurt.
-
-## Tips
-
-- The fritters are even better with a few drops of lemon juice, or with Greek yogurt flavoured with fresh mint.
+5. The fritters are even better with a few drops of lemon juice, or with Greek yogurt flavoured with fresh mint.

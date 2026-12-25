@@ -230,8 +230,5 @@ createdAt: "2026-12-22"
 6. Spread a generous, even, thick layer of the garlic alioli over the top of each fillet.
 7. Put the dish on the top shelf of the oven and bake at 200 °C for 12–15 minutes, switching on the grill for the last 3–4 minutes until the alioli puffs up and turns golden and bubbly.
 8. Take out of the oven, rest for 2–3 minutes, then scatter with freshly chopped parsley. Serve warm with lemon wedges.
-
-## Tips
-
-- Watch the oven while grilling: the alioli browns quickly, so take the dish out as soon as golden spots appear, keeping the fish flaky and juicy.
-- As a traditional Spanish addition, layer a few strips of roasted piquillo pepper under the potatoes for an even richer flavour.
+9. Watch the oven while grilling: the alioli browns quickly, so take the dish out as soon as golden spots appear, keeping the fish flaky and juicy.
+10. As a traditional Spanish addition, layer a few strips of roasted piquillo pepper under the potatoes for an even richer flavour.

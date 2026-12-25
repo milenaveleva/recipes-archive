@@ -141,7 +141,4 @@ createdAt: "2026-12-22"
 1. Grate the dark chocolate or chop it finely with a sharp knife.
 2. Put a generous tablespoon of ice cream on the flat side of a cookie, cover with another cookie and press gently together to make a sandwich.
 3. Smooth the sides of the sandwich, where the ice cream shows, with a spoon, then roll them in the chopped dark chocolate. Serve straight away, or put them in the freezer for a short while.
-
-## Tips
-
-- Try other ice cream flavours too, such as strawberry or chocolate.
+4. Try other ice cream flavours too, such as strawberry or chocolate.

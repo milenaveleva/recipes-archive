@@ -149,7 +149,4 @@ createdAt: "2026-12-22"
 2. Divide about 180 g of the melted chocolate among the bottoms of the muffin holes. Place a banana slice in each, then spoon a little peanut butter on top. Put the tin in the freezer for 5-10 minutes so the base sets.
 3. Finally, divide the remaining melted chocolate over the tops of the cups and return them to the freezer for another 10-15 minutes. Take them out of the tin before serving.
 4. The finished cups keep for 5-7 days in the fridge and up to 3 months in the freezer.
-
-## Tips
-
-- To make them even more special, sprinkle a little sea salt or chopped peanuts on top before they set!
+5. To make them even more special, sprinkle a little sea salt or chopped peanuts on top before they set!

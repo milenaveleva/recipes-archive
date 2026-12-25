@@ -187,7 +187,4 @@ createdAt: "2026-12-22"
 2. Cook the plums on a hot barbecue or contact grill until completely soft and lightly charred on both sides.
 3. Meanwhile, mix the mascarpone with most of the remaining honey and the vanilla paste until smooth and thick.
 4. Divide the grilled plums between bowls with a spoonful of the mascarpone cream. Sprinkle with flaked almonds, drizzle with the last of the honey and serve straight away.
-
-## Tips
-
-- No barbecue? Cook the plums in a hot griddle pan or under the oven grill.
+5. No barbecue? Cook the plums in a hot griddle pan or under the oven grill.

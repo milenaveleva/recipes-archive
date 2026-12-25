@@ -106,9 +106,6 @@ updatedAt: "2026-12-22"
 1. Cut a 5 cm piece from the aloe leaf, slice off the green skin and scoop out the clear gel.
 2. Blend the gel with the water on high for 10–20 seconds.
 3. Pour into a glass and drink right away.
-
-## Tips
-
-- Use only the clear inner gel, never the green outer leaf, and choose an edible variety (Aloe barbadensis).
-- Wrap the rest of the leaf and keep it in the fridge for 1–2 weeks.
-- Use up to 480 ml water for a milder drink.
+4. Use only the clear inner gel, never the green outer leaf, and choose an edible variety (Aloe barbadensis).
+5. Wrap the rest of the leaf and keep it in the fridge for 1–2 weeks.
+6. Use up to 480 ml water for a milder drink.

@@ -270,8 +270,5 @@ createdAt: "2026-11-14"
 4. Flake the salmon into bite-sized pieces by hand.
 5. Toss the pasta with the sauce, sprinkle with chives or any herb you like, and serve with the salmon pieces and Parmesan shavings.
 6. If you like, squeeze a little lemon over the top.
-
-## Tips
-
-- It can also be made with smoked salmon.
-- Instead of zucchini you can use other vegetables, such as broccoli, leek, carrot or Brussels sprouts.
+7. It can also be made with smoked salmon.
+8. Instead of zucchini you can use other vegetables, such as broccoli, leek, carrot or Brussels sprouts.

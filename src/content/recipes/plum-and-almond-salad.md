@@ -204,7 +204,4 @@ updatedAt: "2026-12-22"
 1. Put the plums, spinach and basil in a bowl.
 2. Add the lemon juice and zest, orange juice and zest, salt and pepper and toss gently.
 3. Divide between plates and scatter with the flaked almonds just before serving.
-
-## Tips
-
-- Pears, apricots, strawberries or peaches can replace the plums.
+4. Pears, apricots, strawberries or peaches can replace the plums.

@@ -135,7 +135,4 @@ createdAt: "2026-12-22"
 2. Blend the peach with the freshly squeezed lemon juice until completely smooth. For a clear drink, press it through a fine sieve.
 3. Divide the purée between two chilled flute glasses.
 4. Gently top up with the cold sparkling water, stir slowly with a bar spoon, garnish each glass with a thin slice of peach and serve straight away.
-
-## Tips
-
-- The secret of a perfect Bellini is a really ripe, juicy peach. Chill the glasses and all the ingredients well before serving so the drink stays refreshing.
+5. The secret of a perfect Bellini is a really ripe, juicy peach. Chill the glasses and all the ingredients well before serving so the drink stays refreshing.

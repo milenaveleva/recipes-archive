@@ -280,8 +280,5 @@ createdAt: "2026-12-22"
 7. Heat the oven to 220 °C and line a tray with baking paper.
 8. Shape the rice into 24 small or 8 large balls, roll each in polenta and set them on the tray. Brush or drizzle with the oil.
 9. Bake for about 20 minutes, until golden. Let them cool for a few minutes on kitchen paper before serving.
-
-## Tips
-
-- They freeze well once baked; reheat in the oven.
-- Serve with lemon wedges and a green salad for a full meal.
+10. They freeze well once baked; reheat in the oven.
+11. Serve with lemon wedges and a green salad for a full meal.

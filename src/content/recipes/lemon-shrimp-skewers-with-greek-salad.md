@@ -264,8 +264,5 @@ createdAt: "2026-12-22"
 5. Thread the marinated shrimp onto the soaked skewers (about 4–5 per skewer).
 6. Heat a griddle pan over a high heat and cook the skewers for 2–3 minutes per side, until nicely pink and lightly caramelised.
 7. Serve the hot skewers at once alongside the cold, crunchy Greek salad, with fresh lemon wedges.
-
-## Tips
-
-- Don't overcook the shrimp or they turn rubbery: take them off the heat as soon as they turn from translucent to pink.
-- Fresh garlic pita or a sourdough baguette goes well with it.
+8. Don't overcook the shrimp or they turn rubbery: take them off the heat as soon as they turn from translucent to pink.
+9. Fresh garlic pita or a sourdough baguette goes well with it.

@@ -277,8 +277,5 @@ createdAt: "2026-12-22"
 5. While the quinoa cooks, make the dressing: peel and crush the garlic. In a small jar or bowl, combine the garlic, olive oil, honey, lemon juice, Dijon mustard and the remaining 20 ml water. Shake or whisk well and season with salt and pepper. Chill until serving.
 6. Prepare the rest: roughly chop the baby spinach. Peel and stone the avocado and cut it into roughly 1 cm cubes. Drain and rinse the red beans.
 7. Finally, in a large bowl, combine the cooked quinoa, roasted sweet potato, spinach, avocado and beans. Pour over the dressing, season with more salt and pepper if needed, and serve.
-
-## Tips
-
-- Rinse the quinoa well in a fine sieve before cooking to remove any bitterness.
-- For a heartier salad, crumble a little feta over the top.
+8. Rinse the quinoa well in a fine sieve before cooking to remove any bitterness.
+9. For a heartier salad, crumble a little feta over the top.

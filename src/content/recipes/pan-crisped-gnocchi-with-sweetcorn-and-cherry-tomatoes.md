@@ -228,8 +228,5 @@ createdAt: "2026-12-22"
 4. Fry over high heat for 3–4 minutes, until the tomatoes start to soften and caramelise slightly. Add the finely chopped garlic and fry for another half minute until fragrant. Season with salt and freshly ground black pepper.
 5. Return the crisp gnocchi to the pan with the vegetables and toss well so every piece is coated in the garlicky juices.
 6. Serve hot in deep plates, generously topped with freshly grated Parmesan and fresh basil leaves.
-
-## Tips
-
-- There is no need to boil the gnocchi first: frying them straight in the pan makes them irresistibly crisp outside and tender inside.
-- In summer, use fresh sweetcorn cut from the cob for an even sweeter, crunchier dish.
+7. There is no need to boil the gnocchi first: frying them straight in the pan makes them irresistibly crisp outside and tender inside.
+8. In summer, use fresh sweetcorn cut from the cob for an even sweeter, crunchier dish.

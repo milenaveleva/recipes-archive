@@ -212,7 +212,4 @@ createdAt: "2026-12-22"
 3. In a bowl, mix half of the cauliflower florets, half of the diced potato, the grated mozzarella, the cream cheese, paprika, ground caraway, salt and pepper. Blend with a stick blender until almost completely smooth.
 4. Pour the creamy mixture into the baking dish, add the remaining whole florets and potato dice, and toss well. Bake in the preheated oven for 35-40 minutes, until the vegetables are tender and the top is golden brown.
 5. Take it out of the oven, let it cool for a few minutes, then divide into 4 portions and serve warm.
-
-## Tips
-
-- Sprinkle with fresh parsley or chives when serving for a fresher flavour.
+6. Sprinkle with fresh parsley or chives when serving for a fresher flavour.

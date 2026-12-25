@@ -199,8 +199,5 @@ createdAt: "2026-12-22"
 6. Stretch the second piece of dough just as thin and lay it carefully over the cheese filling. Press and pinch the edges well together and trim off any overhang. Pinch or cut 4–5 small holes in the top layer so the steam can escape.
 7. Drizzle the top with the remaining olive oil, brush it evenly and sprinkle with the flaky salt.
 8. Bake in the hot oven for 8–12 minutes, until the top is golden, blistered and crisp and the cheese has fully melted inside. Serve hot, cut into slices.
-
-## Tips
-
-- The secret of Focaccia di Recco is the paper-thin dough and the high oven temperature. A pizza stone or steel makes the base even crisper.
-- The small holes in the top layer are essential: they let the steam escape so the dough stays crisp rather than soggy.
+9. The secret of Focaccia di Recco is the paper-thin dough and the high oven temperature. A pizza stone or steel makes the base even crisper.
+10. The small holes in the top layer are essential: they let the steam escape so the dough stays crisp rather than soggy.

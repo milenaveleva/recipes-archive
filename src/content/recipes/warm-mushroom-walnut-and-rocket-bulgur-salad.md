@@ -262,8 +262,5 @@ createdAt: "2026-12-22"
 3. In a frying pan heat half of the 3 tablespoons of olive oil together with the 1 tablespoon. Add the cleaned cremini mushrooms cut into wedges, the finely chopped garlic and the fresh thyme. Fry over high heat for 6–8 minutes until golden brown and season with salt and freshly ground black pepper.
 4. Drizzle the balsamic vinegar over the hot mushrooms, toss quickly and take off the heat.
 5. Mix the balsamic mushrooms and their juices into the lukewarm bulgur with the rest of the olive oil, the rocket and the toasted walnuts. Toss gently, top generously with thin Parmesan shavings and serve at once.
-
-## Tips
-
-- Serve it warm as an autumn supper, or cold the next day as a packed lunch.
-- Tossed with the still-warm mushrooms, the rocket wilts slightly and takes on the aromatic flavours.
+6. Serve it warm as an autumn supper, or cold the next day as a packed lunch.
+7. Tossed with the still-warm mushrooms, the rocket wilts slightly and takes on the aromatic flavours.

@@ -216,7 +216,4 @@ createdAt: "2026-12-22"
 8. Spread the fruit filling on top, together with its juice.
 9. Scatter over the rest of the dry mixture and finish by drizzling over the other half of the olive oil.
 10. Bake in an oven preheated to 200 °C for 45–60 minutes, until the top is golden brown and crisp.
-
-## Tips
-
-- Serve warm.
+11. Serve warm.

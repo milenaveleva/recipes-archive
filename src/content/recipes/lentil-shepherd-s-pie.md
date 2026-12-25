@@ -310,8 +310,5 @@ updatedAt: "2026-12-22"
 4. Add the lentils, broth, tomato paste, thyme, rosemary, onion powder, garlic powder and paprika. Cover and simmer for 30–35 minutes until the lentils are tender, stirring in the peas for the last 5 minutes.
 5. Spoon the filling into a baking dish of about 28 × 18 cm, spread the mash over the top and rough it up with a fork.
 6. Bake for 10–15 minutes until the top is lightly browned. Rest for 10–15 minutes and garnish with thyme sprigs before serving.
-
-## Tips
-
-- For a bean-free version, replace the lentils and broth with about 900 g chopped mushrooms cooked down for 15–20 minutes with the tomato paste, herbs and spices.
-- Use 1 tsp each of dried thyme and rosemary if you have no fresh herbs.
+7. For a bean-free version, replace the lentils and broth with about 900 g chopped mushrooms cooked down for 15–20 minutes with the tomato paste, herbs and spices.
+8. Use 1 tsp each of dried thyme and rosemary if you have no fresh herbs.

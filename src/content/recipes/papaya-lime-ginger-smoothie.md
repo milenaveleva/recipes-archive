@@ -209,8 +209,5 @@ createdAt: "2026-12-22"
 
 1. Put everything in a blender and blend until completely smooth.
 2. Drink it straight away, before the psyllium thickens it.
-
-## Tips
-
-- Skip the honey if the papaya is very ripe and sweet.
-- With more than a teaspoon of psyllium, add about 120 ml extra water to keep it pourable.
+3. Skip the honey if the papaya is very ripe and sweet.
+4. With more than a teaspoon of psyllium, add about 120 ml extra water to keep it pourable.

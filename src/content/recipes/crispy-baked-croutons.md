@@ -165,8 +165,5 @@ createdAt: "2026-12-22"
 1. Heat the oven to 200 °C and line a large rimmed baking tray with baking paper.
 2. Spread the bread cubes over the tray, pour the olive oil over them, scatter on the garlic powder, thyme, salt and pepper, and mix everything with your hands so each cube is coated.
 3. Bake for 5 minutes, give them a stir, then keep checking every few minutes until they are crisp and browned in places, 5–12 minutes more depending on how big the cubes are.
-
-## Tips
-
-- Cut the cubes roughly the same size, about 2 cm, so they brown evenly; smaller ones end up crunchier, larger ones keep some chew.
-- They keep, covered, at room temperature for up to 3 days.
+4. Cut the cubes roughly the same size, about 2 cm, so they brown evenly; smaller ones end up crunchier, larger ones keep some chew.
+5. They keep, covered, at room temperature for up to 3 days.

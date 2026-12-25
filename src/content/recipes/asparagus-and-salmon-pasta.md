@@ -198,7 +198,4 @@ createdAt: "2026-11-22"
 3. Bring 2 litres of water to the boil in a pot, add salt, then put in the prepared asparagus. Blanch until the asparagus ribbons are pliable, then drain immediately. Stir the plant-based crème fraîche, lemon juice, salt and ground pepper into the asparagus.
 4. Cook the pasta al dente according to the packet instructions. Drain, setting aside a little of the cooking water. Add the pasta to the sauce, pour in a few spoonfuls of cooking water and toss together.
 5. To serve, sprinkle with grated lemon zest and top with the salmon pieces.
-
-## Tips
-
-- Use an organic lemon, as the zest is used in the recipe.
+6. Use an organic lemon, as the zest is used in the recipe.

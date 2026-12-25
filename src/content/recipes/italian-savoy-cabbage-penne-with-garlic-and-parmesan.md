@@ -235,8 +235,5 @@ createdAt: "2026-12-22"
 4. Add the cabbage strips, season with the salt and freshly ground black pepper, and fry over brisk heat for 4–5 minutes until the cabbage is lightly browned at the edges and wilted. Pour in 100 ml of the hot pasta water and steam, covered, for another 3 minutes until tender but still with some bite.
 5. Add the drained penne to the garlicky cabbage. Stir in the remaining 1½ tablespoons of olive oil and the lemon zest, then add a little more hot pasta water. Toss and shake over high heat for 1–2 minutes until the starchy water and oil form a glossy, creamy sauce on the pasta.
 6. Take off the heat, sprinkle with half the grated Parmesan and toss well. Serve on warm plates, topped with the remaining Parmesan and a little more freshly ground black pepper.
-
-## Tips
-
-- Starchy pasta water is the secret of a velvety Italian sauce, so never pour it all down the drain.
-- The mildly nutty, sweet flavour of savoy cabbage pairs beautifully with fresh lemon zest and spicy chilli flakes.
+7. Starchy pasta water is the secret of a velvety Italian sauce, so never pour it all down the drain.
+8. The mildly nutty, sweet flavour of savoy cabbage pairs beautifully with fresh lemon zest and spicy chilli flakes.

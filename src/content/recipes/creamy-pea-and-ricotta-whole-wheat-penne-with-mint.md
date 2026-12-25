@@ -236,8 +236,5 @@ createdAt: "2026-11-14"
 4. Lower the heat, then add the ricotta and 100 ml of the reserved pasta water to the pan. Stir thoroughly with a wooden spoon until the ricotta and cooking water form a creamy, velvety emulsion around the peas. If it seems thick, add a little more cooking water.
 5. Stir the grated lemon zest, the lemon juice and half of the freshly grated Parmesan into the sauce. Finally fold in the cooked hot penne and the chopped fresh mint. Toss thoroughly for 1 minute over low heat so the pasta is coated in every groove with the fresh, creamy sauce.
 6. Serve the penne immediately, hot, in deep plates. Sprinkle the remaining grated Parmesan on top with a few drops of extra virgin olive oil and garnish with little fresh mint leaves.
-
-## Tips
-
-- The pasta cooking water is essential for the creaminess of the ricotta: the starch in it helps emulsify a smooth, glossy sauce without the ricotta turning grainy.
-- Add the fresh mint and lemon zest right at the very end of cooking so they keep their freshness and wonderful aroma.
+7. The pasta cooking water is essential for the creaminess of the ricotta: the starch in it helps emulsify a smooth, glossy sauce without the ricotta turning grainy.
+8. Add the fresh mint and lemon zest right at the very end of cooking so they keep their freshness and wonderful aroma.

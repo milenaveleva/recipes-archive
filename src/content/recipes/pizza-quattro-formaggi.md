@@ -253,8 +253,5 @@ createdAt: "2026-12-22"
 6. Place the bases on a tray lined with baking paper. Spread the mozzarella and grated gouda evenly over them, dot with the gorgonzola and sprinkle with the grated parmesan. Season with a little ground black pepper if you like.
 7. Bake in the hot oven for 8-10 minutes, until the edges of the crust are golden and crisp and the cheeses have melted completely.
 8. Take out of the oven, scatter with fresh basil leaves, slice and serve hot straight away.
-
-## Tips
-
-- The secret of a crisp pizza base is a very hot oven and a preheated tray. If you have a pizza stone, use it.
-- If you like a sweet-salty contrast, drizzle a little honey or chilli oil over the hot pizza to bring out the gorgonzola.
+9. The secret of a crisp pizza base is a very hot oven and a preheated tray. If you have a pizza stone, use it.
+10. If you like a sweet-salty contrast, drizzle a little honey or chilli oil over the hot pizza to bring out the gorgonzola.

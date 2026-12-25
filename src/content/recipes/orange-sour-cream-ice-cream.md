@@ -166,7 +166,4 @@ createdAt: "2026-12-22"
 3. Stir the remaining ingredients (sour cream, the rest of the honey, vanilla) into the still-warm syrup. Pour into a lidded container, leave to cool completely, then refrigerate overnight.
 4. The next day, pour the mixture into an ice-cream maker and churn according to the machine's instructions. Transfer the finished ice cream to a freezer container and keep it in the freezer.
 5. It also works without an ice-cream maker: put the chilled mixture into the freezer and blend it thoroughly with a stick blender or whisk every 30 minutes until it reaches the texture you want.
-
-## Tips
-
-- A richer sour cream gives a creamier result.
+6. A richer sour cream gives a creamier result.

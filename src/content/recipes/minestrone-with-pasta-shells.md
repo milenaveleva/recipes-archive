@@ -263,7 +263,4 @@ createdAt: "2026-12-22"
 2. Heat 1 tbsp olive oil in a large pot over medium heat. When the oil is hot, add the chopped celery, carrots, onion, garlic, potatoes and zucchini. Fry the vegetables over medium heat for 6–7 minutes, stirring now and then.
 3. Then add the diced tomatoes, the tomato paste, the pasta, 1 litre vegetable stock, the dried basil, the oregano, salt and pepper. Simmer over medium heat for 13–14 minutes from when it boils. As soon as the vegetables are tender, take off the heat.
 4. Ladle the soup into bowls and serve hot.
-
-## Tips
-
-- Before serving, sprinkle with finely grated Parmesan and garnish with fresh basil leaves.
+5. Before serving, sprinkle with finely grated Parmesan and garnish with fresh basil leaves.

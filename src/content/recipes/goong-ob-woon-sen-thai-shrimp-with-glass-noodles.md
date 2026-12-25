@@ -265,8 +265,5 @@ createdAt: "2026-12-22"
 5. Spread the seasoned glass noodles over the aromatics, then arrange the cleaned shrimp and the spring onion pieces on top. Drizzle with the remaining sauce.
 6. Cover the pan tightly and steam over medium-low heat for 6–8 minutes, until the shrimp turn pink and the glass noodles have absorbed the rich sauce.
 7. Remove the lid, scatter with roughly chopped fresh coriander and serve straight from the pan, piping hot.
-
-## Tips
-
-- The shrimp stay juicy and tender if they are not overcooked: as soon as they turn opaque and pink, take them off the heat.
-- For even more intense Asian aromas, add a few Sichuan peppercorns or some fresh coriander root to the base along with the black pepper.
+8. The shrimp stay juicy and tender if they are not overcooked: as soon as they turn opaque and pink, take them off the heat.
+9. For even more intense Asian aromas, add a few Sichuan peppercorns or some fresh coriander root to the base along with the black pepper.

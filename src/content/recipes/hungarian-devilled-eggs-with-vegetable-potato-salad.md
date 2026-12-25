@@ -249,8 +249,5 @@ createdAt: "2026-12-22"
 4. Toss half of the dressing with the cooled vegetables and the gherkins to make the vegetable salad, and spread it on a serving platter.
 5. Mash the egg yolks with a fork, add the olive oil and the rest of the dressing, and beat until completely smooth and fluffy. Spoon into a piping bag with a star nozzle and pipe the filling back into the egg white halves.
 6. Set the filled eggs on the bed of vegetable salad, scatter with finely chopped parsley and chill for at least 30 minutes before serving so the flavours come together.
-
-## Tips
-
-- Adding a pinch of salt to the cooking water and plunging the eggs into ice-cold water straight after boiling makes them easier to peel.
-- Best served with a fresh, crusty whole-grain baguette for brunch.
+7. Adding a pinch of salt to the cooking water and plunging the eggs into ice-cold water straight after boiling makes them easier to peel.
+8. Best served with a fresh, crusty whole-grain baguette for brunch.

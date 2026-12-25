@@ -266,8 +266,5 @@ createdAt: "2026-12-22"
 1. Rinse the quinoa, put it in a small pan with 240 ml water and a pinch of salt and bring it to the boil. Turn the heat down, set the lid slightly ajar and simmer for 10–15 minutes until the water has gone. Spread it out on a plate or baking paper so it cools quickly.
 2. While the quinoa cooks, blend or whisk the tahini, cold water, lemon juice, honey, olive oil, salt and chilli flakes until smooth, and slice the vegetables and herbs.
 3. Put the cooled quinoa in a salad bowl with the radicchio, cucumber, dill, mint and walnuts. Pour over the dressing just before serving and toss.
-
-## Tips
-
-- Covered in the fridge, it keeps for up to 3 days. Two cups of leftover cooked quinoa can stand in for the dry quinoa.
-- It makes 4 side portions, or 2–3 more generous main-course bowls.
+4. Covered in the fridge, it keeps for up to 3 days. Two cups of leftover cooked quinoa can stand in for the dry quinoa.
+5. It makes 4 side portions, or 2–3 more generous main-course bowls.

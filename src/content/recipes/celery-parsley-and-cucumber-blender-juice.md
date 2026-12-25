@@ -179,8 +179,5 @@ createdAt: "2026-12-22"
 
 1. Put the water, celery, parsley, cucumber, lemon and ginger in a blender.
 2. Blend on high for about a minute, until completely liquid, then pour into two tall glasses.
-
-## Tips
-
-- It keeps in a sealed jar in the fridge for 3–4 days; it separates as it stands, so shake it before drinking.
-- A cored apple blended in adds sweetness when FODMAPs are not a concern.
+3. It keeps in a sealed jar in the fridge for 3–4 days; it separates as it stands, so shake it before drinking.
+4. A cored apple blended in adds sweetness when FODMAPs are not a concern.

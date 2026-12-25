@@ -260,8 +260,5 @@ createdAt: "2026-12-22"
 5. Take the pan off the heat, sprinkle in the sweet paprika, the ground caraway and the freshly ground black pepper. Stir quickly, then add a little (about 50 ml) of the vegetable stock so the paprika doesn't burn.
 6. Return to the heat, add the drained eggplant cubes and toss them well in the paprika base, then pour in the rest of the stock. Simmer covered over low heat for 15–20 minutes until the eggplant is meltingly soft but not falling apart and a thick, silky sauce has formed. Add a little more salt if needed.
 7. Serve hot with whole-wheat nokedli or crusty whole-grain sourdough bread, topped with a spoonful of cold plant-based sour cream and plenty of finely chopped fresh parsley.
-
-## Tips
-
-- There is no need to peel the eggplant: the skin gives the stew a pleasant texture and keeps the cubes from falling apart during the slow simmer.
-- For an even richer flavour, cook a pinch of smoked paprika or a slice of hot pepper into the base.
+8. There is no need to peel the eggplant: the skin gives the stew a pleasant texture and keeps the cubes from falling apart during the slow simmer.
+9. For an even richer flavour, cook a pinch of smoked paprika or a slice of hot pepper into the base.

@@ -202,9 +202,6 @@ createdAt: "2026-12-22"
 2. Heat the olive oil in a saucepan over a medium heat and sauté the onion until translucent. Turn the heat down, add the garlic and stir for 1 minute.
 3. Add the spinach, stir well and steam under a lid for 1 minute. Remove the lid, stir and cook for another minute. Coarsely blend the spinach with a stick blender (it should not be a smooth purée). Add the eggs and breadcrumbs, mix well and heat everything through for 1 minute.
 4. Finally, season with salt and freshly ground black pepper and stir well.
-
-## Tips
-
-- Soak the spinach in plenty of cold water in a deep bowl so the sand and soil settle at the bottom. Change the water several times.
-- Cook the spinach only briefly: long cooking turns its bright green colour grey.
-- If you're not serving it at once, stir in about 80 ml plant-based cooking cream to keep it bright green. Just bring it to the boil and take it off the heat.
+5. Soak the spinach in plenty of cold water in a deep bowl so the sand and soil settle at the bottom. Change the water several times.
+6. Cook the spinach only briefly: long cooking turns its bright green colour grey.
+7. If you're not serving it at once, stir in about 80 ml plant-based cooking cream to keep it bright green. Just bring it to the boil and take it off the heat.

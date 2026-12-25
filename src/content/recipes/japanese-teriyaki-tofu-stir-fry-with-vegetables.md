@@ -293,8 +293,5 @@ createdAt: "2026-12-22"
 4. Heat 1 tablespoon of the sunflower oil in a hot wok or deep frying pan. Add the tofu cubes and fry over high heat for 4–5 minutes, turning now and then, until golden and crisp on all sides. Lift out onto a plate.
 5. Pour the remaining 1 tablespoon of oil into the wok. Add the chopped garlic and ginger and fry for 30 seconds until fragrant. Add the carrot, pepper, shiitake and the white parts of the spring onions and stir-fry over high heat for 2–3 minutes, tossing constantly, so the vegetables stay crunchy. Finally add the sugar snap peas and stir for another half minute.
 6. Pour the teriyaki sauce over the vegetables, then return the crisp tofu. Simmer for 1–2 minutes until the sauce thickens and coats everything in a glossy glaze. Serve straight away, sprinkled with toasted sesame seeds and the spring onion greens.
-
-## Tips
-
-- Do not overcrowd the pan when frying the tofu, so every cube gets a crisp golden crust.
-- Serve with steamed brown jasmine rice.
+7. Do not overcrowd the pan when frying the tofu, so every cube gets a crisp golden crust.
+8. Serve with steamed brown jasmine rice.

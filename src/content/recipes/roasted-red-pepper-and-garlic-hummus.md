@@ -231,7 +231,4 @@ createdAt: "2026-12-22"
 4. Drain the chickpeas (keep the liquid) and put them in the blender with the other ingredients. Season with salt and pepper and add about 4-5 tablespoons of the reserved chickpea liquid.
 5. Blend everything until completely smooth and creamy. If it seems too thick, add a little more chickpea liquid.
 6. Serve the hummus as a cold starter with a fresh salad and crusty bread, or as a dip with fresh carrot and celery sticks.
-
-## Tips
-
-- For an even silkier texture, you can remove the skins of the chickpeas before blending.
+7. For an even silkier texture, you can remove the skins of the chickpeas before blending.

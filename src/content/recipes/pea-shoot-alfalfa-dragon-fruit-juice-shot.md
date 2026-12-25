@@ -168,7 +168,4 @@ updatedAt: "2026-12-22"
 
 1. Juice the ingredients one at a time in the order listed.
 2. Pour into a small glass and drink.
-
-## Tips
-
-- Grapefruit can replace the dragon fruit, and any sprouts or microgreens (broccoli, clover, sunflower) can replace the pea shoots or alfalfa; radish or mustard sprouts make it very spicy.
+3. Grapefruit can replace the dragon fruit, and any sprouts or microgreens (broccoli, clover, sunflower) can replace the pea shoots or alfalfa; radish or mustard sprouts make it very spicy.

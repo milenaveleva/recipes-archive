@@ -226,7 +226,4 @@ createdAt: "2026-12-22"
 3. Trim the enoki at the base before it goes into the pan, keeping the strands together. Fry the mushrooms and pak choi for only 1–2 minutes, then take them out of the pan. Turn the heat to the minimum, add the cooked soba noodles and toss.
 4. Return the pak choi to the noodles and mix. Divide the noodles between bowls and pour over the vegetable broth, heated separately. Season with salt if you like.
 5. Top the soup with the halved eggs and the enoki mushrooms. Garnish with fresh herbs or chilli flakes if you like.
-
-## Tips
-
-- Soba noodles are made from buckwheat, which gives the soup a distinctive nutty flavour. Take care not to overcook them.
+6. Soba noodles are made from buckwheat, which gives the soup a distinctive nutty flavour. Take care not to overcook them.

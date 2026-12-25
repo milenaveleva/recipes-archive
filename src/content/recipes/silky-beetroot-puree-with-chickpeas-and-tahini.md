@@ -211,8 +211,5 @@ createdAt: "2026-12-22"
 2. Preheat the oven to 180 °C.
 3. Wash and dry the beetroot and place it on a piece of foil large enough to wrap it comfortably. Drizzle with 1 tablespoon of olive oil and add the thyme and 1 garlic clove. Wrap tightly and roast in the oven for about 35–60 minutes, until the beetroot is completely tender. Leave to cool after roasting.
 4. Peel the cooled beetroot and cut it into 1 cm cubes. Put it in a blender with the chickpeas and their cooking water, the salt, tahini, the remaining garlic clove, the remaining olive oil and the lemon juice. Blend for about 2 minutes until completely silky. For an even finer texture, pass it through a fine sieve.
-
-## Tips
-
-- Roasted beetroot tastes much more intense than boiled, so it is worth taking the time to roast it. With larger beetroots the roasting time can be up to an hour.
-- To serve, drizzle with extra virgin olive oil and garnish with fresh radish or sesame seeds.
+5. Roasted beetroot tastes much more intense than boiled, so it is worth taking the time to roast it. With larger beetroots the roasting time can be up to an hour.
+6. To serve, drizzle with extra virgin olive oil and garnish with fresh radish or sesame seeds.

@@ -246,8 +246,5 @@ createdAt: "2026-12-22"
 3. While the fish bakes, make the couscous: put it in a medium bowl with the chilli powder, the orange zest, the rest of the orange juice, salt and pepper. Pour over the boiling water, cover and leave to stand for 10 minutes.
 4. In a smaller bowl, slice the cucumber into half-moons and the red onion thinly. Drizzle with the white wine vinegar, season with salt and pepper, and leave for 10 minutes.
 5. Finally, fold the cucumber and onion into the couscous and serve with the baked salmon.
-
-## Tips
-
-- Do not overbake the salmon so it stays juicy: it is done when the flesh separates easily into flakes.
-- Fluff the couscous with a fork before mixing in the vegetables.
+6. Do not overbake the salmon so it stays juicy: it is done when the flesh separates easily into flakes.
+7. Fluff the couscous with a fork before mixing in the vegetables.

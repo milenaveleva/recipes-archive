@@ -206,7 +206,4 @@ createdAt: "2026-12-22"
 4. In a heavy-based saucepan, stir the honey, vanilla and lemon zest into the oat milk. Add the rice and cook over low heat until it has absorbed most of the liquid; it should stay just firm and creamy. Leave the cooked rice to cool.
 5. Separate the eggs. Whisk the whites with a pinch of salt to stiff peaks. Mix the yolks into the cooled rice together with the orange zest, the raisins and the orange juice. Finally fold in the egg whites gently.
 6. Pour into the prepared tin and bake in an oven preheated to 170 °C for about 50 minutes. Serve warm or cold.
-
-## Tips
-
-- Decorate with fresh orange slices before serving.
+7. Decorate with fresh orange slices before serving.

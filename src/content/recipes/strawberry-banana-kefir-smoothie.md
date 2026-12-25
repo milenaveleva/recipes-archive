@@ -177,7 +177,4 @@ createdAt: "2026-12-22"
 
 1. Put all the ingredients in a blender and blend until smooth.
 2. The smoothie keeps in a sealed container in the fridge for up to 2 days.
-
-## Tips
-
-- For an even more refreshing drink, use about 8 ice cubes in place of the water.
+3. For an even more refreshing drink, use about 8 ice cubes in place of the water.

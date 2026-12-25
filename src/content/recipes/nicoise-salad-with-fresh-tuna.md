@@ -288,7 +288,4 @@ createdAt: "2026-12-22"
 5. Halve the cherry tomatoes, cut the pepper and cucumber into bite-sized pieces, and slice the onion thinly.
 6. For the dressing, whisk the remaining olive oil, the mustard, lemon juice, salt and pepper thoroughly in a small bowl.
 7. Arrange the potatoes, green beans, fresh vegetables, olives, capers and anchovies in a large bowl. Drizzle with the dressing and toss gently, then lay the tuna slices and egg wedges on top. Serve immediately.
-
-## Tips
-
-- Do not overcook the tuna or it will dry out. A Niçoise salad is at its best when the centre of the fish stays nicely pink.
+8. Do not overcook the tuna or it will dry out. A Niçoise salad is at its best when the centre of the fish stays nicely pink.

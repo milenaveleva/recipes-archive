@@ -252,8 +252,5 @@ createdAt: "2026-11-14"
 5. **Seasoning and serving:** Turn the heat to the lowest setting. Slowly stir the soup in a circle with a wooden spoon to create a whirl and drizzle in the beaten egg in a thin stream, so that beautiful, delicate egg ribbons form in the soup.
 6. Turn off the heat. Season the soup with the rice vinegar, ground white pepper and the toasted sesame oil. Taste and adjust the sourness or heat as needed.
 7. Ladle the hot soup into deep bowls and sprinkle the reserved fresh green spring onion rings on top. Serve immediately.
-
-## Tips
-
-- If you want an even spicier flavour, drip a little chilli oil on top of the soup when serving.
-- White pepper gives the soup its authentic, characteristic heat; add it to taste.
+8. If you want an even spicier flavour, drip a little chilli oil on top of the soup when serving.
+9. White pepper gives the soup its authentic, characteristic heat; add it to taste.

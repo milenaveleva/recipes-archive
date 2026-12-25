@@ -290,8 +290,5 @@ createdAt: "2026-12-22"
 5. In a large salad bowl, mix the drained beans with the sliced red onion and half the fresh herbs. Pour over the tahini dressing and toss gently so the creamy sauce coats the beans evenly.
 6. Leave the salad to stand at room temperature for 10–15 minutes so the beans soak up the spices and the lemon.
 7. Before serving, crumble the feta over the top and scatter with the toasted walnuts, the crunchy pomegranate seeds and the remaining fresh herbs. Serve as a filling main course on its own or with warm whole-wheat pita.
-
-## Tips
-
-- Let the salad stand for at least 15 minutes before serving so the beans fully absorb the flavours. It keeps fresh and tasty in a closed container in the fridge for up to 2 days.
-- For an even more Middle Eastern flavour, sprinkle with a pinch of sumac or za'atar when serving.
+8. Let the salad stand for at least 15 minutes before serving so the beans fully absorb the flavours. It keeps fresh and tasty in a closed container in the fridge for up to 2 days.
+9. For an even more Middle Eastern flavour, sprinkle with a pinch of sumac or za'atar when serving.

@@ -151,7 +151,4 @@ updatedAt: "2026-12-22"
 
 1. Run the apples, celery and ginger through a juicer.
 2. Stir in the cinnamon, if using, and serve straight away.
-
-## Tips
-
-- Use up to 6 celery stalks and a 5 cm piece of ginger for a less sweet, spicier juice.
+3. Use up to 6 celery stalks and a 5 cm piece of ginger for a less sweet, spicier juice.

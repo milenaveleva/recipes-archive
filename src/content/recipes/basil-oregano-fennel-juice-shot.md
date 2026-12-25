@@ -178,8 +178,5 @@ updatedAt: "2026-12-22"
 
 1. Feed the basil, oregano, rosemary, ginger, radishes and fennel through a juicer one after another.
 2. Pour into a small glass and drink straight away.
-
-## Tips
-
-- Use only the rosemary leaves if the stems are woody.
-- The lower fennel stalk can go through the juicer with the bulb; leave out the fronds.
+3. Use only the rosemary leaves if the stems are woody.
+4. The lower fennel stalk can go through the juicer with the bulb; leave out the fronds.

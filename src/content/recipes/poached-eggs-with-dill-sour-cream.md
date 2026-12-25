@@ -222,7 +222,4 @@ createdAt: "2026-11-14"
 2. In a small frying pan over low heat, warm the olive oil, stir in the sweet paprika, then take off the heat so the paprika doesn't burn and stays pleasantly aromatic.
 3. **Poaching the eggs and serving:** Bring water to the boil in a pot, then reduce to a simmer. Add the 10% vinegar and a pinch of salt. Crack the eggs one by one into a small bowl, create a whirlpool in the simmering water with a spoon and slide the egg into the centre. Cook gently for 3-3.5 minutes until the white sets but the yolk stays runny, then lift out carefully with a slotted spoon and drain.
 4. Place the warm poached eggs (2 per serving) on the chilled or room-temperature dill plant-based sour cream. Drizzle with the golden paprika oil and serve immediately with slices of freshly toasted crisp sourdough bread.
-
-## Tips
-
-- Take the plant-based sour cream out of the fridge half an hour earlier so it is at room temperature, giving a pleasantly gentle temperature contrast with the warm eggs.
+5. Take the plant-based sour cream out of the fridge half an hour earlier so it is at room temperature, giving a pleasantly gentle temperature contrast with the warm eggs.

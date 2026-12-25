@@ -248,9 +248,6 @@ createdAt: "2026-11-14"
 5. Check the consistency and adjust to your liking with broth and coconut milk.
 6. Only then season with salt, lime juice and honey.
 7. Serve with toasted pumpkin seeds, pumpkin seed oil and fresh herbs.
-
-## Tips
-
-- Roasting the squash in the oven beforehand gives a deeper, sweeter soup.
-- The chili is optional, but if you remove the seeds and membranes it will barely be hot.
-- Other plant milks can be used, but coconut goes very well with squash.
+8. Roasting the squash in the oven beforehand gives a deeper, sweeter soup.
+9. The chili is optional, but if you remove the seeds and membranes it will barely be hot.
+10. Other plant milks can be used, but coconut goes very well with squash.

@@ -238,7 +238,4 @@ createdAt: "2026-12-22"
 6. Lay one nori sheet on a chopping board with one corner pointing towards you (diamond shape). Shape half of the rice into a square in the middle, then layer the filling on top: first the Greek yogurt, then the spinach leaves, the omelette, the cucumber, the corn and the carrot. Close with the remaining rice.
 7. Cut a square from the second nori sheet just large enough to cover the filling and lay it on top of the rice. Brush the edges of the large bottom sheet with a little rice vinegar, then fold the four corners tightly over the sandwich.
 8. Chill the finished sandwich for at least 15 minutes so the nori softens and the sandwich firms up, then cut in half with a sharp knife and serve.
-
-## Tips
-
-- Wrap the sandwich tightly in cling film before cutting it in half: the layers stay perfectly together along the cut, and it is easy to take with you.
+9. Wrap the sandwich tightly in cling film before cutting it in half: the layers stay perfectly together along the cut, and it is easy to take with you.

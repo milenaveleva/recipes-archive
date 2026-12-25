@@ -236,8 +236,5 @@ createdAt: "2026-12-22"
 6. Lift the hot spaghetti straight into the pan with the asparagus. Add about half a mug of the reserved pasta water, the rest of the olive oil, the lemon zest and 1 tablespoon of lemon juice.
 7. Turn off the heat and sprinkle in half the grated Parmesan. Toss quickly until the oil, pasta water and cheese form a glossy, creamy emulsion on the spaghetti. Add a little more pasta water if needed.
 8. Serve in deep plates, topped with the remaining Parmesan and a little more lemon zest. Serve hot.
-
-## Tips
-
-- The secret of a creamy Italian pasta sauce is tossing the starchy pasta water with the fat and cheese over low heat or with the heat already off.
-- Pan-roasting the asparagus raw, without blanching it first, gives a much more intense, caramelised flavour.
+9. The secret of a creamy Italian pasta sauce is tossing the starchy pasta water with the fat and cheese over low heat or with the heat already off.
+10. Pan-roasting the asparagus raw, without blanching it first, gives a much more intense, caramelised flavour.

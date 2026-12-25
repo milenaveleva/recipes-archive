@@ -280,8 +280,5 @@ createdAt: "2026-12-22"
 6. Pour in the hot vegetable broth, add the rinsed white beans and the fresh thyme sprigs, and season with salt and freshly ground black pepper. Bring to the boil, then cover and simmer gently over low heat for 15 minutes, so the flavours come together and the beans thicken the soup.
 7. Remove the thyme sprigs, taste and adjust the seasoning. Meanwhile slice the baguette and toast it golden in a frying pan or the oven.
 8. Ladle the steaming soup into deep plates, sprinkle with freshly chopped parsley and serve with the crisp toasted baguette slices.
-
-## Tips
-
-- Do not move the mushrooms too much in the first few minutes: that is how they get the caramelised crust behind the soup's deep umami flavour.
-- For a silkier, thicker soup, mash about a fifth of the beans against the side of the pan with a fork at the end of cooking.
+9. Do not move the mushrooms too much in the first few minutes: that is how they get the caramelised crust behind the soup's deep umami flavour.
+10. For a silkier, thicker soup, mash about a fifth of the beans against the side of the pan with a fork at the end of cooking.

@@ -170,7 +170,4 @@ createdAt: "2026-12-22"
 3. Add the cocoa powder, the honey and the melted chocolate to the whipped coconut milk. Keep whisking on the lowest setting for another 3-4 minutes, until the cream is smooth and silky.
 4. Get 3 glasses of about 200 ml ready. Put a layer of fresh raspberries in the bottom (keep a few back for decoration), then divide the chocolate mousse among them. Chill in the fridge for at least 2 hours so the mousse sets properly.
 5. Before serving, decorate with the reserved raspberries.
-
-## Tips
-
-- Always chill the coconut milk thoroughly before use, because only then can it be whipped stiff. For the best result, use a high-fat canned coconut milk.
+6. Always chill the coconut milk thoroughly before use, because only then can it be whipped stiff. For the best result, use a high-fat canned coconut milk.

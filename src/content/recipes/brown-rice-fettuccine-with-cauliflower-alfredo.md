@@ -209,7 +209,4 @@ updatedAt: "2026-12-22"
 2. Cook the onion in a small dry pan for 2–3 minutes until translucent, then add the garlic and cook for 2 minutes more.
 3. Blend the cauliflower, onion and garlic with the almond milk, lemon juice, salt and pepper until smooth.
 4. Boil the fettuccine in salted water until al dente and drain. Toss with the sauce and serve topped with parsley and a little more black pepper.
-
-## Tips
-
-- Lentil or chickpea pasta, or zucchini or sweet potato noodles, all work in place of the fettuccine.
+5. Lentil or chickpea pasta, or zucchini or sweet potato noodles, all work in place of the fettuccine.

@@ -188,7 +188,4 @@ createdAt: "2026-12-22"
 2. Put the dough in the fridge to rest for about 20 minutes. This lets the psyllium swell and the dough come together.
 3. After resting, shape 6 rolls of equal size. Tip: wet your hands with water before shaping, so the dough does not stick to your palms.
 4. Place the rolls on a baking tray lined with baking paper and bake in an oven preheated to 180 °C for about 40 minutes, until golden brown.
-
-## Tips
-
-- Serve the rolls with fresh vegetables or cream cheese, or use them as a base for sandwiches.
+5. Serve the rolls with fresh vegetables or cream cheese, or use them as a base for sandwiches.

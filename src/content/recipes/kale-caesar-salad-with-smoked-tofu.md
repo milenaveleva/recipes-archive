@@ -264,8 +264,5 @@ createdAt: "2026-12-22"
 2. Put the kale in a large bowl with a spoonful of the dressing and squeeze and rub it with your hands until the leaves darken, soften and shrink to roughly half their volume.
 3. Warm the olive oil in a non-stick frying pan over a medium heat and fry the tofu cubes for 3–4 minutes, turning once or twice, until golden and hot.
 4. Toss the kale with the rest of the dressing, scatter the tofu and vegan parmesan on top and serve.
-
-## Tips
-
-- Smoked tofu is already cooked, so you can skip the frying and add it straight from the pack.
-- For crunch, top with a few whole-grain croutons just before serving.
+5. Smoked tofu is already cooked, so you can skip the frying and add it straight from the pack.
+6. For crunch, top with a few whole-grain croutons just before serving.

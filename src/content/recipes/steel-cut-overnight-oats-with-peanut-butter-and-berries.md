@@ -219,7 +219,4 @@ createdAt: "2026-12-22"
 2. Whisk in the peanut butter, flaxseed, honey, vanilla and cinnamon.
 3. Divide between three 500 ml jars and top each with the strawberries.
 4. Close the jars and refrigerate overnight. Eat them cold, or warm a jar's contents gently with a splash of water, loosening with a little more almond milk if needed.
-
-## Tips
-
-- The jars keep in the fridge for up to 5 days.
+5. The jars keep in the fridge for up to 5 days.

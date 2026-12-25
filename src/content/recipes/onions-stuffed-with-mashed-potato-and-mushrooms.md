@@ -233,7 +233,4 @@ updatedAt: "2026-12-22"
 3. Steam the potatoes in a covered wide pan with about 2–3 cm of boiling water for 15–20 minutes until tender, stirring now and then and topping up the water if it runs low. Process with 1 tsp oil and the rosemary until smooth.
 4. Cook the mushrooms and garlic in the remaining oil until tender and juicy, adding a splash of water if they stick. Set 1 cup aside, then process the rest with the salt, poultry seasoning and 2 cups of the scooped-out onion until roughly chopped together.
 5. Fill the onion cups with alternating layers of mushroom mixture and mashed potato. Top with the reserved mushrooms and the pine nuts and serve.
-
-## Tips
-
-- The leftover onion centres keep in the fridge for a few days for soups and sauces.
+6. The leftover onion centres keep in the fridge for a few days for soups and sauces.

@@ -254,8 +254,5 @@ createdAt: "2026-12-22"
 7. Cut the roll in half lengthways with a sharp knife so the cut faces point up, then braid the two strands tightly over each other. Press the ends together gently and tuck them underneath.
 8. Put the braided babka in a tray or loaf tin lined with baking paper. Cover and leave to rise for another 20 minutes.
 9. Brush the top with the remaining beaten egg and bake in an oven preheated to 180 °C (top and bottom heat) for 35–40 minutes until cooked through and golden. Let it cool in the tin until lukewarm before slicing.
-
-## Tips
-
-- The potato dough stays especially soft for days; before eating, it is worth refreshing slices for a few minutes in the oven or toaster.
-- You can add a crushed garlic clove or a pinch of smoked paprika to the quark filling for a stronger flavour.
+10. The potato dough stays especially soft for days; before eating, it is worth refreshing slices for a few minutes in the oven or toaster.
+11. You can add a crushed garlic clove or a pinch of smoked paprika to the quark filling for a stronger flavour.

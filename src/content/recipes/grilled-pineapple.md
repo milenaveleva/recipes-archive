@@ -145,7 +145,4 @@ createdAt: "2026-12-22"
 
 1. Peel the pineapple and cut it into slices of even thickness. Remove the hard core with a round cutter.
 2. Brush the pineapple rings all over with the honey, then grill on both sides until golden brown.
-
-## Tips
-
-- Serve with cold vanilla ice cream.
+3. Serve with cold vanilla ice cream.

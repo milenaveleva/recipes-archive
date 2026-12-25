@@ -205,7 +205,4 @@ createdAt: "2026-12-22"
 2. Slice the garlic and the chillies thinly and pick the thyme into smaller sprigs.
 3. Rinse the razor clams thoroughly under cold running water. Check that each one is closed; discard any that are open and do not close when touched. Pat the clams dry, then lay them on a baking tray lined with baking paper. Drizzle with olive oil and scatter over the garlic, chilli and thyme.
 4. Roast until all the clams have opened, which takes about 5 minutes. Transfer the clams to plates, spoon over the seasoned juices from the tray, then squeeze over fresh lemon juice and add a little more olive oil. Serve with toasted sourdough bread.
-
-## Tips
-
-- Razor clams cook very quickly, so take care not to overcook them or they turn chewy. As soon as they open, they are done!
+5. Razor clams cook very quickly, so take care not to overcook them or they turn chewy. As soon as they open, they are done!

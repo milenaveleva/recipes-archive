@@ -248,7 +248,4 @@ createdAt: "2026-12-22"
 2. Finely chop the onion, the chives and the capers. Open the can of tuna and drain off the liquid.
 3. Put all the ingredients except the eggs into a bowl, keeping back a little chives for the top, and mix well. Season to taste with salt and pepper. Slice the baguettes and spread the slices with the cream.
 4. Garnish with sliced hard-boiled egg and fresh chives.
-
-## Tips
-
-- For a stronger flavour, use red onion in place of the brown onion.
+5. For a stronger flavour, use red onion in place of the brown onion.

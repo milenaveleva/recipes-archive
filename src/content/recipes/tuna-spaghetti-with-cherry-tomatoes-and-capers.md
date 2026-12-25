@@ -247,8 +247,5 @@ createdAt: "2026-12-22"
 2. Prepare the other ingredients: peel the garlic and slice it thinly. Halve the cherry tomatoes. Finely chop the shallot and the anchovy fillets.
 3. Pour the olive oil into a cold frying pan and add the garlic, shallot and chopped anchovies. Heat to medium and cook until the shallot is translucent. Pour in the reserved cooking water and take the pan off the heat.
 4. Add the thyme, capers and drained tuna to the sauce and mix well. Toss in the cooked pasta and the grated Parmesan. Finally add the halved tomatoes and the lemon juice and mix gently once more. Serve hot.
-
-## Tips
-
-- The pasta water makes the sauce silkier and helps it cling to the spaghetti.
-- If you like heat, add a few chilli flakes with the garlic.
+5. The pasta water makes the sauce silkier and helps it cling to the spaghetti.
+6. If you like heat, add a few chilli flakes with the garlic.

@@ -177,7 +177,4 @@ createdAt: "2026-12-22"
 2. Cook for 15 minutes, stirring now and then; turn the heat down a notch if it boils too hard, but keep it bubbling.
 3. Uncover, whisk in the vanilla and cinnamon and simmer for another 5–7 minutes, until most of the liquid has gone and the grains still have a little bite.
 4. Divide between four bowls and add your toppings, such as fresh fruit and chopped nuts or seeds.
-
-## Tips
-
-- It keeps for 3–4 days in the fridge. Reheat a portion in a small pan with a generous splash of water, adding more as it thickens.
+5. It keeps for 3–4 days in the fridge. Reheat a portion in a small pan with a generous splash of water, adding more as it thickens.

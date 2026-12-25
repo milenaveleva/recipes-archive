@@ -205,7 +205,4 @@ updatedAt: "2026-12-22"
 
 1. Put everything in a blender and blend until smooth.
 2. Drink straight away.
-
-## Tips
-
-- Coconut water or plain water in place of the almond milk makes it fat-free.
+3. Coconut water or plain water in place of the almond milk makes it fat-free.

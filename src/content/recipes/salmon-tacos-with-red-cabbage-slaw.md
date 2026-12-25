@@ -267,7 +267,4 @@ createdAt: "2026-12-22"
 4. Heat a pan and sear the salmon cubes until golden and juicy on all sides.
 5. Warm the small tortillas on both sides in a dry pan. Spread them with the rest of the yogurt dip, pile on the red cabbage slaw and divide the seared salmon between them.
 6. Sprinkle with the sweetcorn, sliced chilli and fresh coriander leaves, finish with a squeeze of fresh lime juice and serve straight away.
-
-## Tips
-
-- You can also thread the salmon onto skewers and cook it on an outdoor or contact grill for an even smokier flavour.
+7. You can also thread the salmon onto skewers and cook it on an outdoor or contact grill for an even smokier flavour.

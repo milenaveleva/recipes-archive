@@ -277,7 +277,4 @@ updatedAt: "2026-12-22"
 4. While the waffles cook, stir the tomato paste, oregano, thyme, honey and water together.
 5. Brown the mushrooms in a dry non-stick skillet over medium-high heat for 5 to 6 minutes, adding a splash of water if they stick.
 6. Spread the sauce over the waffles and top with the mushrooms, red pepper, red onion and basil.
-
-## Tips
-
-- Fresh oregano leaves can replace or join the basil.
+7. Fresh oregano leaves can replace or join the basil.

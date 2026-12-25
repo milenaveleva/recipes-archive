@@ -208,7 +208,4 @@ createdAt: "2026-12-22"
 1. Preheat the oven to 180 °C. Lightly oil a small cake tin about 20 cm across, or a loaf tin.
 2. In a large bowl mix the brown rice flour, the honey, the vanilla and a pinch of salt. Pour in the soy milk, the oil and the hot water. Stir everything thoroughly until smooth.
 3. Pour the batter into the prepared tin, scatter the flaked almonds on top and bake for 40–45 minutes until golden. Check with a skewer: if a toothpick comes out clean, the cake is done.
-
-## Tips
-
-- Serve with fresh berries or a scoop of vegan vanilla ice cream for a fuller treat.
+4. Serve with fresh berries or a scoop of vegan vanilla ice cream for a fuller treat.

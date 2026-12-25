@@ -167,7 +167,4 @@ updatedAt: "2026-12-22"
 1. Spread the diced melon out on a plate or platter.
 2. In a small bowl, whisk the spirulina, honey, coconut water and lemon juice until the sauce is an even green.
 3. Serve the melon straight away with the dip on the side.
-
-## Tips
-
-- Honeydew, or a mix of honeydew and watermelon, works just as well.
+4. Honeydew, or a mix of honeydew and watermelon, works just as well.

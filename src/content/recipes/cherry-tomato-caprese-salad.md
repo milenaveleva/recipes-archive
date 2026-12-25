@@ -174,8 +174,5 @@ createdAt: "2026-12-22"
 1. Halve or slice the tomatoes and spread them over a serving plate or bowl.
 2. Scatter the bocconcini and basil on top, season with salt and pepper and toss lightly.
 3. Right before serving, drizzle with the olive oil and balsamic vinegar.
-
-## Tips
-
-- A mix of tomato colours makes it look especially good.
-- Piled onto toast it makes a quick lunch.
+4. A mix of tomato colours makes it look especially good.
+5. Piled onto toast it makes a quick lunch.

@@ -181,8 +181,5 @@ createdAt: "2026-12-22"
 1. Put the pumpkin in a saucepan with 2 tablespoons of water and a little of the salt, cover and cook over a medium heat for 15–20 minutes, stirring now and then and adding a splash more water if it starts to catch, until very soft. Let it cool.
 2. Blend the pumpkin with the tahini, oil, cumin and the rest of the salt until smooth; a fork or whisk will do if the pumpkin is soft enough.
 3. Spoon into a bowl, stir in the yogurt and lemon juice and adjust the seasoning.
-
-## Tips
-
-- Toasted sunflower or pumpkin seeds on top add crunch.
-- Serve with carrot and cucumber sticks, or spread it in sandwiches.
+4. Toasted sunflower or pumpkin seeds on top add crunch.
+5. Serve with carrot and cucumber sticks, or spread it in sandwiches.

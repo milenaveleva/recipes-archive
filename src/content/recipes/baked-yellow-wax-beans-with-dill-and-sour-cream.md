@@ -268,8 +268,5 @@ createdAt: "2026-12-22"
 5. Grease an ovenproof dish and sprinkle it with breadcrumbs, then layer the ingredients: half of the beans at the bottom, then the cooked rice mixed with the onion, then half of the dill sour cream. Cover with the remaining beans.
 6. Pour the rest of the dill sour cream over the top, sprinkle with the grated trappista cheese and the remaining breadcrumbs and drizzle with the remaining olive oil.
 7. Bake in an oven preheated to 180 °C for 25–30 minutes, until the cheese is golden and crisp on top. Serve sprinkled with fresh dill.
-
-## Tips
-
-- Do not overcook the beans at the start so they keep a pleasant texture after baking.
-- For a richer flavour, replace part of the cheese with smoked trappista or gomolya cheese.
+8. Do not overcook the beans at the start so they keep a pleasant texture after baking.
+9. For a richer flavour, replace part of the cheese with smoked trappista or gomolya cheese.

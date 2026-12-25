@@ -223,7 +223,4 @@ createdAt: "2026-12-22"
 9. In a small bowl, beat the egg with 20 ml of cold water or oat milk. Brush the tops of the buns, sprinkle with sesame seeds and put them into the hot oven.
 10. Bake for 18–20 minutes, until the tops are deep golden brown, shiny and smooth. If they brown too quickly, cover them with foil.
 11. Let them cool completely on a rack. Then halve them, toast them and build your favourite homemade burger.
-
-## Tips
-
-- For buns of exactly the same size, weigh the dough pieces: each bun should be about 85–87 g.
+12. For buns of exactly the same size, weigh the dough pieces: each bun should be about 85–87 g.

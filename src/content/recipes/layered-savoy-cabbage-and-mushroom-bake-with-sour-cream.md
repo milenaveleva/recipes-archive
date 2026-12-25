@@ -278,8 +278,5 @@ createdAt: "2026-12-22"
 8. Grease an ovenproof dish thinly with the oil, then lay a third of the blanched cabbage leaves over the base. Spread over half of the mushroom and rice filling and drizzle with 2–3 tablespoons of the sour cream topping.
 9. Cover with the second third of the cabbage leaves, spread over the rest of the mushroom rice, then cover with the remaining cabbage. Spread the rest of the sour cream topping evenly over the top and sprinkle generously with the grated cheese.
 10. Bake in the oven at 180 °C for 30–35 minutes, until the bake is hot and bubbling and the cheese on top is crisp and golden. Rest for 10 minutes before slicing.
-
-## Tips
-
-- Season the cabbage blanching water with a little ground caraway: it adds a pleasant aroma and makes the cabbage easier to digest.
-- For a heartier, more rustic version, stir a little fried smoked tofu or roughly chopped toasted walnuts into the mushroom ragout.
+11. Season the cabbage blanching water with a little ground caraway: it adds a pleasant aroma and makes the cabbage easier to digest.
+12. For a heartier, more rustic version, stir a little fried smoked tofu or roughly chopped toasted walnuts into the mushroom ragout.

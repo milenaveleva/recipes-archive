@@ -159,7 +159,4 @@ createdAt: "2026-12-22"
 2. Pour the mixture into ice-lolly moulds and freeze for at least 4 hours, until fully set.
 3. Before serving, leave the lollies at room temperature for a few minutes, or hold the moulds briefly under lukewarm running water, so they come away easily.
 4. To make them more special, dip the lollies in melted white chocolate, or just drizzle a little over them, and sprinkle with crushed freeze-dried fruit.
-
-## Tips
-
-- Without lolly moulds, use empty yogurt pots and push in a wooden stick once the mixture is half frozen.
+5. Without lolly moulds, use empty yogurt pots and push in a wooden stick once the mixture is half frozen.

@@ -286,8 +286,5 @@ updatedAt: "2026-12-22"
 2. Whisk the coconut aminos, honey, garlic powder, onion powder, smoked paprika, mustard, lemon juice, salt and water together and pour over the carrots. Cover and leave to marinate for at least 30 minutes.
 3. Heat the oven to 215°C (420°F). Roast the covered dish for 30 minutes, then uncover and roast for 20 minutes more until the carrots are just tender.
 4. Tuck each carrot into a bun, add the toppings and serve straight away.
-
-## Tips
-
-- Vegetable broth can replace the water in the marinade.
-- Cilantro works in place of chives.
+5. Vegetable broth can replace the water in the marinade.
+6. Cilantro works in place of chives.

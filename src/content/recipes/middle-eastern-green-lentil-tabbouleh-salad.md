@@ -286,8 +286,5 @@ createdAt: "2026-11-14"
 4. In a small bowl, mix the freshly squeezed lemon juice, the finely crushed garlic, ground cumin, fine salt and ground black pepper. Drizzle in the extra virgin olive oil in a thin stream while whisking into a smooth emulsion.
 5. **Assembly and serving:** In a spacious mixing bowl, combine the cooled lentils, diced tomatoes, cucumber and spring onions. Pour over the lemon dressing and toss thoroughly. Finally add the generous amount of fresh parsley and mint and fold in gently.
 6. Serve the lentil tabbouleh on a large platter or in deep plates. Crumble the creamy feta on top and sprinkle with the golden pine nuts. Warm the pitas in a pan until soft, cut into wedges and serve alongside the salad.
-
-## Tips
-
-- The secret of lentil tabbouleh is lots of fresh herbs: fold the parsley and mint into the salad right before serving so they stay fresh, crisp and bright green.
-- If you like a more piquant flavour, sprinkle a pinch of sumac over the feta when serving!
+7. The secret of lentil tabbouleh is lots of fresh herbs: fold the parsley and mint into the salad right before serving so they stay fresh, crisp and bright green.
+8. If you like a more piquant flavour, sprinkle a pinch of sumac over the feta when serving!

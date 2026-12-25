@@ -155,7 +155,4 @@ createdAt: "2026-12-22"
 4. Heat a non-stick frying pan over a medium heat and cook the flatbreads for 2-3 minutes on each side until they puff up nicely and turn golden brown.
 5. Cover the finished flatbreads with a clean tea towel until serving so they stay soft.
 6. The flatbread goes perfectly with a beetroot dip. For extra flavour, knead a teaspoon of dried herbs or your favourite spices into the dough.
-
-## Tips
-
-- Serve fresh, while still warm and soft!
+7. Serve fresh, while still warm and soft!

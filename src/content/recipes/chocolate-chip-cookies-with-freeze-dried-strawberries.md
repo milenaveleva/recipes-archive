@@ -196,8 +196,5 @@ createdAt: "2026-12-22"
 9. Leave enough space between them, as they spread while baking.
 10. Bake for 8–10 minutes, until the edges are golden but the centres are still slightly soft.
 11. Leave the cookies on the tray for a few minutes to firm up, then move them to a rack. Decorate the tops with crumbled freeze-dried strawberries.
-
-## Tips
-
-- For an even more intense flavour, use good-quality dark chocolate with at least 70% cocoa.
-- Kept in an airtight box, the cookies stay fresh and soft for days.
+12. For an even more intense flavour, use good-quality dark chocolate with at least 70% cocoa.
+13. Kept in an airtight box, the cookies stay fresh and soft for days.

@@ -240,7 +240,4 @@ createdAt: "2026-12-22"
 3. Spread the tortilla pieces over the tray. Bake for 8–9 minutes, until crisp, stirring halfway so they brown evenly.
 4. While the tortillas bake, make the dip: peel and stone the avocado, cut it into small cubes and put it in a bowl. Crumble in the white cheese, add the sour cream, lime juice, salt and pepper and mix well. Roughly chop the coriander and set aside.
 5. Divide the baked tortilla pieces between plates. Grate the cheddar over the still-warm chips, spoon on the avocado dip and scatter with the sweetcorn, the cooked rinsed beans, the jalapeños and the fresh coriander. Serve straight away.
-
-## Tips
-
-- For an even creamier texture, mash the avocado with the cheese and sour cream with a fork.
+6. For an even creamier texture, mash the avocado with the cheese and sour cream with a fork.

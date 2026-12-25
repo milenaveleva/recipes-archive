@@ -263,8 +263,5 @@ createdAt: "2026-11-14"
 6. Reduce the heat, pour in the plant-based cooking cream and season with salt and pepper to taste. Simmer on low heat for 3–4 minutes until the sauce thickens slightly.
 7. Meanwhile, bring generously salted water to a boil in a large pot. Drop in the fresh homemade tagliatelle and cook for exactly 1–2 minutes. Drain, reserving a little of the cooking water.
 8. Lift the hot pasta straight into the pan with the mushroom sauce and toss with 40 g grated Grana Padano (if needed, add 2–3 tablespoons of cooking water for a silky emulsion). Serve immediately, sprinkled with the remaining grated cheese and finely chopped fresh parsley.
-
-## Tips
-
-- The cooking water from homemade pasta is rich in starch: if the sauce becomes too thick when tossing, a few tablespoons of pasta water will make it perfectly creamy and silky.
-- A mix of cremini, portobello, shiitake or oyster mushrooms gives the deepest, most aromatic umami flavour as the wild mushrooms.
+9. The cooking water from homemade pasta is rich in starch: if the sauce becomes too thick when tossing, a few tablespoons of pasta water will make it perfectly creamy and silky.
+10. A mix of cremini, portobello, shiitake or oyster mushrooms gives the deepest, most aromatic umami flavour as the wild mushrooms.

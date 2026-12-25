@@ -167,7 +167,4 @@ updatedAt: "2026-12-22"
 3. Slice the bananas: lengthwise into thick slices for one large trifle bowl, or into rounds for small glasses.
 4. Lay two overlapping layers of banana in the bowl, spread over a layer of mango purée, then a layer of blueberry spread. Repeat until everything is used.
 5. Top with the fresh blueberries and chill for a few hours or overnight, so the layers firm up.
-
-## Tips
-
-- It can be eaten right away, but it slices more neatly after a night in the fridge.
+6. It can be eaten right away, but it slices more neatly after a night in the fridge.

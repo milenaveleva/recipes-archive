@@ -203,9 +203,6 @@ createdAt: "2026-12-22"
 4. Preheat the oven to 250 °C. Dust a baking tray thinly with flour.
 5. Divide the rested dough in two and shape into loaves. Place them seam side up in floured proving baskets (or bowls) and leave to rise for another 50 minutes.
 6. Turn the risen loaves out onto the tray and put them into the preheated, steam-filled oven. After 3 minutes, open the door to let the excess steam escape, lower the temperature to 180 °C and bake the loaves for 35–40 minutes.
-
-## Tips
-
-- To steam the oven, spray water onto the oven walls with a plant mister until a cloud of steam forms, then put the tray in immediately.
-- The bread is done when it sounds hollow when tapped on the bottom.
-- The olive oil is drained off the onions; about 30 % stays on them. Each loaf cuts into about 12 slices.
+7. To steam the oven, spray water onto the oven walls with a plant mister until a cloud of steam forms, then put the tray in immediately.
+8. The bread is done when it sounds hollow when tapped on the bottom.
+9. The olive oil is drained off the onions; about 30 % stays on them. Each loaf cuts into about 12 slices.

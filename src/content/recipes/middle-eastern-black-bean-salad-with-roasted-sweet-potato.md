@@ -276,8 +276,5 @@ createdAt: "2026-12-22"
 5. In a small bowl, whisk the tahini with the freshly squeezed lemon juice, the crushed garlic, 2 tablespoons of olive oil, the remaining ½ teaspoon of cumin, ½ teaspoon of salt and 2–3 tablespoons of lukewarm water into a creamy, silky dressing.
 6. Rinse the black beans in a sieve under cold water and drain well. Put them in a large mixing bowl with the slightly cooled roasted sweet potato and the finely chopped parsley.
 7. Drizzle the salad with the creamy tahini dressing and toss gently, then crumble the feta over the top and sprinkle with the toasted pumpkin seeds.
-
-## Tips
-
-- The lemon juice may thicken the tahini at first, but a few tablespoons of lukewarm water make it perfectly creamy.
-- The salad is excellent warm or cold and packs well for the next day's lunch.
+8. The lemon juice may thicken the tahini at first, but a few tablespoons of lukewarm water make it perfectly creamy.
+9. The salad is excellent warm or cold and packs well for the next day's lunch.

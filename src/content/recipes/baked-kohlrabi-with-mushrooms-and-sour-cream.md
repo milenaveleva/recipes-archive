@@ -282,8 +282,5 @@ createdAt: "2026-12-22"
 8. In a small bowl, whisk the plant-based sour cream with the egg and a pinch of salt and pepper until smooth, then pour it evenly over the kohlrabi. Sprinkle with the grated cheese.
 9. Bake in the preheated oven for 35–40 minutes, until the cheese is golden and the sauce is gently bubbling.
 10. Let it rest for 10 minutes after it comes out of the oven so the layers set and slice neatly. Sprinkle with the reserved parsley before serving.
-
-## Tips
-
-- Rest it before slicing: 10–15 minutes is enough for the juices to settle and the layers to hold together.
-- Do not over-boil the kohlrabi; it keeps softening in the oven with the mushroom juices and sour cream.
+11. Rest it before slicing: 10–15 minutes is enough for the juices to settle and the layers to hold together.
+12. Do not over-boil the kohlrabi; it keeps softening in the oven with the mushroom juices and sour cream.

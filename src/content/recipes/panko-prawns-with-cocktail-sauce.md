@@ -279,7 +279,4 @@ updatedAt: "2026-12-22"
 2. Toss the prawns first in the cornstarch, then in the salted egg yolks, and finally in the panko. Fry them in hot oil until golden brown.
 3. For the sauce, mix the sour cream, Greek yogurt, ketchup, orange juice and 1 tablespoon of lemon juice. Season with salt and white pepper.
 4. Serve the prawns drizzled with lemon juice, with the chilled cocktail sauce.
-
-## Tips
-
-- For an even crispier result, make sure the oil is hot enough before you add the prawns.
+5. For an even crispier result, make sure the oil is hot enough before you add the prawns.

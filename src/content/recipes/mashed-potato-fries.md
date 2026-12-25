@@ -271,7 +271,4 @@ updatedAt: "2026-12-22"
 5. Turn the potato block out onto a board, cut it into thick fries and space them out on the sheet.
 6. Bake for 40 minutes, turn, and bake for another 20–30 minutes until crisp and browned all over.
 7. Whisk all the barbecue sauce ingredients until smooth and serve with the hot fries.
-
-## Tips
-
-- Homemade ketchup is a good alternative dip.
+8. Homemade ketchup is a good alternative dip.

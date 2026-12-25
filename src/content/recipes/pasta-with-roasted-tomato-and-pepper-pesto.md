@@ -236,7 +236,4 @@ createdAt: "2026-11-22"
 3. Meanwhile, cook the pasta: bring plenty of salted water to the boil in a large pot. When the water is boiling, add the whole-wheat pasta and cook for 14–15 minutes (or as stated on the packet) until al dente. Then drain.
 4. When the vegetables are roasted, take the tray out of the oven. Put the roasted vegetables in a tall blender jug, add the fresh parsley and purée completely smooth with a stick blender.
 5. Mix the resulting pesto with the cooked pasta. Divide into 4 portions and serve immediately.
-
-## Tips
-
-- When serving, you can sprinkle a little grated Parmesan or toasted pine nuts on top for an even more intense flavour.
+6. When serving, you can sprinkle a little grated Parmesan or toasted pine nuts on top for an even more intense flavour.

@@ -234,8 +234,5 @@ createdAt: "2026-11-14"
 4. Pour the seasoned plant-based sour cream and egg mixture evenly over the warm, sizzling vegetables in the pan. Reduce the heat to low and cover the pan with the lid. Cook like this for 8-10 minutes until the egg mixture sets on the bottom and sides but the top is still slightly wobbly.
 5. Sprinkle the grated Trappist cheese over the top, put the lid back on and cook for another 3-4 minutes until the cheese has completely melted and turned golden and soft. If you have an ovenproof pan, you can also brown the top under a grill preheated to 200 °C for 3 minutes.
 6. Before serving, sprinkle with the remaining fresh parsley. Let it rest in the pan for 2-3 minutes, then cut into cake-like wedges and serve with fresh crusty bread or pickles.
-
-## Tips
-
-- Any leftover vegetables work perfectly: carrot, root vegetables, broccoli, green beans or even zucchini add a fantastic flavour.
-- If you have a few leftover cooked vegetables or beans in the fridge, feel free to toss them into the pan along with the vegetables.
+7. Any leftover vegetables work perfectly: carrot, root vegetables, broccoli, green beans or even zucchini add a fantastic flavour.
+8. If you have a few leftover cooked vegetables or beans in the fridge, feel free to toss them into the pan along with the vegetables.

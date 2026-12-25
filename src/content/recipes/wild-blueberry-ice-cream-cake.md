@@ -270,9 +270,6 @@ updatedAt: "2026-12-22"
 4. For the blueberry layer, process the frozen bananas, wild blueberries, vanilla, coconut milk and honey until smooth, then spread it carefully over the vanilla layer.
 5. Freeze for at least 2–3 hours, until firm.
 6. Top with the fresh blueberries and a drizzle of honey if you like, then slice. Let the slices sit for a few minutes before eating so they soften slightly.
-
-## Tips
-
-- For a version with no added fat, use extra dried mulberries in place of the coconut and leave out the coconut milk.
-- Frozen blackberries or raspberries can replace the wild blueberries.
-- Almond milk can replace the coconut milk.
+7. For a version with no added fat, use extra dried mulberries in place of the coconut and leave out the coconut milk.
+8. Frozen blackberries or raspberries can replace the wild blueberries.
+9. Almond milk can replace the coconut milk.

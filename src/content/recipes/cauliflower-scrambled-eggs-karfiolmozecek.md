@@ -214,8 +214,5 @@ createdAt: "2026-12-22"
 2. Chop the onion finely. Crack the eggs into a bowl, beat them with the cream using a fork, and season with salt and freshly ground black pepper.
 3. Heat the olive oil in a frying pan over medium heat, add the onion and cook, stirring often, until translucent. Add the cauliflower, pour the egg mixture over it, turn the heat down and stir continuously until the eggs set.
 4. Serve with boiled potatoes sprinkled with fresh chives or parsley.
-
-## Tips
-
-- Salt the cauliflower cooking water well; it brings out the flavour of the vegetable.
-- The eggs cook quickly: do not overcook them in the pan so they stay juicy.
+5. Salt the cauliflower cooking water well; it brings out the flavour of the vegetable.
+6. The eggs cook quickly: do not overcook them in the pan so they stay juicy.

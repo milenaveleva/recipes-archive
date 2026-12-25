@@ -224,8 +224,5 @@ createdAt: "2026-12-22"
 2. Cut the cooled potatoes and the crunchy pickles into bite-sized rounds or cubes. Slice the red onion into thin half-moons and chop the dill finely.
 3. In a small bowl, stir the sour cream, Greek yogurt, Dijon mustard and olive oil until smooth. Season with salt and freshly ground black pepper, then stir in half of the chopped dill.
 4. In a large salad bowl, toss the potatoes, pickles and red onion with the creamy dressing. Sprinkle the rest of the dill on top and chill for 20–30 minutes before serving so the flavours come together.
-
-## Tips
-
-- For a sharper flavour, add 1–2 tablespoons of the pickle brine to the dressing.
-- Great on its own as a cool summer lunch, and an excellent side for grilled fish.
+5. For a sharper flavour, add 1–2 tablespoons of the pickle brine to the dressing.
+6. Great on its own as a cool summer lunch, and an excellent side for grilled fish.

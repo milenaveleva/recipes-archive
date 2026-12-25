@@ -197,7 +197,4 @@ createdAt: "2026-12-22"
 3. Once the dough has cooled, preheat the oven to 180–185 °C. Line a baking tray with baking paper.
 4. Work the egg into the cooled dough. Shape it into balls of about 27–30 g and place them on the tray. Bake in the preheated oven for 23–25 minutes, until golden.
 5. Leave the puffs to cool on the tray for at least 60 minutes. Serve cold or lukewarm.
-
-## Tips
-
-- The dough makes 16 puffs: 2 per serving.
+6. The dough makes 16 puffs: 2 per serving.

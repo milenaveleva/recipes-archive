@@ -279,8 +279,5 @@ createdAt: "2026-12-22"
 5. In a small bowl, whisk the crushed garlic, freshly squeezed lemon juice, extra virgin olive oil, ground cumin, salt and freshly ground black pepper into a silky dressing.
 6. Add the chopped vegetables and herbs to the beans and chickpeas, then pour over the spiced lemon dressing. Toss thoroughly so the flavours reach every bite.
 7. Lightly toast the pittas in a dry frying pan or toaster. Serve the hearty salad in deep bowls with the warm, crisp pitta on the side.
-
-## Tips
-
-- For a creamier salad, drizzle a tablespoon of silky tahini over the top when serving, or crumble over a little salty feta.
-- The salad can be made ahead: the flavours meld even more in the fridge. Let it come to room temperature before serving for the best flavour.
+8. For a creamier salad, drizzle a tablespoon of silky tahini over the top when serving, or crumble over a little salty feta.
+9. The salad can be made ahead: the flavours meld even more in the fridge. Let it come to room temperature before serving for the best flavour.

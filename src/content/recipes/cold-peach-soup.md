@@ -204,8 +204,5 @@ createdAt: "2026-12-22"
 4. Chill the soup in the fridge for at least 1–2 hours until really cold.
 5. Toast the flaked almonds in a dry frying pan over low heat for 1–2 minutes until golden, then leave to cool.
 6. Serve the chilled peach soup in deep plates or bowls, garnished with the reserved peach cubes, the toasted almonds and fresh mint leaves.
-
-## Tips
-
-- For an even more refreshing dish, add a few ice cubes to the soup just before serving.
-- It can also be made lactose-free with lactose-free yogurt.
+7. For an even more refreshing dish, add a few ice cubes to the soup just before serving.
+8. It can also be made lactose-free with lactose-free yogurt.

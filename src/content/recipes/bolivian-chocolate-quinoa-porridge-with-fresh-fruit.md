@@ -209,7 +209,4 @@ createdAt: "2026-12-22"
 2. As soon as the water boils, turn the heat down to medium, cover and cook for 13-15 minutes, stirring now and then, until the quinoa is completely soft. Meanwhile chop the dark chocolate roughly.
 3. When the porridge is ready, take it off the heat and stir in the chopped chocolate so it melts. Blend the porridge with a stick blender to the texture you like.
 4. Divide the porridge between two bowls and top with fresh fruit such as raspberries, blueberries or strawberries. Serve immediately.
-
-## Tips
-
-- Make it even more special with a little fresh mint or extra dark chocolate shavings on top.
+5. Make it even more special with a little fresh mint or extra dark chocolate shavings on top.

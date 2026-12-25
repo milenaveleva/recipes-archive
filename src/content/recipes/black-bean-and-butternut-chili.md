@@ -308,8 +308,5 @@ updatedAt: "2026-12-22"
 4. Stir in the chili powder, oregano, cumin, coriander, smoked paprika and cayenne and cook for 1–2 minutes until fragrant.
 5. Add the beans, tomatoes, tomato paste and water. Simmer, stirring now and then, for 30–35 minutes until the squash is tender, thinning with more water if needed. Season with salt.
 6. Ladle into bowls and top with cilantro, spring onion, avocado and a lime wedge.
-
-## Tips
-
-- Fresh tomatoes work too: peel about 550 g, dice them and simmer for 10 minutes before adding.
-- Serve with warm potato tortillas.
+7. Fresh tomatoes work too: peel about 550 g, dice them and simmer for 10 minutes before adding.
+8. Serve with warm potato tortillas.

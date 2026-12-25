@@ -246,7 +246,4 @@ createdAt: "2026-12-22"
 4. Pour in the apple juice and boil briskly for 3–4 minutes until it reduces and its aroma concentrates. Add the vegetable stock, bring to the boil, then cover and simmer gently for 15 minutes.
 5. Take the pan off the heat, add the plant cream and the remaining ½ tbsp olive oil, and blend with a stick blender until silky and smooth. Taste and adjust the seasoning with salt and pepper.
 6. Slice the baguette on the diagonal, drizzle with 1 tbsp olive oil and toast in a pan or the oven until crisp and golden. Ladle the hot soup into deep bowls, scatter with the reserved caramelised shallots and fresh thyme, and serve with the crisp baguette.
-
-## Tips
-
-- For a deeper fruity, caramel flavour, reduce the apple juice well before adding the cream.
+7. For a deeper fruity, caramel flavour, reduce the apple juice well before adding the cream.

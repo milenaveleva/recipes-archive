@@ -253,7 +253,4 @@ createdAt: "2026-12-22"
 4. Cook the vermicelli in the boiling water for about 3 minutes, or as the packet says, then drain and rinse well under cold water so the strands do not clump.
 5. While the tofu marinates, prepare the lettuce, bean sprouts, cucumber, mint and coriander.
 6. Divide the noodles, vegetables, herbs and tofu between four bowls and spoon 2–3 tbsp of the marinade over each.
-
-## Tips
-
-- No-cook noodle option: cover the vermicelli with just-boiled water from the kettle, put a lid on and leave for 10 minutes before rinsing.
+7. No-cook noodle option: cover the vermicelli with just-boiled water from the kettle, put a lid on and leave for 10 minutes before rinsing.

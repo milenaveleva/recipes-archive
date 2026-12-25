@@ -266,7 +266,4 @@ createdAt: "2026-12-22"
 4. Chop the remaining 100 g of cheese finely, add it to the dressing and pulse the blender just once, briefly, so the cheese keeps its texture. Stir in the pepper, mint and chives, then chill the dressing.
 5. Heat the olive oil in a frying pan over medium heat, add the croutons and toast them for 2 minutes.
 6. Clean the iceberg lettuce, cut out the core and cut it into eight wedges. To serve, put 2 wedges on each plate, drizzle generously with the dressing and sprinkle with the crunchy croutons.
-
-## Tips
-
-- Grate only the yellow part of the lemon; the white pith can be bitter.
+7. Grate only the yellow part of the lemon; the white pith can be bitter.

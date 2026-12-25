@@ -275,7 +275,4 @@ updatedAt: "2026-12-22"
 5. Warm the olive oil in a saucepan over medium-high heat, add the pecans and stir for about 30 seconds to toast them. Pour in the coconut milk mixture and keep stirring until it simmers and starts to thicken, then take it off the heat.
 6. Pour the filling into the crust and bake for about 30 minutes, until the centre looks set and the pastry has browned. If the edges darken before 20 minutes are up, shield them with foil.
 7. Let the pie cool at room temperature for at least 3 hours. For cleaner slices, chill it overnight and give it 30 to 60 minutes out of the fridge before serving, with whipped coconut cream if you like.
-
-## Tips
-
-- Arrowroot starch can replace the tapioca flour in the crust.
+8. Arrowroot starch can replace the tapioca flour in the crust.

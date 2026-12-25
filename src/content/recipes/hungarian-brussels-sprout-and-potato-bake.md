@@ -261,7 +261,4 @@ createdAt: "2026-12-22"
 5. Oil a medium baking dish with the remaining 1 tbsp sunflower oil. Lay half of the potato slices on the bottom and spread the sprouts over them. Pour over half of the sauce, cover with the remaining potatoes and pour over the rest of the sauce. Sprinkle the top generously with the grated cheese.
 6. Bake at 190 °C for 25–30 minutes, until the cheese is golden and crisp and the sauce bubbles between the layers.
 7. Let it rest for 5–10 minutes so it slices neatly. Sprinkle with finely chopped parsley and serve warm as a main course.
-
-## Tips
-
-- For a smokier, richer flavour, stir a little smoked paprika into the sauce.
+8. For a smokier, richer flavour, stir a little smoked paprika into the sauce.

@@ -164,7 +164,4 @@ createdAt: "2026-12-22"
 2. Mix the cream cheese with the chopped chives.
 3. Spoon or pipe the mixture into the pepper halves.
 4. Sprinkle the tops with pumpkin seeds.
-
-## Tips
-
-- For a school snack, pack them in a lidded box; they keep in the fridge for 1–2 days.
+5. For a school snack, pack them in a lidded box; they keep in the fridge for 1–2 days.

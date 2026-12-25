@@ -181,7 +181,4 @@ createdAt: "2026-12-22"
 
 1. Clean the mushrooms thoroughly (halve the larger ones if needed), then bread them in turn: first roll them in the flour, then in the lightly salted beaten egg, and finally in the breadcrumbs.
 2. Heat plenty of oil in a high-sided frying pan over a medium heat. Fry the breaded mushrooms until golden brown on all sides. Lift them onto kitchen paper to drain off the excess fat.
-
-## Tips
-
-- Serve with a homemade yogurt tartare sauce.
+3. Serve with a homemade yogurt tartare sauce.

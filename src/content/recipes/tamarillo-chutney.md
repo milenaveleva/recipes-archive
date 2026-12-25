@@ -209,7 +209,4 @@ createdAt: "2026-12-22"
 3. Roughly chop the onion and slice the garlic. Heat the olive oil in a pan and soften the onion and garlic until translucent.
 4. Once the onion is soft, add the chopped tamarillos, the grated apple, the finely chopped chilli, the honey, the white wine vinegar, a pinch of ground cinnamon and a pinch of ground nutmeg.
 5. Simmer over low heat for 10–15 minutes until the chutney thickens. Take off the heat and fill into hot sterilised jars, then seal. If you are eating it straight away you can skip this step.
-
-## Tips
-
-- Serve the chutney with aged cheeses or roasted vegetables. Kept in the fridge, its flavours meld even more.
+6. Serve the chutney with aged cheeses or roasted vegetables. Kept in the fridge, its flavours meld even more.

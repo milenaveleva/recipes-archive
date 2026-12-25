@@ -206,8 +206,5 @@ createdAt: "2026-12-22"
 1. Beat the mascarpone, the cream cheese and the honey together in a bowl until fluffy. Beating constantly, add the eggs one at a time, then pour in the plant-based cream and finally sift in the flour. Split the vanilla pods lengthwise, scrape out the seeds and stir them into the mixture.
 2. Line a 26 cm round cake tin with baking paper so that the paper hangs over the edge of the tin. Pour in the mixture. Gently tap the tin on the worktop a few times so the mixture settles evenly and air bubbles escape.
 3. Bake the cake in an oven preheated to 200°C (top and bottom heat) for about 50-55 minutes, until the top is dark brown, almost burnt, but the centre still wobbles. After baking, let it cool completely at room temperature, then chill it in the fridge for at least 3 hours (or overnight). Before serving, decorate with fresh berries and drizzle with honey.
-
-## Tips
-
-- For the best result, bring all the ingredients to room temperature before you start mixing.
-- Do not worry if the centre of the cake still wobbles when you take it out of the oven: it sets completely as it cools.
+4. For the best result, bring all the ingredients to room temperature before you start mixing.
+5. Do not worry if the centre of the cake still wobbles when you take it out of the oven: it sets completely as it cools.

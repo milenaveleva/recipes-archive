@@ -206,7 +206,4 @@ createdAt: "2026-12-22"
 2. When the water boils, salt it, add the pasta and cook over medium heat for 10–13 minutes (or as long as the packet says).
 3. Drain the cooked pasta, cool it under cold water, then add it to the other ingredients in the bowl together with the Greek yogurt, the plant-based sour cream, salt and pepper. Mix well and chill in the fridge for at least 45 minutes so the flavours come together.
 4. Take the chilled pasta salad out of the fridge, divide into portions and serve garnished with fresh basil.
-
-## Tips
-
-- The salad is even better with a drizzle of extra virgin olive oil just before serving.
+5. The salad is even better with a drizzle of extra virgin olive oil just before serving.

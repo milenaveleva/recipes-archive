@@ -187,7 +187,4 @@ createdAt: "2026-12-22"
 2. In a large bowl, mix the oats, flour, eggs, honey, water, baking powder and vanilla extract. Cut the strawberries into small cubes and gently fold them into the batter.
 3. Fill the paper cases about two-thirds full. Bake the muffins at 195–200 °C for 25–30 minutes.
 4. Let the muffins cool in the tin for about 15 minutes, then lift them out and let them cool completely on a rack.
-
-## Tips
-
-- Serve with a little Greek yogurt or fresh fruit.
+5. Serve with a little Greek yogurt or fresh fruit.

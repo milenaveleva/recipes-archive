@@ -204,7 +204,4 @@ createdAt: "2026-12-22"
 7. Reheat the pan you fried the potatoes in over medium heat. Pour in the potato mixture from the bowl, immediately turn the heat down to low and level the top with a wooden spoon. Cook for 7-8 minutes until the bottom is golden brown.
 8. To turn the tortilla, place a lid or a large plate over the pan, flip the pan over in one quick movement, then slide the tortilla from the lid back into the pan with the uncooked side down. Cook for another 3-4 minutes over low heat.
 9. Cut the finished tortilla into 4 wedges and serve warm.
-
-## Tips
-
-- Serve the tortilla with a fresh salad or a little garlicky plant-based sour cream.
+10. Serve the tortilla with a fresh salad or a little garlicky plant-based sour cream.

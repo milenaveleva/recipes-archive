@@ -236,7 +236,4 @@ updatedAt: "2026-12-22"
 2. Pour a sixth of the batter into the hot pan and cook for 1–2 minutes per side, until the pancake is done. Repeat with the rest of the batter.
 3. Meanwhile, in a small bowl, mix the quark, cream cheese and lemon juice. Finely chop the chives, add them to the filling and season with the remaining salt and pepper.
 4. Spread the filling evenly over the cooked pancakes, roll them up and cut them into thick slices (each pancake gives about 6 bites). Serve straight away.
-
-## Tips
-
-- Serve with a fresh salad or smoked salmon for an even richer bite.
+5. Serve with a fresh salad or smoked salmon for an even richer bite.

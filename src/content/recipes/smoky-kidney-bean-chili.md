@@ -324,9 +324,6 @@ updatedAt: "2026-12-22"
 4. Add the crushed tomatoes, beans, broth, spices, oregano and coconut aminos, stir well and bring to a gentle simmer.
 5. Cook uncovered on low for 25–35 minutes, stirring now and then, until thick but still saucy; add a splash of water if it gets too dry.
 6. Season with salt and pepper and finish with lime juice and cilantro.
-
-## Tips
-
-- No chipotle? Use ¼ tsp smoked paprika and a little extra cayenne.
-- Use less cayenne and chipotle for a milder pot.
-- It tastes even better the next day, keeps for 5 days in the fridge and freezes for up to 3 months.
+7. No chipotle? Use ¼ tsp smoked paprika and a little extra cayenne.
+8. Use less cayenne and chipotle for a milder pot.
+9. It tastes even better the next day, keeps for 5 days in the fridge and freezes for up to 3 months.

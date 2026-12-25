@@ -345,7 +345,4 @@ updatedAt: "2026-12-22"
 3. Spread the fries out in a single layer and bake for 30–35 minutes, turning once, until crisp and browned.
 4. For the sauce, whisk the almond milk, arrowroot, onion powder, garlic powder, paprika, turmeric, lemon juice, coconut aminos and salt in a small pan. Bring to a boil, then simmer, stirring, for 1–2 minutes until thick. Thin with a little more almond milk if you like.
 5. Pile the fries on a platter, spoon over the chili, drizzle with the sauce and scatter with parsley.
-
-## Tips
-
-- Any leftover bean chili works for the topping.
+6. Any leftover bean chili works for the topping.

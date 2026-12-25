@@ -252,8 +252,5 @@ createdAt: "2026-12-22"
 6. Pour the cooking cream into the pan and simmer for 2–3 minutes, until the sauce thickens slightly and turns velvety.
 7. Toss the drained hot pappardelle straight into the sauce. If the sauce is too thick, add 2–3 tablespoons of the reserved pasta water and shake the pan for 1 minute so the silky emulsion coats the ribbons.
 8. Stir in half of the grated Parmesan and the chopped parsley. Take off the heat and serve at once in deep plates, topped generously with the remaining Parmesan and freshly ground black pepper.
-
-## Tips
-
-- Never wash oyster mushrooms under the tap: they soak up water like a sponge. Wiping the caps with clean kitchen paper is enough, so they fry crisp rather than steam.
-- The starchy pasta water stabilises the creamy sauce so it turns glossy and silky.
+9. Never wash oyster mushrooms under the tap: they soak up water like a sponge. Wiping the caps with clean kitchen paper is enough, so they fry crisp rather than steam.
+10. The starchy pasta water stabilises the creamy sauce so it turns glossy and silky.

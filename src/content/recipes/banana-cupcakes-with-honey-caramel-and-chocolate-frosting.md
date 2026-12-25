@@ -313,7 +313,4 @@ createdAt: "2026-12-22"
 11. Fold in the melted chocolate with a spatula. The chocolate and the base should be at the same temperature, or the frosting can split.
 12. Hollow out a deep hole in the middle of each cooled cupcake (for example with a piping nozzle). Fill the holes with the cold caramel. Pipe the frosting on top with a star nozzle, starting from the centre.
 13. Take the cupcakes out of the fridge 30–60 minutes before eating, so the frosting softens and the flavours come through.
-
-## Tips
-
-- Start with the caramel; it can be made a day ahead. Keep any leftover caramel in a jar in the fridge.
+14. Start with the caramel; it can be made a day ahead. Keep any leftover caramel in a jar in the fridge.

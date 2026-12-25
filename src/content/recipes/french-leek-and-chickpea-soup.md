@@ -258,8 +258,5 @@ createdAt: "2026-12-22"
 5. Add the diced potatoes and the rinsed chickpeas to the pan, then pour in the hot vegetable stock. Season with salt and pepper to taste. Bring to the boil, then lower the heat, cover and simmer gently for 15–20 minutes until the potatoes are completely tender.
 6. Take the soup off the heat. Put a ladleful of soup (with potatoes and chickpeas) into a separate bowl and blend until creamy with a stick blender, then stir it back into the soup. This gives the soup a pleasantly thick, rustic texture without heavy cream.
 7. Ladle the hot leek and chickpea soup into deep bowls. Sprinkle with the fresh, finely chopped parsley, drizzle a few drops of good extra virgin olive oil on top and serve with a fresh, crusty baguette.
-
-## Tips
-
-- For an even silkier texture, blend half of the soup with a stick blender, or drizzle a little coconut cream or plant-based cooking cream over it when serving.
-- Serve the soup with garlicky toasted baguette slices or spiced roasted chickpeas as a crunchy topping.
+8. For an even silkier texture, blend half of the soup with a stick blender, or drizzle a little coconut cream or plant-based cooking cream over it when serving.
+9. Serve the soup with garlicky toasted baguette slices or spiced roasted chickpeas as a crunchy topping.

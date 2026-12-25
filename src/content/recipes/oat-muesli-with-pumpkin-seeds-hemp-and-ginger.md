@@ -155,10 +155,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Tip the oats, pumpkin seeds, hemp seeds, chopped ginger and cardamom into a big airtight jar or tub and shake or stir until everything is evenly spread through.
-
-## Tips
-
-- One serving is about 50 g (half a cup). For a cold bowl, add grated apple and a splash of oat milk and give it 10 minutes to soften.
-- For a make-ahead jar, stir a serving with about 180 ml oat milk and some fruit and leave it in the fridge overnight.
-- For a warm bowl, simmer a serving with about 180 ml water or oat milk over a medium-low heat for 10–15 minutes.
-- Diced prunes are a good addition if FODMAPs are not a concern; strawberries work well on top.
+2. One serving is about 50 g (half a cup). For a cold bowl, add grated apple and a splash of oat milk and give it 10 minutes to soften.
+3. For a make-ahead jar, stir a serving with about 180 ml oat milk and some fruit and leave it in the fridge overnight.
+4. For a warm bowl, simmer a serving with about 180 ml water or oat milk over a medium-low heat for 10–15 minutes.
+5. Diced prunes are a good addition if FODMAPs are not a concern; strawberries work well on top.

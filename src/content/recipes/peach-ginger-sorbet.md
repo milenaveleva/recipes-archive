@@ -158,8 +158,5 @@ updatedAt: "2026-12-22"
 1. Mince the ginger finely in a food processor. Add the frozen peaches, lemon juice and honey and process for 2 to 3 minutes until evenly blended.
 2. With the motor running, trickle in just enough water to keep it turning, scraping down the sides now and then, until the sorbet is smooth.
 3. Serve soft straight away, or freeze in a container for 3 to 4 hours for a firmer scoop.
-
-## Tips
-
-- Regular lemon juice works if Meyer lemons are not available.
-- Add more honey to taste for a sweeter sorbet.
+4. Regular lemon juice works if Meyer lemons are not available.
+5. Add more honey to taste for a sweeter sorbet.

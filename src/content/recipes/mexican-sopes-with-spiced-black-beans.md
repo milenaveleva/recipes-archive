@@ -287,8 +287,5 @@ createdAt: "2026-12-22"
 6. Add the rinsed and drained black beans and the ground cumin. Lightly crush the beans with a potato masher or fork and toss for a few minutes into a juicy, creamy ragout.
 7. For the fresh topping, finely dice the tomatoes and the jalapeño, mix with the chopped coriander and squeeze over the lime juice.
 8. Fill the crisp sopes cups with the warm black bean ragout, spoon on the cool sour cream, top with the fresh tomato and coriander salsa and crumble the feta over. Serve fresh.
-
-## Tips
-
-- Pinch up the rims while the discs are still warm: once cool, they break more easily.
-- Serve with extra lime wedges and fresh avocado slices.
+9. Pinch up the rims while the discs are still warm: once cool, they break more easily.
+10. Serve with extra lime wedges and fresh avocado slices.

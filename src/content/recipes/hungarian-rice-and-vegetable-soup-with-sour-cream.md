@@ -271,8 +271,5 @@ createdAt: "2026-12-22"
 5. In a small bowl, whisk the plant-based sour cream with the flour until smooth. Temper it by slowly whisking in 1–2 ladles of the hot soup, then pour it back into the pot in a thin stream, stirring constantly.
 6. Add the cooked rice to the simmering soup. Simmer gently for 2–3 minutes until the soup thickens slightly and the rice is heated through.
 7. Remove the bay leaves, taste and adjust the seasoning with salt and pepper. Serve hot in deep bowls, sprinkled generously with fresh parsley.
-
-## Tips
-
-- Leftover cooked brown rice works too: loosen it gently with a fork if it has clumped in the fridge and add about 300 g in the last step.
-- Any leftover vegetables, such as a handful of peas, kohlrabi or zucchini, can be sliced in with the root vegetables.
+8. Leftover cooked brown rice works too: loosen it gently with a fork if it has clumped in the fridge and add about 300 g in the last step.
+9. Any leftover vegetables, such as a handful of peas, kohlrabi or zucchini, can be sliced in with the root vegetables.

@@ -240,8 +240,5 @@ createdAt: "2026-12-22"
 5. Grease a baking dish with 1 tbsp olive oil. Lay in half of the hake fillets, spread the leek and prawn stuffing evenly over them, then cover with the remaining fillets.
 6. Pour the broth into the dish around the fish and sprinkle the tops with the remaining parsley.
 7. Bake in the preheated oven at 190 °C for 18–20 minutes, until the hake is cooked through and flaky. Serve hot, spooned with the pan juices, with boiled potatoes or a salad.
-
-## Tips
-
-- Thicker cod fillets can replace the hake; both stay beautifully juicy as they bake.
-- For a crisper top, sprinkle a little extra toasted breadcrumbs over the fish for the last 5 minutes.
+8. Thicker cod fillets can replace the hake; both stay beautifully juicy as they bake.
+9. For a crisper top, sprinkle a little extra toasted breadcrumbs over the fish for the last 5 minutes.

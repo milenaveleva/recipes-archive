@@ -149,7 +149,4 @@ createdAt: "2026-12-22"
 4. Take the mixture out of the freezer. Shape it into small balls, dip them in the melted chocolate and place on a plate. The mixture makes about 15 balls.
 5. When all the balls are done, put them back in the freezer for another 10 minutes so the chocolate sets completely.
 6. After chilling, the balls are ready to serve. They keep for about a week in the fridge, or for several months in the freezer.
-
-## Tips
-
-- For an even creamier result, use full-fat coconut milk and add only its thicker part to the mixture.
+7. For an even creamier result, use full-fat coconut milk and add only its thicker part to the mixture.

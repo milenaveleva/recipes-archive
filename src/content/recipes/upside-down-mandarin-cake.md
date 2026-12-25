@@ -234,7 +234,4 @@ createdAt: "2026-12-22"
 9. Carefully pour the batter over the mandarin slices and smooth the top with a spatula.
 10. Bake for 30–35 minutes, until golden and springy. Leave to cool in the tin for 10–15 minutes.
 11. Run a knife around the edge of the cake, then carefully turn it out onto a rack. Cut into 12 slices.
-
-## Tips
-
-- Wash the mandarins thoroughly before grating or slicing them.
+12. Wash the mandarins thoroughly before grating or slicing them.

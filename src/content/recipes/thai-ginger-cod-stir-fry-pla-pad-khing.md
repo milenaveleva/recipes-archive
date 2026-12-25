@@ -272,8 +272,5 @@ createdAt: "2026-12-22"
 8. Pour the sauce into the wok and bring to the boil for 30 seconds, until slightly thickened and glossy.
 9. Carefully return the cod to the wok with the spring onion greens. Toss very gently so the sauce coats every piece without breaking up the fish. Finally drizzle with the sesame oil and take off the heat immediately.
 10. Pile the hot jasmine rice into bowls, top with the saucy ginger cod and serve straight away.
-
-## Tips
-
-- Always pat the fish completely dry before frying and leave it undisturbed in the pan: it browns nicely and does not fall apart.
-- Cut the ginger into thin matchsticks rather than grating it: it gives a pleasant crunch without burning in the sauce.
+11. Always pat the fish completely dry before frying and leave it undisturbed in the pan: it browns nicely and does not fall apart.
+12. Cut the ginger into thin matchsticks rather than grating it: it gives a pleasant crunch without burning in the sauce.

@@ -236,9 +236,6 @@ createdAt: "2026-11-14"
 6. Pile the mushroom ragout on the toast and sprinkle generously with cheddar.
 7. Put under the grill or in a hot oven until the cheese melts.
 8. Serve topped with freshly chopped spring onion.
-
-## Tips
-
-- Can also be made with mixed mushrooms.
-- Sprinkle with any fresh herb.
-- Any other full-flavoured cheese works instead of cheddar.
+9. Can also be made with mixed mushrooms.
+10. Sprinkle with any fresh herb.
+11. Any other full-flavoured cheese works instead of cheddar.

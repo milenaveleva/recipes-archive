@@ -299,8 +299,5 @@ createdAt: "2026-12-22"
 5. Add the quartered mushrooms and fry on the spiced base for 3-4 minutes until lightly coloured.
 6. Add the rinsed lentils, the chopped tomatoes, the coconut milk and about 150 ml water. Stir well, bring to the boil, then cover and cook over medium heat for 15 minutes until the lentils are completely soft and the sauce has thickened.
 7. Season the silky mushroom and lentil curry with fresh lime juice, sprinkle with freshly chopped coriander and serve hot with the steaming rice.
-
-## Tips
-
-- For an even creamier texture, blend a third of the curry with a stick blender at the end, then stir it back into the mushroom ragout.
-- Leftovers keep for 3 days in the fridge, and the Indian spices come together even more by the next day.
+8. For an even creamier texture, blend a third of the curry with a stick blender at the end, then stir it back into the mushroom ragout.
+9. Leftovers keep for 3 days in the fridge, and the Indian spices come together even more by the next day.

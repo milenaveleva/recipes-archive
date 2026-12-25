@@ -246,7 +246,4 @@ updatedAt: "2026-12-22"
 2. Add the cilantro, jalapeño, spring onion and pumpkin seeds and toss to spread them through.
 3. Whisk the lemon juice, honey, garlic, cayenne and salt in a small bowl.
 4. Pour the dressing over the slaw and toss until everything is coated. Taste, adjust the lemon, honey, cayenne or salt, and serve.
-
-## Tips
-
-- Use less jalapeño and cayenne for a milder slaw.
+5. Use less jalapeño and cayenne for a milder slaw.

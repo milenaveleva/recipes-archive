@@ -233,7 +233,4 @@ createdAt: "2026-11-29"
 4. Whisk the eggs with the almond milk, salt and pepper.
 5. Spread the vegetables over the sweet potato base, pour in the egg mixture and scatter the goat cheese on top.
 6. Bake for 35–40 minutes, until the centre is set. Rest for 5 minutes before slicing.
-
-## Tips
-
-- Diced red bell pepper works in place of the tomato, and feta in place of the goat cheese.
+7. Diced red bell pepper works in place of the tomato, and feta in place of the goat cheese.

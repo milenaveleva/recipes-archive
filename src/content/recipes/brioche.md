@@ -211,8 +211,5 @@ createdAt: "2026-12-22"
 8. Preheat the oven to 230 °C.
 9. Brush the top of the dough with the rest of the yolk and milk, put it in the hot oven and bake for 10 minutes. Then lower the temperature to 190 °C and bake for another 20 minutes until golden brown.
 10. Turn the baked brioche out of the tin and leave it to cool completely on a rack.
-
-## Tips
-
-- A 25 × 10 × 7 cm loaf tin is ideal.
-- The rising time in step 7 can vary with the freshness of the yeast and the temperature of the kitchen. Be patient and wait until it has risen nicely.
+11. A 25 × 10 × 7 cm loaf tin is ideal.
+12. The rising time in step 7 can vary with the freshness of the yeast and the temperature of the kitchen. Be patient and wait until it has risen nicely.

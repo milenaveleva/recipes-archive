@@ -250,8 +250,5 @@ createdAt: "2026-11-14"
 5. Lower the heat, add the ricotta and two thirds of the reserved pasta water. Stir thoroughly until the ricotta coats the vegetables with the hot pasta water, forming a creamy, silky emulsion. Stir in two thirds of the finely grated Parmesan as well.
 6. **Assembly and serving:** Pour the drained penne straight into the pan with the creamy sauce. Toss thoroughly over high heat for half a minute so every ridge of the pasta absorbs the flavours. If the sauce seems thick, add a little more cooking water.
 7. Serve hot in deep plates. Sprinkle with the remaining grated Parmesan, a few fresh thyme leaves, and grate a hint of organic lemon zest over the top as desired, plus squeeze on a few drops of fresh lemon juice for a fresh harmony.
-
-## Tips
-
-- The starchy pasta water is the secret to the perfect sauce: mixed with ricotta and olive oil, it forms a velvety, restaurant-quality emulsion without adding plant-based cooking cream.
-- When browning the mushrooms, don't keep moving the pan: leave the slices undisturbed on the bottom of the pan for 1-2 minutes so they develop a more intense, caramelised aroma.
+8. The starchy pasta water is the secret to the perfect sauce: mixed with ricotta and olive oil, it forms a velvety, restaurant-quality emulsion without adding plant-based cooking cream.
+9. When browning the mushrooms, don't keep moving the pan: leave the slices undisturbed on the bottom of the pan for 1-2 minutes so they develop a more intense, caramelised aroma.

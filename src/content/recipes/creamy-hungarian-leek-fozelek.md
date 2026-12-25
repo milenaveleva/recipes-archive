@@ -279,8 +279,5 @@ createdAt: "2026-12-22"
 4. Make the thickener: in a small bowl whisk most of the flour (keep about a tablespoon for the onions) smooth with the sour cream and a few spoonfuls of the hot cooking liquid, so the sour cream won't curdle. Pour it slowly into the stew, stirring constantly, bring back to the boil and simmer for 3–4 minutes to thicken. Finally stir in the cider vinegar for a gentle, balanced acidity, taste, and remove the bay leaves.
 5. While the stew rests, make the topping: peel the onion, slice it into thin rings and separate them. Toss them in the remaining flour, then fry in the hot sunflower oil in a frying pan for 2–3 minutes until crisp and golden. Drain on kitchen paper and salt lightly.
 6. Ladle the creamy leek főzelék into deep plates, pile the hot, golden fried onion rings on top and sprinkle with freshly chopped parsley. It is a filling vegetable main on its own, or serve it with a fried egg or crusty homemade bread.
-
-## Tips
-
-- For an extra creamy texture, take out a ladleful or two of the cooked leek and potato before thickening, blend until silky with a stick blender and stir back in.
-- Don't throw away the greener parts of the leeks: the tender green leaves can go into the stew, and the tougher outer layers are worth saving for vegetable stock.
+7. For an extra creamy texture, take out a ladleful or two of the cooked leek and potato before thickening, blend until silky with a stick blender and stir back in.
+8. Don't throw away the greener parts of the leeks: the tender green leaves can go into the stew, and the tougher outer layers are worth saving for vegetable stock.

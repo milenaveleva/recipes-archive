@@ -158,7 +158,4 @@ createdAt: "2026-12-22"
 2. Drain the mozzarella and cut it into roughly 1 cm cubes. Crumble the feta, pick the mint leaves and chop them roughly. Mix the cheeses with the mint and salt lightly if needed (careful, the feta is already salty). Fill the peppers with the mixture.
 3. Place the peppers skin side down, filling up, on a hot grill. Grill until the cheeses melt and run together (about 5 minutes). Don't worry if the mozzarella releases some milky liquid; this is natural. Meanwhile the undersides of the peppers cook just right and small black spots appear from the heat.
 4. Take the peppers off the grill and let them rest for 5 minutes; most of the released liquid is reabsorbed by the cheese. Then serve.
-
-## Tips
-
-- Sprinkle the peppers with a few chilli flakes before serving for extra heat.
+5. Sprinkle the peppers with a few chilli flakes before serving for extra heat.

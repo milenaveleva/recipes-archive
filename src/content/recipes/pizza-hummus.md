@@ -248,7 +248,4 @@ updatedAt: "2026-12-22"
 1. Soak the chickpeas overnight, then drain, cover with fresh water and simmer for 1 to 1½ hours, until completely soft. Drain and cool.
 2. Put the chickpeas and everything else except the fresh basil into a food processor or high-speed blender and blend until smooth, adding a little more water if it is too thick.
 3. Serve straight away topped with fresh basil, or chill until needed.
-
-## Tips
-
-- Serve with crackers or raw vegetable sticks for dipping.
+4. Serve with crackers or raw vegetable sticks for dipping.

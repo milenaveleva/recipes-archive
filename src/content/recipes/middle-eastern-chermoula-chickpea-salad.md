@@ -291,8 +291,5 @@ createdAt: "2026-12-22"
 7. Dice the bell pepper, slice half of the red onion into fine half-moons and halve the olives.
 8. In a large salad bowl, mix the fresh vegetables and olives with the still-warm spiced chickpeas, drizzle with the rest of the chermoula and toss gently.
 9. To serve, crumble the feta over the salad and scatter with the toasted almonds. Serve warm or at room temperature as a filling main course.
-
-## Tips
-
-- If making ahead, add the feta and almonds just before eating so the almonds stay crisp and the cheese fresh.
-- Served with freshly baked pita or warm flatbread, it makes an even heartier meal.
+10. If making ahead, add the feta and almonds just before eating so the almonds stay crisp and the cheese fresh.
+11. Served with freshly baked pita or warm flatbread, it makes an even heartier meal.

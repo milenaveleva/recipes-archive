@@ -199,7 +199,4 @@ createdAt: "2026-12-22"
 2. For the pastry, rub the whole-wheat flour with the baking powder, half of the salt and the olive oil, then add 1 egg and 2 tablespoons of the sour cream. Knead into a smooth dough, then roll it out and press it into the base of the prepared tin.
 3. In a bowl, mix the quark with the rest of the sour cream, the other egg, the remaining salt and the finely chopped dill until you have a soft, creamy filling.
 4. Spread the dill and quark filling evenly over the pastry, put it into the preheated oven and bake for 25–30 minutes until the top is golden. Let it cool until lukewarm, then slice and serve.
-
-## Tips
-
-- The slice is best lukewarm, but also excellent cold for breakfast or a mid-morning snack. Sprinkle the top with a little grated cheese before baking if you like.
+5. The slice is best lukewarm, but also excellent cold for breakfast or a mid-morning snack. Sprinkle the top with a little grated cheese before baking if you like.

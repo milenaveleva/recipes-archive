@@ -247,8 +247,5 @@ createdAt: "2026-12-22"
 3. In a small bowl or jar whisk the olive oil with the freshly squeezed lemon juice, crushed garlic, cumin, salt and freshly ground black pepper until emulsified.
 4. In a large salad bowl toss the warm lentils with the baby spinach (it wilts just slightly in the warmth), the prunes and two-thirds of the walnuts. Pour over the dressing and mix gently.
 5. Divide the salad between plates or a large platter, crumble the soft goat cheese on top and scatter with the remaining walnuts. Serve warm as a filling main.
-
-## Tips
-
-- Do not overcook the lentils: the salad is best when they keep their shape and texture.
-- For a special aroma, add a teaspoon of orange blossom water to the vinaigrette.
+6. Do not overcook the lentils: the salad is best when they keep their shape and texture.
+7. For a special aroma, add a teaspoon of orange blossom water to the vinaigrette.

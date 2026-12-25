@@ -219,7 +219,4 @@ createdAt: "2026-12-22"
 4. When the apples are soft, stir in the raisins and almonds. Take off the heat and leave to cool.
 5. Put the sponge base into a 28 cm cake tin and spread the top with apricot jam. Smooth the apple filling over it, then chill in the fridge.
 6. Whisk the egg whites with the remaining 70 g honey to stiff peaks. Spread the meringue over the top of the cake with a spatula. Brown the top with a kitchen torch, or briefly under a hot oven grill, until golden.
-
-## Tips
-
-- You will need a 28 cm cake tin and a spatula.
+7. You will need a 28 cm cake tin and a spatula.

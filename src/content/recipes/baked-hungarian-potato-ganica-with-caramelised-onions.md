@@ -221,8 +221,5 @@ createdAt: "2026-12-22"
 5. Preheat the oven to 200 °C (180 °C fan). Brush a baking dish thinly with some of the paprika onion oil. Using a tablespoon dipped in the hot oil, scoop large dumplings from the gánica mixture and place them side by side in the dish.
 6. Spoon the remaining fried paprika onions and their oil over the dumplings, then spread the sour cream evenly on top.
 7. Bake in the preheated oven for 25–30 minutes, until the edges of the gánica and the onions on top are crisp and golden brown. Serve fresh and hot, with extra sour cream if you like.
-
-## Tips
-
-- For an even heartier dish, fry a handful of sliced mushrooms or some diced smoked tofu with the onions.
-- The secret of gánica is that the cooking water is not drained off: in the hot potato liquid the flour cooks quickly and the mixture comes together perfectly.
+8. For an even heartier dish, fry a handful of sliced mushrooms or some diced smoked tofu with the onions.
+9. The secret of gánica is that the cooking water is not drained off: in the hot potato liquid the flour cooks quickly and the mixture comes together perfectly.

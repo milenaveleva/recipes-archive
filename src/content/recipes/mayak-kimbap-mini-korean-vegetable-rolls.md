@@ -256,8 +256,5 @@ createdAt: "2026-12-22"
 4. Cut each of the 2 nori sheets into 4 equal rectangles (8 pieces in all). Lay one piece shiny side down on a board, short edge towards you. Spread about 2 tablespoons of seasoned rice over the lower part, leaving a 1 cm strip free at the top.
 5. Lay cucumber and carrot sticks and a few blanched spinach leaves on the rice. Roll up tightly with your fingers, working from the bottom up. Make the remaining 7 mini rolls the same way.
 6. For the dip, mix the soy sauce with 30 g water, the Dijon mustard, the pinch of chilli flakes, the honey and 1 teaspoon of the sesame seeds. Brush the tops of the finished mini rolls thinly with sesame oil, sprinkle with sesame seeds and serve with the mustard dip.
-
-## Tips
-
-- The Korean word 'mayak' means 'drug' or 'addiction', a nod to the moreish sweet-and-tangy mustard dip: once you taste it, it is hard to stop.
-- Great finger food for parties, lunch boxes or picnics, as the rolls need no slicing and are eaten whole by hand.
+7. The Korean word 'mayak' means 'drug' or 'addiction', a nod to the moreish sweet-and-tangy mustard dip: once you taste it, it is hard to stop.
+8. Great finger food for parties, lunch boxes or picnics, as the rolls need no slicing and are eaten whole by hand.

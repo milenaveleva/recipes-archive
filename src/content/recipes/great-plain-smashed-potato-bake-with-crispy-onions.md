@@ -235,8 +235,5 @@ createdAt: "2026-12-22"
 5. Preheat the oven to 200 °C (180 °C fan). Lightly oil a baking tin or ovenproof dish with a little of the onion oil, then spread the onion potatoes in it evenly. Make waves on top with the back of a spoon so it gets even crispier.
 6. Bake in the preheated oven for about 25–30 minutes, until the edges and top have a crisp golden-brown crust.
 7. Leave to stand for a few minutes after taking it out, then sprinkle with finely chopped fresh parsley. Serve hot, drizzled with cool, silky sour cream or with the sour cream on the side.
-
-## Tips
-
-- For an even crispier result, switch on the oven grill for the last 5 minutes of baking.
-- It makes an excellent vegetarian one-pot meal with cool sour cream and pickled cucumbers.
+8. For an even crispier result, switch on the oven grill for the last 5 minutes of baking.
+9. It makes an excellent vegetarian one-pot meal with cool sour cream and pickled cucumbers.

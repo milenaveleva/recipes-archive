@@ -297,8 +297,5 @@ createdAt: "2026-11-14"
 5. **Assembly and serving:** To the smashed chickpeas, add the diced cucumber, the halved cherry tomatoes, the thinly sliced red onion, and the finely chopped fresh dill and parsley.
 6. Pour over the silky tahini dressing and fold gently so the smashed chickpeas soak up all the flavours.
 7. Crumble the creamy feta on top and sprinkle with the toasted pine nuts. Serve immediately with warm, lightly toasted pita.
-
-## Tips
-
-- Lightly smashing the chickpeas is key, as the loosened interior holds the aromatic tahini dressing far better than if left whole.
-- Tahini may thicken slightly when mixed with water, but with continuous stirring it becomes a beautiful, smooth, velvety cream.
+8. Lightly smashing the chickpeas is key, as the loosened interior holds the aromatic tahini dressing far better than if left whole.
+9. Tahini may thicken slightly when mixed with water, but with continuous stirring it becomes a beautiful, smooth, velvety cream.

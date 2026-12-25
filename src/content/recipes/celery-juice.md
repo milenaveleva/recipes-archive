@@ -122,7 +122,4 @@ updatedAt: "2026-12-22"
 
 1. Rinse the celery stalks and feed them through a juicer.
 2. Drink straight away, while it is fresh.
-
-## Tips
-
-- No juicer? Blend the chopped celery until smooth, then strain it well through a nut-milk bag.
+3. No juicer? Blend the chopped celery until smooth, then strain it well through a nut-milk bag.

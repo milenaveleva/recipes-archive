@@ -288,8 +288,5 @@ createdAt: "2026-12-22"
 5. In another bowl, mix the beans with the taco seasoning.
 6. For each burrito, scatter some cheese down the middle of a tortilla, add a quarter of the beans and a quarter of the scramble, then the salsa, jalapeños and avocado. Fold in the sides and roll up tightly.
 7. To serve hot, toast the burritos seam-side down in a dry non-stick pan over a medium heat for about a minute, then turn and toast the other side.
-
-## Tips
-
-- To freeze, leave out the avocado, wrap each burrito tightly in foil and freeze; reheat from frozen in a 200 °C oven for about 45 minutes.
-- Wrapped in baking paper, they keep a few days in the fridge for reheating.
+8. To freeze, leave out the avocado, wrap each burrito tightly in foil and freeze; reheat from frozen in a 200 °C oven for about 45 minutes.
+9. Wrapped in baking paper, they keep a few days in the fridge for reheating.

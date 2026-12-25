@@ -217,8 +217,5 @@ createdAt: "2026-11-14"
 1. Sauté the finely chopped onion and garlic in the olive oil until soft, then add the well-washed mushrooms and cook until all the liquid they release has evaporated from the pot. This takes at least half an hour over medium heat. Season with salt, pepper and thyme, pour in the broth and cream, simmer for 10 minutes, then blend thoroughly; adjust the seasoning if needed.
 2. Sprinkle the Parmesan into a non-stick pan in rounds about 5 cm across and heat slowly until golden, then lift them out while hot and leave to cool.
 3. Serve the soup with the Parmesan crisps and a few nice salad leaves.
-
-## Tips
-
-- Any mushroom works — try porcini or oyster mushrooms.
-- Set aside a few nicer mushrooms before blending and use them as a garnish in the soup.
+4. Any mushroom works — try porcini or oyster mushrooms.
+5. Set aside a few nicer mushrooms before blending and use them as a garnish in the soup.

@@ -212,7 +212,4 @@ createdAt: "2026-12-22"
 3. Finely grate the lime zest and set aside for decorating. Squeeze the juice and add it to the panna cotta base. Mix well, then divide between 4 bowls or glasses. Chill for at least 4 hours, until fully set.
 4. Peel the mango and cut it into small cubes. In a small saucepan, boil the orange juice with the honey and cook over a medium heat for 3 minutes. Add the mango cubes and cook for another 3 minutes, taking care the fruit doesn't fall apart. Stir in the reserved lime zest, then leave to cool completely.
 5. Just before serving, spoon the cold mango compote over the set panna cottas. Decorate with fresh mint or extra lime zest if you like.
-
-## Tips
-
-- For an even creamier texture, replace some of the oat milk with plant-based cooking cream.
+6. For an even creamier texture, replace some of the oat milk with plant-based cooking cream.

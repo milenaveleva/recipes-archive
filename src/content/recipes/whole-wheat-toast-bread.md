@@ -195,7 +195,4 @@ createdAt: "2026-12-22"
 5. Oil or line a loaf tin of about 22 × 12 cm. On a floured surface, roll the dough into a square, fold in the sides, then roll it up tightly. Place it in the tin seam side down.
 6. Spray the top with water, cover and leave to rise in a warm place for about 1.5 hours, until it fills the tin nicely. Meanwhile, preheat the oven to 220 °C.
 7. Brush the risen loaf with a little oat milk, put it in the oven and bake for 10 minutes. Then lower the temperature to 180 °C and bake for another 20 minutes. It is done when the top is golden brown and the bottom sounds hollow when tapped. Leave to cool completely on a rack, then cut into 12 slices.
-
-## Tips
-
-- The loaf slices best once completely cool. Use a serrated bread knife for neat slices.
+8. The loaf slices best once completely cool. Use a serrated bread knife for neat slices.

@@ -186,7 +186,4 @@ createdAt: "2026-11-26"
 
 1. Add everything to a blender.
 2. Blend until completely smooth and drink straight away.
-
-## Tips
-
-- A pitted Medjool date can sweeten it in place of the honey.
+3. A pitted Medjool date can sweeten it in place of the honey.

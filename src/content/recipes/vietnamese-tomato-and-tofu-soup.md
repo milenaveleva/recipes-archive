@@ -223,8 +223,5 @@ createdAt: "2026-12-22"
 3. Add half of the tomato wedges and fry for 3–4 minutes until they release their juices. This gives the soup its characteristic colour and full flavour.
 4. Pour in the hot vegetable broth, add the soy sauce and bring to the boil. Add the tofu cubes and the rest of the tomato wedges. Turn the heat down and simmer gently for 8–10 minutes so the flavours meld while the tomatoes keep their shape.
 5. Taste the soup and adjust the seasoning with a little more soy sauce if needed. Ladle into deep bowls with the tofu and tomatoes, and scatter with the spring onion greens and fresh coriander leaves. Serve hot, with steamed rice on the side if you like.
-
-## Tips
-
-- For crisper tofu, brown the cubes in a little oil in a separate pan before adding them to the soup.
-- The soup is best with really ripe, flavourful tomatoes, which bring the most natural sweetness.
+6. For crisper tofu, brown the cubes in a little oil in a separate pan before adding them to the soup.
+7. The soup is best with really ripe, flavourful tomatoes, which bring the most natural sweetness.

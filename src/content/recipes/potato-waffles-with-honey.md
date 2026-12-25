@@ -143,7 +143,4 @@ updatedAt: "2026-12-22"
 2. Mash the potatoes in a bowl until there are no lumps left.
 3. Heat a non-stick waffle iron on high. Spread enough mash to cover the plate, close it and cook for 10–15 minutes until crisp. Repeat with the rest.
 4. Serve the waffles drizzled with honey.
-
-## Tips
-
-- Without the honey, the waffles make a good bread substitute for sandwiches.
+5. Without the honey, the waffles make a good bread substitute for sandwiches.

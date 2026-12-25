@@ -170,7 +170,4 @@ createdAt: "2026-12-22"
 
 1. Dip the bread slices into the oat milk for a moment, then set them aside. Crack the egg into the remaining oat milk, whisk well and add the flour and salt.
 2. Heat the sandwich maker and brush it with oil, then lay in the bread slices turned in the egg batter and toast for about 6-8 minutes until done.
-
-## Tips
-
-- Suitable from 11 months of age.
+3. Suitable from 11 months of age.

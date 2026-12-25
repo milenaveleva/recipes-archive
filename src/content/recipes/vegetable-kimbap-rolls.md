@@ -213,7 +213,4 @@ createdAt: "2026-11-14"
 3. Cut the nori sheets in half and spread a thin layer of rice along the bottom edge.
 4. Place the carrot, cucumber and spinach strips on the rice and roll up tightly.
 5. Cut the rolls into bite-sized pieces. Make the dip: mix the soy sauce with the remaining 1 teaspoon of sesame oil and mustard to taste. For children, serve the dip without mustard - just soy sauce with a little sesame oil.
-
-## Tips
-
-- As a school snack: pack in a lidded box. Best on the day of making, but keeps in the fridge until the next day.
+6. As a school snack: pack in a lidded box. Best on the day of making, but keeps in the fridge until the next day.

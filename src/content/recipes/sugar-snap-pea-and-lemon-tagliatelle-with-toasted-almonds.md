@@ -226,8 +226,5 @@ createdAt: "2026-12-22"
 5. Add the remaining olive oil, the finely grated lemon zest and 2 tablespoons of freshly squeezed lemon juice. Pour in some of the reserved starchy pasta water and stir vigorously until a silky, glossy emulsion forms.
 6. Toss the drained tagliatelle and half of the grated Parmesan into the pan. Shake and stir for 1 minute so the sauce coats every strand.
 7. Divide among warm plates, sprinkle with the toasted almonds and the remaining Parmesan, and serve immediately.
-
-## Tips
-
-- Don't overcook the sugar snap peas: 3–4 minutes in the hot pan is enough to keep them crisp and tender.
-- The starchy pasta water is what makes the sauce creamy: simmered with the fat and the Parmesan it forms a silky emulsion without any cream.
+8. Don't overcook the sugar snap peas: 3–4 minutes in the hot pan is enough to keep them crisp and tender.
+9. The starchy pasta water is what makes the sauce creamy: simmered with the fat and the Parmesan it forms a silky emulsion without any cream.

@@ -303,7 +303,4 @@ createdAt: "2026-12-22"
 12. Finally whip the plant-based whipping cream and gently fold it into the berry cream.
 13. Spoon some of the cream into a piping bag. Poke a hole in the bottom of each small puff and fill it with cream. Dip the tops of the filled puffs into the reserved 50 g berry purée and leave to set.
 14. Spread a thin layer of the remaining cream over the pastry base, then pipe cream rosettes onto it with the nozzle of your choice. Arrange cream and filled puffs alternately on the cake.
-
-## Tips
-
-- You can use a special Saint-Honoré nozzle for decorating, but any star or plain nozzle also makes beautiful waves of cream.
+15. You can use a special Saint-Honoré nozzle for decorating, but any star or plain nozzle also makes beautiful waves of cream.

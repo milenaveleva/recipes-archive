@@ -262,7 +262,4 @@ createdAt: "2026-11-14"
 2. Put the pasta on to cook in salted water (follow the packet; whole-wheat pasta usually needs 1-2 minutes longer than white).
 3. While the pasta cooks, sauté the leek rings in the olive oil, pour in the broth and quickly boil off two thirds of the liquid. This is our sauce.
 4. Once two thirds of the liquid has boiled away, add the cream, season with salt and pepper and keep simmering until you have a thin sauce. Lift the al dente pasta into it with a strainer and toss thoroughly. Add the broccoli, sprinkle with Parmesan and serve.
-
-## Tips
-
-- Any vegetable can be used: zucchini, mushrooms, Brussels sprouts, peas, carrots and so on.
+5. Any vegetable can be used: zucchini, mushrooms, Brussels sprouts, peas, carrots and so on.

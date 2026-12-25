@@ -233,7 +233,4 @@ createdAt: "2026-12-22"
 5. Spread the sauerkraut evenly over the base of the pan. Pour over the beaten eggs, let them run between the strands, then sprinkle with most of the grated cheese. Lower the heat, cover with a lid and cook for 3–4 minutes until the omelette sets and the cheese melts.
 6. Carefully flip the omelette with a spatula, or put the pan under a hot grill for a few minutes, so the cheese layer crisps to a golden crust.
 7. Slide the hot omelette onto a plate, scatter with the reserved spring onion greens, and serve with cold, creamy sour cream. With fresh whole-grain sourdough it makes a hearty autumn breakfast.
-
-## Tips
-
-- Squeezing the sauerkraut is the key step: if it stays too wet it steams instead of browning. Drier strands caramelise beautifully in the caraway oil.
+8. Squeezing the sauerkraut is the key step: if it stays too wet it steams instead of browning. Drier strands caramelise beautifully in the caraway oil.

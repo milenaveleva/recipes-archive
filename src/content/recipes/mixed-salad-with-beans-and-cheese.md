@@ -278,8 +278,5 @@ createdAt: "2026-12-22"
 4. In a large bowl, toss the mixed leaves with the olive oil, then season with salt and pepper.
 5. In another bowl, mix the diced cheddar, the tomatoes, the cooked kidney beans, the finely chopped coriander, the sweetcorn and the grated ginger.
 6. To serve, arrange the leaves on a plate, scatter the smoked Edam strips over them, then pile the bean and cheese mixture on top. Finally drizzle with the prepared dressing.
-
-## Tips
-
-- Use a hand whisk to mix the dressing ingredients thoroughly.
-- The salad is even more filling with fresh, crusty whole-wheat bread on the side.
+7. Use a hand whisk to mix the dressing ingredients thoroughly.
+8. The salad is even more filling with fresh, crusty whole-wheat bread on the side.

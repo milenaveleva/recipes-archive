@@ -257,8 +257,5 @@ createdAt: "2026-12-22"
 5. Pour the thick tomato sauce into a medium baking dish and arrange the aubergine balls evenly in it.
 6. Tear the mozzarella over the top, sprinkle with the remaining grated Parmesan and drizzle with a few drops of olive oil.
 7. Bake at 200 °C for 20–25 minutes, until the balls are cooked through, the sauce is bubbling and the mozzarella is golden on top. Scatter with fresh basil leaves and serve with crusty whole-wheat bread.
-
-## Tips
-
-- If the aubergine mixture is too soft to shape, add another 1–2 tablespoons of breadcrumbs.
-- It is a light vegetarian one-dish meal on its own, but also a perfect family dinner tossed with whole-wheat spaghetti or penne.
+8. If the aubergine mixture is too soft to shape, add another 1–2 tablespoons of breadcrumbs.
+9. It is a light vegetarian one-dish meal on its own, but also a perfect family dinner tossed with whole-wheat spaghetti or penne.

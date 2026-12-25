@@ -254,8 +254,5 @@ createdAt: "2026-12-22"
 4. Pour in the vegetable broth and season with salt and freshly ground black pepper. Bring to the boil, then turn the heat down and simmer, covered, for 12–15 minutes so the rich umami flavours blend.
 5. Take the pan off the heat and blend the soup with a stick blender until completely silky. Stir in the whipping cream and the remaining olive oil, which gives the velouté its gloss. Reheat gently to a simmer (do not boil), then taste and adjust the salt.
 6. In a frying pan, brown the reserved shiitake slices in a few drops of the fat until golden. Slice the baguette diagonally into finger-thick rounds and toast until crisp. Ladle the hot soup into deep bowls, top with the browned shiitake and a few fresh thyme leaves, and serve at once with the toasted baguette.
-
-## Tips
-
-- Never soak shiitake in water to clean them: they soak it up like a sponge and steam instead of browning. A damp cloth or paper towel is enough.
-- The olive oil stirred in at the end forms a glossy, velvety emulsion with the cream.
+7. Never soak shiitake in water to clean them: they soak it up like a sponge and steam instead of browning. A damp cloth or paper towel is enough.
+8. The olive oil stirred in at the end forms a glossy, velvety emulsion with the cream.

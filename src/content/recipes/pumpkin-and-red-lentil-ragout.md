@@ -272,8 +272,5 @@ createdAt: "2026-12-22"
 4. Return to the heat and add the carrots, pumpkin and bay leaves. Season with salt and pepper and pour in the rest of the hot stock. Cover and simmer over moderate heat for 8–10 minutes.
 5. Stir in the rinsed lentils. Add a little more water or stock if needed to keep it saucy. Cook for another 10–12 minutes until the lentils and pumpkin are creamy and soft and the ragout is thick.
 6. Turn off the heat, remove the bay leaves and ladle the ragout into deep plates. Top each portion with cool plant-based sour cream and plenty of chopped parsley. Serve with crusty whole-grain bread.
-
-## Tips
-
-- Red lentils cook in 10–12 minutes and thicken the sauce naturally, so no roux or flour thickening is needed.
-- It is even tastier reheated the next day, when the paprika, sweet pumpkin and caraway have fully blended.
+7. Red lentils cook in 10–12 minutes and thicken the sauce naturally, so no roux or flour thickening is needed.
+8. It is even tastier reheated the next day, when the paprika, sweet pumpkin and caraway have fully blended.

@@ -275,7 +275,4 @@ createdAt: "2026-12-22"
 4. Stir in the yoghurt with about 125 ml water, check the salt, cover and cook for a minute more. Turn off the heat and keep covered.
 5. For the tempering, heat the remaining olive oil in a small pan, add the mustard seeds, curry leaves, dried chilli and the second green chilli, and take it off the heat as soon as the seeds start to pop.
 6. Pour the tempering over the curry, stir gently and serve.
-
-## Tips
-
-- Carrot or green plantain pieces can be added with the other vegetables.
+7. Carrot or green plantain pieces can be added with the other vegetables.

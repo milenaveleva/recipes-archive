@@ -245,9 +245,6 @@ createdAt: "2026-11-26"
 7. Dust the counter with potato starch, halve the dough and roll each half into a circle about 20 cm wide and 6 mm thick.
 8. Cut each circle into 4 wedges, spoon about 1 tbsp of filling onto each, fold the corners up over the filling and pinch the seams closed into a triangle.
 9. Set the samosas on the baking sheet and bake for 25 to 30 minutes until browned. Let them cool for 5 minutes before serving.
-
-## Tips
-
-- Any potato works; Yukon Gold is a good choice.
-- Cauliflower can replace the chopped potato in the filling, and water can replace the broth.
-- Makes 8 to 10 samosas.
+10. Any potato works; Yukon Gold is a good choice.
+11. Cauliflower can replace the chopped potato in the filling, and water can replace the broth.
+12. Makes 8 to 10 samosas.

@@ -192,7 +192,4 @@ createdAt: "2026-12-22"
 4. Scatter the blueberries over the quark cream. Mix the fine oats into the remaining quarter of the dough, then crumble it over the top.
 5. Bake in the preheated oven for 45–50 minutes.
 6. After baking, leave to cool for at least 40 minutes, then slice and serve.
-
-## Tips
-
-- You can replace the blueberries with other fruit, such as strawberries, raspberries or redcurrants.
+7. You can replace the blueberries with other fruit, such as strawberries, raspberries or redcurrants.

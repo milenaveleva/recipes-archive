@@ -339,8 +339,5 @@ updatedAt: "2026-12-22"
 4. Meanwhile, trim the zucchini and spiralize it into noodles.
 5. Strain the broth and discard the vegetables and spices. Return it to the pot, add the sliced shiitake caps and simmer for 5 to 6 minutes, until tender. Stir in the lime juice and take it off the heat.
 6. Divide the zucchini noodles between bowls, ladle the hot broth over them and top with mint, cilantro, basil, chili and a lime wedge.
-
-## Tips
-
-- For potato noodles, spiralize 3 potatoes and cook them in the broth with the mushroom caps until tender.
-- Rinse the shiitake well in warm water before slicing.
+7. For potato noodles, spiralize 3 potatoes and cook them in the broth with the mushroom caps until tender.
+8. Rinse the shiitake well in warm water before slicing.

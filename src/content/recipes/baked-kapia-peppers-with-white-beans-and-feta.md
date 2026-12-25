@@ -252,8 +252,5 @@ createdAt: "2026-12-22"
 7. Spoon the thick tomato and bean ragout evenly into the peppers and crumble the feta over the top.
 8. Bake in the preheated oven for 25–30 minutes, until the peppers are tender, their edges lightly charred and the feta golden on top.
 9. Take out of the oven, let them cool for a few minutes, then scatter with freshly chopped parsley. Serve on their own or with crusty whole-wheat sourdough bread.
-
-## Tips
-
-- For a spicier version, add a pinch of chilli flakes or smoked paprika to the onion base.
-- Leftovers keep for 2–3 days in an airtight container in the fridge and reheat very well in the oven.
+10. For a spicier version, add a pinch of chilli flakes or smoked paprika to the onion base.
+11. Leftovers keep for 2–3 days in an airtight container in the fridge and reheat very well in the oven.

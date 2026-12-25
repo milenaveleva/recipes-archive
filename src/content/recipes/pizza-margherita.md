@@ -189,7 +189,4 @@ createdAt: "2026-12-22"
 3. Spread the tomato sauce over the prepared, rolled-out pizza dough, arrange the tomato slices evenly on top and bake on a hot tray or pizza stone in an oven preheated to its maximum temperature for 3 minutes.
 4. Take the pizza out of the oven, lay the mozzarella slices on top and return it for another minute, until the cheese is just melting but not running.
 5. Take the finished pizza out of the oven and scatter over the fresh basil leaves.
-
-## Tips
-
-- For the best result, use a pizza stone and start heating it in the oven at least 30 minutes before baking.
+6. For the best result, use a pizza stone and start heating it in the oven at least 30 minutes before baking.

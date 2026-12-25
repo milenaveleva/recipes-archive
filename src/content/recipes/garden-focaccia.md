@@ -250,7 +250,4 @@ createdAt: "2026-12-22"
 6. Drizzle with the remaining 2 tbsp olive oil and press dimples into the surface with your fingertips. Decorate with the sliced cherry tomatoes, olives, sun-dried tomatoes, red onion and parsley leaves and stems to form a garden flower pattern.
 7. Sprinkle with the sea salt flakes and leave to rise at room temperature for another 30 minutes.
 8. Preheat the oven to 220 °C. When the focaccia has risen nicely, bake it for about 30 minutes, until golden and crisp.
-
-## Tips
-
-- Let your imagination run free with the garden pattern: rosemary sprigs make stems, cherry tomato slices make petals and red onion makes the flower heads.
+9. Let your imagination run free with the garden pattern: rosemary sprigs make stems, cherry tomato slices make petals and red onion makes the flower heads.

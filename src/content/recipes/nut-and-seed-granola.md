@@ -237,8 +237,5 @@ createdAt: "2026-12-22"
 5. Spread thinly over the two trays and press down hard; packing it tightly is what makes crunchy clusters.
 6. Bake for 12–18 minutes, until lightly golden, then leave to cool on the trays.
 7. Break into pieces and keep in an airtight container for up to 4 weeks.
-
-## Tips
-
-- A handful of dried cranberries scattered over once it has cooled adds a sweet-tart note.
-- One serving is about 35 g.
+8. A handful of dried cranberries scattered over once it has cooled adds a sweet-tart note.
+9. One serving is about 35 g.

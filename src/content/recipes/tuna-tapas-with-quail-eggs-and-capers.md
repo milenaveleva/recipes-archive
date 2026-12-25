@@ -273,7 +273,4 @@ createdAt: "2026-12-22"
 4. Put the quail eggs into cold water, bring to the boil and cook for exactly 80–90 seconds. Cool them, then peel.
 5. Cut the capers and the boiled quail eggs into wedges and halve the olives. Slice the baguette.
 6. Put a piece of lettuce on each baguette slice, pile on about 40 g of the tuna spread, then garnish with olive, caper, quail egg and a little fresh dill.
-
-## Tips
-
-- For extra crunch, toast the baguette slices in a little olive oil before serving.
+7. For extra crunch, toast the baguette slices in a little olive oil before serving.

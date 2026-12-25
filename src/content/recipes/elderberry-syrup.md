@@ -164,7 +164,4 @@ updatedAt: "2026-12-22"
 1. Put the elderberries, water and any spices you are using into a saucepan and simmer over medium-high heat for 45–60 minutes, until reduced by about half.
 2. Let it cool completely, then strain into a bowl, pressing the berries with a wooden spoon to get all the juice out. Discard the berries and spices.
 3. Whisk in the honey and pour into clean jars. Keep in the fridge.
-
-## Tips
-
-- A serving is 1 tablespoon.
+4. A serving is 1 tablespoon.

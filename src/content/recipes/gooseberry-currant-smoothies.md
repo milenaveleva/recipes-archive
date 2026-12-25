@@ -235,7 +235,4 @@ updatedAt: "2026-12-22"
 1. Blend the gooseberry smoothie ingredients in a high-speed blender until smooth and pour into a glass.
 2. Rinse the blender, then blend the currant smoothie ingredients the same way.
 3. Drink both straight away.
-
-## Tips
-
-- Oat milk, coconut milk or coconut water all work in place of the almond milk.
+4. Oat milk, coconut milk or coconut water all work in place of the almond milk.

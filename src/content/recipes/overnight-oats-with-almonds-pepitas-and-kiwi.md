@@ -221,9 +221,6 @@ createdAt: "2026-12-22"
 2. Tip them into a bowl or a lidded jar and stir in the pumpkin seeds, cinnamon and cranberries.
 3. Add the oat milk and water, stir, cover and leave in the fridge overnight to soften.
 4. In the morning, spoon into two bowls, stir in a little extra oat milk if it is too thick, and top with the yoghurt, kiwi and a drizzle of honey if you like.
-
-## Tips
-
-- For one serving, halve every quantity.
-- No food processor? Use quick oats and flaked almonds and skip the pulsing.
-- Kept covered in the fridge, the soaked oats last up to 4 days, so a double batch covers most of the week.
+5. For one serving, halve every quantity.
+6. No food processor? Use quick oats and flaked almonds and skip the pulsing.
+7. Kept covered in the fridge, the soaked oats last up to 4 days, so a double batch covers most of the week.

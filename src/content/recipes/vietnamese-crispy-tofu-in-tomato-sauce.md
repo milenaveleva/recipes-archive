@@ -247,8 +247,5 @@ createdAt: "2026-12-22"
 5. In the little oil left in the hot wok, fry the garlic and the white parts of the spring onion over high heat for 30 seconds until fragrant. Add the diced tomatoes and cook for 3–4 minutes, pressing them with a wooden spoon, until you have a thick, juicy tomato sauce.
 6. Pour in the soy and honey mixture and boil for 1 minute, then toss in the crisp tofu and the chopped spring onion greens. Toss over high heat for 1 more minute so the rich tomato glaze coats every piece.
 7. Pile the hot rice into deep bowls, spoon the glossy tomato tofu alongside and crown it with plenty of coriander leaves. Serve straight away.
-
-## Tips
-
-- For the crispest result, press the tofu between kitchen towels under a weight (such as a chopping board and a tin) for at least 10 minutes before coating it.
-- Choose fully ripe, deep red tomatoes: they cook down into a naturally sweet, rich sauce.
+8. For the crispest result, press the tofu between kitchen towels under a weight (such as a chopping board and a tin) for at least 10 minutes before coating it.
+9. Choose fully ripe, deep red tomatoes: they cook down into a naturally sweet, rich sauce.

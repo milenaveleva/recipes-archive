@@ -209,7 +209,4 @@ createdAt: "2026-12-22"
 5. Melt 130 g of the dark chocolate over a pan of simmering water and spread it over all four baked layers. Chill until the chocolate sets. Meanwhile make the cream.
 6. Mix the mascarpone with the honey, then gently fold in the stiffly whipped plant-based cream. Grate or finely chop the remaining 50 g of dark chocolate and stir it into the cream.
 7. Stack the cooled, chocolate-coated layers with the mascarpone cream between them. Decorate the top with leftover hazelnuts or chocolate shavings. It is worth letting it rest in the fridge for a few hours before serving.
-
-## Tips
-
-- The meringue layers are best when they are crisp outside and still slightly soft inside. Make sure the oven is not too hot!
+8. The meringue layers are best when they are crisp outside and still slightly soft inside. Make sure the oven is not too hot!

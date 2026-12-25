@@ -195,7 +195,4 @@ createdAt: "2026-12-22"
 1. Pour 350 ml water into a bowl, add the matcha powder and whisk thoroughly with a hand whisk until free of lumps.
 2. Stir in the coconut milk, honey, vanilla extract and chia seeds. Mix well, then leave in the fridge for at least 6 hours, ideally overnight.
 3. Before serving, stir the thickened pudding again, divide it between glasses and top with fresh raspberries.
-
-## Tips
-
-- For an even creamier texture, replace part of the coconut milk with thicker coconut cream.
+4. For an even creamier texture, replace part of the coconut milk with thicker coconut cream.

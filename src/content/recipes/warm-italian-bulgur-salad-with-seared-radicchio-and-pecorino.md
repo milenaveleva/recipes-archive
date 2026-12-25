@@ -227,8 +227,5 @@ createdAt: "2026-12-22"
 3. Wash the radicchio, pat dry and cut it into wedges or thick strips. Heat 1 tbsp olive oil in a pan, add the radicchio, season with salt and pepper and sear over high heat for 2–3 minutes, so it caramelises slightly but keeps its crunch.
 4. In a small bowl whisk the remaining 3 tbsp olive oil with the balsamic vinegar, honey, a pinch of salt and freshly ground black pepper.
 5. In a large salad bowl toss the warm bulgur with the seared radicchio and toasted walnuts, drizzle with the honey-balsamic dressing and shave the pecorino thinly over the top. Serve warm.
-
-## Tips
-
-- Searing and the sweet honey-balsamic dressing balance the gentle bitterness of the radicchio.
-- Make it ahead: the salad is also excellent cold the next day as a packed lunch.
+6. Searing and the sweet honey-balsamic dressing balance the gentle bitterness of the radicchio.
+7. Make it ahead: the salad is also excellent cold the next day as a packed lunch.

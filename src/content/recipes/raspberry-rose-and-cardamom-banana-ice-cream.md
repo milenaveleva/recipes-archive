@@ -162,8 +162,5 @@ createdAt: "2026-12-22"
 1. Put the frozen banana, raspberries, rose water, honey and cardamom in a food processor.
 2. Process, scraping down as needed, until the mixture is as smooth and creamy as soft-serve. Taste and add a little more rose water or honey if you like.
 3. Eat straight away, or pack into a lidded tub and freeze until firmer.
-
-## Tips
-
-- Keeps in the freezer for 1–2 weeks.
-- Good scattered with cacao nibs and fresh raspberries.
+4. Keeps in the freezer for 1–2 weeks.
+5. Good scattered with cacao nibs and fresh raspberries.

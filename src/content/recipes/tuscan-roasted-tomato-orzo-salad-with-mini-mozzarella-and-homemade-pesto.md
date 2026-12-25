@@ -260,8 +260,5 @@ createdAt: "2026-12-22"
 4. Make the pesto: in a food processor, blend the fresh basil leaves, the garlic, the grated Parmesan, the remaining olive oil and the lemon juice. Season with a pinch of salt and freshly ground black pepper and blend to a smooth emulsion.
 5. In a large bowl, toss the cooked orzo with the fresh pesto. Add the lukewarm roasted tomatoes, the drained mini mozzarella balls and the rocket. Mix gently so the tomatoes don't break up.
 6. Scatter the toasted pine nuts on top and serve lukewarm or at room temperature as a hearty main-course salad.
-
-## Tips
-
-- The salad can be made ahead: mix the pasta and roasted tomatoes with the pesto, but add the rocket and pine nuts only just before serving so they stay crisp.
-- Black Kalamata olives make a good addition.
+7. The salad can be made ahead: mix the pasta and roasted tomatoes with the pesto, but add the rocket and pine nuts only just before serving so they stay crisp.
+8. Black Kalamata olives make a good addition.

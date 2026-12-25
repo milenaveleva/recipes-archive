@@ -135,8 +135,5 @@ createdAt: "2026-12-22"
 2. Pour into a shallow 20–23 cm metal or glass dish and freeze for 1 hour.
 3. Drag a fork through the mixture to break up the ice crystals forming around the edges and on top.
 4. Keep freezing and scraping every hour until the whole dish has turned into loose, fluffy ice flakes, 4–6 hours in all. Spoon into a lidded container.
-
-## Tips
-
-- Blitz in 1 tsp fresh thyme leaves, or ½ tsp vanilla with a little black pepper, before freezing for a twist.
-- Keeps in the freezer for up to a month.
+5. Blitz in 1 tsp fresh thyme leaves, or ½ tsp vanilla with a little black pepper, before freezing for a twist.
+6. Keeps in the freezer for up to a month.

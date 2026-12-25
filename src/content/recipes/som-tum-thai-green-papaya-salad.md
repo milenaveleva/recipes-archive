@@ -229,7 +229,4 @@ createdAt: "2026-12-22"
 4. In a separate small bowl, stir the lime juice, fish sauce and honey together until the honey dissolves.
 5. Pour the dressing over the vegetables and toss everything thoroughly.
 6. Finally scatter the salad with fresh Thai basil and the golden roasted peanuts. Serve straight away.
-
-## Tips
-
-- If you can't find green papaya, use a firm unripe mango, or a mix of carrot and daikon for a similar texture.
+7. If you can't find green papaya, use a firm unripe mango, or a mix of carrot and daikon for a similar texture.

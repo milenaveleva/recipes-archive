@@ -246,8 +246,5 @@ createdAt: "2026-12-22"
 4. Leave to rise in the tin for another 25 minutes. Meanwhile coarsely grate the pecorino, drain the mozzarella and tear it into small pieces, and strip the rosemary leaves from the sprigs.
 5. Drizzle the dough with the remaining olive oil, then press your fingers deep into it to make the typical schiacciata dimples. Scatter the pecorino and mozzarella into the dimples and over the surface, then the rosemary leaves and the flaky salt.
 6. Bake in an oven heated to 220 °C for 18–20 minutes until the edges are crisp, the bread is golden and the cheese has melted and browned. Cool on a rack for a few minutes, then slice while warm.
-
-## Tips
-
-- Plenty of extra virgin olive oil is the hallmark of a Tuscan schiacciata: it makes the crust irresistibly crisp and the crumb silky soft.
-- Drizzle a few drops of acacia honey over the warm, salty pecorino when serving.
+7. Plenty of extra virgin olive oil is the hallmark of a Tuscan schiacciata: it makes the crust irresistibly crisp and the crumb silky soft.
+8. Drizzle a few drops of acacia honey over the warm, salty pecorino when serving.

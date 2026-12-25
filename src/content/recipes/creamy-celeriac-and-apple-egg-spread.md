@@ -199,7 +199,4 @@ createdAt: "2026-12-22"
 2. Meanwhile, clean and peel the celeriac and grate it finely. Wash the apple and grate it coarsely with the skin on. When the eggs are cooked, cool, peel and grate them coarsely too.
 3. In a medium bowl, mix the grated celeriac, apple and egg with the cream cheese, Dijon mustard and lemon juice. Work it together well, then season with salt and pepper to taste.
 4. Serve the spread with fresh sourdough or whole-grain pastries. Kept in an airtight container in the fridge, it lasts 3-4 days.
-
-## Tips
-
-- Garnish with finely chopped chives and freshly ground pepper before serving for an even stronger flavour.
+5. Garnish with finely chopped chives and freshly ground pepper before serving for an even stronger flavour.

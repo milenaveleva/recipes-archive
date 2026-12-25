@@ -228,8 +228,5 @@ createdAt: "2026-12-22"
 5. Bake in an oven preheated to 180 °C for about 25 minutes, until the top is lightly browned and cooked through.
 6. Towards the end of the baking, whisk the egg whites with the remaining 45 g of honey into a stiff, glossy meringue that holds peaks.
 7. Take the pudding out of the oven, pile or spread the meringue on top and make rustic waves with the back of a spoon. Return to the oven at 150 °C for another 10–12 minutes, until the meringue has a golden, crisp crust. Leave to cool until warm before serving.
-
-## Tips
-
-- Slightly stale, 1–2-day-old rolls soak up the vanilla milk better without turning mushy.
-- Serve warm.
+8. Slightly stale, 1–2-day-old rolls soak up the vanilla milk better without turning mushy.
+9. Serve warm.

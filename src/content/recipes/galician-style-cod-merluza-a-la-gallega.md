@@ -246,8 +246,5 @@ createdAt: "2026-12-22"
 5. In a small frying pan, warm the olive oil. Add the thinly sliced garlic and fry over low to medium heat until golden (take care it does not burn). Take the pan off the heat and let the oil cool for 1 minute.
 6. Stir the smoked paprika into the warm oil, then add the white wine vinegar so the flavours come together.
 7. Lift the potatoes and onion onto plates, top with the cod and pour plenty of the hot garlic and paprika ajada oil over it. Sprinkle with finely chopped fresh parsley and serve at once.
-
-## Tips
-
-- The secret is the temperature of the ajada oil: always stir the paprika into oil that is off the heat and has cooled slightly, as paprika turns bitter in oil that is too hot.
-- Serve with crusty whole-wheat baguette or sourdough to mop up the rich, spiced garlic oil.
+8. The secret is the temperature of the ajada oil: always stir the paprika into oil that is off the heat and has cooled slightly, as paprika turns bitter in oil that is too hot.
+9. Serve with crusty whole-wheat baguette or sourdough to mop up the rich, spiced garlic oil.

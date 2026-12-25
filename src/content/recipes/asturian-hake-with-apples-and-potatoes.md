@@ -261,8 +261,5 @@ createdAt: "2026-12-22"
 5. Season the rinsed and dried hake fillets with salt and pepper, then dust them in the remaining flour. Heat the remaining 2 tbsp olive oil in another pan and sear the fish quickly for 1 minute on each side to form a nice crust.
 6. Place the seared hake and the par-boiled potato slices in the simmering apple sauce. Cover and cook over low heat for 6–8 minutes, until the fish is cooked through, flaky and has taken on the flavour of the sauce.
 7. To serve, arrange the hake on plates with the apple wedges and potatoes, spoon over plenty of the sauce and sprinkle with finely chopped fresh parsley.
-
-## Tips
-
-- A tart apple variety balances the natural sweetness of the fish and the sauce best.
-- Don't braise the hake for too long: as soon as the flesh turns white and flakes easily with a fork, take it off the heat so it stays moist.
+8. A tart apple variety balances the natural sweetness of the fish and the sauce best.
+9. Don't braise the hake for too long: as soon as the flesh turns white and flakes easily with a fork, take it off the heat so it stays moist.

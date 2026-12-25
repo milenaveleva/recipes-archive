@@ -167,7 +167,4 @@ createdAt: "2026-12-22"
 
 1. Put the balsamic vinegar, honey, Dijon mustard, salt and a tablespoon of water into a tall, narrow container. Blend thoroughly with a stick blender.
 2. With the blender running, slowly pour in the olive oil until you have a smooth, silky emulsion. Serve straight away with your favourite salad.
-
-## Tips
-
-- For a thicker dressing, use balsamic glaze instead of plain vinegar, or add a little more mustard.
+3. For a thicker dressing, use balsamic glaze instead of plain vinegar, or add a little more mustard.

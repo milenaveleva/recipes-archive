@@ -319,8 +319,5 @@ createdAt: "2026-12-22"
 6. Slice the cucumber into half-moons, halve the cherry tomatoes and slice the red onion very thinly. Roughly chop the remaining mint leaves.
 7. Divide the mixed salad leaves between plates or deep bowls and arrange the cucumber, tomatoes and red onion on top.
 8. Place the hot falafel on the vegetables, drizzle generously with the garlicky lemon tahini dressing, scatter with the fresh mint and serve at once.
-
-## Tips
-
-- For lighter falafel, brush them with a little olive oil and bake in an oven preheated to 200 °C or in an air fryer for 15–18 minutes.
-- Add a handful of pomegranate seeds or some toasted sesame seeds to the salad for extra texture.
+9. For lighter falafel, brush them with a little olive oil and bake in an oven preheated to 200 °C or in an air fryer for 15–18 minutes.
+10. Add a handful of pomegranate seeds or some toasted sesame seeds to the salad for extra texture.

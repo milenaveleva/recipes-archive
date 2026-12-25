@@ -249,8 +249,5 @@ createdAt: "2026-12-22"
 3. Pat the sea bream fillets thoroughly dry with kitchen paper, lightly score the skin and season both sides with salt and pepper. Heat the remaining 1 tbsp olive oil in a frying pan over medium-high heat.
 4. Place the fillets skin side down in the pan and press gently with a spatula for the first 30 seconds so the skin browns evenly. Fry for 3-4 minutes until the skin is golden and crisp, then turn and cook for another 1-2 minutes on the other side.
 5. Serve the hot, crisp sea bream with the boiled new potatoes and spoon plenty of the fresh, herby mojo verde over it.
-
-## Tips
-
-- The secret of crisp fish skin is a dry surface: always blot the fillets thoroughly before frying.
-- Mojo verde keeps for 4-5 days in a tightly closed jar in the fridge and is also great with roasted vegetables or other grilled dishes.
+6. The secret of crisp fish skin is a dry surface: always blot the fillets thoroughly before frying.
+7. Mojo verde keeps for 4-5 days in a tightly closed jar in the fridge and is also great with roasted vegetables or other grilled dishes.

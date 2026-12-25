@@ -265,8 +265,5 @@ createdAt: "2026-11-14"
 7. Push the eggplant slightly to the edge of the wok and in the middle add the finely chopped garlic, ginger, sliced chilli and the white parts of the spring onions. Stir and fry for 30-40 seconds until an intense aroma is released.
 8. Return the crispy tofu to the wok with the eggplant. Stir the prepared sauce again and pour it into the hot wok. Keep tossing and shaking the pan for about 1 minute until the sauce thickens and coats the vegetables and tofu cubes like a glossy, fragrant glaze.
 9. Turn off the heat and sprinkle with the fresh green spring onion and toasted sesame seeds. Serve immediately, hot, with the fragrant steamed brown jasmine rice.
-
-## Tips
-
-- The secret to perfectly crispy tofu is thorough moisture removal: press the tofu with paper towels for a few minutes before tossing it in the cornstarch.
-- If you want an even spicier Sichuan experience, fry a pinch of Sichuan pepper or chilli powder in the wok together with the garlic.
+10. The secret to perfectly crispy tofu is thorough moisture removal: press the tofu with paper towels for a few minutes before tossing it in the cornstarch.
+11. If you want an even spicier Sichuan experience, fry a pinch of Sichuan pepper or chilli powder in the wok together with the garlic.

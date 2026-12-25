@@ -278,7 +278,4 @@ updatedAt: "2026-12-22"
 4. Spoon or pipe the batter into the pan and bake for 16–20 minutes, until lightly browned and a toothpick comes out clean. Rest in the pan for 5 minutes, then cool fully on a rack.
 5. For the glaze, blend the thawed blueberries, cashews, honey, lemon juice, olive oil and water until completely smooth, scraping down the sides as you go.
 6. Dip the top of each cooled donut into the glaze. They are best eaten the day they are made; keep in an airtight container until then.
-
-## Tips
-
-- Light coconut milk can replace the almond milk.
+7. Light coconut milk can replace the almond milk.

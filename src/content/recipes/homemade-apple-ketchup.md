@@ -218,7 +218,4 @@ createdAt: "2026-12-22"
 2. Put the prepared ingredients in a large pan. Add the whole cloves, allspice, black peppercorns and bay leaves. Cook over medium heat, stirring now and then, for about 45 minutes.
 3. Purée the cooked mixture with a stick blender, then press it through a fine sieve so it is completely smooth. Pour it back into the pan, then add the honey, cider vinegar, paprika and salt. Cook on the lowest heat for about 4 hours, or until it reaches the thickness you want. Test it by dropping a little onto a saucer: if no water separates from it, it is ready. At the end, blend it thoroughly once more for a silky texture.
 4. Fill the hot ketchup into sterilised jars, seal them, then process them in a water bath at 85 °C for 20 minutes.
-
-## Tips
-
-- You control the thickness with the cooking time. If you like it thicker, keep cooking it patiently.
+5. You control the thickness with the cooking time. If you like it thicker, keep cooking it patiently.

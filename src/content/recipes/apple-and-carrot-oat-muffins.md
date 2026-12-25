@@ -227,7 +227,4 @@ createdAt: "2026-12-22"
 5. Add a pinch of salt to the egg whites and whisk to stiff peaks. Gently fold the whites into the batter. Fill the muffin moulds (silicone or paper cases) with the batter.
 6. Drain the raisins and chop them into smaller pieces. Add them to the batter with the grated carrot and apple, and stir through.
 7. Bake at 180 °C for 30–35 minutes until golden brown.
-
-## Tips
-
-- Let the muffins cool completely before serving; that is when they taste best. They are great for lunch boxes too.
+8. Let the muffins cool completely before serving; that is when they taste best. They are great for lunch boxes too.

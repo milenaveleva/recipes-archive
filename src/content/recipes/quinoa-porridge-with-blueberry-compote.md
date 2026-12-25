@@ -242,7 +242,4 @@ createdAt: "2026-12-22"
 3. For the compote, put the blueberries and water in a small pan over medium heat once the quinoa is simmering, and cook for about 10 minutes, pressing some of the berries as they soften. Off the heat, stir in the honey, vanilla, lemon juice and salt.
 4. Take the quinoa off the heat, stir in the honey and vanilla, then blend a third to a half of it with a stick blender so the rest is held in a creamy base.
 5. Spoon into bowls and top with the warm compote.
-
-## Tips
-
-- To reheat a portion, warm it in a small pan over medium heat with a splash of water or almond milk, stirring, for about 5 minutes.
+6. To reheat a portion, warm it in a small pan over medium heat with a splash of water or almond milk, stirring, for about 5 minutes.

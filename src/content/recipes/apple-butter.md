@@ -176,8 +176,5 @@ updatedAt: "2026-12-22"
 2. Blend until smooth, in a blender or with a stick blender in the pot.
 3. For a thicker spread, simmer uncovered in a saucepan for another 15–20 minutes, stirring often.
 4. Cool, spoon into jars and keep in the fridge.
-
-## Tips
-
-- Without a slow cooker, cook it in a heavy saucepan over the lowest heat for 8–10 hours, stirring occasionally.
-- A split vanilla pod can replace the extract; remove it before blending.
+5. Without a slow cooker, cook it in a heavy saucepan over the lowest heat for 8–10 hours, stirring occasionally.
+6. A split vanilla pod can replace the extract; remove it before blending.

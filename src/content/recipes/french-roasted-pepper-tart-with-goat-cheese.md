@@ -237,8 +237,5 @@ createdAt: "2026-12-22"
 6. Crumble the goat cheese over the vegetables, then scatter with the picked thyme leaves, salt and freshly ground black pepper. Drizzle with the remaining 1 tbsp olive oil.
 7. Bake in the preheated oven for 20–25 minutes, until the pastry edges have risen high and are golden and crisp and the goat cheese has softened and browned.
 8. Take the tart out of the oven and, while it is still warm, drizzle the honey over it. Scatter with a few more thyme sprigs, leave to rest for 3–5 minutes, then slice and serve warm.
-
-## Tips
-
-- For a richer flavour, add a few toasted pine nuts or black olives to the peppers before serving.
-- Brush the pastry border with a little beaten egg before baking for a glossier, deep golden crust.
+9. For a richer flavour, add a few toasted pine nuts or black olives to the peppers before serving.
+10. Brush the pastry border with a little beaten egg before baking for a glossier, deep golden crust.

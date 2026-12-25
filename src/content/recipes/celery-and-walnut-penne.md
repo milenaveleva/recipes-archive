@@ -249,8 +249,5 @@ createdAt: "2026-12-22"
 6. Add the sliced celery, season with a pinch of salt and freshly ground black pepper, and fry over higher heat for 4–5 minutes, until nicely browned but still crunchy.
 7. Add the drained hot penne straight to the pan with the celery. Pour in 100 ml of the pasta water, grate in the zest of the organic lemon and squeeze in a little lemon juice. Toss over medium heat for 1–2 minutes, shaking the pan, so the starchy water and olive oil form a silky emulsion on the pasta.
 8. Take the pan off the heat and sprinkle with the freshly grated pecorino, the toasted walnuts, the finely chopped parsley and the reserved celery leaves. Toss well and serve straight away, piping hot, with extra pecorino on top.
-
-## Tips
-
-- Don't throw away the celery leaves: they are tender and give the pasta a wonderfully fresh, herby finish.
-- For an even creamier texture, work a tablespoon of extra virgin olive oil into the pasta off the heat at the very end (mantecatura).
+9. Don't throw away the celery leaves: they are tender and give the pasta a wonderfully fresh, herby finish.
+10. For an even creamier texture, work a tablespoon of extra virgin olive oil into the pasta off the heat at the very end (mantecatura).

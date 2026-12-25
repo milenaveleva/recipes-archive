@@ -250,8 +250,5 @@ createdAt: "2026-12-22"
 2. Make the dressing: in a small bowl, mix the red wine vinegar, 1 tsp honey, the olive oil and the mustard. Season with salt and pepper to taste.
 3. Core the apple and dice it. Scrape the seeds out of the pomegranate and break the goat cheese into pieces. Toast the pecans in a frying pan with the 2 tbsp honey until it coats the nuts. Take care not to let it burn, or it turns bitter.
 4. Toss the drained kale with the dressing, then serve topped with the apple, the pomegranate seeds, the glazed pecans and the goat cheese.
-
-## Tips
-
-- Walnuts work instead of pecans if that is what you have.
-- The salad is more filling with a little cooked quinoa stirred through.
+5. Walnuts work instead of pecans if that is what you have.
+6. The salad is more filling with a little cooked quinoa stirred through.

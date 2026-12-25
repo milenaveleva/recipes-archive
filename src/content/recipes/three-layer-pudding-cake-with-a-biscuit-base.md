@@ -187,7 +187,4 @@ createdAt: "2026-12-22"
 2. Make the biscuit base: blitz the biscuits finely in a food processor. Add the olive oil and 150 ml of the oat milk and mix until the mixture comes together. Press it evenly into the base of the tin with a glass or your hand.
 3. Make the pudding: bring 400 ml of the remaining oat milk to the boil in a large pan over medium heat. Whisk the remaining 250 ml oat milk with the cornstarch, cocoa and vanilla in a bowl until smooth. When the milk is hot, pour in the starch mixture, add the 2 tbsp honey and stir constantly for 1–2 minutes until thick.
 4. Pour the thick pudding over the biscuit base and refrigerate for at least 2 hours until fully set. Slice and serve.
-
-## Tips
-
-- Decorate the top with fresh berries or a little grated dark chocolate.
+5. Decorate the top with fresh berries or a little grated dark chocolate.

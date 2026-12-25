@@ -205,8 +205,5 @@ createdAt: "2026-12-22"
 1. Warm the honey and water in a small pan over a low heat until the honey has dissolved completely. Add the thinly sliced fresh ginger and the sage leaves. Simmer gently for 2–3 minutes to release the flavours, then turn off the heat and leave to cool completely. Finally strain the syrup through a fine sieve.
 2. Fill a large jug halfway with ice cubes. Pour in the strained, cooled ginger and sage syrup, the apple juice and the freshly squeezed lemon juice. Stir well with a long spoon.
 3. Top up the jug with cold sparkling soda water and add the thinly sliced apple, the orange wedges (or orange peel) and a few fresh sage leaves. Stir gently, pour into glasses filled with ice and serve straight away.
-
-## Tips
-
-- For a fuller flavour, add a little extra orange juice or a spicy non-alcoholic ginger beer alongside the soda water.
-- Make ahead for parties: the ginger and sage honey syrup keeps for 3–4 days in a sealed jar in the fridge, so filling the jug takes moments when guests arrive.
+4. For a fuller flavour, add a little extra orange juice or a spicy non-alcoholic ginger beer alongside the soda water.
+5. Make ahead for parties: the ginger and sage honey syrup keeps for 3–4 days in a sealed jar in the fridge, so filling the jug takes moments when guests arrive.

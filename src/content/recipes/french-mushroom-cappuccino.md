@@ -259,7 +259,4 @@ createdAt: "2026-12-22"
 7. Warm the oat milk in a small pan to 65–70 °C (do not let it boil), then whisk it into a thick, creamy foam with a milk frother or hand whisk.
 8. Ladle the hot, silky mushroom soup into deep plates or elegant cups. Gently spoon the velvety foam on top, just like a café cappuccino.
 9. Before serving, sprinkle the foam with a hint of ground pepper or crumbled thyme. Serve at once.
-
-## Tips
-
-- For an even more intense mushroom flavour, set aside 2 tablespoons of nice browned mushroom slices before blending and put them under the foam.
+10. For an even more intense mushroom flavour, set aside 2 tablespoons of nice browned mushroom slices before blending and put them under the foam.

@@ -191,7 +191,4 @@ createdAt: "2026-11-14"
 2. Cut the cherry tomatoes into sixths and lightly press them with a spoon in a bowl so they release their juices.
 3. Add the remaining ingredients: the cooked shrimp, Greek yogurt, finely chopped spring onion and garden cress. Season with a pinch of salt and freshly squeezed lemon juice.
 4. Mix everything thoroughly, then garnish with fresh basil leaves. Chill in the fridge before serving so the flavours meld and the cocktail is pleasantly cold.
-
-## Tips
-
-- Serve the cocktail in elegant glasses, or on iceberg lettuce leaves for an even more striking effect.
+5. Serve the cocktail in elegant glasses, or on iceberg lettuce leaves for an even more striking effect.

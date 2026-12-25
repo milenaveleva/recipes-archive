@@ -264,7 +264,4 @@ createdAt: "2026-12-22"
 3. Make the cream: rinse out the food processor and blend 200 g of the blueberries with the quark, honey and vanilla extract until smooth. Whisk the agar powder into the almond milk in a small saucepan, bring to the boil and simmer for 1-2 minutes, stirring, until dissolved. Blend it into the cream straight away. Pour the cream over the base and chill for at least 1 hour.
 4. Meanwhile make the blueberry jelly: put the remaining 200 g blueberries, 80 ml water and the chia seeds in a tall container and blend with a stick blender.
 5. After at least 1 hour of chilling, take out the cake and spread the blueberry chia mixture over the top. Return it to the fridge for at least 6 hours (or overnight). Before serving, decorate with fresh blueberries and mint.
-
-## Tips
-
-- Decorate the cake with extra fresh blueberries and mint for an even more striking look.
+6. Decorate the cake with extra fresh blueberries and mint for an even more striking look.

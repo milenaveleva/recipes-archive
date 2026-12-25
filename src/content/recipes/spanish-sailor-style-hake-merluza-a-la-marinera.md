@@ -243,8 +243,5 @@ createdAt: "2026-12-22"
 4. In the same pan, cook the chopped onion until translucent, 3–4 minutes. Add the crushed garlic and the smoked paprika and stir quickly for about 30 seconds, taking care that the paprika does not burn.
 5. Pour in the broth and lemon juice and boil for 2 minutes. Then add the vegetable stock, bring to the boil and simmer gently for 4–5 minutes, until the sauce thickens slightly.
 6. Return the seared fillets to the sauce. Cover and braise over low to medium heat for another 4–5 minutes, until the fish is heated through and flakes easily. Turn off the heat, scatter generously with fresh parsley and serve with fresh sourdough bread or boiled potatoes.
-
-## Tips
-
-- On the Spanish coast it comes with crusty bread to mop up every last drop of the silky sauce.
-- For a richer dish, add a handful of peeled shrimp or fresh mussels to the sauce in the last minutes of braising.
+7. On the Spanish coast it comes with crusty bread to mop up every last drop of the silky sauce.
+8. For a richer dish, add a handful of peeled shrimp or fresh mussels to the sauce in the last minutes of braising.

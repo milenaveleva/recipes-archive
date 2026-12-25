@@ -238,8 +238,5 @@ createdAt: "2026-11-22"
 4. Add the halved cherry tomatoes to the pan, season with salt and pepper, and fry over medium-high heat for 3-4 minutes until the skins start to wrinkle and the tomatoes release a juicy sauce.
 5. **Tossing and serving:** Tip the drained hot penne and beans into the pan. Add about half a ladle of the reserved pasta water and half of the grated Parmesan, and toss, shaking the pan, for 1-2 minutes over low heat so that the starchy cooking water, the olive oil and the Parmesan form a silky sauce on the pasta.
 6. Take the pan off the heat and fold in the roughly torn fresh basil leaves. Serve immediately in deep plates, topped with the remaining freshly grated Parmesan and a little more fresh basil.
-
-## Tips
-
-- Cooking the pasta and green beans together in one pot not only saves time and washing up, but also makes sure the beans finish at exactly the same time as the penne.
-- The reserved starchy cooking water is the secret of Italian pasta: mixed with the olive oil and cheese it forms a natural emulsion that makes the sauce cling perfectly to the penne, even without cream.
+7. Cooking the pasta and green beans together in one pot not only saves time and washing up, but also makes sure the beans finish at exactly the same time as the penne.
+8. The reserved starchy cooking water is the secret of Italian pasta: mixed with the olive oil and cheese it forms a natural emulsion that makes the sauce cling perfectly to the penne, even without cream.

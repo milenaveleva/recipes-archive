@@ -240,8 +240,5 @@ updatedAt: "2026-12-22"
 5. Stir the wet mixture into the dry until just combined; the batter should be very thick but still pourable, so add a little flour or coconut milk to adjust.
 6. Divide between the muffin cups and sprinkle a few walnuts on each.
 7. Bake for 22–25 minutes, until browned and a skewer comes out clean. Cool for 5 minutes in the tin, then on a rack.
-
-## Tips
-
-- Unsweetened almond milk can replace the coconut milk.
-- Best on the day they are baked; keep leftovers in an airtight container.
+8. Unsweetened almond milk can replace the coconut milk.
+9. Best on the day they are baked; keep leftovers in an airtight container.

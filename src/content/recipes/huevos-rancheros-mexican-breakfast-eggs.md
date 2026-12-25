@@ -259,7 +259,4 @@ createdAt: "2026-12-22"
 3. In a large frying pan, heat 3 tablespoons of oil over a medium heat. Add the chopped onion and garlic and sauté for 2–3 minutes. Pour in the chopped tomatoes, add the drained red beans and sprinkle with cumin and chili. Stir well, turn the heat down, cover the pan and simmer the sauce for 7–8 minutes.
 4. Season the sauce with salt and pepper. With a spoon, make 4 hollows in the sauce and crack an egg into each. Cover the pan again and cook over a medium heat for another 3–4 minutes, until the egg whites have set but the yolks are still soft.
 5. Turn off the heat and divide the contents of the pan into 4 portions, one egg each. Crumble the white cheese over the top, sprinkle with fresh coriander and serve at once.
-
-## Tips
-
-- Serve the huevos rancheros with warmed whole-wheat tortillas or crusty sourdough bread.
+6. Serve the huevos rancheros with warmed whole-wheat tortillas or crusty sourdough bread.

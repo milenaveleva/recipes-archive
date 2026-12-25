@@ -174,7 +174,4 @@ createdAt: "2026-12-22"
 3. Turn the heat down and simmer for 2 minutes, stirring, so the agar dissolves completely.
 4. Take the pan off the heat, divide the pudding among 4 glasses (about 250 ml each) and refrigerate for at least 4 hours to set.
 5. Before serving, sprinkle the top with toasted coconut chips. For the best flavour and texture, take the puddings out of the fridge 1 hour before eating.
-
-## Tips
-
-- Leave the pudding at room temperature for at least 1 hour before serving: the flavour becomes more intense and the texture silkier. Each portion can be decorated with fresh mint.
+6. Leave the pudding at room temperature for at least 1 hour before serving: the flavour becomes more intense and the texture silkier. Each portion can be decorated with fresh mint.

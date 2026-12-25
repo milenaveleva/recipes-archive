@@ -265,8 +265,5 @@ createdAt: "2026-12-22"
 7. Scatter the torn mozzarella and the strips of smoked parenica over the dough. Cover with the seasoned potato slices, slightly overlapping, then sprinkle with the fresh rosemary leaves and drizzle with the remaining 10 ml of olive oil.
 8. Bake on the lower-middle shelf of the hot oven for 15–18 minutes, until the base and edges are golden and crisp, the potato edges are browned and the smoked cheese has melted.
 9. Slice straight after baking and serve hot and crisp.
-
-## Tips
-
-- The secret of a crisp potato pizza is drying the potato slices thoroughly before seasoning, so they roast rather than steam.
-- For a more rustic Roman pizza, give the dough a long, cold overnight rise in the fridge.
+10. The secret of a crisp potato pizza is drying the potato slices thoroughly before seasoning, so they roast rather than steam.
+11. For a more rustic Roman pizza, give the dough a long, cold overnight rise in the fridge.

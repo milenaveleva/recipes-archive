@@ -247,8 +247,5 @@ createdAt: "2026-12-22"
 6. Spoon into the tin and bake for about 15 minutes, until risen and springy.
 7. Let the doughnuts cool a little before turning them out.
 8. For the glaze, stir the 16 g honey, cocoa and lemon juice together and spoon it over the cooled doughnuts.
-
-## Tips
-
-- A plain gluten-free flour can be used for the buckwheat; check it contains no lupin flour.
-- One egg can bind the batter in place of the chia gel.
+9. A plain gluten-free flour can be used for the buckwheat; check it contains no lupin flour.
+10. One egg can bind the batter in place of the chia gel.

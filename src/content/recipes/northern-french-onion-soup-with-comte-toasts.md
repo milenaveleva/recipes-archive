@@ -256,7 +256,4 @@ createdAt: "2026-12-22"
 4. Boil for 3–4 minutes until reduced by half. Then pour in the remaining 1 litre of vegetable broth and add the thyme and bay leaves. Bring to the boil, then cover and simmer gently over low heat for 20–25 minutes.
 5. Meanwhile, cut the baguette into thick slices and toast both sides lightly in a dry frying pan or in the oven.
 6. Remove the bay leaves from the soup. Ladle the hot soup into ovenproof bowls, place 1–2 slices of toasted baguette on each, and sprinkle generously with the grated Comté. Put under a grill preheated to 220 °C for 4–5 minutes until the cheese has melted completely and turned golden. Serve piping hot.
-
-## Tips
-
-- If you have no ovenproof bowls, put the cheese on the baguette slices on a baking tray, melt it in the oven, and lay the toasts on the hot soup just before serving.
+7. If you have no ovenproof bowls, put the cheese on the baguette slices on a baking tray, melt it in the oven, and lay the toasts on the hot soup just before serving.

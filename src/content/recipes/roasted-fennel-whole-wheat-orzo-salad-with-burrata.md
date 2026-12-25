@@ -240,8 +240,5 @@ createdAt: "2026-11-14"
 5. **Assembly and serving:** Peel the orange with a sharp knife, removing the white pith as well, then cut it into nice fillets (segments). Squeeze the juice from what remains of the orange into a small bowl and mix with the remaining 2 tablespoons of extra virgin olive oil and a pinch of salt and pepper.
 6. In a large salad bowl, toss the cooled orzo with the roasted caramelised fennel, the fresh rocket, the orange segments and the orange dressing. Divide between two deep plates.
 7. Place a whole burrata on top of each portion. Gently cut a cross in the cheeses so the creamy centre slowly flows out. Sprinkle with the golden pine nuts and the reserved fennel fronds and serve immediately.
-
-## Tips
-
-- For an even more intense citrus flavour, grate a little organic orange zest over the pasta when mixing the dressing.
-- The salad is fantastic both warm and cold, so it can be made the evening before for lunch at work the next day, but always put the burrata on top just before eating!
+8. For an even more intense citrus flavour, grate a little organic orange zest over the pasta when mixing the dressing.
+9. The salad is fantastic both warm and cold, so it can be made the evening before for lunch at work the next day, but always put the burrata on top just before eating!

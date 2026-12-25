@@ -233,9 +233,6 @@ createdAt: "2026-12-22"
 4. Slice the vegetables and separate the lettuces into leaves.
 5. Drain the tuna and season it with a few drops of lemon juice if you like.
 6. Serve in a deep salad bowl.
-
-## Tips
-
-- It works with any other vegetables.
-- White wine vinegar can be used in place of the lemon.
-- Capers also go well in the salad.
+7. It works with any other vegetables.
+8. White wine vinegar can be used in place of the lemon.
+9. Capers also go well in the salad.

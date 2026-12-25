@@ -220,8 +220,5 @@ createdAt: "2026-12-22"
 1. Whisk the almond butter, honey and vanilla together in a bowl or jug, then whisk in the cocoa and the almond milk until no lumps remain.
 2. Stir in the oats and chia seeds, pour everything into a 500 ml jar, close it and refrigerate for at least 3 hours.
 3. Stir well to loosen any clumps of chia, then top with the walnuts and chocolate.
-
-## Tips
-
-- The jar keeps for up to 4 days in the fridge.
-- With quick oats, use about 60 ml less milk, or add a little more chia, so the mixture is not too runny.
+4. The jar keeps for up to 4 days in the fridge.
+5. With quick oats, use about 60 ml less milk, or add a little more chia, so the mixture is not too runny.

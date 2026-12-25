@@ -234,8 +234,5 @@ createdAt: "2026-12-22"
 5. Carefully slide the tofu cubes into the wok, add 100 ml hot water, bring to the boil and simmer for 3–4 minutes so the tofu absorbs the spicy flavours.
 6. Stir the cornstarch and soy mixture again and drizzle it slowly into the wok, stirring gently in circles so the tofu does not break. Boil for 1–2 more minutes, until the sauce thickens into a glossy, silky coating on the tofu.
 7. Turn off the heat, scatter with the reserved spring onion greens and serve hot with the steamed rice.
-
-## Tips
-
-- For a softer texture, blanch the tofu cubes in hot salted water for 2 minutes before adding them to the wok: they become even silkier but keep their shape.
-- Adjust the heat easily: less chilli makes a mild dish, extra chilli flakes give an authentically fiery Sichuan flavour.
+8. For a softer texture, blanch the tofu cubes in hot salted water for 2 minutes before adding them to the wok: they become even silkier but keep their shape.
+9. Adjust the heat easily: less chilli makes a mild dish, extra chilli flakes give an authentically fiery Sichuan flavour.

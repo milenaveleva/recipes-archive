@@ -175,7 +175,4 @@ createdAt: "2026-12-22"
 1. Pick over the basil leaves, peel the garlic and finely grate the cheeses.
 2. Put all the ingredients in a food processor or blender.
 3. Blend until you reach a creamy pesto consistency. Add a little more olive oil if needed.
-
-## Tips
-
-- Covered with a thin layer of olive oil, the pesto keeps in the fridge for several days.
+4. Covered with a thin layer of olive oil, the pesto keeps in the fridge for several days.

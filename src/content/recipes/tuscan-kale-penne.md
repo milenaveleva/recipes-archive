@@ -254,8 +254,5 @@ createdAt: "2026-12-22"
 4. Meanwhile, bring plenty of water to the boil in a large pot with the tablespoon of salt and cook the penne al dente, 1 minute less than the packet time. Before draining, scoop out 150 ml of the starchy cooking water.
 5. Tip the drained hot penne straight onto the braised kale in the pan. Stir in the remaining 1½ tablespoons of olive oil, the grated lemon zest and 1 tablespoon of lemon juice. Stir over medium heat while gradually adding the reserved pasta water and two thirds of the grated Parmesan, until a glossy, silky sauce coats the pasta.
 6. Serve straight away in deep bowls, topped with the remaining Parmesan and chilli flakes and a few drops of extra virgin olive oil for the perfect Tuscan finish.
-
-## Tips
-
-- Starchy pasta water is the real secret of Italian cooking: simmered with the olive oil and Parmesan it emulsifies into a soft, creamy coating for the pasta.
-- Fresh lemon zest balances the earthy notes of the kale and the heat of the chilli in true Mediterranean harmony.
+7. Starchy pasta water is the real secret of Italian cooking: simmered with the olive oil and Parmesan it emulsifies into a soft, creamy coating for the pasta.
+8. Fresh lemon zest balances the earthy notes of the kale and the heat of the chilli in true Mediterranean harmony.

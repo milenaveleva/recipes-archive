@@ -296,7 +296,4 @@ createdAt: "2026-12-22"
 3. For the caramelised onion, heat the olive oil in a frying pan and add the sliced red onions. Cook covered for 15 minutes, stirring now and then. When the onion has collapsed and turned golden, add the honey and the balsamic vinegar. Cook for another 5 minutes, until syrupy.
 4. Fry the vegan patties in a hot frying pan or on a grill for 2-3 minutes on each side. Cut the buns in half and toast them on the cut side.
 5. Assemble the burgers: spread the bottom of each bun with the dill dressing, add salad leaves, then the cooked patty. Pile on caramelised onion and mango salsa. Garnish with fresh dill and close with the top of the bun. Enjoy!
-
-## Tips
-
-- For an even creamier burger, put a slice of vegan cheese on the patty in the last minute of cooking and let it melt under a lid.
+6. For an even creamier burger, put a slice of vegan cheese on the patty in the last minute of cooking and let it melt under a lid.

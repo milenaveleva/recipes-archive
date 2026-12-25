@@ -217,10 +217,7 @@ createdAt: "2026-11-14"
 3. Cut the tomatoes into wedges.
 4. Cut the carrots into strips.
 5. Toss the fresh vegetables together and serve with the vinaigrette.
-
-## Tips
-
-- The vinaigrette is perfect for any salad.
-- You can also use Dijon or wholegrain mustard.
-- Put any vegetables in the salad: cucumber, beetroot, endive and so on.
-- The salad can also be made with a soft-boiled egg.
+6. The vinaigrette is perfect for any salad.
+7. You can also use Dijon or wholegrain mustard.
+8. Put any vegetables in the salad: cucumber, beetroot, endive and so on.
+9. The salad can also be made with a soft-boiled egg.

@@ -245,8 +245,5 @@ createdAt: "2026-12-22"
 7. Spread the slices generously with the cheese mixture right to the edges, so the crust does not burn.
 8. Lay the slices on the tray and bake for 8–10 minutes, until the cheese has melted, puffed up and turned golden and blistered.
 9. Take out of the oven, scatter with the remaining spring onion and serve hot and crisp.
-
-## Tips
-
-- For a smoky flavour, replace half of the cheese with smoked cheese.
-- A great way to use up day-old bread: the inside stays soft while the base turns crisp.
+10. For a smoky flavour, replace half of the cheese with smoked cheese.
+11. A great way to use up day-old bread: the inside stays soft while the base turns crisp.

@@ -288,8 +288,5 @@ createdAt: "2026-12-22"
 6. Add the pumpkin cubes, drained chickpeas, chopped tomatoes and coconut milk. Season with salt and stir well.
 7. Bring to the boil, then reduce the heat, cover and simmer over low to medium heat for about 18–20 minutes, until the pumpkin is completely tender and the sauce has thickened to a silky consistency.
 8. Take the curry off the heat and squeeze in the lime juice to balance the flavours. Serve with the warm basmati rice, sprinkled generously with freshly chopped coriander.
-
-## Tips
-
-- If you use Hokkaido pumpkin, there is no need to peel it: the skin softens completely as it cooks.
-- Leftover curry tastes even better the next day as the spices meld. It keeps for 3 days in the fridge.
+9. If you use Hokkaido pumpkin, there is no need to peel it: the skin softens completely as it cooks.
+10. Leftover curry tastes even better the next day as the spices meld. It keeps for 3 days in the fridge.

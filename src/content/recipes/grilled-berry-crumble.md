@@ -146,7 +146,4 @@ createdAt: "2026-12-22"
 2. While the fruit cooks, make the crumble: mix the flour with the remaining 15 g honey and the olive oil. Rub together quickly with your fingers until crumbly. Add ground cinnamon or ground almonds to taste.
 3. Scatter the crumble over the fruit and grill for about 10 minutes more, until the fruit releases its juice and the crumble is golden and crisp.
 4. Serve warm.
-
-## Tips
-
-- Use a disposable aluminium tray or a heatproof ceramic dish.
+5. Use a disposable aluminium tray or a heatproof ceramic dish.

@@ -173,8 +173,5 @@ createdAt: "2026-12-22"
 
 1. Put the balsamic vinegar, honey, Dijon mustard, salt and a tablespoon of water into a tall, narrow container. Blend thoroughly with a stick blender.
 2. Slowly pour in the olive oil while blending continuously until you have a smooth, silky emulsion. The dressing is ready when its texture is uniform.
-
-## Tips
-
-- For a thicker dressing, use balsamic glaze in place of plain vinegar, or add a little more mustard.
-- The dressing keeps in a tightly closed jar in the fridge for up to a week. Shake well before use!
+3. For a thicker dressing, use balsamic glaze in place of plain vinegar, or add a little more mustard.
+4. The dressing keeps in a tightly closed jar in the fridge for up to a week. Shake well before use!

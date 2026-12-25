@@ -149,7 +149,4 @@ updatedAt: "2026-12-22"
 
 1. Cut the tomatoes into thick slices and lay them on a plate.
 2. Tear the basil over the top, drizzle with the olive oil and finish with a little salt and freshly cracked pepper.
-
-## Tips
-
-- Mixing tomatoes of different colours makes the plate more striking.
+3. Mixing tomatoes of different colours makes the plate more striking.

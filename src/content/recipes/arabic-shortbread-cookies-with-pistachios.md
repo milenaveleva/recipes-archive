@@ -153,7 +153,4 @@ createdAt: "2026-12-22"
 2. After resting, preheat the oven to 160°C and line a baking tray with baking paper. Take the dough out of the fridge and shape it into 20 equal balls. Place them on the tray and gently flatten each with your palm to about 1 cm thick. Press a pistachio into the centre of each cookie.
 3. Bake the cookies in the preheated oven at 155-160°C for 10-15 minutes.
 4. Take the cookies out of the oven and leave them to cool on the tray for 10 minutes. They are then ready to serve.
-
-## Tips
-
-- If you have no pistachios, blanched almonds work just as well.
+5. If you have no pistachios, blanched almonds work just as well.

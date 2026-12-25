@@ -205,7 +205,4 @@ createdAt: "2026-12-22"
 
 1. Put the lentils, rinsed in cold water, in a medium pan (no need to soak them first). Cover generously with cold water, then add the 2 bay leaves and the whole garlic cloves. Season with salt and pepper to taste.
 2. Cook the lentils for about 30 minutes, depending on the variety, until tender. At the end add the tagliatelle and cook briefly until the pasta is done too. Finally drizzle with a little extra virgin olive oil. You can add a few more drops of oil on top in the bowl.
-
-## Tips
-
-- Freshly grated Parmesan makes it even richer.
+3. Freshly grated Parmesan makes it even richer.

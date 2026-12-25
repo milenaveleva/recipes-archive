@@ -285,7 +285,4 @@ createdAt: "2026-12-22"
 4. Stir in the tomato paste and the spices (paprika, oregano, chilli, salt). Add the cooked beans and partly crush them with a wooden spoon. Let everything heat through well.
 5. Halve the avocado, remove the stone and skin, then mash it with a fork. Add the lemon juice and season with a little salt.
 6. Pile salad leaves onto the tortillas, then add the bean mixture, the avocado cream and the sliced tomato. Roll up the burritos carefully, then toast them on both sides in a dry frying pan.
-
-## Tips
-
-- When serving, offer plant-based sour cream or fresh coriander alongside for extra flavour.
+7. When serving, offer plant-based sour cream or fresh coriander alongside for extra flavour.

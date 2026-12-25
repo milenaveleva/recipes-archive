@@ -293,7 +293,4 @@ createdAt: "2026-12-22"
 4. Pour in the water, mix well and simmer for 3–4 minutes.
 5. Add the paneer, cover and cook over a low-medium heat for 4–5 minutes.
 6. Thin the gravy with a little more water if you like, scatter with coriander and serve.
-
-## Tips
-
-- Firm tofu works well instead of paneer, and extra vegetables can be simmered in the gravy.
+7. Firm tofu works well instead of paneer, and extra vegetables can be simmered in the gravy.

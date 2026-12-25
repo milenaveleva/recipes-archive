@@ -306,7 +306,4 @@ createdAt: "2026-12-22"
 8. Boil the potatoes in salted water and blanch the zucchini and snow peas.
 9. Then sauté them with the mushrooms and leeks in the rest of the olive oil. Season with herbs.
 10. Serve the fish with the vegetables and the herb sauce.
-
-## Tips
-
-- You can also make it with one and a half fish, fish fillets or prawns.
+11. You can also make it with one and a half fish, fish fillets or prawns.

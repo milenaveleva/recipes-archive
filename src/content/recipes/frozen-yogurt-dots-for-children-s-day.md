@@ -166,7 +166,4 @@ createdAt: "2026-12-22"
 
 1. Melt the chocolate over a pan of simmering water. Mix it with half of the Greek yogurt and sweeten with 2 tbsp of honey. Blend the mango with the other half of the yogurt. Add the remaining 4 tbsp of honey (or more to taste) and the olive oil. Mix both mixtures well. They should be slightly chilled so they are easy to work with.
 2. Now shape the dots. Fill a piping bag first with one mixture, then with the other. Use the smallest nozzle you can. Line a tray or chopping board that fits in your freezer with baking paper and pipe tiny dots onto it. For a perfect shape, press down the little peaks on top of the dots with a toothpick. Then freeze overnight.
-
-## Tips
-
-- This is a perfect joint activity for Children's Day: the children can mix the batches themselves while you help them pipe the dots.
+3. This is a perfect joint activity for Children's Day: the children can mix the batches themselves while you help them pipe the dots.

@@ -195,8 +195,5 @@ createdAt: "2026-12-22"
 3. Roast for 25–35 minutes, until deeply golden.
 4. Pile the grated haloumi along each half, press the tomato pieces into it, dust with paprika and return to the oven for 2–3 minutes, until the cheese softens.
 5. Top with basil, squeeze over the lemon juice and serve straight away.
-
-## Tips
-
-- Haloumi is salty, so no extra salt is needed.
-- Kabocha squash, carrots and potatoes roast well the same way.
+6. Haloumi is salty, so no extra salt is needed.
+7. Kabocha squash, carrots and potatoes roast well the same way.

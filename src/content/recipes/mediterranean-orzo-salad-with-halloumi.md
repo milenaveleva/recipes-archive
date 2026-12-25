@@ -249,8 +249,5 @@ createdAt: "2026-12-22"
 4. In a large salad bowl, combine the cooled orzo, sun-dried tomatoes, cherry tomatoes, baby spinach and garlic.
 5. Dress the salad with the remaining olive oil and the freshly squeezed lemon juice. Season with a pinch of salt and freshly ground black pepper and toss gently.
 6. Serve in deep plates, topped with the warm halloumi and sprinkled with the roughly chopped pistachios.
-
-## Tips
-
-- Fry the halloumi just before serving so it stays warm and juicy.
-- The salad can be made ahead and chilled; add the halloumi and pistachios just before serving.
+7. Fry the halloumi just before serving so it stays warm and juicy.
+8. The salad can be made ahead and chilled; add the halloumi and pistachios just before serving.

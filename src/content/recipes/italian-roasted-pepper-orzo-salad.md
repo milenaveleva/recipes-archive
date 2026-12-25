@@ -259,8 +259,5 @@ createdAt: "2026-12-22"
 5. Toast the pine nuts in a dry frying pan over low heat for 2–3 minutes until fragrant and golden, taking care not to burn them.
 6. In a large mixing bowl, combine the cooled orzo, the roasted pepper strips, the drained olives, the mozzarella torn into bite-sized pieces and the rocket. Pour over the balsamic dressing and toss gently.
 7. Just before serving, scatter the toasted pine nuts over the salad and tear plenty of fresh basil leaves on top. Eat it straight away at room temperature, or chill for 30 minutes so the flavours come together even more.
-
-## Tips
-
-- The natural sweetness of the roasted peppers pairs beautifully with the tangy balsamic and creamy mozzarella. If you are short of time, use roasted peppers from a jar.
-- The salad packs well and doesn't go soggy by the next day, so it is ideal as a make-ahead office lunch or for a picnic.
+8. The natural sweetness of the roasted peppers pairs beautifully with the tangy balsamic and creamy mozzarella. If you are short of time, use roasted peppers from a jar.
+9. The salad packs well and doesn't go soggy by the next day, so it is ideal as a make-ahead office lunch or for a picnic.

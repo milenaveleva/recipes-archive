@@ -243,7 +243,4 @@ updatedAt: "2026-12-22"
 3. Pour in the broth, cover and simmer for 20–30 minutes until the squash is very soft.
 4. Add the lime juice and blend until smooth with a stick blender, or in batches in a jug blender.
 5. Ladle into bowls and scatter with parsley.
-
-## Tips
-
-- Water can replace the broth for a lighter soup; cilantro can replace the parsley.
+6. Water can replace the broth for a lighter soup; cilantro can replace the parsley.

@@ -263,7 +263,4 @@ updatedAt: "2026-12-22"
 2. Cook the onion in a non-stick frying pan over medium-high heat for 3–5 minutes until soft. Add the pepper and tomato and cook for 2–3 minutes more.
 3. Pour in the batter and leave it untouched for 2 minutes. When the edges begin to set, break it up with a spatula and keep turning it for 3–4 minutes until cooked through and no longer wet.
 4. Off the heat, stir in most of the herbs and the lemon juice. Serve topped with the remaining herbs.
-
-## Tips
-
-- Water or vegetable broth can replace the almond milk, though the scramble will be a little less tender.
+5. Water or vegetable broth can replace the almond milk, though the scramble will be a little less tender.

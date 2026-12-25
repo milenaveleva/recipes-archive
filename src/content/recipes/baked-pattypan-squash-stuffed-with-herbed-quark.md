@@ -222,7 +222,4 @@ createdAt: "2026-12-22"
 2. In a bowl, mix the quark, sour cream, crushed garlic, finely chopped dill and parsley and the chopped squash flesh. Season with salt and freshly ground black pepper.
 3. Salt the insides of the squashes lightly, drizzle with a little olive oil, then fill them with the herbed quark.
 4. Place them on a lined baking tray and sprinkle with the grated trappista. Bake at 180 °C for 30–35 minutes, until the squash is tender and the cheese golden. Serve warm with a fresh salad.
-
-## Tips
-
-- Before serving, sprinkle with a little more chopped dill and a few drops of extra virgin olive oil.
+5. Before serving, sprinkle with a little more chopped dill and a few drops of extra virgin olive oil.

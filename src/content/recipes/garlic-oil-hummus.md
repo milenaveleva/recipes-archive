@@ -180,8 +180,5 @@ createdAt: "2026-12-22"
 2. Put the chickpeas, lemon juice, tahini and garlic-infused oil in a food processor or blender and blend to a thick paste.
 3. Season with salt and pepper, then keep the motor running and add the water a little at a time until the hummus is as loose and smooth as you like it.
 4. Spoon into a bowl and serve with crackers or raw vegetable sticks.
-
-## Tips
-
-- A pinch of ground cumin or paprika blended in with the seasoning gives it more depth.
-- Taste before serving and adjust the lemon, salt and water.
+5. A pinch of ground cumin or paprika blended in with the seasoning gives it more depth.
+6. Taste before serving and adjust the lemon, salt and water.

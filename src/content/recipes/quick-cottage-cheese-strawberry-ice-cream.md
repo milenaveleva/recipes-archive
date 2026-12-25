@@ -141,7 +141,4 @@ createdAt: "2026-12-22"
 1. Wash the strawberries well, hull them and put them in a blender with the cottage cheese and honey. Blend until completely smooth.
 2. Pour the mixture into an airtight container and freeze for at least 3 hours.
 3. Once frozen, take it out and serve straight away. This ice cream is best fresh and does not keep well for long.
-
-## Tips
-
-- Swap the strawberries for blueberries, raspberries or banana.
+4. Swap the strawberries for blueberries, raspberries or banana.

@@ -218,7 +218,4 @@ createdAt: "2026-12-22"
 5. Fold the chocolate chips through with a spatula; if the batter is too stiff to pour, loosen it with a splash of oat milk.
 6. Spread into the tin and bake for 20–25 minutes, until a skewer pushed into the middle comes out with a few moist crumbs.
 7. Leave to cool completely in the tin before lifting out and cutting into 12 pieces. Dust with a little cocoa if you like.
-
-## Tips
-
-- Fresh berries or chopped pecans, walnuts or macadamias can go in alongside the chocolate chips.
+8. Fresh berries or chopped pecans, walnuts or macadamias can go in alongside the chocolate chips.

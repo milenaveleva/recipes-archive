@@ -257,8 +257,5 @@ createdAt: "2026-12-22"
 4. Put the roasted pepper in a food processor or blender with the peeled garlic, ricotta, plant-based cream, finely grated Parmesan, eggs and the remaining olive oil. Season with salt and pepper, add the freshly grated nutmeg and the fresh basil leaves, and blend to a completely smooth, velvety cream.
 5. Divide the silky pepper mixture between the prepared ramekins. Stand them in a deep baking tin and pour hot water around them to come halfway up their sides (bain-marie).
 6. Bake in the oven at 170 °C for 35–40 minutes, until the flans are set but the centres still have a gentle wobble. Lift them out of the water, cool for 5–10 minutes, then serve lukewarm in the ramekins or carefully turned out, garnished with fresh basil leaves and a few drops of extra virgin olive oil.
-
-## Tips
-
-- The water bath (bagnomaria) is the key to a silky, creamy flan whose edges don't burn or dry out.
-- They look great turned out or served in the ramekins; crusty sourdough baguette and a fresh rocket salad go best alongside.
+7. The water bath (bagnomaria) is the key to a silky, creamy flan whose edges don't burn or dry out.
+8. They look great turned out or served in the ramekins; crusty sourdough baguette and a fresh rocket salad go best alongside.

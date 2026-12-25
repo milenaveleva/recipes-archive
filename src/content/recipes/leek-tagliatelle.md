@@ -221,8 +221,5 @@ createdAt: "2026-11-22"
 5. **Cook the pasta and assemble:** Meanwhile, cook the tagliatelle in the rolling salted water until al dente (about 1–2 minutes less than the packet time). Before draining, scoop out 150–200 ml of the starchy cooking water.
 6. Toss the drained tagliatelle directly into the leek base in the pan. Add the remaining extra olive oil (15 g), the finely grated Parmesan and a little cooking water. Mix and toss vigorously for 1–2 minutes, so that a silky, creamy emulsion coats the strands.
 7. Take off the heat and sprinkle with the chopped fresh parsley and freshly ground black pepper. Serve immediately in warm deep plates, topped with a little extra grated Parmesan.
-
-## Tips
-
-- The key to the silky texture is the starchy pasta water, olive oil and Parmesan quickly mixed together in the hot pan, which creates an authentic Italian sauce even without cream.
-- A splash of vegetable broth with a few drops of fresh lemon juice gives the sauce a pleasant acidity.
+8. The key to the silky texture is the starchy pasta water, olive oil and Parmesan quickly mixed together in the hot pan, which creates an authentic Italian sauce even without cream.
+9. A splash of vegetable broth with a few drops of fresh lemon juice gives the sauce a pleasant acidity.

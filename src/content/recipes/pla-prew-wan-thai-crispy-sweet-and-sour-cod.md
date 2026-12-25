@@ -290,8 +290,5 @@ createdAt: "2026-12-22"
 5. In the oil left in the pan, stir-fry the chopped garlic and the white parts of the spring onions over high heat for about 30 seconds until fragrant. Add the pepper and pineapple and stir-fry for 2 more minutes so the vegetables stay pleasantly crunchy.
 6. Pour in the sweet and sour sauce and boil briskly for 1 minute until it thickens to a glossy coating. Toss in the crispy cod so the sauce coats it while the fish stays crisp.
 7. Spoon the steaming rice into bowls, add the sweet and sour cod alongside and garnish with the reserved spring onion greens and fresh coriander. Serve straight away, piping hot.
-
-## Tips
-
-- The key to crisp fish is patting the fillet completely dry before coating: the starch then sticks perfectly and forms a delicate, extra-crisp crust in the hot oil.
-- The sauce balances the sharpness of the rice vinegar, the sweetness of the honey and the natural fruitiness of the pineapple. For a softer flavour, add a little pineapple juice.
+8. The key to crisp fish is patting the fillet completely dry before coating: the starch then sticks perfectly and forms a delicate, extra-crisp crust in the hot oil.
+9. The sauce balances the sharpness of the rice vinegar, the sweetness of the honey and the natural fruitiness of the pineapple. For a softer flavour, add a little pineapple juice.

@@ -265,8 +265,5 @@ createdAt: "2026-12-22"
 4. Sprinkle generously with the grated gouda and the torn mozzarella, then with the freshly grated Parmesan. Make sure cheese reaches the very edge of the dough: against the side of the pan it forms an irresistibly crisp, caramelised cheese crust.
 5. Put the pan on the lower-middle shelf of the oven and bake for 15–18 minutes until the base is golden and crisp and the cheeses on top are bubbling and browned.
 6. Take out of the oven, leave to cool in the pan for 3–4 minutes, then slide onto a board. Scatter with fresh basil leaves, cut into wedges and serve hot.
-
-## Tips
-
-- The secret is oiling the pan generously: the olive oil fries the base and sides crisp on the hot metal while the inside of the dough stays light and soft.
-- If you don't have a cast-iron pan, a heavy round pie or cake tin works perfectly too.
+7. The secret is oiling the pan generously: the olive oil fries the base and sides crisp on the hot metal while the inside of the dough stays light and soft.
+8. If you don't have a cast-iron pan, a heavy round pie or cake tin works perfectly too.

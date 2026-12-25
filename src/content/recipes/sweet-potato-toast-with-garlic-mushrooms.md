@@ -194,7 +194,4 @@ updatedAt: "2026-12-22"
 2. Trim the ends of the sweet potato and cut it lengthways into slices about 1 cm thick. Lay them on the sheet and bake for 15–20 minutes until a fork slides in easily.
 3. Meanwhile, cook the mushrooms in a small non-stick pan over medium-high heat with a splash of water for 3–5 minutes until soft. Add the garlic and cook for 2–3 minutes more, then take the pan off the heat and stir in the parsley and lemon juice.
 4. Spoon the mushrooms over the hot sweet potato slices and eat straight away.
-
-## Tips
-
-- Baked slices keep in the fridge for a few days and can be reheated in a toaster.
+5. Baked slices keep in the fridge for a few days and can be reheated in a toaster.

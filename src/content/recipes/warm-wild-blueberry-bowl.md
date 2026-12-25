@@ -163,7 +163,4 @@ updatedAt: "2026-12-22"
 1. Warm the blueberries and honey in a large saucepan over medium heat for 6–8 minutes, until the berries soften and release their juice.
 2. Stir the arrowroot into the cold water until smooth, pour it into the pan and simmer for 2 minutes, stirring, until thickened.
 3. Take off the heat and leave to cool for a few minutes, then spoon into a bowl and scatter fresh berries on top if you like.
-
-## Tips
-
-- A pinch of cinnamon or pumpkin pie spice, or a drop of alcohol-free vanilla, can go in with the honey.
+4. A pinch of cinnamon or pumpkin pie spice, or a drop of alcohol-free vanilla, can go in with the honey.

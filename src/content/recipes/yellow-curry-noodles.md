@@ -292,8 +292,5 @@ updatedAt: "2026-12-22"
 2. Blend all the sauce ingredients until smooth; a minute or two in a high-speed blender will warm it slightly.
 3. Pour the sauce over the noodles and toss until everything is coated.
 4. Serve topped with basil and cilantro, with lime wedges to squeeze over.
-
-## Tips
-
-- For a warm version, simmer the sauce and noodles with 360 ml coconut milk and ½ tsp sea salt for 10–15 minutes until the vegetable noodles soften.
-- Without coconut aminos, use 20 g chopped dulse or ¼ tsp sea salt.
+5. For a warm version, simmer the sauce and noodles with 360 ml coconut milk and ½ tsp sea salt for 10–15 minutes until the vegetable noodles soften.
+6. Without coconut aminos, use 20 g chopped dulse or ¼ tsp sea salt.

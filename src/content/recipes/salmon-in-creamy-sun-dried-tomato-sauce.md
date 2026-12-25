@@ -246,7 +246,4 @@ createdAt: "2026-12-22"
 2. Heat the rapeseed oil in a large frying pan over a medium heat. Lay the salmon fillets skin-side down in the hot oil and fry for about 30 seconds. Then lower the heat and fry for another 5–6 minutes. Turn the fillets and fry the other side for 1–2 minutes over a low heat. Lift the salmon out of the pan and set aside.
 3. In the same pan, add the olive oil, chopped onion, garlic and sun-dried tomatoes and fry for 1–2 minutes over a low heat. Pour in the coconut milk, add the grated Parmesan and stir. Return the salmon fillets to the pan and simmer for 4–5 minutes over a low heat. Meanwhile finely chop the parsley. Finally stir the baby spinach and parsley into the sauce, cook for 1 more minute, then take off the heat.
 4. Serve with steamed brown rice and a slice of lemon.
-
-## Tips
-
-- For even more flavour, fry in the seasoned oil from the sun-dried tomato jar instead of the rapeseed oil.
+5. For even more flavour, fry in the seasoned oil from the sun-dried tomato jar instead of the rapeseed oil.

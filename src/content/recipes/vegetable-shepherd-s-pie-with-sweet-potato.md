@@ -325,7 +325,4 @@ createdAt: "2026-12-22"
 7. Meanwhile, preheat the oven to 210°C and get a small baking dish (about 10 × 20 cm) ready. Finely chop the parsley.
 8. Take the vegetable mixture off the heat, stir in the parsley, then season with lemon juice, salt and pepper. Pour the mixture into the baking dish and spread the mash evenly over it. Draw lines across the top of the mash with a fork. Bake at 200-210°C for 35-40 minutes, until the top is golden brown.
 9. Take the shepherd's pie out of the oven, let it rest for a few minutes, then serve hot.
-
-## Tips
-
-- You can sprinkle a little grated cheese over the mash before baking for extra crispness.
+10. You can sprinkle a little grated cheese over the mash before baking for extra crispness.

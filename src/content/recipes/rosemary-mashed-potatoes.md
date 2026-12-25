@@ -193,8 +193,5 @@ updatedAt: "2026-12-22"
 2. Tip them into a large bowl and mash, adding the water a little at a time until the mash is as smooth and loose as you like.
 3. Stir in the rosemary and lemon juice, if using, and season with salt and pepper.
 4. Serve sprinkled with paprika.
-
-## Tips
-
-- Light coconut milk, unsweetened oat milk or almond milk can replace the water for a creamier mash.
-- Use cayenne instead of paprika for a little heat.
+5. Light coconut milk, unsweetened oat milk or almond milk can replace the water for a creamier mash.
+6. Use cayenne instead of paprika for a little heat.

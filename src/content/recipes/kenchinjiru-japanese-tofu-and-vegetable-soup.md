@@ -229,7 +229,4 @@ createdAt: "2026-12-22"
 4. Add the diced potato, carrot, sliced shiitake and grated ginger to the pot. Fry together for another 3–4 minutes, stirring constantly, so the vegetables take on the sesame aroma.
 5. Pour in the vegetable stock and add the soy sauce and mirin. Bring to the boil, then lower the heat, cover and simmer for 15 minutes until the vegetables are completely tender and the flavours have come together.
 6. Ladle the hot, fragrant soup into deep bowls, scatter generously with the freshly sliced spring onion and serve straight away.
-
-## Tips
-
-- The secret of traditional kenchinjiru is frying the ingredients in sesame oil first and tearing the tofu by hand, so it soaks up far more of the savoury vegetable broth.
+7. The secret of traditional kenchinjiru is frying the ingredients in sesame oil first and tearing the tofu by hand, so it soaks up far more of the savoury vegetable broth.

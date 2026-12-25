@@ -202,7 +202,4 @@ createdAt: "2026-12-22"
 3. Season with salt to taste and add a few drops of lemon juice.
 4. Spread the cream over the two tortillas (not quite to the edge, so they roll easily), lay the cucumber sticks in the middle and roll up tightly.
 5. Cut the rolled tortillas into even bite-sized pieces.
-
-## Tips
-
-- The pinwheels make a great snack at home or on the go.
+6. The pinwheels make a great snack at home or on the go.

@@ -285,7 +285,4 @@ createdAt: "2026-12-22"
 6. Bring the soup to the boil, then lower the heat and simmer, half covered, for 15–18 minutes so the deep flavours come together.
 7. Take the soup off the heat and remove the thyme sprigs and bay leaves. Stir in two-thirds of the finely chopped fresh parsley.
 8. Slice the baguette and toast it until crisp in a frying pan or the oven. Ladle the hot mushroom soup into deep plates, sprinkle with the remaining parsley and serve with the crisp toasted baguette.
-
-## Tips
-
-- For an even silkier texture, stir a little extra virgin olive oil into the soup at the end of cooking for a glossy finish.
+9. For an even silkier texture, stir a little extra virgin olive oil into the soup at the end of cooking for a glossy finish.

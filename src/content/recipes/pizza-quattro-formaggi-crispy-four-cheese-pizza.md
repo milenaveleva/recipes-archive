@@ -251,8 +251,5 @@ createdAt: "2026-12-22"
 6. Tear the mozzarella over the base, crumble the gorgonzola evenly over it, scatter over the grated gouda and finally sprinkle with freshly grated parmesan and a pinch of ground black pepper.
 7. Slide the pizza into the hot oven or onto the pizza stone and bake for 8–10 minutes, until the edges are golden and crisp and the cheeses have melted completely and browned slightly.
 8. Take it out of the oven, scatter with fresh basil leaves, drizzle with a few drops of extra virgin olive oil, then slice and serve hot.
-
-## Tips
-
-- For a perfectly crisp base, heat the oven to its maximum with the tray inside for 30 minutes before baking.
-- White pizzas (pizza bianca) are built on juicy mozzarella, so no tomato sauce is needed: the four cheeses are a complete flavour on their own.
+9. For a perfectly crisp base, heat the oven to its maximum with the tray inside for 30 minutes before baking.
+10. White pizzas (pizza bianca) are built on juicy mozzarella, so no tomato sauce is needed: the four cheeses are a complete flavour on their own.

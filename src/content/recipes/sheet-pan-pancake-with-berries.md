@@ -220,7 +220,4 @@ createdAt: "2026-12-22"
 2. In a medium bowl, mix the spelt flour, baking powder and ground cinnamon. Add the honey, the oat milk, the eggs and the olive oil, and whisk by hand into a smooth batter.
 3. Pour the batter into the lined tin and scatter the sliced strawberries and the blueberries on top.
 4. Bake in the preheated oven for 15–20 minutes at 200–210 °C, until golden and springy. Leave to rest for 10 minutes before serving. Serve with plain yogurt.
-
-## Tips
-
-- You can use frozen fruit instead of fresh, but do not thaw it first, so it does not make the batter soggy.
+5. You can use frozen fruit instead of fresh, but do not thaw it first, so it does not make the batter soggy.

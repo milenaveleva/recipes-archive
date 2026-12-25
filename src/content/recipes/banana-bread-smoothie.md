@@ -191,7 +191,4 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Put everything in a blender and whizz until completely smooth and creamy, then drink straight away.
-
-## Tips
-
-- Leave out the yoghurt for a dairy-free version, or blend in a teaspoon of peanut butter for a richer one.
+2. Leave out the yoghurt for a dairy-free version, or blend in a teaspoon of peanut butter for a richer one.

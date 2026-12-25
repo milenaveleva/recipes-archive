@@ -251,7 +251,4 @@ createdAt: "2026-12-22"
 3. Meanwhile, make the garlic oil: peel and finely grate the garlic and mix it with the olive oil, the dried dill and the lemon zest and juice. Rinse the salmon fillets, pat them dry, then season both sides with salt and pepper.
 4. When the potatoes are part-roasted, take out the tray and lower the oven to 170–175°C. Add the green beans to the potatoes, drizzle with half of the garlic oil and toss. Place the salmon fillets on top of the vegetables and brush them with the rest of the garlic oil. Return the tray to the oven and bake for another 12–14 minutes. Meanwhile, finely chop the parsley.
 5. Before serving, sprinkle with the fresh parsley. Divide into three portions and serve hot.
-
-## Tips
-
-- When serving, you can put a fresh lemon slice on each salmon fillet for an even fresher flavour.
+6. When serving, you can put a fresh lemon slice on each salmon fillet for an even fresher flavour.

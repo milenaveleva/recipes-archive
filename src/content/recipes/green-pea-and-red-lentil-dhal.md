@@ -299,8 +299,5 @@ createdAt: "2026-12-22"
 5. Meanwhile, cook the brown basmati rice in a separate pan in twice its volume of lightly salted water until tender, then let it rest covered.
 6. When the lentils are almost completely creamy, stir in the frozen peas. Cook for another 3–4 minutes, just until the peas are heated through but keep their bright green colour and bite. If it gets too thick, add a little more water.
 7. Take off the heat and stir in the lime juice. Spoon the creamy dhal into bowls alongside the steaming rice and scatter generously with freshly chopped coriander.
-
-## Tips
-
-- Add the peas right at the end so they stay pleasantly firm and keep their emerald colour.
-- Covered in the fridge it keeps for 3–4 days; loosen it with a little water when reheating.
+8. Add the peas right at the end so they stay pleasantly firm and keep their emerald colour.
+9. Covered in the fridge it keeps for 3–4 days; loosen it with a little water when reheating.

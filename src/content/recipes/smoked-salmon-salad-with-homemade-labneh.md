@@ -203,9 +203,6 @@ createdAt: "2026-11-14"
 2. The simplest way is to mix Greek yogurt and plant-based sour cream, salt lightly, season to taste, then tip it into cheesecloth and hang it over a bowl to drip overnight in the fridge.
 3. For the salad, put the finished labneh on the bottom, pile the salad leaves on top and season them with a little olive oil, lime juice and a pinch of salt.
 4. Top with the salmon slices and capers and finish with a little dressing.
-
-## Tips
-
-- It can also be made with cured salmon or even tuna.
-- Labneh is excellent as a sandwich spread. If served as a main course, offer brown bread or whole-wheat sourdough toast with it.
-- It also goes well alongside aubergine dip.
+5. It can also be made with cured salmon or even tuna.
+6. Labneh is excellent as a sandwich spread. If served as a main course, offer brown bread or whole-wheat sourdough toast with it.
+7. It also goes well alongside aubergine dip.

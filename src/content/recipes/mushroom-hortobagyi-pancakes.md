@@ -287,8 +287,5 @@ createdAt: "2026-12-22"
 6. Fill the pancakes with the paprika mushroom filling: pile filling along one edge, fold in the sides and roll up tightly. Lay the rolls side by side in an oiled baking dish.
 7. Pour the hot sour-cream paprika sauce evenly over the pancakes. Bake in an oven preheated to 180 °C for 15–20 minutes, until the sauce bubbles and browns at the edges.
 8. To serve, top with the remaining sour cream, scatter generously with finely chopped parsley and serve hot straight away.
-
-## Tips
-
-- For a deeper flavour, replace half the white mushrooms with chestnut mushrooms or porcini.
-- The pancakes can be made the day before, so the dish comes together in moments and can go straight into the oven.
+9. For a deeper flavour, replace half the white mushrooms with chestnut mushrooms or porcini.
+10. The pancakes can be made the day before, so the dish comes together in moments and can go straight into the oven.

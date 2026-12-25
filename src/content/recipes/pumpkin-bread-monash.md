@@ -251,8 +251,5 @@ createdAt: "2026-12-22"
 3. In another bowl, beat the oil, honey, pumpkin, sour cream, eggs and vanilla with an electric mixer until smooth.
 4. Fold the dry ingredients into the wet ones until just combined, pour into the tin and scatter the pumpkin seeds over the top.
 5. Bake for 50–60 minutes, until a skewer pushed into the centre comes out clean.
-
-## Tips
-
-- Without canned pumpkin, boil peeled Kent or kabocha pumpkin for about 10 minutes until soft, drain and purée it.
-- Chopped walnuts or pecans make an equally crunchy topping, and half a cup of dark chocolate chips can be folded through the batter.
+6. Without canned pumpkin, boil peeled Kent or kabocha pumpkin for about 10 minutes until soft, drain and purée it.
+7. Chopped walnuts or pecans make an equally crunchy topping, and half a cup of dark chocolate chips can be folded through the batter.

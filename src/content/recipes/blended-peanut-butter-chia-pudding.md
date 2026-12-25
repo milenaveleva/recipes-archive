@@ -176,7 +176,4 @@ createdAt: "2026-12-22"
 1. Put everything in a blender and blend on high for just over a minute until completely smooth, scraping down once if needed.
 2. Pour into a lidded container or four small jars right away.
 3. Eat it now if you like, but it sets thicker after about 2 hours in the fridge.
-
-## Tips
-
-- Top with chopped salted peanuts and berries or a spoonful of jam.
+4. Top with chopped salted peanuts and berries or a spoonful of jam.

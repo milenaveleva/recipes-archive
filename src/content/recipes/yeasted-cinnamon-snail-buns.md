@@ -255,7 +255,4 @@ createdAt: "2026-12-22"
 6. Divide the remaining dough into 14 pieces, roll each into a 10 cm rope and tuck it against a roll to form the snail body. Leave to rise for another 15 minutes, then brush with the second beaten egg.
 7. Bake in an oven preheated to 180 °C for 10–12 minutes, until golden. Leave to cool completely.
 8. Melt the chocolate and pipe two small dots on each snail head for eyes. Break the pretzel sticks in half and push them into the heads as antennae.
-
-## Tips
-
-- The dough may be sticky at first, but do not add more flour; keep working it until it comes away from the sides of the bowl. This keeps the buns soft.
+9. The dough may be sticky at first, but do not add more flour; keep working it until it comes away from the sides of the bowl. This keeps the buns soft.

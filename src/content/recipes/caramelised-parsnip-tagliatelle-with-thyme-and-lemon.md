@@ -237,7 +237,4 @@ createdAt: "2026-12-22"
 4. Add the garlic and fry for 1 more minute, taking care it does not burn. Season with the salt and freshly ground black pepper.
 5. Add the drained hot tagliatelle to the pan with the rest of the olive oil, the grated lemon zest and a little lemon juice. Pour in some of the reserved cooking water, sprinkle with most of the Parmesan and toss vigorously for 1–2 minutes, until a silky, glossy emulsion coats the pasta.
 6. Serve straight away, topped with the crunchy toasted walnuts, extra Parmesan and a few fresh thyme leaves.
-
-## Tips
-
-- Fry the parsnip rather than stewing it, so it develops a caramelised crust; its natural sweetness pairs beautifully with the salty Parmesan and fresh lemon.
+7. Fry the parsnip rather than stewing it, so it develops a caramelised crust; its natural sweetness pairs beautifully with the salty Parmesan and fresh lemon.

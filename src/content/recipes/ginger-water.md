@@ -144,7 +144,4 @@ updatedAt: "2026-12-22"
 
 1. Grate the ginger into the water, add the lemon juice and sweeten with honey.
 2. Leave to steep for 10–20 minutes, then strain and drink warm or cold.
-
-## Tips
-
-- For a warm version, heat the water and let it cool slightly before adding the lemon and honey.
+3. For a warm version, heat the water and let it cool slightly before adding the lemon and honey.

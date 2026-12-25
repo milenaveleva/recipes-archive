@@ -216,7 +216,4 @@ createdAt: "2026-12-22"
 3. Meanwhile, preheat the oven to 180 °C and line a baking tray with baking paper. Spread the chickpeas on the tray, season with salt and pepper and roast for 20–25 minutes until crisp.
 4. Make the salad and the dressing: cut the cucumber into three. Put one piece in a bowl with the cottage cheese and dill and blend smooth with a stick blender. Season with salt and pepper. Dice the rest of the cucumber, slice the onion thinly and quarter the cherry tomatoes. Toss the vegetables with the dressing.
 5. Let the cooked rice cool, then add it to the salad. Serve with the crisp roasted chickpeas and garnish with extra fresh dill.
-
-## Tips
-
-- Dry the chickpeas thoroughly before roasting so they turn even crisper in the oven.
+6. Dry the chickpeas thoroughly before roasting so they turn even crisper in the oven.

@@ -268,7 +268,4 @@ createdAt: "2026-12-22"
 2. Meanwhile, peel and dice the onion, carrots, parsley root and celeriac (the smaller the dice, the faster they roast). Halve or quarter the cherry tomatoes. Finely chop the garlic.
 3. Preheat the oven to 190 °C (top and bottom heat).
 4. In a roasting tin or baking dish, mix the lentils with the chopped vegetables, garlic, passata, vegetable stock and seasonings. Bake in the middle of the oven until the vegetables are tender (about 40–50 minutes). Five minutes before the end, crumble the feta over the top. Sprinkle with fresh parsley to serve.
-
-## Tips
-
-- Serve with fresh, crusty whole-grain sourdough bread.
+5. Serve with fresh, crusty whole-grain sourdough bread.

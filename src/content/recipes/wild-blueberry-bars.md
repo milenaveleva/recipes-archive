@@ -230,7 +230,4 @@ updatedAt: "2026-12-22"
 4. Press about two thirds of the crumb firmly over the bottom of the tin, using your fingertips or the base of a glass.
 5. Spread the cooled filling over the base, then scatter the remaining crumb on top.
 6. Bake for 30–35 minutes, until the top is golden and the filling bubbles at the edges. Cool completely in the tin before cutting into 12 bars.
-
-## Tips
-
-- Ordinary blueberries work in place of wild ones.
+7. Ordinary blueberries work in place of wild ones.

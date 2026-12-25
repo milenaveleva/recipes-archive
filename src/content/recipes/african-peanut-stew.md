@@ -380,7 +380,4 @@ createdAt: "2026-11-29"
 5. Add the kidney beans, squash and sweet potato, with a little more water if needed to cover the vegetables, and simmer gently for 10 minutes.
 6. Add the peas and simmer for 5 minutes, then stir in the spinach and simmer for 5 minutes more.
 7. Serve topped with the sliced peppers, chopped peanuts, coriander and chilli flakes.
-
-## Tips
-
-- Good with black rice.
+8. Good with black rice.

@@ -192,7 +192,4 @@ createdAt: "2026-12-22"
 2. Toast the walnuts or pine nuts briefly in a dry frying pan for a more intense flavour if you like. Peel the garlic.
 3. Put all the ingredients (greens, nuts, garlic, parmesan) in a food processor or mortar. Gradually add the olive oil and work to the texture you like.
 4. Season the finished pesto with salt and pepper. If it is too thick, add a little more oil. Serve with pasta or fresh whole-wheat baguette.
-
-## Tips
-
-- Store the pesto in the fridge in a sealed jar, covered with a layer of oil on top; it stays fresh for longer.
+5. Store the pesto in the fridge in a sealed jar, covered with a layer of oil on top; it stays fresh for longer.

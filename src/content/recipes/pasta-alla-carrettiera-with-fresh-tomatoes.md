@@ -214,8 +214,5 @@ createdAt: "2026-12-22"
 3. Bring a large pot of salted water to a rolling boil, add the spaghetti and cook it 1 minute less than the packet says, until al dente.
 4. Drain the spaghetti, keeping a little of the cooking water, and toss it straight away into the marinated tomato mixture. The hot pasta gently warms the raw vegetables and releases their aroma. Add 1–2 tbsp of the cooking water if needed.
 5. Sprinkle with the freshly grated pecorino and the chopped parsley, toss and serve immediately.
-
-## Tips
-
-- The Sicilian secret of carrettiera is letting the garlic and tomatoes rest in good extra virgin olive oil, which gives the hot pasta a wonderfully fresh flavour.
-- For extra texture, scatter some whole-wheat breadcrumbs toasted in a little olive oil over the pecorino.
+6. The Sicilian secret of carrettiera is letting the garlic and tomatoes rest in good extra virgin olive oil, which gives the hot pasta a wonderfully fresh flavour.
+7. For extra texture, scatter some whole-wheat breadcrumbs toasted in a little olive oil over the pecorino.

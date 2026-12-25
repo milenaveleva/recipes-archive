@@ -172,7 +172,4 @@ createdAt: "2026-12-22"
 2. In a bowl, mix the olive oil with the salt and freshly ground black pepper.
 3. Toss the dry kale in the seasoned oil until every piece is coated, then spread it on a baking tray lined with baking paper so the leaves do not overlap. Sprinkle the sesame seeds over the top.
 4. Bake in an oven preheated to 180 °C for about 7–10 minutes. Watch that they do not burn: they are ready when crisp but still a bright green.
-
-## Tips
-
-- For an even more special flavour, add a little garlic powder or smoked paprika to the oil mixture.
+5. For an even more special flavour, add a little garlic powder or smoked paprika to the oil mixture.

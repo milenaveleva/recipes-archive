@@ -233,8 +233,5 @@ createdAt: "2026-12-22"
 4. Drizzle generously with the olive oil, then sprinkle with the salt, black pepper, dried oregano and fresh rosemary. Toss well so the seasoned oil coats every piece evenly.
 5. Roast at 200 °C for 40–45 minutes. Halfway through, after about 20–25 minutes, turn the vegetables once with a spatula so the potatoes and peppers soften evenly and turn golden and caramelised on all sides.
 6. When the potatoes are creamy inside and lightly crisp outside and the peppers sweetly caramelised, take the tin out of the oven and rest for 3–5 minutes. Serve as a vegetarian main with crusty whole-grain bread or focaccia.
-
-## Tips
-
-- In Southern Italy a handful of black olives or capers is often added for the last 10 minutes of roasting for an extra piquant Mediterranean note.
-- Cut the potatoes and peppers to a similar size so they soften and colour at the same time in the oven.
+7. In Southern Italy a handful of black olives or capers is often added for the last 10 minutes of roasting for an extra piquant Mediterranean note.
+8. Cut the potatoes and peppers to a similar size so they soften and colour at the same time in the oven.

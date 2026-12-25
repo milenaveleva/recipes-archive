@@ -265,8 +265,5 @@ createdAt: "2026-12-22"
 7. Turn the base over with a spatula. Immediately spread the grilled side thinly with the seasoned tomato sauce, spoon on the ricotta, then sprinkle generously with the mozzarella and Parmesan.
 8. Close the lid of the barbecue (or cover the pan with a large lid) and cook for another 3–4 minutes until the base is crisp and the cheeses have completely melted.
 9. Slide the pizza onto a board, scatter with fresh basil leaves, slice and serve hot.
-
-## Tips
-
-- Take the dough out to the grill on an oiled tray: once it is on the hot grate you need to work quickly.
-- For a smokier flavour, add a little grated smoked scamorza along with the mozzarella.
+10. Take the dough out to the grill on an oiled tray: once it is on the hot grate you need to work quickly.
+11. For a smokier flavour, add a little grated smoked scamorza along with the mozzarella.

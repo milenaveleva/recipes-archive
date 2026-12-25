@@ -262,7 +262,4 @@ createdAt: "2026-11-29"
 3. Shave the fennel very thinly with a mandoline or a sharp knife.
 4. Add the tangerine, fennel, shallot, avocado and pistachios to the dressing and toss well.
 5. Serve over the quinoa, with a pinch of flaky salt on top.
-
-## Tips
-
-- Walnuts or hazelnuts can replace the pistachios.
+6. Walnuts or hazelnuts can replace the pistachios.

@@ -255,8 +255,5 @@ createdAt: "2026-12-22"
 7. Spread the baguette halves generously with the warm black bean purée, then sprinkle evenly with the grated cheese.
 8. Bake for 5–7 minutes until the cheese has melted and is bubbling and the edges of the baguette are crisp.
 9. Take the hot molletes out of the oven, spoon the fresh pico de gallo on top and serve warm straight away.
-
-## Tips
-
-- For more heat, leave the jalapeño seeds in the salsa or add a few drops of your favourite Mexican chilli sauce at the table.
-- Day-old baguette or rolls crisp up perfectly in the oven, so this is a good way to use up leftover bread.
+10. For more heat, leave the jalapeño seeds in the salsa or add a few drops of your favourite Mexican chilli sauce at the table.
+11. Day-old baguette or rolls crisp up perfectly in the oven, so this is a good way to use up leftover bread.

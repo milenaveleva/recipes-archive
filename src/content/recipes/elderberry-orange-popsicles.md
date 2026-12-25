@@ -123,8 +123,5 @@ updatedAt: "2026-12-22"
 
 1. Whisk the elderberry honey into the orange juice.
 2. Pour into ice-pop moulds and freeze overnight.
-
-## Tips
-
-- Coconut water can replace the orange juice.
-- Make the syrup from the Elderberry Syrup recipe.
+3. Coconut water can replace the orange juice.
+4. Make the syrup from the Elderberry Syrup recipe.

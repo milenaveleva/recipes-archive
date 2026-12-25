@@ -179,7 +179,4 @@ createdAt: "2026-12-22"
 3. Add the oats and the grated carrot and knead thoroughly into a sticky mixture that holds its shape.
 4. With wet hands, shape the mixture into 12 small balls and roll them in the desiccated coconut.
 5. Chill the balls in the fridge for at least 30 minutes before serving so they firm up.
-
-## Tips
-
-- For a school snack: in a sealed box in the fridge they keep for up to 5 days.
+6. For a school snack: in a sealed box in the fridge they keep for up to 5 days.

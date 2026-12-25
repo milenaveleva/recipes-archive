@@ -221,7 +221,4 @@ createdAt: "2026-11-14"
 3. Pour the egg mixture into the prepared pan. Place it in the oven and bake for 40-45 minutes at 185-190 °C until the top is golden brown and the egg has set.
 4. After baking, take the frittata out of the oven, cut it into 4 portions and serve fresh.
 5. **Tip:** Sprinkle the frittata with finely chopped fresh chives when serving for an even fresher flavour.
-
-## Tips
-
-- To make it even more filling, add diced boiled potatoes.
+6. To make it even more filling, add diced boiled potatoes.

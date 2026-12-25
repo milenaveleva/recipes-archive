@@ -158,7 +158,4 @@ createdAt: "2026-12-22"
 
 1. Put the washed mint leaves in a small saucepan with the honey and 150 ml water. Bring to the boil and simmer until the honey has dissolved completely. Leave the syrup to cool.
 2. In a large jug, mix the mint syrup with the lemon juice and the ice. Top up with the sparkling mineral water. Taste and add more lemon juice if needed. Garnish with lemon zest and fresh mint sprigs to serve.
-
-## Tips
-
-- For a more intense flavour, lightly crush the mint leaves at the bottom of the jug before pouring in the water.
+3. For a more intense flavour, lightly crush the mint leaves at the bottom of the jug before pouring in the water.

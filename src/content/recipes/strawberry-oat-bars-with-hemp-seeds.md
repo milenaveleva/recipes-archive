@@ -251,8 +251,5 @@ createdAt: "2026-12-22"
 5. Spread the strawberry mixture over the base and scatter the reserved oat mixture over the top.
 6. Bake for 38–45 minutes, until the fruit is bubbling and jammy and the topping is golden.
 7. Leave to cool completely in the tin on a rack, then lift out and cut into 9 squares.
-
-## Tips
-
-- Store the bars in the fridge for 3–4 days.
-- Frozen strawberries work if they taste good once thawed; chop them while still slightly frozen and sweeten to taste.
+8. Store the bars in the fridge for 3–4 days.
+9. Frozen strawberries work if they taste good once thawed; chop them while still slightly frozen and sweeten to taste.

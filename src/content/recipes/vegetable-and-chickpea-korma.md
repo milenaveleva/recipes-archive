@@ -287,8 +287,5 @@ createdAt: "2026-12-22"
 6. Add the cooked chickpeas and the frozen peas and cook for another 6–8 minutes until the korma sauce is creamy and thick and the flavours have come together.
 7. Meanwhile cook the brown basmati rice in twice its volume of lightly salted water for about 25 minutes until tender and fluffy, then leave covered to rest for a few minutes.
 8. Serve the fragrant korma with the steaming rice, scattered with the toasted almonds and finely chopped fresh coriander.
-
-## Tips
-
-- For an even creamier result, stir 2 tablespoons of thick plain yogurt into the sauce off the heat at the end.
-- Leftover korma keeps for 2–3 days in the fridge; the spices become even richer by the next day.
+9. For an even creamier result, stir 2 tablespoons of thick plain yogurt into the sauce off the heat at the end.
+10. Leftover korma keeps for 2–3 days in the fridge; the spices become even richer by the next day.

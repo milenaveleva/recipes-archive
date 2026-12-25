@@ -174,7 +174,4 @@ updatedAt: "2026-12-22"
 1. Lay a nori sheet shiny side down on a board with a long edge towards you.
 2. Along the near edge, line up a quarter of the sprouts, one green onion, one banana, a pinch of dulse and some cilantro.
 3. Wet the far edge of the sheet with a little water, roll up firmly and cut in half. Repeat with the remaining sheets and eat straight away.
-
-## Tips
-
-- Steamed potato chunks can replace the bananas for a savoury version; add a squeeze of lemon if you like.
+4. Steamed potato chunks can replace the bananas for a savoury version; add a squeeze of lemon if you like.

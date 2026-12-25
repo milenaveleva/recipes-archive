@@ -245,8 +245,5 @@ createdAt: "2026-11-14"
 4. **Cooking the pasta and finishing the sauce:** Bring plenty of water to the boil in a large pot, salt it well, then cook the dried penne until al dente, 1 minute less than the time on the package. Before draining, scoop out a cup of starchy cooking water.
 5. Pour the cream into the mushroom and pea base in the pan and simmer over low heat for 2 or 3 minutes until it thickens slightly and forms a creamy sauce. If you find it thick, add a few tablespoons of pasta cooking water.
 6. Tip the drained penne directly into the hot pan. Add half of the freshly grated Parmesan and the finely chopped fresh parsley. Toss thoroughly for 1 or 2 minutes so the silky sauce coats every groove of the pasta. Serve immediately hot, sprinkled with the remaining Parmesan.
-
-## Tips
-
-- Cremini mushrooms give a fuller, nuttier flavour than plain white mushrooms, so it is worth browning them well so the aromas fully develop.
-- The starchy pasta water is worth its weight in gold: if the creamy sauce thickens too much while tossing, 1 or 2 tablespoons of cooking water immediately restore a perfectly silky texture.
+7. Cremini mushrooms give a fuller, nuttier flavour than plain white mushrooms, so it is worth browning them well so the aromas fully develop.
+8. The starchy pasta water is worth its weight in gold: if the creamy sauce thickens too much while tossing, 1 or 2 tablespoons of cooking water immediately restore a perfectly silky texture.

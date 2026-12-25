@@ -206,9 +206,6 @@ updatedAt: "2026-12-22"
 
 1. Put the bananas, wild blueberries, cilantro, barley grass juice powder, spirulina, dulse and orange juice in a high-speed blender and blend until smooth.
 2. Blend in the water if you want a thinner smoothie, then serve.
-
-## Tips
-
-- Blend the 2 oranges whole, peeled and seeded, instead of juicing them.
-- Another banana or a little raw honey softens the taste of the greens.
-- Mango or papaya can replace the bananas.
+3. Blend the 2 oranges whole, peeled and seeded, instead of juicing them.
+4. Another banana or a little raw honey softens the taste of the greens.
+5. Mango or papaya can replace the bananas.

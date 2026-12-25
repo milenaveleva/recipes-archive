@@ -219,7 +219,4 @@ createdAt: "2026-12-22"
 3. Heat the olive oil in the pan over a medium heat. Add the pepper, onion and grated potato and fry together for 4–5 minutes. Season with salt and pepper, then stir in the baby spinach and cook for another 2 minutes.
 4. In a small bowl, beat the eggs with the oat milk and the crumbled cheese. Pour the egg mixture into the pan over the vegetables, stir, then put the pan in the preheated oven. Bake for 8–9 minutes at 200–205 °C.
 5. Take the pan out of the oven, divide into portions and serve warm.
-
-## Tips
-
-- Sprinkle with fresh chives or parsley when serving for a brighter flavour.
+6. Sprinkle with fresh chives or parsley when serving for a brighter flavour.

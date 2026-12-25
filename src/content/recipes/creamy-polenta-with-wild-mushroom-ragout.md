@@ -261,7 +261,4 @@ createdAt: "2026-12-22"
 4. Clean the mushrooms and cut them into smaller pieces. Finely chop the shallots.
 5. Heat the remaining 2 tablespoons of olive oil in a frying pan over a medium heat, add the shallots and sweat until translucent.
 6. Add the thyme leaves and the mushrooms and fry until golden, stirring often. Season with salt and pepper to taste and sprinkle with the chopped parsley. Serve piled onto the creamy polenta.
-
-## Tips
-
-- Season the water and milk mixture well, as polenta is hard to season afterwards. You can also spread the polenta 2 cm thick in a tray, let it cool, then cut it into slices and fry them in olive oil until crisp.
+7. Season the water and milk mixture well, as polenta is hard to season afterwards. You can also spread the polenta 2 cm thick in a tray, let it cool, then cut it into slices and fry them in olive oil until crisp.

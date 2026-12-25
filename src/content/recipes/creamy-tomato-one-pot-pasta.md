@@ -258,8 +258,5 @@ createdAt: "2026-11-26"
 3. Add the asparagus and zucchini and cook over high heat for another 3–5 minutes until lightly browned and starting to soften.
 4. Stir the sauce, pour it into the pan and add the pasta. Mix well, lower to a simmer, cover and cook for 10–14 minutes until the pasta is al dente and the sauce has thickened. If it is still thin, uncover for a few more minutes.
 5. Serve straight away, topped with basil.
-
-## Tips
-
-- Green beans work in place of the asparagus.
-- Chickpea, pea or brown rice pasta can replace the lentil pasta.
+6. Green beans work in place of the asparagus.
+7. Chickpea, pea or brown rice pasta can replace the lentil pasta.

@@ -236,8 +236,5 @@ createdAt: "2026-12-22"
 3. Pour the chopped tomatoes into the pan and season with salt and freshly ground black pepper. Simmer over medium heat for 5–6 minutes until the sauce thickens slightly and the flavours come together.
 4. Lower the heat and stir the mascarpone into the sauce. Keep stirring over low heat until the cheese melts completely into a velvety, creamy orange-red sauce. Add a little of the reserved pasta water if needed for a silky consistency.
 5. Toss the drained penne into the hot mascarpone arrabbiata sauce and stir well for 1 minute so every piece is coated. Serve at once in deep plates, topped with freshly grated Parmesan and fresh basil leaves.
-
-## Tips
-
-- If you prefer it milder, remove the ribs and seeds of the chilli before slicing, or use only half of it.
-- The starchy pasta water works wonders: it emulsifies with the mascarpone and tomatoes into a restaurant-smooth sauce.
+6. If you prefer it milder, remove the ribs and seeds of the chilli before slicing, or use only half of it.
+7. The starchy pasta water works wonders: it emulsifies with the mascarpone and tomatoes into a restaurant-smooth sauce.

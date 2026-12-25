@@ -316,7 +316,4 @@ updatedAt: "2026-12-22"
 4. Spread the mixture in a baking dish and pour over the broth. Cover with baking paper and roast for 30 minutes, then uncover and roast for 15–20 minutes more until tender and caramelised at the edges.
 5. Meanwhile steam the cauliflower for 10–12 minutes until very soft and blend it with the lemon juice, salt and water to a smooth cream.
 6. Spread the cauliflower cream over the roasted vegetables, scatter with the chopped sage and bake for 10 minutes more. Let it stand for a few minutes before serving.
-
-## Tips
-
-- Unsweetened almond milk makes a richer topping than water.
+7. Unsweetened almond milk makes a richer topping than water.

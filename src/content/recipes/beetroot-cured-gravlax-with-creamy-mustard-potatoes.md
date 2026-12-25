@@ -270,7 +270,4 @@ createdAt: "2026-12-22"
 2. Wash the potatoes, halve them and toss with the olive oil, salt and pepper. Roast in an oven at 200°C for about 20 minutes, until golden and tender.
 3. Heat the olive oil in a frying pan, add the Dijon and wholegrain mustard, then pour in the plant-based cooking cream. Simmer briefly until you have a creamy sauce. Toss in the roast potatoes and a little fresh dill, then warm through gently.
 4. Take the cured salmon out of the film, wipe off the excess cure and slice it paper-thin. Serve beside the warm mustard potatoes.
-
-## Tips
-
-- Weigh the salmon down in the fridge (for example with a heavier dish) so the cure penetrates the flesh even better.
+5. Weigh the salmon down in the fridge (for example with a heavier dish) so the cure penetrates the flesh even better.

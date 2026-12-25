@@ -264,8 +264,5 @@ createdAt: "2026-12-22"
 4. Bring to the boil, then simmer gently for 10–15 minutes so the flavours come together. Remove the thyme sprigs, add the whipping cream, then blend the soup with a stick blender until completely silky and smooth. Season with salt and freshly ground black pepper.
 5. Cut the baguette into diagonal slices, sprinkle with the grated parmesan and bake at 200 °C for 5–7 minutes until golden and crisp.
 6. Ladle the hot, silky garlic soup into bowls, add a few drops of olive oil, sprinkle with fresh thyme leaves and serve with the crisp parmesan baguette.
-
-## Tips
-
-- As it roasts, garlic loses its sharpness and turns pleasantly sweet and nutty, so the soup is remarkably mild and rounded.
-- For an even creamier texture, pass the soup through a fine sieve after blending.
+7. As it roasts, garlic loses its sharpness and turns pleasantly sweet and nutty, so the soup is remarkably mild and rounded.
+8. For an even creamier texture, pass the soup through a fine sieve after blending.

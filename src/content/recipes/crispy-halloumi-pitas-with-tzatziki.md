@@ -254,7 +254,4 @@ createdAt: "2026-12-22"
 4. Slice the halloumi about 1 cm thick. Heat a little olive oil in a frying pan over a medium-high heat and fry the slices for 2–3 minutes per side until golden and crisp.
 5. Warm the pitas in a dry frying pan or the oven for 1–2 minutes so they are soft and easy to fold.
 6. Cut open the pitas, spoon in plenty of tzatziki, pile on the warm halloumi and finish with the tomatoes and red onion. Serve hot straight away.
-
-## Tips
-
-- For extra crisp cheese, pat the halloumi slices completely dry with kitchen paper before frying.
+7. For extra crisp cheese, pat the halloumi slices completely dry with kitchen paper before frying.

@@ -352,8 +352,5 @@ updatedAt: "2026-12-22"
 9. Steam the green beans for 2 minutes and set aside.
 10. Warm the oil in a large frying pan and cook the diced onion for 6–8 minutes until translucent. Add the garlic for 2 minutes, then stir in the green beans and the cashew cream.
 11. Spoon into a baking dish of about 28 × 18 cm, top with the onion rings and bake for 5–10 minutes until hot and crisp on top. Serve warm.
-
-## Tips
-
-- Two drained cans of chickpeas can replace the soaked dry chickpeas for the crumbs.
-- Water works in place of the broth in the cashew cream.
+12. Two drained cans of chickpeas can replace the soaked dry chickpeas for the crumbs.
+13. Water works in place of the broth in the cashew cream.

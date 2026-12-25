@@ -212,7 +212,4 @@ createdAt: "2026-12-22"
 3. Add the peas and the vegetable broth. Bring to the boil, then simmer over a moderate heat for about 10 minutes.
 4. Pour the soup into a blender (or use a stick blender) and blend until completely smooth and creamy. Season with salt to taste.
 5. To serve, top with fresh radish sprouts and chopped almonds.
-
-## Tips
-
-- For an even creamier result, pass the soup through a fine sieve after blending.
+6. For an even creamier result, pass the soup through a fine sieve after blending.

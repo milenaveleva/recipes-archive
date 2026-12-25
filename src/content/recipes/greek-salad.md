@@ -257,7 +257,4 @@ updatedAt: "2026-12-22"
 1. Whisk the lemon juice, honey and grated garlic together in a large salad bowl.
 2. Add the cucumber, both kinds of cherry tomato, the avocado if using, the red and yellow pepper, the onion, the olives if using, and the oregano and thyme.
 3. Toss everything through the dressing and serve right away.
-
-## Tips
-
-- Dried herbs work too: use 2 tsp each of dried oregano and thyme.
+4. Dried herbs work too: use 2 tsp each of dried oregano and thyme.

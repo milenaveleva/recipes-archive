@@ -342,8 +342,5 @@ updatedAt: "2026-12-22"
 9. Meanwhile make the gravy: cook the onion, mushrooms and garlic powder in a large non-stick pan over medium-high heat for 8–10 minutes until soft, adding a splash of water if they stick. Pour in the broth and coconut aminos and bring to a simmer.
 10. Whisk the arrowroot into the cold almond milk, pour it into the pan while stirring, and cook over lower heat for 4–5 minutes until thickened. Season with salt.
 11. Plate the greens, lay the cauliflower steaks on top, spoon over the gravy and finish with parsley.
-
-## Tips
-
-- Two drained cans of chickpeas can stand in for the soaked dry ones.
-- For a fat-free gravy, use extra broth in place of the almond milk.
+12. Two drained cans of chickpeas can stand in for the soaked dry ones.
+13. For a fat-free gravy, use extra broth in place of the almond milk.

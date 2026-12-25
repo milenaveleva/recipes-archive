@@ -174,7 +174,4 @@ createdAt: "2026-12-22"
 2. Core the apple and grate it coarsely; grate the carrot finely. Put both in a medium bowl. Mash the banana with a fork and add it to the bowl.
 3. Add the remaining ingredients: the oats, ground almonds, applesauce and baking powder. Mix the batter thoroughly.
 4. Spoon the batter into the muffin cases and bake at 170–180 °C for about 35–40 minutes. Leave to cool for at least 30 minutes before taking them out of the tin.
-
-## Tips
-
-- Kept in an airtight box, the muffins stay moist for days. They make a great mid-morning snack for school or work.
+5. Kept in an airtight box, the muffins stay moist for days. They make a great mid-morning snack for school or work.

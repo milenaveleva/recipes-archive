@@ -231,7 +231,4 @@ createdAt: "2026-12-22"
 1. Cut the kimchi into smaller pieces and slice the spring onion finely. Put both in a bowl, then add the kimchi juice, the eggs, the flour, the honey and 200 ml cold water. Stir into a lump-free batter, then leave it to rest for 15 minutes.
 2. Heat a little oil in a non-stick frying pan over a medium heat. Spoon the batter into the pan (about 2 tablespoons of batter per pancake). Fry slowly until the underside is golden brown, then turn and cook the other side. Repeat until the batter is used up.
 3. For the dipping sauce, mix the rice vinegar and the soy sauce. Serve the pancakes garnished with fresh pea shoots, with the tangy sauce alongside.
-
-## Tips
-
-- For extra-crisp pancakes, use ice-cold water for the batter!
+4. For extra-crisp pancakes, use ice-cold water for the batter!

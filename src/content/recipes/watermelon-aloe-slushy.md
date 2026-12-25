@@ -152,7 +152,4 @@ updatedAt: "2026-12-22"
 
 1. Put everything in a blender and blend until smooth and slushy.
 2. Pour into a glass and drink at once.
-
-## Tips
-
-- Fresh watermelon with frozen strawberries works just as well.
+3. Fresh watermelon with frozen strawberries works just as well.

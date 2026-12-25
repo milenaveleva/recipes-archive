@@ -231,7 +231,4 @@ createdAt: "2026-12-22"
 6. Mix well, then season to taste with salt and white pepper.
 7. In a small bowl, mix the olive oil with a pinch of salt and the remaining chopped wild garlic.
 8. Toast the baguette until crisp, drizzle with the flavoured olive oil and serve with the fresh egg salad, garnished with pea shoots.
-
-## Tips
-
-- When wild garlic is out of season, use chives and a little garlic instead.
+9. When wild garlic is out of season, use chives and a little garlic instead.

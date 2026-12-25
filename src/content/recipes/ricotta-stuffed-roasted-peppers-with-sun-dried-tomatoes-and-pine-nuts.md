@@ -237,8 +237,5 @@ createdAt: "2026-12-22"
 4. Place the pepper halves cut side up in a lined baking tin. Drizzle with a little olive oil and lightly salt the insides.
 5. Divide the ricotta filling evenly between the pepper halves and drizzle the tops with the remaining olive oil.
 6. Roast in the preheated oven for 25–30 minutes until the peppers are soft and the filling is lightly golden on top. Before serving, scatter with the reserved pine nuts and fresh basil leaves.
-
-## Tips
-
-- For richer flavour, stir a few chopped kalamata olives or a little grated lemon zest into the filling.
-- Serve as a light dinner with a fresh green salad or crusty whole-grain bread.
+7. For richer flavour, stir a few chopped kalamata olives or a little grated lemon zest into the filling.
+8. Serve as a light dinner with a fresh green salad or crusty whole-grain bread.

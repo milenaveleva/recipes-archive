@@ -242,8 +242,5 @@ createdAt: "2026-12-22"
 5. In a large heavy-based pan, heat the remaining olive oil. Pour in the fluffy batter and cook over medium heat for 3–4 minutes until the underside is nicely golden brown.
 6. Once the bottom layer has set, cut it into quarters with a spatula, turn them over, then start breaking it into small bite-sized pieces. Keep turning and cook for another 5–6 minutes until every piece is golden and crisp outside and soft inside.
 7. Pile the hot Kaiserschmarrn onto plates, spoon the warm cinnamon plums and their sweet juices on top, and finish with a drizzle of the 15 g honey.
-
-## Tips
-
-- Soaking the semolina first and folding in the egg whites gently are the secrets of a really soft, moist Kaiserschmarrn.
-- Serve the plums with a spoonful of thick Greek yogurt for contrast.
+8. Soaking the semolina first and folding in the egg whites gently are the secrets of a really soft, moist Kaiserschmarrn.
+9. Serve the plums with a spoonful of thick Greek yogurt for contrast.

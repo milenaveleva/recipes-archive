@@ -229,8 +229,5 @@ updatedAt: "2026-12-22"
 2. Add the potatoes, squash, thyme, rosemary, garlic powder, paprika and broth and stir well. Cover, turn the heat to low and simmer for 10–15 minutes until both vegetables are tender.
 3. Uncover and keep cooking until the liquid has gone and the vegetables start to brown.
 4. Stir in the lemon juice and parsley and serve hot.
-
-## Tips
-
-- Water works in place of the broth, with a slightly lighter flavour.
-- Use 2 tsp dried thyme and 1 tsp dried rosemary if you have no fresh herbs.
+5. Water works in place of the broth, with a slightly lighter flavour.
+6. Use 2 tsp dried thyme and 1 tsp dried rosemary if you have no fresh herbs.

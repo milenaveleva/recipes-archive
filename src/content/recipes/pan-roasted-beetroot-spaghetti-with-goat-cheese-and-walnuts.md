@@ -238,8 +238,5 @@ createdAt: "2026-12-22"
 2. In a deep, wide frying pan, heat the olive oil. Add the beetroot and fry over medium heat for 5–6 minutes until it starts to caramelise and soften. Stir in the crushed garlic and chopped rosemary and fry for 1 more minute until fragrant. Season with salt, freshly ground black pepper and a little lemon juice.
 3. Meanwhile, cook the spaghetti in the boiling water until al dente (1 minute less than the packet says). Before draining, scoop out a mug of the starchy cooking water. Transfer the pasta straight into the beetroot pan, add half a mug of cooking water and simmer for 1–2 minutes, tossing and stirring constantly, so the pasta takes on the deep ruby colour and a creamy sauce forms.
 4. Take off the heat, crumble the creamy goat cheese over the top and scatter with the toasted walnuts. Serve at once, piping hot.
-
-## Tips
-
-- For an even quicker version, use vacuum-packed pre-cooked beetroot: it needs only 3–4 minutes in the pan.
-- The starchy pasta water is essential for a silky emulsion, so never pour it all away.
+5. For an even quicker version, use vacuum-packed pre-cooked beetroot: it needs only 3–4 minutes in the pan.
+6. The starchy pasta water is essential for a silky emulsion, so never pour it all away.

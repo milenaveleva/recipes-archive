@@ -267,8 +267,5 @@ createdAt: "2026-12-22"
 3. Add the onion, garlic and parsley to the squeezed vegetables. Crack in the eggs, sprinkle with the black pepper, sweet paprika and whole-wheat flour, and finally fold in half of the grated cheese. Mix well.
 4. Preheat the oven to 200 °C (top and bottom heat). Grease a large baking tray with the sunflower oil (or line it with baking paper and oil it thinly). Spread the vegetable mixture in it about 1.5–2 cm thick and scatter the rest of the cheese on top.
 5. Bake for 30–35 minutes until the vegetables are tender and the cheese on top is golden and crisp. Leave to rest for 5 minutes before slicing, and serve with cool plant-based sour cream.
-
-## Tips
-
-- Use up leftovers: alongside the potato and carrot you can mix other leftover vegetables into the batter, such as parsnip or celeriac.
-- Stir a little extra crushed garlic or chopped chives into the plant-based sour cream for a richer dip.
+6. Use up leftovers: alongside the potato and carrot you can mix other leftover vegetables into the batter, such as parsnip or celeriac.
+7. Stir a little extra crushed garlic or chopped chives into the plant-based sour cream for a richer dip.

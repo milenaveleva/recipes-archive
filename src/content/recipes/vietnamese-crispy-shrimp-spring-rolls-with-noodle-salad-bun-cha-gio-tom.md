@@ -284,8 +284,5 @@ createdAt: "2026-12-22"
 5. Heat the sunflower oil in a frying pan over medium-high heat. Carefully lay in the rolls (not touching, so they don't stick together) and fry them all over for 5–7 minutes until golden and crisp. Drain off the excess oil on kitchen paper.
 6. For the Vietnamese dipping sauce (nước chấm), dissolve the honey in 100 ml lukewarm water. Add the freshly squeezed lime juice, the remaining 50 ml fish sauce, the remaining 2 garlic cloves, finely crushed, and the finely chopped red chilli.
 7. To serve, divide the shredded lettuce, the cold rice noodles, the carrot and cucumber strips and the fresh herbs (mint, coriander) between deep bowls. Cut the crisp fried spring rolls in half on the diagonal, set them on top of the noodle salad, sprinkle with roughly chopped unsalted peanuts and serve drizzled with the tangy nước chấm.
-
-## Tips
-
-- For perfectly crisp rice paper, don't soak it too long: 3–5 seconds is enough, as it keeps softening on the board while you fill it.
-- Keep the rolls a little apart while frying, because rice paper sticks together easily in hot oil.
+8. For perfectly crisp rice paper, don't soak it too long: 3–5 seconds is enough, as it keeps softening on the board while you fill it.
+9. Keep the rolls a little apart while frying, because rice paper sticks together easily in hot oil.

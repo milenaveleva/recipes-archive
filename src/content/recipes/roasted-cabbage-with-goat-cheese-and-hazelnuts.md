@@ -233,8 +233,5 @@ createdAt: "2026-12-22"
 6. Heat the sunflower oil in the pan and fry the sage leaves for 20–30 seconds until crisp, then lift them onto kitchen paper to drain.
 7. In a small pan, gently warm the honey with the chilli flakes so the heat infuses the honey.
 8. Arrange the caramelised cabbage wedges on a platter, scatter generously with the roughly broken goat cheese, the toasted hazelnuts and the crisp sage leaves, and finally drizzle with the warm chilli honey.
-
-## Tips
-
-- For a bolder flavour, add or swap in toasted walnuts or pecans for the hazelnuts.
-- Excellent as a vegetarian main with a slice of fresh sourdough bread, or as a special autumn side.
+9. For a bolder flavour, add or swap in toasted walnuts or pecans for the hazelnuts.
+10. Excellent as a vegetarian main with a slice of fresh sourdough bread, or as a special autumn side.

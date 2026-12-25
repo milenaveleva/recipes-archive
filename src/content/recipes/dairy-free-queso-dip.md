@@ -320,7 +320,4 @@ updatedAt: "2026-12-22"
 1. Put the potato in a small pan with the water and salt, bring to the boil and cook uncovered for 10–15 minutes until soft. Drain, saving the cooking water in a jug.
 2. Blend the potato with the drained cashews, lime juice, garlic powder, onion powder, cumin, jalapeño, paprika, tomato paste and turmeric, adding about ⅔ cup of the cooking water, until very smooth. Add a splash more water if it is too thick, then season to taste.
 3. Spoon into a bowl, top with jalapeño slices, diced tomato and cilantro, and serve with the vegetable sticks.
-
-## Tips
-
-- Corn-free tortilla chips and any other raw vegetables are good for dipping too.
+4. Corn-free tortilla chips and any other raw vegetables are good for dipping too.

@@ -366,8 +366,5 @@ createdAt: "2026-12-22"
 7. When the vegetables are soft, mix the cornflour with 2 tablespoons of warm water and stir it in to thicken the sauce.
 8. Take the pan off the heat, remove the bay leaf and stir in the lime zest and juice, the honey and the roasted eggplant. Add more chilli if you like it hotter.
 9. Serve the curry over the rice, scattered with the roasted chickpeas and coriander.
-
-## Tips
-
-- Leftovers freeze well.
-- Check that the coconut milk, ginger paste and stock contain no added inulin, onion or garlic.
+10. Leftovers freeze well.
+11. Check that the coconut milk, ginger paste and stock contain no added inulin, onion or garlic.

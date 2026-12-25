@@ -277,8 +277,5 @@ createdAt: "2026-12-22"
 4. Heat the sunflower oil in a wok or large frying pan over high heat. Add the coated tofu and fry for 5–6 minutes, until crisp and golden on all sides. Transfer the tofu to a plate.
 5. Add the garlic, ginger and the white parts of the spring onions to the pan and stir-fry for half a minute until fragrant. Add the bell pepper and the crushed black pepper and stir-fry over high heat for another 2 minutes so the pepper stays crunchy.
 6. Pour in the glaze and let it bubble for 1 minute, until thick and glossy. Return the crispy tofu and toss so every piece is coated. Sprinkle with the spring onion greens and sesame seeds and serve immediately with brown jasmine rice.
-
-## Tips
-
-- The secret of crisp tofu is removing the moisture: weigh the block down on paper towels for 10 minutes before cubing.
-- For a really intense pepper hit, crush the peppercorns fresh in a mortar rather than using ready-ground pepper.
+7. The secret of crisp tofu is removing the moisture: weigh the block down on paper towels for 10 minutes before cubing.
+8. For a really intense pepper hit, crush the peppercorns fresh in a mortar rather than using ready-ground pepper.

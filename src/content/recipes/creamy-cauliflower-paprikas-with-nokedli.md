@@ -296,8 +296,5 @@ createdAt: "2026-12-22"
 6. For the nokedli, mix the remaining 300 g flour with the eggs, a pinch of salt and about 150-200 ml water into a soft batter (do not overwork it).
 7. Press the dumplings into plenty of boiling salted water. When they rise to the surface, cook for another 1-2 minutes, then drain and toss with the olive oil.
 8. Serve the hot, silky cauliflower paprikás with the fresh nokedli, sprinkled with freshly chopped parsley.
-
-## Tips
-
-- Do not overcook the cauliflower, so it keeps a pleasant texture.
-- Leftover paprikás tastes even better the next day and keeps perfectly for 2-3 days in a closed container in the fridge.
+9. Do not overcook the cauliflower, so it keeps a pleasant texture.
+10. Leftover paprikás tastes even better the next day and keeps perfectly for 2-3 days in a closed container in the fridge.

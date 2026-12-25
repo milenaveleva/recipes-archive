@@ -229,8 +229,5 @@ createdAt: "2026-12-22"
 2. Cut the cooked vegetables into roughly 1 cm cubes and put them in a large bowl. Finely chop the onion and cut the gherkins into 0.5 cm cubes, then add them to the bowl. Peel the boiled eggs and cut them into 1 cm cubes.
 3. Add the Greek yogurt, mustard, salt and freshly ground black pepper, and mix thoroughly. Add 2 tablespoons of the gherkin brine for extra flavour. Finally, gently fold in the diced eggs. Season with more salt if needed.
 4. Chill the salad for at least 4 hours (or better, overnight) before serving so the flavours come together.
-
-## Tips
-
-- Don't overcook the potatoes and vegetables, so they don't fall apart in the salad.
-- You can use fresh lemon juice instead of the gherkin brine.
+5. Don't overcook the potatoes and vegetables, so they don't fall apart in the salad.
+6. You can use fresh lemon juice instead of the gherkin brine.

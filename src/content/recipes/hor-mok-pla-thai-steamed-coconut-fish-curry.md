@@ -248,8 +248,5 @@ createdAt: "2026-12-22"
 8. Spoon the fish curry mixture over them, filling the ramekins about three quarters full. Put them in the steamer basket, then cover the ramekins loosely with baking paper to keep off dripping condensation.
 9. Steam over medium heat for 15–18 minutes, until the custards have set and risen nicely.
 10. Two minutes before the end, drizzle the remaining thick coconut milk over the custards and sprinkle with thinly sliced red chilli and finely grated lime zest. Serve hot with the steaming jasmine rice and lime wedges.
-
-## Tips
-
-- The ratio of coconut milk to egg gives the soufflé-like texture; the longer you beat the mixture before steaming, the silkier the finished custard.
-- Besides ceramic ramekins, you can steam them in traditional little boats folded from banana leaves for an even more authentic touch.
+11. The ratio of coconut milk to egg gives the soufflé-like texture; the longer you beat the mixture before steaming, the silkier the finished custard.
+12. Besides ceramic ramekins, you can steam them in traditional little boats folded from banana leaves for an even more authentic touch.

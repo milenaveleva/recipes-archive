@@ -241,7 +241,4 @@ createdAt: "2026-12-22"
 3. Pour boiling water over the beans and leave for a minute, until bright green, then drain and run under cold water.
 4. In a large bowl, combine the beans, lettuce, tomatoes, olives, anchovy, tuna with its oil, mustard and vinegar. Add the potato, season and toss gently.
 5. Serve with the halved egg on top.
-
-## Tips
-
-- Cooked brown rice or quinoa can take over from the potato.
+6. Cooked brown rice or quinoa can take over from the potato.

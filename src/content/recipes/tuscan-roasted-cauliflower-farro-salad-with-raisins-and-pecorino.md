@@ -238,8 +238,5 @@ createdAt: "2026-12-22"
 4. Soak the raisins in lukewarm water for a few minutes, then drain. Toast the pine nuts in a dry frying pan over low heat for 2–3 minutes until golden.
 5. In a small bowl, whisk the remaining 2 tablespoons extra virgin olive oil with the balsamic vinegar, the rest of the salt and freshly ground black pepper.
 6. In a large salad bowl, toss the warm farro with the roasted cauliflower, the drained raisins and the balsamic dressing. Gently fold in the fresh rocket, then scatter with the toasted pine nuts and freshly shaved aged pecorino. Serve warm.
-
-## Tips
-
-- For even more flavour, soak the raisins for 10 minutes in a mixture of balsamic vinegar and a little warm water, which gives them a pleasant sweet-sour note.
-- The salad is also excellent cold the next day, packed in a lunchbox; the grains soak up the rich flavours of the dressing.
+7. For even more flavour, soak the raisins for 10 minutes in a mixture of balsamic vinegar and a little warm water, which gives them a pleasant sweet-sour note.
+8. The salad is also excellent cold the next day, packed in a lunchbox; the grains soak up the rich flavours of the dressing.

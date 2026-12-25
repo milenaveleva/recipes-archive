@@ -237,7 +237,4 @@ createdAt: "2026-12-22"
 3. Dice the zucchini small and chop the chives finely. Stir both into the cheese sauce.
 4. Preheat the oven to 205–210 °C. Have ready an ovenproof dish of at least 25 × 30 cm.
 5. Mix the cheese sauce with the cooked pasta. Pour into the ovenproof dish and bake at 205–210 °C for 20–25 minutes, until golden and bubbling on top. Divide into portions to serve.
-
-## Tips
-
-- Serve with a fresh tomato or cucumber salad.
+6. Serve with a fresh tomato or cucumber salad.

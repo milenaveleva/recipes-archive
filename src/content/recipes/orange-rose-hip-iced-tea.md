@@ -136,7 +136,4 @@ updatedAt: "2026-12-22"
 1. Bring the water to a boil, pour it over the rose hips and leave to steep for at least 5 minutes.
 2. Strain the tea and chill it in the fridge.
 3. Once cold, stir in the orange juice and serve over ice.
-
-## Tips
-
-- For a stronger tea, use up to 1 tbsp rose hips per serving.
+4. For a stronger tea, use up to 1 tbsp rose hips per serving.

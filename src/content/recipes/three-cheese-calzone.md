@@ -270,8 +270,5 @@ createdAt: "2026-12-22"
 5. Preheat the oven to 220 °C and line a baking tray with baking paper. Divide the risen dough into two equal pieces and roll each out on a floured surface into a round of about 25 cm.
 6. Pile the cheese filling onto one half of each round, leaving a 2 cm border free. Fold the other half over into a half-moon, then press and roll the edges carefully so the cheese cannot leak out.
 7. Brush the tops of the calzones thinly with olive oil, cut 2–3 small vents in the top, then bake in the preheated oven for 15–18 minutes until golden and crisp. Serve warm with the garlic tomato sauce.
-
-## Tips
-
-- For a perfectly crisp crust, bake the calzone on the lowest oven shelf or on a preheated pizza stone.
-- You can enrich the filling with a little dried oregano or smoked cheese to taste.
+8. For a perfectly crisp crust, bake the calzone on the lowest oven shelf or on a preheated pizza stone.
+9. You can enrich the filling with a little dried oregano or smoked cheese to taste.

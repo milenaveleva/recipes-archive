@@ -191,8 +191,5 @@ updatedAt: "2026-12-22"
 
 1. Put the peach, kiwi, blueberries, raspberries and mulberries in a bowl.
 2. Blend the fresh and frozen bananas with the water until thick and creamy, pour it over the fruit and eat straight away.
-
-## Tips
-
-- Coconut water in the banana milk makes it a little sweeter.
-- Fresh mulberries, when you can find them, are good in the fruit mix too.
+3. Coconut water in the banana milk makes it a little sweeter.
+4. Fresh mulberries, when you can find them, are good in the fruit mix too.

@@ -135,7 +135,4 @@ updatedAt: "2026-12-22"
 1. Fillet the aloe leaf and scoop out the clear gel.
 2. Blend the gel and frozen grapes until smooth and slushy, adding the water only if the blender needs it.
 3. Serve at once.
-
-## Tips
-
-- Use up to a 10 cm piece of aloe leaf for a stronger aloe flavour.
+4. Use up to a 10 cm piece of aloe leaf for a stronger aloe flavour.

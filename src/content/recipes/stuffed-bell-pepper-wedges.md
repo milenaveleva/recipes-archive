@@ -191,7 +191,4 @@ updatedAt: "2026-12-22"
 2. Cook the onion in a nonstick skillet over medium-high heat for 3–5 minutes until soft, adding a splash of water if it sticks.
 3. Grate the potatoes and squeeze out as much liquid as you can. Add them to the pan with the garlic powder, paprika, chili flakes and oregano and stir for 2–3 minutes to drive off some moisture. Leave until cool enough to handle.
 4. Press the potato mixture firmly onto the pepper wedges, set them on the sheet and bake for 25–30 minutes until golden on top. Serve hot.
-
-## Tips
-
-- Cayenne can replace the chili flakes, and thyme the oregano; use 1 tsp of the dried herb in place of fresh.
+5. Cayenne can replace the chili flakes, and thyme the oregano; use 1 tsp of the dried herb in place of fresh.

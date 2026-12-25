@@ -224,7 +224,4 @@ createdAt: "2026-12-22"
 2. Warm the olive oil in a small saucepan, add the garlic and the grated lemon zest and heat briefly over low heat until the garlic smells fragrant, taking care it does not brown. Take off the heat and stir in the finely chopped fresh coriander.
 3. Bring 3 litres of water to the boil in a large pot with the salt and the honey. Add the corn cobs and cook, covered, for about 30 minutes, turning them now and then. Drain the cooked corn well in a colander.
 4. Heat the sunflower oil in a frying pan over high heat and brown the cobs on all sides. Finally drizzle with the coriander oil and serve straight away.
-
-## Tips
-
-- Finish the corn on the grill instead of the pan for a smokier flavour.
+5. Finish the corn on the grill instead of the pan for a smokier flavour.

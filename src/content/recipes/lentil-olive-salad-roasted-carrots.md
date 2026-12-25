@@ -310,7 +310,4 @@ createdAt: "2026-11-29"
 4. Whisk the red wine vinegar with the mustard and toss it through the lentils while they are still warm.
 5. Fold in the currants, olives, almonds, parsley and mint, then the roasted carrots.
 6. Serve with a generous spoonful of hummus on the side or spread underneath.
-
-## Tips
-
-- Vegetable broth can be used to cook the lentils.
+7. Vegetable broth can be used to cook the lentils.

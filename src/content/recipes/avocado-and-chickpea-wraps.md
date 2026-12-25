@@ -222,7 +222,4 @@ createdAt: "2026-12-22"
 4. Lay the tortillas on a board and spread them evenly with the chickpea and avocado mixture.
 5. Arrange the washed, dried spinach leaves on top and roll up tightly into wraps.
 6. Cut the wraps in half diagonally before serving.
-
-## Tips
-
-- For a school snack, wrap them in baking paper or foil; the lemon juice keeps the avocado fresh and green. They keep perfectly in the fridge until the next day.
+7. For a school snack, wrap them in baking paper or foil; the lemon juice keeps the avocado fresh and green. They keep perfectly in the fridge until the next day.

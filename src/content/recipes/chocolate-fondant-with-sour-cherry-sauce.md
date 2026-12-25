@@ -235,8 +235,5 @@ createdAt: "2026-12-22"
 6. Serve with the sour cherry sauce and decorate with fresh mint. Serve immediately.
 7. **The sour cherry sauce:** Pour 200 ml water into a saucepan and add the remaining 70 g honey and the vanilla extract. Start heating, and add the cornflour while stirring constantly so that no lumps form. Bring to the boil, then add the frozen sour cherries.
 8. Cook over low heat until the cherries are heated through. Then strain the cherries and set them aside. Boil the liquid until thick, then return the cherries to it, stir and leave to cool.
-
-## Tips
-
-- If you use silicone moulds, there is no need to grease them.
-- The better the chocolate you use, the finer the dessert will be.
+9. If you use silicone moulds, there is no need to grease them.
+10. The better the chocolate you use, the finer the dessert will be.

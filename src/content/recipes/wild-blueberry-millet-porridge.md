@@ -183,7 +183,4 @@ updatedAt: "2026-12-22"
 2. Turn the heat down, cover and simmer for 10–15 minutes, stirring now and then, until the grains are soft.
 3. Take the pan off the heat and leave it covered for a few minutes to finish steaming.
 4. Stir in the ½ cup wild blueberries and honey to taste, then spoon into bowls and top with the remaining berries.
-
-## Tips
-
-- Oat flour makes a quicker, smoother porridge: simmer it with the water and cinnamon for 5–10 minutes.
+5. Oat flour makes a quicker, smoother porridge: simmer it with the water and cinnamon for 5–10 minutes.

@@ -135,7 +135,4 @@ updatedAt: "2026-12-22"
 
 1. Whisk the blueberry juice, orange juice and honey together in a jug until the honey has dissolved.
 2. Pour into popsicle moulds, add the lids or sticks and freeze until solid.
-
-## Tips
-
-- Pineapple juice makes a good swap for the orange juice.
+3. Pineapple juice makes a good swap for the orange juice.

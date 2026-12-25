@@ -241,8 +241,5 @@ createdAt: "2026-12-22"
 6. Lift the pasta straight into the tomato pan with a ladleful of the starchy cooking water. Toss over high heat for 1–2 minutes so the spaghetti soaks up the sauce.
 7. Take the pan off the heat. Gradually sprinkle in the mixed Parmesan and pecorino, shaking or stirring the pan constantly so the cheese and tomato juices form a silky, creamy emulsion (mantecatura). Add a few more drops of cooking water if needed.
 8. Stir in the remaining basil leaves and serve straight away in warm deep plates.
-
-## Tips
-
-- The soul of Scarpariello is the mantecatura: add the grated cheese off the heat and work it in with the hot cooking water, so it doesn't clump but turns into a perfectly creamy sauce.
-- The half-and-half mix of pecorino and Parmesan gives the southern Italian dish its authentic, sharply salty, umami-rich character.
+9. The soul of Scarpariello is the mantecatura: add the grated cheese off the heat and work it in with the hot cooking water, so it doesn't clump but turns into a perfectly creamy sauce.
+10. The half-and-half mix of pecorino and Parmesan gives the southern Italian dish its authentic, sharply salty, umami-rich character.

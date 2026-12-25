@@ -229,8 +229,5 @@ createdAt: "2026-12-22"
 5. Add the remaining olive oil, the fresh sage leaves and the garlic to the caramelised celeriac. Fry for another 2 minutes, until the sage is fragrant and crisp and the garlic releases its aroma. Season with freshly ground black pepper.
 6. Pour about 100–150 ml of the hot starchy pasta water into the pan and add the drained hot tagliatelle. Toss and shake the pan vigorously for 1 minute so the oil and pasta water form a silky, glossy emulsion on the pasta.
 7. Turn off the heat, stir in two thirds of the freshly grated Parmesan and let it melt into the sauce. Serve in deep plates topped with the toasted walnuts, the crispy sage leaves and the remaining Parmesan.
-
-## Tips
-
-- The magic of celeriac lies in patient frying: as the edges turn golden, its natural sugars caramelise and it gains a surprisingly rich, nutty sweetness.
-- The starchy pasta water is a real treasure: it binds the fat and cheese into a silky sauce that coats every strand.
+8. The magic of celeriac lies in patient frying: as the edges turn golden, its natural sugars caramelise and it gains a surprisingly rich, nutty sweetness.
+9. The starchy pasta water is a real treasure: it binds the fat and cheese into a silky sauce that coats every strand.

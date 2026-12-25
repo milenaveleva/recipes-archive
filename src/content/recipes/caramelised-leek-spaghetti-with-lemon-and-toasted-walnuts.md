@@ -239,8 +239,5 @@ createdAt: "2026-12-22"
 3. Meanwhile bring plenty of water to the boil in a large pot with the rest of the salt and cook the spaghetti al dente (1 minute less than the packet time). Before draining, scoop out 150 ml of the starchy cooking water.
 4. Tip the hot drained spaghetti straight into the pan of caramelised leeks. Add about 100 ml of the reserved cooking water and toss over medium heat for 1 minute, stirring constantly, until the silky sauce coats the strands.
 5. Take the pan off the heat. Stir in three quarters of the freshly grated Parmesan, the finely grated lemon zest and the lemon juice. Season with freshly ground black pepper, then scatter with the toasted walnuts and the remaining Parmesan. Serve hot.
-
-## Tips
-
-- Always cook the leeks over medium-low heat: slow caramelisation brings out their honey-sweet aroma, a lovely contrast to the lemon and Parmesan.
-- The starchy pasta water is essential for an authentic creamy Italian sauce: combined with the olive oil it forms a silky emulsion.
+6. Always cook the leeks over medium-low heat: slow caramelisation brings out their honey-sweet aroma, a lovely contrast to the lemon and Parmesan.
+7. The starchy pasta water is essential for an authentic creamy Italian sauce: combined with the olive oil it forms a silky emulsion.

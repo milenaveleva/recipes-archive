@@ -222,7 +222,4 @@ createdAt: "2026-12-22"
 3. In a larger bowl, mix the quark with the yogurt and the honey. Bring the agar mixture to the boil, stirring constantly, and simmer for 1-2 minutes until the agar has completely dissolved. Pour it into the quark mixture straight away and stir well.
 4. Take the tin out of the fridge, pour the quark cream over the chilled base, and return it to the fridge for at least 4 hours (or overnight) until the cake has set completely.
 5. Before serving, decorate the cake with the reserved strawberries and fresh mint.
-
-## Tips
-
-- Before serving, run a knife dipped in hot water around the edge of the tin so the cake comes away neatly.
+6. Before serving, run a knife dipped in hot water around the edge of the tin so the cake comes away neatly.

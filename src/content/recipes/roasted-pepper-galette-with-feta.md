@@ -260,8 +260,5 @@ createdAt: "2026-12-22"
 6. Spread the peppers over the cream and scatter the rest of the feta on top. Loosely fold the free edges of the pastry over the filling, making rustic pleats.
 7. Beat the egg with a fork and brush it over the folded pastry edges so they bake golden brown.
 8. Bake in an oven preheated to 190 °C for 35–40 minutes until crisp and golden. Let it cool for 10 minutes before slicing and serving.
-
-## Tips
-
-- The secret of a short pastry is ice-cold water and quick handling.
-- Before serving, drizzle with a few drops of good balsamic glaze or extra virgin olive oil.
+9. The secret of a short pastry is ice-cold water and quick handling.
+10. Before serving, drizzle with a few drops of good balsamic glaze or extra virgin olive oil.

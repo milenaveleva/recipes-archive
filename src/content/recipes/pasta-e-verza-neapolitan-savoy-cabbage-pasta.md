@@ -218,8 +218,5 @@ createdAt: "2026-12-22"
 5. Meanwhile, cook the penne in the boiling water until al dente, according to the packet (about 9–11 minutes). Before draining, scoop out a mugful (about 150 ml) of the starchy cooking water.
 6. Tip the drained hot pasta straight into the pan with the cabbage. Add about 80–100 ml of the pasta water and toss over high heat, stirring and shaking constantly, for 1–2 minutes until the starchy water and olive oil form a glossy, creamy emulsion.
 7. Take the pan off the heat, sprinkle with the freshly grated parmesan and freshly ground black pepper, and toss well so the cheese melts and coats the pasta. Serve immediately in deep plates, topped with extra parmesan and a few drops of good olive oil.
-
-## Tips
-
-- The key to Neapolitan pasta is the starchy cooking water: simmered with the cabbage and olive oil, it makes a perfectly creamy sauce without any cream.
-- You can use curly kale or cavolo nero instead of, or alongside, the savoy cabbage for a more rustic Tuscan feel.
+8. The key to Neapolitan pasta is the starchy cooking water: simmered with the cabbage and olive oil, it makes a perfectly creamy sauce without any cream.
+9. You can use curly kale or cavolo nero instead of, or alongside, the savoy cabbage for a more rustic Tuscan feel.

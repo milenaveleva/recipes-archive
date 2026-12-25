@@ -188,8 +188,5 @@ createdAt: "2026-12-22"
 2. In a small bowl, whisk the miso with the oil until smooth, then whisk in the honey, soy sauce, vinegar and salt.
 3. Arrange the tofu in a 23 cm square dish and pour the glaze over, easing the cuts open with your fingers so it runs inside. Leave to marinate for at least 2 hours, ideally overnight.
 4. Heat the oven to 220 °C. Move the tofu to a lined baking tray and roast for 20 minutes, spoon the glaze back over and into the cuts, roast 20 minutes more, then baste once more and roast a final 10–20 minutes until browned and crisp at the edges.
-
-## Tips
-
-- Garlic-infused olive oil in place of the avocado oil adds a garlicky note.
-- Smaller appetites can stretch this to 8 portions.
+5. Garlic-infused olive oil in place of the avocado oil adds a garlicky note.
+6. Smaller appetites can stretch this to 8 portions.

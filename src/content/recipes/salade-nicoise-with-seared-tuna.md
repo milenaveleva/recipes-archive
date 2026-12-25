@@ -298,8 +298,5 @@ createdAt: "2026-12-22"
 5. Halve the cherry tomatoes. Core the pepper and cut it into 2 cm cubes. Halve the cucumber lengthways and cut into 0.5 cm slices. Slice the onion into thin rings. Cut the eggs into wedges.
 6. For the dressing, whisk the crushed garlic, mustard, red wine vinegar and the remaining 3 tablespoons of olive oil in a small bowl.
 7. Put the prepared vegetables (potatoes, green beans, tomatoes, pepper, cucumber, onion, olives, capers) in a large bowl, drizzle with the dressing and toss gently. Top with the tuna slices, egg wedges and anchovy fillets. Serve fresh.
-
-## Tips
-
-- Don't overcook the tuna or it will dry out. The inside should stay nicely pink.
-- Use a good-quality extra virgin olive oil for the dressing for the best flavour.
+8. Don't overcook the tuna or it will dry out. The inside should stay nicely pink.
+9. Use a good-quality extra virgin olive oil for the dressing for the best flavour.

@@ -265,7 +265,4 @@ createdAt: "2026-12-22"
 2. For the sauce, blend or whisk the peanut butter, soy sauce, lime juice, honey, finely grated ginger and water until smooth, adding a splash more water if it is too thick to pour.
 3. Put the cucumber, cabbage and edamame in a salad bowl with the vinegar and salt, add half the peanut sauce and toss thoroughly.
 4. Add as much of the remaining sauce as you like, then scatter over the peanuts and coriander and serve.
-
-## Tips
-
-- Half the bowl makes a light lunch for one.
+5. Half the bowl makes a light lunch for one.

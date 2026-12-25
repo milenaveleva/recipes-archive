@@ -231,7 +231,4 @@ createdAt: "2026-12-22"
 1. Finely grate the potatoes and carrot into a large bowl. Grate the zucchini more coarsely, salt it and leave it to release its juice. Meanwhile, crush the garlic and finely chop the onion.
 2. Squeeze the potato, zucchini and carrot thoroughly to get rid of the excess moisture. Mix them with the egg, tuna, flour, onion and garlic, then season with salt and pepper.
 3. Heat the oil in a non-stick frying pan. Shape the mixture into small patties (about 12 in total) and fry over a medium heat for 1–2 minutes on each side, until golden brown.
-
-## Tips
-
-- Serve with a dip of plant-based sour cream and fresh herbs.
+4. Serve with a dip of plant-based sour cream and fresh herbs.

@@ -238,7 +238,4 @@ createdAt: "2026-12-22"
 1. Wash and dry the cucumbers, halve them lengthways and scrape out the seeds with a spoon. Cut the flesh into roughly 0.5 cm cubes. Cut the apples into cubes of the same size.
 2. Bring 3 litres of water to the boil in a pan and add a tablespoon of salt. Cut the celery into 0.5 cm cubes and plunge them into the boiling water for 15 seconds. Transfer them straight away to a bowl of iced water to cool, then drain well in a sieve.
 3. In a bowl, mix all the prepared ingredients (cucumber, apple, celery, chopped dill and chives, lemon juice, yogurt and spices). Season with salt and pepper to taste, then chill in the fridge. Stir once more before serving.
-
-## Tips
-
-- For the ice bath, use at least 3 litres of water with ice cubes so the celery cools as fast as possible. Leave the blanched celery in the water only until it is completely cold.
+4. For the ice bath, use at least 3 litres of water with ice cubes so the celery cools as fast as possible. Leave the blanched celery in the water only until it is completely cold.

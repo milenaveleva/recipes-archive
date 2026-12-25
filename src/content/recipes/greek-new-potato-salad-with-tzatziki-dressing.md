@@ -222,7 +222,4 @@ createdAt: "2026-12-22"
 3. In a bowl, mix the Greek yogurt, the crushed garlic, the finely chopped dill, the olive oil, the lemon juice, the salt and the freshly ground black pepper.
 4. Fold the squeezed cucumber and the thinly sliced red onion into the yogurt dressing.
 5. Finally fold in the cooled potatoes gently so the dressing coats them evenly. Chill for at least 30 minutes before serving so the flavours come together.
-
-## Tips
-
-- For a richer flavour, scatter crumbled feta or olives on top when serving.
+6. For a richer flavour, scatter crumbled feta or olives on top when serving.

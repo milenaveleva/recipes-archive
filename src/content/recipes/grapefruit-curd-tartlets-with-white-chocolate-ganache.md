@@ -323,7 +323,4 @@ createdAt: "2026-12-22"
 6. For the curd, put everything except the olive oil (80 ml grapefruit juice, lemon juice, mandarin zest, 80 g honey, egg yolks) in a stainless steel bowl and heat over steam, stirring constantly, until it thickens. Take off the heat and stir in the 4 tbsp olive oil. Pour into a jar and chill.
 7. In a pan heat the remaining 90 ml grapefruit juice, the 20 g honey, the plant-based cream and any remaining citrus zest to boiling point, then pour it over the white chocolate. Leave for a minute, then blend smooth with a stick blender. Finally stir in the remaining 1 tbsp olive oil. Leave to cool, but keep it pourable.
 8. Spoon some grapefruit curd into the bottom of each tartlet, then pour the ganache over it up to the rim. Leave to set in the fridge. Decorate with pistachios or grapefruit pieces if you like.
-
-## Tips
-
-- Decorate with chopped pistachios, a piece of grapefruit, the leftover curd or dried flowers: anything goes.
+9. Decorate with chopped pistachios, a piece of grapefruit, the leftover curd or dried flowers: anything goes.

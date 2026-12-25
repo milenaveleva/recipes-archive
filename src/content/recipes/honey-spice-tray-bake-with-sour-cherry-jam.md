@@ -211,8 +211,5 @@ createdAt: "2026-12-22"
 1. Preheat the oven to 180 °C. Brush the baking tin with a little of the olive oil and dust it with flour.
 2. Put all the ingredients except the fruit spread into a stand mixer and mix on medium speed for 3–4 minutes. Pour the batter into the prepared tin and smooth the top. Spoon the fruit spread into a piping bag and pipe a lattice over the raw batter.
 3. Put the tin in the hot oven and bake for 20 minutes, until a toothpick inserted in the middle comes out dry. Leave the cake to cool in the tin, then cut it into 16 slices.
-
-## Tips
-
-- You can add half a teaspoon of ground cinnamon to the batter.
-- Instead of sour cherry fruit spread, any other fruit spread with a pronounced tart flavour works too.
+4. You can add half a teaspoon of ground cinnamon to the batter.
+5. Instead of sour cherry fruit spread, any other fruit spread with a pronounced tart flavour works too.

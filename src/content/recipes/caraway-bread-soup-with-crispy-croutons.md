@@ -265,8 +265,5 @@ createdAt: "2026-12-22"
 4. In a small bowl, whisk the plant-based sour cream smooth with the beaten eggs and a ladle of the warm soup to temper it, then pour it in a thin stream into the hot but no longer boiling soup, stirring constantly. Heat through for 1–2 minutes without letting it boil, so the egg gives the soup a soft, creamy silkiness.
 5. Heat the remaining tablespoon of olive oil in a frying pan. Cut the reserved 150 g bread into cubes, add to the pan and toss over medium heat for about 4–5 minutes until golden and extra crisp. Sprinkle with a touch of salt at the end.
 6. Ladle the hot, silky caraway bread soup into deep bowls. Top with the freshly toasted croutons, sprinkle generously with finely chopped fresh parsley and, if you like, serve with a little extra plant-based sour cream.
-
-## Tips
-
-- The staler and more substantial the bread (a good-quality sourdough, for example), the fuller the flavour and the better the texture of the soup base.
-- To make the soup more filling, serve it with a poached egg set in the middle of each bowl.
+7. The staler and more substantial the bread (a good-quality sourdough, for example), the fuller the flavour and the better the texture of the soup base.
+8. To make the soup more filling, serve it with a poached egg set in the middle of each bowl.

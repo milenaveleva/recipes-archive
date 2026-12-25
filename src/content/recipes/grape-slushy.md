@@ -149,7 +149,4 @@ updatedAt: "2026-12-22"
 2. Put the frozen grapes in a high-speed blender with the water, lemon juice and honey.
 3. Blend until smooth and slushy, adding more water a tablespoon at a time if it is too thick.
 4. Pour into chilled glasses and serve at once.
-
-## Tips
-
-- Coconut water can replace the plain water.
+5. Coconut water can replace the plain water.

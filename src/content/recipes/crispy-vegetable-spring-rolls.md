@@ -313,8 +313,5 @@ createdAt: "2026-12-22"
 5. Wet two tea towels with cold water and wring them out. Have a bowl of cold water ready. Spread out one damp towel, dip two rice paper sheets (one on top of the other) briefly in the water, lay them on the towel and cover with the second damp towel. Leave for 3 minutes until soft.
 6. Place about 50 g of filling on the lower part of the rice paper. Fold in both sides, then roll it up tightly from the bottom. Repeat with the remaining ingredients.
 7. Heat plenty of oil in a frying pan to 170 °C. Fry the rolls for 2–3 minutes on each side until golden and crisp. Serve with the chilled dipping sauce.
-
-## Tips
-
-- Do not soak the rice paper too long or it may tear. Just dip it in the water.
-- Serve with fresh lettuce leaves to wrap the hot rolls in.
+8. Do not soak the rice paper too long or it may tear. Just dip it in the water.
+9. Serve with fresh lettuce leaves to wrap the hot rolls in.

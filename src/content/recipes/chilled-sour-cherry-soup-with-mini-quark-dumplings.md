@@ -288,8 +288,5 @@ createdAt: "2026-12-22"
 7. In a small bowl, whisk the sour cream and the cream until smooth. Stir in 1–2 ladlefuls of the hot cherry soup to temper it, then pour it back into the pan, stirring constantly. Bring to the boil once more, then take off the heat.
 8. Let the soup cool completely, then chill in the fridge for at least 1–2 hours until silky and ice cold.
 9. To serve, ladle the ice-cold soup into bowls and top with the crumb-coated mini quark dumplings. Garnish with fresh mint.
-
-## Tips
-
-- Add the dumplings to the soup just before serving so the toasted crumbs stay pleasantly crisp.
-- For a silkier texture, purée half of the cooked cherries with a stick blender before adding the cream mixture.
+10. Add the dumplings to the soup just before serving so the toasted crumbs stay pleasantly crisp.
+11. For a silkier texture, purée half of the cooked cherries with a stick blender before adding the cream mixture.

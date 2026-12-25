@@ -158,7 +158,4 @@ updatedAt: "2026-12-22"
 
 1. Put the melon, vanilla seeds, cinnamon, honey and ice in a blender.
 2. Blend until smooth and serve straight away.
-
-## Tips
-
-- ½ tsp alcohol-free vanilla extract can replace the vanilla pod.
+3. ½ tsp alcohol-free vanilla extract can replace the vanilla pod.

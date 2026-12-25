@@ -220,8 +220,5 @@ createdAt: "2026-12-22"
 4. Lay the tortillas on a clean work surface. Spread the vegetable and cheese filling over one half of each tortilla, sprinkle with the remaining cheddar, then fold the other half over into a half-moon.
 5. Heat a little olive oil in a large frying pan over a medium heat. Put in the filled quesadillas and cook for 2–3 minutes per side, until the tortillas are golden and crisp and the cheese has melted completely.
 6. Cut the quesadillas into triangles and serve with cool sour cream.
-
-## Tips
-
-- For extra heat, add sliced fresh or pickled jalapeños to the vegetable filling.
-- The key to a crisp result is squeezing the grated zucchini thoroughly before cooking.
+7. For extra heat, add sliced fresh or pickled jalapeños to the vegetable filling.
+8. The key to a crisp result is squeezing the grated zucchini thoroughly before cooking.

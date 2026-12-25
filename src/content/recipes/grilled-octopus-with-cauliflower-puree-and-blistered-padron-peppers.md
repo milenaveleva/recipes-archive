@@ -267,7 +267,4 @@ createdAt: "2026-12-22"
 4. Heat a little of the remaining olive oil in a frying pan and fry the reserved cauliflower florets until golden. In the same pan, fry the Padrón peppers for about 5 minutes, until their skins start to blister. Season with salt and pepper.
 5. Cut the octopus into smaller pieces or leave the tentacles whole. Brush with the rest of the olive oil, season with salt and pepper and drizzle with lemon juice. Sear on a hot grill or in a pan for 2–3 minutes per side, until nicely charred.
 6. To serve, spread a portion of cauliflower purée on each plate and lay the grilled octopus on top. Garnish with the peppers and cauliflower florets, drizzle with the pea oil, scatter over the pea shoots and serve with lemon wedges.
-
-## Tips
-
-- Folk wisdom says a cork in the octopus cooking water makes it even more tender.
+7. Folk wisdom says a cork in the octopus cooking water makes it even more tender.

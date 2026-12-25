@@ -265,8 +265,5 @@ createdAt: "2026-12-22"
 5. Pour in the rest of the hot vegetable stock and stir in the Dijon mustard. Simmer gently over low heat for 10–12 minutes so the flavours come together.
 6. Lower the heat, pour in the plant-based cooking cream and simmer for another 2–3 minutes, stirring slowly, until the soup is velvety and creamy. Taste and adjust with a little more salt or pepper if needed.
 7. Ladle the hot soup into deep bowls and sprinkle with freshly chopped parsley. Serve with crusty whole-wheat bread or toast.
-
-## Tips
-
-- For a fuller flavour, mix the chestnut mushrooms with wild mushrooms such as porcini or chanterelles.
-- The soup keeps for 2 days in the fridge in an airtight container. Reheat it slowly without boiling.
+8. For a fuller flavour, mix the chestnut mushrooms with wild mushrooms such as porcini or chanterelles.
+9. The soup keeps for 2 days in the fridge in an airtight container. Reheat it slowly without boiling.

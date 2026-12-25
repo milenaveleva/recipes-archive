@@ -177,7 +177,4 @@ createdAt: "2026-12-22"
 3. Sprinkle with cheese and finely chopped spring onion.
 4. As soon as the egg has set and the rice paper is crisp, fold it in half like a quesadilla.
 5. Fry until golden brown on both sides. Repeat with the second sheet. Serve children's portions without chilli; for adults, serve the sauce on the side.
-
-## Tips
-
-- For a school snack: it keeps in the fridge until the next day, but it is best made fresh in the morning before school.
+6. For a school snack: it keeps in the fridge until the next day, but it is best made fresh in the morning before school.

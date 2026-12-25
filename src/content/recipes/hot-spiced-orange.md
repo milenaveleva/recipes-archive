@@ -180,7 +180,4 @@ createdAt: "2026-12-22"
 4. Add a little lemon juice to taste if you like it tangier.
 5. Strain out the cloves and pour the hot drink into a mug.
 6. Garnish with a slice of orange and serve.
-
-## Tips
-
-- For an even more intense flavour, use freshly squeezed orange juice and a pinch of freshly grated orange zest.
+7. For an even more intense flavour, use freshly squeezed orange juice and a pinch of freshly grated orange zest.

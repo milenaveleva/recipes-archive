@@ -196,7 +196,4 @@ updatedAt: "2026-12-22"
 2. Rinse off the salt under cold water, drain well and pat the slices dry on paper towels.
 3. Whisk the lemon juice, honey, chili flakes, garlic and ginger in a clean bowl, then add the cucumber and green onions and mix well.
 4. Chill for 2–3 hours before serving.
-
-## Tips
-
-- Most of the salt is rinsed away, so it is left out of the nutrition.
+5. Most of the salt is rinsed away, so it is left out of the nutrition.

@@ -248,9 +248,6 @@ createdAt: "2026-12-22"
 3. Fluff the quinoa with a fork, spread it out in a large bowl and let it cool.
 4. Meanwhile dice the pepper and cucumber, grate the carrot and chop the herbs, then add them all to the cooled quinoa.
 5. Pour over the lemon juice, fish sauce, ginger and sesame oil, add chilli if you like heat, and toss well.
-
-## Tips
-
-- A teaspoon of turmeric in the cooking liquid turns the quinoa golden.
-- Toasted walnuts, macadamias or pumpkin seeds stirred through at the end add crunch.
-- Millet cooks the same way and works just as well as the base.
+6. A teaspoon of turmeric in the cooking liquid turns the quinoa golden.
+7. Toasted walnuts, macadamias or pumpkin seeds stirred through at the end add crunch.
+8. Millet cooks the same way and works just as well as the base.

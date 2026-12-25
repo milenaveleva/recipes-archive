@@ -234,7 +234,4 @@ createdAt: "2026-12-22"
 5. Return to the heat and season with salt and ground black pepper. Cook covered over medium heat for about 15 minutes until the vegetables are soft and have released their juices.
 6. Stir the drained lentils into the lecsó and simmer for another 3–5 minutes so the flavours come together.
 7. Serve warm, sprinkled with freshly chopped parsley, with fresh sourdough bread if you like.
-
-## Tips
-
-- For a smokier flavour, replace half of the sweet paprika with smoked paprika.
+8. For a smokier flavour, replace half of the sweet paprika with smoked paprika.

@@ -255,7 +255,4 @@ createdAt: "2026-12-22"
 3. When the polenta is ready, stir in the drained sweetcorn. Brush a large frying pan thinly with olive oil and spread the polenta mixture evenly in it. Leave it to set over medium heat, then cut into 8 wedges. Fry until a golden crust forms underneath, then carefully turn and fry the other side.
 4. Blend the thickened tomato sauce with a stick blender until creamy.
 5. Serve the polenta wedges with the tomato dip, as a snack or a side. Sprinkled with fresh spring onion they are even better.
-
-## Tips
-
-- Sprinkle the polenta wedges with freshly grated Parmesan before serving for a more intense flavour.
+6. Sprinkle the polenta wedges with freshly grated Parmesan before serving for a more intense flavour.

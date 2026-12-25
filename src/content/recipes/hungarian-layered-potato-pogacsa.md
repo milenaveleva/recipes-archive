@@ -238,8 +238,5 @@ createdAt: "2026-12-22"
 7. Place the scones 2–3 cm apart on a tray lined with baking paper. Brush the tops thinly with the beaten second egg (keep it from running down the sides, which stops the layers rising) and scatter generously with the finely grated cheese.
 8. Preheat the oven to 190 °C (top and bottom heat). While it heats, leave the scones on the tray to rise for another 15 minutes.
 9. Bake for 20–25 minutes until golden brown and crisp. Leave to cool to lukewarm on a rack before serving.
-
-## Tips
-
-- The secret of soft, fluffy potato pogácsa is letting the boiled potatoes cool completely before kneading them in; warm potato makes the flour soggy and the dough heavy.
-- Brush only the tops with egg: if it runs down the sides it glues the layers together and the scones rise crooked or less flaky.
+10. The secret of soft, fluffy potato pogácsa is letting the boiled potatoes cool completely before kneading them in; warm potato makes the flour soggy and the dough heavy.
+11. Brush only the tops with egg: if it runs down the sides it glues the layers together and the scones rise crooked or less flaky.

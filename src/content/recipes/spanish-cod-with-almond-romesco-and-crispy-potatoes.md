@@ -247,8 +247,5 @@ createdAt: "2026-12-22"
 5. Heat about half of the remaining olive oil in a large frying pan over medium-high heat. Add the parboiled potatoes and fry for 8–10 minutes, turning, until golden and crisp. Season with salt, pepper and half of the finely chopped parsley.
 6. Pat the cod fillets dry with kitchen paper and season both sides with salt and pepper. Heat the rest of the olive oil in the pan and sear the fish for 3–4 minutes on each side, until golden outside and juicy and flaky inside.
 7. To serve, spoon plenty of romesco onto each plate, lay the seared cod on top, add the crispy potatoes alongside and scatter with the remaining parsley.
-
-## Tips
-
-- The romesco keeps for 2–3 days in the fridge, so dinner can be on the table in 15 minutes.
-- For an even creamier sauce, toast a slice of whole-grain bread in a little olive oil and blend it in with the peppers, as in the classic Spanish recipe.
+8. The romesco keeps for 2–3 days in the fridge, so dinner can be on the table in 15 minutes.
+9. For an even creamier sauce, toast a slice of whole-grain bread in a little olive oil and blend it in with the peppers, as in the classic Spanish recipe.

@@ -162,7 +162,4 @@ createdAt: "2026-12-22"
 3. Press everything firmly with a muddler to release the flavours and oils.
 4. Fill the glass with crushed ice, pour in the soda water and stir gently with a bar spoon.
 5. Decorate with fresh mint sprigs and strawberries and serve immediately.
-
-## Tips
-
-- If you have no crushed ice, wrap ice cubes in a clean tea towel and crush them with a rolling pin.
+6. If you have no crushed ice, wrap ice cubes in a clean tea towel and crush them with a rolling pin.

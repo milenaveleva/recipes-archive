@@ -236,8 +236,5 @@ createdAt: "2026-12-22"
 4. Thinly slice the tomatoes and the mozzarella. Tuck alternating slices of tomato and mozzarella into the gaps of the aubergine fans.
 5. Place the filled aubergine fans on the prepared tray and bake in the preheated oven for 25–30 minutes, until the aubergine is buttery soft and the mozzarella has melted and browned.
 6. Take out of the oven, drizzle with the basil pesto, sprinkle with grated Parmesan and serve warm.
-
-## Tips
-
-- You can also cook them on a barbecue or in a fan oven; the result is always delicious.
-- Serve with crusty whole-wheat sourdough bread or a green salad.
+7. You can also cook them on a barbecue or in a fan oven; the result is always delicious.
+8. Serve with crusty whole-wheat sourdough bread or a green salad.

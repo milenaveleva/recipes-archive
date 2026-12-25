@@ -228,7 +228,4 @@ createdAt: "2026-12-22"
 5. At the 20th minute of this rise, switch the oven on to 250 °C top and bottom heat and let it preheat for 25 minutes.
 6. Drizzle the risen dough with the olive oil and press dimples into the surface with your fingers. Scatter over the chopped wild garlic, then arrange the onion rings, the olives and the chopped sun-dried tomatoes on top. Bake for 12 minutes, then lower the oven to 220 °C and bake for another 5 minutes, or until the top is golden brown.
 7. Serve with a good protein source (such as eggs or tofu) and fresh vegetables.
-
-## Tips
-
-- Wild garlic has a short season, so make the most of it. Without it, fresh rosemary or garlic works too.
+8. Wild garlic has a short season, so make the most of it. Without it, fresh rosemary or garlic works too.

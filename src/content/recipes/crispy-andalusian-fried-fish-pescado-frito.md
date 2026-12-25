@@ -230,8 +230,5 @@ createdAt: "2026-12-22"
 6. Fry the floured fish in small batches for 2–3 minutes until golden and crisp. Take care not to crowd the pan, so the oil does not cool down.
 7. Lift the fried fish with a slotted spoon onto a plate lined with kitchen paper and sprinkle immediately with a pinch of salt.
 8. Serve the hot, crisp fish with fresh lemon wedges and the cool garlic dip, sprinkled with finely chopped fresh parsley.
-
-## Tips
-
-- The secret lies in well-dried fish and a thin flour coating: the fish does not get soggy, and the coating seals at once in the hot oil and stays feather-light and crisp.
-- Serve with a fresh green salad or crisp roasted potatoes for a full Andalusian feast.
+9. The secret lies in well-dried fish and a thin flour coating: the fish does not get soggy, and the coating seals at once in the hot oil and stays feather-light and crisp.
+10. Serve with a fresh green salad or crisp roasted potatoes for a full Andalusian feast.

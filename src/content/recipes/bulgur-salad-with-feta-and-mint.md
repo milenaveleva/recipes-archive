@@ -243,7 +243,4 @@ createdAt: "2026-12-22"
 3. Drain the cooked bulgur in a fine sieve, then rinse with cold water to cool it. Drain well and add it to the vegetables in the bowl.
 4. Crumble the feta over the bulgur and vegetables. Add the olive oil, the finely grated lemon zest, the lemon juice and the chopped fresh mint. Season with salt and pepper to taste and toss well.
 5. Let the flavours meld for a few minutes, then divide between plates and serve.
-
-## Tips
-
-- The salad is even better if it rests in the fridge for 15–20 minutes before serving, so the flavours come together fully.
+6. The salad is even better if it rests in the fridge for 15–20 minutes before serving, so the flavours come together fully.

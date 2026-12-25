@@ -250,8 +250,5 @@ createdAt: "2026-12-22"
 3. Pour the broth over the vegetables and let it bubble for 2 minutes. Add the canned chopped tomatoes, season with salt and pepper to taste, then simmer over low heat for 10–12 minutes, until the sauce is thick and fragrant.
 4. Carefully lay the seasoned cod fillets in the bubbling pepper sauce. Cover the pan and cook the fish over low heat for 6–8 minutes, until the flesh is snow-white and flakes easily with a fork.
 5. Spoon the silky vizcaína sauce into deep plates, put the juicy cod fillets on top and sprinkle with finely chopped fresh parsley. Serve with fresh crusty bread or boiled potatoes.
-
-## Tips
-
-- The secret of a silky vizcaína sauce is slowly caramelising the onion and pepper: give them time over a low heat and you get a full, sweetish flavour without added sugar.
-- Crusty home-made bread or boiled new potatoes are the best side, to mop up every drop of the rich pepper sauce.
+6. The secret of a silky vizcaína sauce is slowly caramelising the onion and pepper: give them time over a low heat and you get a full, sweetish flavour without added sugar.
+7. Crusty home-made bread or boiled new potatoes are the best side, to mop up every drop of the rich pepper sauce.

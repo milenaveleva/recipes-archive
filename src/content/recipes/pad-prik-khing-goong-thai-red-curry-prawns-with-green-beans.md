@@ -235,8 +235,5 @@ createdAt: "2026-12-22"
 5. Turn the heat up high and add the dried prawns. Toss for 1.5–2 minutes until they turn pink and are coated in the curry paste.
 6. Add the drained green beans, then the fish sauce and the honey (add 1–2 tbsp water if needed to help the sauce). Toss over high heat for another minute so the flavours come together and the honey caramelises.
 7. Serve the Pad Prik Khing prawns at once with the warm jasmine rice, topped with the sliced chilli, with lime wedges for squeezing over.
-
-## Tips
-
-- Plunging the blanched beans into iced water keeps them emerald green and gives a perfectly crisp contrast to the tender prawns.
-- Pad Prik Khing is a 'dry' curry: unlike coconut-milk curries it has no generous sauce, just a thick, caramelised spice coating.
+8. Plunging the blanched beans into iced water keeps them emerald green and gives a perfectly crisp contrast to the tender prawns.
+9. Pad Prik Khing is a 'dry' curry: unlike coconut-milk curries it has no generous sauce, just a thick, caramelised spice coating.

@@ -183,7 +183,4 @@ updatedAt: "2026-12-22"
 3. Bake for 15–18 minutes until soft and golden. If the tops are still pale, slide them under the grill for 2–3 minutes, watching so they do not burn.
 4. Meanwhile, stir the blueberries, honey and arrowroot together in a small pan, then cook over medium-high heat, stirring often, until the berries soften and the sauce thickens.
 5. Divide the bananas between plates and pour the warm sauce over. Serve straight away.
-
-## Tips
-
-- Go easy on the turmeric; too much turns the bananas bitter.
+6. Go easy on the turmeric; too much turns the bananas bitter.

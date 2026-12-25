@@ -214,9 +214,6 @@ createdAt: "2026-12-22"
 3. Heat 3 tablespoons of the olive oil in a non-stick frying pan over medium heat. Lay the fish in skin side down and fry for 1.5 minutes. Turn the heat down, flip the fish and fry the other side for half a minute. Take it out of the pan, put it on a baking tray skin side up and bake in the preheated oven for 7 minutes.
 4. Reheat the pan you fried the fish in, with the fat left in it, over a higher heat. Add the sage leaves and pour in the broth and lemon juice. Boil until the liquid has evaporated and only the fat remains in the pan. Then pour in 150 ml water, boil for 1 minute and take off the heat.
 5. Whisk the remaining olive oil into the sauce. Season with salt to taste. Spoon this glossy sauce over the carp to serve.
-
-## Tips
-
-- Use smaller sage leaves: they are younger and more intense. If you only have large leaves, chop them roughly.
-- If you like a sharper taste, add a few more drops of lemon juice to the fish when serving.
-- Crusty whole-wheat bread, boiled potatoes or roasted vegetables go well on the side.
+6. Use smaller sage leaves: they are younger and more intense. If you only have large leaves, chop them roughly.
+7. If you like a sharper taste, add a few more drops of lemon juice to the fish when serving.
+8. Crusty whole-wheat bread, boiled potatoes or roasted vegetables go well on the side.

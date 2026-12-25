@@ -247,8 +247,5 @@ createdAt: "2026-12-22"
 5. Add the finely ground toasted almonds and the remaining hot vegetable broth. Blend with a stick blender or food processor into a smooth, silky sauce, then simmer for 3 minutes until pleasantly thickened. Taste and adjust with a little salt and pepper if needed.
 6. Carefully return the seared hake to the simmering almond sauce. Cover and cook gently over low heat for 5–6 more minutes, until the fish is tender and juicy.
 7. Serve the hot hake in deep plates with plenty of the silky almond sauce, scattered with the reserved toasted almonds and finely chopped parsley. A crusty whole-grain baguette for mopping up or steamed brown rice goes well alongside.
-
-## Tips
-
-- The secret of the almond sauce is careful toasting: almonds release their rich, nutty aroma just as they turn golden. Don't leave them in the hot pan, as they brown quickly.
-- Black cod or sea bream fillets work well in place of hake. Never overcook the fish: 5–6 minutes is plenty to keep it juicy and flaky.
+8. The secret of the almond sauce is careful toasting: almonds release their rich, nutty aroma just as they turn golden. Don't leave them in the hot pan, as they brown quickly.
+9. Black cod or sea bream fillets work well in place of hake. Never overcook the fish: 5–6 minutes is plenty to keep it juicy and flaky.

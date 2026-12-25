@@ -264,8 +264,5 @@ createdAt: "2026-12-22"
 6. As the squash releases plenty of liquid, add only a little water (about 50–100 ml). Cover and cook over medium heat for 15–20 minutes until crisp-tender.
 7. When the squash is tender and has turned into a juicy stew, stir in the rest of the dill and take it off the heat.
 8. Ladle the hot stew into deep plates, top with cold sour cream, garnish with fresh dill and serve straight away with bread or nokedli.
-
-## Tips
-
-- Don't overcook the squash: it is best when the strands keep a pleasant, slightly crunchy texture.
-- For a creamier stew, stir a tablespoon of the sour cream straight into the sauce at the end.
+9. Don't overcook the squash: it is best when the strands keep a pleasant, slightly crunchy texture.
+10. For a creamier stew, stir a tablespoon of the sour cream straight into the sauce at the end.

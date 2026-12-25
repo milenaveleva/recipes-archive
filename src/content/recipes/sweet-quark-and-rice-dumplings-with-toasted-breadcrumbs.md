@@ -246,8 +246,5 @@ createdAt: "2026-12-22"
 5. Bring a large pot of lightly salted water to the boil. With wet hands, shape walnut- to ping-pong-ball-sized dumplings and lower them into the gently boiling water. Once they float, cook for another 3–4 minutes on low heat.
 6. Lift the dumplings out with a slotted spoon, drain them and roll them straight away in the warm toasted breadcrumbs until coated all over.
 7. Serve hot, drizzled with honey, with the cool plant-based sour cream alongside.
-
-## Tips
-
-- If the rice is very dry, add a spoonful of plant-based sour cream to the mixture so it is easier to shape.
-- A spoonful of homemade apricot or strawberry jam is a lovely extra on the side.
+8. If the rice is very dry, add a spoonful of plant-based sour cream to the mixture so it is easier to shape.
+9. A spoonful of homemade apricot or strawberry jam is a lovely extra on the side.

@@ -219,7 +219,4 @@ createdAt: "2026-12-22"
 1. Preheat the oven to 170 °C. Set two small ramekins (about 200 ml each) on a baking tray and have a medium mixing bowl ready.
 2. Make the batter: peel the carrot and grate it finely into the bowl. Add the spelt flour, baking powder, egg, cinnamon, nutmeg, ginger, half the honey (15 g) and a pinch of salt. Mix to a smooth batter. Divide it between the two ramekins and bake at 170–175 °C for 25–30 minutes. Take out of the oven and leave to cool in the ramekins for at least 30 minutes.
 3. Meanwhile make the glaze: in a small bowl, mix the cream cheese, the remaining honey (15 g) and the lemon juice. Spread it over the cooled cakes and serve.
-
-## Tips
-
-- Dust the tops with a little ground cinnamon before serving for an even stronger aroma.
+4. Dust the tops with a little ground cinnamon before serving for an even stronger aroma.

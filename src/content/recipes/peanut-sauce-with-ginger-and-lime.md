@@ -165,8 +165,5 @@ createdAt: "2026-12-22"
 1. Put the peanut butter, soy sauce, lime juice, honey, ginger and water in a small blender jar. If you are whisking by hand instead, grate the ginger finely first.
 2. Blend or whisk hard for about a minute until glossy and smooth.
 3. Adjust to taste: loosen with a spoonful of water at a time, or add more lime for tang, chilli flakes for heat, honey for sweetness or soy sauce for salt.
-
-## Tips
-
-- A serving is 2 tablespoons. Kept in a jar in the fridge it lasts about a week; it firms up when cold and loosens again when warmed or stirred.
-- Almond or cashew butter can replace the peanut butter.
+4. A serving is 2 tablespoons. Kept in a jar in the fridge it lasts about a week; it firms up when cold and loosens again when warmed or stirred.
+5. Almond or cashew butter can replace the peanut butter.

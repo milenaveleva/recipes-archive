@@ -359,7 +359,4 @@ updatedAt: "2026-12-22"
 2. Toss the mushrooms and onion in a large bowl with the lemon juice, honey, both paprikas, cumin, garlic powder, chili powder and salt (if using). Spread them on the sheet and roast for 20–25 minutes, stirring halfway, until browned.
 3. Blend the zucchini, cashews, lemon juice, onion powder, garlic powder, salt and dill in a high-speed blender until completely smooth, adding a little water only if it needs help.
 4. Fill the tortillas with the mushrooms, lettuce, tomatoes, cucumber and herbs, spoon over the sauce and serve.
-
-## Tips
-
-- Parsley or cilantro can replace the mint, and parsley the dill.
+5. Parsley or cilantro can replace the mint, and parsley the dill.

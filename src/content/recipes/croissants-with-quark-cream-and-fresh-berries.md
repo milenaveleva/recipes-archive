@@ -273,7 +273,4 @@ createdAt: "2026-12-22"
 8. Preheat the oven to 185 °C. Brush the croissants with beaten egg and bake for 23–25 minutes until golden. Leave to cool completely.
 9. Beat the quark, cream, cream cheese and honey into a firm cream.
 10. Split the cooled croissants lengthwise, fill with the quark cream, decorate with fresh raspberries and blueberries and put the tops back on.
-
-## Tips
-
-- You can flavour the quark cream with a little grated lemon zest or vanilla.
+11. You can flavour the quark cream with a little grated lemon zest or vanilla.

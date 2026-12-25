@@ -406,7 +406,4 @@ updatedAt: "2026-12-22"
 5. Stir together the tomato paste, oregano, thyme, honey and water, seasoning with salt and pepper.
 6. Spread the sauce over the bases and add the cooked toppings: cashew cheese, olives, zucchini and thyme on some; asparagus and red pepper on others. Bake for 5 minutes more.
 7. Finish with the fresh toppings (heirloom tomato, basil, sliced tomato, avocado, spinach and a squeeze of lemon) and serve straight away.
-
-## Tips
-
-- Scale the recipe up for more people or bigger portions.
+8. Scale the recipe up for more people or bigger portions.

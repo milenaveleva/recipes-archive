@@ -295,8 +295,5 @@ createdAt: "2026-12-22"
 5. In a large bowl, toss the drained beans, tomatoes, cucumber and red onion with the dressing. Leave for 5–10 minutes for the flavours to come together, then gently fold in the chopped parsley and mint.
 6. Spread the bean salad in deep plates or on a large platter. Crumble the creamy feta over the top and scatter with the toasted walnuts and the pomegranate seeds.
 7. Warm the pitas for a few minutes in a frying pan or toaster until soft, cut them into wedges and serve alongside the salad.
-
-## Tips
-
-- If you have sumac, sprinkle a pinch over the feta when serving for an even more authentic, tangy Middle Eastern flavour.
-- The dressed vegetable base can be made the evening before, but add the fresh herbs, feta and toasted walnuts only when serving so they stay crisp and fresh.
+8. If you have sumac, sprinkle a pinch over the feta when serving for an even more authentic, tangy Middle Eastern flavour.
+9. The dressed vegetable base can be made the evening before, but add the fresh herbs, feta and toasted walnuts only when serving so they stay crisp and fresh.

@@ -250,8 +250,5 @@ createdAt: "2026-12-22"
 4. In the same pan heat 2 tbsp olive oil. Add the cleaned, quartered mushrooms and the crushed garlic and fry over high heat for 5–6 minutes until golden. Season with salt and freshly ground black pepper and take off the heat.
 5. Cut the set polenta into 2–3 cm cubes. Heat 1½ tbsp olive oil in a wide pan and fry the cubes for 6–8 minutes, turning, until crisp and golden on all sides.
 6. Arrange the washed, drained rocket in a large bowl or on plates. Pile on the warm polenta cubes and the mushrooms, drizzle with the balsamic vinegar and the remaining olive oil, then scatter over the Parmesan shavings and toasted pine nuts. Serve straight away.
-
-## Tips
-
-- Cook the polenta the evening before and chill it on a tray; the next day it only needs cubing and frying.
-- For extra crunch, roast the oiled polenta cubes on baking paper at 220 °C for 20 minutes instead of frying them.
+7. Cook the polenta the evening before and chill it on a tray; the next day it only needs cubing and frying.
+8. For extra crunch, roast the oiled polenta cubes on baking paper at 220 °C for 20 minutes instead of frying them.

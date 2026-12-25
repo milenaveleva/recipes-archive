@@ -276,7 +276,4 @@ createdAt: "2026-12-22"
 3. Heat a frying pan over medium-high heat. Fry the marinated prawns for 2–3 minutes on each side until pink and juicy.
 4. Warm the tortillas in a dry frying pan for 15–20 seconds on each side.
 5. Fill the warm tortillas with the avocado and corn salsa, top with the prawns, garnish with fresh coriander and serve with the rest of the lime cut into wedges.
-
-## Tips
-
-- If you like it extra hot, add sliced fresh chilli or a few drops of hot sauce.
+6. If you like it extra hot, add sliced fresh chilli or a few drops of hot sauce.

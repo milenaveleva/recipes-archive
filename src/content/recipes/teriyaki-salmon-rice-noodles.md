@@ -238,8 +238,5 @@ createdAt: "2026-12-22"
 4. Add the trimmed sugar snap peas and the thinly sliced white part of the spring onions to the salmon and stir-fry for another 1–2 minutes, so the vegetables stay crisp.
 5. Pour in the teriyaki sauce and add the drained noodles. Toss quickly for 1 minute, until the sauce coats the noodles and salmon in a thick glaze.
 6. Serve straight away in deep plates, sprinkled with the toasted sesame seeds and the green part of the spring onions.
-
-## Tips
-
-- Do not cook the sugar snap peas too long: they are best bright green and pleasantly crunchy.
-- For a spicier dish, add a few drops of sriracha or a pinch of chilli flakes before serving.
+7. Do not cook the sugar snap peas too long: they are best bright green and pleasantly crunchy.
+8. For a spicier dish, add a few drops of sriracha or a pinch of chilli flakes before serving.

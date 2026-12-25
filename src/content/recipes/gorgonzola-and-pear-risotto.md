@@ -254,8 +254,5 @@ createdAt: "2026-12-22"
 6. For the last 5 minutes of cooking, stir in the diced pear so it softens slightly but stays fresh.
 7. Take the pan off the heat. Add the cubed gorgonzola, the grated parmesan and the remaining olive oil. Season with salt and freshly ground black pepper and beat vigorously (mantecatura) until silky and creamy. Cover and rest for 2 minutes.
 8. Serve in deep plates, topped with the toasted walnuts and a little more freshly ground pepper. Serve hot straight away.
-
-## Tips
-
-- The secret of a good risotto is hot broth: cold liquid stalls the cooking and the rice will not release its starch evenly.
-- For an extra flavour, finish each plate with a few drops of acacia honey or balsamic glaze.
+9. The secret of a good risotto is hot broth: cold liquid stalls the cooking and the rice will not release its starch evenly.
+10. For an extra flavour, finish each plate with a few drops of acacia honey or balsamic glaze.

@@ -227,8 +227,5 @@ updatedAt: "2026-12-22"
 4. Cut out cookies with a cutter. Cut a small shape from the centre of half of them for the tops; leave the rest whole for the bases. Lay them on the sheets and chill for 15 minutes.
 5. Bake for 8–12 minutes, until just colouring at the edges, then cool completely.
 6. Spread about 1 tsp of jam on each base and press a top over it.
-
-## Tips
-
-- Keep the cookies airtight at cool room temperature for a day, or in the fridge for several days.
-- Add up to 2 more tbsp honey to the jam if the berries are tart.
+7. Keep the cookies airtight at cool room temperature for a day, or in the fridge for several days.
+8. Add up to 2 more tbsp honey to the jam if the berries are tart.

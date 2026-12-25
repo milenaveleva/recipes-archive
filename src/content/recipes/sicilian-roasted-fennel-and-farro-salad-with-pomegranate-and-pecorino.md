@@ -234,8 +234,5 @@ createdAt: "2026-11-14"
 4. **Assembly and serving:** Make the dressing: in a small bowl mix the remaining extra virgin olive oil, the freshly squeezed juice and finely grated zest of the organic lemon, and a pinch of salt and ground black pepper.
 5. In a large mixing bowl toss the cooled farro with the washed, drained fresh baby spinach and half of the dressing. Pile the salad base onto a serving platter.
 6. Place the still-warm roasted fennel wedges on top, sprinkle with the fresh pomegranate seeds and toasted pistachios. Drizzle with the remaining lemon dressing, use a vegetable peeler to shave thin pecorino flakes over the top, and finally garnish with the delicate fennel fronds. Serve immediately, warm or at room temperature.
-
-## Tips
-
-- To make it more substantial, you can add some roasted chickpeas.
-- The easiest way to remove pomegranate seeds without splattering the kitchen with red juice is under water in a bowl.
+7. To make it more substantial, you can add some roasted chickpeas.
+8. The easiest way to remove pomegranate seeds without splattering the kitchen with red juice is under water in a bowl.

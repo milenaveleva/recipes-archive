@@ -243,7 +243,4 @@ createdAt: "2026-12-22"
 6. Lightly beat the egg white and, once the yolk has dried on the bejgli, brush it with the white and leave that to dry too.
 7. Bake in an oven preheated to 200°C for 15 minutes, then lower the heat to 180°C and bake for another 12-15 minutes.
 8. Leave to rest for at least 2-3 hours before slicing.
-
-## Tips
-
-- Each roll gives about 10 slices.
+9. Each roll gives about 10 slices.

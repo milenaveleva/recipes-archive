@@ -255,7 +255,4 @@ createdAt: "2026-12-22"
 2. Finely chop the spring onions, dill and mint, and crush the garlic cloves. Crumble the feta.
 3. In a bowl, mix the squeezed zucchini with the crumbled feta, the herbs, spring onions and garlic. Add the egg, flour and breadcrumbs, season with pepper and mix into an even mixture.
 4. Shape the mixture into walnut-sized balls. Heat the olive oil in a frying pan over medium heat and fry the balls for 3–4 minutes on each side until golden brown. Drain on kitchen paper and serve with fresh tzatziki.
-
-## Tips
-
-- For an extra crisp coating, roll the shaped balls in a little more whole-wheat breadcrumbs before frying.
+5. For an extra crisp coating, roll the shaped balls in a little more whole-wheat breadcrumbs before frying.

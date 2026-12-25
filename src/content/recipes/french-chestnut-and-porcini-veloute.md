@@ -250,8 +250,5 @@ createdAt: "2026-12-22"
 6. Add the cream, then blend the soup with a stick blender until completely smooth and silky. Bring it just back to the boil.
 7. Taste the velouté and adjust with a little more salt and freshly ground black pepper if needed.
 8. Ladle into warm deep plates, add a few drops of cream on top and garnish with a pinch of fresh thyme. Serve with crusty whole-wheat baguette.
-
-## Tips
-
-- Set aside a few nicely browned porcini slices and chestnut pieces to float on top for texture.
-- The velouté keeps for 2 days in the fridge; thin it with a little broth when reheating if needed.
+9. Set aside a few nicely browned porcini slices and chestnut pieces to float on top for texture.
+10. The velouté keeps for 2 days in the fridge; thin it with a little broth when reheating if needed.

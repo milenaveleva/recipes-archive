@@ -150,7 +150,4 @@ createdAt: "2026-12-22"
 1. Put the rhubarb, orange juice, ginger and honey in a large saucepan over a medium heat.
 2. Cover and bring to a simmer, then cook for 5–8 minutes, stirring now and then, until the rhubarb is just soft.
 3. Serve warm or chilled, on porridge or on its own.
-
-## Tips
-
-- A star anise and a cinnamon stick in the pan give it a wintery flavour.
+4. A star anise and a cinnamon stick in the pan give it a wintery flavour.

@@ -276,8 +276,5 @@ createdAt: "2026-12-22"
 5. In a small bowl whisk the freshly squeezed lemon juice with the remaining olive oil, the rest of the crushed garlic, salt and freshly ground black pepper.
 6. In a large salad bowl combine the tomatoes, cucumber, red onion, chopped herbs and toasted chickpeas. Pour over the dressing and toss well.
 7. Divide the salad between plates or a wide platter and pile the warm spiced potatoes on top. Serve straight away while crisp, as a filling main-course salad.
-
-## Tips
-
-- You can also roast the potatoes in an air fryer or a 200 °C oven with olive oil for 20–25 minutes, adding the spices at the very end.
-- A spoonful of tahini or some crumbled feta makes the salad even richer.
+8. You can also roast the potatoes in an air fryer or a 200 °C oven with olive oil for 20–25 minutes, adding the spices at the very end.
+9. A spoonful of tahini or some crumbled feta makes the salad even richer.

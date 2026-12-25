@@ -144,7 +144,4 @@ createdAt: "2026-12-22"
 3. In a clean pan, heat the honey with the measured water for about 10 minutes, stirring now and then, until it thickens into a syrup. Watch that it does not catch.
 4. Add the kumquats and keep on a low heat for about 15 minutes, until they turn translucent.
 5. Stir in the lime juice, cook for another minute or two, then take off the heat and leave to cool.
-
-## Tips
-
-- Spread it on toast or serve it with a cheese board.
+6. Spread it on toast or serve it with a cheese board.

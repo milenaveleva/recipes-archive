@@ -207,8 +207,5 @@ createdAt: "2026-12-22"
 3. The next day, grease the baking tin with the greasing oil. Dust the work surface with the remaining flour and roll the dough into a square of about 40 × 40 cm. Brush the dough with the remaining 3½ tbsp olive oil. Mix the remaining 60 g honey with the cinnamon and spread it evenly over the dough.
 4. Roll the dough up tightly from the bottom edge, then cut it with a sharp knife into 8 slices about 5 cm wide. Place the rolls in the tin cut side down, cover and leave to rise for another hour.
 5. Preheat the oven to 180 °C (top and bottom heat). Beat the reserved yolk with the remaining oat milk and brush it over the rolls. Bake for 25–30 minutes until golden brown.
-
-## Tips
-
-- Add chopped almonds, walnuts or sunflower seeds to the cinnamon filling for a richer flavour.
-- For the Swedish version (kanelbullar), add a teaspoon of ground cardamom to the filling.
+6. Add chopped almonds, walnuts or sunflower seeds to the cinnamon filling for a richer flavour.
+7. For the Swedish version (kanelbullar), add a teaspoon of ground cardamom to the filling.

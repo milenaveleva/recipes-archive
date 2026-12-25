@@ -221,7 +221,4 @@ createdAt: "2026-12-22"
 4. Take them out of the oven and let them cool for at least 20 minutes before serving.
 5. Make a lemon glaze: stir the honey and lemon juice until smooth and drizzle it over the completely cooled cookies.
 6. Store the cookies in an airtight box (ideally in the fridge) and eat them within 3–4 days.
-
-## Tips
-
-- The cookies are still soft when they come out of the oven; they firm up as they cool.
+7. The cookies are still soft when they come out of the oven; they firm up as they cool.

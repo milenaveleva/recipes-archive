@@ -211,7 +211,4 @@ updatedAt: "2026-12-22"
 4. Stir the wet mixture into the dry until evenly combined; the batter should be thick but still pourable.
 5. Pour into the pan, sprinkle with pumpkin seeds and bake for 50–60 minutes, until browned and a skewer comes out clean.
 6. Cool in the pan for 5 minutes, then lift onto a rack to cool completely before slicing.
-
-## Tips
-
-- To make your own purée, steam about 3 cups diced pumpkin for 10–15 minutes, blend until smooth and measure 1 cup.
+7. To make your own purée, steam about 3 cups diced pumpkin for 10–15 minutes, blend until smooth and measure 1 cup.

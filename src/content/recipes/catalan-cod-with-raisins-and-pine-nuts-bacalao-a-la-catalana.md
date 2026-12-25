@@ -273,7 +273,4 @@ createdAt: "2026-12-22"
 6. Pour the broth over the vegetables and let it bubble for 2 minutes. Add the canned tomatoes and the soaked raisins, season with a little salt and pepper, then simmer the sauce over low heat for 8–10 minutes until thick and fragrant.
 7. Return the seared cod to the pan and nestle it into the spiced tomato sauce. Cover and simmer over low heat for 4–5 minutes, so the fish is heated through, flaky and has absorbed the flavours of the sauce.
 8. Before serving, scatter with the toasted pine nuts and freshly chopped parsley. Serve with crusty bread to mop up the sauce.
-
-## Tips
-
-- Watch the pine nuts closely while toasting: their high oil content means they brown very quickly.
+9. Watch the pine nuts closely while toasting: their high oil content means they brown very quickly.

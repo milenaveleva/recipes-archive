@@ -127,7 +127,4 @@ createdAt: "2026-12-22"
 3. Turn the heat down to just below medium and cook the jam for about 10 minutes, stirring from time to time.
 4. Do a set test: put a teaspoonful of jam on a cold plate. If it sets within a short time, the jam is ready. If it is still runny, cook for another 4 minutes and repeat the test.
 5. Pour the hot jam into clean, dry jars. Close them tightly and stand them upside down for a few minutes. Leave to cool completely, then store in a cool, dark place.
-
-## Tips
-
-- Unopened, the jam keeps for at least a year in a cool place. Once opened, keep it in the fridge.
+6. Unopened, the jam keeps for at least a year in a cool place. Once opened, keep it in the fridge.

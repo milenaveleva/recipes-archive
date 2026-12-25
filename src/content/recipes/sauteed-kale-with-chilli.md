@@ -169,7 +169,4 @@ createdAt: "2026-12-22"
 3. Add the chilli flakes and stir for a minute.
 4. Add the leaves and the water and toss for 3–5 minutes until just wilted.
 5. Take the pan off the heat, season with the salt, toss and taste for seasoning.
-
-## Tips
-
-- A squeeze of lemon or a few drops of honey softens any bitterness.
+6. A squeeze of lemon or a few drops of honey softens any bitterness.

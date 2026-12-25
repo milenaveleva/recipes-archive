@@ -158,7 +158,4 @@ createdAt: "2026-12-22"
 1. Put the lime juice, honey, half of the lime slices and the mint leaves into a tall serving glass and crush them well with a muddler to release the flavours.
 2. Fill the glass with ice cubes, then top up with the sparkling mineral water.
 3. Garnish with the remaining lime slices and fresh mint leaves and serve straight away.
-
-## Tips
-
-- For an even more intense flavour, use crushed ice instead of ice cubes.
+4. For an even more intense flavour, use crushed ice instead of ice cubes.

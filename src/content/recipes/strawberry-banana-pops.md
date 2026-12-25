@@ -138,7 +138,4 @@ updatedAt: "2026-12-22"
 
 1. Blend the bananas, strawberries and orange juice until completely smooth.
 2. Pour into ice-pop moulds, add the sticks and freeze overnight until solid.
-
-## Tips
-
-- Pineapple juice works in place of orange juice.
+3. Pineapple juice works in place of orange juice.

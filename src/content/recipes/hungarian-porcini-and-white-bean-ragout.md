@@ -292,8 +292,5 @@ createdAt: "2026-12-22"
 6. Take the pan off the heat, sprinkle in the sweet paprika, smoked paprika and ground caraway. Stir well, then pour in the strained porcini soaking liquid and another 300–400 ml of water. Add the bay leaves and season with salt and pepper.
 7. Return to the heat, bring to the boil, then cover and simmer gently for 15 minutes until the carrots are tender. Add the rinsed white beans and cook together for another 8–10 minutes, until the sauce thickens slightly and the flavours come together.
 8. Taste and adjust the seasoning with salt and freshly ground black pepper if needed. Remove the bay leaves and sprinkle with plenty of finely chopped fresh parsley. Serve hot with crusty whole-wheat bread.
-
-## Tips
-
-- The porcini soaking liquid is the secret weapon of this recipe: it gives the whole ragout a full, deep umami flavour, so never pour it away.
-- For a thicker sauce, take out 2 ladlefuls of beans with a little liquid at the end, blend them smooth and stir them back into the ragout.
+9. The porcini soaking liquid is the secret weapon of this recipe: it gives the whole ragout a full, deep umami flavour, so never pour it away.
+10. For a thicker sauce, take out 2 ladlefuls of beans with a little liquid at the end, blend them smooth and stir them back into the ragout.

@@ -254,8 +254,5 @@ createdAt: "2026-12-22"
 4. Stir in the finely diced fresh tomatoes and half of the finely chopped parsley. Simmer for 5 minutes until you have a thick, fragrant ragout.
 5. Gently widen the slits in the aubergines with a spoon and fill them generously with the warm onion and tomato ragout. Pour about 100 ml warm water into the dish around the aubergines.
 6. Bake in an oven preheated to 180 °C for 40–45 minutes, until the aubergines are meltingly soft and the ragout on top is lightly caramelised. Sprinkle with the remaining fresh parsley before serving. It is best lukewarm or at room temperature.
-
-## Tips
-
-- Imam bayildi is traditionally eaten cold or at room temperature, and the flavours meld even more by the next day.
-- A cooling garlic yogurt and warm whole-wheat pita or sourdough bread go perfectly alongside.
+7. Imam bayildi is traditionally eaten cold or at room temperature, and the flavours meld even more by the next day.
+8. A cooling garlic yogurt and warm whole-wheat pita or sourdough bread go perfectly alongside.

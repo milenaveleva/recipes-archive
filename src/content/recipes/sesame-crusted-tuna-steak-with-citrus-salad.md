@@ -273,7 +273,4 @@ createdAt: "2026-12-22"
 4. Pat the tuna steaks dry with kitchen paper, drizzle with a little olive oil, season generously with salt and ground black pepper and rub the seasoning in well. Spread the sesame seeds evenly on a plate and press both sides of the fish into them.
 5. Sear the steaks quickly on a very hot grill or frying pan for 1½–2 minutes on each side so the centre stays juicy and pink (medium-rare).
 6. Slice the seared tuna across the grain into strips and arrange on top of the fresh citrus salad.
-
-## Tips
-
-- Don't overcook the tuna: 1½–2 minutes on each side is just enough to toast the sesame while the centre stays juicy and pink.
+7. Don't overcook the tuna: 1½–2 minutes on each side is just enough to toast the sesame while the centre stays juicy and pink.

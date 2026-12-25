@@ -176,8 +176,5 @@ createdAt: "2026-12-22"
 3. Divide the dough into several parts. Roll each into a rope about 1.5 cm thick and cut the ropes into small pieces about 2 cm long: these are the gnocchi. For the traditional look, press each piece gently with a fork to give it ridges, which help the sauce cling.
 4. Bring a large pot of salted water to the boil. Add the gnocchi in batches so they do not stick together. As soon as they float to the surface (after about 2-3 minutes) they are done. Lift them out with a slotted spoon and let them drain.
 5. Serve the gnocchi straight away with your favourite sauce, such as tomato sauce, a creamy sauce or pesto. For a crisper version, pan-fry them in a little olive oil with sage.
-
-## Tips
-
-- Use a floury, high-starch potato for the best texture.
-- Gnocchi are best when the dough is made while the potatoes are still warm.
+6. Use a floury, high-starch potato for the best texture.
+7. Gnocchi are best when the dough is made while the potatoes are still warm.

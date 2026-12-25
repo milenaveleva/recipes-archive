@@ -217,7 +217,4 @@ createdAt: "2026-12-22"
 2. Meanwhile, in a bowl, mix the Greek yogurt, the sour cream, the crushed garlic, the freshly squeezed lime juice and a pinch of salt.
 3. Take the toasted corn off the heat, let it cool a little, then toss it with the creamy dressing.
 4. Crumble the feta over and sprinkle with the finely chopped coriander and the chilli flakes. Serve straight away, warm or chilled.
-
-## Tips
-
-- For an extra smoky flavour, toast the corn over a very high heat, or grill whole cobs and cut the kernels off.
+5. For an extra smoky flavour, toast the corn over a very high heat, or grill whole cobs and cut the kernels off.

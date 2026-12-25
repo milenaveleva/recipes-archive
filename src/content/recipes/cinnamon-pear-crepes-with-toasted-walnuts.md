@@ -257,8 +257,5 @@ createdAt: "2026-12-22"
 4. Heat the olive oil in a frying pan, add the diced pear and the ground cinnamon, and cook over medium heat for 6–8 minutes until the pear is tender and lightly caramelised but still holds its shape. Roughly chop the walnuts, toast them in a dry frying pan for 2 minutes until fragrant, then stir them into the pear.
 5. Spoon a generous amount of the warm cinnamon, walnut and pear filling into the middle of each crêpe, then roll them up or fold them into triangles.
 6. Arrange the filled crêpes on serving plates, drizzle the tops with the remaining honey and serve warm straight away.
-
-## Tips
-
-- Stir the finely grated lemon zest into the pears as well for an even fresher citrus note.
-- For a special occasion, serve with a scoop of vanilla ice cream.
+7. Stir the finely grated lemon zest into the pears as well for an even fresher citrus note.
+8. For a special occasion, serve with a scoop of vanilla ice cream.

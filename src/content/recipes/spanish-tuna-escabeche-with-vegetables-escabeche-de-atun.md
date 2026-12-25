@@ -269,8 +269,5 @@ createdAt: "2026-12-22"
 5. Pour in the broth and the white wine vinegar. Bring to the boil, then lower the heat and simmer for 4–5 minutes, until the sharpness of the vinegar mellows and a balanced sauce forms.
 6. Return the seared tuna steaks to the spiced vegetable escabeche. Cover the pan and braise over the lowest heat for another 2–3 minutes, so the fish takes on the tangy, herby flavours.
 7. Scatter with freshly chopped parsley. Serve straight away, lukewarm, with crusty bread; traditionally it is even tastier chilled after resting for a few hours or overnight.
-
-## Tips
-
-- The real secret of escabeche is resting: left to cool completely and chill overnight, the fish soaks up the olive oil and vinegar marinade beautifully.
-- Never overcook the tuna: a quick sear and a short braise keep it tender and juicy.
+8. The real secret of escabeche is resting: left to cool completely and chill overnight, the fish soaks up the olive oil and vinegar marinade beautifully.
+9. Never overcook the tuna: a quick sear and a short braise keep it tender and juicy.

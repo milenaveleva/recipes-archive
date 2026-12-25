@@ -168,7 +168,4 @@ createdAt: "2026-12-22"
 4. If you like it sweeter, stir in a teaspoon of honey.
 5. Strain the drink to remove the whole spices and pour it into a mug.
 6. Garnish with a fresh slice of apple and serve hot straight away.
-
-## Tips
-
-- For an even more special flavour, add a little freshly squeezed orange juice.
+7. For an even more special flavour, add a little freshly squeezed orange juice.

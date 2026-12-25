@@ -223,7 +223,4 @@ updatedAt: "2026-12-22"
 4. With the cauliflower still upside down, pour about three-quarters of the marinade into the base and shake it so the liquid runs between the florets. Turn it right side up and brush the rest over the outside.
 5. Set it in a baking dish and roast for 35–50 minutes, depending on size, until a knife slides easily into the centre.
 6. Transfer to a platter, scatter with cilantro and serve.
-
-## Tips
-
-- ¼ tsp cayenne gives more heat than the chili powder.
+7. ¼ tsp cayenne gives more heat than the chili powder.

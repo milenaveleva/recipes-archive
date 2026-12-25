@@ -233,7 +233,4 @@ createdAt: "2026-12-22"
 3. Blanch the green beans briefly in salted water, then put them straight into iced or cold water to keep their bright colour. Cut the cucumber into pieces as you like and drain the tuna.
 4. For the dressing, mix the mustard, olive oil and honey thoroughly in a small bowl, then season with salt and pepper.
 5. Arrange the salad leaves in a large bowl or on plates, then add the potatoes, green beans, cucumber, tuna and the halved eggs. Drizzle with the dressing and serve fresh.
-
-## Tips
-
-- Swap the green beans for fine French beans for an even more elegant look.
+6. Swap the green beans for fine French beans for an even more elegant look.

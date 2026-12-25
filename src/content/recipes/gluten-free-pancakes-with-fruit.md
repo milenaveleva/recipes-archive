@@ -246,7 +246,4 @@ createdAt: "2026-12-22"
 2. Heat a little oil in a frying pan over medium heat, then turn the heat down. Spoon rounds of batter about 10 cm across into the pan (roughly 2 tbsp batter per pancake).
 3. Fry the pancakes until golden, then flip them and cook the other side. Put the finished pancakes on a rack to cool.
 4. Serve the pancakes topped with plant-based sour cream, raspberries, blueberries and roughly chopped pecans.
-
-## Tips
-
-- The pancakes are even nicer drizzled with a little honey when serving.
+5. The pancakes are even nicer drizzled with a little honey when serving.

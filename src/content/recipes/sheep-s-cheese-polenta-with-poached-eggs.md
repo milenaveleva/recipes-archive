@@ -234,8 +234,5 @@ updatedAt: "2026-12-22"
 3. Take it off the heat, stir in the olive oil, then fold in three quarters of the crumbled sheep's cheese. Taste and season with freshly ground black pepper.
 4. In a smaller pan, bring water to the boil with the vinegar. When it is simmering, stir a gentle whirlpool in the middle with a wooden spoon, then slide in the fresh eggs one at a time from a small bowl. Poach at a gentle simmer for exactly 3–3½ minutes, until the whites are set but the yolks are still runny. Lift them out with a slotted spoon and drain on kitchen paper.
 5. Spoon the hot, creamy polenta into breakfast bowls. Set the soft poached eggs on top, add a spoonful of cool sour cream alongside, and scatter with the rest of the crumbled sheep's cheese and freshly sliced spring onion. Serve hot straight away.
-
-## Tips
-
-- The secret of a perfect poached egg is a fresh egg: the fresher it is, the better the white holds together in the simmering vinegar water.
-- For a bolder flavour, drizzle a few drops of paprika-infused oil over the polenta when serving.
+6. The secret of a perfect poached egg is a fresh egg: the fresher it is, the better the white holds together in the simmering vinegar water.
+7. For a bolder flavour, drizzle a few drops of paprika-infused oil over the polenta when serving.

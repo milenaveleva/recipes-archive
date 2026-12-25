@@ -300,8 +300,5 @@ updatedAt: "2026-12-22"
 6. Cook the noodles in a separate pan of boiling water according to the packet, then drain.
 7. Steam the broccolini for 3–4 minutes so it is tender but still has bite.
 8. Divide the noodles and hot broth between two bowls and top with the shiitake, broccolini, spring onions, nori, radish and chili powder, if using.
-
-## Tips
-
-- Millet ramen noodles work in place of brown rice noodles.
-- Daikon is a milder alternative to regular radish.
+9. Millet ramen noodles work in place of brown rice noodles.
+10. Daikon is a milder alternative to regular radish.

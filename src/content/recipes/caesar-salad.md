@@ -226,9 +226,6 @@ createdAt: "2026-12-22"
 2. Stir together the Greek yogurt, yoghurt, grated pecorino, mustard and anchovies, loosening with a splash of water if the dressing is too thick.
 3. Toss the lettuce, croutons and most of the shaved pecorino with the dressing and spread over a platter.
 4. Tuck the egg pieces into the salad and scatter the remaining pecorino over the top.
-
-## Tips
-
-- Iceberg lettuce works too.
-- For a different crunch, scatter toasted walnuts, pecans or pumpkin seeds over the top.
-- Flaked cooked salmon or firm tofu makes it more filling. Leftovers keep in the fridge for up to 4 days.
+5. Iceberg lettuce works too.
+6. For a different crunch, scatter toasted walnuts, pecans or pumpkin seeds over the top.
+7. Flaked cooked salmon or firm tofu makes it more filling. Leftovers keep in the fridge for up to 4 days.

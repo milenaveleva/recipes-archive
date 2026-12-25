@@ -199,7 +199,4 @@ createdAt: "2026-11-29"
 4. Scrape the excess marinade off the salmon, since miso burns easily, and lay the fillets skin side down on the sheet.
 5. Grill for 10–13 minutes without turning, until the top is caramelised and the thickest part flakes easily.
 6. Serve sprinkled with sesame seeds and green onion.
-
-## Tips
-
-- Without a grill, bake at 220°C for 18–20 minutes.
+7. Without a grill, bake at 220°C for 18–20 minutes.

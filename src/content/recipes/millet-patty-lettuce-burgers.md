@@ -243,7 +243,4 @@ updatedAt: "2026-12-22"
 3. Tip the millet into a bowl, add the potato starch and mash briefly so it partly breaks down and holds together. With wet hands, shape it into 4 large patties.
 4. Brown the patties in a nonstick skillet over medium-high heat for 4–5 minutes per side.
 5. Cut 4 large rounds from the outer edge of each lettuce head to use as buns. Sandwich each patty between two rounds with ketchup, tomato and onion, and serve straight away.
-
-## Tips
-
-- The patties also fit in gluten-free burger buns for anyone who prefers a classic burger.
+6. The patties also fit in gluten-free burger buns for anyone who prefers a classic burger.

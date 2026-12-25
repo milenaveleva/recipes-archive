@@ -229,8 +229,5 @@ createdAt: "2026-11-14"
 6. Pour the pre-mixed sauce into the wok and bring to the boil until it becomes nicely thick and glossy in 30 seconds. Return the crispy tofu cubes to the sauce so that the glaze coats every piece evenly, then turn off the heat immediately.
 7. **Serving:** Meanwhile, cook the rice until tender in boiling, lightly salted water according to the package instructions.
 8. Serve the crispy glazed tofu on a bed of warm rice, generously sprinkled with the reserved green spring onion rings and toasted sesame seeds.
-
-## Tips
-
-- The secret to truly crispy tofu is thorough removal of moisture: press the tofu between paper towels with a weight for 10 minutes before cubing.
-- If you like spicy flavours, you can also add a little fresh chopped chilli or dried chilli flakes to the hot oil along with the ginger.
+9. The secret to truly crispy tofu is thorough removal of moisture: press the tofu between paper towels with a weight for 10 minutes before cubing.
+10. If you like spicy flavours, you can also add a little fresh chopped chilli or dried chilli flakes to the hot oil along with the ginger.

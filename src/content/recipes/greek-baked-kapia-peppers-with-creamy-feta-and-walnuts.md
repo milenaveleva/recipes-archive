@@ -262,8 +262,5 @@ createdAt: "2026-11-14"
 4. Spoon the creamy feta mixture evenly into the pepper boats. Sprinkle the tops with the roughly chopped toasted walnuts.
 5. Drizzle the stuffed peppers with the extra virgin olive oil, then drizzle over the honey. Put in the preheated oven and bake for 25-30 minutes until the peppers are tender, the cheese layer is lightly browned and the walnuts are golden and caramelised.
 6. **Serving:** Take the tray out of the oven and let it rest for 5 minutes. Sprinkle with freshly chopped parsley. Serve warm or lukewarm with crusty whole-wheat bread or whole-wheat pita.
-
-## Tips
-
-- For an even softer texture, you can blend the feta and Greek yogurt until creamy in a food processor.
-- Can be prepared ahead: fill the peppers hours earlier and store in the fridge, making this ideal for dinner parties.
+7. For an even softer texture, you can blend the feta and Greek yogurt until creamy in a food processor.
+8. Can be prepared ahead: fill the peppers hours earlier and store in the fridge, making this ideal for dinner parties.

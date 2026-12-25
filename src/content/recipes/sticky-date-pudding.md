@@ -305,7 +305,4 @@ updatedAt: "2026-12-22"
 5. Blend the Medjool dates, almond milk, honey and vanilla into a smooth caramel.
 6. For the ice cream, process the frozen bananas with the vanilla and a spoonful of water at a time until thick and creamy.
 7. Prick each warm pudding a few times with a skewer, pour some caramel over and let it sink in for 5–10 minutes. Serve with a scoop of banana ice cream and more caramel on top.
-
-## Tips
-
-- Oat milk or unsweetened applesauce can replace the almond milk in the batter.
+8. Oat milk or unsweetened applesauce can replace the almond milk in the batter.

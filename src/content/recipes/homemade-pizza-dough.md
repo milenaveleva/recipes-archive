@@ -173,9 +173,6 @@ createdAt: "2026-12-22"
 4. Dust the work surface with flour, put a dough ball on it, press it flat with your palm and push it out into a circle with your fingers, leaving a small rim at the edge. Turn the dough over and keep stretching until both your hands fit inside the circle. Lift the dough, flour underneath and keep stretching with circular movements until it reaches about 32 cm across.
 5. Preheat the oven to its maximum with an upturned baking tray or a pizza stone inside so it heats up too.
 6. Put the prepared base on a tray-sized sheet of baking paper and spread the topping over it, leaving the edge clean. Slide it on the paper onto the hot tray or stone and bake until done.
-
-## Tips
-
-- The dough keeps in the fridge for up to 3 days, but never freeze it.
-- If it tears while stretching, simply pinch it back together by pulling the dough towards the tear.
-- Baking time depends on your oven's temperature; bake until the edges are golden brown.
+7. The dough keeps in the fridge for up to 3 days, but never freeze it.
+8. If it tears while stretching, simply pinch it back together by pulling the dough towards the tear.
+9. Baking time depends on your oven's temperature; bake until the edges are golden brown.

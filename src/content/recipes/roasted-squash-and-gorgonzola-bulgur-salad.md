@@ -249,8 +249,5 @@ createdAt: "2026-12-22"
 3. Toast the walnuts in a dry frying pan over low heat for 2–3 minutes until fragrant, then leave to cool and chop roughly.
 4. In a small bowl mix the remaining 2 tablespoons of olive oil with the balsamic vinegar, the honey and a pinch each of salt and black pepper into a silky dressing.
 5. In a large salad bowl combine the warm bulgur, roasted squash, rocket and toasted walnuts. Drizzle with the dressing and toss gently. Crumble the gorgonzola over the top and serve warm.
-
-## Tips
-
-- You can use Hokkaido squash, which needs no peeling; its skin softens nicely in the oven.
-- It keeps well for the next day: cook the bulgur and roast the squash ahead, but add the rocket and gorgonzola just before eating.
+6. You can use Hokkaido squash, which needs no peeling; its skin softens nicely in the oven.
+7. It keeps well for the next day: cook the bulgur and roast the squash ahead, but add the rocket and gorgonzola just before eating.

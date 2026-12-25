@@ -268,8 +268,5 @@ createdAt: "2026-12-22"
 4. In a shallow dish, beat the eggs with the oat milk, a pinch of salt and freshly ground black pepper.
 5. Heat the sunflower oil in a frying pan over medium heat. Turn both sides of the filled sandwiches thoroughly in the beaten egg so they soak it up evenly.
 6. Place the sandwiches in the hot pan and fry for 3-4 minutes per side until golden and crisp, and the körözött filling inside is warm and silky. Serve at once with fresh vegetables.
-
-## Tips
-
-- For a bolder flavour, replace part of the quark with juhtúró (Hungarian sheep's curd cheese).
-- Use slightly stale, thick-cut sourdough: it does not go soggy in the egg and fries perfectly crisp.
+7. For a bolder flavour, replace part of the quark with juhtúró (Hungarian sheep's curd cheese).
+8. Use slightly stale, thick-cut sourdough: it does not go soggy in the egg and fries perfectly crisp.

@@ -245,7 +245,4 @@ createdAt: "2026-12-22"
 3. Coat the sea bass fillets thoroughly with this marinade and leave in the fridge for at least 30 minutes.
 4. Scrape the excess marinade off the fish before cooking. Heat a little oil in a frying pan and lay the fillets in skin side down. Fry for about 1–2 minutes per side, until the skin is nicely crisp.
 5. Serve the fish with the tartare sauce, lemon wedges and fresh mixed salad.
-
-## Tips
-
-- Do not overcook the fish so it stays juicy: as soon as the flesh turns white and flakes easily, it is done.
+6. Do not overcook the fish so it stays juicy: as soon as the flesh turns white and flakes easily, it is done.

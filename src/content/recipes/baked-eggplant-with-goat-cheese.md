@@ -238,8 +238,5 @@ createdAt: "2026-12-22"
 3. Put the tray in the oven for 15 minutes, until the eggplant slices soften a little and brown.
 4. Take out the tray, crumble or slice the goat cheese over the eggplant slices, then sprinkle with the sliced sun-dried tomatoes and the pine nuts.
 5. Return to the oven for another 8–10 minutes, until the goat cheese melts with golden edges and the pine nuts are fragrant and crunchy. Drizzle with a little honey and serve straight away, warm.
-
-## Tips
-
-- The gentle sweetness of the honey harmonises beautifully with the creamy, characterful goat cheese and the sun-dried tomatoes.
-- Served with a crusty baguette or a light green salad, it makes a perfect light summer dinner.
+6. The gentle sweetness of the honey harmonises beautifully with the creamy, characterful goat cheese and the sun-dried tomatoes.
+7. Served with a crusty baguette or a light green salad, it makes a perfect light summer dinner.

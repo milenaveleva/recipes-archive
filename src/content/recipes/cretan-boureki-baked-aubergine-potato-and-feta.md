@@ -247,8 +247,5 @@ createdAt: "2026-12-22"
 5. Add a layer of aubergine slices, dust with a little flour too, and spread a third of the minty feta cream over them. Repeat the layers (potato, garlic oil, aubergine, feta cream) until everything is used up, finishing with a mixed top layer of potato and aubergine.
 6. Drizzle the top with the remaining olive oil, sprinkle with the sesame seeds and cover the dish with foil. Bake at 180 °C for 40 minutes until the vegetables are meltingly tender.
 7. Remove the foil and bake for another 15–20 minutes at 200 °C until the top is golden and the sesame seeds are fragrant and crisp. Rest for 10–15 minutes before serving so it slices neatly.
-
-## Tips
-
-- Cretan boureki is best lukewarm: let it cool a little out of the oven so the flavours come together and it cuts into neat squares.
-- For extra creaminess, mix a little soft goat cheese or ricotta into the feta.
+8. Cretan boureki is best lukewarm: let it cool a little out of the oven so the flavours come together and it cuts into neat squares.
+9. For extra creaminess, mix a little soft goat cheese or ricotta into the feta.

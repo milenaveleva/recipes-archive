@@ -180,7 +180,4 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Put everything in a blender and blend on high for about 45 seconds, until completely smooth. Pour and drink straight away.
-
-## Tips
-
-- Frozen berries or banana make it thicker and colder; add a spoonful of honey if your fruit is not very sweet.
+2. Frozen berries or banana make it thicker and colder; add a spoonful of honey if your fruit is not very sweet.

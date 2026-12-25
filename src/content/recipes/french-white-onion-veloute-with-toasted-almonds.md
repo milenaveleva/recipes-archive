@@ -238,8 +238,5 @@ createdAt: "2026-12-22"
 4. Pour in the warm vegetable broth and add the thyme sprigs. Season with salt and freshly ground black pepper. Bring to the boil, then simmer gently for another 15 minutes.
 5. Remove the thyme sprigs. Pour in the cream, then blend the soup with a stick blender until completely smooth and velvety. Taste and adjust the salt and pepper if needed.
 6. Ladle the hot velouté into deep bowls, sprinkle with the toasted almonds, add a few drops of olive oil and garnish with a few fresh thyme leaves.
-
-## Tips
-
-- White onions are sweeter and milder than brown ones, so sweat them gently over low heat rather than frying, so the velouté keeps its elegant, creamy pale colour.
-- For an even silkier, restaurant-style texture, pass the soup through a fine sieve after blending.
+7. White onions are sweeter and milder than brown ones, so sweat them gently over low heat rather than frying, so the velouté keeps its elegant, creamy pale colour.
+8. For an even silkier, restaurant-style texture, pass the soup through a fine sieve after blending.

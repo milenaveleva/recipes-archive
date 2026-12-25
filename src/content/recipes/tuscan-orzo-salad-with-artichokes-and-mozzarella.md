@@ -272,8 +272,5 @@ createdAt: "2026-12-22"
 4. In a small bowl, whisk the remaining olive oil with the freshly squeezed juice and finely grated zest of the lemon, the salt and freshly ground black pepper into a silky vinaigrette.
 5. In a large salad bowl, combine the cooled orzo with the cherry tomatoes, artichokes, mini mozzarella, olives and rocket. Pour over the lemon dressing and toss gently.
 6. Scatter with the toasted pine nuts, parmesan shavings and fresh basil leaves. Serve fresh, lightly chilled.
-
-## Tips
-
-- The salad can be made ahead, but add the rocket, parmesan shavings and pine nuts just before serving so they stay crisp.
-- For a richer flavour, roast the cherry tomatoes with a little olive oil and garlic at 180 °C for 15 minutes before adding them to the salad.
+7. The salad can be made ahead, but add the rocket, parmesan shavings and pine nuts just before serving so they stay crisp.
+8. For a richer flavour, roast the cherry tomatoes with a little olive oil and garlic at 180 °C for 15 minutes before adding them to the salad.

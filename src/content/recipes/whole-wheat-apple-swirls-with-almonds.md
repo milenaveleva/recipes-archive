@@ -261,7 +261,4 @@ createdAt: "2026-12-22"
 3. Add the remaining honey, one of the eggs and a pinch of salt and start kneading. When the ingredients have come together, work in the olive oil. Knead for at least 2 more minutes until the dough is elastic. Cover with a tea towel and leave to rise in a warm place for about 45 minutes until doubled. (Keep the second egg for brushing.)
 4. Turn the risen dough out onto a floured surface, shape it into a ball, then roll it out into a rectangle of about 20 x 30 cm. Spread the cooled apple filling evenly over it, leaving a strip free along one long edge so the filling does not run out when rolling. Roll it up carefully, then chill for 15 minutes so it slices more neatly.
 5. Cut the roll into 12 equal pieces. Place the swirls in oiled and floured muffin cups and leave to rise for another 15-20 minutes. Brush the tops with the beaten reserved egg and sprinkle with the sliced almonds. Bake in an oven preheated to 180 °C for about 25 minutes until golden brown.
-
-## Tips
-
-- For an even juicier result, grate a little lemon zest into the filling.
+6. For an even juicier result, grate a little lemon zest into the filling.

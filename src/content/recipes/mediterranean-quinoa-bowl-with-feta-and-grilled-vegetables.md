@@ -246,7 +246,4 @@ createdAt: "2026-12-22"
 3. Heat 1 tablespoon of olive oil in a frying pan, add the zucchini and cherry tomatoes, sprinkle with the dried oregano and a little salt and pepper, and fry over a medium-high heat for 5–7 minutes, until golden and nicely charred.
 4. In a small bowl, mix the remaining tablespoon of olive oil with the lemon juice and the finely chopped parsley.
 5. To serve, divide the quinoa between two bowls. Top with the grilled zucchini and tomatoes and the fresh cucumber, then crumble the feta over. Drizzle with the lemon and olive oil dressing.
-
-## Tips
-
-- For a more filling bowl, add a few Kalamata olives or some toasted pine nuts.
+6. For a more filling bowl, add a few Kalamata olives or some toasted pine nuts.

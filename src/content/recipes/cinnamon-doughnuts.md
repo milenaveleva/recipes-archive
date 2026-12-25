@@ -199,7 +199,4 @@ createdAt: "2026-12-22"
 2. In a medium bowl, mix the olive oil with the lemon juice and the oat milk. Add the flour, 50 g of the honey, the baking powder, baking soda, 1 teaspoon of the cinnamon and a pinch of salt and mix to a smooth batter. Fill the doughnut tin with the batter.
 3. Bake the doughnuts at 180 °C for 10–12 minutes, until golden. Meanwhile, in a shallow bowl, stir the remaining 50 g honey with the remaining teaspoon of cinnamon.
 4. Brush the doughnuts with the cinnamon honey while still warm, then let them cool for about 30 minutes before serving.
-
-## Tips
-
-- No doughnut tin? Use a muffin tin and put a small ball of crumpled baking paper in the centre of each cup to get the hole.
+5. No doughnut tin? Use a muffin tin and put a small ball of crumpled baking paper in the centre of each cup to get the hole.

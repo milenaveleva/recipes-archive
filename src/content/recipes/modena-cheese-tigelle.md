@@ -239,8 +239,5 @@ createdAt: "2026-12-22"
 7. While they cook, mash the mascarpone and the room-temperature Gorgonzola with a fork in a small bowl until smooth. Stir in the finely grated Parmesan and the very finely chopped rosemary leaves.
 8. Slice the hot tigelle in half horizontally with a serrated knife, like bread rolls.
 9. Spread a generous spoonful of the rosemary cheese cream inside each hot flatbread; the heat melts the cheeses straight away. Serve at once, steaming hot.
-
-## Tips
-
-- Tigelle are traditionally cooked in a special ridged cast-iron mould (tigelliera), but a heavy-based pan with a lid works perfectly at home: the lid holds in heat and steam so the dough puffs up and cooks through.
-- Make the cheese cream half an hour ahead at room temperature so the Gorgonzola and mascarpone mix easily and melt straight into the hot bread.
+10. Tigelle are traditionally cooked in a special ridged cast-iron mould (tigelliera), but a heavy-based pan with a lid works perfectly at home: the lid holds in heat and steam so the dough puffs up and cooks through.
+11. Make the cheese cream half an hour ahead at room temperature so the Gorgonzola and mascarpone mix easily and melt straight into the hot bread.

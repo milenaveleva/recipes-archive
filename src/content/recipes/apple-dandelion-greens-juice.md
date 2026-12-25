@@ -163,8 +163,5 @@ updatedAt: "2026-12-22"
 
 1. Feed the apples, dandelion greens, kale and spinach through a juicer, wrapping the leaves around apple pieces so they press well.
 2. Pour into a glass and drink at once.
-
-## Tips
-
-- A slow masticating juicer gets the most out of leafy greens.
-- Add one or two more apples for a sweeter juice.
+3. A slow masticating juicer gets the most out of leafy greens.
+4. Add one or two more apples for a sweeter juice.

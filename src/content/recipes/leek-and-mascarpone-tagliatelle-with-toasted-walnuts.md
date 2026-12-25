@@ -249,8 +249,5 @@ createdAt: "2026-12-22"
 3. Cook the tagliatelle al dente in plenty of boiling salted water according to the packet. Before draining, scoop out about 100–150 ml of the starchy cooking water.
 4. Stir the mascarpone and half of the grated Parmesan into the softened leeks, then gradually add 50–80 ml of the pasta water and emulsify into a creamy, silky sauce.
 5. Toss the hot drained tagliatelle straight into the leek sauce so every strand is coated, loosening with a little more cooking water if needed. Serve topped with the remaining Parmesan, the toasted walnuts and a little freshly ground black pepper.
-
-## Tips
-
-- Always soften the leeks slowly and patiently: their natural sugars caramelise, making the dish irresistibly sweet and creamy.
-- The pasta water is key: its starch helps the mascarpone and Parmesan form a smooth, restaurant-style emulsion without making the sauce heavy.
+6. Always soften the leeks slowly and patiently: their natural sugars caramelise, making the dish irresistibly sweet and creamy.
+7. The pasta water is key: its starch helps the mascarpone and Parmesan form a smooth, restaurant-style emulsion without making the sauce heavy.

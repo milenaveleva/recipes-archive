@@ -251,8 +251,5 @@ createdAt: "2026-12-22"
 7. Tip the drained spaghetti straight into the pan of caramelised onions. Add a little of the starchy cooking water, the remaining tablespoon of olive oil and half of the grated Parmesan.
 8. Toss over high heat for 1–2 minutes, shaking and stirring, until the silky, glossy balsamic sauce coats the strands.
 9. Divide the spaghetti between deep plates. Sprinkle generously with the toasted walnuts, the rest of the finely grated Parmesan and a few fresh rosemary leaves. Serve immediately, piping hot.
-
-## Tips
-
-- The starchy cooking water is the key to a silky sauce: hot pasta water, olive oil and finely grated Parmesan form an emulsion that clings to the spaghetti.
-- For an even creamier version, top each plate with a spoonful of fresh ricotta or soft goat cheese, which goes beautifully with the sweet balsamic onions.
+10. The starchy cooking water is the key to a silky sauce: hot pasta water, olive oil and finely grated Parmesan form an emulsion that clings to the spaghetti.
+11. For an even creamier version, top each plate with a spoonful of fresh ricotta or soft goat cheese, which goes beautifully with the sweet balsamic onions.

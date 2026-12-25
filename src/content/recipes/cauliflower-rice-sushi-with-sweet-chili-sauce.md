@@ -296,8 +296,5 @@ updatedAt: "2026-12-22"
 3. Roll up tightly away from you, dampening the far edge with a little water so it seals. Slice into pieces with a sharp knife and repeat with the remaining sheets.
 4. For the sauce, blend the cherry tomatoes, water, sun-dried tomatoes, garlic, lemon juice, honey and chili flakes, adding the fresh chili a little at a time until it is as hot as you like.
 5. Serve the rolls with the sauce for dipping.
-
-## Tips
-
-- Orange juice can replace the water in the sauce for a sweeter flavour.
-- Choose any combination of the fillings.
+6. Orange juice can replace the water in the sauce for a sweeter flavour.
+7. Choose any combination of the fillings.

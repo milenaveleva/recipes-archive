@@ -319,8 +319,5 @@ createdAt: "2026-12-22"
 5. Heat the oven to 180 °C. Cut the carrots and red pepper into bite-sized pieces and toss them in a roasting tin with the beans, broccoli, oil, pepper and sesame seeds.
 6. Roast for 15 minutes, stir in the chickpeas and roast for another 15–20 minutes, until the vegetables are tender.
 7. Toss the roasted vegetables with the quinoa and sprouts, divide between bowls and drizzle with the peanut cream.
-
-## Tips
-
-- Macadamias, Brazil nuts or pecans can make the sauce in the same way.
-- Packed in separate containers it makes a ready lunch for several days.
+8. Macadamias, Brazil nuts or pecans can make the sauce in the same way.
+9. Packed in separate containers it makes a ready lunch for several days.

@@ -265,7 +265,4 @@ updatedAt: "2026-12-22"
 2. Whisk the almond milk, arrowroot, onion powder, garlic powder, paprika, turmeric, lemon juice, coconut aminos and salt in a small pan. Bring to a boil, then simmer, stirring, for 1–2 minutes until thick. Take off the heat.
 3. Lay a tortilla in a non-stick frying pan, spread with sauce, scatter over half the broccoli and some chili flakes, add a little more sauce and cover with a second tortilla.
 4. Cook over medium-high heat for 2–3 minutes per side until browned. Repeat with the remaining tortillas, cut each quesadilla into quarters and scatter with cilantro.
-
-## Tips
-
-- Any grain-free tortilla works here.
+5. Any grain-free tortilla works here.

@@ -286,8 +286,5 @@ createdAt: "2026-12-22"
 5. While the vegetables roast, toast the flaked almonds in a dry frying pan for 2–3 minutes until lightly golden, then set aside to cool. For the dressing, whisk the Greek yogurt, tahini, crushed garlic, freshly squeezed lemon juice, a pinch of salt and 2 tablespoons cold water in a small bowl until silky.
 6. Take the seeds out of the pomegranate and finely chop the parsley and mint.
 7. Arrange the lukewarm roasted cauliflower and crisp chickpeas on a large platter. Drizzle with the silky tahini-yogurt dressing and scatter with the ruby pomegranate seeds, the fresh herbs and the toasted almonds. Finish with the reserved 10 ml olive oil and serve at once.
-
-## Tips
-
-- For crisp chickpeas, dry them thoroughly with kitchen paper before roasting.
-- If the tahini thickens when mixed with the lemon juice, add cold water a tablespoon at a time until the dressing is perfectly creamy.
+8. For crisp chickpeas, dry them thoroughly with kitchen paper before roasting.
+9. If the tahini thickens when mixed with the lemon juice, add cold water a tablespoon at a time until the dressing is perfectly creamy.

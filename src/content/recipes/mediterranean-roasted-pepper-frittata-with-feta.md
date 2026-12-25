@@ -244,8 +244,5 @@ createdAt: "2026-12-22"
 4. Grease a medium ceramic or glass baking dish with the remaining 1 tablespoon of olive oil. Spread the peppers and sliced olives over the bottom, crumble the feta evenly over them, then pour in the egg mixture. Sprinkle with the remaining Parmesan.
 5. Bake at 180 °C for 22–25 minutes until the egg is fully set and the top is golden and lightly browned.
 6. Take the frittata out of the oven and leave to rest for 5–10 minutes so it slices cleanly. Scatter with fresh basil leaves and serve in wedges, warm or cold.
-
-## Tips
-
-- The frittata is excellent cold the next day, perfect for a picnic or packed lunch with a crisp green salad and lemon dressing.
-- For more Mediterranean flavour, add a few chopped sun-dried tomatoes or a pinch of dried oregano to the egg mixture.
+7. The frittata is excellent cold the next day, perfect for a picnic or packed lunch with a crisp green salad and lemon dressing.
+8. For more Mediterranean flavour, add a few chopped sun-dried tomatoes or a pinch of dried oregano to the egg mixture.

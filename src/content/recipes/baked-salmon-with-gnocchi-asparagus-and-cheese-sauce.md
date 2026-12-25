@@ -195,7 +195,4 @@ createdAt: "2026-12-22"
 5. Finally add the grated Parmesan to the sauce. Do not cook it any further; just let the cheese melt. Season with salt if needed.
 6. Cook the gnocchi according to the packet instructions, drain and toss in the creamy sauce.
 7. Serve the creamy gnocchi with the baked salmon. Enjoy!
-
-## Tips
-
-- Check the asparagus is fresh by pressing a fingernail into the cut end: if it releases moisture, it is fresh.
+8. Check the asparagus is fresh by pressing a fingernail into the cut end: if it releases moisture, it is fresh.

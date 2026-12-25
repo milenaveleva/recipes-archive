@@ -180,7 +180,4 @@ createdAt: "2026-12-22"
 3. Spread the hot polenta in an even layer about 1.5–2 cm thick on a tray lined with baking paper and leave until completely cool and set.
 4. Cut the set polenta into sticks of even thickness.
 5. Brush the sticks thinly with oil and bake in an oven preheated to 200 °C for about 15 minutes until golden and crisp.
-
-## Tips
-
-- For a school snack: kept in a box in the fridge they last 2–3 days. Good cold or reheated, with fresh vegetables or a dip.
+6. For a school snack: kept in a box in the fridge they last 2–3 days. Good cold or reheated, with fresh vegetables or a dip.

@@ -297,9 +297,6 @@ updatedAt: "2026-12-22"
 2. For the date sauce, blend the dates, warm water and vanilla in a high-speed blender until smooth.
 3. Lay the banana halves on two plates and set a scoop of each ice cream between them.
 4. Drizzle with the date sauce and both fruit spreads, then finish with the mulberries and cherries. Serve at once.
-
-## Tips
-
-- Freshly squeezed orange juice can replace the water in the ice creams.
-- Let frozen bananas sit for 5 minutes before blending; they break down more easily.
-- Choose fruit spreads made from fruit alone, with no added sugar or citric acid.
+5. Freshly squeezed orange juice can replace the water in the ice creams.
+6. Let frozen bananas sit for 5 minutes before blending; they break down more easily.
+7. Choose fruit spreads made from fruit alone, with no added sugar or citric acid.

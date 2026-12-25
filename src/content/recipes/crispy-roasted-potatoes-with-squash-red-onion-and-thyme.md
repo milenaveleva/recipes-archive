@@ -214,8 +214,5 @@ createdAt: "2026-12-22"
 3. Spread the olive oil over a large baking tray. Toss in the potato wedges, squash cubes, onion wedges and garlic cloves so every piece is coated in oil.
 4. Sprinkle evenly with the salt, the freshly ground black pepper and the thyme leaves picked from the stems. Make sure the vegetables lie in a single layer without overlapping too much, so they roast really crisp.
 5. Roast in the preheated oven for 35–40 minutes, until the potatoes and squash are golden and crisp outside and soft inside, turning the tray gently once halfway. Serve hot with a fresh green salad or pickles.
-
-## Tips
-
-- For an even more rustic flavour, squeeze the roasted garlic out of its skin and spread it straight onto the potatoes as you eat.
-- Don't crowd the tray: packed too tightly, the vegetables steam instead of crisping. Use two trays if needed.
+6. For an even more rustic flavour, squeeze the roasted garlic out of its skin and spread it straight onto the potatoes as you eat.
+7. Don't crowd the tray: packed too tightly, the vegetables steam instead of crisping. Use two trays if needed.

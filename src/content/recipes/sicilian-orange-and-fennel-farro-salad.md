@@ -237,8 +237,5 @@ createdAt: "2026-12-22"
 5. Whisk the orange juice with the olive oil, white wine vinegar, salt and freshly ground black pepper into a silky dressing.
 6. In a large bowl toss the cooled farro with the fennel, orange segments, olives and red onion. Pour over the dressing and mix gently so the orange pieces stay whole.
 7. Scatter with the chopped parsley and the reserved fennel fronds. Serve straight away as a light main, or let it sit in the fridge for 15 minutes for the flavours to develop.
-
-## Tips
-
-- For a richer Mediterranean texture, scatter dry-toasted pine nuts or roughly chopped almonds on top before serving.
-- The salad does not go soggy overnight: farro and fennel keep their bite, so it is ideal for a packed lunch or picnic.
+8. For a richer Mediterranean texture, scatter dry-toasted pine nuts or roughly chopped almonds on top before serving.
+9. The salad does not go soggy overnight: farro and fennel keep their bite, so it is ideal for a packed lunch or picnic.

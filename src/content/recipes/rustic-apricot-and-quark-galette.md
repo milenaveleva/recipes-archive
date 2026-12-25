@@ -224,8 +224,5 @@ createdAt: "2026-12-22"
 5. Spread the quark in the middle, leaving a 4 cm border. Arrange the apricot slices on top, then fold the edges of the pastry over the fruit.
 6. Sprinkle with the flaked almonds and bake in an oven preheated to 180 °C for 30–35 minutes, until the pastry is golden.
 7. Leave to cool until lukewarm before serving.
-
-## Tips
-
-- Work quickly and do not over-knead the dough, so the pastry stays short.
-- If the apricots are not sweet enough, drizzle with a little honey after baking.
+8. Work quickly and do not over-knead the dough, so the pastry stays short.
+9. If the apricots are not sweet enough, drizzle with a little honey after baking.

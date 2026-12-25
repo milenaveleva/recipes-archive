@@ -221,8 +221,5 @@ createdAt: "2026-12-22"
 6. Pour the hot pudding straight into dessert glasses or bowls and leave to cool to lukewarm at room temperature. Then chill in the fridge for at least 1 hour to set.
 7. Heat the olive oil in a frying pan, add the roughly chopped walnuts and toast over medium heat for 2–3 minutes until fragrant and golden, then leave to cool.
 8. Before serving, top the cold pudding with the toasted walnuts and decorate with the reserved grapes, halved.
-
-## Tips
-
-- For an even more autumnal flavour, add a star anise to the spices while the grape juice cooks.
-- Serve the pudding with a spoonful of cold Greek yogurt for an extra creamy finish.
+9. For an even more autumnal flavour, add a star anise to the spices while the grape juice cooks.
+10. Serve the pudding with a spoonful of cold Greek yogurt for an extra creamy finish.

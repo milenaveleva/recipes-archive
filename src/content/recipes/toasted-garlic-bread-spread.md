@@ -218,8 +218,5 @@ createdAt: "2026-12-22"
 3. Put three quarters of the toasted bread cubes in a food processor (keep the last quarter for garnish). Add the remaining olive oil, the plant-based sour cream, the lemon juice, a pinch of salt and freshly ground black pepper.
 4. Blend until smooth and creamy. If it is too thick, add another spoonful of sour cream or a few drops of olive oil. Taste and adjust the salt and pepper.
 5. Spoon the garlic bread spread into a bowl and top with the reserved crunchy bread cubes and freshly chopped parsley. Serve with fresh vegetables such as radishes or peppers.
-
-## Tips
-
-- Any stale bread or roll works well: sourdough, rye or whole-wheat.
-- Covered in the fridge it keeps for 2–3 days, and the flavours meld nicely in the cold.
+6. Any stale bread or roll works well: sourdough, rye or whole-wheat.
+7. Covered in the fridge it keeps for 2–3 days, and the flavours meld nicely in the cold.

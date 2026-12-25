@@ -155,8 +155,5 @@ updatedAt: "2026-12-22"
 1. Put the tea bags in a jug, pour the hot water over and leave until it has cooled to room temperature.
 2. Lift out the tea bags and stir in the honey and lemon juice until dissolved.
 3. Share the ice and lemon slices between two glasses and pour the tea over.
-
-## Tips
-
-- Choose a hibiscus tea without added citric acid or flavourings.
-- 2 tbsp loose hibiscus can replace the tea bags; strain before serving.
+4. Choose a hibiscus tea without added citric acid or flavourings.
+5. 2 tbsp loose hibiscus can replace the tea bags; strain before serving.

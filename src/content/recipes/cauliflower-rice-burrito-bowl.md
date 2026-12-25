@@ -321,8 +321,5 @@ updatedAt: "2026-12-22"
 3. For the guacamole, mash the avocado with the lime juice, then fold in the garlic, red onion and tomato.
 4. Share the greens between two bowls and top with the cauliflower rice, salsa and guacamole.
 5. Squeeze over the lime juice, add a pinch of chili flakes if you like, and serve.
-
-## Tips
-
-- For a simpler topping, just mash the avocado with lime juice.
-- Lemon or orange juice works for the final squeeze.
+6. For a simpler topping, just mash the avocado with lime juice.
+7. Lemon or orange juice works for the final squeeze.

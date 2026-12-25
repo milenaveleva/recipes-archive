@@ -137,7 +137,4 @@ updatedAt: "2026-12-22"
 
 1. Blend the fresh and frozen watermelon with the lime juice until smooth and icy.
 2. Pour into two glasses and serve right away.
-
-## Tips
-
-- Use more fresh and less frozen watermelon for a softer, less icy drink.
+3. Use more fresh and less frozen watermelon for a softer, less icy drink.

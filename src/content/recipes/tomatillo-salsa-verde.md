@@ -177,8 +177,5 @@ createdAt: "2026-12-22"
 1. Halve the tomatillos and lay them cut side down on a lined baking tray. Put them under a very hot grill for 5–7 minutes, until the skins are browned and blistered.
 2. Let them cool a little, then tip them with all their juices into a blender or food processor with the lime juice, spring onion greens, oil, coriander and jalapeño.
 3. Pulse until everything is finely chopped, season with salt and let it cool.
-
-## Tips
-
-- It keeps about 4 days in the fridge and freezes well. It sets firm when cold; stir it with a fork to loosen.
-- Good with grilled fish, corn chips or vegetable sticks.
+4. It keeps about 4 days in the fridge and freezes well. It sets firm when cold; stir it with a fork to loosen.
+5. Good with grilled fish, corn chips or vegetable sticks.

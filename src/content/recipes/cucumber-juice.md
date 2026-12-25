@@ -121,9 +121,6 @@ updatedAt: "2026-12-22"
 
 1. Wash the cucumbers well and cut them to fit your juicer.
 2. Juice them and drink straight away.
-
-## Tips
-
-- No juicer? Blend the chopped cucumbers until smooth and strain through a fine sieve or nut-milk bag.
-- Scrub conventional or waxed cucumbers thoroughly; there is no need to peel them.
-- It keeps for up to a day in a sealed jar in the fridge.
+3. No juicer? Blend the chopped cucumbers until smooth and strain through a fine sieve or nut-milk bag.
+4. Scrub conventional or waxed cucumbers thoroughly; there is no need to peel them.
+5. It keeps for up to a day in a sealed jar in the fridge.

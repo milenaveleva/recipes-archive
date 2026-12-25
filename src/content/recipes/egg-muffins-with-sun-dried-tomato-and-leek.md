@@ -208,7 +208,4 @@ createdAt: "2026-12-22"
 1. Heat the oven to 180 °C (top and bottom heat). Trim the leek and slice it into rings. Fry two-thirds of it in 1 tbsp olive oil until golden; set the rest aside. Drain the sun-dried tomatoes well (blot off the excess oil with kitchen paper) and cut them into strips.
 2. Crack all the eggs into a bowl and add the fried and raw leek, paprika, nutmeg and sun-dried tomatoes. Season with salt and pepper, going easy on the salt as the tomatoes can be salty. Finally stir in the chopped parsley.
 3. Line a muffin tin with 12 paper cases (or brush it with oil), divide the mixture among them and bake for 25–30 minutes. Serve warm or cold.
-
-## Tips
-
-- To make them more filling, stir a little grated cheese into the mixture.
+4. To make them more filling, stir a little grated cheese into the mixture.

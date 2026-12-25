@@ -265,7 +265,4 @@ createdAt: "2026-12-22"
 2. In a small bowl, stir the sauce ingredients (ketchup, olive oil, crushed garlic, oregano, pepper) until smooth, then set aside.
 3. Heat the olive oil in a large frying pan. Put one tortilla in the pan, scatter the grated cheese evenly over it and cover with the second tortilla. When the bottom tortilla is golden brown, turn it over and crisp the other side too.
 4. Spread the pizza sauce over the browned top, arrange the toppings (mozzarella, mushrooms, red onion, pepper and chilli) on it and bake for about 5 minutes, until the cheese melts and turns golden.
-
-## Tips
-
-- Scatter with fresh basil or rocket leaves when serving for an even fresher flavour.
+5. Scatter with fresh basil or rocket leaves when serving for an even fresher flavour.

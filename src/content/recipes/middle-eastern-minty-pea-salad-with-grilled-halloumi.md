@@ -250,8 +250,5 @@ createdAt: "2026-12-22"
 3. Cut the halloumi into slices about 1 cm thick. Heat a grill pan with a little of the olive oil and cook the cheese slices for 2–3 minutes on each side until they have a golden crust.
 4. In a small bowl, whisk the rest of the olive oil with the lemon juice, cumin, salt and freshly ground black pepper.
 5. In a large salad bowl, toss the blanched peas with the red onion, mint and parsley. Pour over the lemon and cumin dressing and toss well. To serve, lay the warm grilled halloumi on top and scatter with the toasted pistachios.
-
-## Tips
-
-- Rinsing the peas in iced water is essential to keep their bright green colour and pleasant crunch.
-- For a more intense Middle Eastern flavour, sprinkle the finished salad with a little sumac or pomegranate seeds.
+6. Rinsing the peas in iced water is essential to keep their bright green colour and pleasant crunch.
+7. For a more intense Middle Eastern flavour, sprinkle the finished salad with a little sumac or pomegranate seeds.

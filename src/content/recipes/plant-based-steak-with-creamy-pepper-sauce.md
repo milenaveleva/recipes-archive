@@ -257,7 +257,4 @@ createdAt: "2026-12-22"
 6. Take the sauce off the heat, remove the thyme sprigs and pass the sauce through a fine sieve.
 7. Finally, stir the crème fraîche and the remaining olive oil into the sauce. Season with a few drops of lemon juice and more salt if needed.
 8. To serve, place the steaks on plates and pour the rich pepper sauce over them. If the steaks have cooled, briefly warm them in the hot sauce.
-
-## Tips
-
-- Roast potatoes or a fresh, crisp green salad make an excellent side.
+9. Roast potatoes or a fresh, crisp green salad make an excellent side.

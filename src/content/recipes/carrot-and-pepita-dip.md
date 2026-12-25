@@ -212,10 +212,7 @@ createdAt: "2026-12-22"
 2. Roast for about 30 minutes, until soft and caramelised at the edges.
 3. Toast the pumpkin seeds on a separate tray at 180 °C for about 8 minutes. Once cool, grind them to a fine meal in a food processor.
 4. Add the roasted carrot, feta, curry powder, both oils, salt and pepper and process until smooth, pouring in the water gradually until the dip is firm but spreadable. It thickens further as it stands.
-
-## Tips
-
-- Kabocha or Kent pumpkin can be roasted in the same way.
-- Chilli, turmeric, cumin or coriander can take the place of some or all of the curry powder.
-- It freezes well in small tubs, which are handy for lunch boxes.
-- Serve with cucumber, capsicum and carrot sticks or rice crackers, or sprinkle with dukkah.
+5. Kabocha or Kent pumpkin can be roasted in the same way.
+6. Chilli, turmeric, cumin or coriander can take the place of some or all of the curry powder.
+7. It freezes well in small tubs, which are handy for lunch boxes.
+8. Serve with cucumber, capsicum and carrot sticks or rice crackers, or sprinkle with dukkah.

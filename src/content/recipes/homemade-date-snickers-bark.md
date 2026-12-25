@@ -152,8 +152,5 @@ createdAt: "2026-12-22"
 2. Spread with the crunchy peanut butter, right to the edges.
 3. Top with the melted salted dark chocolate and the peanuts, for as much crunch as possible.
 4. Chill for 2 hours, then slice, and the dessert is ready.
-
-## Tips
-
-- When flattening the dates, make sure there are no big gaps between them, so the peanut butter and chocolate don't run out.
-- If the peanut butter is too thick, warm it in the microwave for a few seconds to make it easier to spread.
+5. When flattening the dates, make sure there are no big gaps between them, so the peanut butter and chocolate don't run out.
+6. If the peanut butter is too thick, warm it in the microwave for a few seconds to make it easier to spread.

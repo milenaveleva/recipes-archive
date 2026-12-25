@@ -147,7 +147,4 @@ createdAt: "2026-12-22"
 2. Heat the mixture over medium heat, stirring constantly, until everything is well combined.
 3. As soon as it starts to bubble, turn the heat down. Simmer over low heat, stirring constantly, for about 15–20 minutes, until it thickens. It thickens further as it cools.
 4. Pour the finished condensed milk into a clean jar and leave to cool completely. Keep in the fridge until needed.
-
-## Tips
-
-- For an even thicker result, cook it a few minutes longer, but take care: cooked too long, it caramelises.
+5. For an even thicker result, cook it a few minutes longer, but take care: cooked too long, it caramelises.

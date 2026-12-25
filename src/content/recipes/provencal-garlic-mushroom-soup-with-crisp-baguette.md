@@ -267,8 +267,5 @@ createdAt: "2026-12-22"
 6. At the end of cooking, remove the thyme sprigs and bay leaves. Stir in the finely chopped parsley and the reserved seared mushrooms.
 7. Preheat the oven to 200 °C. Cut the baguette diagonally into finger-thick slices and toast for 5–6 minutes until golden and crisp.
 8. Ladle the hot garlic mushroom soup into deep bowls, sprinkle with a little more parsley and freshly ground black pepper, and serve at once with the warm, crisp baguette.
-
-## Tips
-
-- Don't soak the mushrooms in water: like a sponge, they soak it up and steam instead of browning. A dry, hot pan brings out their deepest umami flavour.
-- For an even more southern French touch, rub the hot toasted baguette slices with a halved garlic clove before serving.
+9. Don't soak the mushrooms in water: like a sponge, they soak it up and steam instead of browning. A dry, hot pan brings out their deepest umami flavour.
+10. For an even more southern French touch, rub the hot toasted baguette slices with a halved garlic clove before serving.

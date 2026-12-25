@@ -226,8 +226,5 @@ createdAt: "2026-12-22"
 3. Gently wash the figs, pat dry and cut into quarters. Drain the mozzarella and halve any larger balls. Rinse and dry the rocket.
 4. In a small bowl, whisk the olive oil, balsamic vinegar, a pinch of salt and freshly ground black pepper into a creamy emulsion.
 5. In a large salad bowl, layer the cooled bulgur with the fresh rocket. Arrange the fig quarters and the mozzarella on top, scatter with the toasted walnuts and finally drizzle with the balsamic dressing.
-
-## Tips
-
-- For deeper caramelised flavour, sear the fig quarters in a pan with a few drops of balsamic vinegar for 1 minute before serving.
-- It also makes a good next-day lunch; add the dressing just before eating so everything stays fresh.
+6. For deeper caramelised flavour, sear the fig quarters in a pan with a few drops of balsamic vinegar for 1 minute before serving.
+7. It also makes a good next-day lunch; add the dressing just before eating so everything stays fresh.

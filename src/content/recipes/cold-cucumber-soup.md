@@ -198,7 +198,4 @@ createdAt: "2026-11-29"
 2. Blend for 1–2 minutes, until completely smooth, adding a little more cold water if it is too thick. Season with salt.
 3. Chill for at least 1 hour.
 4. Serve cold, topped with cucumber slices, herbs, cracked pepper and a few drops of olive oil.
-
-## Tips
-
-- Soaking the cashews in hot water for 15 minutes first gives a smoother soup in an ordinary blender.
+5. Soaking the cashews in hot water for 15 minutes first gives a smoother soup in an ordinary blender.

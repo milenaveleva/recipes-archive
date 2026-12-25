@@ -198,7 +198,4 @@ createdAt: "2026-12-22"
 1. Stir the chia seeds into the almond milk in a large bowl, then add the cocoa, yoghurt, vanilla and honey and keep stirring until it starts to thicken.
 2. Cover and refrigerate for 2–3 hours or overnight.
 3. Spoon into two bowls and top with the blueberries and cacao nibs.
-
-## Tips
-
-- Make it the evening before for a ready breakfast.
+4. Make it the evening before for a ready breakfast.

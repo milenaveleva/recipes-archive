@@ -366,8 +366,5 @@ updatedAt: "2026-12-22"
 4. Bring back to a gentle simmer and cook uncovered on low for 12 to 15 minutes so the sauce thickens. Turn off the heat and stir in the salt.
 5. Meanwhile, boil the pasta in plenty of water until al dente and drain.
 6. Tip the pasta into the sauce and toss to coat, loosening with a little water if needed. Serve hot.
-
-## Tips
-
-- Turn the chili flakes and cayenne up or down to taste.
-- Leftovers keep for up to 3 days in a sealed container in the fridge.
+7. Turn the chili flakes and cayenne up or down to taste.
+8. Leftovers keep for up to 3 days in a sealed container in the fridge.

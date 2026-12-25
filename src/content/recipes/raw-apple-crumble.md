@@ -204,7 +204,4 @@ updatedAt: "2026-12-22"
 1. Toss the apples with the orange juice, ginger, cinnamon and cloves in a bowl and leave for a few minutes.
 2. Pulse the hazelnuts and raisins in a food processor until finely chopped and crumbly.
 3. Spoon the apples into bowls, scatter the crumble over and drizzle with honey just before serving.
-
-## Tips
-
-- Walnuts, pecans or gluten-free rolled oats can replace the hazelnuts.
+4. Walnuts, pecans or gluten-free rolled oats can replace the hazelnuts.

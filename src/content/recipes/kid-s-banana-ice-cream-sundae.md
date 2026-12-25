@@ -213,8 +213,5 @@ updatedAt: "2026-12-22"
 2. Blend the dates, warm water and vanilla in a high-speed blender until smooth, scraping down the sides as you go.
 3. For the cream, chill a mixing bowl for 10 minutes. Spoon the thick cream from the top of a chilled can of coconut milk into it and whisk with an electric mixer for 2–3 minutes until it holds soft peaks.
 4. Scoop the ice cream into glasses and top with the jam, date syrup, whipped coconut cream and a cherry. Serve at once.
-
-## Tips
-
-- Choose a jam made without added sugar or citric acid.
-- Natural-colour sprinkles make a fun extra topping.
+5. Choose a jam made without added sugar or citric acid.
+6. Natural-colour sprinkles make a fun extra topping.

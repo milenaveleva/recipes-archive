@@ -162,8 +162,5 @@ updatedAt: "2026-12-22"
 1. Run the cucumbers, celery and apples through a juicer.
 2. Pour the juice into a blender, add the wild blueberries and blend until smooth.
 3. Drink straight away, straining it first if you prefer it without the berry skins.
-
-## Tips
-
-- Blackberries can replace wild blueberries.
-- A tablespoon of pure wild blueberry powder or 30 ml of wild blueberry juice works in place of the whole berries.
+4. Blackberries can replace wild blueberries.
+5. A tablespoon of pure wild blueberry powder or 30 ml of wild blueberry juice works in place of the whole berries.

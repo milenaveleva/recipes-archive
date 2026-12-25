@@ -245,8 +245,5 @@ createdAt: "2026-12-22"
 6. Turn the heat down low, cover and simmer gently for 15–20 minutes, so the flavours of the mushrooms and herbs fully come together.
 7. Taste the soup and adjust the seasoning with a little salt and freshly ground black pepper if needed.
 8. Ladle the steaming soup with its mushrooms into deep plates. Sprinkle with freshly chopped parsley and serve with toasted sourdough bread or baguette.
-
-## Tips
-
-- For an even richer flavour, use a mix of wild mushrooms (porcini, chanterelle, chestnut mushrooms), or add a little fresh lemon zest at the end of cooking.
-- The soup keeps for 2–3 days in a closed container in the fridge, and the flavours become even more rounded when reheated.
+9. For an even richer flavour, use a mix of wild mushrooms (porcini, chanterelle, chestnut mushrooms), or add a little fresh lemon zest at the end of cooking.
+10. The soup keeps for 2–3 days in a closed container in the fridge, and the flavours become even more rounded when reheated.

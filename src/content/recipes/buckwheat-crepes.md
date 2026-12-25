@@ -182,7 +182,4 @@ createdAt: "2026-12-22"
 4. Heat a crepe pan or small non-stick frying pan over a medium heat and wipe it with a few drops of oil.
 5. Take the pan off the heat, pour in about 3 tablespoons of batter and tilt it so the batter coats the base thinly. Return to the heat for about a minute, until the edges lift easily.
 6. Flip and cook the second side for 30 seconds, then slide onto a plate. Repeat with the rest of the batter, stacking the crepes.
-
-## Tips
-
-- Strawberries and yoghurt make a good breakfast filling; cheese and egg a savoury one; chopped hazelnuts, banana and melted dark chocolate a dessert one.
+7. Strawberries and yoghurt make a good breakfast filling; cheese and egg a savoury one; chopped hazelnuts, banana and melted dark chocolate a dessert one.

@@ -233,8 +233,5 @@ updatedAt: "2026-12-22"
 6. Boil the gnocchi in a large pot of salted water for about 3 minutes, until they float, then drain.
 7. Warm the avocado oil in a non-stick frying pan over medium-high heat and fry the sage for a couple of minutes. Add the gnocchi and garlic and cook for 5–10 minutes until golden and crisp, then add the broccoli rabe for the last 2 minutes and season.
 8. Spoon about ⅓ cup of the cauliflower sauce into each bowl, pile the gnocchi on top and serve.
-
-## Tips
-
-- Broccoli florets work in place of broccoli rabe.
-- Unsweetened almond milk makes a richer sauce than water.
+9. Broccoli florets work in place of broccoli rabe.
+10. Unsweetened almond milk makes a richer sauce than water.

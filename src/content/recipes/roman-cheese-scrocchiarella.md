@@ -233,8 +233,5 @@ createdAt: "2026-12-22"
 5. Turn the risen dough onto a floured surface, divide it in two and roll each half out very thinly (2–3 mm thick) into a rectangle or oval. Place on a baking tray lined with baking paper.
 6. Drizzle the dough with the reserved olive oil, then spread over the drained, torn mozzarella, the finely grated pecorino and the Parmesan. Sprinkle with the finely chopped rosemary leaves and a pinch of flaky salt.
 7. Bake in the hot oven for 8–10 minutes, until the edges are golden and blistered-crisp and the cheeses have melted and browned lightly. Cut into slices and serve hot.
-
-## Tips
-
-- The secret of Roman scrocchiarella is a very hot oven and thin dough: this gives the characteristic crackling texture of Roman pizzerias (scrocchiare means to crunch in Italian).
-- Just before serving, drizzle with a few drops of good olive oil, or serve with fresh cherry tomatoes and rocket.
+8. The secret of Roman scrocchiarella is a very hot oven and thin dough: this gives the characteristic crackling texture of Roman pizzerias (scrocchiare means to crunch in Italian).
+9. Just before serving, drizzle with a few drops of good olive oil, or serve with fresh cherry tomatoes and rocket.

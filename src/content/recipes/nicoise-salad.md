@@ -277,7 +277,4 @@ createdAt: "2026-12-22"
 5. Spread the lettuce leaves over the bottom of a dish, then add the potatoes, green beans, tomatoes, olives and eggs. Flake the tuna over the top and lay the anchovy fillets on it.
 6. For the dressing, put all the dressing ingredients in a small bowl, season with salt and pepper, and whisk by hand until the dressing thickens slightly and emulsifies.
 7. Finally, drizzle the salad with the dressing.
-
-## Tips
-
-- You can also serve the salad with the potatoes still warm, so the flavours soak up the dressing even better.
+8. You can also serve the salad with the potatoes still warm, so the flavours soak up the dressing even better.

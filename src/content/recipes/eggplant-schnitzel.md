@@ -255,7 +255,4 @@ updatedAt: "2026-12-22"
 4. Dip each eggplant slice in the batter, let the excess drip off, then press it into the crumb mixture on both sides. Lay the slices on the tray in one layer.
 5. Bake for 20–25 minutes, turning halfway, until golden and soft inside.
 6. Steam the potatoes until very tender and mash them. Serve the schnitzels on the mash, scattered with parsley.
-
-## Tips
-
-- Millet or cauliflower rice is a lighter base than the mash.
+7. Millet or cauliflower rice is a lighter base than the mash.

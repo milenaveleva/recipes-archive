@@ -168,7 +168,4 @@ updatedAt: "2026-12-22"
 
 1. Feed the cucumbers, celery, apples and fennel through a juicer.
 2. Pour into a glass and drink fresh.
-
-## Tips
-
-- The lower part of the fennel stalks can go through the juicer along with the bulb.
+3. The lower part of the fennel stalks can go through the juicer along with the bulb.

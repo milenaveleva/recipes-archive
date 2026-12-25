@@ -250,8 +250,5 @@ createdAt: "2026-12-22"
 7. Scatter the picked grapes generously and evenly over the batter, then press them gently into it.
 8. Put the tin into the preheated oven and bake at 180 °C for about 30–35 minutes, until the cake has risen nicely and turned golden (check with a skewer).
 9. Let the cake cool in the tin until lukewarm, then drizzle with honey mixed with the ground cinnamon, slice and serve.
-
-## Tips
-
-- Use a mix of white and black grapes for an even more striking cake with a richer flavour.
-- With very juicy grapes, sprinkle a little semolina or ground almonds over the batter before adding the grapes, to soak up the excess moisture.
+10. Use a mix of white and black grapes for an even more striking cake with a richer flavour.
+11. With very juicy grapes, sprinkle a little semolina or ground almonds over the batter before adding the grapes, to soak up the excess moisture.

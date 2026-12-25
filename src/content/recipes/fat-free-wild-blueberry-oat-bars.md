@@ -219,7 +219,4 @@ updatedAt: "2026-12-22"
 4. Press three-quarters of the crumble into the dish, spread the blueberries over it and scatter the remaining crumble on top.
 5. Bake for 25–30 minutes until golden on top. Cool completely in the dish, then cut into bars.
 6. Keep airtight at room temperature for a day or two.
-
-## Tips
-
-- Vanilla powder can replace the cinnamon.
+7. Vanilla powder can replace the cinnamon.

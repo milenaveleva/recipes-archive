@@ -232,7 +232,4 @@ updatedAt: "2026-12-22"
 2. Slice the apples into thin rounds, no thicker than 6 mm, and lay them out in a single layer. Bake for 2 hours, then take them out; they keep crisping as they cool.
 3. For the salsa, toss the mango, red pepper, red onion, cilantro, basil, lime juice, garlic and chili powder together in a bowl, then add jalapeño to taste.
 4. Serve the salsa with the apple chips for scooping.
-
-## Tips
-
-- For pineapple chips, slice a pineapple into thin rounds and dry them in a dehydrator at about 40°C (105°F) for around 16 hours.
+5. For pineapple chips, slice a pineapple into thin rounds and dry them in a dehydrator at about 40°C (105°F) for around 16 hours.

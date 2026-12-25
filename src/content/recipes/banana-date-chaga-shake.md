@@ -207,7 +207,4 @@ updatedAt: "2026-12-22"
 1. For the date sauce, blend the dates, warm water and vanilla until smooth, scraping down the sides as needed.
 2. Blend the bananas, almond milk, chaga powder and dates until smooth.
 3. Swirl a few spoonfuls of date sauce around the inside of a tall glass, pour in the shake and top with mulberries.
-
-## Tips
-
-- Coconut water or plain water can replace the almond milk for a lighter shake.
+4. Coconut water or plain water can replace the almond milk for a lighter shake.

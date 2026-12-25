@@ -267,9 +267,6 @@ createdAt: "2026-12-22"
 5. Mix in the chopped walnuts, pineapple and carrot, then add the egg mixture and stir until evenly combined.
 6. Fold in the oat milk a little at a time, stopping once the batter is soft but not runny.
 7. Scrape into the tin (or cases), press the walnut halves over the top and bake for about 50 minutes, or about 30 minutes for cupcakes, until a skewer comes out clean. Cool on a rack.
-
-## Tips
-
-- Roasted sunflower or pumpkin seeds make a nut-free version; pecans work as well as walnuts.
-- A teaspoon of cinnamon or cardamom stirred into the dry ingredients adds warmth.
-- Slices and cupcakes freeze well in airtight bags.
+8. Roasted sunflower or pumpkin seeds make a nut-free version; pecans work as well as walnuts.
+9. A teaspoon of cinnamon or cardamom stirred into the dry ingredients adds warmth.
+10. Slices and cupcakes freeze well in airtight bags.

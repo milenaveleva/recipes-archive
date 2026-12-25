@@ -241,7 +241,4 @@ createdAt: "2026-12-22"
 4. Pour warm water into a wide bowl or pan and dip a rice paper sheet in it briefly (about 10 seconds). Lay the soaked sheet on a clean surface. Arrange the filling in the middle: first the prawns (so they show through), then the noodles, vegetables and mint.
 5. Do not take the filling right to the edges. Fold the two sides of the sheet over the filling, then roll it up tightly.
 6. For the dipping sauce, slice the chilli into thin rings and chop the garlic. Mix them with the lime juice, honey, fish sauce and 4 tablespoons water until the honey dissolves.
-
-## Tips
-
-- Cover the rolls with a damp tea towel until serving so they do not dry out.
+7. Cover the rolls with a damp tea towel until serving so they do not dry out.

@@ -282,7 +282,4 @@ createdAt: "2026-11-29"
 3. Put the vegetable ribbons in a bowl with the ginger and garlic, the scallions and the coriander.
 4. Blend the peanut butter, rice vinegar, tamari, dates, lime juice, ginger and sriracha with a little water until smooth and creamy, adding more water to reach a pourable consistency.
 5. Pour the dressing over the vegetables, add the tofu and edamame, and toss until everything is coated.
-
-## Tips
-
-- Baked tofu, tempeh or 2 cups of cooked beans all work in place of the plain tofu.
+6. Baked tofu, tempeh or 2 cups of cooked beans all work in place of the plain tofu.

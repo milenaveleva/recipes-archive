@@ -204,7 +204,4 @@ createdAt: "2026-12-22"
 2. While the mushroom mixture cools, preheat the oven to 180-185°C. Get a 12-hole silicone muffin tin ready and finely chop the baby spinach.
 3. When the mushrooms have cooled, add the salt, the pepper, the dried marjoram, the eggs and the chopped spinach, then mix well. Fill the muffin holes about 3/4 full with the mixture. Slide the tin into the preheated oven and bake for 30-35 minutes.
 4. After baking, take the muffins out of the oven and serve warm. You can garnish them with fresh herbs.
-
-## Tips
-
-- Before serving, garnish the muffins with a few sprigs of fresh marjoram or parsley.
+5. Before serving, garnish the muffins with a few sprigs of fresh marjoram or parsley.

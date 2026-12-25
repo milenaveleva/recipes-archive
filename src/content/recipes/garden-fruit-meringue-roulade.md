@@ -196,7 +196,4 @@ createdAt: "2026-12-22"
 3. Preheat the oven to 190 °C (fan). Line a baking tray with baking paper so the edges overhang slightly. Spread the meringue evenly over the tray. Drop spoonfuls of the fruit purée over the meringue and swirl marbled patterns with a toothpick or skewer. Do not use all the purée; keep some for the filling.
 4. Put the tray in the oven and immediately lower the temperature to 160 °C. Bake for 20–22 minutes; the meringue rises nicely and starts to colour lightly. Take it out, leave it in the tray for 10 minutes, then carefully lift it with the paper onto a rack and leave to cool completely.
 5. Lay out a clean tea towel and a fresh sheet of baking paper. Carefully turn the cooled meringue out onto the paper (bottom side up) and peel off the paper it baked on. Spread with the whipped plant cream, drizzle with the remaining purée and scatter over the fresh berries. Using the tea towel and paper, roll it up tightly from the long side. Wrap in the paper and towel and chill for at least two hours. Cut into 10 slices.
-
-## Tips
-
-- For the best texture, use room-temperature eggs and well-chilled cream for whipping.
+6. For the best texture, use room-temperature eggs and well-chilled cream for whipping.

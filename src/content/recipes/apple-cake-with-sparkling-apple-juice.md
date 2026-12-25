@@ -204,8 +204,5 @@ createdAt: "2026-12-22"
 3. Mix the flour and the sparkling apple juice into the cream alternately, then gently fold in the egg whites by hand. Spread the batter evenly in the prepared tin and smooth the top.
 4. Peel and quarter the apples and remove the cores. Score each quarter lengthways into slices, leaving them joined at the base, then fan them out slightly. Arrange the apples on top of the batter and drizzle them lightly with the remaining honey.
 5. Bake for about 45 minutes, until a skewer comes out clean. Leave to cool completely in the tin.
-
-## Tips
-
-- Use a good-quality sparkling apple juice with a high fruit content for a more intense flavour.
-- Half of the greasing oil is counted, the share that stays on the cake.
+6. Use a good-quality sparkling apple juice with a high fruit content for a more intense flavour.
+7. Half of the greasing oil is counted, the share that stays on the cake.

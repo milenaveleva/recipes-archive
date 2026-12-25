@@ -253,8 +253,5 @@ createdAt: "2026-12-22"
 7. Spread the garlicky tomato sauce evenly over the bases, then sprinkle generously with the finely grated pecorino and Parmesan. Drizzle with the remaining olive oil.
 8. Slide the pizza onto the preheated tray or stone on the lower-middle shelf. Bake for 7–9 minutes, until the rim is golden, crisp and blistered and the cheeses have melted and lightly browned.
 9. Take it out of the oven, scatter immediately with fresh basil leaves, slice and serve hot.
-
-## Tips
-
-- The soul of Pizza Cosacca is the salty, piquant sheep's cheese (pecorino), which balances the sweet tomato and fragrant basil perfectly.
-- The hotter the oven, the crisper and airier the rim. If your oven has a grill, switch it on for the last 1–2 minutes.
+10. The soul of Pizza Cosacca is the salty, piquant sheep's cheese (pecorino), which balances the sweet tomato and fragrant basil perfectly.
+11. The hotter the oven, the crisper and airier the rim. If your oven has a grill, switch it on for the last 1–2 minutes.

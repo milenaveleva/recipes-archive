@@ -278,8 +278,5 @@ createdAt: "2026-12-22"
 7. Add the chopped tomatoes, the rinsed chickpeas and the bay leaves, then pour in the vegetable stock. Season with salt and pepper and bring to the boil, then simmer, covered, over low heat for 15 minutes so the flavours come together.
 8. Stir the fresh spinach leaves into the simmering stew (they wilt in 1–2 minutes), then lay the cod pieces on top. Press them gently into the liquid, cover and simmer over low heat for 6–8 minutes, until the fish is tender and flakes.
 9. Take the stew off the heat and carefully remove the bay leaves. Arrange the halved hard-boiled eggs on top. Serve warm in deep plates, with crusty bread alongside.
-
-## Tips
-
-- For a creamier, thicker stew, blend a fifth of the chickpeas with some of the stock using a stick blender before adding the fish, then stir it back in.
-- Watch the cooking time of the fish: covered in the hot stew, cod cooks through very quickly, and 6–8 minutes is enough to keep it juicy and tender.
+10. For a creamier, thicker stew, blend a fifth of the chickpeas with some of the stock using a stick blender before adding the fish, then stir it back in.
+11. Watch the cooking time of the fish: covered in the hot stew, cod cooks through very quickly, and 6–8 minutes is enough to keep it juicy and tender.

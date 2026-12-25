@@ -272,7 +272,4 @@ createdAt: "2026-12-22"
 4. In a small pan, bring the oat milk to the boil with the crushed garlic and simmer over low heat for about 10 minutes. Take it off the heat and stir in the olive oil.
 5. Drain the cooked potatoes, mash them, then beat in the garlic milk and grated parmesan until creamy. Finally, fold in the finely chopped fresh mint.
 6. Serve the roasted cauliflower with the minty garlic mash.
-
-## Tips
-
-- For an extra silky mash, beat the potatoes with an electric hand mixer.
+7. For an extra silky mash, beat the potatoes with an electric hand mixer.

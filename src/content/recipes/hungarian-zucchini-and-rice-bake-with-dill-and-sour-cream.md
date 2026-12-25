@@ -259,8 +259,5 @@ createdAt: "2026-12-22"
 5. Lightly oil a medium baking tray or dish. Lay half of the zucchini slices on the bottom, spread the seasoned onion rice evenly over them, then cover with the remaining zucchini.
 6. Pour the dill and sour cream topping evenly over the layers, then sprinkle with the grated Trappista cheese.
 7. Bake in an oven preheated to 180 °C for 30–35 minutes, until the zucchini is tender and the cheese on top is nicely golden. Leave to rest for 10 minutes before serving so it slices neatly.
-
-## Tips
-
-- For an even richer flavour, stir a little full-fat quark into the sour cream topping.
-- The baked dish keeps for 2–3 days in the fridge and stays very juicy when reheated.
+8. For an even richer flavour, stir a little full-fat quark into the sour cream topping.
+9. The baked dish keeps for 2–3 days in the fridge and stays very juicy when reheated.

@@ -228,8 +228,5 @@ createdAt: "2026-12-22"
 3. Heat 2½ tbsp of the olive oil in a deep pan. Lay in the chicory cut side down and fry for 3–4 minutes on each side, until nicely caramelised with a golden crust. Season with salt and pepper, add the chopped garlic and fry for another half minute, taking care the garlic does not burn.
 4. Tip the cooked tagliatelle straight onto the caramelised chicory. Add the remaining olive oil, the freshly squeezed lemon juice and a few tablespoons of hot pasta water. Toss and shake over medium heat for 1 minute, so a silky, glossy emulsion coats the pasta.
 5. Take off the heat and fold in half of the grated Parmesan and most of the toasted walnuts. Serve in deep plates, topped with the remaining crunchy walnuts, extra Parmesan and a little freshly grated lemon zest to taste.
-
-## Tips
-
-- Browning softens the chicory's gentle bitterness; for an even milder flavour, cut the inner core out of the heads in a wedge.
-- Always keep back some pasta water: the starchy water with olive oil makes a glossy, restaurant-style sauce.
+6. Browning softens the chicory's gentle bitterness; for an even milder flavour, cut the inner core out of the heads in a wedge.
+7. Always keep back some pasta water: the starchy water with olive oil makes a glossy, restaurant-style sauce.

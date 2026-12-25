@@ -354,8 +354,5 @@ updatedAt: "2026-12-22"
 3. For the cheese sauce, steam the diced potato and carrot over boiling water for 10–12 minutes until tender, then blend them with the lime juice, onion powder, garlic powder and paprika until silky.
 4. For the pico de gallo, mix the tomatoes, onion, chopped cilantro, chili and lime juice in a bowl.
 5. Spoon the cheese sauce over the potatoes, pile the pico de gallo on top and finish with cilantro leaves and lime wedges.
-
-## Tips
-
-- Spoon the hash into crisp lettuce leaves and eat it like tacos.
-- Sweet potatoes can replace some or all of the potatoes.
+6. Spoon the hash into crisp lettuce leaves and eat it like tacos.
+7. Sweet potatoes can replace some or all of the potatoes.

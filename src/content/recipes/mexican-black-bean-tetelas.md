@@ -270,8 +270,5 @@ createdAt: "2026-12-22"
 6. Put 1 heaped tablespoon of bean filling in the middle of each round, then fold up three sides of the dough so they meet over the filling, forming a neat triangle, and gently pinch the edges together.
 7. Heat a heavy-bottomed frying pan, dry or very lightly oiled, over medium heat. Put the tetelas in the pan and cook for 3–4 minutes per side until golden and crisp.
 8. Serve the freshly cooked tetelas warm: drizzle with cool sour cream, crumble the feta over, sprinkle with fresh coriander and serve with lime wedges.
-
-## Tips
-
-- The dough should be soft and pliable; if it cracks while you roll it, add another 1–2 tablespoons of lukewarm water.
-- For a more authentic flavour, use fresh queso fresco in place of the feta, and serve with a fresh homemade salsa.
+9. The dough should be soft and pliable; if it cracks while you roll it, add another 1–2 tablespoons of lukewarm water.
+10. For a more authentic flavour, use fresh queso fresco in place of the feta, and serve with a fresh homemade salsa.

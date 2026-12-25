@@ -211,8 +211,5 @@ createdAt: "2026-12-22"
 3. Gently squeeze the salted vegetables into another bowl and keep the liquid. To the liquid add the flour, the rest of the cornmeal, half the grated pecorino, the thyme leaves, the black pepper and 2 tablespoons of olive oil. Mix into a thick, smooth batter, then fold in the salted zucchini and onion. (If it is too thick, add 1–2 tablespoons of water.)
 4. Spread the mixture evenly and very thinly over the tray (about 5–7 mm) so it bakes crisp. Sprinkle with the remaining pecorino and drizzle with the last tablespoon of olive oil.
 5. Bake for 30–35 minutes, until the edges are golden brown and crisp and the cheese on top has caramelised. Let it cool in the tray for 5–10 minutes so it slices easily, then cut into squares or wedges and serve lukewarm.
-
-## Tips
-
-- The secret of a truly crisp scarpaccia is a thin layer: the zucchini slices should overlap, but the batter must not be too thick, so it is crisp outside and juicy inside.
-- A fresh rocket salad dressed with lemon and olive oil goes perfectly alongside.
+6. The secret of a truly crisp scarpaccia is a thin layer: the zucchini slices should overlap, but the batter must not be too thick, so it is crisp outside and juicy inside.
+7. A fresh rocket salad dressed with lemon and olive oil goes perfectly alongside.

@@ -236,8 +236,5 @@ createdAt: "2026-12-22"
 5. Gradually add the smoothly stirred Greek yogurt to the spice base, stirring quickly and constantly so it does not split. Return to low heat and warm gently at a bare simmer for 3–4 minutes.
 6. Stir the cooked chickpeas into the spiced yogurt sauce, season with salt to taste, then simmer over low heat for 8–10 minutes until the sauce is thick and creamy.
 7. Serve the warm chana madra over the steaming basmati rice, scattered generously with chopped fresh coriander.
-
-## Tips
-
-- Let the yogurt come to room temperature before cooking, and stir it constantly over low heat at the start so the sauce stays perfectly silky and creamy.
-- If you like heat, fry a pinch of chilli flakes or a finely chopped green chilli with the ginger.
+8. Let the yogurt come to room temperature before cooking, and stir it constantly over low heat at the start so the sauce stays perfectly silky and creamy.
+9. If you like heat, fry a pinch of chilli flakes or a finely chopped green chilli with the ginger.

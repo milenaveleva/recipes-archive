@@ -190,7 +190,4 @@ createdAt: "2026-12-22"
 2. Preheat the oven to 180 °C and roast the vegetables for about 20 minutes until soft and lightly charred.
 3. After roasting, peel the tomatoes, then finely chop all the roasted vegetables (or pulse them coarsely in a food processor). Add the lime juice, salt and finely chopped coriander. Mix well and chill before serving so the flavours meld.
 4. For the chips, cut the tortillas into triangles. Spread them on a baking tray and bake at 200 °C for a few minutes until golden and crisp. Watch them, as they burn quickly. They crisp up fully once cooled.
-
-## Tips
-
-- For a creamier salsa, blend in half a ripe avocado.
+5. For a creamier salsa, blend in half a ripe avocado.

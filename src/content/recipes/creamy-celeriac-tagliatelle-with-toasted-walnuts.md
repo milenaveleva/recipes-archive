@@ -257,8 +257,5 @@ createdAt: "2026-12-22"
 3. Pour 200 ml water under the browned celeriac, cover, and braise over low heat for 10–12 minutes until olive oil-soft. Transfer half of the softened celeriac to a jug, blend it with a little cooking liquid into a silky purée with a stick blender, then stir it back into the pan with the remaining whole cubes.
 4. Meanwhile, bring plenty of salted water to the boil in a large pot and cook the tagliatelle al dente. Before draining, scoop out 150 ml of the starchy pasta water.
 5. Toss the drained hot tagliatelle straight into the celeriac cream in the pan. Add the remaining olive oil, the grated Parmesan, a few drops of fresh lemon juice and the finely grated lemon zest. Add pasta water as needed until a glossy, silky sauce coats the pasta. Serve at once, hot, topped with the toasted walnuts, extra Parmesan and thyme.
-
-## Tips
-
-- Blending half of the softened celeriac makes a naturally creamy, velvety sauce without any cream, while the soft cubes give the dish a pleasant rustic texture.
-- The finely grated lemon zest and a few drops of juice lift the sweet, earthy flavour of the celeriac and freshen the rich sauce.
+6. Blending half of the softened celeriac makes a naturally creamy, velvety sauce without any cream, while the soft cubes give the dish a pleasant rustic texture.
+7. The finely grated lemon zest and a few drops of juice lift the sweet, earthy flavour of the celeriac and freshen the rich sauce.

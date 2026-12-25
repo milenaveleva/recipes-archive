@@ -212,7 +212,4 @@ createdAt: "2026-11-22"
 2. Place both packets on a baking tray and bake in the preheated oven for about 50–60 minutes, until the beetroot is completely soft. Let the roasted beetroot and garlic cool slightly, and meanwhile put salted water on to boil for the pasta.
 3. When the water boils, add the pasta and cook according to the packet instructions. Put the soft roasted beetroot into a blender with the feta, the parsley, a ladleful of pasta cooking water and the roasted garlic cloves (squeeze them out of their skins). Season with salt and pepper and blend into a smooth, pink sauce. If it is too thick, add a little more cooking water.
 4. Mix the finished sauce with the cooked pasta and serve. Sprinkle the top with crumbled feta and chopped parsley. Enjoy!
-
-## Tips
-
-- Use bow-tie (farfalle) pasta for an even more stylish look!
+5. Use bow-tie (farfalle) pasta for an even more stylish look!

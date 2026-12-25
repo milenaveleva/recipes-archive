@@ -143,7 +143,4 @@ createdAt: "2026-12-22"
 
 1. Peel the ginger and slice it wafer-thin. Drop it into a pan of boiling water and cook for about 1 minute: it should stay crisp. Drain, then cool it straight away in a bowl of iced water. Drain again and put it in a bowl.
 2. Bring the vinegar and honey to the boil in a small pan, then pour it, still hot, over the ginger. Leave to cool, then store in a tightly sealed jar. Kept in the fridge, the ginger lasts up to 6 months.
-
-## Tips
-
-- You can colour the ginger pink with a little beetroot juice: just add it to the vinegar and honey before boiling.
+3. You can colour the ginger pink with a little beetroot juice: just add it to the vinegar and honey before boiling.

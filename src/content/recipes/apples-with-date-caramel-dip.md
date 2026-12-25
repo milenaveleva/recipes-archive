@@ -147,7 +147,4 @@ updatedAt: "2026-12-22"
 1. Fan the apple slices out on a plate.
 2. Blend the dates and cinnamon with a small splash of water to a thick, smooth paste.
 3. Spoon the dip into a small bowl and serve beside the apples.
-
-## Tips
-
-- If the dates are dry and firm, soak them in water for about 2 hours first so they blend smoothly.
+4. If the dates are dry and firm, soak them in water for about 2 hours first so they blend smoothly.

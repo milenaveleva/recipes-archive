@@ -252,8 +252,5 @@ createdAt: "2026-12-22"
 5. Turn the risen, soft dough into the oiled tin. With oiled fingertips, gently press it out to the edges, making the characteristic little dimples all over the surface.
 6. Squeeze the cherry tomatoes lightly by hand over the dough and press them in, so their juice runs into the dimples. Sprinkle with the dried oregano, drizzle with the remaining 1½ tbsp olive oil and bake in the hot oven for 18 minutes.
 7. Take out the tin, scatter the torn mozzarella and the freshly grated pecorino over the hot focaccia, then return it to the oven for another 6–7 minutes, until the cheese has melted and is bubbling golden. Serve warm, cut into wedges.
-
-## Tips
-
-- The secret of Bari focaccia is the mashed potato and the semolina: the potato starch keeps the dough soft for days, while the semolina and olive oil give a wonderfully crisp crust.
-- Burst the cherry tomatoes by hand right over the dough, so their sweet juice soaks into it as it bakes.
+8. The secret of Bari focaccia is the mashed potato and the semolina: the potato starch keeps the dough soft for days, while the semolina and olive oil give a wonderfully crisp crust.
+9. Burst the cherry tomatoes by hand right over the dough, so their sweet juice soaks into it as it bakes.

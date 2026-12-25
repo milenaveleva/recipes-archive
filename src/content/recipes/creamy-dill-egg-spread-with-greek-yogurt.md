@@ -176,7 +176,4 @@ createdAt: "2026-12-22"
 
 1. Boil the eggs: bring water to the boil in a small pan. When it boils, carefully lower in the eggs and cook over a medium heat for 10 minutes. Take off the heat and cool straight away in cold water.
 2. In a large bowl, mix the Greek yogurt, finely chopped dill and mustard. Peel the cooled eggs, dice them finely and add them to the yogurt base. Mix well, then season with salt, pepper and the freshly squeezed lemon juice. Serve with fresh bread or vegetables.
-
-## Tips
-
-- Serve with whole-grain bread and fresh vegetables such as radishes or cucumber.
+3. Serve with whole-grain bread and fresh vegetables such as radishes or cucumber.

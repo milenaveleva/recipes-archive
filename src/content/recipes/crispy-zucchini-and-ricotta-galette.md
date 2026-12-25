@@ -260,7 +260,4 @@ createdAt: "2026-12-22"
 5. Arrange the zucchini slices on the ricotta, then fold the edges of the pastry up over the filling. Brush the pastry edge with the beaten egg.
 6. Bake in an oven preheated to 190 °C for 35–40 minutes, until the pastry is golden and crisp.
 7. Before serving, drizzle with the remaining olive oil and garnish with fresh basil leaves.
-
-## Tips
-
-- After slicing, lightly salt the zucchini and leave it for 10 minutes, then blot off the excess moisture with kitchen paper so the pastry stays crisp while baking.
+8. After slicing, lightly salt the zucchini and leave it for 10 minutes, then blot off the excess moisture with kitchen paper so the pastry stays crisp while baking.

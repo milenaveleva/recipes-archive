@@ -279,8 +279,5 @@ createdAt: "2026-12-22"
 5. Halve or quarter the cherry tomatoes depending on their size. Cut the sun-dried tomatoes into thin strips and slice the red onion into fine half-moons.
 6. In a large salad bowl whisk the remaining olive oil, the remaining lemon juice, a pinch of salt and freshly ground black pepper. Add the lukewarm bulgur, the marinated beans, the cherry tomatoes, the sun-dried tomatoes and the red onion, and toss gently.
 7. Just before serving, gently fold in the fresh rocket and sprinkle with the toasted pine nuts and freshly shaved or grated Parmesan. Serve fresh, lukewarm or at room temperature as a filling Tuscan main course.
-
-## Tips
-
-- Marinating cannellini beans while warm is a classic Tuscan trick: pulses soak up the olive oil, garlic and lemon much better when dressed while still lukewarm.
-- To make it even more filling, add olives or marinated artichoke hearts.
+8. Marinating cannellini beans while warm is a classic Tuscan trick: pulses soak up the olive oil, garlic and lemon much better when dressed while still lukewarm.
+9. To make it even more filling, add olives or marinated artichoke hearts.

@@ -225,7 +225,4 @@ createdAt: "2026-12-22"
 2. Heat the oil in a pot and quickly fry the carrots. When they turn golden in places, add the onion, garlic, a large pinch of salt, the oregano and freshly ground pepper to taste. Stir for a minute, until the onion softens and the aromas fill the kitchen.
 3. Pour in 1 litre of water, add half of the split peas and the potatoes and bring to the boil. Cook over moderate heat, uncovered or half covered, for about 30 minutes.
 4. Add the remaining split peas and cook for another 30–40 minutes, until all the peas are soft. Taste and season again with salt and pepper if needed.
-
-## Tips
-
-- Serve with toasted bread croutons or a spoonful of plant-based sour cream for an even creamier soup.
+5. Serve with toasted bread croutons or a spoonful of plant-based sour cream for an even creamier soup.

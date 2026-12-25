@@ -239,7 +239,4 @@ createdAt: "2026-11-14"
 3. For the olive-oil sauce, slice a spring onion into rings, cook it gently in olive oil, then pour in the broth and season with salt, pepper and a few drops of lemon.
 4. The cauliflower can be steamed or boiled for a few minutes.
 5. Serve the cooked vegetables with the olive-oil sauce and soft-boiled eggs.
-
-## Tips
-
-- Any vegetable can be used for the stew. It is an excellent side dish for fish or even grilled cheese.
+6. Any vegetable can be used for the stew. It is an excellent side dish for fish or even grilled cheese.

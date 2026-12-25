@@ -243,8 +243,5 @@ updatedAt: "2026-12-22"
 6. Blitz the crumbs with 1 tsp paprika, 1 tsp salt and the pepper until fine, and tip into a shallow bowl.
 7. Whisk the flaxseed into the almond milk and leave for 5 minutes to thicken.
 8. Dip each onion ring into the flax mixture, then into the crumbs, and lay it on the sheet. Bake for 20–25 minutes until golden and crisp, and serve hot.
-
-## Tips
-
-- Two drained cans of chickpeas can stand in for the soaked dry ones.
-- Store-bought gluten-free crumbs mixed with the same herbs and spices save the first stage.
+9. Two drained cans of chickpeas can stand in for the soaked dry ones.
+10. Store-bought gluten-free crumbs mixed with the same herbs and spices save the first stage.

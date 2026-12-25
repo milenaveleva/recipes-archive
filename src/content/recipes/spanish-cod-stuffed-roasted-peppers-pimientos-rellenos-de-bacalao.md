@@ -247,8 +247,5 @@ createdAt: "2026-12-22"
 4. Sprinkle over the flour and stir for 1–2 minutes in the fat, then gradually pour in the milk in a thin stream, whisking or stirring constantly so no lumps form. Cook over low heat for 3–4 minutes into a thick, creamy béchamel ragout. Season with salt, freshly ground black pepper and a pinch of nutmeg. Leave the filling to cool until lukewarm.
 5. With a teaspoon or a piping bag, fill the peeled peppers with the cod ragout, so they are nicely full without splitting.
 6. Place the filled peppers in an ovenproof dish brushed with a little of the oil. Spoon any leftover filling around the peppers. Bake in the oven heated to 190 °C for 15–20 minutes, until heated through and lightly browned on top. Scatter with freshly chopped parsley before serving, with crusty bread or baguette.
-
-## Tips
-
-- Frozen cod works perfectly: thaw it fully in the fridge and pat off the moisture with kitchen paper before using.
-- For a saucier dish, make a quick garlic-tomato sauce in the baking dish around the peppers.
+7. Frozen cod works perfectly: thaw it fully in the fridge and pat off the moisture with kitchen paper before using.
+8. For a saucier dish, make a quick garlic-tomato sauce in the baking dish around the peppers.

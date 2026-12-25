@@ -269,7 +269,4 @@ updatedAt: "2026-12-22"
 1. Steam the potatoes for about 30 minutes, until a fork goes in without them falling apart. Let them cool.
 2. Meanwhile, chop the onion, herbs and garlic and zest and juice the lemon.
 3. Put the cooled potatoes in a large bowl with everything else and toss gently. Taste and add more lemon or seasoning if needed.
-
-## Tips
-
-- Red, blue or yellow potatoes all work.
+4. Red, blue or yellow potatoes all work.

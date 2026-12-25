@@ -214,7 +214,4 @@ createdAt: "2026-12-22"
 2. Meanwhile, make the apple filling: wash and core the apples and cut them into small cubes. Heat the olive oil in a non-stick frying pan, add the apple and cook over medium heat for about 5 minutes. Take off the heat and stir in the honey and cinnamon.
 3. Heat another non-stick frying pan without oil. Cook crêpes from the rested batter over medium heat, about 1 minute per side. The batter makes about 10 crêpes.
 4. Fill the crêpes with the apple mixture, roll them up and serve warm.
-
-## Tips
-
-- Serve with a little Greek yogurt or a scattering of toasted almonds for an even richer dish.
+5. Serve with a little Greek yogurt or a scattering of toasted almonds for an even richer dish.

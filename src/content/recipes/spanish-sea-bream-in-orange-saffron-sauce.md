@@ -256,8 +256,5 @@ createdAt: "2026-12-22"
 6. Add the remaining orange juice, the grated orange zest and the saffron soaking liquid with its threads. Simmer over low heat for another 2 minutes.
 7. Take the pan off the heat and quickly whisk in the second 2 tbsp of olive oil until the sauce forms a glossy emulsion. Adjust the salt if needed.
 8. Spoon the silky orange saffron sauce onto the plates, then lay the crisp fillets on top, skin side up. Sprinkle with finely chopped fresh parsley, garnish with orange slices and serve.
-
-## Tips
-
-- The sauce gets its gloss and creamy texture from whisking the olive oil vigorously into it off the heat.
-- Steamed jasmine rice, saffron potatoes or a crusty baguette make an excellent side.
+9. The sauce gets its gloss and creamy texture from whisking the olive oil vigorously into it off the heat.
+10. Steamed jasmine rice, saffron potatoes or a crusty baguette make an excellent side.

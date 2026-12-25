@@ -259,8 +259,5 @@ createdAt: "2026-12-22"
 5. Preheat the oven to 220 °C (200 °C fan) and line a large baking tray with baking paper. Divide the risen dough into two equal pieces and roll each out on a lightly floured surface into a circle 22–25 cm across.
 6. Spread the ricotta and spinach filling over one half of each circle, leaving a 2 cm border free. Fold the other half over into a half-moon, then press the edges firmly with a fork or your fingers and crimp them so the cheese can't leak out while baking.
 7. Place the calzones on the tray, brush the tops thinly with water, and cut 2 small steam vents in each with a sharp knife. Bake in the preheated oven for 18–20 minutes until golden and crisp. Serve fresh and hot.
-
-## Tips
-
-- For a crisp calzone, squeeze the wilted spinach thoroughly in a clean tea towel or kitchen paper before adding it to the cheese, so it doesn't make the dough soggy.
-- Serve with a warm tomato and basil sauce for dipping.
+8. For a crisp calzone, squeeze the wilted spinach thoroughly in a clean tea towel or kitchen paper before adding it to the cheese, so it doesn't make the dough soggy.
+9. Serve with a warm tomato and basil sauce for dipping.

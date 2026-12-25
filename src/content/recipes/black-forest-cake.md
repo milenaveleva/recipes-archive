@@ -321,9 +321,6 @@ createdAt: "2026-12-22"
 9. Cut the cooled sponge horizontally into three layers. Spread the bottom layer with cherry jam, then top with half the cherry filling and a quarter of the whipped cream. Place the second layer on top, spread with the rest of the cherry filling and another quarter of the cream. Cover with the last sponge layer.
 10. Cover the top and sides of the cake with most of the remaining whipped cream. Put the rest into a piping bag and decorate the top of the cake.
 11. Finally, decorate the cake with fresh cherries and shavings of the reserved chocolate.
-
-## Tips
-
-- The sponge is done when a toothpick inserted in the centre comes out dry.
-- If the sponge cools completely in the fridge, it slices much more neatly.
-- You will need a 22 cm round cake tin and a piping bag.
+12. The sponge is done when a toothpick inserted in the centre comes out dry.
+13. If the sponge cools completely in the fridge, it slices much more neatly.
+14. You will need a 22 cm round cake tin and a piping bag.

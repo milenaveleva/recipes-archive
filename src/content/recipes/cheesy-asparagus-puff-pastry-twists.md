@@ -198,7 +198,4 @@ createdAt: "2026-12-22"
 4. Place the twists on a baking tray lined with baking paper and brush with the beaten egg. Sprinkle the tops with a little salt and the grated aged cheese.
 5. Bake for about 15 minutes, until golden brown.
 6. Serve with basil pesto.
-
-## Tips
-
-- There is no need to cut off the woody end of the asparagus with a knife: if you bend the spear, it snaps by itself where the woody part begins.
+7. There is no need to cut off the woody end of the asparagus with a knife: if you bend the spear, it snaps by itself where the woody part begins.

@@ -162,8 +162,5 @@ createdAt: "2026-12-22"
 1. Peel the potatoes, cut them into even cubes and boil them in salted water for 15–20 minutes until tender. Drain.
 2. Gently warm the olive oil in a small pan over low heat, then pour it over the cooked potatoes.
 3. Add the finely chopped fresh parsley, season with salt to taste, then toss carefully so the oil and parsley coat every piece of potato.
-
-## Tips
-
-- Use a waxy, 'B' type potato that holds its shape after cooking but stays pleasantly soft.
-- Add the parsley only at the very end so it keeps its fresh colour and intense aroma.
+4. Use a waxy, 'B' type potato that holds its shape after cooking but stays pleasantly soft.
+5. Add the parsley only at the very end so it keeps its fresh colour and intense aroma.

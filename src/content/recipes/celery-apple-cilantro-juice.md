@@ -159,9 +159,6 @@ updatedAt: "2026-12-22"
 
 1. Push the celery, apples, cilantro and ginger through a juicer.
 2. Pour into glasses and drink straight away.
-
-## Tips
-
-- No juicer: roughly chop everything, blend until liquid, then strain through a nut-milk bag.
-- Two cucumbers can replace the celery, and a bunch of parsley the cilantro.
-- Add more ginger if you like it hotter.
+3. No juicer: roughly chop everything, blend until liquid, then strain through a nut-milk bag.
+4. Two cucumbers can replace the celery, and a bunch of parsley the cilantro.
+5. Add more ginger if you like it hotter.

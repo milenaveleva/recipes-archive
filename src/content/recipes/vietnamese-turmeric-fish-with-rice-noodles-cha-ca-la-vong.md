@@ -287,8 +287,5 @@ createdAt: "2026-12-22"
 5. Heat the sunflower oil in a frying pan or wok over medium-high heat. Add the marinated fish and fry for 2-3 minutes until it has a nice golden crust.
 6. Add the spring onions and plenty of fresh dill to the pan and toss with the fish for another 1-2 minutes, until the greens wilt slightly and release their aroma.
 7. Divide the cold rice noodles between bowls and pile the hot turmeric and dill fish with the spring onions on top. Sprinkle with the roughly chopped peanuts and fresh coriander, and drizzle with the spicy chilli-lime dressing.
-
-## Tips
-
-- Traditionally this dish is cooked at the Vietnamese table on a small burner, with the dill and spring onion tossed in just before eating, so the aromas fill the room.
-- For extra crunch, toast the peanuts in a dry pan for 1 minute before serving.
+8. Traditionally this dish is cooked at the Vietnamese table on a small burner, with the dill and spring onion tossed in just before eating, so the aromas fill the room.
+9. For extra crunch, toast the peanuts in a dry pan for 1 minute before serving.

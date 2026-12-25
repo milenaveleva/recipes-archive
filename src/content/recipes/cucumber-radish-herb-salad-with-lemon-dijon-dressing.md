@@ -238,7 +238,4 @@ createdAt: "2026-12-22"
 2. Trim the radishes and slice them and the cucumber very thinly, with a sharp knife or a mandoline; the thinner the slices, the softer the salad.
 3. Toss the radish and cucumber with the parsley, mint and dill in a serving bowl and scatter over the sunflower seeds.
 4. Pour the dressing over just before serving so the salad stays crisp, or pass it separately at the table.
-
-## Tips
-
-- The dressing keeps in a jar in the fridge for up to a week.
+5. The dressing keeps in a jar in the fridge for up to a week.

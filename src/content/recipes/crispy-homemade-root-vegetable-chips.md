@@ -191,8 +191,5 @@ createdAt: "2026-12-22"
 3. Fry the vegetable slices in small batches until light golden. Take care not to overcrowd the pan.
 4. The carrot and beetroot take about 3–4 minutes, while the parsley root, celeriac and parsnip need 5–6 minutes to turn crisp.
 5. Lift the chips onto a tray lined with kitchen paper to soak up the excess oil. Sprinkle with a little salt while still hot and toss gently.
-
-## Tips
-
-- A mandoline gives the most even slices, so all the chips cook at the same rate.
-- Experiment with seasonings: smoked paprika or a little rosemary go very well with them.
+6. A mandoline gives the most even slices, so all the chips cook at the same rate.
+7. Experiment with seasonings: smoked paprika or a little rosemary go very well with them.

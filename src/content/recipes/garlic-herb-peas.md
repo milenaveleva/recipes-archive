@@ -170,8 +170,5 @@ updatedAt: "2026-12-22"
 1. Steam the peas in a covered basket over boiling water for 3–5 minutes until bright green and tender.
 2. Tip them into a bowl with the onion powder, garlic powder, dill and lemon juice and toss well.
 3. Serve straight away.
-
-## Tips
-
-- For mushy peas, pulse them briefly in a food processor.
-- 1 tbsp dried dill can replace the fresh.
+4. For mushy peas, pulse them briefly in a food processor.
+5. 1 tbsp dried dill can replace the fresh.

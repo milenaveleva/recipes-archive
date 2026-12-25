@@ -172,7 +172,4 @@ createdAt: "2026-12-22"
 1. Put all the ingredients in a blender (keep a little banana aside for garnish) and blend until smooth.
 2. Heat a frying pan and add the olive oil. Don't be stingy with it, so the pancakes come away easily. If you have no olive oil, any cooking oil you have at home will do.
 3. Fry the pancakes for about 2 minutes on each side, until golden brown. Serve garnished with the reserved banana slices and a little kefir, and dust with matcha powder.
-
-## Tips
-
-- Serve the pancakes with fresh berries or a little honey for extra sweetness.
+4. Serve the pancakes with fresh berries or a little honey for extra sweetness.

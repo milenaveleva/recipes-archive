@@ -232,8 +232,5 @@ createdAt: "2026-11-14"
 4. Take the pan off the heat and toss in the still-warm cooked orzo, the fresh baby spinach, the toasted pine nuts and half of the grated Parmesan. The warmth of the pasta wilts the spinach pleasantly. Season with freshly squeezed organic lemon juice, salt, pepper and the remaining extra virgin olive oil.
 5. Make the poached eggs: bring simmering water to a small pot, create a whirlpool in it with a spoon, then slide in the eggs, cracked one by one into a separate bowl. Cook for exactly 3 minutes so the white sets but the yolk stays perfectly runny. Lift out carefully with a slotted spoon.
 6. Serving: Divide the warm Tuscan orzo salad among deep plates. Place a poached egg on top of each portion, sprinkle with the remaining shaved Parmesan and freshly ground black pepper. At the table, cut open the egg so the silky yolk coats the salad.
-
-## Tips
-
-- For the perfect poached egg, use the freshest eggs possible, and you can add 1 tablespoon of vinegar to the cooking water, which helps the white set quickly.
-- The salad is also excellent cold the next day as a pasta salad, so it makes a perfect make-ahead work lunch.
+7. For the perfect poached egg, use the freshest eggs possible, and you can add 1 tablespoon of vinegar to the cooking water, which helps the white set quickly.
+8. The salad is also excellent cold the next day as a pasta salad, so it makes a perfect make-ahead work lunch.

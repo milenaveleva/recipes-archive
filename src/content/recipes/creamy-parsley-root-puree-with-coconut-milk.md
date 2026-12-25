@@ -160,7 +160,4 @@ createdAt: "2026-12-22"
 1. Peel the potatoes and parsley root and cut them into cubes of the same size. Put them in a saucepan, pour over just enough hot water to cover, salt, and cook covered until soft.
 2. When the vegetables are soft, drain off the water, leaving a little behind to make puréeing easier.
 3. Pour in the coconut milk and blend with a stick blender or in a blender until completely smooth and creamy. Serve warm.
-
-## Tips
-
-- Garnish with fresh parsley leaves or a few toasted coconut chips for extra texture.
+4. Garnish with fresh parsley leaves or a few toasted coconut chips for extra texture.

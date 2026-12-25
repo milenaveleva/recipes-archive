@@ -244,9 +244,6 @@ createdAt: "2026-12-22"
 8. Spread half the quark and vermicelli filling in the tin, scatter the spiced stewed quince evenly over it, then cover with the rest of the quark cream.
 9. Fold the pastry edges back over, then cover with the remaining 3 filo sheets, brushing each thinly with olive oil. Brush the top sheet generously.
 10. Bake in the preheated oven for 35–40 minutes until golden and crisp. Let it cool until lukewarm, drizzle with the 15 g honey and serve cut into squares.
-
-## Tips
-
-- Don't overcook the vermicelli: 2–3 minutes in rapidly boiling water is enough, because it finishes softening in the oven as it soaks up the juices of the quark and quince.
-- There is no need to peel the quince: the clean skin's natural pectin and aroma make the filling richer and silkier.
-- Always slice the vargabéles lukewarm or cold, so the quark and fruit layers cut neatly.
+11. Don't overcook the vermicelli: 2–3 minutes in rapidly boiling water is enough, because it finishes softening in the oven as it soaks up the juices of the quark and quince.
+12. There is no need to peel the quince: the clean skin's natural pectin and aroma make the filling richer and silkier.
+13. Always slice the vargabéles lukewarm or cold, so the quark and fruit layers cut neatly.

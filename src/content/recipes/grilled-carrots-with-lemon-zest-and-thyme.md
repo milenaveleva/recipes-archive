@@ -227,7 +227,4 @@ createdAt: "2026-12-22"
 3. Cool the carrots straight away under cold water or in an ice bath. Then put them on the hot grill and cook for 8–9 minutes, turning at least once.
 4. Meanwhile, make the dressing: in a bowl, mix the thyme, all the olive oil, the lemon zest, salt and pepper.
 5. When the carrots are nicely browned, take them off the grill and toss them thoroughly in the dressing. Serve sprinkled with chopped chives and crumbled feta.
-
-## Tips
-
-- Grilled carrots are an excellent side for roasts, but stand up on their own with a little extra feta scattered over.
+6. Grilled carrots are an excellent side for roasts, but stand up on their own with a little extra feta scattered over.

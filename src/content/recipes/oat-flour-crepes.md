@@ -202,8 +202,5 @@ updatedAt: "2026-12-22"
 2. Heat a medium non-stick pan over medium-high heat. Pour in about ½ cup of batter and swirl the pan straight away so it coats the base thinly.
 3. Cook for 2–3 minutes until the underside is set, flip carefully and cook the other side for 30–60 seconds. Repeat with the rest of the batter.
 4. Serve the crêpes topped with the berries and a drizzle of honey.
-
-## Tips
-
-- Any berries work: raspberries, blackberries or blueberries.
-- A spoonful of whipped coconut cream makes them more of a dessert.
+5. Any berries work: raspberries, blackberries or blueberries.
+6. A spoonful of whipped coconut cream makes them more of a dessert.

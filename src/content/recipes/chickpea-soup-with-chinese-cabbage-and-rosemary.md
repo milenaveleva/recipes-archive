@@ -262,7 +262,4 @@ createdAt: "2026-12-22"
 4. Add the carrot and celery and 1 teaspoon of salt, mix and fry for another 30 seconds, stirring constantly. Add the rosemary, cayenne and canned tomatoes, mix, then pour in the stock.
 5. Bring to the boil, then lower the heat and cook until the chickpeas are tender (about 40 minutes). Add the Chinese cabbage and cook for another 2 minutes.
 6. Take off the heat and remove the rosemary sprig. Season with salt and pepper to taste, and finally stir in the finely chopped parsley.
-
-## Tips
-
-- Kale also works well in this soup instead of Chinese cabbage.
+7. Kale also works well in this soup instead of Chinese cabbage.

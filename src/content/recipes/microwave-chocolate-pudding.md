@@ -222,7 +222,4 @@ createdAt: "2026-12-22"
 3. Microwave on high for 2 minutes and whisk. Continue in 1-minute bursts, whisking after each, for 6–8 minutes in all, until the pudding is thick enough to coat a spoon.
 4. Let it stand for a few minutes, whisk once more until smooth and divide between four cups.
 5. Top with the banana, crushed raspberries and grated chocolate.
-
-## Tips
-
-- Check the chocolate label for added inulin, sorbitol or other sugar alcohols.
+6. Check the chocolate label for added inulin, sorbitol or other sugar alcohols.

@@ -235,8 +235,5 @@ createdAt: "2026-12-22"
 4. While the pasta cooks, heat the remaining 3 tablespoons of olive oil in a deep, wide frying pan. Add the sliced garlic and the rest of the chilli flakes and fry for half a minute until fragrant. Add the shredded cabbage, season with salt and pepper and fry over a lively heat for 4–5 minutes until slightly browned and wilted but still crunchy.
 5. Pour about a ladleful of the reserved hot pasta water over the cabbage and cook for another 1–2 minutes, until the water has evaporated and the cabbage is silky and tender. Add the hot drained penne, the grated lemon zest and the freshly grated Parmesan. Toss well over high heat for 1 minute so the emulsion coats the pasta.
 6. Spoon the hot cabbage penne into deep plates and sprinkle generously with the crisp spiced crumbs and freshly ground black pepper. Serve immediately!
-
-## Tips
-
-- The starchy pasta water is key: mixed with the Parmesan and olive oil it forms a silky emulsion that makes the sauce cling to the pasta and full of flavour.
-- The crisp fried crumbs (mollica fritta, the 'poor man's Parmesan') give a fantastic contrast of texture to the soft, sweetish cabbage and the springy pasta.
+7. The starchy pasta water is key: mixed with the Parmesan and olive oil it forms a silky emulsion that makes the sauce cling to the pasta and full of flavour.
+8. The crisp fried crumbs (mollica fritta, the 'poor man's Parmesan') give a fantastic contrast of texture to the soft, sweetish cabbage and the springy pasta.

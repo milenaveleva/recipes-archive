@@ -204,7 +204,4 @@ updatedAt: "2026-12-22"
 1. Dip the dulse strips briefly in water, squeeze them out and chop.
 2. Toss the onion, dulse, bananas, cucumber, celery and lettuce together in a bowl.
 3. Whisk the honey into the orange juice, pour over the salad, toss again and serve at once.
-
-## Tips
-
-- Romaine or red leaf lettuce work as well as butter lettuce.
+4. Romaine or red leaf lettuce work as well as butter lettuce.

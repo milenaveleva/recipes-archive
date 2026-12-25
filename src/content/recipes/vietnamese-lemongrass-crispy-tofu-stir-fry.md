@@ -249,8 +249,5 @@ createdAt: "2026-12-22"
 5. Pour the rest of the oil into the hot wok, then add the chopped lemongrass, garlic, shallots, the white parts of the spring onions and the chilli. Fry for about 1 minute, stirring constantly, until it smells intensely fresh and citrusy.
 6. Return the crisp tofu to the wok with the aromatics, pour over the soy sauce mixture and toss over high heat for 1 minute so the lemongrass glaze coats the crisp pieces evenly.
 7. Turn off the heat, sprinkle with the spring onion greens and fresh coriander and serve straight away with the warm jasmine rice.
-
-## Tips
-
-- Use only the tender, pale lower part of the lemongrass and chop it as finely as you can, so it melts into the dish and doesn't stay stringy.
-- For extra-crisp tofu, press the cubes between kitchen towels under a weight for 15 minutes before coating them in cornflour.
+8. Use only the tender, pale lower part of the lemongrass and chop it as finely as you can, so it melts into the dish and doesn't stay stringy.
+9. For extra-crisp tofu, press the cubes between kitchen towels under a weight for 15 minutes before coating them in cornflour.

@@ -198,7 +198,4 @@ createdAt: "2026-12-22"
 4. Get two small bowls ready: beat the egg with a fork in one, and mix the cinnamon with the honey for the topping in the other. Brush the discs on the tray with the beaten egg, then drizzle them with the cinnamon honey.
 5. Put the tray in the preheated oven and bake the cookies at 175-180 °C for 15-17 minutes.
 6. Take the cookies out of the oven and leave them to cool on the tray for at least 30 minutes. They are then ready to serve.
-
-## Tips
-
-- You can use ground almonds or walnuts instead of hazelnuts for variety.
+7. You can use ground almonds or walnuts instead of hazelnuts for variety.

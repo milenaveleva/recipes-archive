@@ -110,7 +110,4 @@ updatedAt: "2026-12-22"
 1. Run the apricots through a masticating juicer, or blend them smooth with a splash of water.
 2. Pour the apricot juice into popsicle moulds.
 3. Put on the lids or push a stick into each one and freeze until solid.
-
-## Tips
-
-- Two cups of bottled 100% apricot juice, with nothing added, can replace the fresh apricots.
+4. Two cups of bottled 100% apricot juice, with nothing added, can replace the fresh apricots.

@@ -242,7 +242,4 @@ createdAt: "2026-12-22"
 7. Sprinkle the tops generously with the grated trappista cheese.
 8. Bake in the preheated oven for 10–12 minutes, until the cheese melts and turns golden and the bread is crisp.
 9. Serve the hot toasts straight away with rings of crisp fresh wax pepper.
-
-## Tips
-
-- For an even crisper base, toast one side of each slice in a dry pan or toaster for 1 minute before spreading on the egg mixture.
+10. For an even crisper base, toast one side of each slice in a dry pan or toaster for 1 minute before spreading on the egg mixture.

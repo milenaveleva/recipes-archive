@@ -308,9 +308,6 @@ createdAt: "2026-12-22"
 7. With oiled hands, stretch the balls into rounds, taking care not to tear the middle. Pile a generous amount of the körözött filling onto one half of each round, then fold the other half over into a half-moon. Press the edges firmly together so the filling cannot leak during frying.
 8. In a deep frying pan or saucepan, heat the sunflower oil to about 175–180 °C. Carefully slide in the stuffed lángos and fry for about 2–3 minutes per side until golden brown and crisp.
 9. Lift them onto kitchen paper to drain the excess oil and serve hot, rubbed with a halved garlic clove if you like.
-
-## Tips
-
-- Shape the lángos with oiled hands rather than flour, because excess flour burns in the hot oil.
-- Seal the edges firmly with your fingertips or the tines of a fork so the creamy filling stays inside during frying.
-- Sheep's curd cheese is salty, so the filling needs no extra salt; the sweetness of the red onion and the caraway balance it well.
+10. Shape the lángos with oiled hands rather than flour, because excess flour burns in the hot oil.
+11. Seal the edges firmly with your fingertips or the tines of a fork so the creamy filling stays inside during frying.
+12. Sheep's curd cheese is salty, so the filling needs no extra salt; the sweetness of the red onion and the caraway balance it well.

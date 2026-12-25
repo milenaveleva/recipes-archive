@@ -257,8 +257,5 @@ createdAt: "2026-12-22"
 8. Place the calzones on a lined baking tray, cut 1–2 small slits in the top of each to let steam escape, and brush lightly with olive oil.
 9. Bake in an oven preheated to 220 °C for 15–18 minutes until the crust is golden and crisp and the cheese inside has melted.
 10. Serve warm with fresh basil leaves and extra tomato sauce on the side.
-
-## Tips
-
-- For a perfectly crisp crust, put a small pan of water in the bottom of the oven to create steam, or bake on a pizza stone.
-- Calzones freeze well: freeze them shaped but unbaked, and bake from frozen, adding only 5 minutes to the baking time.
+11. For a perfectly crisp crust, put a small pan of water in the bottom of the oven to create steam, or bake on a pizza stone.
+12. Calzones freeze well: freeze them shaped but unbaked, and bake from frozen, adding only 5 minutes to the baking time.

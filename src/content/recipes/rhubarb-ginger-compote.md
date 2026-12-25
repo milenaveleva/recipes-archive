@@ -149,7 +149,4 @@ createdAt: "2026-12-22"
 1. Put the rhubarb, honey, ginger and vanilla into a small saucepan over a medium-high heat and cook for about 5 minutes, stirring frequently and pressing the pieces against the side of the pan with a wooden spoon so they collapse sooner.
 2. Lower the heat to medium-low and keep cooking, stirring now and then, for another 5–10 minutes until the fruit has softened into a thick sauce.
 3. Serve warm, or cool it and keep it in a sealed container in the fridge for up to 5 days; it also freezes for a month or two.
-
-## Tips
-
-- Frozen chopped rhubarb works too and softens faster; about 750 ml of chopped pieces weighs roughly 450 g.
+4. Frozen chopped rhubarb works too and softens faster; about 750 ml of chopped pieces weighs roughly 450 g.

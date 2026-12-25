@@ -233,8 +233,5 @@ createdAt: "2026-12-22"
 7. Beat the egg, brush it thinly over the folded edge of the pastry and sprinkle with the flaked almonds.
 8. Slide the baking paper onto a tray and bake the galette in the preheated oven for 30–35 minutes, until the edge of the pastry is golden brown and crisp.
 9. After baking, leave it to cool on the tray for at least 15 minutes so the cherry juices set a little, then slice and serve warm or cold.
-
-## Tips
-
-- If you use frozen sour cherries, thaw them and drain off the excess juice well before using.
-- The secret of galette pastry is ice-cold water and quick handling, so the pastry stays short.
+10. If you use frozen sour cherries, thaw them and drain off the excess juice well before using.
+11. The secret of galette pastry is ice-cold water and quick handling, so the pastry stays short.

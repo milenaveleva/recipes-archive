@@ -240,7 +240,4 @@ createdAt: "2026-12-22"
 4. Pour in the canned tomatoes and the vegetable stock. Season with salt and pepper to taste, then cook over medium heat for 7-8 minutes until the sauce thickens.
 5. Turn off the heat and stir the fresh basil into the sauce.
 6. Divide the gnocchi into 4 portions, tear fresh mozzarella over each and serve immediately.
-
-## Tips
-
-- For an even more intense flavour, sprinkle a little grated parmesan over the top when serving.
+7. For an even more intense flavour, sprinkle a little grated parmesan over the top when serving.

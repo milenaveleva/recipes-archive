@@ -238,7 +238,4 @@ createdAt: "2026-12-22"
 3. Bake the fish for 25–30 minutes, depending on its size.
 4. For the pesto, put the basil leaves, grated cheese, the remaining 3 tbsp olive oil and the sunflower seeds in a chopper and blend as smooth as possible.
 5. Peel the potatoes, cut into cubes and boil in salted water until tender. Drain and mash. Add the basil pesto and the oat milk and mix well. Season with more salt if needed. Serve alongside the juicy fish.
-
-## Tips
-
-- The fish baked in paper can also be cooked on the barbecue in summer.
+6. The fish baked in paper can also be cooked on the barbecue in summer.

@@ -208,7 +208,4 @@ createdAt: "2026-12-22"
 2. Put the peeled bananas, the eggs, the flour, the oat milk, the baking powder and the olive oil into the bowl and blend with the stick blender into a smooth batter.
 3. Heat the pan over medium heat. Spoon the batter into the hot pan to make pancakes about 8 cm across. Cook them without fat for about 3 minutes on each side, until golden brown.
 4. Serve the pancakes with plain yogurt, drizzle with honey and sprinkle with roughly chopped hazelnuts.
-
-## Tips
-
-- The pancakes are even better if you toast the hazelnuts lightly in a dry pan before serving.
+5. The pancakes are even better if you toast the hazelnuts lightly in a dry pan before serving.

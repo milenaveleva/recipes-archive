@@ -179,7 +179,4 @@ updatedAt: "2026-12-22"
 2. Cut the peel and pith off the grapefruits, then cut between the membranes to free each segment. Arrange the segments in a circle over the avocado.
 3. Chop the mint and scatter it on top with a pinch of salt and pepper.
 4. Serve straight away.
-
-## Tips
-
-- Grapefruit interacts with some prescription medicines; check with a pharmacist if you take any.
+5. Grapefruit interacts with some prescription medicines; check with a pharmacist if you take any.

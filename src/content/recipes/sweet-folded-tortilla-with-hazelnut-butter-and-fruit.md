@@ -171,7 +171,4 @@ createdAt: "2026-12-22"
 4. Spread hazelnut butter on the quarter to the left of the cut. Lay a quarter of the sliced banana on the next quarter, scatter the crushed biscuits over the third, and line up the fresh raspberries on the last.
 5. Fold the tortilla: first fold the hazelnut quarter over the banana, then fold these two over the biscuits, and finally fold everything onto the raspberry quarter.
 6. Toast the folded tortilla in a dry frying pan, contact grill or sandwich toaster on both sides until golden and crisp.
-
-## Tips
-
-- Serve with fresh mint or a spoonful of Greek yogurt for something extra special.
+7. Serve with fresh mint or a spoonful of Greek yogurt for something extra special.

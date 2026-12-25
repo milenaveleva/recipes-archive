@@ -288,7 +288,4 @@ createdAt: "2026-12-22"
 4. Mix the mashed potato with the fried onions and their oil, the plant-based sour cream, sweet paprika, crumbled marjoram, salt and black pepper. Fold in half of the grated cheese.
 5. Preheat the oven to 180 °C (top and bottom heat). Lightly oil a pie dish or medium baking tin. Roll the chilled pastry out to 3–4 mm, lay it in the dish with a raised rim and prick the base with a fork.
 6. Spread the potato filling over the pastry and scatter the remaining cheese on top. Bake for 35–40 minutes until golden and crisp. Sprinkle with fresh parsley before serving.
-
-## Tips
-
-- It slices most easily while just warm; serve it with a spoonful of cold plant-based sour cream for a hearty lunch.
+7. It slices most easily while just warm; serve it with a spoonful of cold plant-based sour cream for a hearty lunch.

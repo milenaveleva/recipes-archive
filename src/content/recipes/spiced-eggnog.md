@@ -193,7 +193,4 @@ createdAt: "2026-12-22"
 4. Return everything to the pan and stir over a low heat until the custard thickens slightly and coats the back of a spoon.
 5. Take it off the heat, stir in the cream, cover the surface and chill in the fridge.
 6. Serve cold with a pinch of cinnamon or nutmeg on top.
-
-## Tips
-
-- A spoonful of whipped plant-based cream on each glass makes it more festive.
+7. A spoonful of whipped plant-based cream on each glass makes it more festive.

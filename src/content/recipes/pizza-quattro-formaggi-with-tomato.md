@@ -253,7 +253,4 @@ createdAt: "2026-12-22"
 4. Preheat the oven as hot as it goes (250 °C, fan). Divide the risen dough in two and roll each half into a thin pizza base on a lightly floured surface.
 5. Spread thinly with the seasoned tomato sauce, then scatter evenly with the grated gouda, torn mozzarella and crumbled gorgonzola. Finish with the freshly grated parmesan.
 6. Bake in the hot oven for 8–10 minutes, until the edges are crisp and golden and the cheeses have melted and blistered. Garnish with fresh basil leaves before serving.
-
-## Tips
-
-- For a perfectly crisp Neapolitan-style base, preheat the baking tray or pizza steel in the oven for at least 30 minutes before baking.
+7. For a perfectly crisp Neapolitan-style base, preheat the baking tray or pizza steel in the oven for at least 30 minutes before baking.

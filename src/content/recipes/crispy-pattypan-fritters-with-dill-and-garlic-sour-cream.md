@@ -227,8 +227,5 @@ createdAt: "2026-12-22"
 5. Heat the sunflower oil in a frying pan over a medium heat. Drop spoonfuls of the batter into the pan and flatten them into rösti shapes.
 6. Fry for 3–4 minutes per side until golden and crisp. Drain on kitchen paper.
 7. Serve the warm, crisp fritters drizzled with the cold dill and garlic sour cream.
-
-## Tips
-
-- If the pattypan is very young, there is no need to peel it: just wash it well and grate it.
-- For an even crisper texture, swap part of the flour for rolled oats or breadcrumbs.
+8. If the pattypan is very young, there is no need to peel it: just wash it well and grate it.
+9. For an even crisper texture, swap part of the flour for rolled oats or breadcrumbs.

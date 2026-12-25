@@ -259,8 +259,5 @@ createdAt: "2026-12-22"
 6. Roll out one piece of dough on a lightly floured surface to the size of the tin and lay it in the bottom. Prick it with a fork and sprinkle evenly with the semolina, which soaks up the juice of the filling.
 7. Spread the cooled quince filling over the pastry. Roll out the other piece of dough and carefully lay it over the filling.
 8. Prick the top densely with a fork, then brush with the reserved, lightly beaten egg white. Bake in the preheated oven for 35–40 minutes until golden. Leave to cool completely in the tin, then slice.
-
-## Tips
-
-- The quinces need not be peeled, just rubbed well: the natural pectin in the skin helps the filling set and adds a wonderful aroma.
-- Always slice the pie once it has cooled completely, so the layers hold together; by the next day the pastry is even softer and more crumbly.
+9. The quinces need not be peeled, just rubbed well: the natural pectin in the skin helps the filling set and adds a wonderful aroma.
+10. Always slice the pie once it has cooled completely, so the layers hold together; by the next day the pastry is even softer and more crumbly.

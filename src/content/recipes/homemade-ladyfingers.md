@@ -168,7 +168,4 @@ createdAt: "2026-12-22"
 3. Fold the whipped whites and the sifted flour into the yolk mixture alternately, in several additions, using a spatula and gentle folding movements so the foam does not collapse.
 4. Spoon the mixture into a piping bag with a plain nozzle and pipe strips about 10 cm long onto the lined tray.
 5. Bake in the hot oven for about 15 minutes, until golden. Brush the tops very thinly with the warmed honey and leave to cool completely on the tray.
-
-## Tips
-
-- The ladyfingers are best left to dry overnight after baking; they then soak up the coffee or cream in a tiramisu perfectly.
+6. The ladyfingers are best left to dry overnight after baking; they then soak up the coffee or cream in a tiramisu perfectly.

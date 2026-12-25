@@ -184,8 +184,5 @@ updatedAt: "2026-12-22"
 1. Blend everything for 1–2 minutes until smooth. Taste and add a little more honey if you want them sweeter.
 2. Pour into ice-pop moulds and freeze for at least 4 hours, until solid.
 3. Run the moulds briefly under warm water to release the pops.
-
-## Tips
-
-- Leave out the mango for a stronger orange flavour, or keep it in for creamier pops.
-- Blackberries can stand in for wild blueberries.
+4. Leave out the mango for a stronger orange flavour, or keep it in for creamier pops.
+5. Blackberries can stand in for wild blueberries.

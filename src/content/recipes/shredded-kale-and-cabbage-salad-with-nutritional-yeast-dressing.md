@@ -244,7 +244,4 @@ createdAt: "2026-12-22"
 3. Strip the kale from its stems and slice the leaves very finely.
 4. Put the cabbage and kale in a large bowl, pour over about half the dressing and rub it in with your hands for a minute until the leaves soften.
 5. Toss in the hemp hearts, scatter the corn nuts on top and serve with the rest of the dressing alongside.
-
-## Tips
-
-- The dressing keeps for about two weeks in the fridge; it firms up when cold, so let it warm a little and shake before using.
+6. The dressing keeps for about two weeks in the fridge; it firms up when cold, so let it warm a little and shake before using.

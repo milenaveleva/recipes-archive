@@ -168,8 +168,5 @@ updatedAt: "2026-12-22"
 
 1. Stir the spirulina, barley grass juice powder, blueberry juice and lemon balm tincture into the first 480 ml of coconut water until no lumps remain.
 2. Drink it, then about 15 minutes later drink the remaining 240 ml of plain coconut water.
-
-## Tips
-
-- Wild blueberry powder can stand in for the juice.
-- Choose clear coconut water with nothing added; pink or red coconut water has turned.
+3. Wild blueberry powder can stand in for the juice.
+4. Choose clear coconut water with nothing added; pink or red coconut water has turned.

@@ -243,7 +243,4 @@ createdAt: "2026-12-22"
 5. Add the tomato paste and chopped tomatoes and let the sauce cook over medium heat for about 5 minutes.
 6. Season with salt, pepper and chilli powder to taste.
 7. Garnish with sliced leek and serve warm.
-
-## Tips
-
-- Serve with steamed brown jasmine rice.
+8. Serve with steamed brown jasmine rice.

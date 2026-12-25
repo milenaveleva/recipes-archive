@@ -258,8 +258,5 @@ createdAt: "2026-11-22"
 5. Add the sliced garlic, the chopped chilli and the raisins to the pan. Fry together for another 1-2 minutes until the aromas are released, then season with salt and freshly ground black pepper.
 6. Toss the hot cooked pasta straight into the cauliflower pan. Add 4-5 tablespoons of pasta cooking water and the toasted pine nuts, and toss thoroughly so the pasta becomes creamy with the sauce.
 7. **Serving:** Serve the pasta in deep bowls, sprinkled generously with the crisp spiced breadcrumbs, fresh parsley and freshly grated Parmesan. Serve immediately, hot.
-
-## Tips
-
-- It is worth cutting the cauliflower into small florets so it caramelises evenly and quickly in the pan, giving it a sweet, nutty flavour.
-- In Sicilian cuisine, the fried spiced breadcrumbs (muddica atturrata) traditionally served as the poor man's Parmesan, but combined with cheese they give the pasta a fantastic crunchy texture.
+8. It is worth cutting the cauliflower into small florets so it caramelises evenly and quickly in the pan, giving it a sweet, nutty flavour.
+9. In Sicilian cuisine, the fried spiced breadcrumbs (muddica atturrata) traditionally served as the poor man's Parmesan, but combined with cheese they give the pasta a fantastic crunchy texture.

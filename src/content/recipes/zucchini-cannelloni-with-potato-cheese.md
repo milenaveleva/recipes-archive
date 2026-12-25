@@ -300,8 +300,5 @@ updatedAt: "2026-12-22"
 6. Overlap three ribbons, put a heaped tablespoon of potato cheese at one end and roll up firmly. Repeat to make 10–12 rolls.
 7. Spread the tomato sauce over the base of a large baking dish, nestle in the rolls and spoon the rest of the potato cheese over the top.
 8. Bake for 25–30 minutes until bubbling at the edges and golden on top. Rest for 5 minutes, scatter with basil and serve.
-
-## Tips
-
-- Let the dish cool a little longer if you want the potato cheese firmer.
-- Fresh plum tomatoes (about 900 g) can replace the crushed tomatoes.
+9. Let the dish cool a little longer if you want the potato cheese firmer.
+10. Fresh plum tomatoes (about 900 g) can replace the crushed tomatoes.

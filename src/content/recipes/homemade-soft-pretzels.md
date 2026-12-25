@@ -210,7 +210,4 @@ createdAt: "2026-12-22"
 4. Roll the risen dough into a log and divide it into 12 equal pieces. Shape them into balls. Roll each ball into a rope about 45 cm long and 12 mm thick, thicker in the middle and thinner at the ends. Bend it into a horseshoe, cross the ends and shape the pretzel. Rest them on a floured surface for 10 minutes.
 5. Preheat the oven to 190 °C. Bring a pan of water to the boil. Drop the pretzels in 2–3 at a time, turn the heat to the lowest setting and cook for 1 minute. Lift them out, drain and place them well apart on an oiled baking tray.
 6. In a small bowl, mix the 2 egg yolks with the remaining 75 ml oat milk and brush the pretzels with it. Make a small cut in the thickest part with a sharp knife, sprinkle with coarse salt and bake for 25 minutes until deep golden.
-
-## Tips
-
-- Serve the pretzels with mustard or a cheese dip.
+7. Serve the pretzels with mustard or a cheese dip.

@@ -234,8 +234,5 @@ createdAt: "2026-12-22"
 6. Add the chopped kimchi to the wok. Stir-fry over high heat, stirring constantly, for 3–4 minutes, until the kimchi caramelises slightly and softens.
 7. Return the crisp tofu cubes to the wok with the kimchi. Pour over the prepared soy and kimchi sauce and toss over high heat for 1–2 minutes, so the flavours come together and the sauce coats the tofu.
 8. Turn off the heat. Drizzle with the toasted sesame oil, sprinkle with the green spring onion and the golden sesame seeds. Serve immediately, hot, on its own or with brown jasmine rice.
-
-## Tips
-
-- The secret of crisp tofu is drying it: press it under a weight for 10 minutes before cubing, and it will form a crisp crust in the hot oil in moments.
-- Don't pour away the kimchi juice! The fermented liquid is full of natural umami, and mixed with the soy sauce and honey it makes a superb glaze in the wok.
+9. The secret of crisp tofu is drying it: press it under a weight for 10 minutes before cubing, and it will form a crisp crust in the hot oil in moments.
+10. Don't pour away the kimchi juice! The fermented liquid is full of natural umami, and mixed with the soy sauce and honey it makes a superb glaze in the wok.

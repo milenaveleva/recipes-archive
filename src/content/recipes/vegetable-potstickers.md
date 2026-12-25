@@ -329,7 +329,4 @@ updatedAt: "2026-12-22"
 5. Heat a large nonstick skillet over medium-high heat with the oil. Set the dumplings in the pan without touching, in batches if needed, and cook for 4–5 minutes until crisp and golden underneath. Pour in the water, cover at once and steam for 5–6 minutes until the wrappers are cooked through.
 6. Whisk the lemon juice, honey, garlic powder, red pepper flakes and sesame seeds together for the dipping sauce.
 7. Serve the potstickers hot with the sauce.
-
-## Tips
-
-- Shallots can replace the spring onions, and lime juice the lemon juice.
+8. Shallots can replace the spring onions, and lime juice the lemon juice.

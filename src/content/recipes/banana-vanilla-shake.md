@@ -184,7 +184,4 @@ updatedAt: "2026-12-22"
 
 1. Scrape the seeds out of the vanilla bean into a blender.
 2. Add the bananas, dates, coconut water and cinnamon and blend until thick and smooth. Drink straight away.
-
-## Tips
-
-- Keep the scraped pod and blend it into a later smoothie or dessert; a high-speed blender breaks it down.
+3. Keep the scraped pod and blend it into a later smoothie or dessert; a high-speed blender breaks it down.

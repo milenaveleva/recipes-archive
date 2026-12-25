@@ -399,8 +399,5 @@ updatedAt: "2026-12-22"
 4. For the guacamole, mash the avocados in a bowl, leaving a few chunks, then gently stir in the celery, cilantro, onion, garlic, salt and lime juice.
 5. For the salsa, mix all the salsa ingredients together in a bowl.
 6. Spoon some of the filling onto each tortilla and add a spoonful each of guacamole and well-drained salsa so the tortilla stays firm. Sprinkle with cilantro and serve with lime wedges.
-
-## Tips
-
-- Skip the guacamole for a lighter, lower-fat version.
-- Red jalapeño can stand in for the serrano.
+7. Skip the guacamole for a lighter, lower-fat version.
+8. Red jalapeño can stand in for the serrano.

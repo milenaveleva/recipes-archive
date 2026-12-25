@@ -239,7 +239,4 @@ createdAt: "2026-11-14"
 6. Sprinkle the tops of the rolls with the remaining Parmesan and torn mozzarella.
 7. Put the baking dish into the 190 °C oven and bake for 20-25 minutes until the sauce is bubbling and the cheese has melted and turned golden brown on top.
 8. Let stand for 5 minutes before serving, then sprinkle with the remaining fresh basil leaves and serve warm, on its own or with crusty bread.
-
-## Tips
-
-- For an even creamier texture, mix a teaspoon of grated lemon zest into the ricotta, which gives the filling a fresh, summery citrus aroma.
+9. For an even creamier texture, mix a teaspoon of grated lemon zest into the ricotta, which gives the filling a fresh, summery citrus aroma.

@@ -183,7 +183,4 @@ createdAt: "2026-11-29"
 1. Bring about 1.6 litres of water to the boil in a pot, add the tea bags and leave them to steep for at least 10 minutes; longer gives a stronger tea. Remove the bags.
 2. Shake the coconut milk with all the spices in a lidded jar, or blend it with a stick blender, until smooth.
 3. Fill each cup half to two-thirds with the hot tea, top up with the spiced coconut milk and stir.
-
-## Tips
-
-- Almond milk makes a lighter version.
+4. Almond milk makes a lighter version.

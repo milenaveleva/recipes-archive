@@ -309,8 +309,5 @@ createdAt: "2026-12-22"
 6. Lower the heat, cover and simmer for about 25 minutes, until the lentils and cauliflower are tender but the cauliflower still holds its shape. Pour in the remaining coconut milk and simmer for 2 more minutes for a silky, creamy sauce.
 7. Turn off the heat and stir in the baby spinach, which wilts in the residual heat within a minute. Squeeze in the lime juice and stir gently.
 8. Divide the rice between plates, spoon the creamy cauliflower and lentil curry over it and scatter generously with fresh coriander.
-
-## Tips
-
-- Cut the cauliflower into small, even florets so it softens at the same time as the lentils without falling apart.
-- The curry keeps 3–4 days in a closed container in the fridge, and the flavours deepen overnight; loosen with a little water or coconut milk when reheating.
+9. Cut the cauliflower into small, even florets so it softens at the same time as the lentils without falling apart.
+10. The curry keeps 3–4 days in a closed container in the fridge, and the flavours deepen overnight; loosen with a little water or coconut milk when reheating.

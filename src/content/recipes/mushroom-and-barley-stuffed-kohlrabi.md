@@ -252,8 +252,5 @@ createdAt: "2026-11-14"
 8. **Braising and serving:** Stand the stuffed kohlrabi side by side in a pot or baking dish in which they fit comfortably. Pour the warm vegetable broth around them (if any filling or kohlrabi pieces are left over, add them to the broth too).
 9. Cover the pot and braise gently over medium heat for about 30-35 minutes until the kohlrabi is completely tender and easily pierced with a fork.
 10. For serving, crush the remaining 1 clove of garlic into the fresh plant-based sour cream with a pinch of salt. Place the tender braised stuffed kohlrabi on plates, drizzle with the silky garlicky plant-based sour cream and sprinkle with the remaining fresh parsley. Serve warm!
-
-## Tips
-
-- Don't throw away the tender young kohlrabi leaves: finely chopped, they can be mixed straight into the mushroom filling, making the dish even more aromatic and zero-waste.
-- If you want a thicker sauce, after removing the kohlrabi you can quickly simmer a sauce from the braising liquid and 1-2 tablespoons of the garlicky plant-based sour cream.
+11. Don't throw away the tender young kohlrabi leaves: finely chopped, they can be mixed straight into the mushroom filling, making the dish even more aromatic and zero-waste.
+12. If you want a thicker sauce, after removing the kohlrabi you can quickly simmer a sauce from the braising liquid and 1-2 tablespoons of the garlicky plant-based sour cream.

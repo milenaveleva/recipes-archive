@@ -307,8 +307,5 @@ createdAt: "2026-12-22"
 5. Brown the par-boiled broccoli and cauliflower in a little olive oil.
 6. Finely dice the bell pepper and chop the fresh herbs.
 7. Season the tender bulgur with a little lemon juice, lemon zest and parmesan, and serve with the vegetables.
-
-## Tips
-
-- Any vegetables work here.
-- Quinoa, buckwheat, couscous or millet can stand in for the bulgur.
+8. Any vegetables work here.
+9. Quinoa, buckwheat, couscous or millet can stand in for the bulgur.

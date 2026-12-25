@@ -268,8 +268,5 @@ createdAt: "2026-12-22"
 5. In a small bowl, whisk the remaining olive oil with the freshly squeezed lemon juice and a pinch of salt and pepper.
 6. In a large salad bowl, combine the lukewarm lentils, the baby spinach and the chopped parsley. Pour over the lemon dressing and toss gently so the spinach just wilts slightly from the warmth of the lentils.
 7. Pile the warm fried mushrooms and onion on top, crumble over the salty feta and scatter with the toasted walnuts. Serve lukewarm as a main course.
-
-## Tips
-
-- Taste the lentils as they cook: they are best in a salad when they stay firm and separate rather than falling apart.
-- If you like bolder Middle Eastern flavours, sprinkle a teaspoon of sumac over the top.
+8. Taste the lentils as they cook: they are best in a salad when they stay firm and separate rather than falling apart.
+9. If you like bolder Middle Eastern flavours, sprinkle a teaspoon of sumac over the top.

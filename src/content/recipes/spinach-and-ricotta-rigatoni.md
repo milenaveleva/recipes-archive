@@ -258,8 +258,5 @@ createdAt: "2026-12-22"
 5. Turn the heat down to low and stir the ricotta, half of the finely grated parmesan, the finely grated lemon zest and a little lemon juice into the spinach. Add about 100 ml of the reserved pasta water and stir into a creamy sauce.
 6. Toss the cooked rigatoni in the creamy ricotta and spinach sauce. If needed, add a little more pasta water for a perfectly silky consistency.
 7. Serve the warm pasta in deep plates, sprinkled with the remaining grated parmesan and the toasted pine nuts.
-
-## Tips
-
-- The starch in the pasta water is essential for the ricotta and pasta to form a silky, glossy emulsion.
-- The freshness of the lemon zest beautifully balances the rich creaminess of the ricotta and parmesan.
+8. The starch in the pasta water is essential for the ricotta and pasta to form a silky, glossy emulsion.
+9. The freshness of the lemon zest beautifully balances the rich creaminess of the ricotta and parmesan.

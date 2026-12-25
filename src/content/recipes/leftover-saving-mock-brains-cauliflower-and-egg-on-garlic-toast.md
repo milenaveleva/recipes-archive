@@ -248,8 +248,5 @@ createdAt: "2026-12-22"
 5. Pour in the beaten eggs and cook over moderate heat, stirring constantly, just until they are juicy and creamy. Do not overcook them: they are best when soft enough to spread.
 6. In another pan, fry the bread slices on both sides in the remaining olive oil until crisp, then rub the hot toast with the remaining garlic clove.
 7. Pile the hot, creamy mock brains generously onto the crisp toast, sprinkle with fresh parsley and serve straight away.
-
-## Tips
-
-- With leftover cooked cauliflower or vegetables, skip the pre-cooking and dinner is ready in barely 10 minutes.
-- Serve with crunchy gherkins or pickled peppers for a real Hungarian bistro feel.
+8. With leftover cooked cauliflower or vegetables, skip the pre-cooking and dinner is ready in barely 10 minutes.
+9. Serve with crunchy gherkins or pickled peppers for a real Hungarian bistro feel.

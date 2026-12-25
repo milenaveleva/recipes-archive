@@ -283,8 +283,5 @@ createdAt: "2026-12-22"
 6. Turn the heat down to medium and pour the egg curry sauce into the pan. Stir gently and continuously for 1–2 minutes until the egg thickens into a soft, creamy sauce; don't overcook it, it should stay silky.
 7. Return the prawns, add the spring onions and toss for half a minute so the spiced sauce coats everything.
 8. Serve the hot Goong Pad Pong Karee with the warm jasmine rice, garnished with celery leaves or extra chilli.
-
-## Tips
-
-- The secret of the silky texture: stir the egg sauce only over low or medium heat and take it off as soon as it thickens, so it stays a soft cream rather than scrambled egg.
-- Always pat the prawns dry before frying so they sear in the hot oil instead of steaming.
+9. The secret of the silky texture: stir the egg sauce only over low or medium heat and take it off as soon as it thickens, so it stays a soft cream rather than scrambled egg.
+10. Always pat the prawns dry before frying so they sear in the hot oil instead of steaming.

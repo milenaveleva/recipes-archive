@@ -257,8 +257,5 @@ createdAt: "2026-12-22"
 5. Halve the cherry tomatoes and press them lightly into the surface of the filling. Sprinkle the peppers with the rest of the Parmesan.
 6. Bake for about 25–30 minutes until the peppers are tender and the cheesy tops are golden.
 7. Take out of the oven and leave to rest for 5 minutes. Scatter with fresh basil leaves, drizzle with the last of the olive oil and serve warm.
-
-## Tips
-
-- You can stir some toasted pine nuts or chopped sun-dried tomatoes into the ricotta filling for extra Mediterranean flavour.
-- A crisp green salad with a lemony vinaigrette and warm whole-grain sourdough ciabatta go well with it.
+8. You can stir some toasted pine nuts or chopped sun-dried tomatoes into the ricotta filling for extra Mediterranean flavour.
+9. A crisp green salad with a lemony vinaigrette and warm whole-grain sourdough ciabatta go well with it.

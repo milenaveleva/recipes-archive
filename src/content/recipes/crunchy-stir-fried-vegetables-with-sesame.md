@@ -230,8 +230,5 @@ updatedAt: "2026-12-22"
 2. In the hot oil, briefly fry the finely chopped garlic and the grated ginger. Add the trimmed green beans and stir-fry until almost tender. Then add the pepper, cut into strips, and the mung bean sprouts and stir-fry for another 2 minutes.
 3. Sprinkle the vegetables with the toasted sesame seeds.
 4. Pour in the sauce of teriyaki sauce, sesame oil and water and cook briefly until it thickens and coats the vegetables. Serve straight away.
-
-## Tips
-
-- Serve with steamed brown jasmine rice or whole-wheat egg noodles for a complete meal.
-- While the green beans are frying you can add a splash of water so they soften faster but stay crunchy.
+5. Serve with steamed brown jasmine rice or whole-wheat egg noodles for a complete meal.
+6. While the green beans are frying you can add a splash of water so they soften faster but stay crunchy.

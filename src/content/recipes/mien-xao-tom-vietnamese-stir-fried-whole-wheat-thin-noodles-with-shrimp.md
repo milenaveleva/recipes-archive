@@ -266,8 +266,5 @@ createdAt: "2026-11-14"
 5. Pour another tablespoon of sunflower oil into the hot pan. Add the remaining garlic and the white parts of the spring onions and fry for 30 seconds until fragrant. Add the sliced mushrooms and julienned carrot and stir-fry, constantly shaking and stirring, for 2-3 minutes so the vegetables stay crisp.
 6. Add the drained whole-wheat thin noodles and the pre-fried shrimp to the pan. Pour over the prepared sauce and add the green parts of the spring onions. Toss over high heat for 1-2 minutes until the whole-wheat thin noodles absorb the tasty, spicy sauce and turn nicely glossy.
 7. **Serving:** Take the wok off the heat, sprinkle with fresh coriander and toss once more. Serve immediately, hot, in deep plates or bowls.
-
-## Tips
-
-- Do not soak the whole-wheat thin noodles in warm water for too long: they should just soften, because in the hot wok they reach their perfect, silky, springy texture as they absorb the sauce.
-- Speed is key when stir-frying in a wok: prepare all the ingredients in advance (mise en place) so they are at hand during the high-heat frying!
+8. Do not soak the whole-wheat thin noodles in warm water for too long: they should just soften, because in the hot wok they reach their perfect, silky, springy texture as they absorb the sauce.
+9. Speed is key when stir-frying in a wok: prepare all the ingredients in advance (mise en place) so they are at hand during the high-heat frying!

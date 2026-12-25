@@ -285,8 +285,5 @@ createdAt: "2026-12-22"
 3. In a bowl, mix the squeezed zucchini with the crumbled feta, finely chopped spring onions, mint and the rest of the dill, the beaten egg and the flour. Season with freshly ground black pepper.
 4. Heat the olive oil in a frying pan over medium heat. Shape tablespoonfuls of the mixture into flat patties and fry them for 3–4 minutes on each side until golden and crisp.
 5. Drain the fritters on kitchen paper to soak up the excess oil. Serve warm with the cold, refreshing tzatziki.
-
-## Tips
-
-- The secret of zucchini fritters is squeezing the zucchini thoroughly: if it stays too wet, the fritters can fall apart while frying.
-- Serve with whole-wheat pita and a fresh Greek salad for a full summer lunch.
+6. The secret of zucchini fritters is squeezing the zucchini thoroughly: if it stays too wet, the fritters can fall apart while frying.
+7. Serve with whole-wheat pita and a fresh Greek salad for a full summer lunch.

@@ -216,7 +216,4 @@ createdAt: "2026-12-22"
 3. About 2 minutes before the end of the pasta cooking time, add the broccoli florets to the water. Before draining, set aside a mugful (about 250 ml) of the pasta cooking water. Drain the pasta and broccoli and return them to the pan.
 4. Add the parmesan mixture and the frozen peas to the pasta and toss. Gradually pour in some of the reserved cooking water until you have a silky sauce (you will not need all of it).
 5. Finally season with salt and pepper and serve immediately.
-
-## Tips
-
-- For an even creamier result, sprinkle with extra parmesan and drizzle with a little fresh olive oil when serving.
+6. For an even creamier result, sprinkle with extra parmesan and drizzle with a little fresh olive oil when serving.

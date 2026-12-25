@@ -362,7 +362,4 @@ createdAt: "2026-12-22"
 4. Heat 1 tbsp olive oil in a frying pan and sauté the vegetables for about 2 minutes.
 5. Pat the cooked tentacles dry, then sear them on all sides in a grill pan with a little olive oil. Cut into 1 cm pieces, add to the vegetables and season with the remaining salt and ground pepper.
 6. To serve, pile the couscous and the salad leaves on the plate, then top with the squid and vegetables. Drizzle with lemon juice and olive oil and sprinkle with parsley.
-
-## Tips
-
-- The squid cooking liquid makes a good stock for a seafood risotto or soup later.
+7. The squid cooking liquid makes a good stock for a seafood risotto or soup later.

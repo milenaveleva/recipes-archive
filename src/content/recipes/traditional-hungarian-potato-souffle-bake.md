@@ -249,8 +249,5 @@ createdAt: "2026-12-22"
 8. Smooth the airy potato mixture into the prepared dish and sprinkle the top with the remaining 50 g of grated trappista.
 9. Bake in the preheated oven for 35–40 minutes, until the bake has risen nicely and the top is golden and crisp.
 10. Leave it to rest for 5–10 minutes after baking, then sprinkle with finely chopped fresh parsley and serve warm on its own or with a fresh salad.
-
-## Tips
-
-- The secret of the airy texture is folding in the egg whites in two stages: the first third loosens the potato, and the remaining two thirds give volume and lightness.
-- Choose a floury, higher-starch potato variety, as it gives the silkiest mash that is easiest to make fluffy.
+11. The secret of the airy texture is folding in the egg whites in two stages: the first third loosens the potato, and the remaining two thirds give volume and lightness.
+12. Choose a floury, higher-starch potato variety, as it gives the silkiest mash that is easiest to make fluffy.

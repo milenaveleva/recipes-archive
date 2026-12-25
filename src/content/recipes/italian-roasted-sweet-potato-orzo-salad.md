@@ -267,8 +267,5 @@ createdAt: "2026-12-22"
 4. Make the balsamic dressing: in a small glass bowl, whisk the remaining olive oil (about 1 tbsp) with the balsamic vinegar, the honey and the crushed garlic until smooth, and season with a pinch of salt and black pepper.
 5. In a large salad bowl, combine the still-warm orzo with the baby spinach, the roasted spiced sweet potato and the caramelised red onion. Pour over the dressing and toss gently so the spinach wilts slightly in the warm pasta.
 6. Before serving, crumble the salty feta over the top and scatter with the toasted pine nuts. Eat warm or at room temperature as a hearty main-course salad.
-
-## Tips
-
-- Feta pairs beautifully with the sweetness of the sweet potato, but creamy goat's cheese or ricotta work too.
-- This salad is great for meal prep: kept in the fridge, the flavours meld even better by the next day.
+7. Feta pairs beautifully with the sweetness of the sweet potato, but creamy goat's cheese or ricotta work too.
+8. This salad is great for meal prep: kept in the fridge, the flavours meld even better by the next day.

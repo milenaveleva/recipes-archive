@@ -210,7 +210,4 @@ createdAt: "2026-12-22"
 4. Pour the batter into the prepared tin and bake at 180–190 °C for 45–55 minutes.
 5. After baking, leave the loaf in the tin to cool for about 20 minutes. Then take it out and let it cool completely before slicing (about 1 hour).
 6. Cut the banana bread into 10 slices and serve.
-
-## Tips
-
-- The banana bread is even better with a handful of roughly chopped walnuts or dark chocolate pieces stirred into the batter.
+7. The banana bread is even better with a handful of roughly chopped walnuts or dark chocolate pieces stirred into the batter.

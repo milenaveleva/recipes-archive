@@ -236,7 +236,4 @@ createdAt: "2026-12-22"
 3. Meanwhile peel and finely chop the red onion and garlic. Heat the remaining olive oil in a frying pan and soften the onion and garlic with a pinch of salt. Add the passata and two tablespoons of water, and let it simmer gently until the lentils are ready.
 4. Drain the cooked lentils and stir them into the tomato sauce. Salt to taste and leave to rest for 5 minutes. Meanwhile cut the tomatoes into small pieces, slice the spring onions and crumble the feta.
 5. Finally stir the tomato pieces into the lentil sauce and divide among plates. Top with the roasted squash, sprinkle with the feta and spring onion, and serve at once.
-
-## Tips
-
-- Drizzle with a little extra virgin olive oil or balsamic glaze when serving for an even richer flavour.
+6. Drizzle with a little extra virgin olive oil or balsamic glaze when serving for an even richer flavour.

@@ -318,7 +318,4 @@ updatedAt: "2026-12-22"
 6. Roll the dough between two sheets of parchment to 3–6 mm thick and cut out rounds with an upturned bowl or plate.
 7. Cook each tortilla in a hot dry non-stick ceramic pan for 3–4 minutes per side until browned in spots.
 8. Fill the warm tortillas with the roasted filling and top with avocado, cilantro and a squeeze of lime.
-
-## Tips
-
-- Yellow peppers work as well as red.
+9. Yellow peppers work as well as red.

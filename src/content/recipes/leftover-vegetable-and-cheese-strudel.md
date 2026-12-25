@@ -268,8 +268,5 @@ createdAt: "2026-12-22"
 5. Spread a clean tea towel on the work surface and lay the first filo sheet on it. Brush it thinly with the oil mixture, then lay the next sheet on top. Repeat the layering with 3–4 sheets so the pastry bakes crisp and flaky.
 6. Pile the vegetable and cheese filling onto the bottom third of the pastry, fold in the edges, then roll up the strudel tightly with the help of the tea towel. Place it on the tray seam side down.
 7. Beat the remaining egg with the rest of the plant-based sour cream and brush it generously over the top of the strudel. Bake for 25–30 minutes until golden brown and crisp. Rest for 10 minutes before slicing.
-
-## Tips
-
-- If the leftover vegetables are on the wet side (for example from a vegetable soup), add another tablespoon of breadcrumbs so the pastry stays crisp rather than soggy.
-- Any smoked cheese left in the fridge makes the filling even richer.
+8. If the leftover vegetables are on the wet side (for example from a vegetable soup), add another tablespoon of breadcrumbs so the pastry stays crisp rather than soggy.
+9. Any smoked cheese left in the fridge makes the filling even richer.

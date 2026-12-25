@@ -205,8 +205,5 @@ createdAt: "2026-12-22"
 2. Finely chop the onion. Slice the garlic thinly. Heat the stock. Finely chop the parsley.
 3. Warm the olive oil in a saucepan over medium heat, add the chopped onion and cook until translucent. Add the garlic and fry for another minute. Add two thirds of the cooked lentils, mix well, pour in 900 ml of the hot stock and simmer over low heat for 5 minutes.
 4. Blend the remaining lentils with the remaining stock using a stick blender, add to the soup, mix well and cook for another 5 minutes. Season with salt and pepper. Sprinkle with the chopped parsley before serving.
-
-## Tips
-
-- Don't let the garlic brown too much when frying, or it turns bitter.
-- The blended lentils thicken the soup, so no roux is needed and the soup is naturally gluten-free. You will need a stick blender.
+5. Don't let the garlic brown too much when frying, or it turns bitter.
+6. The blended lentils thicken the soup, so no roux is needed and the soup is naturally gluten-free. You will need a stick blender.

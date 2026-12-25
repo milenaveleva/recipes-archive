@@ -274,8 +274,5 @@ createdAt: "2026-12-22"
 5. Stir the rinsed, drained black beans into the bubbling tomato sauce to heat through. Take the pan off the heat, tip in the crisp tortilla triangles and toss quickly so the sauce coats them while they stay crisp.
 6. Pile the saucy chilaquiles onto plates. Sprinkle generously with crumbled feta and finely chopped red onion.
 7. Spoon over the cool sour cream, scatter with fresh coriander leaves and squeeze over the lime juice. Serve hot, straight away.
-
-## Tips
-
-- The secret of chilaquiles is timing: toss the crisp tortillas in the sauce just before serving, so the sauce coats them without making them soggy.
-- For a heartier breakfast, top the chilaquiles with a soft fried egg or avocado slices.
+8. The secret of chilaquiles is timing: toss the crisp tortillas in the sauce just before serving, so the sauce coats them without making them soggy.
+9. For a heartier breakfast, top the chilaquiles with a soft fried egg or avocado slices.

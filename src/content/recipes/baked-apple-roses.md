@@ -151,7 +151,4 @@ updatedAt: "2026-12-22"
 3. Cut the apples into very thin slices with a sharp knife or a mandoline and turn them through the honey mixture until every slice is glossy.
 4. Coil the slices into four small ramekins so they overlap like petals. Spoon the last tablespoon of honey over the tops and dust with the remaining cinnamon.
 5. Bake for 20–25 minutes, until the apples are tender and their edges have browned. Serve warm.
-
-## Tips
-
-- A scoop of frozen banana "nice cream" goes well alongside.
+6. A scoop of frozen banana "nice cream" goes well alongside.

@@ -251,8 +251,5 @@ createdAt: "2026-12-22"
 6. Tip the drained hot pasta straight into the parsnip and sage pan. Add the rest of the olive oil and about 100–150 ml hot cooking water.
 7. Toss vigorously over medium heat for 1–2 minutes (mantecatura) until the starchy water and oil emulsify into a creamy, glossy sauce on the pasta.
 8. Turn off the heat and stir in half the grated Parmesan and the lemon zest. Serve on warm plates, topped with the toasted walnuts, the remaining Parmesan and freshly ground black pepper to taste.
-
-## Tips
-
-- The natural sugars in parsnip caramelise beautifully in the pan, contrasting perfectly with the slightly bitter sage and salty Parmesan.
-- Never pour away all the starchy pasta water: it is what turns into a silky sauce.
+9. The natural sugars in parsnip caramelise beautifully in the pan, contrasting perfectly with the slightly bitter sage and salty Parmesan.
+10. Never pour away all the starchy pasta water: it is what turns into a silky sauce.

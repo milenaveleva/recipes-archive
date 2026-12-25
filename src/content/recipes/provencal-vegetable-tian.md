@@ -227,8 +227,5 @@ createdAt: "2026-12-22"
 3. Drizzle the vegetables with the remaining 2 tablespoons of olive oil and sprinkle with the crumbled thyme, salt and freshly ground black pepper so the seasoning gets between the slices.
 4. Cover the dish with baking paper or foil and bake for 35 minutes until the vegetables are tender. Uncover, sprinkle with the grated Parmesan and bake for another 15 minutes until the cheese is golden.
 5. Leave to rest for 5–10 minutes. Serve with crusty whole-wheat baguette as a light main, or as a Mediterranean side to grilled dishes.
-
-## Tips
-
-- For an even richer flavour, tuck a few rounds of soft goat's cheese between the vegetable slices.
-- Covered in the fridge it keeps for 2–3 days, and the next day it is delicious cold with an extra drizzle of olive oil.
+6. For an even richer flavour, tuck a few rounds of soft goat's cheese between the vegetable slices.
+7. Covered in the fridge it keeps for 2–3 days, and the next day it is delicious cold with an extra drizzle of olive oil.

@@ -236,7 +236,4 @@ createdAt: "2026-12-22"
 5. Season with salt, add the halved cherry tomatoes and a few whole parsley leaves. Fry everything together, then pour in the vegetable broth.
 6. Lay the fish pieces skin side down on the vegetables, cover and steam together for about 4 minutes. Do not stir: the fish should stay on top of the vegetables and cook only in the steam.
 7. Serve the fish on the dry-toasted bread, garnished with the vegetables and the juices left in the pan.
-
-## Tips
-
-- Borettane onions give the dish a particularly sweet flavour; if you can't find them, shallots are an excellent substitute.
+8. Borettane onions give the dish a particularly sweet flavour; if you can't find them, shallots are an excellent substitute.

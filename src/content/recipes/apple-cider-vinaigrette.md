@@ -168,8 +168,5 @@ createdAt: "2026-12-22"
 
 1. Put everything into a clean jar, screw the lid on tightly and shake hard until the dressing turns cloudy and well blended.
 2. Shake again just before pouring it over a salad.
-
-## Tips
-
-- Thyme, parsley, basil or chives all work as the herb.
-- It keeps for about a month at cool room temperature; in the fridge the oil firms up, so let it warm a little and shake before use.
+3. Thyme, parsley, basil or chives all work as the herb.
+4. It keeps for about a month at cool room temperature; in the fridge the oil firms up, so let it warm a little and shake before use.

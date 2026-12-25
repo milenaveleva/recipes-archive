@@ -221,8 +221,5 @@ createdAt: "2026-12-22"
 4. Mix all the dry ingredients in a large bowl, pour over the peanut butter mixture and stir until everything is coated.
 5. Tip into the tin and press down firmly with damp hands into a flat, compact layer.
 6. Chill for at least an hour, then lift out and cut into 12 bars.
-
-## Tips
-
-- Keep the bars in a sealed container in the fridge.
-- For a nut-free version use sunflower seed butter and leave out the almonds.
+7. Keep the bars in a sealed container in the fridge.
+8. For a nut-free version use sunflower seed butter and leave out the almonds.

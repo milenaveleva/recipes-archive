@@ -254,8 +254,5 @@ createdAt: "2026-12-22"
 5. Season the filling with the thyme, smoked paprika, salt and freshly ground black pepper. Mix well and cook for another 1–2 minutes so the flavours meld, then spoon the filling back into the aubergine shells.
 6. In a small bowl, mix the Parmesan, the breadcrumbs and the remaining ½ tbsp olive oil. Sprinkle evenly over the filled aubergines.
 7. Return the tray to the 200 °C oven and bake for another 12–15 minutes, until the Parmesan crumb is crisp and golden. Scatter with chopped parsley and serve warm with fresh bread or a green salad.
-
-## Tips
-
-- The earthy flavour of cremini mushrooms pairs perfectly with the soft aubergine and smoked paprika; wild mushrooms or portobello can be mixed in too.
-- For an extra-crisp crust, finish under the grill for 1–2 minutes, taking care the cheese does not burn.
+8. The earthy flavour of cremini mushrooms pairs perfectly with the soft aubergine and smoked paprika; wild mushrooms or portobello can be mixed in too.
+9. For an extra-crisp crust, finish under the grill for 1–2 minutes, taking care the cheese does not burn.

@@ -206,7 +206,4 @@ createdAt: "2026-12-22"
 1. Wash and dry the cucumber thoroughly, then cut it into thin rounds or half-moons. You can also slice it on a mandoline.
 2. In a bowl, mix the plant-based sour cream with the plant-based cream, then add the honey, a pinch of salt, freshly ground pepper, the vinegar and the lemon juice. Finally fold in the finely chopped fresh dill.
 3. Add the cucumber to the dressing and toss well. Garnish with a sprig of fresh dill when serving.
-
-## Tips
-
-- You can serve the salad straight away, but it is even better after a short rest in the fridge so the flavours meld. Stir it again before serving.
+4. You can serve the salad straight away, but it is even better after a short rest in the fridge so the flavours meld. Stir it again before serving.

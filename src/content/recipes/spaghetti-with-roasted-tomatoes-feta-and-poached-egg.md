@@ -246,7 +246,4 @@ createdAt: "2026-12-22"
 3. Meanwhile, poach the eggs. Bring a medium pan of water to the boil with the vinegar and a little salt. Crack the eggs one at a time into small glasses or cups. When the water starts to boil, stir a whirlpool into it with a spoon and gently slide the first egg into the centre; the whirlpool helps the white wrap around the yolk. Cook over medium heat for about 2 minutes, then lift out with a slotted spoon. Repeat with the other eggs.
 4. When the pasta is cooked, drain it and divide it between 3 bowls. Add some of the roasted tomatoes and feta to each, mix, and top each with a poached egg. Sprinkle with finely chopped fresh basil and serve at once.
 5. If poaching seems too fiddly, soft-boil the eggs instead.
-
-## Tips
-
-- The poached egg is best with a runny yolk, which makes a creamy sauce for the pasta.
+6. The poached egg is best with a runny yolk, which makes a creamy sauce for the pasta.

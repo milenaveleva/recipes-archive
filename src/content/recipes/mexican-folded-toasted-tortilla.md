@@ -187,7 +187,4 @@ createdAt: "2026-12-22"
 4. Put a handful of grated cheddar on the quarter to the left of the cut. Spoon the tomato beans onto the next quarter, scatter the crushed chips over the third, and put the avocado cubes and a few coriander leaves on the last.
 5. Fold the wrap: first fold the cheese quarter over the beans, then fold these two over the chips, and finally fold everything onto the avocado and coriander quarter.
 6. Toast the folded tortilla in a dry frying pan, contact grill or sandwich toaster on both sides until the cheese melts and the tortilla is crisp.
-
-## Tips
-
-- Serve with plain yogurt or a spicy salsa.
+7. Serve with plain yogurt or a spicy salsa.

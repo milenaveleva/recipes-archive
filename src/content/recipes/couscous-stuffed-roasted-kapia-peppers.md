@@ -250,7 +250,4 @@ createdAt: "2026-12-22"
 6. Halve the kápia peppers lengthways and carefully remove the seeds and membranes, leaving the stalks on for a nice presentation.
 7. Arrange the pepper boats in a baking tray or ovenproof dish and fill them evenly with the couscous mixture.
 8. Drizzle the tops with the remaining olive oil and roast in the preheated oven for 20–25 minutes, until the peppers are soft and the tops are lightly browned. Serve warm or lukewarm.
-
-## Tips
-
-- For a heartier filling, add a few chopped Kalamata olives or a little grated lemon zest for an even fresher Mediterranean aroma.
+9. For a heartier filling, add a few chopped Kalamata olives or a little grated lemon zest for an even fresher Mediterranean aroma.

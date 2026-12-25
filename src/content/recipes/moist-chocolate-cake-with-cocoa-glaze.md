@@ -204,7 +204,4 @@ createdAt: "2026-12-22"
 5. While the sponge cools, mix the glaze ingredients in a small bowl: the honey for the glaze and the remaining 30 g of Dutch cocoa, until you have a thick, spreadable mixture.
 6. Pour the glaze over the top of the cooled cake, then chill for 30 minutes so it sets.
 7. Cut into 8 equal slices and serve.
-
-## Tips
-
-- The cake is also excellent without the glaze, and it is even quicker to make!
+8. The cake is also excellent without the glaze, and it is even quicker to make!

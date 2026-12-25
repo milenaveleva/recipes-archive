@@ -233,8 +233,5 @@ createdAt: "2026-12-22"
 4. Pour the quark and oat milk mixture over the oats and stir well with a wooden spoon until the oats are fully moistened. Pour into the oiled dish and level the top.
 5. Arrange the pear slices on top and scatter with the remaining walnuts and a little extra cinnamon if you like.
 6. Bake for 25–30 minutes until the edges are golden, the pear on top has caramelised and the inside is set but still creamy. Serve warm, with an extra drizzle of honey if you like.
-
-## Tips
-
-- You can assemble it the night before and keep it covered in the fridge, then bake it straight away in the morning.
-- Autumn apples, quinces or cinnamon plums make lovely alternatives to pear.
+7. You can assemble it the night before and keep it covered in the fridge, then bake it straight away in the morning.
+8. Autumn apples, quinces or cinnamon plums make lovely alternatives to pear.

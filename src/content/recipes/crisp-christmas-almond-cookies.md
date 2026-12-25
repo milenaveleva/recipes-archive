@@ -181,8 +181,5 @@ createdAt: "2026-12-22"
 1. Tip the buckwheat flour and the almond flour (ground almonds) onto a work surface. Make a well in the middle and add the egg yolk, the honey and the olive oil. Work the ingredients together by hand until the dough comes together. Shape into a ball, wrap in cling film and rest in the fridge for 30 minutes.
 2. Preheat the oven to 160 °C (top and bottom heat).
 3. Roll the dough out on a floured surface to about 4 mm thick. Cut out shapes of your choice and place them on a tray lined with baking paper. Bake in the middle of the oven for 8-10 minutes until golden brown. The dough makes about 25 cookies.
-
-## Tips
-
-- Use a little buckwheat flour for rolling out the dough so that it does not stick.
-- You can decorate the finished cookies with melted dark chocolate or flaked almonds.
+4. Use a little buckwheat flour for rolling out the dough so that it does not stick.
+5. You can decorate the finished cookies with melted dark chocolate or flaked almonds.

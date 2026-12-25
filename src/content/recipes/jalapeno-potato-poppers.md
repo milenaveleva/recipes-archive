@@ -185,7 +185,4 @@ updatedAt: "2026-12-22"
 3. Mash the potatoes until smooth with the jalapeño, garlic powder, onion powder and salt, if using.
 4. Shape tablespoons of the mash into balls, roll each in paprika and set them on the sheet.
 5. Bake for 15–20 minutes until they hold their shape, and serve hot.
-
-## Tips
-
-- ½ tsp chipotle powder can replace the fresh jalapeño.
+6. ½ tsp chipotle powder can replace the fresh jalapeño.

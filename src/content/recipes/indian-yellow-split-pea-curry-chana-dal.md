@@ -302,8 +302,5 @@ createdAt: "2026-12-22"
 7. While the curry cooks, cook the basmati rice in twice its volume of lightly salted water, then leave it covered to rest for 5 minutes.
 8. When the split peas are soft, pour in the coconut milk and cook for 3–5 more minutes, stirring, until silky and creamy. Taste and adjust the salt if needed.
 9. Spoon the steaming rice into deep plates with the rich, spiced split pea curry alongside. Scatter with freshly chopped coriander and serve with lime wedges to squeeze over.
-
-## Tips
-
-- For a creamier texture, take out 1–2 ladles of the cooked split peas at the end, blend them smooth with a stick blender and stir them back in.
-- It tastes even better the next day once the spices have melded. It keeps for 3–4 days in an airtight container in the fridge; add a few spoonfuls of water when reheating, as it thickens.
+10. For a creamier texture, take out 1–2 ladles of the cooked split peas at the end, blend them smooth with a stick blender and stir them back in.
+11. It tastes even better the next day once the spices have melded. It keeps for 3–4 days in an airtight container in the fridge; add a few spoonfuls of water when reheating, as it thickens.

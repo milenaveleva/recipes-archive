@@ -230,7 +230,4 @@ createdAt: "2026-12-22"
 4. Put the cooled sponge back in the tin (or use a cake ring) and pour the mousse over it. Chill for at least an hour.
 5. For the jelly, bring the sour cherries to the boil with 200 ml water, the remaining 22 g honey and the remaining 4 g agar. Simmer for 5 minutes, skimming off the foam. Take off the heat and leave to cool, stirring now and then, until it just starts to thicken.
 6. Pour the cherry jelly over the set mousse layer. Chill for at least 2 hours, ideally overnight. Carefully remove the cake ring before serving.
-
-## Tips
-
-- Decorate with fresh mint leaves or rosettes of whipped cream when serving.
+7. Decorate with fresh mint leaves or rosettes of whipped cream when serving.

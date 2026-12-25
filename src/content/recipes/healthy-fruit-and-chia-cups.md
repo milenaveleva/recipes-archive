@@ -224,7 +224,4 @@ createdAt: "2026-12-22"
 2. Add the oat milk, chia seeds, cocoa powder, honey and cinnamon to the jar. Close it and shake well. Put the jar and the separated coconut cream in the fridge to rest for at least 4 hours.
 3. When the chia pudding has thickened, get 3 glasses ready (about 250 ml each). Divide half the chia pudding between them, then layer 250 g of the yogurt on top, then a third of the strawberries and blueberries. Repeat the layers with the remaining pudding, the remaining yogurt and the next third of the fruit (keep the last third for decoration).
 4. Finally take the coconut cream out of the fridge and whisk it to stiff peaks with a hand whisk (about 3-5 minutes). Divide it over the tops of the glasses, decorate with the reserved strawberries and blueberries, and serve.
-
-## Tips
-
-- To whip coconut cream, the coconut milk must be really cold and a high-fat variety.
+5. To whip coconut cream, the coconut milk must be really cold and a high-fat variety.

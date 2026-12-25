@@ -253,8 +253,5 @@ createdAt: "2026-12-22"
 3. Spread the tofu out in an even layer and bake for 20–25 minutes, stirring once after 15 minutes, until it has shrunk a little and is dry and crisp in places.
 4. Meanwhile, whisk the yoghurt, mustard and salt in a bowl, then add the cabbage, dill and chives and toss well.
 5. Lay a tortilla flat, spoon a quarter of the tofu in a line across the middle and top it with a quarter of the slaw. Fold in the sides, then roll it up tightly from the bottom. Repeat with the rest.
-
-## Tips
-
-- The tofu and slaw keep separately in the fridge for 3 days, and the wraps are good cold.
-- For a bowl instead of a wrap, serve the tofu and slaw over brown rice.
+6. The tofu and slaw keep separately in the fridge for 3 days, and the wraps are good cold.
+7. For a bowl instead of a wrap, serve the tofu and slaw over brown rice.

@@ -248,7 +248,4 @@ createdAt: "2026-12-22"
 3. Warm the oil in a non-stick frying pan over medium heat, lay in the tofu and season with salt and pepper. Fry for 4–6 minutes until golden and crisp, turn, season again and fry the second side the same way.
 4. Toast the bread and spread each slice with about a tablespoon of the sauce.
 5. Lay a tofu slab on two of the slices, cover with cucumber and coriander, add a little more sauce if you like, and close with the remaining toast.
-
-## Tips
-
-- The sauce keeps well in the fridge, so it is worth making four times the amount and using the rest on noodles or bowls during the week.
+6. The sauce keeps well in the fridge, so it is worth making four times the amount and using the rest on noodles or bowls during the week.

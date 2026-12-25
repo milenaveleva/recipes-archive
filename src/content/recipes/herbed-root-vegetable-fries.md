@@ -242,7 +242,4 @@ updatedAt: "2026-12-22"
 2. Peel the vegetables and cut them into fry-shaped sticks. Put them in a large pot, cover with water and bring to the boil, then cook for 5–7 minutes until barely tender; keep an eye on them so they stay firm.
 3. Drain and return the vegetables to the pot. Add the olive oil, salt, garlic and herbs, put the lid on and shake hard so everything is coated and the edges rough up a little.
 4. Spread the fries out on the tray without overlapping and bake for 20–25 minutes, turning once, until crisp and golden at the edges.
-
-## Tips
-
-- Celery root is a good addition or swap for any of the vegetables; keep the total at about 1.4 kg.
+5. Celery root is a good addition or swap for any of the vegetables; keep the total at about 1.4 kg.

@@ -203,8 +203,5 @@ updatedAt: "2026-12-22"
 3. Pour the wet mixture into the dry and stir to a smooth batter, then gently fold in the frozen blueberries.
 4. Ladle batter into the hot iron and cook until golden and crisp, following the maker's timing. Repeat with the rest of the batter.
 5. Serve topped with the fresh berries and a drizzle of honey.
-
-## Tips
-
-- For a whipped topping, beat the solid cream from a chilled 400 g can of coconut cream to soft peaks, then whisk in 2–3 tbsp honey.
-- If your waffle iron is not non-stick, wipe it with a few drops of oil on a paper towel.
+6. For a whipped topping, beat the solid cream from a chilled 400 g can of coconut cream to soft peaks, then whisk in 2–3 tbsp honey.
+7. If your waffle iron is not non-stick, wipe it with a few drops of oil on a paper towel.

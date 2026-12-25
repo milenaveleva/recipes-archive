@@ -259,8 +259,5 @@ createdAt: "2026-12-22"
 5. Take the soup off the heat and blend with a stick blender until perfectly smooth and velvety. Stir in the cream, season with the salt, freshly ground black pepper and a hint of ground nutmeg, then simmer for one more minute over low heat.
 6. In a dry pan without fat, toast the roughly chopped walnuts over medium heat for 2–3 minutes until fragrant and golden, then take off the heat.
 7. Ladle the hot soup into deep plates and sprinkle with the toasted walnuts and finely chopped fresh chives. Serve immediately.
-
-## Tips
-
-- For an even silkier, restaurant-style texture, pass the blended soup through a fine sieve.
-- Make it a day ahead: the flavours develop further in the fridge. Reheat before serving and add the walnuts fresh.
+8. For an even silkier, restaurant-style texture, pass the blended soup through a fine sieve.
+9. Make it a day ahead: the flavours develop further in the fridge. Reheat before serving and add the walnuts fresh.

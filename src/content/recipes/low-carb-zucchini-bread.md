@@ -211,7 +211,4 @@ createdAt: "2026-12-22"
 2. Add the 3 eggs, the olive oil, baking powder, crushed garlic, herbs and salt. Mix well until you have a soft batter.
 3. Line a loaf tin with baking paper and pour in the batter. Sprinkle the top with the flaked almonds.
 4. Bake in an oven preheated to 180 °C for about 45 minutes, until the top is golden brown. Leave to cool completely before slicing.
-
-## Tips
-
-- Keep the bread in the fridge: it stays fresh and moist for several days. It is wonderful toasted, too.
+5. Keep the bread in the fridge: it stays fresh and moist for several days. It is wonderful toasted, too.

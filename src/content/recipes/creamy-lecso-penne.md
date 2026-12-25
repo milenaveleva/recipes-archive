@@ -231,7 +231,4 @@ createdAt: "2026-12-22"
 3. Heat the olive oil in a deep frying pan, add the onion and garlic and soften until translucent.
 4. Add the sliced peppers and diced tomatoes. Take the pan off the heat, sprinkle with the sweet paprika, season with salt and pepper, stir and cook over medium heat for about 5–7 minutes until the vegetables soften slightly but stay crisp.
 5. Pour in the cream and half of the reserved pasta water. Simmer gently for 2 minutes until the sauce thickens and turns creamy. Finally toss in the cooked penne so the spicy lecsó sauce coats every piece. Serve hot straight away.
-
-## Tips
-
-- If you like it extra spicy, slice a little fresh hot pepper or chilli into the pan with the onion.
+6. If you like it extra spicy, slice a little fresh hot pepper or chilli into the pan with the onion.

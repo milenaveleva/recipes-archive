@@ -256,7 +256,4 @@ createdAt: "2026-12-22"
 2. Finely chop the onion and thinly slice the garlic. Heat a frying pan and add the rapeseed oil. Add the onion and fry, stirring now and then, until golden. Add the garlic, fry briefly, then stir in the chopped sun-dried tomatoes.
 3. Add the tomato paste and fry for a minute, stirring constantly. Pour in the passata and the vegetable broth, add the cooked cannellini beans and stir everything well.
 4. Simmer for about 10 minutes, until thickened. Season with salt and pepper (go easy on the salt, as the broth and Parmesan are salty), then add the chopped basil and the baby spinach. Stir, and finally enrich the sauce with the plant-based cream and the grated Parmesan. Serve with toasted bread.
-
-## Tips
-
-- Scatter a little more Parmesan and basil over the top when serving for an even more intense flavour.
+5. Scatter a little more Parmesan and basil over the top when serving for an even more intense flavour.

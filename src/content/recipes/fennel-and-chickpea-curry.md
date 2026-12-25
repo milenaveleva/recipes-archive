@@ -288,8 +288,5 @@ createdAt: "2026-11-14"
 5. Add the chopped onion, grated garlic and ginger to the fennel. Sauté for another 2-3 minutes until fragrant. Sprinkle in the garam masala, ground cumin and turmeric, then toast for half a minute to release the aroma of the spices.
 6. Pour in the chopped tomatoes and coconut milk, add the cooked chickpeas and the salt. Stir well, bring to a boil, then simmer gently covered over low heat for 15 minutes so the flavours meld and the sauce thickens slightly.
 7. **Serving:** Taste the curry and, if needed, season with a little more salt. Serve in deep plates with the steamed brown basmati rice, sprinkled with fresh coriander and the reserved fennel fronds, with fresh lime wedges on the side.
-
-## Tips
-
-- The mild aniseed sweetness of the fennel beautifully balances the warm spices and the richness of the coconut milk. Don't throw away the fronds either, as they add a nice fresh aroma when serving.
-- The curry tastes even better the next day, so it is excellent for meal prep. In a tightly closed container in the fridge it keeps for 3-4 days.
+8. The mild aniseed sweetness of the fennel beautifully balances the warm spices and the richness of the coconut milk. Don't throw away the fronds either, as they add a nice fresh aroma when serving.
+9. The curry tastes even better the next day, so it is excellent for meal prep. In a tightly closed container in the fridge it keeps for 3-4 days.

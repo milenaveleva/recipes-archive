@@ -260,7 +260,4 @@ createdAt: "2026-12-22"
 5. Bake for 1 hour 20 minutes, then uncover and scatter the remaining Manchego over the top.
 6. Turn the oven down to 160 °C and bake uncovered for about 30 minutes more, until the top is golden and a skewer slides easily through the potatoes.
 7. Rest for 5 minutes, then cut into portions and serve hot.
-
-## Tips
-
-- You can bake it covered the day before, chill it, then warm it through covered at 170 °C for 30 minutes before the uncovered stage.
+8. You can bake it covered the day before, chill it, then warm it through covered at 170 °C for 30 minutes before the uncovered stage.

@@ -239,7 +239,4 @@ createdAt: "2026-12-22"
 6. Take it out of the oven and leave it to cool in the tin for about 30 minutes.
 7. Then lift the bake out of the tin and chill for 1-2 hours so the lemon layer sets completely.
 8. Before serving, drizzle with the honey, cut into 8 slices and enjoy the refreshing flavours!
-
-## Tips
-
-- For an even more intense flavour, use the zest of an organic lemon. Organic quality does not matter for the juice, so it is enough to buy just one organic lemon for the zest; the others can be ordinary lemons.
+9. For an even more intense flavour, use the zest of an organic lemon. Organic quality does not matter for the juice, so it is enough to buy just one organic lemon for the zest; the others can be ordinary lemons.

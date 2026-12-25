@@ -325,8 +325,5 @@ createdAt: "2026-12-22"
 3. Cook the black rice according to the packet instructions together with the cinnamon stick, allspice and cloves. Once cooked, remove the whole spices, stir in the olive oil and salt to taste.
 4. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer for 60-90 minutes until tender. Drain and let them cool.
 5. Add 1 tbsp olive oil to the chickpeas, along with the finely chopped tomatoes and the chopped parsley. Season with salt and pepper. Peel the cucumber and cut it into thin ribbons with a vegetable peeler. Season with salt and pepper, then sprinkle with sesame seeds. Serve the caramelized tempeh with the rice and the fresh salads.
-
-## Tips
-
-- It is worth marinating the tempeh the night before for even deeper flavours.
-- If you have no black rice, brown rice or wild rice works too.
+6. It is worth marinating the tempeh the night before for even deeper flavours.
+7. If you have no black rice, brown rice or wild rice works too.

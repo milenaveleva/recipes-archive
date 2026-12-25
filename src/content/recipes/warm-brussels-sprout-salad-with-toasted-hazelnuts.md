@@ -191,7 +191,4 @@ createdAt: "2026-12-22"
 1. Toast the hazelnuts in a dry frying pan until fragrant and golden. Tip onto a plate, leave to cool, then chop roughly with a knife. If your hazelnuts still have their skins, rub them off in a tea towel after toasting.
 2. Trim the Brussels sprouts, halve them lengthwise and slice into very thin strips. In the same pan heat 1 tbsp olive oil and add the sprouts. Fry over high heat for 1–2 minutes, until tender but still crunchy.
 3. Pour in the apple juice and vinegar and keep stirring until the liquid evaporates and leaves a thick glaze on the sprouts. Take off the heat and season with salt and pepper. Divide between plates, then put the hazelnuts back in the pan with the remaining olive oil, warm them briefly and scatter over the sprouts. Serve warm.
-
-## Tips
-
-- Do not overcook the sprouts: they are best when they keep their bright green colour and a slight crunch.
+4. Do not overcook the sprouts: they are best when they keep their bright green colour and a slight crunch.

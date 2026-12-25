@@ -212,7 +212,4 @@ createdAt: "2026-12-22"
 2. Put the frozen fruit in a blender with the Greek yogurt and blend until creamy. If it is too thick, add a little unsweetened oat milk.
 3. Pour the smoothie into bowls and decorate with the remaining fresh banana slices, physalis, raspberries, blueberries, roughly chopped hazelnuts, pistachios and fresh mint leaves.
 4. Serve and eat straight away, while cool and creamy.
-
-## Tips
-
-- For an even creamier texture, freeze ripe, brown-speckled bananas.
+5. For an even creamier texture, freeze ripe, brown-speckled bananas.

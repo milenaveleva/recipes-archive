@@ -250,7 +250,4 @@ createdAt: "2026-11-29"
 3. Stir the soy sauce, honey and water together until the honey dissolves, then add the garlic, chillies, green onion, sesame seeds and sesame oil.
 4. Put the eggs in a container just large enough to hold them, pour over the marinade, cover and refrigerate for at least 4 hours, ideally overnight.
 5. Serve the eggs halved over rice with a spoonful of the marinade and its aromatics.
-
-## Tips
-
-- Keep the eggs in the marinade in the fridge for up to 3 days.
+6. Keep the eggs in the marinade in the fridge for up to 3 days.

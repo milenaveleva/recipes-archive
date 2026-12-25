@@ -249,8 +249,5 @@ updatedAt: "2026-12-22"
 3. In another bowl, mix the oats with the cinnamon and the cardamom if using, then pour in the honey and stir until all the oats are sticky.
 4. Scatter the oat mixture over the berries and bake for 40–45 minutes, until the fruit bubbles up at the sides and the top is browned. Let it rest for at least 15 minutes; serve warm or at room temperature.
 5. For the banana ice cream, blend the frozen banana with the water until smooth and thick, stopping to scrape down the sides and adding a few more drops of liquid only if needed. A food processor can do it with no liquid at all. Serve at once, or freeze for about 2 hours for a firmer scoop.
-
-## Tips
-
-- Strawberries, raspberries or blackberries can replace the wild blueberries; hull strawberries first.
-- Orange juice can stand in for the water in the banana ice cream.
+6. Strawberries, raspberries or blackberries can replace the wild blueberries; hull strawberries first.
+7. Orange juice can stand in for the water in the banana ice cream.

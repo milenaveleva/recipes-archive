@@ -212,8 +212,5 @@ createdAt: "2026-12-22"
 5. With the mixer on low, pour in the cocoa paste, then add the almond mixture and beat just until combined.
 6. Pour into the tin and bake for 40–45 minutes. The edges should be firm while the middle still looks slightly damp; a skewer will come out with a few sticky crumbs.
 7. Leave in the tin on a rack for 10 minutes, then serve warm or cool with the raspberries.
-
-## Tips
-
-- A spoonful of plain yoghurt alongside balances the sweetness.
-- For a nut-free cake, leave out the almond flour and use 125 g brown rice flour.
+8. A spoonful of plain yoghurt alongside balances the sweetness.
+9. For a nut-free cake, leave out the almond flour and use 125 g brown rice flour.

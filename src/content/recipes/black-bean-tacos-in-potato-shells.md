@@ -345,8 +345,5 @@ updatedAt: "2026-12-22"
 6. Warm the beans with the garlic powder, onion powder, chipotle, tomato paste and lime juice in a small pan over medium-low heat for 3–5 minutes, adding a splash of water if they stick.
 7. For the salsa, stir together the tomato, onion, cilantro, lime juice, garlic, chili and cumin.
 8. Fill the shells with bell pepper, beans and salsa, scatter over cilantro and spring onion, and eat straight away.
-
-## Tips
-
-- Choose a tomato paste made only from tomatoes.
-- Any colour of bell pepper works.
+9. Choose a tomato paste made only from tomatoes.
+10. Any colour of bell pepper works.

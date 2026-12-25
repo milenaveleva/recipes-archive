@@ -223,7 +223,4 @@ createdAt: "2026-12-22"
 2. Line a tray with baking paper, spread the pumpkin cubes on it, salt them and drizzle with the olive oil. Toss well. Add the fresh herbs and the whole garlic cloves (they can stay in their skins), then roast in an oven preheated to 200 °C for about 45–60 minutes, until the pumpkin is completely soft.
 3. Remove the herbs. Squeeze the roasted garlic out of its skins and put it in a blender with the pumpkin. Add the hot vegetable stock and blend until silky. Pour into a saucepan, bring to the boil, then take off the heat. Stir in the cream and season with freshly grated nutmeg, salt and pepper.
 4. To serve, garnish with a little cream, olive oil, pumpkin seed oil or a few reserved roasted pumpkin cubes.
-
-## Tips
-
-- Toasted pumpkin seeds scattered on top make it even better.
+5. Toasted pumpkin seeds scattered on top make it even better.

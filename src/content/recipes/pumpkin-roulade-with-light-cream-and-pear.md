@@ -265,7 +265,4 @@ createdAt: "2026-12-22"
 5. For the cream, whisk the cream cheese, plant cream and honey together until smooth.
 6. For the fruit filling, peel and core the pears and cook them with the vanilla and lemon juice until soft. Leave to cool.
 7. Turn the sponge over and remove the tea towel. Spread the cream over the whole surface, then distribute the pear filling on top. Roll it up from the long side, wrap in cling film and chill in the fridge for a few hours. Cut into 11 slices.
-
-## Tips
-
-- You can replace the hazelnuts with other nuts, such as walnuts or almonds.
+8. You can replace the hazelnuts with other nuts, such as walnuts or almonds.

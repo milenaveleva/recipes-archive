@@ -268,8 +268,5 @@ createdAt: "2026-12-22"
 5. Divide the dough into 6–8 equal balls. Press each into a flat round in your palm, place 1–1.5 tablespoons of the bean filling in the centre, fold the edges over and seal well. Shape into flattish ovals.
 6. Heat a dry or very lightly oiled cast-iron pan over medium heat, using the remaining olive oil. Cook the tlacoyos for 3–4 minutes on each side, until both sides have a nice golden, crisp crust and the dough is cooked through.
 7. Cut the tomatoes into small cubes and mix with the finely chopped fresh coriander, a little salt and the freshly squeezed lime juice. Pile the fresh salsa onto the hot tlacoyos, drizzle with the silky sour cream and sprinkle with crumbled feta. Serve hot straight away.
-
-## Tips
-
-- Tlacoyos are traditionally cooked on a comal (a dry cast-iron griddle) with no fat or very little oil, so they stay crisp outside and soft and juicy inside.
-- For an even spicier Mexican experience, top with sliced fresh jalapeño or a few drops of hot chilli sauce.
+8. Tlacoyos are traditionally cooked on a comal (a dry cast-iron griddle) with no fat or very little oil, so they stay crisp outside and soft and juicy inside.
+9. For an even spicier Mexican experience, top with sliced fresh jalapeño or a few drops of hot chilli sauce.

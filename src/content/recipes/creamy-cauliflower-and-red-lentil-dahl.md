@@ -298,8 +298,5 @@ createdAt: "2026-12-22"
 5. Lower the heat, half-cover the pot and simmer gently for 20–25 minutes, stirring now and then, until the lentils are silky and thick and the cauliflower is tender.
 6. While the dahl simmers, cook the brown basmati rice in twice its volume of lightly salted water for 30–35 minutes, then leave it covered for a few minutes.
 7. Spoon the hot cauliflower dahl into deep plates next to the rice. Sprinkle with freshly chopped coriander and serve with lime wedges.
-
-## Tips
-
-- If you like heat, fry a thinly sliced fresh chilli with the onion.
-- The spices soak into the lentils even more by the next day, so it is perfect for meal prep.
+8. If you like heat, fry a thinly sliced fresh chilli with the onion.
+9. The spices soak into the lentils even more by the next day, so it is perfect for meal prep.

@@ -244,8 +244,5 @@ createdAt: "2026-12-22"
 5. In a small bowl, whisk the remaining 2 tablespoons olive oil with the juice and grated zest of the lemon and the remaining salt and pepper.
 6. In a large salad bowl, toss the warm bulgur with the honey-roasted carrots, the fresh rocket and the lemon dressing.
 7. To serve, spoon the soft ricotta on top and sprinkle with the toasted pumpkin seeds. It is best served warm.
-
-## Tips
-
-- Try adding parsnip or sweet potato alongside the carrots; they caramelise beautifully in the oven too.
-- For a sharper finish, drizzle a little balsamic reduction or lemony olive oil over the ricotta.
+8. Try adding parsnip or sweet potato alongside the carrots; they caramelise beautifully in the oven too.
+9. For a sharper finish, drizzle a little balsamic reduction or lemony olive oil over the ricotta.

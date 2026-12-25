@@ -190,8 +190,5 @@ createdAt: "2026-12-22"
 2. Drain the peas, reserving 80 ml of the cooking water. Pour the reserved water into a blender.
 3. Add the cooked peas, the remaining honey, the tahini, olive oil, lemon juice and salt. Blend for 2 minutes until completely silky and creamy.
 4. For an even finer result, press the purée through a fine sieve. To serve, garnish with a few whole peas and a few drops of olive oil.
-
-## Tips
-
-- You will need a powerful blender for a perfectly smooth texture.
-- To serve it as a dip, offer toasted whole-wheat pita or fresh vegetable sticks alongside.
+5. You will need a powerful blender for a perfectly smooth texture.
+6. To serve it as a dip, offer toasted whole-wheat pita or fresh vegetable sticks alongside.

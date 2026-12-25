@@ -184,7 +184,4 @@ createdAt: "2026-12-22"
 
 1. Warm the almond milk in a small saucepan over a medium heat until it just begins to steam, then take it off the heat.
 2. Add the cocoa, tahini, honey, vanilla, cinnamon and salt and whisk hard until smooth and frothy, or blitz with a stick blender. Pour into a mug.
-
-## Tips
-
-- Swap the cinnamon for ½ tsp rose water or ¼ tsp ground cardamom for a different flavour.
+3. Swap the cinnamon for ½ tsp rose water or ¼ tsp ground cardamom for a different flavour.

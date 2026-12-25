@@ -262,7 +262,4 @@ createdAt: "2026-12-22"
 4. Stir in the lentils and bay leaves, then pour in the hot vegetable broth. Bring to the boil, cover and simmer over low heat for about 20 minutes, until the lentils are half cooked.
 5. Add the diced apple, the apple cider vinegar, the freshly ground black pepper and the rest of the salt. Cover and cook for another 10–12 minutes until everything is tender, creamy and saucy. Top up with a little hot broth or water if it gets too dry.
 6. Remove the bay leaves before serving. Ladle the hot ragout into deep plates and top each with a generous spoonful of cool plant-based sour cream. It is best with fresh whole-grain sourdough bread.
-
-## Tips
-
-- It tastes even better the next day, once the apple, cabbage and spiced lentils have melded in the fridge.
+7. It tastes even better the next day, once the apple, cabbage and spiced lentils have melded in the fridge.

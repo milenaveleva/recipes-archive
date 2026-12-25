@@ -242,8 +242,5 @@ createdAt: "2026-12-22"
 1. Boil the edamame for about 5 minutes (or as the packet directs), then drain and cool under cold running water.
 2. Shake the lime juice, sesame oil, soy sauce, honey and grated ginger together in a jar.
 3. Put the edamame, broccoli, avocado, carrot, sesame seeds and spring onion greens in a salad bowl, toss with half the dressing and serve the rest alongside.
-
-## Tips
-
-- It makes 4 side portions or 2 lunch-sized bowls; a few cups of cooked quinoa stretch it into 4 lunches.
-- Chopped salted cashews add crunch when FODMAPs are not a concern.
+4. It makes 4 side portions or 2 lunch-sized bowls; a few cups of cooked quinoa stretch it into 4 lunches.
+5. Chopped salted cashews add crunch when FODMAPs are not a concern.

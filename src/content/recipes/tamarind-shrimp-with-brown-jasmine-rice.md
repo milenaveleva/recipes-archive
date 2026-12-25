@@ -236,7 +236,4 @@ createdAt: "2026-12-22"
 3. Heat the oil in a wok or large frying pan. Add the finely chopped garlic, ginger and chilli and the kaffir lime leaves and fry briefly until fragrant.
 4. Add the shrimp, pour over the tamarind sauce and toss well. Cook for a few minutes until the shrimp are cooked through and the sauce coats them nicely.
 5. Serve hot with the steamed rice.
-
-## Tips
-
-- For an even more intense flavour, sprinkle with fresh coriander or spring onion before serving.
+6. For an even more intense flavour, sprinkle with fresh coriander or spring onion before serving.

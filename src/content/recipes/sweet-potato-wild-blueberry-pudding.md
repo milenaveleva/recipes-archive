@@ -193,7 +193,4 @@ updatedAt: "2026-12-22"
 1. Steam the sweet potato in a covered steamer over boiling water for 10–15 minutes until a fork slides in easily.
 2. Transfer it to a blender with the blueberry powder, honey, water and cinnamon, if using, and blend until smooth, scraping down the sides and adding more water as needed.
 3. Serve warm with a spoonful of coconut whipped cream, or chill until needed.
-
-## Tips
-
-- ¼ tsp vanilla powder can replace the cinnamon.
+4. ¼ tsp vanilla powder can replace the cinnamon.

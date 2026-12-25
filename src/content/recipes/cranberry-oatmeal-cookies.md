@@ -213,7 +213,4 @@ updatedAt: "2026-12-22"
 3. Add the applesauce, honey and orange zest and stir until a dough forms, then fold in the cranberries.
 4. Drop rounded spoonfuls onto the tray with space between them and press each one down a little, as they barely spread.
 5. Bake for 10–12 minutes until golden at the edges. Cool on the tray for a few minutes, then on a rack. They keep for up to 3 days airtight.
-
-## Tips
-
-- Swap the cinnamon for ¼ tsp nutmeg, or use both.
+6. Swap the cinnamon for ¼ tsp nutmeg, or use both.

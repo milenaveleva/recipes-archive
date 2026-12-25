@@ -166,7 +166,4 @@ createdAt: "2026-12-22"
 1. Wash the fruit (strawberries, blueberries, raspberries) well and put it in a blender. Add the fresh basil leaves.
 2. Pour in the cold unsweetened almond milk.
 3. Blend until creamy. Pour into a glass and top with fresh mint leaves for extra freshness. Serve straight away.
-
-## Tips
-
-- For a creamier, colder smoothie, use frozen berries.
+4. For a creamier, colder smoothie, use frozen berries.

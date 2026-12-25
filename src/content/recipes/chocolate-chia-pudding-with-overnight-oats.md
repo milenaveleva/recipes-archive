@@ -180,7 +180,4 @@ createdAt: "2026-12-22"
 1. Set out two small bowls. In one, mix the oats with 70 ml of the oat milk and the banana, mashed well with a fork. In the other, stir the remaining 50 ml oat milk with the chia seeds and the cocoa powder.
 2. Layer a tall glass of about 200 ml: first the oat mixture, then half the raspberries, and finally pour the chocolate chia pudding on top.
 3. Top with the remaining raspberries and chill for at least 8 hours (or overnight) so everything comes together and softens.
-
-## Tips
-
-- For a sweeter version, add a little honey, though the ripe banana already sweetens it naturally.
+4. For a sweeter version, add a little honey, though the ripe banana already sweetens it naturally.

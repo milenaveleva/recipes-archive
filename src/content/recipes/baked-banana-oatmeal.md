@@ -207,7 +207,4 @@ createdAt: "2026-12-22"
 3. Fold in the oats and the baking powder until evenly combined.
 4. Pour the mixture into a small baking dish lined with baking paper and sprinkle the top with the chopped dark chocolate.
 5. Bake in an oven preheated to 180 °C for about 25 minutes until golden on top and set.
-
-## Tips
-
-- For a school snack: once completely cool, cut into squares or slices and pack in a lunchbox. It stays fresh and soft in the fridge for 3 days.
+6. For a school snack: once completely cool, cut into squares or slices and pack in a lunchbox. It stays fresh and soft in the fridge for 3 days.

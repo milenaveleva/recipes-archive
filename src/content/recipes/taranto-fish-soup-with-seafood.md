@@ -249,7 +249,4 @@ createdAt: "2026-12-22"
 1. Rinse and clean the fish and cut it into smaller pieces. Heat the olive oil in a pan with the whole garlic clove, add the chopped parsley and basil, then add the fish pieces and the prawns.
 2. Pour in enough water to half cover the seafood and leave to simmer for a few minutes. Remove the garlic, add the quartered cherry tomatoes, the passata and the mussels. Pour in enough water to almost cover everything and simmer for another 5 minutes.
 3. Serve piping hot in deep bowls, with toasted bread.
-
-## Tips
-
-- For serving, use whole-wheat sourdough bread toasted golden in a little olive oil.
+4. For serving, use whole-wheat sourdough bread toasted golden in a little olive oil.

@@ -376,7 +376,4 @@ updatedAt: "2026-12-22"
 6. Stir in the crushed tomatoes, tomato paste, basil, oregano, honey, chili flakes and salt and simmer uncovered for 5–7 minutes until slightly thickened.
 7. Boil the spaghetti in plenty of water until al dente and drain.
 8. Turn the bean balls through the sauce, then pile the spaghetti into bowls and top with the bean balls, sauce and torn basil.
-
-## Tips
-
-- Chopped parsley works in place of basil.
+9. Chopped parsley works in place of basil.

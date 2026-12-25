@@ -248,8 +248,5 @@ createdAt: "2026-12-22"
 5. Add the garlic, thyme and the remaining olive oil and fry for 1 more minute, taking care the garlic does not burn.
 6. Tip the hot drained tagliatelle straight into the pan with the parsley root. Add about 100 ml of the starchy water, two-thirds of the Parmesan, the chopped parsley, lemon zest and the teaspoon of lemon juice. Toss over medium heat for 1 minute, shaking the pan, until it comes together into a silky, glossy sauce.
 7. Serve in deep plates, topped with the toasted hazelnuts, the remaining Parmesan and freshly ground black pepper. Serve at once, piping hot.
-
-## Tips
-
-- Parsley root caramelises beautifully as it heats: do not rush the frying, as the golden crust over medium heat gives the dish its deep, sweet-earthy flavour.
-- Tossing the starchy pasta water with the olive oil and Parmesan creates a creamy coating without any cream.
+8. Parsley root caramelises beautifully as it heats: do not rush the frying, as the golden crust over medium heat gives the dish its deep, sweet-earthy flavour.
+9. Tossing the starchy pasta water with the olive oil and Parmesan creates a creamy coating without any cream.

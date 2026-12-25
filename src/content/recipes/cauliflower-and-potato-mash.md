@@ -193,8 +193,5 @@ updatedAt: "2026-12-22"
 1. Steam the potatoes and cauliflower in a covered basket over boiling water for 15–20 minutes until both are very soft.
 2. Tip them into a large bowl, add the garlic and onion powder and mash or blend until smooth.
 3. Serve topped with chives and paprika.
-
-## Tips
-
-- Leave the potatoes unpeeled for a more rustic mash.
-- Parsley or spring onion can replace the chives.
+4. Leave the potatoes unpeeled for a more rustic mash.
+5. Parsley or spring onion can replace the chives.

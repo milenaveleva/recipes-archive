@@ -259,8 +259,5 @@ createdAt: "2026-12-22"
 4. Transfer to an ovenproof dish, scatter with pickled cucumbers cut into strips and, if you like, jalapeño rings, and grate the vegan cheese over the top.
 5. Bake in an oven preheated to 200°C until nicely browned.
 6. Serve with the salad and spring onions.
-
-## Tips
-
-- It works with any meat substitute or with tofu too, and you can add fresh garlic to the marinade.
-- A vegan garlic yogurt dip goes well with it; dress the salad with a little extra virgin olive oil and lemon or lime juice.
+7. It works with any meat substitute or with tofu too, and you can add fresh garlic to the marinade.
+8. A vegan garlic yogurt dip goes well with it; dress the salad with a little extra virgin olive oil and lemon or lime juice.

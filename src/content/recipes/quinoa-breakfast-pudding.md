@@ -190,8 +190,5 @@ createdAt: "2026-12-22"
 1. Stir the quinoa flakes, oat milk, ground linseed, sunflower seeds, almond flour and honey together in a bowl until evenly mixed.
 2. Cover and leave in the fridge overnight.
 3. Spoon into two bowls in the morning and top with the passion fruit pulp.
-
-## Tips
-
-- Raspberries, strawberries, blueberries or kiwi fruit work as the topping too.
-- Ready-mixed LSA (ground linseed, sunflower seeds and almonds) can be used as one 12 g spoonful.
+4. Raspberries, strawberries, blueberries or kiwi fruit work as the topping too.
+5. Ready-mixed LSA (ground linseed, sunflower seeds and almonds) can be used as one 12 g spoonful.

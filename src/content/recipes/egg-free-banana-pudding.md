@@ -190,7 +190,4 @@ createdAt: "2026-12-22"
 1. Have a large saucepan ready. Peel the bananas and put them in the pan with 200 ml oat milk, the vanilla extract and a pinch of turmeric. Blend completely smooth with a stick blender, then slowly bring to the boil over medium heat.
 2. Meanwhile, whisk the cornstarch into the remaining 50 ml oat milk until there are no lumps. As soon as the mixture in the pan starts to boil, lower the heat and pour in the cornstarch mixture and the honey. Cook, stirring constantly, until the pudding thickens (about 1–2 minutes).
 3. Pour the pudding into glasses or small bowls. Chill in the fridge for at least 1 hour before serving. Sprinkle with cinnamon or cocoa powder to taste.
-
-## Tips
-
-- Make the pudding even more special by topping it with fresh banana slices or chopped nuts when serving.
+4. Make the pudding even more special by topping it with fresh banana slices or chopped nuts when serving.

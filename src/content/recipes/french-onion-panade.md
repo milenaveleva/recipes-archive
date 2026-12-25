@@ -279,8 +279,5 @@ createdAt: "2026-12-22"
 7. Carefully ladle the warm yolk and stock mixture into the layered dish so the toasted bread soaks it up well. Leave it to stand on the counter for 5–10 minutes so the bread absorbs the rich liquid.
 8. Preheat the oven to 180 °C (fan). Bake the dish for 30–35 minutes, until the soup thickens and the cheese on top is golden and bubbling. For an extra crisp cheese crust, switch on the grill for the last 3 minutes.
 9. Take it out of the oven and leave it to rest for 5 minutes, then garnish with fresh thyme and serve hot in deep plates.
-
-## Tips
-
-- One- or two-day-old sourdough is best for panade: its dense crumb soaks up the flavoursome liquid perfectly without turning mushy.
-- Gruyère's nutty, deep flavour is key to a French panade, but Comté or a good Emmental work very well too.
+10. One- or two-day-old sourdough is best for panade: its dense crumb soaks up the flavoursome liquid perfectly without turning mushy.
+11. Gruyère's nutty, deep flavour is key to a French panade, but Comté or a good Emmental work very well too.

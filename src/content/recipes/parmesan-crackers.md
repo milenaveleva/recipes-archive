@@ -175,7 +175,4 @@ createdAt: "2026-12-22"
 2. If the dough seems too dry, add 1 tablespoon of cold water and knead it together quickly. Shape it into a ball, wrap it in cling film and rest it in the fridge for at least 30 minutes.
 3. Preheat the oven to 180°C. Roll the chilled dough out on a floured surface to about 3-4 mm thick. Cut out about 30 crackers with a cutter of any shape and place them carefully on a baking tray lined with baking paper.
 4. Bake in the preheated oven for 10-12 minutes, until the edges are golden. Leave them to cool completely on the tray so they become really crisp.
-
-## Tips
-
-- Sprinkle the crackers with sesame or poppy seeds before baking for variety.
+5. Sprinkle the crackers with sesame or poppy seeds before baking for variety.

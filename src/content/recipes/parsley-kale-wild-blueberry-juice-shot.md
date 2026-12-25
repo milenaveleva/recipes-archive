@@ -183,8 +183,5 @@ updatedAt: "2026-12-22"
 
 1. Feed the ginger, garlic, wild blueberries, lemon, parsley and kale through a juicer one after another.
 2. Pour into a small glass and drink straight away.
-
-## Tips
-
-- A cup of chopped watermelon rind can go through the juicer with the rest for a milder shot.
-- 2 tsp pure wild blueberry juice or powder can replace the berries; stir it into the finished juice.
+3. A cup of chopped watermelon rind can go through the juicer with the rest for a milder shot.
+4. 2 tsp pure wild blueberry juice or powder can replace the berries; stir it into the finished juice.

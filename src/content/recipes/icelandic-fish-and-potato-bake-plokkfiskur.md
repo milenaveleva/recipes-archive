@@ -253,7 +253,4 @@ createdAt: "2026-12-22"
 2. While the potatoes and cod cook, heat the canola oil and the olive oil in a large frying pan over medium heat. Add the sliced onions and cook for 4-5 minutes. Pour in the plant-based cooking cream and add the dried thyme, the dill, the ground caraway, the salt and the pepper. Stir and simmer the sauce for 3-4 minutes over medium heat, then take it off the heat.
 3. Preheat the oven to 200°C and have a baking dish ready (about 23 x 27 cm). When the potatoes and cod are cooked, drain them and add them to the sauce in the pan. Mash everything roughly with a fork (it should not be a smooth purée). Spread the mixture in the baking dish. Grate the edam and sprinkle it over the top. Bake for 20-25 minutes until the cheese is golden brown.
 4. Take it out of the oven, divide into two portions and serve warm.
-
-## Tips
-
-- Serve with fresh rye bread for the true Icelandic experience.
+5. Serve with fresh rye bread for the true Icelandic experience.

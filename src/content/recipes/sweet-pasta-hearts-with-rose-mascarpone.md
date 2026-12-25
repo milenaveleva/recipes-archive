@@ -232,7 +232,4 @@ createdAt: "2026-12-22"
 4. Cook the hearts in lightly salted water with a drop of oil. Once they float to the surface, cook them for another 1–2 minutes, then drain.
 5. In a bowl, beat the mascarpone with the honey, rose water and lemon zest until smooth.
 6. Serve the cooked pasta hearts with the cream, decorated with edible flowers and crushed freeze-dried raspberries.
-
-## Tips
-
-- The more beetroot juice you add, the deeper the pink of the dough.
+7. The more beetroot juice you add, the deeper the pink of the dough.

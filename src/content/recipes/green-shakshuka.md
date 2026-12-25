@@ -283,7 +283,4 @@ createdAt: "2026-12-22"
 2. Heat the rapeseed oil in a large frying pan, add the onion and leek and cook over medium heat for 3-4 minutes. Add the garlic and fry for another minute. Then stir in the coarsely blended peas, the squeezed-out zucchini and the cabbage, and cook over medium heat for 2-3 minutes. Add the baby spinach and wilt it for another 1-2 minutes.
 3. Season with salt and pepper, then turn the heat down. Make 4 wells in the vegetable base and crack an egg into each. Crumble the white cheese over the top, cover the pan and cook for 4-6 minutes until the eggs are done to your liking. Meanwhile, finely chop the parsley.
 4. Take the pan off the heat, sprinkle with the fresh parsley and serve with the sourdough slices.
-
-## Tips
-
-- For an even creamier result, add a little Greek yogurt or avocado slices when serving.
+5. For an even creamier result, add a little Greek yogurt or avocado slices when serving.

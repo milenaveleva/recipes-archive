@@ -232,7 +232,4 @@ createdAt: "2026-12-22"
 2. Peel the peaches, halve them and place them on the tray cut side up. In a small bowl, mix the ground almonds with the oats, half the honey (20 g), the olive oil, cinnamon and baking powder. Divide the crumbly mixture over the peaches. Put the tray in the oven and bake for 20-25 minutes at 170-180 °C until the crumble is golden.
 3. Meanwhile, make the sauce: in a small saucepan, whisk the oat milk with the cornstarch, the vanilla extract and the remaining honey (20 g). Heat over low to medium heat for 3-5 minutes, stirring constantly, until the sauce thickens. Divide the custard among 4 small bowls.
 4. When the peaches are baked, set them on top of the vanilla sauce in the bowls and serve immediately, garnished with fresh mint.
-
-## Tips
-
-- Garnish the peaches with fresh mint just before serving for an even fresher taste.
+5. Garnish the peaches with fresh mint just before serving for an even fresher taste.

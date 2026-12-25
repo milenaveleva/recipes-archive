@@ -194,7 +194,4 @@ updatedAt: "2026-12-22"
 4. Roll rounded tablespoons of dough into balls, set them on the tray and flatten them slightly. Press a hollow into the centre of each with your thumb or the back of a teaspoon.
 5. Fill each hollow with a little jam.
 6. Bake for 12–14 minutes, until the edges are just turning golden. Cool for a few minutes on the tray before eating.
-
-## Tips
-
-- To make the jam yourself, simmer 75 g mixed berries with 1 tsp tapioca or arrowroot starch and 2 tbsp honey, stirring, until thick, then let it cool.
+7. To make the jam yourself, simmer 75 g mixed berries with 1 tsp tapioca or arrowroot starch and 2 tbsp honey, stirring, until thick, then let it cool.

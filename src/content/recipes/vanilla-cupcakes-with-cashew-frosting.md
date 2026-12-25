@@ -311,8 +311,5 @@ updatedAt: "2026-12-22"
 6. For the frosting, drain the cashews and blend them with the coconut cream, olive oil, honey, lemon juice and vanilla until perfectly smooth, scraping down the sides and adding a splash more coconut cream if the blender needs it.
 7. Leave plain, or blend in the pitaya powder for a pink frosting. Chill for at least 4 hours, ideally overnight, to firm up.
 8. Pipe the frosting onto the cupcakes and top with the berries. Keep leftovers in the fridge.
-
-## Tips
-
-- Turmeric gives a yellow frosting; split the batch in three for plain, pink and yellow.
-- Blueberries or diced mango work as well as raspberries.
+9. Turmeric gives a yellow frosting; split the batch in three for plain, pink and yellow.
+10. Blueberries or diced mango work as well as raspberries.

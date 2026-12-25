@@ -140,7 +140,4 @@ createdAt: "2026-12-22"
 2. Put the honey and the yuzu juice in a mug or heatproof glass.
 3. Pour the hot water over them and stir well until the honey has completely dissolved.
 4. Garnish with a fresh slice of lemon and enjoy hot.
-
-## Tips
-
-- For a stronger flavour, add a little freshly grated ginger.
+5. For a stronger flavour, add a little freshly grated ginger.

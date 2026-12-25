@@ -188,7 +188,4 @@ createdAt: "2026-12-22"
 1. Allow about two pieces of fresh seasonal fruit per person. Wash and peel the fruit, then cut it into bite-sized pieces.
 2. Put the fruit in a bowl and drizzle with freshly squeezed lemon juice so it keeps its colour. Drizzle with honey to taste.
 3. Finally, sprinkle the salad with the roughly chopped walnuts and hazelnuts for crunch. Serve fresh.
-
-## Tips
-
-- Liven up the salad with a little fresh mint or a pinch of cinnamon.
+4. Liven up the salad with a little fresh mint or a pinch of cinnamon.

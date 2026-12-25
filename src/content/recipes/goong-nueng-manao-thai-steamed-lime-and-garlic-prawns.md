@@ -232,8 +232,5 @@ createdAt: "2026-12-22"
 6. Set the plate on a rack in a steamer over boiling water, or in a covered deep pan, and steam covered over medium-high heat for exactly 4–6 minutes, until the prawns turn pink and tender. Take care not to overcook them.
 7. Carefully lift the hot plate out of the steamer and pour over the reserved fresh dressing along with the juices gathered during steaming.
 8. Sprinkle generously with the remaining coriander and serve straight away with the hot jasmine rice.
-
-## Tips
-
-- Prawns cook very quickly: as soon as they turn pink and curl into a C shape, take them off the steam so they stay juicy and tender.
-- For a milder dish, remove the chillies' seeds and membranes before chopping.
+9. Prawns cook very quickly: as soon as they turn pink and curl into a C shape, take them off the steam so they stay juicy and tender.
+10. For a milder dish, remove the chillies' seeds and membranes before chopping.

@@ -286,8 +286,5 @@ createdAt: "2026-12-22"
 4. For the dressing, whisk the tahini until smooth with the freshly squeezed lemon juice, the crushed garlic, the remaining ground cumin, the remaining 2 tablespoons olive oil and a pinch of salt. Gradually whisk in 2–3 tablespoons cold water until you have a pale, velvety, creamy dressing.
 5. In a large mixing bowl, gently toss the lukewarm lentils, the golden mushrooms, the sliced red onion and most of the parsley and mint. Stir in 2–3 tablespoons of the tahini dressing so the still-warm lentils soak up the flavours.
 6. Arrange the lentil salad on wide plates, drizzle generously with the rest of the tahini dressing, then top with the toasted walnuts, the ruby pomegranate seeds and the remaining herbs. Serve straight away, warm or at room temperature.
-
-## Tips
-
-- Never overcook the lentils: the perfect salad needs al dente, pleasantly firm lentils that keep their shape in the tahini dressing.
-- Fry the mushrooms in a hot pan without crowding it, so they do not release liquid but caramelise and take on a deep umami flavour.
+7. Never overcook the lentils: the perfect salad needs al dente, pleasantly firm lentils that keep their shape in the tahini dressing.
+8. Fry the mushrooms in a hot pan without crowding it, so they do not release liquid but caramelise and take on a deep umami flavour.

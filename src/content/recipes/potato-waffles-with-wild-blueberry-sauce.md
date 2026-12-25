@@ -179,7 +179,4 @@ updatedAt: "2026-12-22"
 3. Heat a nonstick waffle iron on high. Spread enough mash over the plate to cover it, close the lid and cook for 10–15 minutes until crisp. Repeat with the rest.
 4. Meanwhile, stir the blueberries, honey, vanilla and arrowroot together in a small saucepan and cook over medium-high heat, stirring often, until thick.
 5. Serve the waffles hot with the sauce spooned over.
-
-## Tips
-
-- ½ tsp pure vanilla powder can replace the extract.
+6. ½ tsp pure vanilla powder can replace the extract.

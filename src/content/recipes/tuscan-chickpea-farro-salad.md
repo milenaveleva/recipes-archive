@@ -241,8 +241,5 @@ createdAt: "2026-11-14"
 7. **Assembly and serving:** In a large salad bowl, toss the lukewarm farro with the drained sun-dried tomatoes cut into strips and the fresh rocket.
 8. Drizzle with the aromatic lemon-garlic olive oil dressing and mix thoroughly so it coats every grain.
 9. Before serving, sprinkle the crispy roasted chickpeas and toasted pine nuts over the salad and crown it with freshly shaved aged pecorino.
-
-## Tips
-
-- The chickpeas get truly crispy if you dry them thoroughly with a kitchen towel or paper towel before roasting.
-- The salad is excellent lukewarm and cold, and the flavours blend even better the next day, so it's a great choice for a packed office lunch.
+10. The chickpeas get truly crispy if you dry them thoroughly with a kitchen towel or paper towel before roasting.
+11. The salad is excellent lukewarm and cold, and the flavours blend even better the next day, so it's a great choice for a packed office lunch.

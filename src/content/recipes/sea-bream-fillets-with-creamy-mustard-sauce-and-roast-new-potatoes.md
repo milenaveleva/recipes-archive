@@ -227,7 +227,4 @@ createdAt: "2026-12-22"
 2. For the sauce, soften the finely chopped onion in 2 tablespoons of the sunflower oil until translucent, then fry until golden. Pour in the cooking cream, stir in the Dijon mustard and season with salt. Simmer over low heat, stirring now and then, for about 10 minutes until thickened. For a smoother texture, pass the sauce through a sieve, then stir in the plain mustard.
 3. Rinse the fish fillets, pat them dry and salt both sides. Heat the remaining oil in a frying pan. Fry the fish skin side down first and drizzle with the lemon juice. After about 3 minutes, carefully turn the fillets and fry the other side for another 3 minutes, until the flesh is cooked through and the skin is crisp.
 4. To serve, place the fish on the plate, spoon the creamy mustard sauce around it and serve the roast potatoes alongside. Garnish with fresh radish sprouts.
-
-## Tips
-
-- A little fresh dill or tarragon makes the sauce even more special.
+5. A little fresh dill or tarragon makes the sauce even more special.

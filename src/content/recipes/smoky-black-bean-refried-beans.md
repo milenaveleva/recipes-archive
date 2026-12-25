@@ -181,7 +181,4 @@ updatedAt: "2026-12-22"
 1. Soak the beans overnight in plenty of cold water, then drain, cover with fresh water and simmer for 1–1½ hours until tender. Drain.
 2. Heat a non-stick skillet over medium-high heat and cook the onion and garlic for 3–5 minutes until the onion turns translucent, adding a spoonful of water if they start to catch.
 3. Take the pan off the heat, add the beans, cumin, chipotle and water and mash to a smooth, even purée. A blender gives an even smoother result.
-
-## Tips
-
-- Pinto beans work the same way.
+4. Pinto beans work the same way.

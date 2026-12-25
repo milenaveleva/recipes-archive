@@ -194,7 +194,4 @@ createdAt: "2026-11-29"
 1. Warm the olive oil in a frying pan over medium heat and cook the onion for about 4 minutes, until soft. Add the garlic for another minute.
 2. Crumble the tofu into a food processor and add the onion and garlic, lemon juice, nutritional yeast, miso and salt.
 3. Pulse until creamy but still with a little texture, like ricotta. Taste and adjust the salt and lemon.
-
-## Tips
-
-- Use it anywhere you would use ricotta: in lasagne, stuffed pasta shells or on toast.
+4. Use it anywhere you would use ricotta: in lasagne, stuffed pasta shells or on toast.

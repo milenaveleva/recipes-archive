@@ -216,7 +216,4 @@ updatedAt: "2026-12-22"
 1. Blend the spinach with the water until no flecks remain.
 2. Add the frozen and fresh bananas, kiwis, lime juice and barley grass powder and blend until thick and smooth, adding a splash more water only if the blender stalls.
 3. Spoon into bowls and top with banana and kiwi slices and a sprinkle of coconut.
-
-## Tips
-
-- Any fresh fruit you like works as a topping.
+4. Any fresh fruit you like works as a topping.

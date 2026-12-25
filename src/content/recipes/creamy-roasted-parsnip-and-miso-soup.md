@@ -223,8 +223,5 @@ createdAt: "2026-12-22"
 3. Put the parsnips in a high-speed blender with the water, hemp seeds, ginger and sesame oil and run it on the hot-soup setting, or on high for 4–5 minutes, until smooth and steaming.
 4. Add the miso and rice vinegar and blend for one more minute. Season with salt and loosen with a little water if you like it thinner.
 5. Ladle into bowls and top with the sliced spring onion greens and a few drops of sesame oil.
-
-## Tips
-
-- Leftovers keep in a sealed container in the fridge for 3 days; reheat gently with a splash of water, stirring so it does not catch.
-- Homemade hemp milk can stand in for the water and hemp seeds, at the same 750 ml.
+6. Leftovers keep in a sealed container in the fridge for 3 days; reheat gently with a splash of water, stirring so it does not catch.
+7. Homemade hemp milk can stand in for the water and hemp seeds, at the same 750 ml.

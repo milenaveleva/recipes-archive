@@ -230,7 +230,4 @@ createdAt: "2026-12-22"
 3. Lay a nori sheet shiny side down on a piece of cling film. Put a portion of rice in the middle of the sheet, then layer the other ingredients on top: the sliced cucumber, the marinated tofu and the braised red cabbage.
 4. Make a quick sauce from the Greek yogurt, sriracha and sesame oil, and drizzle it over the filling. Finally cover with another portion of rice.
 5. Fold the corners of the nori towards the middle like an envelope, then wrap the sandwich tightly in the cling film and shape it. Chill briefly before serving, then cut in half with a sharp knife.
-
-## Tips
-
-- Slice the tofu thinly for a better texture.
+6. Slice the tofu thinly for a better texture.

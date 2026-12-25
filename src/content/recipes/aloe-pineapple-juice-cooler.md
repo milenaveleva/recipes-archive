@@ -157,7 +157,4 @@ updatedAt: "2026-12-22"
 1. Cut open an aloe leaf and scoop out 2 tablespoons of the clear inner gel.
 2. Blend the gel with the lime juice and water until smooth.
 3. Pour into a glass with the pineapple juice, add the mint leaves and press them lightly with a spoon to release their flavour.
-
-## Tips
-
-- Whole aloe leaves are sold in the produce section of many supermarkets.
+4. Whole aloe leaves are sold in the produce section of many supermarkets.

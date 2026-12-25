@@ -153,8 +153,5 @@ createdAt: "2026-12-22"
 4. Put the popcorn in a large bowl, pour over the chocolate mixture, sprinkle with the ground biscuits and toss well so every piece is coated.
 5. Spread the popcorn out on the prepared tray and bake for 12–15 minutes.
 6. Leave the popcorn to cool completely on the tray so it turns really crisp. Before serving, scatter over the chopped biscuits and divide into small bowls.
-
-## Tips
-
-- For an extra touch, sprinkle with a little sea salt when serving for contrast.
-- It stays crisp for 2–3 days in an airtight container, but is best fresh.
+7. For an extra touch, sprinkle with a little sea salt when serving for contrast.
+8. It stays crisp for 2–3 days in an airtight container, but is best fresh.

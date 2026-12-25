@@ -204,7 +204,4 @@ createdAt: "2026-12-22"
 
 1. Whisk the yoghurt, mustard, vinegar, honey, salt and a few grinds of pepper together in a large bowl, then taste and add more mustard or salt if you like.
 2. Add the cabbage, carrot and sunflower seeds and toss until everything is evenly coated in the dressing.
-
-## Tips
-
-- Covered in the fridge, the slaw stays crisp for 3–4 days.
+3. Covered in the fridge, the slaw stays crisp for 3–4 days.

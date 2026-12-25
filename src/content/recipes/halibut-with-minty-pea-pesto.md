@@ -307,7 +307,4 @@ createdAt: "2026-12-22"
 2. Season the fish fillets with salt and pepper and drizzle with the remaining lemon juice. In a frying pan heat 1 tbsp olive oil with ¾ tbsp more. Fry the fish until golden, about 3–4 minutes per side. Take off the heat, put a tablespoon of pesto on each fillet, cover and let the pesto warm through.
 3. Peel and slice the remaining 3 garlic cloves. Fry the garlic in ¾ tbsp olive oil until golden, add the remaining 150 g peas and stir-fry over high heat for a few minutes. The peas should stay crunchy and bright green. Season with salt and pepper.
 4. Serve the pesto-topped fish with the sautéed peas and garnish with fresh pea shoots.
-
-## Tips
-
-- Use any leftover pesto with pasta or on toast.
+5. Use any leftover pesto with pasta or on toast.

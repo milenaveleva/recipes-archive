@@ -187,7 +187,4 @@ createdAt: "2026-12-22"
 3. Add the peanut butter, honey and vanilla and beat with a fork until smooth. Scatter the almond flour, baking powder and salt over the top and work them in until you have a thick, even dough.
 4. Roll level tablespoons of dough into balls, set them on the tray with a little space between them and press each one into a disc about 5 cm across and just under 1 cm thick.
 5. Bake for 8–10 minutes, until the tops crack and the undersides are golden. Leave them on the tray for at least 10 minutes, as they firm up while cooling.
-
-## Tips
-
-- Kept loosely covered at room temperature they last 3–4 days, and they freeze well.
+6. Kept loosely covered at room temperature they last 3–4 days, and they freeze well.

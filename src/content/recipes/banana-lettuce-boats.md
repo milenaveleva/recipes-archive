@@ -193,8 +193,5 @@ updatedAt: "2026-12-22"
 1. Lay the lettuce leaves on plates or a platter. Set a banana half in each, scatter the raisins over and add a light pinch of cayenne.
 2. Blend the dates, water and lemon juice until completely smooth, scraping down the sides as needed.
 3. Spoon the caramel over the boats and eat straight away.
-
-## Tips
-
-- Cinnamon is a milder alternative to cayenne.
-- The date caramel also makes a dip for apple, pear or strawberries.
+4. Cinnamon is a milder alternative to cayenne.
+5. The date caramel also makes a dip for apple, pear or strawberries.

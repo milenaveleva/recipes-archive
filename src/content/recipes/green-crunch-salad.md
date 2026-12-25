@@ -279,8 +279,5 @@ updatedAt: "2026-12-22"
 1. Put the romaine, arugula, spinach, cucumber, celery and scallions in a large bowl, add the pumpkin seeds and toss lightly.
 2. Blend the avocado flesh, lemon juice, garlic, mustard powder, water and honey until thick and creamy. Season with salt and pepper, if you like.
 3. Pour the dressing over the salad, toss until every leaf is coated and serve at once.
-
-## Tips
-
-- Use ripe avocados that give slightly when pressed; overripe ones taste fermented and underripe ones make a grainy dressing.
-- To prepare ahead, keep the dressing and the chopped salad apart in the fridge and combine just before serving.
+4. Use ripe avocados that give slightly when pressed; overripe ones taste fermented and underripe ones make a grainy dressing.
+5. To prepare ahead, keep the dressing and the chopped salad apart in the fridge and combine just before serving.

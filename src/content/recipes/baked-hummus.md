@@ -235,9 +235,6 @@ updatedAt: "2026-12-22"
 5. Press the olives lightly into the surface and scatter the tomatoes over. Bake for 15–18 minutes, until heated through and the tomatoes have softened.
 6. Scatter the pine nuts over and return to the oven for 2–3 minutes, watching closely, until just golden.
 7. Let it cool a little, then sprinkle with parsley. Serve warm, at room temperature or cold, with vegetable sticks or crackers.
-
-## Tips
-
-- Choose tahini made from sesame seeds alone.
-- Roasted red peppers, sautéed mushrooms or slow-cooked onions also make good toppings.
-- Keeps in a sealed container in the fridge for up to 5 days.
+8. Choose tahini made from sesame seeds alone.
+9. Roasted red peppers, sautéed mushrooms or slow-cooked onions also make good toppings.
+10. Keeps in a sealed container in the fridge for up to 5 days.

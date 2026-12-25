@@ -240,7 +240,4 @@ createdAt: "2026-12-22"
 1. Peel and slice the carrots. Peel the squash, cut it into cubes and divide it into two portions (about 500 g and 200 g). Slice the garlic and finely grate the ginger. Heat 2 tbsp olive oil in a pan, add all the carrots and the larger portion of squash (500 g) and fry over medium heat for 7 minutes. Add the garlic and ginger and fry for another 3 minutes. Pour in the stock and coconut milk, cover and simmer for 15–20 minutes until the squash is tender.
 2. Meanwhile, in another pan, fry the remaining 200 g squash in 1 tbsp olive oil over medium heat for 3 minutes, then add 300 ml water, cover and cook for 10 minutes until tender.
 3. Blend the squash cooked with coconut milk until smooth with a stick blender. Season with salt and pepper, stir in the separately cooked squash cubes, sprinkle with chopped coriander and serve. Garnish with cashews.
-
-## Tips
-
-- Toast the cashews lightly in a dry pan before serving for a deeper flavour.
+4. Toast the cashews lightly in a dry pan before serving for a deeper flavour.

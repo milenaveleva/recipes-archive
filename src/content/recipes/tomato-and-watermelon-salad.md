@@ -196,7 +196,4 @@ createdAt: "2026-12-22"
 2. Cut the chilled watermelon into cubes the same size as the tomatoes. Cut the basil leaves into thin strips.
 3. In a bowl, whisk together the vinegar, oil, salt, honey and the finely grated ginger until the honey has fully dissolved.
 4. Add the cut tomatoes and watermelon, toss gently, sprinkle with the basil and serve immediately.
-
-## Tips
-
-- The salad is at its best when the watermelon is well chilled before assembling.
+5. The salad is at its best when the watermelon is well chilled before assembling.

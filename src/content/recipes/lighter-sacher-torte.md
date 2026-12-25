@@ -215,7 +215,4 @@ createdAt: "2026-12-22"
 5. Set up a water bath to melt the chocolate: pour a little water into a saucepan and bring it to the boil. Break the dark chocolate into a heatproof bowl and set it over the pan (the bottom of the bowl must not touch the water). Melt the chocolate, stirring constantly. Take care that the escaping steam does not burn your hand.
 6. Pour the melted chocolate over the cooled cake and spread it evenly over the top and sides with the back of a spoon. Put the cake in the fridge for at least 30 minutes until the chocolate sets.
 7. Cut the chilled cake into 6 slices and serve.
-
-## Tips
-
-- For a more authentic Sacher experience, cut the sponge in half horizontally and spread it with about 150 g of apricot jam.
+8. For a more authentic Sacher experience, cut the sponge in half horizontally and spread it with about 150 g of apricot jam.

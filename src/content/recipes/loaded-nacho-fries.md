@@ -348,7 +348,4 @@ updatedAt: "2026-12-22"
 5. For the sauce, steam the diced potato and carrot, covered, for 15–20 minutes until soft, then blend with the turmeric, garlic powder, onion powder, cayenne, lemon juice and a little water until very smooth.
 6. For the salsa, stir together the tomatoes, red onion, lime juice, garlic, serrano, cilantro and cumin.
 7. Pile the fries on plates and top with the onions, peppers, nacho sauce, salsa, hot sauce and cilantro. Serve at once.
-
-## Tips
-
-- Potatoes steamed whole a day ahead and chilled can be cut into fries and roasted in just 10–15 minutes.
+8. Potatoes steamed whole a day ahead and chilled can be cut into fries and roasted in just 10–15 minutes.

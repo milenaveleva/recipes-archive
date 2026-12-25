@@ -197,7 +197,4 @@ createdAt: "2026-12-22"
 
 1. Put the pineapple, spinach, yoghurt, soy milk, coconut and chia seeds in a blender and add the ice; if the pineapple is not frozen, use a couple of extra cubes.
 2. Blend until smooth, adding a dash more soy milk if the blades stall. Drink straight away.
-
-## Tips
-
-- Freeze the pineapple pieces spread out on a lined tray before bagging them, so they do not set into one block.
+3. Freeze the pineapple pieces spread out on a lined tray before bagging them, so they do not set into one block.

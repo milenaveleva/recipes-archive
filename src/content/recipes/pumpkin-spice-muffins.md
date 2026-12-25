@@ -276,8 +276,5 @@ updatedAt: "2026-12-22"
 4. In a second bowl, whisk the oat flour, brown rice flour, baking soda, baking powder and pumpkin spice until free of lumps. Stir in the wet mixture to a thick but pourable batter, adjusting with a little flour or almond milk.
 5. Divide the batter among the muffin cups and scatter the streusel over the tops.
 6. Bake for 22–25 minutes, until risen and a skewer comes out clean. Leave in the tin for 5 minutes, then cool on a rack.
-
-## Tips
-
-- They are best on the day they are baked; store in an airtight container.
-- Light coconut milk can replace the almond milk.
+7. They are best on the day they are baked; store in an airtight container.
+8. Light coconut milk can replace the almond milk.

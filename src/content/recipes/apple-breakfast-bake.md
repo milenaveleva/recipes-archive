@@ -226,7 +226,4 @@ createdAt: "2026-12-22"
 3. Wash the apples, grate them unpeeled on the coarse side of a grater, and fold them into the batter. If using the optional toppings, stir in the roughly chopped dark chocolate or hazelnuts now (or scatter them on top).
 4. Pour the mixture into the prepared dish and bake for 25-30 minutes at 180-190 °C until the top is golden.
 5. After baking, let it cool a little, then cut into 4 pieces and serve. Delicious warm or cold.
-
-## Tips
-
-- You can serve the bake with a little extra Greek yogurt or fresh berries.
+6. You can serve the bake with a little extra Greek yogurt or fresh berries.

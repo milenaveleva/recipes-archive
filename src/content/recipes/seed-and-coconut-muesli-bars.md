@@ -195,8 +195,5 @@ createdAt: "2026-12-22"
 3. Tip the toasted mixture into the warm honey and stir until every bit is coated.
 4. Press firmly into a slice tin lined with baking paper and freeze for about 20 minutes, until set.
 5. Cut into 15 bars. Wrap them individually in strips of baking paper and keep them in the freezer.
-
-## Tips
-
-- Pulse the mixture in a food processor before pressing it into the tin for a smoother bar.
-- Dried cranberries or chopped nuts can be stirred in with the seeds.
+6. Pulse the mixture in a food processor before pressing it into the tin for a smoother bar.
+7. Dried cranberries or chopped nuts can be stirred in with the seeds.

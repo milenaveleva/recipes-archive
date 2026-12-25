@@ -329,8 +329,5 @@ updatedAt: "2026-12-22"
 5. Drop the dumplings into the stew and simmer for 20–30 minutes until they are cooked through and the sauce has thickened.
 6. Fish out the pepper and bay leaf and season with salt, if using.
 7. Rinse the brown rice and simmer it in plenty of water for 30–35 minutes until tender, drain, and serve the stew over it.
-
-## Tips
-
-- ¼–½ tsp cayenne can replace the scotch bonnet.
-- Millet, quinoa or cauliflower rice also go well with the stew.
+8. ¼–½ tsp cayenne can replace the scotch bonnet.
+9. Millet, quinoa or cauliflower rice also go well with the stew.

@@ -178,7 +178,4 @@ updatedAt: "2026-12-22"
 
 1. Blend everything in a high-speed blender until smooth, adding a splash more water if it is too thick.
 2. Pour into a glass and serve.
-
-## Tips
-
-- Coconut water or unsweetened almond milk makes a richer shake than water.
+3. Coconut water or unsweetened almond milk makes a richer shake than water.

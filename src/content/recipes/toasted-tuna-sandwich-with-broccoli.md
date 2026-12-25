@@ -218,7 +218,4 @@ createdAt: "2026-12-22"
 5. Put the sandwiches in the preheated grill and toast for 3-6 minutes, until golden brown and crisp.
 6. Serve the sandwiches straight away, with fresh vegetables if you like.
 7. If you have no contact grill, you can make them in a frying pan: toast them over low heat for 2-3 minutes on each side (dry or with a little olive oil). Cover the pan after turning them so the cheese melts well.
-
-## Tips
-
-- Chop the broccoli very finely so that it softens nicely in the sandwich during the short toasting time.
+8. Chop the broccoli very finely so that it softens nicely in the sandwich during the short toasting time.

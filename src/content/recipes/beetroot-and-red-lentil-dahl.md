@@ -299,8 +299,5 @@ createdAt: "2026-12-22"
 5. Add the diced beetroot and the rinsed lentils. Pour in the vegetable broth and the coconut milk and add the salt.
 6. Bring to the boil, then lower the heat, cover and simmer for about 20–25 minutes, until the beetroot is tender and the lentils have cooked down to a creamy texture. If it gets too thick, loosen it with a little water or broth.
 7. Off the heat, stir in the lemon juice and season with more salt to taste. Serve with the warm brown basmati rice and scatter generously with chopped fresh coriander.
-
-## Tips
-
-- Grated beetroot shortens the cooking time to 15 minutes and makes the dahl even silkier.
-- It keeps for 3 days covered in the fridge, and the flavours are even better the next day.
+8. Grated beetroot shortens the cooking time to 15 minutes and makes the dahl even silkier.
+9. It keeps for 3 days covered in the fridge, and the flavours are even better the next day.

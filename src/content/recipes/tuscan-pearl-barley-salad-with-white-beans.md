@@ -272,8 +272,5 @@ createdAt: "2026-12-22"
 5. Halve the cherry tomatoes and cut the sun-dried tomatoes into thin strips. Rinse and drain the white beans well.
 6. In a large salad bowl toss the lukewarm barley with the white beans, cherry tomatoes, sun-dried tomatoes and fresh rocket. Pour over the olive oil and lemon dressing and mix gently.
 7. Divide the salad between plates and sprinkle with the toasted pine nuts, fresh basil leaves and thinly shaved Parmesan. It makes a filling Italian main course, lukewarm or chilled.
-
-## Tips
-
-- Cooked barley keeps for 3–4 days in the fridge, so you can cook it ahead for a quick weekday lunch.
-- For richer flavours, toss a few Kalamata olives into the salad alongside the Parmesan.
+8. Cooked barley keeps for 3–4 days in the fridge, so you can cook it ahead for a quick weekday lunch.
+9. For richer flavours, toss a few Kalamata olives into the salad alongside the Parmesan.

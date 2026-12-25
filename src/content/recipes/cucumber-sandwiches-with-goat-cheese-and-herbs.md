@@ -199,7 +199,4 @@ createdAt: "2026-12-22"
 1. First finely chop the chives, mint and basil. Peel the cucumber and slice it thinly.
 2. Make the spread: in a small bowl, combine the goat cheese, quark, chopped herbs, salt and pepper and mix well.
 3. Lay out four slices of bread and spread the cheese mixture evenly over each. Arrange the cucumber slices on top and cover with the remaining slices of bread. Cut the sandwiches in half diagonally and serve.
-
-## Tips
-
-- Chill the sandwiches briefly before serving so the flavours meld.
+4. Chill the sandwiches briefly before serving so the flavours meld.

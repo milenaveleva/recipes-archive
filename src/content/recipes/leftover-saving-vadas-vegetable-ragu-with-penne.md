@@ -279,8 +279,5 @@ createdAt: "2026-12-22"
 5. Take the pan off the heat and remove the bay leaves. Add the sour cream and the juice of the lemon (1–2 tablespoons to taste). Blend the sauce with a stick blender until completely smooth and velvety. Taste and adjust with a little more lemon juice or mustard for the perfect sweet-and-tangy vadas flavour.
 6. Toss the drained hot penne straight into the silky vadas sauce so it coats the pasta evenly.
 7. Serve hot in deep plates, sprinkled generously with finely chopped fresh parsley, with an extra spoonful of cold sour cream if you like.
-
-## Tips
-
-- No leftover cooked vegetables? Use raw ones: simply simmer them in the vegetable broth until soft before blending.
-- The vadas sauce keeps for 2–3 days in an airtight container in the fridge and stays creamy when reheated.
+8. No leftover cooked vegetables? Use raw ones: simply simmer them in the vegetable broth until soft before blending.
+9. The vadas sauce keeps for 2–3 days in an airtight container in the fridge and stays creamy when reheated.

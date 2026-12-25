@@ -207,7 +207,4 @@ createdAt: "2026-12-22"
 2. Meanwhile, preheat the oven to 180-185 °C and line a baking tray (about 30 x 40 cm) with baking paper. In a large bowl, mix 30 g Greek yogurt, 200 g spelt flour, the 130 ml water, the baking powder, salt and pepper. Knead into an elastic, non-sticky dough.
 3. When the onion mixture is ready, turn off the heat. Dust a work surface with the remaining 20 g flour, roll the dough out to about 1 cm thick and lay it on the tray. Spread the dough with the remaining 70 g yogurt and scatter the onion mixture evenly over it. Bake for 30-35 minutes at 180-185 °C.
 4. Take it out of the oven, cut into 4 portions and serve warm.
-
-## Tips
-
-- Before spreading the yogurt on the dough, you can stir in 2 crushed garlic cloves and some fresh thyme for a more intense flavour.
+5. Before spreading the yogurt on the dough, you can stir in 2 crushed garlic cloves and some fresh thyme for a more intense flavour.

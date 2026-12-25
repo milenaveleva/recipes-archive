@@ -251,7 +251,4 @@ createdAt: "2026-12-22"
 5. Add the sliced garlic and the tomato paste and fry for another 1–2 minutes, until the paste loses its raw acidity and smells fragrant. Add the honey, which balances the acidity and brings out the sweetness of the carrots.
 6. Fold in the drained beans and season with the salt and freshly ground black pepper. Pour in about 150–200 ml water, cover, and simmer gently over low heat for 15 minutes, until the vegetables are completely tender and the sauce coats the beans in a thick, glossy layer.
 7. Take off the heat and let the dish cool completely to room temperature (traditional Turkish pilaki is best cold or lukewarm). Before serving, squeeze over the lemon juice, drizzle with the remaining olive oil and scatter generously with finely chopped parsley. Serve with fresh flatbread or pita.
-
-## Tips
-
-- Barbunya pilaki is a classic of the olive-oil dishes (zeytinyağlılar) and is even better the next day after resting in the fridge, as the beans soak up the sweet, silky vegetable sauce.
+8. Barbunya pilaki is a classic of the olive-oil dishes (zeytinyağlılar) and is even better the next day after resting in the fridge, as the beans soak up the sweet, silky vegetable sauce.

@@ -213,8 +213,5 @@ createdAt: "2026-12-22"
 1. Crumble the yeast into the lukewarm oat milk, stir in the flour, then add the 80 g honey, the eggs and a pinch of salt. Mix into a smooth, runny batter and leave in a warm place to rise for about 40 minutes, or until doubled in volume. After rising, do not stir the batter again so it doesn't collapse.
 2. Brush a frying pan with a little of the olive oil over medium heat. Drop spoonfuls of batter into the hot pan to make small pancakes. Cook both sides until golden.
 3. Warm the 150 g honey with the cinnamon in a small bowl. Brush the pancakes with the rest of the olive oil while still in the pan, then drizzle them with the cinnamon honey.
-
-## Tips
-
-- You can also cook the pancakes in a special lívance pan (lívanečník), which gives them a neat round shape.
-- Serve with a spoonful of plant-based sour cream, fresh blueberries or other berries (blackberries, raspberries, strawberries), or spread with plum jam and sprinkled with grated quark.
+4. You can also cook the pancakes in a special lívance pan (lívanečník), which gives them a neat round shape.
+5. Serve with a spoonful of plant-based sour cream, fresh blueberries or other berries (blackberries, raspberries, strawberries), or spread with plum jam and sprinkled with grated quark.

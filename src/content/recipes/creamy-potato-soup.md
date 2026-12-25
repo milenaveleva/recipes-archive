@@ -208,8 +208,5 @@ createdAt: "2026-12-22"
 2. Heat the olive oil in a medium pan and soften the chopped root vegetables in it for three minutes, stirring now and then. Then add the onion, season with all the salt and keep cooking, stirring, until everything starts to stick to the bottom of the pan. Pour in 1.25 litres of boiling water, cover and cook for 5 minutes.
 3. Add the potatoes to the pan, cover again and cook for another 10 minutes. It does not matter if some of the potatoes and vegetables fall apart.
 4. Take out two ladlefuls of vegetables and potatoes with as little liquid as possible and set them aside. Blend what is left in the pan until smooth with a stick blender or food processor. Return the reserved vegetables, add salt if needed and sprinkle with parsley.
-
-## Tips
-
-- At the end you can add a handful of tender frozen peas; they thaw quickly in the hot soup and need no further cooking. Do not cook the peas with the other vegetables, as they cannot be blended finely enough.
-- For a stronger flavour, season the soup with crushed garlic and a teaspoon of dried marjoram a minute before the end of cooking.
+5. At the end you can add a handful of tender frozen peas; they thaw quickly in the hot soup and need no further cooking. Do not cook the peas with the other vegetables, as they cannot be blended finely enough.
+6. For a stronger flavour, season the soup with crushed garlic and a teaspoon of dried marjoram a minute before the end of cooking.

@@ -265,8 +265,5 @@ createdAt: "2026-11-14"
 4. **Assembly and serving:** Make the dressing: in a small bowl, mix the remaining 2 tablespoons of extra virgin olive oil, the freshly squeezed lemon juice, ground cumin, salt and black pepper.
 5. In a large salad bowl, combine the cooked lentils, caramelised red onion, washed fresh baby spinach, and the finely chopped parsley and mint. Pour over the spiced lemon-olive oil dressing and fold gently.
 6. Pile the hot oven-caramelised grapes on top of the salad, crumble the creamy feta over it and sprinkle with the crisp-toasted walnuts. Serve lukewarm.
-
-## Tips
-
-- For the grapes, choose seedless red or black grapes, as the darker skin gives deeper, caramel flavours when roasted.
-- Don't overcook the lentils: brown or mountain lentils are best when they keep their shape and texture in the salad.
+7. For the grapes, choose seedless red or black grapes, as the darker skin gives deeper, caramel flavours when roasted.
+8. Don't overcook the lentils: brown or mountain lentils are best when they keep their shape and texture in the salad.

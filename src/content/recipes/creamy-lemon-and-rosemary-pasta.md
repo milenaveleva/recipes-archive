@@ -186,7 +186,4 @@ createdAt: "2026-12-22"
 1. Cook the pasta in a pot of boiling salted water according to the packet (usually about 10 minutes, allowing 1 litre of water per 100 g pasta).
 2. While the pasta cooks, make the sauce: warm the ricotta in a large, deep frying pan. Add a ladleful of the pasta cooking water, then stir in the lemon zest, rosemary, a pinch of salt and pepper. Cook over low heat for 6–8 minutes, stirring constantly.
 3. Drain the pasta and toss it in the pan with the creamy sauce. Divide into 3 portions, sprinkle generously with grated Parmesan and serve.
-
-## Tips
-
-- For an even brighter flavour, squeeze a few drops of fresh lemon juice over the pasta when serving.
+4. For an even brighter flavour, squeeze a few drops of fresh lemon juice over the pasta when serving.

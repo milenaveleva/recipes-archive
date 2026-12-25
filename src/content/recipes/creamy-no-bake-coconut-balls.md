@@ -142,7 +142,4 @@ createdAt: "2026-12-22"
 2. Chill the bowl for at least an hour (or overnight) so the mixture firms up enough to shape.
 3. Check the texture when you take it out of the fridge: if it is too soft, add a little more coconut until it shapes well. Roll the mixture into small balls between your palms.
 4. Spread the remaining 100 g coconut on a plate and roll the balls in it thoroughly. Put them in small paper cases and keep somewhere cool until serving.
-
-## Tips
-
-- Keep the balls in the fridge so they stay creamy. They are best fresh.
+5. Keep the balls in the fridge so they stay creamy. They are best fresh.

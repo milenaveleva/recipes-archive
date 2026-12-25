@@ -168,7 +168,4 @@ updatedAt: "2026-12-22"
 2. Line five 10 cm tartlet tins with baking paper or cling film so the bases lift out easily. Press the date mixture firmly over the bottoms and freeze for 30 minutes.
 3. Blend 290 g of the berries with the remaining dates and the lemon juice until smooth. Pour into the bases and chill for 30 minutes.
 4. Top with the rest of the berries and drizzle with the honey just before serving.
-
-## Tips
-
-- Raspberries work as well as blackberries, or use a mix.
+5. Raspberries work as well as blackberries, or use a mix.

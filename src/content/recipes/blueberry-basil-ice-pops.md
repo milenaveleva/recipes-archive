@@ -145,8 +145,5 @@ createdAt: "2026-12-22"
 1. Put the blueberries, honey, lemon juice and basil in a blender.
 2. Blend, starting on low and raising the speed gradually as the berries break down. Frozen berries take longer, up to a couple of minutes, and may need scraping down or a tablespoon or two of water.
 3. Pour slowly into ice-lolly moulds, using a spatula to guide the thick purée, add the sticks and freeze for at least 6–8 hours.
-
-## Tips
-
-- Leave frozen berries to thaw for about 10 minutes before blending.
-- The purée also freezes well in ice-cube trays for adding to smoothies.
+4. Leave frozen berries to thaw for about 10 minutes before blending.
+5. The purée also freezes well in ice-cube trays for adding to smoothies.

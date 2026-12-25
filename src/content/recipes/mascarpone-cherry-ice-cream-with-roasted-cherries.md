@@ -191,7 +191,4 @@ createdAt: "2026-12-22"
 2. Mix the mascarpone thoroughly with the cream, the honey, the salt and the scraped vanilla seeds. Chill this mixture well in the fridge too (overnight if you can).
 3. The next day, pour the mixture into an ice-cream maker and churn according to the machine's instructions. When the ice cream is almost ready, add the cold roasted cherries and mix only briefly so the fruit stays in pieces. Transfer to a lidded container and keep in the freezer. Leave to soften for 15 minutes before serving.
 4. Without an ice-cream maker: put the chilled mixture into the freezer in a bowl and stir it well or whisk it every 30 minutes until it reaches the texture you want. Fold in the roasted cherries at the end.
-
-## Tips
-
-- Stir the juice from the roasted cherries into the ice cream as well for a more intense flavour and a pretty marbled colour.
+5. Stir the juice from the roasted cherries into the ice cream as well for a more intense flavour and a pretty marbled colour.

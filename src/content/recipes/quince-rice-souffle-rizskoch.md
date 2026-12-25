@@ -263,9 +263,6 @@ createdAt: "2026-12-22"
 6. Spread half the airy rice mixture in the prepared tin. Spread the stewed cinnamon quince evenly over it (with its juices), then cover with the other half of the rice mixture and smooth the top.
 7. Bake on the middle shelf of the preheated oven for 40–45 minutes until golden with a crisp top. Don't open the oven door for the first 25 minutes so the soufflé rises well.
 8. Let it rest in the tin for 10–15 minutes so it slices neatly. Cut into squares, drizzle with the 15 g honey and serve warm or lukewarm.
-
-## Tips
-
-- Short-grain brown rice gives the creamiest pudding base, which stays moist after baking.
-- Don't cook the quince to a mush: the pleasantly firm, caramelised fruit layer gives the dessert its special texture.
-- Always fold the egg whites into the rice gently with a wide spatula to keep as much air as possible: that is what makes the rizskoch light and soufflé-like.
+9. Short-grain brown rice gives the creamiest pudding base, which stays moist after baking.
+10. Don't cook the quince to a mush: the pleasantly firm, caramelised fruit layer gives the dessert its special texture.
+11. Always fold the egg whites into the rice gently with a wide spatula to keep as much air as possible: that is what makes the rizskoch light and soufflé-like.

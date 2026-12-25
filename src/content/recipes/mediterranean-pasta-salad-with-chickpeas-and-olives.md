@@ -293,7 +293,4 @@ createdAt: "2026-12-22"
 3. Shake the lemon juice, olive oil, mustard, oregano, salt, honey and pepper together in a jar, taste and add more salt if needed.
 4. Add the roasted peppers, cucumber, tomato, spinach, herbs, olives and chickpeas to the pasta and mix.
 5. Pour the dressing over and toss until everything is coated.
-
-## Tips
-
-- It keeps in the fridge for 2–3 days and is good topped with crumbled marinated tofu feta.
+6. It keeps in the fridge for 2–3 days and is good topped with crumbled marinated tofu feta.

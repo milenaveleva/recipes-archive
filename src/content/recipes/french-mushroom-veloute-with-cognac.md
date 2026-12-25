@@ -266,7 +266,4 @@ createdAt: "2026-12-22"
 6. Take the soup off the heat, pour in the cream and blend with a stick blender until completely smooth and silky.
 7. Heat the remaining olive oil in a frying pan and fry the reserved mushroom slices for 2–3 minutes until crisp. Slice the baguette and toast it in a pan or the oven.
 8. Ladle the hot velouté into bowls and top with the crisp mushroom slices, a few drops of olive oil and fresh thyme. Serve with the toasted baguette.
-
-## Tips
-
-- For an even silkier texture, pass the soup through a fine sieve after blending.
+9. For an even silkier texture, pass the soup through a fine sieve after blending.

@@ -204,7 +204,4 @@ createdAt: "2026-12-22"
 6. When the chocolate base has cooled, add the olive oil and beat it smooth with a hand mixer (about 1-2 minutes on high).
 7. Get 3 glasses ready and layer the creams: first half of the hazelnut chocolate cream, then half of the sour cream mixture, and finally the remaining chocolate and sour cream layers.
 8. It can be served straight away, but keeps for 3-4 days in the fridge.
-
-## Tips
-
-- Decorate the top with coarsely chopped roasted hazelnuts or chocolate shavings.
+9. Decorate the top with coarsely chopped roasted hazelnuts or chocolate shavings.

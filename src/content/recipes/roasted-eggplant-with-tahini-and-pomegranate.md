@@ -269,8 +269,5 @@ createdAt: "2026-12-22"
 5. Toast the pine nuts in a dry pan over medium heat for 1–2 minutes until fragrant and golden, then set aside to cool. Halve the pomegranate and remove the seeds, and finely chop the fresh mint and parsley.
 6. Place the roasted eggplant, hot or warm, on a serving plate. Drizzle generously with the lemon-garlic tahini dressing and scatter with the pomegranate seeds and toasted pine nuts.
 7. Finally sprinkle with the chopped mint and parsley. Serve with whole-wheat pita or a light green salad.
-
-## Tips
-
-- The tahini dressing may thicken at first from the lemon juice; adding cold water a little at a time turns it into a silky, pale sauce.
-- Instead of pine nuts, top with toasted pistachios or sesame seeds.
+8. The tahini dressing may thicken at first from the lemon juice; adding cold water a little at a time turns it into a silky, pale sauce.
+9. Instead of pine nuts, top with toasted pistachios or sesame seeds.

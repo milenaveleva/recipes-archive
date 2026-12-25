@@ -204,8 +204,5 @@ createdAt: "2026-12-22"
 3. Let the rested dough come to room temperature. Roll it out on a lightly floured surface to 3–4 mm thick. Cut out shapes and place them on the lined tray. Bake in the preheated oven for about 8 minutes.
 4. Straight after baking, brush the gingerbread with the remaining beaten egg so it turns nicely glossy. Place on a firm surface and let it rest for at least a day so it does not warp.
 5. For the glaze, stir the reserved honey with the lemon juice and brush it thinly over the cookies.
-
-## Tips
-
-- Use good-quality Dutch-process cocoa for a nice colour.
-- The dough keeps in the fridge for up to a week.
+6. Use good-quality Dutch-process cocoa for a nice colour.
+7. The dough keeps in the fridge for up to a week.

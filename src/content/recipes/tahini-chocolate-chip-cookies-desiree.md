@@ -177,7 +177,4 @@ createdAt: "2026-12-22"
 4. Drop level tablespoons of dough onto the tray, press each one down to about 1 cm thick and sprinkle a few flakes of salt over the tops.
 5. Bake for 9–12 minutes, taking them out while the tops are only just dry and the edges are starting to colour; they firm up as they cool.
 6. Move the tray to a wire rack and leave the cookies for at least 5 minutes before eating.
-
-## Tips
-
-- Once completely cool, keep them in an airtight tin for 3–4 days; left uncovered they dry out quickly.
+7. Once completely cool, keep them in an airtight tin for 3–4 days; left uncovered they dry out quickly.

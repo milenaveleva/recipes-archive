@@ -262,8 +262,5 @@ createdAt: "2026-12-22"
 5. Wash the fresh parsley and mint, pat dry and chop finely with a sharp knife.
 6. In a small bowl, mix the extra virgin olive oil with the freshly squeezed lemon juice, the crushed garlic, ground cumin, salt and freshly ground black pepper.
 7. Put the drained chickpeas, kidney beans, cucumber, tomatoes and red onion in a large mixing bowl. Add the fresh parsley and mint, then pour over the fragrant lemon dressing. Toss gently so the flavours coat everything. It is worth leaving it to rest for 10–15 minutes before serving.
-
-## Tips
-
-- Serve it as a filling vegan main on its own, or with warm pitta bread or grilled cheese for a lovely summer meal.
-- Covered in the fridge it stays fresh and crunchy for 2–3 days, and the pulses soak up even more flavour.
+8. Serve it as a filling vegan main on its own, or with warm pitta bread or grilled cheese for a lovely summer meal.
+9. Covered in the fridge it stays fresh and crunchy for 2–3 days, and the pulses soak up even more flavour.

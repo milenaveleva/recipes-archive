@@ -195,7 +195,4 @@ updatedAt: "2026-12-22"
 3. In another bowl, combine the oat flour, brown rice flour, baking powder, baking soda and pumpkin pie spice. Add them to the wet mixture and stir into a soft, sticky dough, then fold in the cranberries.
 4. Drop heaped tablespoons of dough onto the tray and press them down slightly with damp fingers.
 5. Bake for 10–11 minutes, until set on top but still soft. Let them cool completely.
-
-## Tips
-
-- They are best on the day they are baked and keep for up to 2 days in an airtight tin.
+6. They are best on the day they are baked and keep for up to 2 days in an airtight tin.

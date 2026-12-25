@@ -275,8 +275,5 @@ createdAt: "2026-11-14"
 5. Cook covered over medium heat for 12-15 minutes, until the carrots are tender but still slightly crisp. Take out a third of the cooked carrots into a small bowl, purée it smooth with a hand blender, then pour it back into the pot for a silkier texture.
 6. In a small bowl, stir the plant-based sour cream with the flour and a few tablespoons of hot cooking liquid until smooth, to temper it. Drizzle the mixture into the stew, stirring constantly, then simmer for 2-3 minutes until nicely thickened. Turn off the heat, fish out the bay leaves and season with the fresh lemon juice.
 7. **Serving:** Ladle the hot, creamy carrot stew into deep plates. Spoon a little extra plant-based sour cream on top and sprinkle generously with fresh parsley and the crisply toasted pumpkin seeds.
-
-## Tips
-
-- Puréeing part of the cooked carrots gives the dish natural thickness and velvety creaminess.
-- The freshness of the lemon juice and the nutty crunch of the toasted pumpkin seeds are a great counterbalance to the natural sweetness of the carrots.
+8. Puréeing part of the cooked carrots gives the dish natural thickness and velvety creaminess.
+9. The freshness of the lemon juice and the nutty crunch of the toasted pumpkin seeds are a great counterbalance to the natural sweetness of the carrots.

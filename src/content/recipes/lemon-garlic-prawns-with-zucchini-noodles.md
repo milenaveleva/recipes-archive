@@ -232,8 +232,5 @@ createdAt: "2026-12-22"
 4. Turn up the heat and add the cleaned prawns and the halved cherry tomatoes. Season with salt and pepper and cook for 2 minutes on each side until the prawns are pink and juicy.
 5. Add the zucchini noodles, the remaining olive oil, the grated lemon zest and the freshly squeezed lemon juice. Toss over high heat for 1–2 minutes so the zucchini stays pleasantly crisp (al dente).
 6. Take off the heat, scatter generously with chopped parsley and serve hot straight away with a little extra lemon juice.
-
-## Tips
-
-- Do not overcook the zucchini noodles: toss them in the hot pan for just 1–2 minutes so they stay crisp and do not release extra water.
-- For a more filling dish, sprinkle with a little freshly grated parmesan or toasted pine nuts.
+7. Do not overcook the zucchini noodles: toss them in the hot pan for just 1–2 minutes so they stay crisp and do not release extra water.
+8. For a more filling dish, sprinkle with a little freshly grated parmesan or toasted pine nuts.

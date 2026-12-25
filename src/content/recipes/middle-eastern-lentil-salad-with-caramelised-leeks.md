@@ -281,8 +281,5 @@ createdAt: "2026-12-22"
 4. In a small bowl, whisk the tahini with the fresh lemon juice, the crushed garlic, 2 tablespoons of olive oil and 2–3 tablespoons of lukewarm water until creamy and smooth. Season with salt and freshly ground pepper.
 5. Toss the warm lentils in the pan with the golden caramelised leeks, the chopped herbs (parsley and mint) and the toasted walnuts.
 6. Pile the warm lentil salad onto plates or a large platter. Crumble the feta over the top, scatter with the pomegranate seeds and drizzle generously with the lemony tahini dressing.
-
-## Tips
-
-- Don't let the lentils cook to mush; whole lentils give the salad its best texture.
-- It is best lukewarm, but also makes an excellent packed lunch cold the next day.
+7. Don't let the lentils cook to mush; whole lentils give the salad its best texture.
+8. It is best lukewarm, but also makes an excellent packed lunch cold the next day.

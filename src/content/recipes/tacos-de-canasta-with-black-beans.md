@@ -238,8 +238,5 @@ createdAt: "2026-12-22"
 6. Slice the remaining onion thinly and scatter it over and between the layered tacos. Heat the rest of the oil in a small pan until hot, stir in the smoked paprika, then carefully pour the sizzling spiced oil over the tacos and onion.
 7. Immediately cover the dish tightly with a clean tea towel and the lid (the traditional basket method) and leave to steam and rest for 15–20 minutes, so the tortillas soak up the aromatic oil and turn meltingly soft.
 8. To serve, scatter the steamed tacos with the fresh coriander and serve with lime wedges.
-
-## Tips
-
-- The heart of tacos de canasta is the "sweating" (sudado): the hot oil and the covered rest make the tortillas incredibly juicy, soft and full of flavour.
-- Serve with quick-pickled red onion or a mildly hot salsa taquera for an even more authentic street-food feel.
+9. The heart of tacos de canasta is the "sweating" (sudado): the hot oil and the covered rest make the tortillas incredibly juicy, soft and full of flavour.
+10. Serve with quick-pickled red onion or a mildly hot salsa taquera for an even more authentic street-food feel.

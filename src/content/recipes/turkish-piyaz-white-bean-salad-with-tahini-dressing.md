@@ -279,8 +279,5 @@ createdAt: "2026-12-22"
 5. Make the classic Antalya-style tahini dressing: in a small bowl whisk the tahini, the crushed garlic, the lemon juice, the apple cider vinegar and the olive oil until smooth. Season with the cumin, the rest of the salt and freshly ground black pepper. If it is too thick, whisk in 1–2 tablespoons of cold water until silky and pourable.
 6. In a large bowl toss the cooked beans with the cherry tomatoes, the parsley and the prepared red onion. Pour over two thirds of the dressing and mix gently so every bean is coated.
 7. Pile the salad onto a flat serving platter. Top with the quartered boiled eggs and the black olives, then drizzle with the remaining tahini dressing. Serve at room temperature with whole-wheat pita or crusty whole-grain bread.
-
-## Tips
-
-- Salting and massaging the onion by hand tames its sharp bite, so it sits in perfect harmony with the creamy beans and dressing.
-- Leave the salad to stand at room temperature for 15–20 minutes before serving so the beans soak up the spiced lemon and tahini flavours.
+8. Salting and massaging the onion by hand tames its sharp bite, so it sits in perfect harmony with the creamy beans and dressing.
+9. Leave the salad to stand at room temperature for 15–20 minutes before serving so the beans soak up the spiced lemon and tahini flavours.

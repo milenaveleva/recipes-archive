@@ -183,7 +183,4 @@ createdAt: "2026-11-29"
 1. Heat the oat milk and water in a small pan until steaming.
 2. Pour into a blender with the date, spices and protein powder and blend for 30–60 seconds until smooth and frothy.
 3. Pour into a mug and dust with a little extra cinnamon.
-
-## Tips
-
-- For a dirty chai, use strong coffee in place of the water.
+4. For a dirty chai, use strong coffee in place of the water.

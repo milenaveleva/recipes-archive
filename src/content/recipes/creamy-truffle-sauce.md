@@ -212,7 +212,4 @@ createdAt: "2026-12-22"
 8. Season with salt and pepper to taste. Go easy on the salt, as the truffle has its own natural savouriness.
 9. Before serving, pass the sauce through a fine sieve to remove any larger pieces and give it a perfectly silky texture.
 10. Serve the truffle sauce with roasted vegetables, pan-fried mushrooms or ravioli.
-
-## Tips
-
-- For an even more special sauce, finish it with a little good-quality truffle oil.
+11. For an even more special sauce, finish it with a little good-quality truffle oil.

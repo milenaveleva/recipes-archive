@@ -204,7 +204,4 @@ createdAt: "2026-12-22"
 4. Pour in the beaten eggs and spread them evenly over the pan. Lay the tortilla on top and press it down gently so the egg sticks to it. Cook for 1–2 minutes until the egg sets, then flip the tortilla in one confident movement so the egg side faces up.
 5. Sprinkle the grated cheese over one half and fold the tortilla in half. Cook for another 1–2 minutes on each side, until golden and crisp and the cheese has melted inside.
 6. Take it off the heat and serve straight away.
-
-## Tips
-
-- Serve the wrap with a little Greek yogurt or fresh tomato for an even richer flavour.
+7. Serve the wrap with a little Greek yogurt or fresh tomato for an even richer flavour.

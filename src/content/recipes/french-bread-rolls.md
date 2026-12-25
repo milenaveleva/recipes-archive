@@ -179,7 +179,4 @@ createdAt: "2026-12-22"
 4. With a sharp knife, cut a cross into the top of each roll. Cover again and leave to rise in a warm place for another 20–30 minutes.
 5. Preheat the oven to 200 °C.
 6. Brush the risen rolls with a little milk. Put the tray in the hot oven and bake for 15 minutes until golden brown. Leave the finished rolls to cool on a rack.
-
-## Tips
-
-- Use a serrated knife to cut the dough, so it does not drag and the pattern looks neater.
+7. Use a serrated knife to cut the dough, so it does not drag and the pattern looks neater.

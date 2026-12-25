@@ -271,7 +271,4 @@ createdAt: "2026-12-22"
 2. Cut the zucchini and tomato into small cubes (seed the zucchini if it is not young). Finely chop the red onion and thinly slice the garlic. Seed and chop the chilli.
 3. Heat the olive oil in a frying pan and briefly fry the onion, zucchini and garlic. Stir them into the couscous. Add the diced tomato, chopped parsley and chilli. Season with fresh lime juice and salt to taste.
 4. Preheat the oven to 180 °C. Pat the cod dry and season with salt and pepper. Heat the sunflower oil in an ovenproof frying pan and lay the fish in it skin side down. Fry over moderate heat for 4 minutes, then put the pan on the top shelf of the oven and bake for another 4–5 minutes, depending on the thickness of the fillet.
-
-## Tips
-
-- Don't overcook the fish so it stays juicy. It is done when the flesh separates easily into flakes.
+5. Don't overcook the fish so it stays juicy. It is done when the flesh separates easily into flakes.

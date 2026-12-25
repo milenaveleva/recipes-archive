@@ -209,7 +209,4 @@ createdAt: "2026-12-22"
 5. Heat a grill pan or outdoor grill to medium-high. Brush the skewers thinly with the pesto mixture.
 6. Grill the skewers for 2–3 minutes on each side until the cheese is golden and the vegetables have softened slightly.
 7. Serve hot, drizzled with the rest of the pesto dressing and garnished with lemon wedges.
-
-## Tips
-
-- Serve with a fresh rocket salad or warm whole-wheat pita for the full Greek experience.
+8. Serve with a fresh rocket salad or warm whole-wheat pita for the full Greek experience.

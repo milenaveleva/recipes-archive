@@ -199,9 +199,6 @@ createdAt: "2026-12-22"
 1. Put the galangal, lemongrass, chillies, tomato paste, coriander and lime leaves in a pot, pour in the stock and bring to the boil. Lower the heat and simmer uncovered for 20 minutes.
 2. Pour the broth through a fine sieve, discard the aromatics and return the liquid to the pot.
 3. Bring it back to a simmer and season with the honey, fish sauce and lime juice, adjusting to taste.
-
-## Tips
-
-- To make it a meal, add tofu or prawns, warm rice noodles, blanched broccoli, bok choy and carrot ribbons to each bowl.
-- Top with bean sprouts, fresh coriander and extra chilli, with lime wedges on the side.
-- Spare lemongrass, galangal and lime leaves freeze well.
+4. To make it a meal, add tofu or prawns, warm rice noodles, blanched broccoli, bok choy and carrot ribbons to each bowl.
+5. Top with bean sprouts, fresh coriander and extra chilli, with lime wedges on the side.
+6. Spare lemongrass, galangal and lime leaves freeze well.

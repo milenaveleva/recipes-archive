@@ -155,7 +155,4 @@ createdAt: "2026-12-22"
 
 1. Mix the olive oil thoroughly with the banana mashed with a fork, then add the flours a little at a time. You should get a dough that is easy to knead; wrap it in cling film and chill for 20 minutes.
 2. Roll the dough out 2-3 mm thick between two sheets of baking paper and cut out the shapes you like. Bake at 160°C (fan) for 12-15 minutes.
-
-## Tips
-
-- Makes 16 biscuits; a serving is 2 biscuits.
+3. Makes 16 biscuits; a serving is 2 biscuits.

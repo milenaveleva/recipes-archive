@@ -145,7 +145,4 @@ updatedAt: "2026-12-22"
 1. Peel and thinly slice the kiwis, spread them in one layer on a lined tray and freeze for at least 4 hours, ideally overnight.
 2. Process the frozen slices with the lime juice and honey, if using, for 1–2 minutes, scraping down the sides, until smooth.
 3. Serve at once, or freeze in a covered container for a firmer sorbet.
-
-## Tips
-
-- Coconut water can replace the lime juice for a milder sorbet.
+4. Coconut water can replace the lime juice for a milder sorbet.

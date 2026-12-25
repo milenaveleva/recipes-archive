@@ -182,7 +182,4 @@ createdAt: "2026-12-22"
 3. On a floured surface, shape the dough into rolls about 5 cm thick (short enough to fit in the pot). Put them straight into the boiling salted water. Check that they don't stick to the bottom of the pot. Simmer over low heat for 20–25 minutes.
 4. Warm the olive oil. Lift out the cooked dumplings with a slotted spoon, put them in a bowl with the warm olive oil and turn them in it. This way they don't dry out and stay moist.
 5. Cut the rolls into slices about 1.5 cm wide and serve.
-
-## Tips
-
-- Potato dough tends to soften, so work quickly. Put the water on to boil before you make the dough!
+6. Potato dough tends to soften, so work quickly. Put the water on to boil before you make the dough!

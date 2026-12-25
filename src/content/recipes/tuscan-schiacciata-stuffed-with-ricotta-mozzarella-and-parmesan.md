@@ -244,8 +244,5 @@ createdAt: "2026-12-22"
 7. Roll out the second piece of dough and lay it carefully over the cheese layer. Pinch the edges together firmly so the filling does not leak during baking.
 8. Press the characteristic small dimples into the surface with your fingertips. Drizzle with the remaining olive oil and sprinkle with the flaky sea salt.
 9. Bake in the preheated oven for 18–22 minutes until the top is golden and crisp. Leave to cool for 5 minutes, scatter with fresh basil leaves, then slice and serve while warm, with the cheese still molten.
-
-## Tips
-
-- For an even crisper result, bake it on a hot pizza stone or baking steel.
-- Season the filling with a pinch of freshly ground black pepper for an even richer flavour.
+10. For an even crisper result, bake it on a hot pizza stone or baking steel.
+11. Season the filling with a pinch of freshly ground black pepper for an even richer flavour.

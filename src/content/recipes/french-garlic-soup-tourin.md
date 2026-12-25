@@ -249,8 +249,5 @@ createdAt: "2026-12-22"
 3. Sprinkle the flour over the softened onion and cook, stirring, for 1 minute, then slowly pour in the vegetable broth. Add the fresh thyme sprigs, season with salt and pepper, and simmer gently for 15 minutes.
 4. Separate the eggs. In a small bowl, mix the yolks with the white wine vinegar. Whisk in a ladle of the hot soup to temper them, then, with the pan already off the heat, pour the mixture back in while stirring constantly to give the soup a silky texture.
 5. Toast the baguette slices in a dry frying pan or in the oven until crisp. Ladle the hot soup into deep bowls, top with the toasted baguette, garnish with fresh thyme and serve at once.
-
-## Tips
-
-- The secret of tourin is slow sweating: the garlic must not take on colour, so it stays mellow, sweetish and never bitter.
-- Always thicken with the egg and vinegar liaison off the heat so the yolks do not curdle.
+6. The secret of tourin is slow sweating: the garlic must not take on colour, so it stays mellow, sweetish and never bitter.
+7. Always thicken with the egg and vinegar liaison off the heat so the yolks do not curdle.

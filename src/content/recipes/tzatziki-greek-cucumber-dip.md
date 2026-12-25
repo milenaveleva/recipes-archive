@@ -197,8 +197,5 @@ createdAt: "2026-12-22"
 1. Halve the garlic lengthwise, remove the green germ, then chop the clove finely.
 2. Trim the ends of the cucumber, then halve it lengthwise. Scrape out the seeds with a spoon and grate the cucumber coarsely. Put it in a sieve set over a bowl and salt it well. Mix and let it stand for 10 minutes so the cucumber releases its juice.
 3. Squeeze the drained cucumber firmly, then mix it in a bowl with the Greek yogurt, garlic, chopped dill, lemon juice and olive oil. Chill for at least 2 hours before serving so the flavours meld. Stir once more just before serving.
-
-## Tips
-
-- For the best result, use real, thick Greek yogurt with a higher fat content.
-- When serving, drizzle with a little more olive oil and garnish with fresh dill or olives.
+4. For the best result, use real, thick Greek yogurt with a higher fat content.
+5. When serving, drizzle with a little more olive oil and garnish with fresh dill or olives.

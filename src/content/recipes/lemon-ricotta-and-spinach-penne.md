@@ -238,8 +238,5 @@ createdAt: "2026-12-22"
 3. Heat the olive oil over medium heat in a deep, wide frying pan. Add the sliced garlic and the chilli flakes and fry gently for 1 minute until fragrant, taking care it doesn't burn.
 4. Add the spinach in batches and wilt for 1–2 minutes until collapsed but still bright green. Turn the heat to low and stir in the ricotta, the lemon zest, 2 tablespoons of lemon juice and a ladleful of the reserved hot pasta water.
 5. Toss the drained hot penne into the sauce. Sprinkle with the freshly grated parmesan, season with salt and black pepper, and toss vigorously so the silky ricotta sauce coats every piece. Serve straight away with more black pepper and parmesan on top.
-
-## Tips
-
-- The starchy pasta water is the secret: with the ricotta and parmesan it forms a creamy, velvety emulsion instead of letting the pasta dry out.
-- Scatter with pine nuts or walnuts lightly toasted in a dry pan for a pleasant crunch.
+6. The starchy pasta water is the secret: with the ricotta and parmesan it forms a creamy, velvety emulsion instead of letting the pasta dry out.
+7. Scatter with pine nuts or walnuts lightly toasted in a dry pan for a pleasant crunch.

@@ -236,8 +236,5 @@ createdAt: "2026-12-22"
 5. Bake in the oven preheated to 200 °C for 12–15 minutes, until the edges and top of the cheese are golden and bubbling, the inside is creamy and melted, and the pears have caramelised.
 6. Meanwhile, toast the sourdough slices in a dry pan or toaster until crisp and golden.
 7. Scatter the hot baked cheese and caramelised pears with the toasted walnuts, drizzle with the remaining honey and serve at once with the hot, crisp sourdough.
-
-## Tips
-
-- Bake gomolya at a high temperature so it forms a lovely browned crust while the inside stays soft and hot.
-- For more flavour, use smoked or chilli gomolya alongside the plain one.
+8. Bake gomolya at a high temperature so it forms a lovely browned crust while the inside stays soft and hot.
+9. For more flavour, use smoked or chilli gomolya alongside the plain one.

@@ -259,8 +259,5 @@ createdAt: "2026-12-22"
 4. Pour in the broth and boil for 2 minutes. Add the canned tomatoes, season with a little salt and freshly ground black pepper, then simmer the sauce over low heat for 10 minutes until it thickens.
 5. Lay the seasoned cod in the thick chilindrón sauce. Cover the pan and cook over low heat for 8–10 minutes, until the fish is cooked through, white and flaky and has taken on the flavour of the vegetables.
 6. Drizzle with the remaining olive oil, scatter with finely chopped parsley and serve with crusty bread or roasted potatoes to mop up the thick sauce.
-
-## Tips
-
-- The secret of chilindrón sauce is patience: the slower the peppers and onion cook, the sweeter and silkier the base becomes.
-- Taste the sauce before adding extra salt.
+7. The secret of chilindrón sauce is patience: the slower the peppers and onion cook, the sweeter and silkier the base becomes.
+8. Taste the sauce before adding extra salt.

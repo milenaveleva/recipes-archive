@@ -231,8 +231,5 @@ createdAt: "2026-11-14"
 5. Heat the sunflower oil in a frying pan to medium-high. Fry the starch-coated tofu cubes for 4-5 minutes, turning on each side, until they go from snow-white to light golden brown and completely crisp. Lift them onto paper towel to drain off the excess oil.
 6. **Serving:** Ladle the steaming aromatic ginger broth and the steamed pak choi into deep bowls. Place the freshly fried, hot, crispy Agedashi tofu cubes on top.
 7. Sprinkle with the sliced fresh spring onions and toasted sesame seeds. Serve immediately so the outer layer of the tofu stays pleasantly crisp in the flavourful broth!
-
-## Tips
-
-- The secret of a real Agedashi is to put the tofu cubes into the hot broth right before serving, so the top of the starch coating stays crisp while the bottom soaks up the aromatic broth.
-- If you like even more piquant flavours, add finely grated daikon or a pinch of shichimi togarashi on top of the tofu when serving.
+8. The secret of a real Agedashi is to put the tofu cubes into the hot broth right before serving, so the top of the starch coating stays crisp while the bottom soaks up the aromatic broth.
+9. If you like even more piquant flavours, add finely grated daikon or a pinch of shichimi togarashi on top of the tofu when serving.

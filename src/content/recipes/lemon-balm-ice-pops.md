@@ -144,8 +144,5 @@ updatedAt: "2026-12-22"
 1. Bring the lemon balm, ginger and water just to a simmer in a small pan, then turn off the heat and leave until completely cool.
 2. Strain, then stir in the lemon juice and honey.
 3. Pour into ice-pop moulds and freeze overnight.
-
-## Tips
-
-- 2 tbsp dried lemon balm can replace the fresh leaves.
-- For a honey-free version, sweeten with ½ cup apple juice, brew the herbs in 2 cups of water and use only 1 tbsp lemon juice.
+4. 2 tbsp dried lemon balm can replace the fresh leaves.
+5. For a honey-free version, sweeten with ½ cup apple juice, brew the herbs in 2 cups of water and use only 1 tbsp lemon juice.

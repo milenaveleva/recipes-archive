@@ -252,7 +252,4 @@ createdAt: "2026-12-22"
 5. Pour the cooking cream over the mushrooms and zucchini. Season with salt and pepper and stir in the grated parmesan. Let the sauce heat through and thicken slightly.
 6. Toss the cooked gnocchi in the creamy sauce. If needed, add 1–2 tablespoons of the reserved cooking water for a silky texture.
 7. Serve straight away, with a little more parmesan and garnished with fresh basil leaves.
-
-## Tips
-
-- For a richer flavour, add a pinch of nutmeg or a few drops of fresh lemon juice to the creamy sauce.
+8. For a richer flavour, add a pinch of nutmeg or a few drops of fresh lemon juice to the creamy sauce.

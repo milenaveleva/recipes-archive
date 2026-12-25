@@ -216,7 +216,4 @@ createdAt: "2026-12-22"
 1. Peel the carrots and grate them finely. In a bowl, mix the grated carrot with the cream cheese, quark and lemon juice. Season to taste with salt and freshly ground black pepper.
 2. Cut rounds from the bread slices with a cookie cutter or a glass, and spread them generously with the carrot cream.
 3. Decorate the canapés with sesame seeds and small pieces of lemon slice for freshness. Serve straight away.
-
-## Tips
-
-- Don't throw away the bread trimmings: dry them and grind them into breadcrumbs, or turn them into croutons for soup.
+4. Don't throw away the bread trimmings: dry them and grind them into breadcrumbs, or turn them into croutons for soup.

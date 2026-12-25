@@ -216,7 +216,4 @@ createdAt: "2026-12-22"
 3. Cut the peaches into wedges. When the gnocchi are browned, stir in the peach wedges, drizzle with the honey and fry together for 1–2 minutes so the peaches caramelise slightly.
 4. Crumble over the gorgonzola and toss gently so the cheese starts to soften and turn creamy. Season with salt and freshly ground black pepper.
 5. Serve on a bed of fresh rocket, sprinkled with the toasted almonds, hot and straight away.
-
-## Tips
-
-- For an extra layer of flavour, finish with a few drops of balsamic glaze.
+6. For an extra layer of flavour, finish with a few drops of balsamic glaze.

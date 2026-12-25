@@ -297,8 +297,5 @@ createdAt: "2026-12-22"
 4. In a small bowl, whisk the freshly squeezed lemon juice with the remaining 2 tablespoons of olive oil and a pinch of salt and black pepper until you have a silky emulsion.
 5. In a large salad bowl, combine the warm beluga lentils, the baby spinach, half of the thinly sliced red onion and the chopped mint and parsley. Drizzle with the lemon dressing and toss gently.
 6. Pile the salad onto plates, spread the spiced roasted beetroot over it, crumble the creamy feta on top and finally sprinkle with the toasted walnut and sesame mix and the ruby pomegranate seeds. Serve straight away, warm or at room temperature.
-
-## Tips
-
-- Beluga lentils are perfect for salads because they hold their shape while cooking and keep their firm texture and elegant caviar-like look.
-- For a more intense Middle Eastern flavour, sprinkle the feta with a little sumac or grated lemon zest just before serving.
+7. Beluga lentils are perfect for salads because they hold their shape while cooking and keep their firm texture and elegant caviar-like look.
+8. For a more intense Middle Eastern flavour, sprinkle the feta with a little sumac or grated lemon zest just before serving.

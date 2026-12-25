@@ -238,7 +238,4 @@ createdAt: "2026-12-22"
 2. For the dressing, mix the olive oil, honey, Dijon mustard, a pinch of salt and the ground black pepper in a small bowl.
 3. Put the salad leaves into a large salad bowl and add the diced avocado, the thinly sliced radishes and the cooled lentils. Dice or crumble the feta over the salad.
 4. Drizzle with the dressing and toss gently. Sprinkle with the roughly chopped walnuts to serve.
-
-## Tips
-
-- For a more filling meal, serve with fresh whole-wheat baguette.
+5. For a more filling meal, serve with fresh whole-wheat baguette.

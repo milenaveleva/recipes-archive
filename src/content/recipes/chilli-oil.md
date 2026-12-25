@@ -121,7 +121,4 @@ createdAt: "2026-12-22"
 
 1. Put the oil and chilli flakes in a small saucepan over a medium heat and warm for 1–3 minutes, watching closely, until the oil is hot and just shimmering. The flakes should infuse, not fry.
 2. Take the pan off the heat and leave the oil to steep until it has cooled to room temperature, then pour it into a clean glass jar.
-
-## Tips
-
-- Keeps at room temperature for a month.
+3. Keeps at room temperature for a month.

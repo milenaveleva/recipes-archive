@@ -145,7 +145,4 @@ updatedAt: "2026-12-22"
 1. Put the nettle tea in a teapot or jug, pour the hot water over and leave it until it reaches room temperature.
 2. Strain out the leaves, then stir in the apple juice and honey.
 3. Fill glasses with ice, pour the tea over and serve.
-
-## Tips
-
-- Freshly pressed juice from 5–6 apples can replace the bottled apple juice.
+4. Freshly pressed juice from 5–6 apples can replace the bottled apple juice.

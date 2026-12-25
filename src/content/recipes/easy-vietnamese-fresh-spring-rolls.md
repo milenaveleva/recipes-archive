@@ -165,7 +165,4 @@ createdAt: "2026-11-14"
 3. **Assembly and wrapping:** Dip each rice paper briefly into lukewarm water (about 5 seconds) to soften it, then lay it on a flat cutting board.
 4. On the lower third of the sheet layer a lettuce leaf, omelette strips, cucumber, carrot and avocado slices.
 5. Fold the lower part of the rice paper over the filling, fold in the two sides, then roll up tightly into a cylinder.
-
-## Tips
-
-- School snack tip: wrap each roll separately in a slightly damp paper towel and keep in a closed container in the fridge, so the rice paper does not dry out and stays perfectly fresh until the next day.
+6. School snack tip: wrap each roll separately in a slightly damp paper towel and keep in a closed container in the fridge, so the rice paper does not dry out and stays perfectly fresh until the next day.

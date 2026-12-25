@@ -274,7 +274,4 @@ createdAt: "2026-12-22"
 6. In a small bowl, stir the yogurt, ground ginger and soy sauce together until smooth.
 7. Add the lemon juice, raisins, croutons and half of the chopped peanuts to the vegetables and toss well.
 8. To serve, pile the tuna on top, sprinkle with the remaining peanuts and drizzle with the dressing.
-
-## Tips
-
-- For an even fresher taste, add a little fresh parsley or coriander to the salad.
+9. For an even fresher taste, add a little fresh parsley or coriander to the salad.

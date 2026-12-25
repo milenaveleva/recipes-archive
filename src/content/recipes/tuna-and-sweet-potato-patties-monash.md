@@ -238,8 +238,5 @@ createdAt: "2026-12-22"
 5. Shape into 12 patties about 1.5 cm thick and press each one into the sesame mixture to coat.
 6. Brush the patties with the oil and brown them in a large non-stick frying pan over a medium heat in batches, 4–5 minutes a side.
 7. Move them to the tray and bake for 10–15 minutes, until hot through. Serve with vegetables or a salad.
-
-## Tips
-
-- Cooked patties freeze well; reheat them in the microwave for a quick lunch.
-- Shaped smaller, they make good finger food.
+8. Cooked patties freeze well; reheat them in the microwave for a quick lunch.
+9. Shaped smaller, they make good finger food.

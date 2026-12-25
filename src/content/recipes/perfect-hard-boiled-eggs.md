@@ -129,7 +129,4 @@ createdAt: "2026-12-22"
 1. Place the eggs in a single layer in a small saucepan. Cover with enough cold water to come at least 5 cm above them.
 2. Bring the water to the boil and boil for exactly 1 minute. Then take the pan off the heat, cover with a lid and leave to stand for 12 minutes.
 3. After the 12 minutes, put the eggs straight into iced water to stop the cooking and make them easier to peel.
-
-## Tips
-
-- The method works for any number of eggs, as long as they sit in a single layer and are well covered with water.
+4. The method works for any number of eggs, as long as they sit in a single layer and are well covered with water.

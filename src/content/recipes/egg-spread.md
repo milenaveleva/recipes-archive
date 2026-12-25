@@ -184,7 +184,4 @@ createdAt: "2026-12-22"
 1. Hard-boil the eggs, peel them and halve them lengthways. Put the yolks in a bowl and finely chop the whites.
 2. Mash the yolks with a fork, add the cream cheese, the yogurt, the mustard, the salt and the pepper, then mix thoroughly.
 3. Stir in the chopped egg whites and chill in the fridge before serving.
-
-## Tips
-
-- Replace part of the mustard with Dijon for a stronger flavour. You can also add finely chopped parsley or chives.
+4. Replace part of the mustard with Dijon for a stronger flavour. You can also add finely chopped parsley or chives.

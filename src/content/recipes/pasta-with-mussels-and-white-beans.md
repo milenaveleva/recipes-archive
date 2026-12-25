@@ -229,7 +229,4 @@ createdAt: "2026-11-22"
 3. Cook the pasta in lightly salted water until al dente. It is worth taking it out a little early, because it will finish cooking in the pan with the sauce.
 4. Clean the mussels, open them and put the meat together with its juices in a bowl. Pour olive oil into another hot pan, add one crushed garlic clove and the remaining parsley, then pour in the mussel meat with its juices.
 5. Fry briefly, then add the quartered cherry tomatoes and the drained beans. Cook everything together for 2–3 minutes. Finally toss in the cooked pasta, season with pepper and drizzle with a little fresh olive oil. Serve in deep plates.
-
-## Tips
-
-- Use a good-quality extra virgin olive oil for serving, to bring out the flavour of the seafood even more.
+6. Use a good-quality extra virgin olive oil for serving, to bring out the flavour of the seafood even more.

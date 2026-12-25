@@ -238,8 +238,5 @@ createdAt: "2026-12-22"
 5. Put it in the preheated oven and bake for 35–40 minutes, until the top is golden and crisp.
 6. While the prósza bakes, mix the remaining 200 g of sour cream with the other 2 crushed garlic cloves and a pinch of salt.
 7. Let the prósza cool for 5 minutes after taking it out of the oven, then cut it into squares. To serve, spread with the garlic sour cream and sprinkle with freshly chopped parsley.
-
-## Tips
-
-- The prósza is best when the bottom of the tin is generously greased: this gives it a real crisp crust.
-- You can enrich it with grated cheese in the last few minutes of baking.
+8. The prósza is best when the bottom of the tin is generously greased: this gives it a real crisp crust.
+9. You can enrich it with grated cheese in the last few minutes of baking.

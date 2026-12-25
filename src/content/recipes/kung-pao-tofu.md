@@ -276,8 +276,5 @@ createdAt: "2026-12-22"
 6. Add the red pepper and the peanuts and stir-fry over high heat, tossing constantly, for 2–3 minutes so the pepper stays crisp.
 7. Return the crisp tofu to the wok and pour in the sauce. Toss well: the starch thickens the sauce within a minute into a glossy glaze that coats everything.
 8. Turn off the heat, drizzle with the sesame oil and scatter with the reserved green spring onion. Serve at once on its own or with freshly steamed brown rice.
-
-## Tips
-
-- Press the tofu well under a weight before frying: the drier its surface, the crisper the starch coating gets in the wok.
-- If you like it extra hot, fry a few Sichuan peppercorns with the garlic for an authentic aroma.
+9. Press the tofu well under a weight before frying: the drier its surface, the crisper the starch coating gets in the wok.
+10. If you like it extra hot, fry a few Sichuan peppercorns with the garlic for an authentic aroma.

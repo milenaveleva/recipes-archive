@@ -181,7 +181,4 @@ updatedAt: "2026-12-22"
 
 1. Whisk the lime juice and honey together in a medium bowl.
 2. Add the grapes, strawberries, peaches and mint and fold everything together gently. Serve straight away.
-
-## Tips
-
-- Blackberries or raspberries can replace some of the strawberries, and nectarines or apricots the peaches.
+3. Blackberries or raspberries can replace some of the strawberries, and nectarines or apricots the peaches.

@@ -272,8 +272,5 @@ createdAt: "2026-12-22"
 4. Clean and rinse the sea bream thoroughly, then pat completely dry with kitchen paper. Season both sides and the cavity lightly with the remaining salt and pepper and drizzle with the remaining tablespoon of olive oil.
 5. Lay the fish on top of the thick pepper and tomato sofrito. Bake for 20–25 minutes until the flesh is white, flaky and comes away easily from the bone.
 6. Scatter with chopped fresh parsley and serve hot, with whole-grain bread or boiled potatoes to mop up the sauce.
-
-## Tips
-
-- For an authentic Andalusian sofrito, cook the vegetables slowly and gently so the sweetness of the onion and peppers balances the tart tomato.
-- With sea bream fillets instead of whole fish, the baking time drops to 12–15 minutes.
+7. For an authentic Andalusian sofrito, cook the vegetables slowly and gently so the sweetness of the onion and peppers balances the tart tomato.
+8. With sea bream fillets instead of whole fish, the baking time drops to 12–15 minutes.

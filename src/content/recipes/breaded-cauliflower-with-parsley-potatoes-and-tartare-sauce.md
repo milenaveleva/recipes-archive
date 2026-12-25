@@ -261,8 +261,5 @@ createdAt: "2026-12-22"
 6. Coat the cooled, dry cauliflower florets thoroughly in the flour, dip them in the beaten egg, then roll them in the breadcrumbs so they are evenly covered.
 7. Heat the sunflower oil in a deep frying pan to about 170 °C. Fry the breaded cauliflower for 3–4 minutes on each side until evenly golden and crisp. Drain on kitchen paper.
 8. Arrange the hot crisp cauliflower on plates next to the parsley potatoes, sprinkle with the remaining parsley and serve with plenty of the cold, creamy tartare sauce.
-
-## Tips
-
-- Let the par-boiled florets cool and dry completely: on a wet surface the coating soaks through and falls off during frying.
-- For an even crisper coating, replace half of the breadcrumbs with panko.
+9. Let the par-boiled florets cool and dry completely: on a wet surface the coating soaks through and falls off during frying.
+10. For an even crisper coating, replace half of the breadcrumbs with panko.

@@ -290,7 +290,4 @@ createdAt: "2026-12-22"
 4. Meanwhile, boil the orzo in salted water until tender, following the packet timing, then drain.
 5. Blend or whisk the tahini, cold water, lemon juice, honey, olive oil, salt and chilli flakes until smooth.
 6. Toss the rocket and orzo with half the dressing on a large platter, then scatter over the squash, shallot, dates and almonds. Spoon over the rest of the dressing and season to taste.
-
-## Tips
-
-- It serves 6 as a side or 4 as a main. A drained can of chickpeas roasted with the squash adds protein, and crumbled tofu ricotta can go on top.
+7. It serves 6 as a side or 4 as a main. A drained can of chickpeas roasted with the squash adds protein, and crumbled tofu ricotta can go on top.

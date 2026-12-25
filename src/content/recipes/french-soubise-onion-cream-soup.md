@@ -223,8 +223,5 @@ createdAt: "2026-12-22"
 5. Take the soup off the heat and blend it with a stick blender until completely smooth and silky. For a truly velvety texture, pass it through a fine sieve.
 6. Return the soup to the hob, pour in the plant-based cream and season with the salt, ground white pepper and a pinch of freshly grated nutmeg. Heat through thoroughly but do not let it boil again.
 7. Ladle the hot Soubise soup into deep bowls and sprinkle with finely chopped fresh chives. Serve warm.
-
-## Tips
-
-- A classic Soubise soup is snow-white or a delicate cream colour, so the onions must not brown, and finely ground white pepper is used instead of black.
-- The starch in the rice is the soup's natural thickener: together with the cream it gives a light, velvety texture without a roux or flour.
+8. A classic Soubise soup is snow-white or a delicate cream colour, so the onions must not brown, and finely ground white pepper is used instead of black.
+9. The starch in the rice is the soup's natural thickener: together with the cream it gives a light, velvety texture without a roux or flour.

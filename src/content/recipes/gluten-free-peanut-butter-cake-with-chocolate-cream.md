@@ -243,7 +243,4 @@ createdAt: "2026-12-22"
 4. Meanwhile, make the chocolate cream: in a small bowl, mix the quark, the cocoa powder, the remaining 40 g honey and 40 ml oat milk, then beat until smooth and fluffy.
 5. Once the cake is cool, cut it in half horizontally. Spread half the cream on the bottom layer, place the top layer on it, then spread the rest of the cream over the top and sides of the cake.
 6. Chill for at least 2 hours before serving so the flavours come together.
-
-## Tips
-
-- Sprinkle the top of the cake with roughly chopped roasted peanuts for an even more intense flavour.
+7. Sprinkle the top of the cake with roughly chopped roasted peanuts for an even more intense flavour.

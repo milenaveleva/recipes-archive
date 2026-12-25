@@ -239,7 +239,4 @@ createdAt: "2026-12-22"
 2. Finely chop the red onion and cut the wild garlic into larger pieces. Pick the parsley leaves and chop them finely. Crack the eggs into a bowl, season with salt and pepper and beat well.
 3. Heat the oil in a medium frying pan and soften the onion until translucent. Add the potato slices and fry briefly, stirring now and then. Stir in the wild garlic and parsley. As soon as the herbs have wilted, pour over the beaten eggs and cover the pan. Cook over low heat for a few minutes until the egg has set on top too. If you like, flip it with the help of a plate and brown the other side. When done, sprinkle with grated Grana Padano.
 4. Serve with fresh mixed salad leaves drizzled with a little lemon juice.
-
-## Tips
-
-- For a creamier omelette, beat a tablespoon of Greek yogurt into the eggs.
+5. For a creamier omelette, beat a tablespoon of Greek yogurt into the eggs.

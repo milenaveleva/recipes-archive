@@ -238,8 +238,5 @@ createdAt: "2026-12-22"
 3. Heat the olive oil in the same pan over medium heat. Add the washed grapes, the finely chopped rosemary leaves and the thinly sliced garlic. Fry for 4–5 minutes, until the grapes begin to burst, brown and release their sweet juice. Drizzle with the balsamic vinegar and season with salt and pepper.
 4. Add the olive oil and about 100 ml of the hot pasta water to the pan and bring to the boil to emulsify the sauce, then toss in the hot drained spaghetti. Toss over high heat for 1–2 minutes so the pasta absorbs the sweet rosemary sauce (add a little more cooking water if needed).
 5. Take the pan off the heat, add half of the grated pecorino and the toasted walnuts and toss well. Serve hot, sprinkled with the remaining pecorino and freshly ground pepper.
-
-## Tips
-
-- Choose crisp, seedless dark or red grapes, which caramelise beautifully and add a sharp sweetness to the salty pecorino.
-- The pasta water is essential for a silky sauce: its starch forms an emulsion in the pan.
+6. Choose crisp, seedless dark or red grapes, which caramelise beautifully and add a sharp sweetness to the salty pecorino.
+7. The pasta water is essential for a silky sauce: its starch forms an emulsion in the pan.

@@ -198,8 +198,5 @@ createdAt: "2026-12-22"
 5. Line a deep sieve with clean cheesecloth or a cotton napkin and set it over a bowl. Carefully ladle in the curds and let the excess whey drain off.
 6. Gather the four corners of the cloth, twist them tightly, tie with kitchen string and hang in a cool place for 3–4 hours (or press under a weight in the fridge) until fully drained and set.
 7. Unwrap the sárgatúró, cut it into finger-thick slices and serve with fresh, fluffy braided milk loaf for breakfast or brunch.
-
-## Tips
-
-- Wrapped airtight in the fridge, sárgatúró stays fresh and sliceable for 3–4 days.
-- For a savoury version, leave out the sweeteners and add finely chopped fresh chives and spring onion.
+8. Wrapped airtight in the fridge, sárgatúró stays fresh and sliceable for 3–4 days.
+9. For a savoury version, leave out the sweeteners and add finely chopped fresh chives and spring onion.

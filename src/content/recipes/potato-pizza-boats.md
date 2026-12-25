@@ -244,7 +244,4 @@ updatedAt: "2026-12-22"
 3. Meanwhile, whisk the tomato paste, oregano, thyme, honey and water into a sauce.
 4. Once the potatoes can be handled, halve them lengthwise and scoop a hollow out of the cut side of each to make a boat. Spoon a couple of tablespoons of sauce into each and pile on the toppings.
 5. Return to the oven for 15–20 minutes until the vegetables are cooked, and serve straight away with fresh basil.
-
-## Tips
-
-- Use any mix of the toppings you like.
+6. Use any mix of the toppings you like.

@@ -246,8 +246,5 @@ createdAt: "2026-12-22"
 5. Pour in the apple juice and the cider vinegar, scraping up the browned bits from the bottom of the pan with a wooden spoon. Boil briskly for 2 minutes, then add the warm vegetable broth. Stir until smooth and simmer for 2–3 minutes until the sauce thickens gently.
 6. Carefully return the seared hake to the pan. Cover, lower the heat and braise gently for 6–8 minutes until the fish is cooked through and stays tender and flaky.
 7. Uncover and scatter generously with finely chopped fresh parsley. Serve warm straight from the pan with crusty whole-wheat bread, boiled potatoes or brown rice.
-
-## Tips
-
-- A tart apple variety gives the best balance to the sauce.
-- Don't overcook the fish: hake is very delicate, so the short searing and a few minutes of gentle braising in the sauce are all it needs.
+8. A tart apple variety gives the best balance to the sauce.
+9. Don't overcook the fish: hake is very delicate, so the short searing and a few minutes of gentle braising in the sauce are all it needs.

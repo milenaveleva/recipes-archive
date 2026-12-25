@@ -212,7 +212,4 @@ createdAt: "2026-12-22"
 7. Leave the baked cake to cool completely.
 8. If you did not decorate it with fruit before baking, top the cooled cake with fresh or thawed forest berries now.
 9. The cake keeps in the fridge for 3–4 days.
-
-## Tips
-
-- The cake is even creamier if it rests in the fridge for a few hours before serving.
+10. The cake is even creamier if it rests in the fridge for a few hours before serving.

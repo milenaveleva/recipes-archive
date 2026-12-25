@@ -157,7 +157,4 @@ updatedAt: "2026-12-22"
 3. Add the puffed rice and fold with a spatula until every grain is coated.
 4. Tip the mixture into the dish and press it down firmly into an even layer.
 5. Chill for at least 1 hour, until firm, then lift out and cut into 9 bars. Keep them in the fridge.
-
-## Tips
-
-- Choose a cashew butter made from cashews alone.
+6. Choose a cashew butter made from cashews alone.

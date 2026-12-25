@@ -325,8 +325,5 @@ createdAt: "2026-12-22"
 7. For the dumpling dough, mix the remaining 300 g flour with the 2 eggs, 1 tsp salt and gradually enough water (about 180–200 ml) to make a soft but not runny dough. Mix only until it comes together; do not overwork it.
 8. Press the dough through a dumpling maker into the boiling salted water. When the dumplings rise to the surface, cook them 1–2 minutes more, then lift them out with a slotted spoon into a bowl. Drizzle the olive oil over them and toss so they do not stick together.
 9. To serve, put a generous portion of dumplings on each plate, spoon over the hot, creamy Brussels sprout paprikash and scatter generously with freshly chopped parsley.
-
-## Tips
-
-- Do not overcook the sprouts, so they keep their bright green colour and fresh, nutty crunch.
-- Tempering is the key to the thickener: always add a few spoonfuls of hot sauce to the sour cream mixture first, so it stays smooth and lump-free.
+10. Do not overcook the sprouts, so they keep their bright green colour and fresh, nutty crunch.
+11. Tempering is the key to the thickener: always add a few spoonfuls of hot sauce to the sour cream mixture first, so it stays smooth and lump-free.

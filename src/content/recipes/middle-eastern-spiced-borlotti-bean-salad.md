@@ -273,8 +273,5 @@ createdAt: "2026-12-22"
 6. In a large salad bowl, toss the cooled beans with the halved cherry tomatoes, the sliced red onion and three quarters of the chopped parsley.
 7. Drizzle with the freshly squeezed lemon juice and the remaining 20 ml of olive oil and mix gently.
 8. To serve, crumble the feta over the top and sprinkle with the remaining parsley. Serve lukewarm or cool, on its own or with whole-wheat pita.
-
-## Tips
-
-- Like Turkish barbunya pilaki, this salad is even better the next day, well chilled, as the beans soak up the olive oil, lemon and cumin.
-- For a heartier salad, sprinkle with a few toasted pine nuts or roughly chopped walnuts.
+9. Like Turkish barbunya pilaki, this salad is even better the next day, well chilled, as the beans soak up the olive oil, lemon and cumin.
+10. For a heartier salad, sprinkle with a few toasted pine nuts or roughly chopped walnuts.

@@ -243,7 +243,4 @@ createdAt: "2026-12-22"
 3. Add the ricotta and the oat milk and mix well. Finally fold in the whisked egg whites very gently.
 4. Heat a little olive oil in a frying pan and fry small pancakes over a medium heat until golden brown on both sides.
 5. Serve with fresh blueberries and a drizzle of honey.
-
-## Tips
-
-- For an even airier texture, fold the egg whites into the batter very gently with a spatula.
+6. For an even airier texture, fold the egg whites into the batter very gently with a spatula.

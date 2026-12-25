@@ -260,8 +260,5 @@ createdAt: "2026-12-22"
 4. Spread the dill and quark cream evenly over the pancakes, roll them up tightly, then halve them or lay them side by side in a baking dish greased with a little of the olive oil.
 5. Spread the remaining 100 g sour cream over the pancakes in the dish, sprinkle with the grated cheese and drizzle with the remaining olive oil.
 6. Bake in the oven preheated to 190 °C for 15–20 minutes, until the cheese on top is golden and crisp and the sour cream sauce bubbles silkily. Serve hot, sprinkled with fresh dill.
-
-## Tips
-
-- The soda water in the batter makes the pancakes light and airy, so they soak up the creamy quark filling perfectly.
-- For a stronger flavour, add 50 g sheep's curd cheese to the filling.
+7. The soda water in the batter makes the pancakes light and airy, so they soak up the creamy quark filling perfectly.
+8. For a stronger flavour, add 50 g sheep's curd cheese to the filling.

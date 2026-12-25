@@ -278,8 +278,5 @@ createdAt: "2026-11-14"
 6. Drizzle with part of the spiced plant-based sour cream mixture and sprinkle with a third of the grated Trappista cheese. Repeat the layering with the remaining vegetables and onion, and finish the top with the remaining plant-based sour cream mixture, a drizzle of the remaining olive oil and plenty of Trappista cheese.
 7. **Baking and serving:** Place the dish in an oven preheated to 190 °C and bake with top and bottom heat for about 35-40 minutes until the cheese on top is golden and bubbling and the vegetables are tender.
 8. Remove from the oven and let the casserole rest for 10 minutes so the slices can be cut neatly. Sprinkle with the finely chopped fresh parsley before serving.
-
-## Tips
-
-- The pleasantly sweet, nutty flavour of celeriac concentrates during baking; if you want an especially intense aroma, instead of parboiling you can pan-fry the slices in olive oil before layering.
-- If you like smoky flavours, replace half of the Trappista cheese with smoked cheese, or put a few sautéed mushrooms between the layers.
+9. The pleasantly sweet, nutty flavour of celeriac concentrates during baking; if you want an especially intense aroma, instead of parboiling you can pan-fry the slices in olive oil before layering.
+10. If you like smoky flavours, replace half of the Trappista cheese with smoked cheese, or put a few sautéed mushrooms between the layers.

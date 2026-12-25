@@ -272,7 +272,4 @@ createdAt: "2026-12-22"
 6. Layer half of the potato slices in the tin, salt them lightly, then spread the creamy paprika mushroom mixture evenly over them. Cover with the remaining potato slices.
 7. Sprinkle the top with the grated Trappista cheese. Bake in the preheated oven for 25–30 minutes, until the cheese is golden, crisp and bubbling and the potatoes are completely tender.
 8. Let it rest in the tin for 5–10 minutes before serving, then sprinkle with finely chopped fresh parsley and serve warm.
-
-## Tips
-
-- Best served with fermented cucumbers, pickled peppers or a fresh green salad.
+9. Best served with fermented cucumbers, pickled peppers or a fresh green salad.

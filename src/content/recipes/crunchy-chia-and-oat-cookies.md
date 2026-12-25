@@ -217,7 +217,4 @@ createdAt: "2026-12-22"
 3. In another bowl, mix the flour, baking soda, salt and dried thyme, then add the oats. Mix the soaked chia seeds with the lemon juice and add them to the oil and honey mixture a spoonful at a time. Finally, gently fold in the dry ingredients.
 4. Preheat the oven to 190 °C and line two baking trays with baking paper. Divide the dough into 12 equal portions. Shape them into balls the size of a ping-pong ball and place them well apart on the trays (about 10 × 10 cm apart). Flatten the balls to about 1–1.5 cm thick with the back of a wet spoon.
 5. Bake the cookies for 13–14 minutes, until the edges are lightly golden. They may still look soft when they come out, but they firm up as they cool. Move them straight onto a rack to cool so they stay crisp. Store in an airtight tin, and serve with a cup of black tea.
-
-## Tips
-
-- To bake two trays at once, use the fan setting at 170 °C and swap the trays after 10 minutes.
+6. To bake two trays at once, use the fan setting at 170 °C and swap the trays after 10 minutes.

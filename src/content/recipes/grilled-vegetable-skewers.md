@@ -224,8 +224,5 @@ createdAt: "2026-12-22"
 2. Mix the olive oil with the lemon juice, crushed garlic, finely chopped fresh herbs (thyme, oregano, basil, or parsley as you like), salt and freshly ground pepper.
 3. **Grilling:** Brush the skewers generously with the marinade, then grill over medium heat for about 15 minutes until done.
 4. Turn the skewers constantly while grilling and keep brushing them with the remaining marinade so they stay juicy.
-
-## Tips
-
-- If you use wooden sticks, soak them in cold water for at least 30 minutes before grilling so they do not catch fire.
-- You can thread other things onto the skewers too, such as corn, mushrooms, Brussels sprouts, or even pieces of tofu, tempeh or halloumi.
+5. If you use wooden sticks, soak them in cold water for at least 30 minutes before grilling so they do not catch fire.
+6. You can thread other things onto the skewers too, such as corn, mushrooms, Brussels sprouts, or even pieces of tofu, tempeh or halloumi.

@@ -165,7 +165,4 @@ createdAt: "2026-11-14"
 2. Put the fruit in a blender and pour in the almond drink.
 3. Blend until completely creamy and smooth.
 4. Pour into a glass and garnish the top with flaxseed and fresh mint leaves. Drink immediately!
-
-## Tips
-
-- For an even more refreshing drink, use frozen mango cubes or add a few ice cubes before blending.
+5. For an even more refreshing drink, use frozen mango cubes or add a few ice cubes before blending.

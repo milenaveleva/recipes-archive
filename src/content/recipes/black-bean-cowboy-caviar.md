@@ -247,7 +247,4 @@ updatedAt: "2026-12-22"
 1. Soak the black beans overnight, drain, then simmer in fresh water for about 1 hour until tender. Drain and cool.
 2. Whisk the lime juice and honey together in a bowl.
 3. Add everything else and stir gently until evenly mixed. Serve straight away or chill until needed.
-
-## Tips
-
-- Serve with crackers or crisp vegetable sticks for scooping.
+4. Serve with crackers or crisp vegetable sticks for scooping.

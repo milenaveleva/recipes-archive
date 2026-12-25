@@ -206,7 +206,4 @@ createdAt: "2026-12-22"
 3. Take out half of the cooked rice and blend it completely smooth with the remaining 150 ml oat milk. Return the purée to the pan with the rest of the rice, add the cinnamon and cook over low heat for 2–3 minutes, stirring constantly, until it comes together and thickens.
 4. Divide the pudding between two bowls and chill in the fridge for at least 1 hour.
 5. Before serving, scatter the chilled pudding with the roughly chopped walnuts and the remaining raisins.
-
-## Tips
-
-- For an even creamier texture, use almond milk.
+6. For an even creamier texture, use almond milk.

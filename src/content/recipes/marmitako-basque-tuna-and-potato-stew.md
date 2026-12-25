@@ -284,8 +284,5 @@ createdAt: "2026-12-22"
 4. Add the potato chunks to the pan, then pour in enough hot vegetable broth to just cover them. Season with salt and pepper to taste, then cover and simmer for about 20 minutes, until the potatoes are very tender.
 5. Cut the fresh tuna into cubes of about 3 cm and season lightly with salt and pepper. When the potatoes are tender, take the pan off the heat and gently stir in the tuna. Cover the pan and leave it in the hot stew for 4–5 minutes: the residual heat cooks the fish until perfectly juicy and tender without drying it out.
 6. Sprinkle generously with chopped fresh parsley before serving. Serve with crusty whole-wheat bread for mopping up the rich, spiced sauce.
-
-## Tips
-
-- The secret of marmitako is snapping the potatoes (chascar): breaking the chunks off with a twist of the blade instead of cutting them cleanly lets the starch act as a natural thickener.
-- Never boil the tuna for long: in the steam of the covered pan it stays tender in a few minutes.
+7. The secret of marmitako is snapping the potatoes (chascar): breaking the chunks off with a twist of the blade instead of cutting them cleanly lets the starch act as a natural thickener.
+8. Never boil the tuna for long: in the steam of the covered pan it stays tender in a few minutes.

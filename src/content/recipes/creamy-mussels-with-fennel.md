@@ -218,7 +218,4 @@ createdAt: "2026-12-22"
 3. **Cooking:** Heat the olive oil in a saucepan over high heat, then sweat the onion and fennel in it until translucent. Season with salt, add the mussels and cover.
 4. After a minute and a half, pour in the plant-based cooking cream and 200 ml water. Cover again and cook for another 3.5 minutes.
 5. Take off the heat and stir in the chopped parsley. Serve immediately, for example with crusty whole-grain bread.
-
-## Tips
-
-- Eat only the mussels that opened during cooking!
+6. Eat only the mussels that opened during cooking!

@@ -188,7 +188,4 @@ updatedAt: "2026-12-22"
 3. Put the purée in a large bowl with the cassava flour, arrowroot, chickpea flour and salt and work it with a potato masher until crumbly. Then knead by hand for 3–5 minutes into a smooth dough, adding water a spoonful at a time only if it is dry, or a little more cassava flour if it feels sticky.
 4. Divide the dough into 4. Roll one piece at a time between two sheets of parchment to about 3 mm thick, keeping the rest covered. Peel off the top sheet and cut around an 18 cm lid to make a neat round.
 5. Heat a non-stick pan over medium-high heat, turn the tortilla into it and peel the parchment off straight away. Cook for 3–4 minutes a side until golden, then repeat with the rest.
-
-## Tips
-
-- Store the tortillas at room temperature in an airtight container.
+6. Store the tortillas at room temperature in an airtight container.

@@ -271,8 +271,5 @@ createdAt: "2026-12-22"
 5. Add the diced sweet potato, the brown lentils, the chopped tomatoes and half the coconut milk (the other half goes in at the end for extra creaminess). Season with the salt and stir well.
 6. Bring to the boil, then lower the heat and simmer covered for about 25–30 minutes until the sweet potato and lentils are tender. Then pour in the remaining coconut milk and boil for 2 more minutes.
 7. Turn off the heat and stir the baby spinach into the hot curry; the leaves wilt in the hot sauce within a minute. Serve the silky curry with the warm basmati rice.
-
-## Tips
-
-- For extra freshness, squeeze over a little lime juice or scatter with chopped fresh coriander when serving.
-- Brown lentils keep their pleasantly firm texture while cooking, so the curry does not turn mushy by the next day. It keeps for 3–4 days in a closed container in the fridge.
+8. For extra freshness, squeeze over a little lime juice or scatter with chopped fresh coriander when serving.
+9. Brown lentils keep their pleasantly firm texture while cooking, so the curry does not turn mushy by the next day. It keeps for 3–4 days in a closed container in the fridge.

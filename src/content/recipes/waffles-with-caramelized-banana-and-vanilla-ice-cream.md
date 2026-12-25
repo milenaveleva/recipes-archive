@@ -303,7 +303,4 @@ createdAt: "2026-12-22"
 5. Peel the bananas, cut them in half crosswise, then lengthwise too. In a non-stick frying pan, caramelize them on one side with the teaspoon of olive oil and the teaspoon of honey.
 6. Put the waffles on plates, top them with the caramelized banana pieces and add a scoop of vanilla ice cream to each.
 7. Drizzle the waffles with honey and sprinkle with toasted flaked almonds.
-
-## Tips
-
-- Toast the almonds in a dry frying pan for a few minutes until fragrant for an even more intense flavour.
+8. Toast the almonds in a dry frying pan for a few minutes until fragrant for an even more intense flavour.

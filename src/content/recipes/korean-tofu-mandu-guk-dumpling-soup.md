@@ -225,8 +225,5 @@ createdAt: "2026-11-14"
 5. In a large pot, bring the vegetable broth to the boil. Add the remaining ginger, garlic, the remaining 1 tablespoon of soy sauce and the remaining sesame oil.
 6. When the soup is simmering, carefully lower in the shaped mandu dumplings. Cook over moderate heat for 4-5 minutes until the dumplings float to the surface and the wrappers turn translucent and soft.
 7. Ladle the hot soup and tofu dumplings into deep bowls. Sprinkle with the reserved fresh spring onion rings and serve immediately, steaming hot.
-
-## Tips
-
-- The mandu dumplings can be made in advance and frozen on a tray; from frozen they can go straight into the hot broth, with a cooking time only 2 minutes longer.
-- For an even richer soup, in the last minute of cooking drizzle a lightly beaten egg into the hot broth while stirring slowly, as is Korean custom.
+8. The mandu dumplings can be made in advance and frozen on a tray; from frozen they can go straight into the hot broth, with a cooking time only 2 minutes longer.
+9. For an even richer soup, in the last minute of cooking drizzle a lightly beaten egg into the hot broth while stirring slowly, as is Korean custom.

@@ -250,8 +250,5 @@ createdAt: "2026-12-22"
 3. Mix the plant-based sour cream, the grated cheese and 1 beaten egg into the cooled vegetables. Stir the filling together thoroughly.
 4. Spread one sheet of filo on a clean tea towel, brush it thinly with olive oil, then lay the next sheet on top. Repeat until 4–5 sheets are stacked. Spread the filling evenly over the bottom third of the sheets, fold in the sides, then roll the strudel up tightly with the help of the tea towel.
 5. Place the strudel seam side down on a baking tray lined with baking paper. Beat the second egg with a fork and brush it over the top and sides. Bake in the oven preheated to 190 °C for 25–30 minutes until golden brown and crisp. Leave to cool for 10 minutes before slicing.
-
-## Tips
-
-- Cook off the moisture from the vegetables well in the pan so the filo stays crisp in the oven and does not go soggy.
-- Other leftover vegetables from the fridge (such as leek, celery, roasted squash or broccoli) work well in the filling too.
+6. Cook off the moisture from the vegetables well in the pan so the filo stays crisp in the oven and does not go soggy.
+7. Other leftover vegetables from the fridge (such as leek, celery, roasted squash or broccoli) work well in the filling too.

@@ -174,7 +174,4 @@ createdAt: "2026-12-22"
 1. Mix everything together in a bowl or pulse briefly in a food processor until the mixture sticks together when squeezed.
 2. Roll into balls about 3 cm across, pressing firmly so they hold their shape.
 3. Keep them in a sealed container in the fridge for up to 2 weeks, or wrap individually and freeze for up to 3 months.
-
-## Tips
-
-- For a nut-free batch, blitz lightly toasted pumpkin seeds to a paste with a tablespoon of melted coconut oil and use it for the peanut butter.
+4. For a nut-free batch, blitz lightly toasted pumpkin seeds to a paste with a tablespoon of melted coconut oil and use it for the peanut butter.

@@ -236,8 +236,5 @@ createdAt: "2026-12-22"
 3. Heat a large frying pan or grill pan over high heat with a little olive oil (about 2 teaspoons). Lay the opened fish in it skin side down and press gently with a spatula for 30 seconds so the skin doesn't curl. Fry for 3–4 minutes until the skin is crisp and golden, then turn carefully and cook the flesh side for another 2 minutes, until just cooked through and flaky. Move the fish to a warmed platter next to the fried potatoes.
 4. Wipe out the pan and add the remaining olive oil (about 1½ tablespoons). Add the thinly sliced garlic and the chilli cut into thin rings, and fry over low-medium heat until golden, taking care that the garlic doesn't burn.
 5. Take the pan off the heat and immediately pour in the white wine vinegar (careful, it will sizzle!). Swirl so the vinegar mixes with the oil, then stir in the finely chopped parsley. Pour this hot, fragrant garlic and chilli dressing straight over the opened fish and serve with fresh lemon wedges.
-
-## Tips
-
-- The key to dorada a la espalda is a hot pan and dry skin: blot off all moisture with kitchen paper for blistered, extra-crisp skin.
-- When you add the vinegar the pan should still be hot but off the heat, so the vinegar emulsifies gently with the oil without making the garlic bitter.
+6. The key to dorada a la espalda is a hot pan and dry skin: blot off all moisture with kitchen paper for blistered, extra-crisp skin.
+7. When you add the vinegar the pan should still be hot but off the heat, so the vinegar emulsifies gently with the oil without making the garlic bitter.

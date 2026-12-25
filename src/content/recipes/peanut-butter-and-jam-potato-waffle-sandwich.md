@@ -154,7 +154,4 @@ updatedAt: "2026-12-22"
 1. Steam the potatoes over boiling water, covered, for 40 to 50 minutes, until a fork slides in easily. Let them cool completely, then mash in a bowl until there are no lumps.
 2. Heat a non-stick waffle iron on high. Spread enough mashed potato to cover the plate, close the lid and cook for 10 to 15 minutes, until crisp. Repeat with the rest of the potato.
 3. Spread the warm waffles with peanut butter and jam, then fold or sandwich them together and eat at once.
-
-## Tips
-
-- Almond, cashew, sunflower or pumpkin seed butter can replace the peanut butter.
+4. Almond, cashew, sunflower or pumpkin seed butter can replace the peanut butter.

@@ -223,7 +223,4 @@ createdAt: "2026-12-22"
 5. Tear the mozzarella over the top and sprinkle with the grated Parmesan.
 6. Bake in the preheated oven for about 15–18 minutes, until the gnocchi are tender and the cheese has melted and turned golden.
 7. Scatter with fresh basil leaves and serve hot.
-
-## Tips
-
-- For an even creamier result, stir 2 tablespoons of ricotta into the pesto before baking.
+8. For an even creamier result, stir 2 tablespoons of ricotta into the pesto before baking.

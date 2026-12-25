@@ -251,8 +251,5 @@ createdAt: "2026-12-22"
 5. In a small bowl, whisk the remaining olive oil with the balsamic vinegar, a little salt and freshly ground black pepper.
 6. In a large salad bowl, toss the warm bulgur with the thyme mushrooms, the fresh rocket and the dressing.
 7. Divide the salad between plates and scatter with the toasted pine nuts and freshly shaved parmesan. Eat warm or at room temperature as a filling autumn main course.
-
-## Tips
-
-- For an even richer salad, add a few halved cherry tomatoes or some sun-dried tomatoes.
-- It packs well for a work lunch the next day; to keep the rocket crisp, toss it in just before eating.
+8. For an even richer salad, add a few halved cherry tomatoes or some sun-dried tomatoes.
+9. It packs well for a work lunch the next day; to keep the rocket crisp, toss it in just before eating.

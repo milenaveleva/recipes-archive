@@ -135,7 +135,4 @@ updatedAt: "2026-12-22"
 
 1. Blend the frozen grapes and coconut water until smooth.
 2. Pour into glasses and serve.
-
-## Tips
-
-- With fresh rather than frozen grapes, cut the coconut water to 2 cups for a less icy drink.
+3. With fresh rather than frozen grapes, cut the coconut water to 2 cups for a less icy drink.

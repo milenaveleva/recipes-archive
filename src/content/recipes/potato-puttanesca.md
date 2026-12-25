@@ -217,7 +217,4 @@ updatedAt: "2026-12-22"
 2. Meanwhile, put the onion, garlic, red pepper flakes and olives in a large nonstick skillet over medium-high heat and cook for 3–5 minutes until the onion turns translucent, adding a splash of water if it sticks.
 3. Stir in the passata, water and dried herbs, bring to a boil, then cover and simmer for 10–15 minutes.
 4. Add the potatoes and half the parsley and simmer for 5 minutes more, until the sauce thickens. Serve with the remaining parsley on top.
-
-## Tips
-
-- Fresh basil works in place of parsley.
+5. Fresh basil works in place of parsley.

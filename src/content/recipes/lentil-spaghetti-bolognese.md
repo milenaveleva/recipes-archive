@@ -347,9 +347,6 @@ updatedAt: "2026-12-22"
 4. Add the crushed tomatoes, lentils, parsley and salt. Bring to a gentle bubble, lower the heat and cook uncovered for 25–30 minutes, stirring from time to time, until thick and rich.
 5. While the sauce cooks, boil the spaghetti until al dente as the packet directs, then drain.
 6. Toss the spaghetti through the sauce until coated and serve hot with fresh herbs and lemon wedges for squeezing.
-
-## Tips
-
-- The sauce tastes even better the next day, so it is a good one to make in a large batch.
-- Extra vegetables such as carrot, cauliflower, broccoli or kale can go into the sauce.
-- Pick an Italian herb blend that contains herbs only.
+7. The sauce tastes even better the next day, so it is a good one to make in a large batch.
+8. Extra vegetables such as carrot, cauliflower, broccoli or kale can go into the sauce.
+9. Pick an Italian herb blend that contains herbs only.

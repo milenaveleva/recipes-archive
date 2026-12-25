@@ -229,8 +229,5 @@ createdAt: "2026-12-22"
 5. Peel and core the pears and cut them into neat wedges or cubes. Drizzle with the lemon juice so they don't brown.
 6. In a frying pan, heat the olive oil with the honey. Add the pear and the ground cinnamon and cook over medium heat for 5–6 minutes until golden and fragrant, so the pear softens slightly but keeps its shape.
 7. To serve, ladle the chilled custard into deep plates or glasses, set the fluffy meringue clouds on top, and spoon the warm spiced pear over them with the silky juices from the pan.
-
-## Tips
-
-- The meringue clouds turn out best when the milk is barely simmering; if it is too hot, the meringue collapses once lifted out.
-- For extra texture, scatter some flaked almonds or roughly chopped walnuts, toasted in a dry pan, over the top.
+8. The meringue clouds turn out best when the milk is barely simmering; if it is too hot, the meringue collapses once lifted out.
+9. For extra texture, scatter some flaked almonds or roughly chopped walnuts, toasted in a dry pan, over the top.

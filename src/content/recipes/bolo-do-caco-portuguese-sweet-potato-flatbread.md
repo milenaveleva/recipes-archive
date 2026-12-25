@@ -229,7 +229,4 @@ createdAt: "2026-12-22"
 3. Divide the risen dough into 6 equal pieces (about 150 g each). Shape them into balls, dust with a little flour and leave to rise for another 30 minutes under a tea towel.
 4. Heat a cast-iron frying pan. Flour the worktop and flatten the balls into rounds about 12 cm across. Brush off the excess flour and put them in the dry pan. Cook over a low heat for 4 minutes on each side.
 5. To serve, make the herb oil: finely chop the parsley and mix it with the olive oil, the crushed garlic and the sea salt. Split the warm flatbreads in half and spread them generously with the herb oil.
-
-## Tips
-
-- Bolo do caco makes an excellent base for a sandwich: fill it with a fried egg and grilled vegetables.
+6. Bolo do caco makes an excellent base for a sandwich: fill it with a fried egg and grilled vegetables.

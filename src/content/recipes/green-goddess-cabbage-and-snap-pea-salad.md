@@ -228,7 +228,4 @@ createdAt: "2026-12-22"
 
 1. Blend the tahini, yogurt, dill, chives, lemon juice, honey, salt and pepper for about a minute until smooth and pale green. Thin with a spoonful or two of water if it is too stiff to pour.
 2. Combine the cabbage, snap peas and spring onion greens in a large bowl, add the dressing and toss until every shred is coated.
-
-## Tips
-
-- Served as a main with a protein such as tofu or chickpeas on the side, the bowl feeds about 4.
+3. Served as a main with a protein such as tofu or chickpeas on the side, the bowl feeds about 4.

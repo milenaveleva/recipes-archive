@@ -329,7 +329,4 @@ createdAt: "2026-12-22"
 2. Finely chop the onion and slice the garlic. Soften the onion in the remaining 2 tbsp olive oil until translucent, add the garlic and fry together for 2 more minutes. Pour in the chopped tomatoes and bring to the boil. Season with salt and pepper, then add the vegetable broth and the red wine vinegar. Simmer over low heat for 10–15 minutes until the excess liquid has evaporated. Finally stir in a handful of chopped basil.
 3. Meanwhile make the béchamel. Warm the olive oil in a saucepan, sprinkle in the flour and cook for a minute, stirring constantly. Gradually pour in the oat milk and whisk until smooth. Add the bay leaves, nutmeg, salt and pepper. Simmer for about 10 minutes, stirring now and then, until it has the consistency of a pudding. Remove the bay leaves and stir in two thirds of the parmesan and a handful of chopped basil, keeping a few leaves back for garnish.
 4. Layer everything in an ovenproof dish of about 20 × 30 cm: start with a third of the aubergine, then a third of the tomato sauce. Lay a layer of lasagne sheets on top and spread with a third of the béchamel. Repeat the layers twice more. Sprinkle the last béchamel layer with the remaining parmesan and top with the sliced mozzarella. Cover with foil and bake for 50 minutes, removing the foil halfway so the cheese turns crisp. Garnish with fresh basil to serve.
-
-## Tips
-
-- Let the lasagne rest for 10 minutes after baking so it holds its layers when sliced.
+5. Let the lasagne rest for 10 minutes after baking so it holds its layers when sliced.

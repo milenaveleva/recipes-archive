@@ -182,7 +182,4 @@ createdAt: "2026-12-22"
 1. Preheat the oven to 180 °C and line a deep baking tin (about 25 × 25 cm) with baking paper.
 2. Sift the spelt flour into a large bowl and add the eggs, honey, vanilla protein powder, sparkling water and rapeseed oil. Mix with a stand mixer or hand whisk into a smooth, slightly runny batter. Pour it into the prepared tin and bake at 180–185 °C for 50–55 minutes.
 3. Leave the cake in the tin for 5 minutes, then lift it out and let it cool for at least 30 minutes. Finally, spread the quark evenly over the top. Slice and serve.
-
-## Tips
-
-- Flavour the quark with a little lemon zest or vanilla extract for a richer taste.
+4. Flavour the quark with a little lemon zest or vanilla extract for a richer taste.

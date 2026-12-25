@@ -300,8 +300,5 @@ updatedAt: "2026-12-22"
 4. Put the beans, water, smoked paprika, coriander, cayenne, garlic powder, oregano, onion powder, cumin, paprika and a pinch of salt in a frying pan and cook for 5–7 minutes, stirring, until the liquid has cooked off.
 5. Lay a tortilla flat and spoon some potato down the middle, then add beans, red onion, lettuce and salsa. Fold in the sides and roll it up tightly. Repeat with the remaining tortillas.
 6. Cut each burrito in half and serve with guacamole.
-
-## Tips
-
-- Cooked brown rice can stand in for the mashed potato.
-- Red lentil tortillas work as well as potato tortillas.
+7. Cooked brown rice can stand in for the mashed potato.
+8. Red lentil tortillas work as well as potato tortillas.

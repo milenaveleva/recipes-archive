@@ -241,8 +241,5 @@ createdAt: "2026-12-22"
 4. For the compote, mix 600 g of chopped kiwi with 55 g of honey and the lemon juice and zest, then cook until soft. Take out 3 tablespoons for the jelly. Once the rest has cooled to room temperature, blend part of the remaining kiwi and stir it into the compote to keep its colour, then chill.
 5. For the jelly, blend the 3 tablespoons of compote with one peeled, chopped kiwi. Whisk in the agar powder, bring to the boil and simmer for 1–2 minutes. Pour into a flat dish and chill. When set, cut into cubes.
 6. Whip the cream until stiff. Spoon kiwi compote into the hollows of the pavlova bases, then pile whipped cream on top. Decorate with the kiwi jelly cubes, fresh kiwi slices and the chopped pistachios. Serve immediately.
-
-## Tips
-
-- Bake the bases a day ahead so they have time to dry out perfectly in the oven.
-- Chill the cream well before whipping so it is as stable as possible.
+7. Bake the bases a day ahead so they have time to dry out perfectly in the oven.
+8. Chill the cream well before whipping so it is as stable as possible.

@@ -238,8 +238,5 @@ createdAt: "2026-11-22"
 4. Throw in the washed, drained fresh spinach in several batches. Wilt over higher heat for 1–2 minutes, until it has just collapsed but is still a nice bright green. Season with a little salt and freshly ground black pepper.
 5. Pour the drained hot spaghetti straight onto the spinach in the pan. Add 1 ladle of the reserved pasta water and sprinkle over half of the grated Parmesan. Toss and shake vigorously over high heat for 1 minute so that a silky, creamy emulsion coats the strands.
 6. **Serving:** Turn off the heat. To taste, drip over a few drops of fresh organic lemon juice and grate on a hint of lemon zest for freshness. Divide the pasta among deep plates and sprinkle with the crisp toasted pine nuts and the remaining grated Parmesan. Serve immediately, piping hot.
-
-## Tips
-
-- The pasta water is essential for the perfect sauce: the starch cooked out of the pasta and the olive oil form a creamy emulsion with the grated cheese, even without cream.
-- Because of their high oil content, pine nuts burn quickly, so do not leave the pan unattended while toasting, and as soon as they are toasted, tip them out of the hot pan immediately.
+7. The pasta water is essential for the perfect sauce: the starch cooked out of the pasta and the olive oil form a creamy emulsion with the grated cheese, even without cream.
+8. Because of their high oil content, pine nuts burn quickly, so do not leave the pan unattended while toasting, and as soon as they are toasted, tip them out of the hot pan immediately.

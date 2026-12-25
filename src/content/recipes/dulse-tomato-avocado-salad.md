@@ -207,7 +207,4 @@ updatedAt: "2026-12-22"
 1. Gently toss the avocado, tomato, cucumber, onion and dulse together in a large bowl.
 2. Add the lemon juice, pepper flakes and basil and fold carefully until everything is coated.
 3. Serve straight away or chill until needed.
-
-## Tips
-
-- Fresh dill works in place of the basil.
+4. Fresh dill works in place of the basil.

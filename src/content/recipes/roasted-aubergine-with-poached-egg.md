@@ -222,7 +222,4 @@ createdAt: "2026-12-22"
 6. Bring a small pan of water to the boil. Line a small bowl with cling film, pour in 1 teaspoon of sunflower oil and carefully crack in an egg, keeping the yolk whole. Gather the edges of the film so no air is left around the egg and tie it with kitchen string. Prepare the other eggs the same way.
 7. Put the wrapped eggs into the boiling water, turn the heat down low and cook for 5 minutes. Lift them onto a plate and carefully remove the film.
 8. To serve, pile the aubergine mixture on the plates, top with a poached egg, season lightly with salt and pepper and sprinkle with fresh chives.
-
-## Tips
-
-- Serve with fresh whole-wheat bread, new potatoes or on its own.
+9. Serve with fresh whole-wheat bread, new potatoes or on its own.

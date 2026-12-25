@@ -219,8 +219,5 @@ createdAt: "2026-12-22"
 8. As soon as it comes out of the oven, turn the hot sponge out onto a clean, lightly floured tea towel, so the apple layer is on top.
 9. Carefully peel the baking paper off the top, then, using the tea towel, roll it up tightly from the long side while still warm.
 10. Let the roll cool completely. Before serving, drizzle the top with a little honey and slice with a sharp knife.
-
-## Tips
-
-- Tart autumn apples (such as Jonagold, Idared or Boskoop) are best, as their fresh fruitiness balances the light, sweet sponge.
-- Turn and roll the sponge while it is still hot: warm sponge is flexible, and the steam from the apple keeps the roll soft without cracking.
+11. Tart autumn apples (such as Jonagold, Idared or Boskoop) are best, as their fresh fruitiness balances the light, sweet sponge.
+12. Turn and roll the sponge while it is still hot: warm sponge is flexible, and the steam from the apple keeps the roll soft without cracking.

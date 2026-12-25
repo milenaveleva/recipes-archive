@@ -226,8 +226,5 @@ createdAt: "2026-12-22"
 1. Let the cream cheese soften at room temperature while you chop everything else.
 2. Beat the cream cheese until smooth, then fold in the avocado, spinach, spring onion greens, coriander, green pepper, oil, tomato and lime juice.
 3. Season with the salt, pepper and as much chilli as you like.
-
-## Tips
-
-- A few quick pulses in a food processor chops and mixes everything in one go.
-- Press cling film onto the surface before chilling to stop it browning; it also freezes well in portions.
+4. A few quick pulses in a food processor chops and mixes everything in one go.
+5. Press cling film onto the surface before chilling to stop it browning; it also freezes well in portions.

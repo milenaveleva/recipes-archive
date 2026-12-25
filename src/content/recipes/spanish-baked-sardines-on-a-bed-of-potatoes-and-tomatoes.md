@@ -241,8 +241,5 @@ createdAt: "2026-11-14"
 5. Take the dish out of the oven. Arrange the tomato slices and lemon slices on the half-baked potato bed. Lay the sardines on top, sprinkle with the remaining garlic, add another pinch of salt and freshly ground black pepper, and finally drizzle with the remaining extra virgin olive oil.
 6. Return to the oven for another 12-15 minutes until the sardines are heated through, their aroma permeates the vegetable bed, and the tomatoes caramelise slightly.
 7. **Serving:** Take the fragrant tray out of the oven, sprinkle generously with freshly chopped parsley, squeeze over the juice of the reserved lemon, and serve immediately, hot, with crusty whole-wheat sourdough or whole-wheat baguette for dunking!
-
-## Tips
-
-- The secret of the perfect sauce is the combination of vegetable broth, lemon and quality olive oil: the potatoes absorb the aromas while a silky, dunkable sauce forms at the bottom of the tray.
-- If you use fresh sardines, drain them thoroughly after cleaning and scaling; if you make it with premium canned sardines, feel free to drizzle their fine olive oil over the vegetables before baking!
+8. The secret of the perfect sauce is the combination of vegetable broth, lemon and quality olive oil: the potatoes absorb the aromas while a silky, dunkable sauce forms at the bottom of the tray.
+9. If you use fresh sardines, drain them thoroughly after cleaning and scaling; if you make it with premium canned sardines, feel free to drizzle their fine olive oil over the vegetables before baking!

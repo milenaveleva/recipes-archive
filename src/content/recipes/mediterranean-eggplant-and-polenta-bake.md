@@ -291,8 +291,5 @@ createdAt: "2026-12-22"
 4. Grease a medium ovenproof dish with a little of the olive oil. Spread the hot, creamy polenta evenly over the base. Spread half of the tomato sauce over it, then arrange the roasted eggplant slices on top. Spoon over the rest of the sauce, tear or slice the drained mozzarella over it and finally sprinkle with the remaining grated Parmesan.
 5. Bake the eggplant bake in the 200 °C oven for 20–25 minutes, until the sauce bubbles, the mozzarella melts and the cheese on top turns golden. For an extra-crisp cheese crust, switch on the grill for the last 2–3 minutes.
 6. Take it out of the oven and let it stand at room temperature for 8–10 minutes so the polenta and the layers set a little and are easy to slice. Garnish with fresh basil leaves before serving. It is a filling, warming Mediterranean main on its own.
-
-## Tips
-
-- Cooking the polenta in a mix of oat milk and water gives a perfectly creamy texture. For an even richer flavour, use vegetable stock instead of the water.
-- Roasting the eggplant first is key: its flavour concentrates, its surface caramelises and the bake does not turn soggy from excess moisture.
+7. Cooking the polenta in a mix of oat milk and water gives a perfectly creamy texture. For an even richer flavour, use vegetable stock instead of the water.
+8. Roasting the eggplant first is key: its flavour concentrates, its surface caramelises and the bake does not turn soggy from excess moisture.

@@ -259,8 +259,5 @@ createdAt: "2026-11-14"
 6. **Csipetke and finishing:** While the goulash cooks, make the csipetke: work the flour together with the egg and a pinch of salt into a firm, elastic dough. With floured hands, pinch off tiny, bean-sized pieces.
 7. Drop the finished csipetke into the simmering vegetable goulash and cook for another 3-4 minutes, until the pieces of dough float to the top and are soft.
 8. Take off the heat, sprinkle with the finely chopped fresh parsley leaves and serve hot with crusty bread and plant-based sour cream, if you like.
-
-## Tips
-
-- The vegetable goulash is even tastier if you use homemade vegetable stock instead of water.
-- If you like spicy flavours, slice a fresh hot pepper into it when serving.
+9. The vegetable goulash is even tastier if you use homemade vegetable stock instead of water.
+10. If you like spicy flavours, slice a fresh hot pepper into it when serving.

@@ -231,8 +231,5 @@ createdAt: "2026-12-22"
 3. Wash and hull the strawberries and put them into a blender. Add the Greek yogurt, the honey, the freshly squeezed juice and finely grated zest of the lime, and a few fresh mint leaves.
 4. Blend the strawberries until completely silky. Taste and adjust the sweetness with honey or the acidity with a little more lime. Chill well in the fridge.
 5. To serve, ladle the cold strawberry soup into bowls, place 3–4 basil quark dumplings in the middle and garnish with fresh mint, strawberry slices and grated lime zest.
-
-## Tips
-
-- For an extra refreshing soup, blend in 2–3 ice cubes.
-- It can be made ahead: chill both the soup and the dumplings in the fridge until serving.
+6. For an extra refreshing soup, blend in 2–3 ice cubes.
+7. It can be made ahead: chill both the soup and the dumplings in the fridge until serving.

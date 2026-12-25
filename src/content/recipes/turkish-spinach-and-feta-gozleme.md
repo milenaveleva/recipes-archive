@@ -234,8 +234,5 @@ createdAt: "2026-12-22"
 7. Put the spinach and feta filling on one half of the dough, fold the other half over and press the edges down gently.
 8. Heat a dry frying pan over a medium heat and cook the flatbreads for 3–4 minutes per side, until golden and crisp.
 9. Brush the hot gözleme with olive oil straight away, cut into pieces and serve warm.
-
-## Tips
-
-- The thinner you roll the dough, the crisper the gözleme will be.
-- Serve with Greek yogurt or lemon slices for an even fresher taste.
+10. The thinner you roll the dough, the crisper the gözleme will be.
+11. Serve with Greek yogurt or lemon slices for an even fresher taste.

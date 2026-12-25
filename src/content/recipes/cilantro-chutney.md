@@ -207,7 +207,4 @@ updatedAt: "2026-12-22"
 
 1. Process everything except the water in a food processor until smooth, scraping down the sides often; add the water only if it will not come together.
 2. Serve straight away or keep chilled.
-
-## Tips
-
-- Two Medjool dates can replace the honey.
+3. Two Medjool dates can replace the honey.

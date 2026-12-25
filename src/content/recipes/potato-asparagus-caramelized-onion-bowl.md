@@ -182,8 +182,5 @@ updatedAt: "2026-12-22"
 2. Steam the asparagus for 5–8 minutes until bright green and tender.
 3. Meanwhile, cook the onion in a nonstick skillet over medium-high heat for 8–10 minutes until soft and browned, adding a spoonful of water whenever it starts to stick. Add the garlic for the last 1–2 minutes.
 4. Serve the potatoes and asparagus topped with the onions.
-
-## Tips
-
-- Steam the potatoes the night before and keep them in the fridge; crisp them up in the skillet, oven or air fryer when you are ready to eat.
-- Hot sauce, ketchup, mustard or fresh salsa go well on top.
+5. Steam the potatoes the night before and keep them in the fridge; crisp them up in the skillet, oven or air fryer when you are ready to eat.
+6. Hot sauce, ketchup, mustard or fresh salsa go well on top.

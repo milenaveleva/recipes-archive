@@ -188,7 +188,4 @@ createdAt: "2026-12-22"
 
 1. Put the almond milk, carrot, orange, orange peel, ginger, cinnamon and nutmeg in a high-speed blender.
 2. Blend on high for about a minute until as smooth as it will go; with a whole raw carrot the texture stays slightly grainy.
-
-## Tips
-
-- Add a little honey if your orange is on the tart side.
+3. Add a little honey if your orange is on the tart side.

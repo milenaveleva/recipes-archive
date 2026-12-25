@@ -195,7 +195,4 @@ createdAt: "2026-12-22"
 1. The evening before, mix the oats with the oat milk in a bowl, cover and refrigerate overnight. By morning the oats will have swollen, turned silky soft and soaked up most of the liquid.
 2. In the morning, quarter and core the apples and coarsely grate them, skin on. Drizzle straight away with the freshly squeezed lemon juice so they do not brown. Sweeten with honey according to the natural sweetness of the apples.
 3. Stir the soaked oats (with any remaining oat milk) and the Greek yogurt into the apple. Divide among bowls and sprinkle with the sliced almonds and raisins. Eat straight away.
-
-## Tips
-
-- You can swap the Greek yogurt for a plant-based yogurt, and the oat milk for apple or orange juice for a fresher flavour. Walnuts or hazelnuts also work well alongside the almonds.
+4. You can swap the Greek yogurt for a plant-based yogurt, and the oat milk for apple or orange juice for a fresher flavour. Walnuts or hazelnuts also work well alongside the almonds.

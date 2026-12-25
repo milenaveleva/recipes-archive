@@ -238,8 +238,5 @@ createdAt: "2026-11-22"
 5. Pour the drained penne into the pan with the browned artichokes. Add the lemon juice, the grated lemon zest, the remaining 1 tablespoon of olive oil and half of the reserved cooking water.
 6. Over high heat, shake and toss for 1-2 minutes so that a silky emulsion coats the penne. Turn off the heat and fold in the fresh parsley and half of the Parmesan.
 7. Serve immediately in deep plates, sprinkling the remaining grated Parmesan on top.
-
-## Tips
-
-- The starchy cooking water of the pasta and the olive oil, mixed with the cheese, make the perfect silky sauce.
-- The zest and fresh juice of an unwaxed organic lemon complement the full, nutty aroma of the artichoke fantastically.
+8. The starchy cooking water of the pasta and the olive oil, mixed with the cheese, make the perfect silky sauce.
+9. The zest and fresh juice of an unwaxed organic lemon complement the full, nutty aroma of the artichoke fantastically.

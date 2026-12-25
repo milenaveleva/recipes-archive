@@ -137,7 +137,4 @@ createdAt: "2026-12-22"
 
 1. Separate the garlic heads into cloves but leave the skins on. This protects them during cooking and keeps the inside creamy.
 2. Put the cloves in a small saucepan and pour in enough olive oil to cover them completely. Warm the oil over medium heat to about 90 °C. As soon as it reaches that temperature, take it off the heat and leave the garlic to cool completely in the oil. Then transfer to a clean jar with a tight lid.
-
-## Tips
-
-- Garlic confit changes texture and loses its sharp bite. To use it, simply squeeze the cloves out of their skins. It is excellent with roast vegetables or fish, mashed potatoes, sauces, dressings or flavoured spreads. Use the garlic oil for flavouring too.
+3. Garlic confit changes texture and loses its sharp bite. To use it, simply squeeze the cloves out of their skins. It is excellent with roast vegetables or fish, mashed potatoes, sauces, dressings or flavoured spreads. Use the garlic oil for flavouring too.

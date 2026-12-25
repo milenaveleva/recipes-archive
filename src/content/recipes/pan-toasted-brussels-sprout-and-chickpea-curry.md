@@ -290,8 +290,5 @@ createdAt: "2026-11-14"
 6. Pour in the chopped tomatoes and coconut milk, season with salt, then add the cooked chickpeas and the browned Brussels sprouts. Simmer over low heat, covered, for 12-15 minutes until the sprouts are tender and the sauce has thickened.
 7. **Side and serving:** Meanwhile, rinse the brown basmati rice and cook it covered in about 2-2.25 times its volume of lightly salted water for 30-40 minutes until tender, then let it rest covered for 10 minutes.
 8. Season the curry with fresh lime juice, sprinkle with finely chopped fresh coriander and serve immediately with the steamed brown basmati rice.
-
-## Tips
-
-- It is worth browning the Brussels sprouts nicely before adding them to the sauce: the caramelised bits give the coconut sauce a rich, nutty depth.
-- If you like heat, you can also slice a fresh red or green chilli in with the onion.
+9. It is worth browning the Brussels sprouts nicely before adding them to the sauce: the caramelised bits give the coconut sauce a rich, nutty depth.
+10. If you like heat, you can also slice a fresh red or green chilli in with the onion.

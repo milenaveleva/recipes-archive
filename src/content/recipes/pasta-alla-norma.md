@@ -228,8 +228,5 @@ createdAt: "2026-11-22"
 5. Meanwhile, bring plenty of lightly salted water to the boil in a large pot and cook the dry penne for 1 minute less than the time on the packet, so that it stays perfectly 'al dente'. Drain, but set aside 1 ladleful of the cooking water.
 6. **Assembly and serving:** Toss the cooked penne into the thick tomato sauce together with three quarters of the fried aubergine cubes. If necessary, add a few tablespoons of cooking water for a silky texture.
 7. Serve the hot pasta in deep plates, topped with the reserved crisp aubergine cubes, fresh basil leaves and plenty of crumbled creamy ricotta.
-
-## Tips
-
-- For the real Sicilian experience, fry the aubergine crisp in good-quality olive oil; the starch in the pasta cooking water helps the sauce coat the penne beautifully.
-- If you want an even more characterful flavour, besides fresh ricotta you can try aged salted ricotta (ricotta salata) or a little grated pecorino.
+8. For the real Sicilian experience, fry the aubergine crisp in good-quality olive oil; the starch in the pasta cooking water helps the sauce coat the penne beautifully.
+9. If you want an even more characterful flavour, besides fresh ricotta you can try aged salted ricotta (ricotta salata) or a little grated pecorino.

@@ -270,8 +270,5 @@ createdAt: "2026-11-14"
 4. Add the chopped green beans to the pot, toss thoroughly in the paprika base, then pour in the vegetable broth. Add the bay leaves and season with salt and ground black pepper. Bring to the boil, then cook covered over medium heat for 12-15 minutes until the green beans are just tender but still crunchy.
 5. Meanwhile, make the thickener: stir the plant-based sour cream with the flour and a few tablespoons of the warm cooking liquid (tempering) until completely smooth. Slowly drizzle it into the green beans, stirring constantly. Bring back to the boil and cook over low heat for 2-3 minutes until the stew thickens nicely. At the end, season with the apple cider vinegar for a pleasant tang, then turn off the heat.
 6. **Serving:** Ladle the hot, creamy green bean stew into deep plates. Pile the golden pan-roasted, sweet carrot rounds on top and sprinkle generously with freshly chopped dill. Serve with fresh whole-wheat sourdough bread!
-
-## Tips
-
-- Don't steam the carrots, fry them until golden: the natural sugars released during frying make a wonderful contrast to the creamy, slightly tangy stew.
-- Tempering: always ladle a little hot cooking liquid into the plant-based sour cream and flour mixture before pouring it into the pot, so the plant-based sour cream is guaranteed not to curdle.
+7. Don't steam the carrots, fry them until golden: the natural sugars released during frying make a wonderful contrast to the creamy, slightly tangy stew.
+8. Tempering: always ladle a little hot cooking liquid into the plant-based sour cream and flour mixture before pouring it into the pot, so the plant-based sour cream is guaranteed not to curdle.

@@ -237,8 +237,5 @@ createdAt: "2026-12-22"
 4. Lay one softened flatbread on a plate or baking dish, spread it with the hot basil tomato sauce and sprinkle generously with finely grated aged pecorino. Continue layering for another 3 layers.
 5. Stir the barely simmering water with a spoon to make a whirlpool and carefully slide in the eggs, cracked one at a time. Cook for 3 minutes, until the whites have set but the yolks are still soft and runny.
 6. Place a freshly poached egg on top of each warm, cheesy flatbread stack. Sprinkle with a little more pecorino, freshly ground black pepper and fresh basil leaves. Serve hot straight away.
-
-## Tips
-
-- Dip the flatbreads in the hot water or broth only for a moment, or they become too soft.
-- Sardinian pecorino adds a pleasantly sharp, salty flavour, so go easy on the salt in the tomato sauce.
+7. Dip the flatbreads in the hot water or broth only for a moment, or they become too soft.
+8. Sardinian pecorino adds a pleasantly sharp, salty flavour, so go easy on the salt in the tomato sauce.

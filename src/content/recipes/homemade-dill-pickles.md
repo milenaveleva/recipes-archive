@@ -248,10 +248,7 @@ createdAt: "2026-12-22"
 2. **Preparing and jarring:** Wash the cucumbers thoroughly, scrubbing them with a brush if needed. Slice the carrots and horseradish into rounds (halve the larger ones). Cut the onions into half-rings.
 3. Into the bottom of each of ten clean 750 ml jars put 5 carrot rounds, 1–2 slices of horseradish, a little onion, 1–2 dill heads, ½ teaspoon mustard seeds, 2 allspice berries, ½ teaspoon black peppercorns, 1–2 bay leaves and 3 cloves. Then pack the cucumbers tightly into the jars.
 4. Pour the warm brine over the cucumbers. Close the jars, place them in a preserving pot and cover them with water. Heat to 80 °C and hold at this temperature for 7 minutes. Then lift out the jars and turn them upside down straight away. Once cooled, turn them back upright and store in a cool place.
-
-## Tips
-
-- You can add a cinnamon stick or green peppercorns to the brine for a more special flavour.
-- Smaller cucumbers are usually tastier and stay crunchier.
-- Unopened, the pickles keep for up to 2 years.
-- Label the jars with the date they were made so they are easy to keep track of.
+5. You can add a cinnamon stick or green peppercorns to the brine for a more special flavour.
+6. Smaller cucumbers are usually tastier and stay crunchier.
+7. Unopened, the pickles keep for up to 2 years.
+8. Label the jars with the date they were made so they are easy to keep track of.

@@ -286,8 +286,5 @@ createdAt: "2026-12-22"
 6. Add the sliced savoy cabbage and toss it with the spiced onion base for 2–3 minutes, until the leaves wilt slightly.
 7. Pour in the chopped tomatoes and the creamy coconut milk, stir in the drained chickpeas and season with the salt. Bring to the boil, then lower the heat and simmer, covered, for 15–18 minutes, until the cabbage is pleasantly tender and the curry has thickened silkily.
 8. Take the curry off the heat and squeeze in the fresh lime juice. Spoon warm basmati rice onto plates, ladle the rich savoy and chickpea curry on top, and scatter generously with freshly chopped coriander.
-
-## Tips
-
-- The mildly nutty, rustic flavour of savoy cabbage pairs beautifully with creamy coconut milk and warm Indian spices. For more heat, fry a finely chopped green chilli with the onion.
-- The dish is fully vegan and gluten-free, and even better the next day once the spices have melded with the cabbage and chickpeas.
+9. The mildly nutty, rustic flavour of savoy cabbage pairs beautifully with creamy coconut milk and warm Indian spices. For more heat, fry a finely chopped green chilli with the onion.
+10. The dish is fully vegan and gluten-free, and even better the next day once the spices have melded with the cabbage and chickpeas.

@@ -197,7 +197,4 @@ createdAt: "2026-12-22"
 2. Drain the chickpeas and rinse them well. Finely grate the shallot and the feta and add them to the chickpeas.
 3. Roughly chop the fresh parsley and stir it into the salad with the ricotta, the nutritional yeast, salt and pepper.
 4. For the flavours to come together, chill the salad briefly before serving. Serve on its own or with fresh bread.
-
-## Tips
-
-- For an even creamier texture, mash some of the chickpeas with a fork before mixing.
+5. For an even creamier texture, mash some of the chickpeas with a fork before mixing.

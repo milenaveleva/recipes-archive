@@ -203,7 +203,4 @@ createdAt: "2026-12-22"
 2. Heat the rapeseed oil in a frying pan, add the grated tofu, the carrot and the curry powder. Fry for about 3 minutes until fragrant.
 3. Leave the mixture to cool slightly, then mix it with the quark. Season to taste with salt and pepper.
 4. Serve with fresh whole-grain bread.
-
-## Tips
-
-- The spread keeps for 2–3 days in the fridge. Sprinkle with fresh chives or parsley before serving for a fresher flavour.
+5. The spread keeps for 2–3 days in the fridge. Sprinkle with fresh chives or parsley before serving for a fresher flavour.

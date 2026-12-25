@@ -227,7 +227,4 @@ createdAt: "2026-12-22"
 6. Let the cake cool completely in the tin.
 7. Once cool, put a plate over the tin and carefully turn the cake out.
 8. Drizzle the top with honey before serving.
-
-## Tips
-
-- 1 cup = 250 ml; a standard measuring jug works too.
+9. 1 cup = 250 ml; a standard measuring jug works too.

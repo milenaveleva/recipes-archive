@@ -208,9 +208,6 @@ updatedAt: "2026-12-22"
 2. Lay a nori sheet shiny side down on a board with a long edge towards you. Rub a few drops of lemon juice over it with your fingertips so it is barely damp.
 3. Line up some sweet potato, greens, pepper, cucumber, sprouts and cilantro along the near edge, dot a little more juice along the far edge, then roll it up firmly and cut in half.
 4. Repeat with the remaining sheets and fillings and serve straight away.
-
-## Tips
-
-- Any winter squash except spaghetti squash can replace the sweet potato.
-- Baked sweet potato sticks work as well as steamed.
-- Lime or orange juice can be used to moisten the nori.
+5. Any winter squash except spaghetti squash can replace the sweet potato.
+6. Baked sweet potato sticks work as well as steamed.
+7. Lime or orange juice can be used to moisten the nori.

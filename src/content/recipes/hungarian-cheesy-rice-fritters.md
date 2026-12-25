@@ -261,8 +261,5 @@ createdAt: "2026-12-22"
 6. Heat a finger-deep layer of sunflower oil in a frying pan over medium heat and fry the rice fritters for 3–4 minutes on each side until golden brown and crisp. Lift them onto kitchen paper to drain off the excess oil.
 7. Stir the third crushed garlic clove, the rest of the chopped parsley and a pinch of salt into the sour cream.
 8. Serve the hot, crisp, cheesy rice fritters straight away with the cold garlic and parsley sour cream and a fresh seasonal salad.
-
-## Tips
-
-- If you use cold cooked rice straight from the fridge, the fritters are much easier to shape and hold together well during frying.
-- You can also bake the fritters in the oven or an air fryer at 190 °C for 18–20 minutes, sprayed with a little oil.
+9. If you use cold cooked rice straight from the fridge, the fritters are much easier to shape and hold together well during frying.
+10. You can also bake the fritters in the oven or an air fryer at 190 °C for 18–20 minutes, sprayed with a little oil.

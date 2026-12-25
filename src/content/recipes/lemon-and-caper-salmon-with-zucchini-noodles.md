@@ -229,8 +229,5 @@ createdAt: "2026-12-22"
 4. Put the olive oil, the sliced garlic and the drained capers in the same pan. Fry for 1 minute until the garlic is fragrant, then pour in the fresh lemon juice and add the grated zest. Let it bubble for 1–2 minutes until slightly thickened, then stir in half of the chopped parsley.
 5. In another pan, toss the zucchini noodles in the remaining 1 tablespoon of olive oil with a pinch of salt for just 1–2 minutes, so they stay crisp.
 6. Divide the zucchini noodles between plates, place the salmon on top and spoon over plenty of the lemon and caper pan sauce. Sprinkle with the remaining parsley and serve straight away.
-
-## Tips
-
-- Do not cook the zucchini noodles for too long, so they stay crisp and fresh. Without a spiraliser, a simple vegetable peeler makes wide ribbons.
-- Do not overcook the salmon: the centre should stay slightly pink and juicy.
+7. Do not cook the zucchini noodles for too long, so they stay crisp and fresh. Without a spiraliser, a simple vegetable peeler makes wide ribbons.
+8. Do not overcook the salmon: the centre should stay slightly pink and juicy.

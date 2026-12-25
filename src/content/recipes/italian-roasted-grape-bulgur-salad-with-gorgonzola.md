@@ -237,8 +237,5 @@ createdAt: "2026-12-22"
 4. Make the dressing: in a small bowl, whisk the remaining 3 tablespoons of olive oil with the balsamic vinegar, the honey and salt and pepper to taste.
 5. In a large salad bowl, toss the warm bulgur with the fresh rocket and the dressing. Pile the roasted, caramelised grapes on top, crumble over the gorgonzola and sprinkle with the crunchy walnuts.
 6. Serve straight away, warm or at room temperature, with fresh, crusty whole-grain bread.
-
-## Tips
-
-- To make the salad even more filling, add roasted chickpeas.
-- Choose seedless red or white grapes for roasting, as they caramelise beautifully in the oven.
+7. To make the salad even more filling, add roasted chickpeas.
+8. Choose seedless red or white grapes for roasting, as they caramelise beautifully in the oven.

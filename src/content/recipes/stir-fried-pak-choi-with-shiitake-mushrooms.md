@@ -239,7 +239,4 @@ createdAt: "2026-11-14"
 2. Heat the sesame oil in a wok or frying pan, then stir-fry the garlic, ginger and chilli. Add the shiitake mushrooms and stir-fry for about 3 minutes, then add the halved pak choi.
 3. Pour in the soy sauce and season with fish sauce. Add 5 tablespoons of water (or stock) and simmer for 2–3 minutes, until the sauce thickens.
 4. Season with salt and pepper and garnish with sesame seeds. Serve with freshly cooked brown jasmine rice.
-
-## Tips
-
-- For an even more intense flavour, lightly toast the sesame seeds in a dry pan before serving.
+5. For an even more intense flavour, lightly toast the sesame seeds in a dry pan before serving.

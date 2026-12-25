@@ -246,7 +246,4 @@ createdAt: "2026-12-22"
 1. Preheat the oven to 180–185 °C and have ready a baking dish of about 20 × 30 cm.
 2. Put the couscous in a bowl, pour over 300 ml boiling water, cover and leave for 5–10 minutes until swollen, then fluff with a fork. Stir in the mint, parsley, lemon zest and juice, basil, plant-based cream, salt and pepper. Toss well, then tip everything into the baking dish.
 3. Lay the salmon fillets on top of the couscous, skin side up. Bake in the preheated oven at 180–185 °C for 15–17 minutes.
-
-## Tips
-
-- Garnish the plates with a slice of lemon or roughly chopped fresh herbs.
+4. Garnish the plates with a slice of lemon or roughly chopped fresh herbs.

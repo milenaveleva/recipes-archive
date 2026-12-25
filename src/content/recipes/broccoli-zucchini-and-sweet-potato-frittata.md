@@ -267,7 +267,4 @@ createdAt: "2026-12-22"
 4. Add the roasted sweet potato to the pan and return it to a medium heat. Pour in the eggs and stir gently to mix, then scatter the feta and chives over and season.
 5. Turn the heat to low and cook for about 8 minutes, until mostly set. Meanwhile heat the grill to high.
 6. Slide the pan under the grill until the top is golden and the egg fully set.
-
-## Tips
-
-- A crisp green salad on the side makes it a full meal.
+7. A crisp green salad on the side makes it a full meal.

@@ -233,7 +233,4 @@ createdAt: "2026-11-14"
 5. Meanwhile, finely chop the fresh parsley.
 6. When the cooking time is up, remove the bay leaves. Ladle a third of the soup into a small bowl and purée the rest smooth in the pan with a hand blender.
 7. Pour the reserved chunky part back into the puréed soup and stir in the chopped parsley. Season with salt and pepper and serve, divided into 3 portions.
-
-## Tips
-
-- When serving, a little lemon juice or a spoonful of plant-based sour cream makes the soup even creamier and tangier.
+8. When serving, a little lemon juice or a spoonful of plant-based sour cream makes the soup even creamier and tangier.

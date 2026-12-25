@@ -221,7 +221,4 @@ createdAt: "2026-12-22"
 3. Stir in the Thai chilli paste and the fish sauce. Finally add the tiger prawns; they need only 2–3 minutes until they turn pink and curl.
 4. Turn off the heat and stir in the fresh lime juice. Taste and adjust the balance of salty (fish sauce), sour (lime) and hot (chilli).
 5. Ladle the soup into bowls and garnish generously with fresh coriander. Serve with steamed jasmine rice if you like.
-
-## Tips
-
-- If you buy whole prawns, simmer the heads and shells in the stock first and strain it; this gives the soup an extra deep, umami flavour.
+6. If you buy whole prawns, simmer the heads and shells in the stock first and strain it; this gives the soup an extra deep, umami flavour.

@@ -163,7 +163,4 @@ createdAt: "2026-12-22"
 4. About 5 minutes before taking the coconut base out of the freezer, make the glaze. Melt the dark chocolate with the remaining 2 tablespoons of olive oil over a pan of steaming water, making sure the bowl does not touch the water. Stir constantly until smooth.
 5. Take the chilled coconut base out of the freezer, pour over the melted chocolate and leave to set for 5 minutes.
 6. Cut the coconut bars into slices and serve straight from the freezer.
-
-## Tips
-
-- Keep the bars in the freezer in an airtight box and serve them chilled; they soften at room temperature.
+7. Keep the bars in the freezer in an airtight box and serve them chilled; they soften at room temperature.

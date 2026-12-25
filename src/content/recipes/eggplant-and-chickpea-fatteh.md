@@ -279,8 +279,5 @@ createdAt: "2026-12-22"
 5. In a small bowl, whisk the Greek yogurt with the tahini, the crushed garlic, the lemon juice and a pinch of salt until smooth. If it is too thick, add 1–2 tablespoons of water to make a creamy, pourable sauce.
 6. Toast the pine nuts in a dry frying pan over low heat for 1–2 minutes until golden, taking care they don't burn.
 7. Pile the crisp pita pieces in the bottom of a large dish. Layer the warm spiced chickpeas and the roasted eggplant on top. Drizzle generously with the creamy garlic and tahini yogurt, and finish with the toasted pine nuts, fresh pomegranate seeds and roughly torn mint. Serve at once.
-
-## Tips
-
-- Make the pita even more special by sprinkling it with a little za'atar or smoked paprika before baking.
-- To keep the pita crisp, layer the warm toppings and the yogurt on only just before serving.
+8. Make the pita even more special by sprinkling it with a little za'atar or smoked paprika before baking.
+9. To keep the pita crisp, layer the warm toppings and the yogurt on only just before serving.

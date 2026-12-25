@@ -155,7 +155,4 @@ createdAt: "2026-12-22"
 2. Pour the chilled aquafaba (chickpea liquid) into a clean bowl, add the 35 g honey and whisk to stiff, white peaks.
 3. When the chocolate mixture is lukewarm (ideally 35 °C), carefully fold a third of it into the whipped aquafaba.
 4. Finally fold in the rest of the chocolate with gentle movements, spoon into glasses and chill for at least 2 hours to set.
-
-## Tips
-
-- For the best result use a well-chilled can of chickpeas, as cold liquid whips up more easily.
+5. For the best result use a well-chilled can of chickpeas, as cold liquid whips up more easily.

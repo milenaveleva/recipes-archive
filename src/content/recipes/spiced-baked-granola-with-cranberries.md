@@ -233,7 +233,4 @@ createdAt: "2026-12-22"
 4. Spread the sticky mixture evenly on the tray. Bake for 30–35 minutes in total (at 150 °C with a fan oven). From halfway through, stir the granola every 5 minutes so it browns evenly.
 5. When the granola is golden and no longer sticky, take out a little and let it cool. If it turns crisp as it cools, it is done. Watch it closely: perfect and burnt are only moments apart.
 6. Let the granola cool completely, then stir in the dried cranberries. Transfer straight away to an airtight jar or container, or it will lose its crunch.
-
-## Tips
-
-- Serve the granola with Greek yogurt and fresh fruit for the perfect breakfast.
+7. Serve the granola with Greek yogurt and fresh fruit for the perfect breakfast.

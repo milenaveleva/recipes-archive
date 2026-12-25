@@ -226,7 +226,4 @@ createdAt: "2026-11-29"
 1. Pour the broth into a wide pan and lay the tomatoes in it cut side down. Cover and cook over medium heat for about 10 minutes, until the skins loosen and the tomatoes collapse.
 2. Lift off and discard the skins if you like, then blend the tomatoes and their juices with the tomato paste, onion and garlic powder, coconut aminos, balsamic vinegar, honey, nutritional yeast, herbs and chilli flakes.
 3. Return the sauce to the pan and simmer uncovered for 10–15 minutes, stirring now and then, until it thickens to your liking. Taste and adjust the seasoning.
-
-## Tips
-
-- Keeps for 5 days in the fridge or 3 months in the freezer.
+4. Keeps for 5 days in the fridge or 3 months in the freezer.

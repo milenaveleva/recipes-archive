@@ -299,8 +299,5 @@ updatedAt: "2026-12-22"
 3. Whisk the sauce ingredients together in a small bowl.
 4. Stir the sauce and the snap peas into the pan and cook for 2–3 minutes, until the liquid has cooked off.
 5. Divide between bowls, top with cilantro and chili slices and serve hot.
-
-## Tips
-
-- Sweet potatoes can replace the potatoes, button mushrooms the shiitake, and green beans the snap peas.
-- Rinse the mushrooms well in warm water before slicing.
+6. Sweet potatoes can replace the potatoes, button mushrooms the shiitake, and green beans the snap peas.
+7. Rinse the mushrooms well in warm water before slicing.

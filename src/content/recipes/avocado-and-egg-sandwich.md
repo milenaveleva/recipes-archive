@@ -234,7 +234,4 @@ createdAt: "2026-12-22"
 3. Heat the olive oil in a frying pan, crack in the egg and fry it sunny side up. Season with salt and pepper to taste.
 4. Spread the bread with the avocado cream, top with the lamb's lettuce and tomato slices and salt lightly.
 5. Finally place the freshly fried egg on top of the sandwich and serve immediately.
-
-## Tips
-
-- Toast the bread before serving for an even crunchier sandwich.
+6. Toast the bread before serving for an even crunchier sandwich.

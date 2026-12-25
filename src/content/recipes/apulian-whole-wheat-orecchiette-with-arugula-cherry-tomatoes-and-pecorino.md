@@ -206,8 +206,5 @@ createdAt: "2026-11-14"
 3. Pour the halved cherry tomatoes into the pan. Fry for 3-4 minutes, shaking the pan, until the skins start to wrinkle slightly and the tomatoes release sweet, flavourful juice. Season with salt to taste.
 4. Toss the drained pasta directly into the tomato ragù in the pan. Add a few tablespoons of the reserved cooking water and toss over high heat so the pasta takes up the garlicky tomato sauce.
 5. Turn off the heat, then immediately sprinkle the fresh arugula and two thirds of the finely grated pecorino over the pasta. From the residual heat of the pan the arugula just wilts and keeps its fresh, crisp aroma. Serve immediately in deep plates, topped with the remaining pecorino and a little fresh arugula.
-
-## Tips
-
-- Arugula wilts in no time, so be sure to mix it into the pasta only off the heat; that way it stays bright green and crisp.
-- If you like even more character, you can dissolve 2-3 finely chopped anchovy fillets in the olive oil together with the garlic, as is traditional in Puglia.
+6. Arugula wilts in no time, so be sure to mix it into the pasta only off the heat; that way it stays bright green and crisp.
+7. If you like even more character, you can dissolve 2-3 finely chopped anchovy fillets in the olive oil together with the garlic, as is traditional in Puglia.

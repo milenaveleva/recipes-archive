@@ -172,7 +172,4 @@ updatedAt: "2026-12-22"
 
 1. Blend everything on high until smooth and creamy, adding a little more water if needed.
 2. Pour into glasses and serve.
-
-## Tips
-
-- Coconut water or unsweetened almond milk can replace the water.
+3. Coconut water or unsweetened almond milk can replace the water.

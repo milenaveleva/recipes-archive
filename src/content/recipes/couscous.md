@@ -154,7 +154,4 @@ createdAt: "2026-12-22"
 1. Tip the couscous into a saucepan or a wide, shallow dish. Add the olive oil and salt and mix thoroughly with a fork until every grain is evenly coated.
 2. Pour 400 ml boiling water (or, even better, hot stock) over the couscous and cover with a tight-fitting lid. Leave to stand for 5 minutes. It is important that it stays covered and is not heated further.
 3. Loosen and fluff the softened couscous with a fork so it is light and airy. Serve warm as a side dish.
-
-## Tips
-
-- For a richer flavour, use vegetable stock instead of water.
+4. For a richer flavour, use vegetable stock instead of water.

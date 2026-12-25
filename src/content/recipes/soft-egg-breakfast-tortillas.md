@@ -207,8 +207,5 @@ createdAt: "2026-12-22"
 3. Spread each tortilla with yoghurt and top with the mozzarella and tomato.
 4. Halve the eggs, set two halves on each tortilla, then scatter over the dukkah and parsley and season with salt and pepper.
 5. Eat open, or press the egg down and roll the tortilla up to take with you.
-
-## Tips
-
-- A few drops of garlic-infused olive oil or a squeeze of lemon over the top is a good finish.
-- Check the label: the tortillas should be made from corn only.
+6. A few drops of garlic-infused olive oil or a squeeze of lemon over the top is a good finish.
+7. Check the label: the tortillas should be made from corn only.

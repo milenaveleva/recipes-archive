@@ -279,8 +279,5 @@ createdAt: "2026-12-22"
 6. Add the green beans, the chopped tomatoes and the drained chickpeas. Season with the salt and black pepper, then add about 50–80 ml water. Bring to the boil, lower the heat, cover and braise slowly for 20 minutes until the beans are tender but not falling apart and the sauce has thickened.
 7. Uncover and boil for another 2–3 minutes if there is too much liquid. Turn off the heat and drizzle with the fresh lemon juice and the remaining olive oil. Leave to cool to room temperature or pleasantly lukewarm: that is how the flavours shine best in Lebanese cooking.
 8. Before serving, scatter generously with finely chopped parsley and the golden toasted pine nuts. Serve with soft pita warmed briefly in a frying pan.
-
-## Tips
-
-- Loubieh bi zeit is traditionally best cold or at room temperature as part of a mezze spread, so it can be made the day before; the flavours deepen further in the fridge.
-- For a little heat, add a few chilli flakes or a teaspoon of za'atar to the vegetables with the onion.
+9. Loubieh bi zeit is traditionally best cold or at room temperature as part of a mezze spread, so it can be made the day before; the flavours deepen further in the fridge.
+10. For a little heat, add a few chilli flakes or a teaspoon of za'atar to the vegetables with the onion.

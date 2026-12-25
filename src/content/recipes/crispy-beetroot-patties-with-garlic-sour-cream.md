@@ -269,8 +269,5 @@ createdAt: "2026-12-22"
 5. Heat the sunflower oil in a frying pan over medium heat. Add the beetroot patties and fry for 4–5 minutes per side until beautifully golden brown and crisp. Lift onto kitchen paper to drain off the excess oil. (Alternatively, bake them on a lined tray in a 200 °C oven for 25 minutes, turning halfway.)
 6. For the dip, crush or finely grate the garlic cloves, then stir them into the cool plant-based sour cream. Season with a pinch of salt and pepper to taste.
 7. Serve the hot, crisp beetroot patties straight away with the cold garlic dip, garnished with fresh parsley. A fresh mixed salad or mashed potatoes go well alongside.
-
-## Tips
-
-- To get ahead, mix the beetroot mixture the evening before and keep it in the fridge; the flavours meld even more.
-- The patties can also be baked in the oven or an air fryer at 190–200 °C for 20–25 minutes, so they need less fat.
+8. To get ahead, mix the beetroot mixture the evening before and keep it in the fridge; the flavours meld even more.
+9. The patties can also be baked in the oven or an air fryer at 190–200 °C for 20–25 minutes, so they need less fat.

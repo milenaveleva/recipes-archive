@@ -267,7 +267,4 @@ createdAt: "2026-12-22"
 6. Add the parboiled cauliflower florets, the soaked raisins, the dissolved saffron, the chilli flakes, and salt and freshly ground pepper to taste. Gently crush some of the cauliflower with a wooden spoon to form a juicy, creamy base.
 7. Tip the cooked pasta into the pan, add a few spoonfuls of the reserved cooking water and toss so the spiced sauce coats the pasta beautifully.
 8. Serve at once in deep plates, sprinkled generously with the reserved crisp breadcrumbs and freshly chopped parsley.
-
-## Tips
-
-- In Sicily, toasted breadcrumbs are called the poor man's parmesan (pangrattato); they give the pasta an irresistible crunch.
+9. In Sicily, toasted breadcrumbs are called the poor man's parmesan (pangrattato); they give the pasta an irresistible crunch.

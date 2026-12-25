@@ -189,7 +189,4 @@ createdAt: "2026-12-22"
 2. Meanwhile, prepare the fruit: wash the apple and cut it into cubes, peel and slice the orange, and wash and slice the lemon. Squeeze the orange and lemon juice if you are not using ready-made juice.
 3. After 10 minutes, remove the tea bags. Stir the honey into the warm tea, then pour in the orange and lemon juice and finally add the chopped fruit.
 4. Serve the punch straight away, piping hot.
-
-## Tips
-
-- A few cloves or a star anise make the punch even more special.
+5. A few cloves or a star anise make the punch even more special.

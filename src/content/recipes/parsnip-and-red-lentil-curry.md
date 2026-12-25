@@ -301,8 +301,5 @@ createdAt: "2026-12-22"
 6. Meanwhile, cook the basmati rice in twice its volume of lightly salted water for about 12–14 minutes until tender and fluffy, then leave to steam under a lid.
 7. Taste the curry and adjust with a pinch of salt if needed. Squeeze in the fresh lime juice, which lifts the rich coconut flavours.
 8. Serve the hot parsnip dal in deep plates alongside the basmati rice, sprinkled generously with chopped coriander.
-
-## Tips
-
-- For an even silkier texture, blend a third of the curry with a stick blender at the end of cooking.
-- Covered in the fridge it keeps for 3 days and tastes even better the next day. Add a few tablespoons of water when reheating, as the lentils thicken on standing.
+9. For an even silkier texture, blend a third of the curry with a stick blender at the end of cooking.
+10. Covered in the fridge it keeps for 3 days and tastes even better the next day. Add a few tablespoons of water when reheating, as the lentils thicken on standing.

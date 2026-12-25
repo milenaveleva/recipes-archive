@@ -160,7 +160,4 @@ createdAt: "2026-12-22"
 2. Bring to the boil, then turn the heat down to the minimum and cook the rice until tender, stirring now and then so it does not stick to the bottom of the pan.
 3. While it cooks, gradually pour in the remaining coconut milk until the rice is completely tender and creamy.
 4. Divide the creamy rice between plates or bowls and top generously with fresh berries.
-
-## Tips
-
-- For an even creamier result, use a richer coconut milk.
+5. For an even creamier result, use a richer coconut milk.

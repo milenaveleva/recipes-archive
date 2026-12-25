@@ -240,8 +240,5 @@ createdAt: "2026-11-14"
 4. Cook covered over medium heat for about 12-15 minutes until the parsnips are completely tender but not yet falling apart. Take out 2-3 ladlefuls of vegetables together with the liquid, blend until completely smooth, then pour back into the pot for natural creaminess.
 5. In a small bowl, stir the plant-based sour cream with the flour and a few tablespoons of warm cooking liquid until smooth, to temper it. Slowly pour the mixture into the stew, stirring continuously, then simmer for 2-3 minutes until nicely thickened.
 6. Turn off the heat, remove the bay leaves and drizzle in the fresh lemon juice, which perfectly counterbalances the natural sweetness of the parsnips. Sprinkle with finely chopped fresh parsley and serve warm on its own, with crispy croutons or with a fried egg.
-
-## Tips
-
-- Parsnip gets a naturally sweet flavour as it cooks, so lemon juice and fresh parsley are indispensable for perfect flavour harmony.
-- Excellent toppings are crispy fried onions, toasted pumpkin seeds or a nice soft fried egg.
+7. Parsnip gets a naturally sweet flavour as it cooks, so lemon juice and fresh parsley are indispensable for perfect flavour harmony.
+8. Excellent toppings are crispy fried onions, toasted pumpkin seeds or a nice soft fried egg.

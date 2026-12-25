@@ -271,8 +271,5 @@ createdAt: "2026-12-22"
 4. Tip the vegetable ragout into a large ceramic baking dish or tin and spread it out evenly. Bake in the preheated oven for 20 minutes, so the vegetables soften and the tomato sauce thickens and caramelises slightly.
 5. Carefully take the dish out of the oven. With the back of a spoon, make 4 small hollows in the hot vegetables. Crack a fresh egg into each and season the yolks lightly with salt and pepper.
 6. Return to the oven for another 8–10 minutes, until the whites are just set and opaque but the yolks are still runny and creamy. Sprinkle generously with finely chopped parsley and serve warm with crusty whole-grain bread.
-
-## Tips
-
-- The secret of pisto is good olive oil and well-caramelised vegetables; Spanish smoked paprika (pimentón de la Vera) gives it its deep, inimitable aroma.
-- Watch the end of the baking time: the eggs are best when the whites are just set and the yolks still run into the vegetables like a sauce.
+7. The secret of pisto is good olive oil and well-caramelised vegetables; Spanish smoked paprika (pimentón de la Vera) gives it its deep, inimitable aroma.
+8. Watch the end of the baking time: the eggs are best when the whites are just set and the yolks still run into the vegetables like a sauce.

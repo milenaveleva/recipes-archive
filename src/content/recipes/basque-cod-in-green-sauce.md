@@ -238,7 +238,4 @@ createdAt: "2026-12-22"
 4. Pour in the vegetable stock and stir the sauce until smooth. Add three quarters of the chopped parsley and the frozen peas. Bring gently to the boil so the sauce thickens silkily.
 5. Lay the cod fillets in the sauce. Cover the pan and cook the fish over low to medium heat for 6–8 minutes, until it is cooked through and flaky. Meanwhile, gently swirl the pan in circles so the sauce emulsifies with the juices released from the fish.
 6. Take off the heat and sprinkle with the rest of the fresh parsley. Serve straight away, hot, with crusty baguette or sourdough bread to mop up the delicious green sauce.
-
-## Tips
-
-- In the classic Basque technique the pan is swirled at the end of cooking, so the natural juices of the fish and the olive oil form a silky emulsion.
+7. In the classic Basque technique the pan is swirled at the end of cooking, so the natural juices of the fish and the olive oil form a silky emulsion.

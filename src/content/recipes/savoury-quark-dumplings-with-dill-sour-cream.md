@@ -241,7 +241,4 @@ createdAt: "2026-12-22"
 6. With wet hands, shape the rested mixture into walnut-sized dumplings and lower them carefully into the simmering water. Once they float to the surface, cook them for another 3–4 minutes over low heat.
 7. Lift the cooked dumplings out with a slotted spoon, drain them well, and roll them in the toasted paprika breadcrumbs.
 8. Pile the warm dumplings onto plates, spoon the cool dill sour cream generously over them, and scatter with the fresh spring onion.
-
-## Tips
-
-- The secret of soft dumplings is the rest: don't skip the 20 minutes, so the semolina softens enough to hold the dough together without making it hard.
+9. The secret of soft dumplings is the rest: don't skip the 20 minutes, so the semolina softens enough to hold the dough together without making it hard.

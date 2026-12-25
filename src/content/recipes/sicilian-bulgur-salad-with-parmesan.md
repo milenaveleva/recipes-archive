@@ -278,8 +278,5 @@ createdAt: "2026-12-22"
 4. In a small bowl or shaker, mix the extra virgin olive oil, freshly squeezed lemon juice, crushed garlic, salt and freshly ground black pepper into a silky dressing.
 5. In a large mixing bowl, toss the cooled bulgur with the diced pepper, cherry tomatoes, sun-dried tomato strips and rocket. Pour over the lemon and olive oil dressing and mix gently so every bite is coated.
 6. Divide the salad between deep plates or bowls. Sprinkle with the toasted pine nuts, garnish with fresh basil leaves and finish generously with shaved or freshly grated Parmesan. Serve straight away as a refreshing main course.
-
-## Tips
-
-- For a more characterful Italian flavour, grill the red pepper in a pan or in the oven before adding it to the salad.
-- It stays fresh for 1–2 days in a closed container in the fridge. Add the rocket and toasted pine nuts just before serving so they stay crisp.
+7. For a more characterful Italian flavour, grill the red pepper in a pan or in the oven before adding it to the salad.
+8. It stays fresh for 1–2 days in a closed container in the fridge. Add the rocket and toasted pine nuts just before serving so they stay crisp.

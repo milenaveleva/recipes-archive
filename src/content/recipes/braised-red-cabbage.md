@@ -189,7 +189,4 @@ createdAt: "2026-12-22"
 1. Remove the outer leaves of the cabbage, then cut it in half. Cut the halves into quarters and cut out the core. Slice the cleaned cabbage (about 1.5 kg) into fine strips.
 2. Finely chop the onion. In a saucepan over high heat, heat about three quarters of the olive oil, add the onion and sweat it. Add the caraway and fry the onion, stirring often, until light golden. Add the cabbage and stir, then push the cabbage aside so that part of the bottom of the pan is visible. Pour the honey there and stir it briefly in the oil. As soon as it starts to caramelise, mix it thoroughly into the cabbage. Add the salt, pour in the vinegar and mix well. Cover, turn the heat to the lowest setting and braise until the cabbage is tender, stirring now and then and covering again.
 3. Once the cabbage is tender, remove the lid, raise the heat and fry for another 3 minutes, stirring constantly. Take it off the heat and stir in the remaining olive oil, which flavours the cabbage and gives it a gloss.
-
-## Tips
-
-- The braised cabbage tastes even better the next day, once the flavours have settled.
+4. The braised cabbage tastes even better the next day, once the flavours have settled.

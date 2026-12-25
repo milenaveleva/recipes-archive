@@ -194,8 +194,5 @@ updatedAt: "2026-12-22"
 1. Put the zucchini, garlic, cumin, lemon juice and tahini in a blender and blend on high until completely smooth.
 2. Taste, then season with red pepper flakes and salt if you like.
 3. Serve as a dip with raw vegetables, or spoon into romaine leaves with tomato, sprouts and spring onion and roll up.
-
-## Tips
-
-- A few leaves of dill, basil or cilantro blended in change the character of the dip.
-- Good dippers: cucumber, cauliflower, broccoli, asparagus, bell pepper or raw sweet potato sticks.
+4. A few leaves of dill, basil or cilantro blended in change the character of the dip.
+5. Good dippers: cucumber, cauliflower, broccoli, asparagus, bell pepper or raw sweet potato sticks.

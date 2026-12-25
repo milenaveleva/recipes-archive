@@ -179,7 +179,4 @@ createdAt: "2026-12-22"
 1. Cut the zucchini into rounds about 1 cm thick and lay them on a baking tray lined with baking paper.
 2. Roast in an oven preheated to 180 °C for about 40 minutes, until soft.
 3. Put the roasted zucchini into a tall container with the tahini, olive oil, crushed garlic and salt. Blend with a stick blender until smooth and creamy. Serve fresh.
-
-## Tips
-
-- To serve, drizzle with a little extra virgin olive oil and sprinkle with sesame seeds for a richer flavour.
+4. To serve, drizzle with a little extra virgin olive oil and sprinkle with sesame seeds for a richer flavour.

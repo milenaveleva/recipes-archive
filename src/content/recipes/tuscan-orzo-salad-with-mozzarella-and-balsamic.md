@@ -242,8 +242,5 @@ createdAt: "2026-12-22"
 3. In a large salad bowl, whisk the olive oil, balsamic vinegar, salt and freshly ground black pepper into a dressing.
 4. Add the cooled orzo, the halved cherry tomatoes, the mini mozzarella, the olives and the fresh rocket. Toss gently so the dressing coats every grain evenly.
 5. Sprinkle with the toasted pine nuts and fresh basil leaves before serving. Eat straight away as a refreshing summer main, or chill it for even more flavour.
-
-## Tips
-
-- For a richer flavour, roast half of the cherry tomatoes with the olive oil in a 200 °C oven for 10 minutes so they turn caramelised and intensely sweet.
-- It can be made ahead: covered in the fridge the salad keeps for 2 days, but add the rocket and pine nuts just before serving so they stay crisp.
+6. For a richer flavour, roast half of the cherry tomatoes with the olive oil in a 200 °C oven for 10 minutes so they turn caramelised and intensely sweet.
+7. It can be made ahead: covered in the fridge the salad keeps for 2 days, but add the rocket and pine nuts just before serving so they stay crisp.

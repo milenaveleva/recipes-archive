@@ -297,7 +297,4 @@ createdAt: "2026-12-22"
 3. Shake all the dressing ingredients together in a jar.
 4. Put the kale in a salad bowl, pour over about a third of the dressing and rub it into the leaves with your hands until they soften.
 5. Pile on the bread, squash, red onion, pomegranate and cranberries, drizzle with a little more dressing and serve the rest at the table.
-
-## Tips
-
-- Covered in the fridge, it keeps for up to 2 days. Acorn squash can replace the delicata.
+6. Covered in the fridge, it keeps for up to 2 days. Acorn squash can replace the delicata.

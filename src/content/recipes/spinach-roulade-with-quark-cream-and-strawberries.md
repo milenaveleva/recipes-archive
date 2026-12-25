@@ -273,8 +273,5 @@ createdAt: "2026-12-22"
 4. While the sponge cools, make the cream. Beat the olive oil with the honey and vanilla, then add the quark and mix into a smooth, thick cream.
 5. Unroll the cooled sponge and spread it evenly with the cream (keep a little back for decoration). Roll it back up in the same direction as before.
 6. Finally decorate the top with the remaining cream and fresh strawberries, and perhaps blueberries or nuts. Chill before serving so the flavours come together.
-
-## Tips
-
-- You can't taste the spinach in the sponge at all; it only gives the lovely green colour. Blend the spinach thoroughly with the oil and milk.
-- Use a creamy quark for the filling so the cream is really silky.
+7. You can't taste the spinach in the sponge at all; it only gives the lovely green colour. Blend the spinach thoroughly with the oil and milk.
+8. Use a creamy quark for the filling so the cream is really silky.

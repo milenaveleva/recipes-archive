@@ -300,7 +300,4 @@ createdAt: "2026-12-22"
 2. In a small bowl, mix the cream cheese, the Greek yogurt, the finely chopped chives and half of the parmesan. Season with salt and pepper, then spread it evenly over the toasted bread.
 3. Top the cream with the sliced avocado, the baby spinach leaves, the rocket and the crumbled feta. Halve the cherry tomatoes and arrange them on top, then lay the fried egg alongside.
 4. Finally, scatter over the roughly chopped walnuts, the pomegranate seeds and the black sesame seeds. Before serving, drizzle with a little olive oil and sprinkle with the remaining parmesan. Garnish with fresh herbs if you like.
-
-## Tips
-
-- Use a ripe avocado for a creamier texture. If the avocado is still hard, put it in a paper bag next to an apple for a day.
+5. Use a ripe avocado for a creamier texture. If the avocado is still hard, put it in a paper bag next to an apple for a day.

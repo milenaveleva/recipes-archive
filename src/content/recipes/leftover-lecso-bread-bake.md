@@ -292,7 +292,4 @@ createdAt: "2026-12-22"
 5. Pour the egg mixture evenly over the top so the bread cubes soak it up well. Spoon the remaining sour cream on top and sprinkle with the remaining grated cheese.
 6. Bake in an oven preheated to 180 °C for 25-30 minutes, until the top is golden and the cheese is crisp and bubbling.
 7. Leave to rest for 5 minutes after baking, then sprinkle with freshly chopped parsley and serve warm, cut into squares.
-
-## Tips
-
-- The recipe works just as well with sourdough bread, kifli rolls or any other stale bakery leftovers.
+8. The recipe works just as well with sourdough bread, kifli rolls or any other stale bakery leftovers.

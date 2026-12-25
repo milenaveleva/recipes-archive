@@ -268,8 +268,5 @@ createdAt: "2026-12-22"
 5. Spoon the finished vegetable pâté into a bowl and cover it. Chill it for at least 15–20 minutes before serving, so the flavours come together and it firms slightly.
 6. Toast the sourdough slices in a frying pan or toaster until golden and crisp.
 7. Spread the warm toast generously with the cool vegetable pâté and sprinkle with finely chopped fresh parsley and a hint of sweet paprika.
-
-## Tips
-
-- Stored in a closed jar or airtight box in the fridge, the vegetable pâté stays fresh and tasty for 3–4 days.
-- For an extra tangy flavour, add a pinch of smoked paprika or a few drops of lemon juice.
+8. Stored in a closed jar or airtight box in the fridge, the vegetable pâté stays fresh and tasty for 3–4 days.
+9. For an extra tangy flavour, add a pinch of smoked paprika or a few drops of lemon juice.

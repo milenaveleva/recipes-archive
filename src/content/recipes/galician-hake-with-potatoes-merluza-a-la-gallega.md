@@ -243,8 +243,5 @@ createdAt: "2026-12-22"
 7. Take the pan off the heat, wait 30 seconds so the oil cools slightly (so the paprika does not burn), then stir in the smoked paprika.
 8. Drizzle the hot, fragrant garlic and paprika oil evenly over the hake and vegetables on the plate.
 9. Sprinkle with finely chopped fresh parsley and serve hot straight away.
-
-## Tips
-
-- The key to the Spanish ajada dressing is stirring the paprika into oil that is off the heat: in hot oil paprika burns in seconds and turns bitter.
-- Serve with crusty bread for mopping up the paprika and garlic olive oil.
+10. The key to the Spanish ajada dressing is stirring the paprika into oil that is off the heat: in hot oil paprika burns in seconds and turns bitter.
+11. Serve with crusty bread for mopping up the paprika and garlic olive oil.

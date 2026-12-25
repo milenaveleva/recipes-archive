@@ -296,8 +296,5 @@ createdAt: "2026-12-22"
 4. While the beans cook, whisk the plant-based sour cream and 20 g of the flour (about 1 tablespoon) with a little hot cooking liquid into a smooth, lump-free thickener. Pour it into the beans and simmer for 2–3 minutes until pleasantly thickened, then sprinkle with the finely chopped fresh dill.
 5. Bring a large pot of water seasoned with 1 teaspoon of salt to the boil. Mix the remaining 300 g of flour with the 2 eggs and about 150–180 ml of water into a loose nokedli batter (do not overwork it). Press it through a nokedli maker into the boiling water; once the dumplings float to the surface, cook them for 1–2 more minutes, then drain.
 6. Spoon the warm homemade nokedli onto plates, top with the saucy, fragrant dill and sour-cream green bean stew, and garnish with a spoonful of plant-based sour cream and a sprig of dill.
-
-## Tips
-
-- Fried oyster mushrooms in the stew base make the dish even richer.
-- Mix the nokedli batter just before you press it, because it softens if it stands too long.
+7. Fried oyster mushrooms in the stew base make the dish even richer.
+8. Mix the nokedli batter just before you press it, because it softens if it stands too long.

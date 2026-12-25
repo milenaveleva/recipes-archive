@@ -241,9 +241,6 @@ createdAt: "2026-12-22"
 7. Brush the baked buns with the rest of the olive oil while they are still hot.
 8. In a larger bowl, whisk the egg yolks with the remaining honey until foamy. Halve the vanilla pod lengthways and scrape out the seeds. Put the seeds, the scraped pod and the plant cream into a saucepan and bring to the boil over medium heat. Stirring constantly, slowly pour the hot cream into the yolk mixture a little at a time. Pour everything back into the pan and cook over low heat, stirring constantly, until it thickens as much as you like.
 9. As soon as the custard thickens, take it off the heat at once and strain it through a sieve into a clean container. It thickens further as it cools, so stir it now and then to keep it smooth.
-
-## Tips
-
-- Work the dough thoroughly, almost lifting it with a wooden spoon so air gets in; it is ready when it comes away from the side of the bowl.
-- Smaller balls give prettier buns.
-- Use real vanilla for the best flavour.
+10. Work the dough thoroughly, almost lifting it with a wooden spoon so air gets in; it is ready when it comes away from the side of the bowl.
+11. Smaller balls give prettier buns.
+12. Use real vanilla for the best flavour.

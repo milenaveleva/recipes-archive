@@ -239,8 +239,5 @@ createdAt: "2026-12-22"
 5. In another frying pan, heat a little of the oil and fry the remaining finely chopped onion. Add the rinsed beans and the tomato purée.
 6. Season with salt and simmer gently for 8–10 minutes until thick and saucy.
 7. Pile the chilli beans onto half of each warm rösti, fold the other half over, then top with sour cream and sprinkle with grated trappista. Serve straight away.
-
-## Tips
-
-- The rösti gets really crisp if you squeeze the grated potato thoroughly before mixing.
-- Sprinkle with fresh dill or chives for an even fresher finish.
+8. The rösti gets really crisp if you squeeze the grated potato thoroughly before mixing.
+9. Sprinkle with fresh dill or chives for an even fresher finish.

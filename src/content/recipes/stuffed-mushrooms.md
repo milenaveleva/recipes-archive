@@ -244,7 +244,4 @@ createdAt: "2026-12-22"
 3. Add the chopped mushroom stems and the finely grated carrot and cook on until tender.
 4. Season with the nutmeg, pepper and fresh parsley, then after a few minutes take off the heat and leave to cool.
 5. When no longer hot, mix in the whole egg and spoon the filling into the mushroom caps. Sprinkle with grated cheese and bake in an oven preheated to 180 °C for 20 minutes, or at least until the cheese has browned a little on top.
-
-## Tips
-
-- Wild garlic or dill gives the filling an even more exciting flavour.
+6. Wild garlic or dill gives the filling an even more exciting flavour.

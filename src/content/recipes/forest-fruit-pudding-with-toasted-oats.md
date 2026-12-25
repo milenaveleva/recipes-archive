@@ -221,7 +221,4 @@ createdAt: "2026-12-22"
 5. Heat the olive oil in a non-stick frying pan, add the oats and toast over low heat for about 5 minutes until golden. Stir in the cinnamon at the end.
 6. Set out 4 glasses and layer the pudding, toasted oats and washed berries in them. If not eating straight away, sprinkle the oats on top just before serving so they stay crunchy.
 7. The pudding keeps in the fridge for up to 3 days.
-
-## Tips
-
-- Leftover cinnamon toasted oats make a great topping for breakfast yogurt.
+8. Leftover cinnamon toasted oats make a great topping for breakfast yogurt.

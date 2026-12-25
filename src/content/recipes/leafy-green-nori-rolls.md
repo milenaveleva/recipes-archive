@@ -208,7 +208,4 @@ updatedAt: "2026-12-22"
 2. Arrange a quarter of the greens, vegetables, sprouts and dulse, if using, along the near edge.
 3. Brush the far edge with a little orange juice, then roll up tightly so the juice seals the roll.
 4. Repeat with the remaining sheets, cut each roll in half and serve straight away.
-
-## Tips
-
-- Lemon juice works instead of orange juice, and a little thinly sliced sweet onion can replace the scallions.
+5. Lemon juice works instead of orange juice, and a little thinly sliced sweet onion can replace the scallions.

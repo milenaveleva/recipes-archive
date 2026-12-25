@@ -274,8 +274,5 @@ createdAt: "2026-12-22"
 4. Spoon some of the seasoned crumb filling onto the bottom third of each roasted pepper strip, add a small piece of mozzarella and roll up tightly.
 5. Spread the chopped tomatoes over the bottom of a medium ovenproof dish and season with salt, pepper, a pinch of oregano and 1 tablespoon of olive oil. Arrange the pepper rolls seam side down on the tomato sauce, snugly side by side.
 6. Tear the remaining mozzarella over the rolls, sprinkle with the remaining Parmesan, drizzle with the rest of the olive oil and bake at 190 °C for 20–25 minutes, until the cheese is golden and bubbling. Scatter with fresh basil leaves before serving and serve with whole-wheat bread.
-
-## Tips
-
-- To save time, you can leave the skins on if you choose thin-skinned kapia peppers; then simply soften the strips in a pan or on a grill for a few minutes.
-- Toasted pine nuts make the filling even more characterful.
+7. To save time, you can leave the skins on if you choose thin-skinned kapia peppers; then simply soften the strips in a pan or on a grill for a few minutes.
+8. Toasted pine nuts make the filling even more characterful.

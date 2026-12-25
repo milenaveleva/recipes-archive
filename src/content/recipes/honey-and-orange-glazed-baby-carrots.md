@@ -203,8 +203,5 @@ createdAt: "2026-12-22"
 2. Add the carrots, honey, orange juice, zest, mustard if using, salt and pepper, stir to coat and bring to the boil.
 3. Cover, lower the heat and cook for about 4 minutes, then uncover and keep cooking for around 15 minutes, shaking the pan now and then, until the carrots are tender and glazed. Put the lid back on for a while if the liquid runs low before they are done.
 4. Serve hot, scattered with the parsley.
-
-## Tips
-
-- Bigger carrots may need a splash of water and longer cooking; full-size carrots can be cut into 1 cm sticks about 8 cm long.
-- They can be cooked ahead and reheated just before serving.
+5. Bigger carrots may need a splash of water and longer cooking; full-size carrots can be cut into 1 cm sticks about 8 cm long.
+6. They can be cooked ahead and reheated just before serving.

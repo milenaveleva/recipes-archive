@@ -220,8 +220,5 @@ createdAt: "2026-11-22"
 3. **Crisping the sage, cooking the pasta and serving:** Meanwhile, bring plenty of water to the boil in a large pot, salt it and cook the spaghetti al dente (1-2 minutes less than the packet time). Before draining, set aside 1.5 dl of starchy cooking water.
 4. In a smaller frying pan, heat the remaining 1 tablespoon of olive oil. Throw in the fresh sage leaves and fry them over medium heat for 1-2 minutes until crisp and lightly hazelnut brown. Take the crisp leaves out onto a plate and pour the remaining fragrant sage oil into the squash sauce.
 5. Toss the drained hot spaghetti straight into the squash sauce. Sprinkle with the finely grated Parmesan and gradually add as much of the reserved pasta cooking water as needed to make the sauce glossy, silky and creamy. Serve immediately in deep plates, topped with the crisp sage leaves and extra Parmesan.
-
-## Tips
-
-- Cut the squash into small 1 cm cubes, so that under a lid in a frying pan it becomes butter-soft in just 10-12 minutes, with no need for lengthy roasting in the oven.
-- The starchy pasta cooking water is key: it gives the authentic Italian creamy emulsion without making the sauce too heavy.
+6. Cut the squash into small 1 cm cubes, so that under a lid in a frying pan it becomes butter-soft in just 10-12 minutes, with no need for lengthy roasting in the oven.
+7. The starchy pasta cooking water is key: it gives the authentic Italian creamy emulsion without making the sauce too heavy.

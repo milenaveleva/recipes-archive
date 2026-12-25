@@ -218,7 +218,4 @@ createdAt: "2026-12-22"
 4. Take off the heat and leave to stand for 30 minutes, then stir well.
 5. Strain the still-warm brine through a sieve and pour it into the jars of vegetables so that it covers them completely.
 6. Close the jars, put them in the fridge and leave them to mature for at least 36 hours before serving.
-
-## Tips
-
-- If you have a vacuum sealer, put the vegetables (each kind separately) into vacuum bags, add a few spoonfuls of brine and vacuum-seal at 100 %. That way they are ready to eat after just 12 hours in the fridge.
+7. If you have a vacuum sealer, put the vegetables (each kind separately) into vacuum bags, add a few spoonfuls of brine and vacuum-seal at 100 %. That way they are ready to eat after just 12 hours in the fridge.

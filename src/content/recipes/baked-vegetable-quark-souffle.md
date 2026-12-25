@@ -218,7 +218,4 @@ createdAt: "2026-12-22"
 4. In a bowl, mix the yolks with the quark, 1 tsp salt and a pinch of ground black pepper. Fold in the prepared vegetables and two thirds of the grated cheese.
 5. With a spatula, gently fold the whipped egg whites into the quark and vegetable mixture with light movements so the soufflé stays airy.
 6. Spread the mixture in the greased dish, sprinkle the top with the remaining cheese and bake at 180 °C for 30–35 minutes until golden and well risen. Serve warm with fresh vegetables or crusty whole-wheat bread.
-
-## Tips
-
-- For a richer flavour, add a pinch of nutmeg or some fresh dill to the mixture. It also slices well cold, so it makes a good packed breakfast.
+7. For a richer flavour, add a pinch of nutmeg or some fresh dill to the mixture. It also slices well cold, so it makes a good packed breakfast.

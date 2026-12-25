@@ -200,9 +200,6 @@ createdAt: "2026-12-22"
 2. In a bowl, combine the bread cubes, the oat milk and yolk mixture, the olive oil and the chopped parsley. Season with salt, nutmeg and freshly ground black pepper. Toss thoroughly, then gently fold in the beaten egg whites in several additions, taking care not to knock the air out.
 3. Place the mixture on a sheet of cling film and shape it into a tight roll, twisting the ends like a sweet wrapper. To be safe, wrap it in a second layer of film.
 4. Lower it into boiling water and cook for 25 minutes. Take the dumpling out of the water, unwrap it and let it rest for 3 minutes. Then cut it into slices about 1.5 cm thick.
-
-## Tips
-
-- Fold in the egg whites gently with a spatula.
-- The double layer of film stops the mixture leaking out during cooking.
-- Leftover dumpling freezes very well and can be reheated over steam at any time.
+5. Fold in the egg whites gently with a spatula.
+6. The double layer of film stops the mixture leaking out during cooking.
+7. Leftover dumpling freezes very well and can be reheated over steam at any time.

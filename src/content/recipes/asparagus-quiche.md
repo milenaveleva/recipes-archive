@@ -274,8 +274,5 @@ createdAt: "2026-12-22"
 3. Trim the woody ends of the asparagus and cut it into large pieces. Bring water to the boil in a small pan, add the asparagus and cook for about 3 minutes until slightly softened. Then cool it straight away in iced water to keep its bright green colour.
 4. Preheat the oven to 180 °C. In a large bowl, beat the eggs with the cooking cream. Add the chopped spinach, the parsley, the thyme leaves and the grated gouda. Use the remaining salt for seasoning.
 5. Finely chop the onion and add it to the egg mixture with the crushed garlic and the blanched asparagus. Season with salt and pepper and mix well. Pour the filling onto the chilled pastry and bake for about 45 minutes, until golden. Let it cool a little before serving.
-
-## Tips
-
-- The woody end of asparagus is easy to find: bend the stalk and it snaps where the tender part begins.
-- Serve the quiche with a fresh green salad for the perfect spring meal.
+6. The woody end of asparagus is easy to find: bend the stalk and it snaps where the tender part begins.
+7. Serve the quiche with a fresh green salad for the perfect spring meal.

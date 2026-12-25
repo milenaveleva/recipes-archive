@@ -222,8 +222,5 @@ createdAt: "2026-12-22"
 6. Bake in the preheated oven for 4–5 minutes, until the whites set and turn lightly golden.
 7. Take out the tray, carefully slide one whole yolk into each nest, sprinkle with the pinch of black pepper and return to the oven for another 3–4 minutes, until the yolks are still creamy and runny.
 8. Meanwhile, fry the 4 slices of sourdough in the olive oil until golden and crisp. Serve the cloud eggs hot straight away, each with a spoonful of cool sour cream, alongside the warm toast.
-
-## Tips
-
-- Before whisking, make sure the bowl and whisk are completely clean and grease-free: even a drop of yolk can stop the whites from whipping stiff.
-- For extra kick, add a little smoked or hot paprika to the meringue alongside the cheese.
+9. Before whisking, make sure the bowl and whisk are completely clean and grease-free: even a drop of yolk can stop the whites from whipping stiff.
+10. For extra kick, add a little smoked or hot paprika to the meringue alongside the cheese.

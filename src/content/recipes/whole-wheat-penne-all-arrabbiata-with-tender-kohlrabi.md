@@ -230,8 +230,5 @@ createdAt: "2026-11-14"
 4. Add the sliced garlic and chilli flakes (adjusting the heat to taste) to the kohlrabi. Fry gently for 1 more minute, taking care that the garlic does not burn. Pour in the canned chopped tomatoes, season with salt and freshly ground black pepper, then simmer over medium heat and reduce for 6-8 minutes. If it becomes too thick, loosen it with a little pasta water.
 5. Toss the drained al dente penne directly in the pan with the bubbling spicy sauce, together with the finely chopped fresh parsley and half of the grated Parmesan. Shake over high heat for 1 minute so the emulsion coats the pasta velvety smooth.
 6. Serve immediately on warm plates, sprinkled with the remaining freshly grated Parmesan and drizzled with a few drops of good extra virgin olive oil.
-
-## Tips
-
-- Cut the kohlrabi into even, small cubes so it softens perfectly at the same time in the tomato sauce while keeping its pleasant, refreshing texture.
-- Adjust the amount of chilli flakes to your family's taste: 1 teaspoon creates a pleasantly fiery, authentic Roman arrabbiata character.
+7. Cut the kohlrabi into even, small cubes so it softens perfectly at the same time in the tomato sauce while keeping its pleasant, refreshing texture.
+8. Adjust the amount of chilli flakes to your family's taste: 1 teaspoon creates a pleasantly fiery, authentic Roman arrabbiata character.

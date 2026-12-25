@@ -268,8 +268,5 @@ createdAt: "2026-12-22"
 6. Remove the woody thyme stems. Take out a ladleful of soup with the vegetables, blend it smooth with a stick blender and stir it back into the pot: this classic French technique gives the soup natural creaminess and body without any heavy cream.
 7. Slice the baguette diagonally and toast both sides until crisp in a dry or lightly oiled pan.
 8. Ladle the hot soup into deep bowls, top with the reserved golden mushrooms, scatter generously with chopped parsley and serve with the hot, crisp baguette.
-
-## Tips
-
-- Cooking time depends on the lentils: French green Puy lentils keep their shape, while brown lentils soften and thicken the soup.
-- A teaspoon of Dijon mustard or a few drops of white wine vinegar stirred in at the end brings out the earthy flavour of the lentils and mushrooms.
+9. Cooking time depends on the lentils: French green Puy lentils keep their shape, while brown lentils soften and thicken the soup.
+10. A teaspoon of Dijon mustard or a few drops of white wine vinegar stirred in at the end brings out the earthy flavour of the lentils and mushrooms.

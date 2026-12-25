@@ -273,8 +273,5 @@ createdAt: "2026-12-22"
 5. Pour in the hot vegetable broth so that it just covers the potatoes. Season with salt and pepper, then cover and simmer gently over low heat for about 15–20 minutes, until the potatoes are tender.
 6. Stir the almond picada into the stew; it gives the sauce a rich, silky body and deep flavour. Carefully lay the cod pieces on top of the potatoes, cover and cook for another 5–7 minutes, until the fish is cooked through and tender.
 7. Serve the hot, fragrant suquet in deep plates, sprinkled with the remaining fresh parsley, with crusty whole-grain bread for mopping up the rich sauce.
-
-## Tips
-
-- The picada is the secret weapon of Catalan cooking: the paste of toasted almonds and garlic not only adds flavour but naturally thickens the stew without any flour.
-- Instead of cod you can use gilthead bream or sea bass fillets; the key is not to overcook the fish so it stays juicy and flaky.
+8. The picada is the secret weapon of Catalan cooking: the paste of toasted almonds and garlic not only adds flavour but naturally thickens the stew without any flour.
+9. Instead of cod you can use gilthead bream or sea bass fillets; the key is not to overcook the fish so it stays juicy and flaky.

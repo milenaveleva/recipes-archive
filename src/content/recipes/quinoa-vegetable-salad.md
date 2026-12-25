@@ -260,7 +260,4 @@ updatedAt: "2026-12-22"
 1. Rinse the quinoa, then simmer it in about twice its volume of water for 15–20 minutes until tender and the water is absorbed. Spread out to cool.
 2. Chop the vegetables and toss them with the cooled quinoa, garlic, thyme, lemon juice, zest and cumin.
 3. Season with salt and pepper and adjust the lemon and jalapeño to taste.
-
-## Tips
-
-- For a warm salad, stir the vegetables and dressing through the quinoa as soon as it is cooked and eat straight away.
+4. For a warm salad, stir the vegetables and dressing through the quinoa as soon as it is cooked and eat straight away.

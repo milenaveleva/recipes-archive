@@ -238,7 +238,4 @@ createdAt: "2026-12-22"
 3. Pour in the 900 ml vegetable stock and season with salt and pepper to taste. Cover and simmer over low heat for 13–15 minutes.
 4. Divide the soup between 4 bowls and serve hot.
 5. Sprinkle with finely chopped spring onions and serve with toasted sourdough bread.
-
-## Tips
-
-- For a richer flavour, sprinkle a little grated cheese on the toast before it goes into the oven.
+6. For a richer flavour, sprinkle a little grated cheese on the toast before it goes into the oven.

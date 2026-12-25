@@ -214,7 +214,4 @@ createdAt: "2026-12-22"
 3. Lower the heat to medium, turn the tempeh, add the red pepper and cook for another 3–6 minutes, stirring now and then, until the pepper is soft and the tempeh is browned in places.
 4. Take the pan off the heat, pour in the sauce and stir for about 30 seconds until the tempeh is glossy and the sauce has clung to it.
 5. Spoon into the lettuce leaves and scatter with coriander.
-
-## Tips
-
-- Half a cup of chopped red pepper per person keeps this low in FODMAPs. A couple of handfuls of baby spinach can be wilted in with the pepper.
+6. Half a cup of chopped red pepper per person keeps this low in FODMAPs. A couple of handfuls of baby spinach can be wilted in with the pepper.

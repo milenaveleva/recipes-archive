@@ -275,8 +275,5 @@ createdAt: "2026-12-22"
 6. Put the onion, pepper, cucumber and pineapple into the pan and stir-fry, tossing, for 2–3 minutes so they stay crunchy.
 7. Pour the sweet and sour sauce over the vegetables, bring to the boil, then return the prawns and toss for 1 minute until lightly coated in the sauce.
 8. Serve the Pad Priew Wan Goong with the hot rice, sprinkled with the sliced spring onions.
-
-## Tips
-
-- Don't cook the vegetables and cucumber for too long: the point of a Thai wok dish is that they stay fresh and crunchy.
-- If you like heat, add a sliced Thai bird's eye chilli (prik kee noo) with the garlic.
+9. Don't cook the vegetables and cucumber for too long: the point of a Thai wok dish is that they stay fresh and crunchy.
+10. If you like heat, add a sliced Thai bird's eye chilli (prik kee noo) with the garlic.

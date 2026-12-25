@@ -216,7 +216,4 @@ createdAt: "2026-12-22"
 3. Whip the ice-cold plant-based cream to stiff peaks, then fold it gently into the cream cheese mixture.
 4. Spread the filling over the cold biscuit base with a spatula, cover with cling film and chill for at least 6 hours.
 5. Top with the berries before serving.
-
-## Tips
-
-- Serve it plain or with summer fruit.
+6. Serve it plain or with summer fruit.

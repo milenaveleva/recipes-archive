@@ -275,7 +275,4 @@ createdAt: "2026-12-22"
 4. Roast both for 30–35 minutes, turning halfway, until the tofu is browned and crisp; put the tofu on the shelf nearest the heat. Cook the rice in the meantime.
 5. Whisk the black bean sauce, broth, lemon juice, soy sauce, sesame oil, ginger and honey in the bowl you used for the tofu.
 6. Return the hot tofu to the bowl and toss it in the sauce. Serve over the rice with the broccoli and a scattering of spring onion.
-
-## Tips
-
-- Doubling the sauce is worthwhile: toss the tofu in half and pass the rest at the table.
+7. Doubling the sauce is worthwhile: toss the tofu in half and pass the rest at the table.

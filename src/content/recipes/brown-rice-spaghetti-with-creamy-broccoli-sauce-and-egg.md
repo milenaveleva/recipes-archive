@@ -226,7 +226,4 @@ createdAt: "2026-12-22"
 3. When the pasta is ready, heat the olive oil in a frying pan over high heat. Add the chopped broccoli and fry for 1–2 minutes, stirring constantly. Lower the heat to medium, add the cooked pasta, the water and the white wine vinegar, and fry for another 2 minutes.
 4. Crack the 2 eggs into the pan, season with salt and pepper and cook over medium-high heat for 1 minute, stirring constantly, until the egg has set.
 5. Take the pan off the heat, toss well, divide between plates and serve at once.
-
-## Tips
-
-- Top with a little grated Parmesan or fresh parsley for an even richer flavour.
+6. Top with a little grated Parmesan or fresh parsley for an even richer flavour.

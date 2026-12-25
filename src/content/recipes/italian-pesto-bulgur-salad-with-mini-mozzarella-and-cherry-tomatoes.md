@@ -254,8 +254,5 @@ createdAt: "2026-12-22"
 3. Wash the cherry tomatoes and halve them. Drain the mini mozzarella balls (halve them if they are larger).
 4. Put the cooled bulgur in a large salad bowl. Stir in the basil pesto, half of the extra virgin olive oil and the lemon juice, then season with salt and freshly ground black pepper to taste.
 5. Fold in the halved cherry tomatoes, mini mozzarella, fresh rocket and the torn fresh basil leaves. Drizzle with the remaining olive oil, sprinkle the golden toasted pine nuts on top and serve straight away or chilled.
-
-## Tips
-
-- To make it more filling, add some chopped sun-dried tomatoes or pitted kalamata olives.
-- It keeps for 2 days in an airtight container in the fridge, so it is perfect for a meal-prep lunch or a picnic.
+6. To make it more filling, add some chopped sun-dried tomatoes or pitted kalamata olives.
+7. It keeps for 2 days in an airtight container in the fridge, so it is perfect for a meal-prep lunch or a picnic.

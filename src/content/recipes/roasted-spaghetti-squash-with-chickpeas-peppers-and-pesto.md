@@ -193,7 +193,4 @@ createdAt: "2026-12-22"
 4. Put the pepper strips and chickpeas on the tray around the squash, drizzle with the remaining oil, season and toss.
 5. Roast for 40–60 minutes, depending on size, until the squash skin gives a little when pressed.
 6. Spoon the peppers and chickpeas into the squash halves and serve with the pesto.
-
-## Tips
-
-- Choose a pesto made without garlic, or make your own and leave the garlic out.
+7. Choose a pesto made without garlic, or make your own and leave the garlic out.

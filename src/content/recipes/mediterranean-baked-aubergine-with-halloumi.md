@@ -247,8 +247,5 @@ createdAt: "2026-12-22"
 7. Lay the halloumi slices over the seasoned vegetables. Bake in the preheated oven for 25–30 minutes until the aubergine is completely soft and the halloumi is golden and crisp.
 8. Toast the pine nuts in a dry frying pan over low heat for 1–2 minutes until golden and fragrant, taking care not to burn them.
 9. Take the baked aubergine out of the oven and scatter with the toasted pine nuts and fresh basil leaves. Serve warm with whole-grain sourdough or warm whole-wheat pita.
-
-## Tips
-
-- Before baking, you can lightly score the aubergine slices in a criss-cross pattern so the garlic and oregano olive oil soaks deeper into the flesh.
-- If you like heat, sprinkle a pinch of chilli flakes over the vegetables before baking.
+10. Before baking, you can lightly score the aubergine slices in a criss-cross pattern so the garlic and oregano olive oil soaks deeper into the flesh.
+11. If you like heat, sprinkle a pinch of chilli flakes over the vegetables before baking.

@@ -217,7 +217,4 @@ createdAt: "2026-12-22"
 2. Add the finely chopped dark chocolate and let it melt completely, stirring constantly. The mixture should be smooth and velvety.
 3. Sweeten with the honey. Taste it: the chilli should only come through gently so it does not overpower the chocolate. If you like more heat, add another pinch. Finally stir in the cream.
 4. Pour into mugs and serve topped with chocolate hearts and crumbled freeze-dried strawberries.
-
-## Tips
-
-- For an even creamier result, use a richer plant milk.
+5. For an even creamier result, use a richer plant milk.

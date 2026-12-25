@@ -263,8 +263,5 @@ createdAt: "2026-12-22"
 7. In a small bowl, whisk the plant-based sour cream with the remaining egg and the vanilla until smooth. Pour this evenly over the top of the crêpe cake.
 8. Bake in the preheated oven for 25–30 minutes, until the topping has set and turned golden. Let it cool for 10–15 minutes so it slices neatly.
 9. Drizzle the warm crêpe cake with a little honey, cut it into wedges like a cake and serve straight away.
-
-## Tips
-
-- For an even richer filling, toast the walnuts in a dry pan for 1–2 minutes before grinding to release their deep roasted aroma.
-- It is excellent the next day, chilled: the layers meld together and it slices like a cake.
+10. For an even richer filling, toast the walnuts in a dry pan for 1–2 minutes before grinding to release their deep roasted aroma.
+11. It is excellent the next day, chilled: the layers meld together and it slices like a cake.

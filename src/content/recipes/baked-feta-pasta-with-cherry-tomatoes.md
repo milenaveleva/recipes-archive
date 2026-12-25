@@ -217,7 +217,4 @@ createdAt: "2026-12-22"
 5. Bake for about 30 minutes, until the feta has softened and the tomatoes are nicely roasted.
 6. Meanwhile cook the pasta in salted water according to the packet instructions.
 7. Take the dish out of the oven and crush the cheese and tomatoes with a fork, then stir until creamy. Add the cooked pasta, toss well and finish with fresh basil leaves.
-
-## Tips
-
-- Use a good-quality, authentic Greek feta for the creamiest result.
+8. Use a good-quality, authentic Greek feta for the creamiest result.

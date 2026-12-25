@@ -315,9 +315,6 @@ updatedAt: "2026-12-22"
 2. Put all the vegetables and herbs in a large bowl, pour the sauce over and toss well.
 3. Cover and marinate in the fridge for at least 1 hour and up to 4 hours, stirring halfway, until the vegetables soften.
 4. Divide between two bowls and serve.
-
-## Tips
-
-- Cutting everything very thin and giving it the full marinating time is what makes the vegetables tender.
-- Rinse the mushrooms well in warm water before slicing.
-- Use freshly pressed pineapple juice or a bottled 100 % juice with nothing added.
+5. Cutting everything very thin and giving it the full marinating time is what makes the vegetables tender.
+6. Rinse the mushrooms well in warm water before slicing.
+7. Use freshly pressed pineapple juice or a bottled 100 % juice with nothing added.

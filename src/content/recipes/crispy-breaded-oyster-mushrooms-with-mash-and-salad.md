@@ -285,7 +285,4 @@ createdAt: "2026-12-22"
 2. Preheat the oven to 180-185 °C and line a baking tray with baking paper. Set out two bowls for breading: in one, mix the Greek yogurt, paprika, oregano, egg yolk, salt and pepper thoroughly. Put the corn breadcrumbs in the other. Dip the mushroom pieces first in the spiced yogurt, then in the crumbs, and place them on the tray. Bake for 25-30 minutes until golden and crisp.
 3. Meanwhile, cook the potatoes: put them in a pot with cold water, salt, bring to the boil, then cook for 13-15 minutes until tender. Drain, add the warm oat milk and the olive oil, then make a silky mash with a stick blender or potato masher.
 4. For the salad, mix the rocket, the halved cherry tomatoes and the mixed leaves, then drizzle with a little olive oil. Serve the crisp mushrooms with the mash and the fresh salad.
-
-## Tips
-
-- Do not soak the mushrooms in water when cleaning them, as they soak it up; just wipe them with damp kitchen paper.
+5. Do not soak the mushrooms in water when cleaning them, as they soak it up; just wipe them with damp kitchen paper.

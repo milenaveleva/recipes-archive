@@ -180,7 +180,4 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Put everything in a blender and blend until completely smooth, then pour into a glass and drink straight away.
-
-## Tips
-
-- A tablespoon of chia seeds blended in makes it more filling.
+2. A tablespoon of chia seeds blended in makes it more filling.

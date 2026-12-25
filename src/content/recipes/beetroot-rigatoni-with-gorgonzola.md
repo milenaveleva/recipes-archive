@@ -240,8 +240,5 @@ updatedAt: "2026-12-22"
 5. Crumble in half of the gorgonzola and add the freshly grated Parmesan. Stir until the cheese melts into a silky sauce with the beetroot cream.
 6. Add the hot, drained rigatoni to the sauce, loosen with another half ladle of cooking water and toss vigorously for 1 minute so the creamy sauce coats the ridged pasta tubes completely.
 7. Serve the hot pasta in deep plates. Scatter the roughly chopped toasted walnuts on top, crumble over the remaining gorgonzola and garnish with a few fresh thyme leaves and freshly ground black pepper.
-
-## Tips
-
-- The cooking water is essential: the starch from the pasta helps emulsify the beetroot purée and the cheese, so the sauce is extra creamy and does not split.
-- For a milder flavour, choose gorgonzola dolce, which pairs beautifully with the natural sweetness of the beetroot.
+8. The cooking water is essential: the starch from the pasta helps emulsify the beetroot purée and the cheese, so the sauce is extra creamy and does not split.
+9. For a milder flavour, choose gorgonzola dolce, which pairs beautifully with the natural sweetness of the beetroot.

@@ -226,7 +226,4 @@ createdAt: "2026-12-22"
 3. In a saucepan, bring the vegetable stock to the boil with the remaining 2 tablespoons soy sauce and 1 tablespoon mirin. Simmer over low heat for 2 minutes so the flavours come together.
 4. In another pot, cook the udon noodles according to the packet (usually 2–3 minutes in boiling water), then drain and divide between two deep soup bowls.
 5. Ladle the hot seasoned broth over the noodles. Lay the caramelised, juicy tofu slices on top and sprinkle with finely sliced spring onion and, to taste, strips of nori.
-
-## Tips
-
-- For an even richer umami flavour, simmer a few dried shiitake mushrooms in the broth.
+6. For an even richer umami flavour, simmer a few dried shiitake mushrooms in the broth.

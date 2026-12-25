@@ -228,8 +228,5 @@ createdAt: "2026-12-22"
 3. Add the rest of the broth and bring to the boil. Add the wild garlic, the cream, the potatoes, the nutmeg and a teaspoon of salt. Bring back to the boil, then cook for just 1 minute.
 4. Blend the hot soup with a stick blender until silky, then pass it through a fine sieve. Season with more salt if needed.
 5. Warm the remaining olive oil in a small pan until fragrant. Drizzle it over the soup in the bowls to serve.
-
-## Tips
-
-- You can also use frozen wild garlic; in that case you need 110 g once thawed.
-- The potato thickens the soup naturally, so no flour is needed.
+6. You can also use frozen wild garlic; in that case you need 110 g once thawed.
+7. The potato thickens the soup naturally, so no flour is needed.

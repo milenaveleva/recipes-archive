@@ -249,8 +249,5 @@ createdAt: "2026-12-22"
 4. Grease a deep baking tin or dish with the other 1 tbsp olive oil. Layer the dish: lay down half of the parboiled potato slices, spread the garlicky spinach over them, pour over half of the seasoned sour cream and sprinkle with a third of the cheese mixture.
 5. Cover with the remaining potato slices, spread the rest of the seasoned sour cream evenly on top and finish with all the remaining cheese.
 6. Bake in the preheated oven for 35–40 minutes, until the potatoes are completely tender, the sour cream base has thickened and the cheese on top is golden and crisp. Let it rest for 5–10 minutes before slicing.
-
-## Tips
-
-- Parboiling the potatoes briefly makes sure the inside of the bake is soft and creamy without the cheese on top burning.
-- For a richer flavour, stir a little chopped fresh parsley or extra grated nutmeg into the sour cream sauce.
+7. Parboiling the potatoes briefly makes sure the inside of the bake is soft and creamy without the cheese on top burning.
+8. For a richer flavour, stir a little chopped fresh parsley or extra grated nutmeg into the sour cream sauce.

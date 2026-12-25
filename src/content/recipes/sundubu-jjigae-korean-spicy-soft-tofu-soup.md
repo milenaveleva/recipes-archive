@@ -236,8 +236,5 @@ createdAt: "2026-12-22"
 4. Pour in the vegetable broth and add half of the soy sauce and a pinch of salt. Bring to the boil, then add the sliced mushrooms and the tofu. Simmer gently over low heat for about 5–7 minutes.
 5. Carefully crack the eggs into the hot, simmering soup, cover and cook for another 2 minutes, until the whites set but the yolks are still runny.
 6. Ladle the soup into deep bowls, sprinkle with the reserved fresh spring onion greens and serve piping hot.
-
-## Tips
-
-- For a more authentic texture, use silken tofu and break it with a spoon straight into the hot soup.
-- Adjust the heat to taste by using more or fewer chilli flakes.
+7. For a more authentic texture, use silken tofu and break it with a spoon straight into the hot soup.
+8. Adjust the heat to taste by using more or fewer chilli flakes.

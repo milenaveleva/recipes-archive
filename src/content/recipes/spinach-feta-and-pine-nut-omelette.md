@@ -201,8 +201,5 @@ createdAt: "2026-12-22"
 4. Pour in the egg and tilt the pan to make a thin, even round. Cover briefly with a lid until the top is nearly set.
 5. Spread the spinach and feta over one half, cover for about 20 seconds more, then uncover and scatter with the pine nuts.
 6. Tilt the pan over a plate and fold the empty half over the filling as the omelette slides out. Serve with toast.
-
-## Tips
-
-- Toasted sunflower seeds give a nut-free crunch.
-- Other fillings: tomato and basil; cheese and chives; smoked salmon and chives; or sautéed zucchini, carrot or capsicum.
+7. Toasted sunflower seeds give a nut-free crunch.
+8. Other fillings: tomato and basil; cheese and chives; smoked salmon and chives; or sautéed zucchini, carrot or capsicum.

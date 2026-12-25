@@ -258,8 +258,5 @@ createdAt: "2026-11-14"
 7. Tip the cold cooked rice over the vegetables, break up the grains with a wooden spoon and fry over high heat for 3–4 minutes so it heats through and picks up a slight crust.
 8. Return the fried tofu cubes and soft egg to the wok. Drizzle with the soy sauce and sesame oil and toss for 1 more minute so the flavours come together perfectly.
 9. **Serving:** Take the wok off the heat. Spoon the fried rice onto plates or into bowls and sprinkle with toasted sesame seeds and the reserved fresh spring onion rings. Serve immediately, piping hot!
-
-## Tips
-
-- The secret of fried rice is cold, dry-surfaced rice: freshly cooked warm rice easily turns mushy in the pan, so it is always worth cooking ahead or using leftover rice from the day before.
-- If you like heat, drizzle with sriracha sauce when serving or sprinkle with a little chilli flakes.
+10. The secret of fried rice is cold, dry-surfaced rice: freshly cooked warm rice easily turns mushy in the pan, so it is always worth cooking ahead or using leftover rice from the day before.
+11. If you like heat, drizzle with sriracha sauce when serving or sprinkle with a little chilli flakes.

@@ -222,7 +222,4 @@ createdAt: "2026-12-22"
 1. Heat the ½ tbsp olive oil in a frying pan and lay the salted salmon fillet in it. Fry for a few minutes, then cover with a lid so the salmon cooks through evenly and stays juicy.
 2. Meanwhile boil the potatoes in salted water until tender. Make the salad: toss the mixed salad leaves with the halved cherry tomatoes and drizzle with the ¾ tbsp olive oil.
 3. Sprinkle the cooked salmon with fresh lemon juice. Scatter sliced spring onions over the boiled potatoes and serve with the fresh salad.
-
-## Tips
-
-- Fry the salmon skin side down first so the skin turns crisp.
+4. Fry the salmon skin side down first so the skin turns crisp.

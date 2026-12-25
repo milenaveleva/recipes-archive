@@ -271,8 +271,5 @@ updatedAt: "2026-12-22"
 2. Stir the dressing ingredients together in a small bowl.
 3. Put the noodles in a large bowl with the cucumber, pepper, carrot, cabbage, green onions and mint, pour over the dressing and toss until everything is coated.
 4. Serve straight away.
-
-## Tips
-
-- Zucchini noodles (about 2½ cups) make a lighter, raw version.
-- Thai basil can replace some or all of the mint.
+5. Zucchini noodles (about 2½ cups) make a lighter, raw version.
+6. Thai basil can replace some or all of the mint.

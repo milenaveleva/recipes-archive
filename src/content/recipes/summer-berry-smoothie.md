@@ -169,8 +169,5 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Blend everything until smooth and frothy, then pour into glasses and serve at once.
-
-## Tips
-
-- A teaspoon of oat bran or flaxseed oil can be blended in too.
-- Any plant milk works, each giving a slightly different flavour.
+2. A teaspoon of oat bran or flaxseed oil can be blended in too.
+3. Any plant milk works, each giving a slightly different flavour.

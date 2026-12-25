@@ -296,8 +296,5 @@ createdAt: "2026-12-22"
 8. Pile the baby spinach into a large bowl. Tip the still-warm spiced chickpeas over it with the pan juices; the heat will just wilt the leaves.
 9. Scatter with the sliced dates, crumble over the feta and sprinkle with the toasted almonds and fresh parsley.
 10. Finally drizzle generously with the lemony tahini dressing and serve straight away, warm, as a main course.
-
-## Tips
-
-- To make it more filling, serve with warm whole-wheat flatbread or pita triangles.
-- The spiced chickpeas and tahini dressing can be made ahead; just reheat the chickpeas in a frying pan before serving.
+11. To make it more filling, serve with warm whole-wheat flatbread or pita triangles.
+12. The spiced chickpeas and tahini dressing can be made ahead; just reheat the chickpeas in a frying pan before serving.

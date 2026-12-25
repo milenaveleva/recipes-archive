@@ -180,7 +180,4 @@ createdAt: "2026-12-22"
 3. Cut the wild garlic into smaller pieces. Turn the risen dough out onto a floured surface, stretch it into a flat round, scatter over the wild garlic and roll it up like a Swiss roll. Fold the ends under and place the loaf in a well-floured proving basket. Cover and leave to rise in a warm place for about 2 hours until doubled in size. (You can also leave it in the fridge overnight in a plastic bag.)
 4. Before baking, preheat the oven with a lidded cast-iron pot inside to 260°C for half an hour. When it is thoroughly hot, turn the loaf out onto a floured peel, quickly score the top and slide it into the hot pot, whose base you have dusted with coarse flour. Spray the loaf with a little water and cover quickly. Lower the temperature to 230°C and bake covered for 20 minutes, then remove the lid, reduce the heat to 200°C and bake for another 20 minutes. Turn off the oven and leave the bread inside for 10 more minutes.
 5. Take the baked bread out of the pot and leave it to cool completely on a rack.
-
-## Tips
-
-- You can also bake the bread on a baking stone in the same way as in the pot, but make sure there is enough steam in the first minutes of baking for a crisp crust.
+6. You can also bake the bread on a baking stone in the same way as in the pot, but make sure there is enough steam in the first minutes of baking for a crisp crust.

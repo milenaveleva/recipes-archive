@@ -150,7 +150,4 @@ updatedAt: "2026-12-22"
 2. Mash the banana with a fork in a bowl, then stir in the oats, cinnamon and raisins until evenly mixed.
 3. Drop heaped tablespoons of the mixture onto the tray, about 8 in all, and press each into a disc.
 4. Bake for 15–20 minutes until browned at the edges, and let them cool fully before eating.
-
-## Tips
-
-- Dried cranberries work in place of raisins.
+5. Dried cranberries work in place of raisins.

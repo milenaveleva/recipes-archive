@@ -174,7 +174,4 @@ createdAt: "2026-12-22"
 6. Keep rolling until the rice edges meet and only the free strip of nori shows.
 7. Finish rolling with the mat: the free strip of nori seals the roll and holds it together.
 8. Cut the hosomaki roll into 6 equal pieces: first halve it, then put the halves side by side and cut each into three with a wet, sharp knife. Repeat with the remaining nori, rice and filling. Serve with soy sauce and pickled ginger.
-
-## Tips
-
-- Wasabi and pickled ginger are essential with sushi: the ginger cleanses the palate between bites. Always serve good soy sauce for dipping.
+9. Wasabi and pickled ginger are essential with sushi: the ginger cleanses the palate between bites. Always serve good soy sauce for dipping.

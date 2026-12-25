@@ -229,8 +229,5 @@ createdAt: "2026-12-22"
 4. Pour the black beans into the pan with their own liquid (or a little water). Season with salt and pepper to taste. Bring to the boil, then simmer gently over low heat for about 8–10 minutes so the flavours come together and the beans soften.
 5. Mash the beans thoroughly in the pan with a potato masher or fork until thick, creamy and rustic (add a little warm water if needed to get a perfectly creamy texture). Keep frying, stirring, for another 2–3 minutes until it comes away from the sides of the pan.
 6. Spoon the warm, silky bean purée into a bowl, drizzle with fresh lime juice, crumble the salty feta on top and serve straight away with crisp tortilla chips.
-
-## Tips
-
-- Avocado oil works just as well as olive oil for frying the beans.
-- For extra freshness, sprinkle the top with finely chopped red onion or fresh coriander when serving.
+7. Avocado oil works just as well as olive oil for frying the beans.
+8. For extra freshness, sprinkle the top with finely chopped red onion or fresh coriander when serving.

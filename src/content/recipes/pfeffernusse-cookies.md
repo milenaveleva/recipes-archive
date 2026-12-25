@@ -285,7 +285,4 @@ updatedAt: "2026-12-22"
 5. Working with one half at a time while it is still cold, roll the dough into balls about 2 cm across and set them on the sheets.
 6. Bake for 12 to 14 minutes, until the tops crack a little, then cool completely.
 7. Brush the cooled cookies with the warm honey and let the glaze set before storing them in an airtight tin for up to 2 days.
-
-## Tips
-
-- Leave out the black pepper for a milder cookie.
+8. Leave out the black pepper for a milder cookie.

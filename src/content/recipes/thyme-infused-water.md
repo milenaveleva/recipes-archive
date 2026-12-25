@@ -132,8 +132,5 @@ updatedAt: "2026-12-22"
 2. Leave it on the counter overnight to infuse.
 3. In the morning, lift out or strain off the thyme and add lemon juice if you like.
 4. Drink it over the course of the day; it keeps for 2–3 days in the fridge.
-
-## Tips
-
-- Raw honey, berries, cucumber slices or mint are good additions.
-- Fresh thyme gives the best flavour; the sprigs can be steeped a second time, though the result is milder.
+5. Raw honey, berries, cucumber slices or mint are good additions.
+6. Fresh thyme gives the best flavour; the sprigs can be steeped a second time, though the result is milder.

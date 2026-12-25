@@ -219,7 +219,4 @@ createdAt: "2026-12-22"
 5. Beat the third egg. Brush the edges of the shapes on the tray (about 1 cm wide) with beaten egg. Put a teaspoon of filling in the middle of each, then cover with the reserved shapes. Press the edges down firmly with a fork.
 6. Heat the oven to 180 °C.
 7. Brush the bears with the rest of the beaten egg and bake for about 15 minutes, until golden brown (the time depends on the size of the shapes).
-
-## Tips
-
-- If you cut complicated shapes, do not knead the leftover pastry back together, as it loses its flaky layers. Instead cut it into small pieces, sprinkle with spices or seeds and bake until crisp for a great snack.
+8. If you cut complicated shapes, do not knead the leftover pastry back together, as it loses its flaky layers. Instead cut it into small pieces, sprinkle with spices or seeds and bake until crisp for a great snack.

@@ -196,7 +196,4 @@ updatedAt: "2026-12-22"
 4. Pour the wet mixture into the dry and stir until there are no lumps, then fold in the blueberries so they spread through the batter.
 5. Divide among the muffin cups and bake for 22–26 minutes, until browned and a toothpick comes out clean.
 6. Cool in the tin for 5 minutes, then on a rack. They are best the day they are baked.
-
-## Tips
-
-- Light coconut milk can replace the almond milk.
+7. Light coconut milk can replace the almond milk.

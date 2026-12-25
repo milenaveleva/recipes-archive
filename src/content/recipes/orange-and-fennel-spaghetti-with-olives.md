@@ -239,7 +239,4 @@ createdAt: "2026-12-22"
 4. Add the thinly sliced garlic and the chilli flakes to the fennel and fry for 1 minute until fragrant, then pour in the orange juice. Simmer for 2 minutes until it reduces slightly and glazes the vegetables.
 5. Stir in the drained, roughly chopped black olives and the orange zest. Drain the pasta, keeping a little cooking water. Toss the spaghetti straight into the fennel sauce with 1–2 tbsp of the cooking water and the remaining 1 tbsp olive oil to make a silky emulsion.
 6. Take off the heat, toss with half of the freshly grated Parmesan and serve at once, sprinkled with the remaining Parmesan and the reserved fennel fronds.
-
-## Tips
-
-- For a more Sicilian touch, use fresh pecorino instead of Parmesan, or top with whole-wheat breadcrumbs toasted in a dry pan.
+7. For a more Sicilian touch, use fresh pecorino instead of Parmesan, or top with whole-wheat breadcrumbs toasted in a dry pan.

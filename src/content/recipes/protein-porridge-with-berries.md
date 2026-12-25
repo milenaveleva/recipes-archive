@@ -212,8 +212,5 @@ createdAt: "2026-12-22"
 1. Put the 100 g oats in a small pan, pour in the 200 ml oat milk and add 200 ml water. Heat over low heat, stirring constantly, until the porridge thickens. This only takes a few minutes. When it is ready, take it off the heat.
 2. In a glass or shaker, shake the 30 g protein powder with 100 ml water. Pour the protein mixture into the porridge and stir well. Adjust the thickness to taste: if it is too thick, add a little more oat milk or water.
 3. Divide the porridge between bowls. Top with the 50 g fresh strawberries, 50 g raspberries and 50 g blueberries. Sprinkle with the 10 g coarsely chopped pistachios, and finish with fresh mint leaves.
-
-## Tips
-
-- For a vegan version, use a plant-based protein powder.
-- Vary the fruit with the season; in winter it is wonderful with frozen berries too.
+4. For a vegan version, use a plant-based protein powder.
+5. Vary the fruit with the season; in winter it is wonderful with frozen berries too.

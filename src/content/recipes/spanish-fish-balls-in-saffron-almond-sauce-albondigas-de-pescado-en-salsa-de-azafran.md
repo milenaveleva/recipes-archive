@@ -273,8 +273,5 @@ createdAt: "2026-12-22"
 6. Add the vegetable broth, the crushed almonds and the saffron. Season with a little salt and pepper and bring to a gentle boil, so the sauce thickens slightly and turns a beautiful golden yellow.
 7. Return the fish balls to the pan, cover and simmer gently for 6–8 minutes, until cooked through and they have absorbed the flavours of the sauce.
 8. Serve scattered with the reserved toasted almonds and the remaining fresh parsley, hot, with crusty bread or steamed rice.
-
-## Tips
-
-- Soak the saffron in 1 tbsp warm stock for a few minutes before adding it to the sauce, for an even more intense golden colour and aroma.
-- For a silkier sauce, blend the almond base smooth with a stick blender before returning the fish balls to the pan.
+9. Soak the saffron in 1 tbsp warm stock for a few minutes before adding it to the sauce, for an even more intense golden colour and aroma.
+10. For a silkier sauce, blend the almond base smooth with a stick blender before returning the fish balls to the pan.

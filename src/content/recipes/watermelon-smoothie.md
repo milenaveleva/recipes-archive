@@ -120,7 +120,4 @@ updatedAt: "2026-12-22"
 
 1. Put the cubed melon in a blender and run it for a minute or two until completely smooth.
 2. Pour into a glass and drink right away.
-
-## Tips
-
-- Cantaloupe, honeydew, galia or any other ripe melon can replace the watermelon; stick to one kind per smoothie.
+3. Cantaloupe, honeydew, galia or any other ripe melon can replace the watermelon; stick to one kind per smoothie.

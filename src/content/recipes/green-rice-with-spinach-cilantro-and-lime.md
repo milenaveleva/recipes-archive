@@ -189,7 +189,4 @@ createdAt: "2026-12-22"
 2. Heat the garlic-infused oil in a small frying pan over a medium-high heat. Add the spinach and spring onion greens and stir for 2–3 minutes until the spinach collapses.
 3. Scrape the greens and their juices into a blender with the cilantro and lime juice. Pulse, scraping down the sides, until you have a rough pesto-like paste; add a spoonful of water if it will not catch.
 4. Fold the green paste through the rice with a fork, taste for salt and lime, and serve hot.
-
-## Tips
-
-- Covered in the fridge, it keeps for up to 3 days.
+5. Covered in the fridge, it keeps for up to 3 days.

@@ -265,7 +265,4 @@ updatedAt: "2026-12-22"
 3. Pour in the broth and almond milk, stir well and simmer for 5–10 minutes until thick. Season with salt.
 4. Blend until completely smooth.
 5. Serve over brown rice or quinoa, or spoon into tacos and burritos. It keeps for up to a week in a sealed container in the fridge.
-
-## Tips
-
-- Almond butter works in place of peanut butter.
+6. Almond butter works in place of peanut butter.

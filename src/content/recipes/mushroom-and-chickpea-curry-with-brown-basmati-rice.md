@@ -289,8 +289,5 @@ createdAt: "2026-11-14"
 7. Pour in the chopped tomatoes and the creamy coconut milk, then stir in the cooked chickpeas and the previously browned mushrooms. Season with 1 tsp fine salt.
 8. Bring the stew to the boil, then reduce the heat and simmer covered for 12-15 minutes until the flavours meld, the mushrooms are silky-soft and the sauce has thickened pleasantly.
 9. **Serving:** Turn off the heat and squeeze the fresh lime juice into the curry. Serve on a bed of hot brown basmati rice, sprinkled generously with chopped fresh coriander.
-
-## Tips
-
-- It is worth browning the mushrooms quickly over high heat at the start; this way they keep their firm texture and rich, juicy flavour in the curry.
-- This dish is excellent for meal prep: the spices meld even more by the next day. It keeps fresh in an airtight container in the fridge for 3-4 days.
+10. It is worth browning the mushrooms quickly over high heat at the start; this way they keep their firm texture and rich, juicy flavour in the curry.
+11. This dish is excellent for meal prep: the spices meld even more by the next day. It keeps fresh in an airtight container in the fridge for 3-4 days.

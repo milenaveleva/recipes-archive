@@ -247,8 +247,5 @@ updatedAt: "2026-12-22"
 12. For the glaze, melt the remaining 100 g dark chocolate with the sunflower oil over steaming water or briefly in the microwave, stir until glossy and runny, then let it cool to lukewarm.
 13. Take the well-chilled cake out of the fridge and pour the lukewarm glaze over the top, spreading it quickly.
 14. Chill for another 30 minutes so the glaze sets crisp. Dip the knife in hot water and wipe it dry before slicing, for beautifully clean slices.
-
-## Tips
-
-- Traditional shape: for the classic patisserie look, cut the cake not into wedges but into long bars and triangles, the 'goose foot' shape.
-- A cold cake's chocolate glaze can crack when cut; a knife dipped in hot water glides through easily.
+15. Traditional shape: for the classic patisserie look, cut the cake not into wedges but into long bars and triangles, the 'goose foot' shape.
+16. A cold cake's chocolate glaze can crack when cut; a knife dipped in hot water glides through easily.

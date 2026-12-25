@@ -255,8 +255,5 @@ createdAt: "2026-12-22"
 6. Fill the peppers with the cheesy, spiced rice filling without packing it too tightly. Put the reserved caps back on top and arrange the peppers in a lightly oiled baking tin or ovenproof dish.
 7. Drizzle the tops of the peppers with the rest of the oil and the remaining 50 g sour cream, then sprinkle with the remaining grated cheese. Bake in the preheated oven at 190 °C for 30–35 minutes, until the peppers are soft and the cheese on top is golden.
 8. Let them rest for 5 minutes after baking. Scatter with the remaining fresh parsley and serve warm.
-
-## Tips
-
-- If you have other leftover roasted or boiled vegetables in the fridge (carrot, courgette or mushrooms), chop them small and mix them into the rice filling.
-- Instead of wax peppers you can use sweet pointed or bell peppers for a sweeter flavour.
+9. If you have other leftover roasted or boiled vegetables in the fridge (carrot, courgette or mushrooms), chop them small and mix them into the rice filling.
+10. Instead of wax peppers you can use sweet pointed or bell peppers for a sweeter flavour.

@@ -252,8 +252,5 @@ createdAt: "2026-12-22"
 4. Add the finely chopped garlic, the diced fresh tomatoes, the pine nuts, the honey, 1 tsp salt and 1 tsp ground black pepper. Cook for another 5-7 minutes until you have a thick, fragrant ragout, then stir in the lemon juice.
 5. Take the aubergines out of the oven. Gently open the slits with a spoon and fill them generously with the aromatic onion and tomato filling. Pour about 50 ml water into the bottom of the dish to keep it juicy.
 6. Return the dish to the oven and bake at 180 °C for another 20-25 minutes, until the aubergines are completely soft and the flavours of the ragout have melded. Sprinkle generously with chopped fresh parsley before serving. It is best warm or cold, with crusty bread.
-
-## Tips
-
-- İmam bayıldı is traditionally best served warm or at room temperature, and its Mediterranean flavours come together even more by the next day.
-- Serve with Greek yogurt or feta and warm pita for a perfect summer dinner.
+7. İmam bayıldı is traditionally best served warm or at room temperature, and its Mediterranean flavours come together even more by the next day.
+8. Serve with Greek yogurt or feta and warm pita for a perfect summer dinner.

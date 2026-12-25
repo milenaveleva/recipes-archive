@@ -223,7 +223,4 @@ updatedAt: "2026-12-22"
 4. Press three-quarters of the crumble evenly over the base of the dish, spread the raspberries on top and scatter over the rest of the crumble.
 5. Bake for 25–30 minutes until the top turns golden. Cool completely in the dish before cutting into bars.
 6. They are best fresh and keep airtight for 1–2 days.
-
-## Tips
-
-- Vanilla powder can replace the cinnamon.
+7. Vanilla powder can replace the cinnamon.

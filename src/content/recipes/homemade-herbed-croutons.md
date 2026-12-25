@@ -196,7 +196,4 @@ createdAt: "2026-12-22"
 2. In a bowl mix the olive oil with the crushed garlic, the dried herbs, salt and pepper. Add the bread cubes and toss well so the seasoned oil reaches every piece.
 3. Preheat the oven to 180°C. Spread the bread cubes in a single layer on a baking tray lined with baking paper. Bake for 10-15 minutes, or until golden and crisp, stirring once or twice so they brown evenly.
 4. Take them out of the oven and let them cool slightly. If you like, sprinkle with grated parmesan while still warm.
-
-## Tips
-
-- Kept in an airtight container, the croutons stay crisp for days. They are excellent with cream soups such as tomato or garlic soup, and on a Caesar salad.
+5. Kept in an airtight container, the croutons stay crisp for days. They are excellent with cream soups such as tomato or garlic soup, and on a Caesar salad.

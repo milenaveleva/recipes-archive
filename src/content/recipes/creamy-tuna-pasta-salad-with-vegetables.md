@@ -241,7 +241,4 @@ createdAt: "2026-12-22"
 3. In a large bowl, mix the chopped vegetables and the drained tuna. Add the plain yogurt and the Greek yogurt, then season with salt and freshly ground black pepper. Toss well.
 4. When the pasta is ready, drain it and rinse it thoroughly in cold water so it cools completely. Add the cooled pasta to the bowl, mix, then chill for at least 1 hour so the flavours can blend.
 5. Before serving, divide the salad into 4 portions. Garnish with fresh rocket or lamb's lettuce to taste.
-
-## Tips
-
-- The salad is even better with a squeeze of fresh lemon juice just before serving.
+6. The salad is even better with a squeeze of fresh lemon juice just before serving.

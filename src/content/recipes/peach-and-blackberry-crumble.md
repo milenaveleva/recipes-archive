@@ -275,8 +275,5 @@ createdAt: "2026-12-22"
 3. Wipe the bowl and use it to combine the oats, hemp seeds, pecans, the rest of the olive oil, honey, vanilla, cinnamon and salt.
 4. Spread the crumble evenly over the fruit and bake for 40–45 minutes, until the top is golden and the fruit is bubbling at the edges.
 5. Cool for at least 10 minutes, then serve warm or at room temperature.
-
-## Tips
-
-- For a lower-FODMAP version, use a mix of rhubarb and strawberries in place of the peaches and blackberries and add a little extra honey to the fruit.
-- Taste the fruit first: very sweet fruit needs little or no honey. Loosely covered, it keeps 2 days at room temperature or 3–4 days in the fridge.
+6. For a lower-FODMAP version, use a mix of rhubarb and strawberries in place of the peaches and blackberries and add a little extra honey to the fruit.
+7. Taste the fruit first: very sweet fruit needs little or no honey. Loosely covered, it keeps 2 days at room temperature or 3–4 days in the fridge.

@@ -210,7 +210,4 @@ createdAt: "2026-12-22"
 2. Heat the olive oil in a large frying pan over low heat. Raise the heat to medium, then put the bread slices and the cut-out rounds in the pan. Fry the small rounds for 2-3 minutes on each side until golden. Fry the slices with holes for 30-60 seconds on one side, then turn them over. Lower the heat and press the bread down a little with a spatula so it sits flat against the pan.
 3. Crack an egg into the hole in the middle of each slice. If the white starts to run out from under the bread, quickly press the bread down with the spatula, so the white sets against the bread and stops spreading. Cover the pan with a lid and cook for 3-5 minutes over low heat until the white is set but the yolk is still runny.
 4. Carefully lift the toasts onto a plate, season with salt and pepper to taste, and serve immediately with the fried bread rounds.
-
-## Tips
-
-- Sprinkle the toasts with finely chopped fresh chives and serve with chilli sauce for a spicy kick. If you like it cheesy, put a slice of cheese on top after cracking in the egg and cook covered until the cheese melts.
+5. Sprinkle the toasts with finely chopped fresh chives and serve with chilli sauce for a spicy kick. If you like it cheesy, put a slice of cheese on top after cracking in the egg and cook covered until the cheese melts.

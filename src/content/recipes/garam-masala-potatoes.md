@@ -294,8 +294,5 @@ updatedAt: "2026-12-22"
 3. Add the garlic, ginger and spice mix and stir for 1–2 minutes until fragrant.
 4. Add the potatoes, tomatoes, bell pepper and broth, stir, cover and simmer over low heat for 10–15 minutes until the potatoes are tender.
 5. Divide between two bowls and finish with lime juice and cilantro.
-
-## Tips
-
-- 1½ tbsp ready-made garam masala can replace the spice mix.
-- Water works in place of the broth.
+6. 1½ tbsp ready-made garam masala can replace the spice mix.
+7. Water works in place of the broth.

@@ -227,7 +227,4 @@ createdAt: "2026-12-22"
 4. Meanwhile whisk the egg whites: put them in a tall container with a pinch of salt and beat with a hand mixer to stiff peaks. The whites are ready when the peaks stand upright on the lifted whisk.
 5. When the chocolate is no longer too hot (test it with a finger), fold it gently into the egg whites with a silicone spatula. When the mixture is even and airy, add the flour and cocoa mix and fold it in gently again.
 6. Spoon the batter into the prepared mug, wipe the rim clean and bake at 180 °C for exactly 18 minutes. Serve with a spoonful of plant-based sour cream or the berries.
-
-## Tips
-
-- For the water bath, bring a little water to the boil in a saucepan and set a heatproof bowl with the chocolate over it, so that the bottom of the bowl does not touch the water. Melt the chocolate over low heat, stirring constantly.
+7. For the water bath, bring a little water to the boil in a saucepan and set a heatproof bowl with the chocolate over it, so that the bottom of the bowl does not touch the water. Melt the chocolate over low heat, stirring constantly.

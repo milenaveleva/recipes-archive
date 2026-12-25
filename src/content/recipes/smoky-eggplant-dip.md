@@ -195,8 +195,5 @@ createdAt: "2026-12-22"
 2. Halve the eggplant lengthways, scoop the flesh onto a board, chop it roughly and put it in a bowl.
 3. Add the lemon juice, tahini, cumin, 1 tablespoon of the garlic-infused oil, salt and pepper and mash everything together well.
 4. Spoon into a serving bowl, drizzle with the remaining oil and finish with the smoked paprika and coriander.
-
-## Tips
-
-- It keeps covered in the fridge for up to two days.
-- Add fresh red chilli for heat, and serve with vegetable sticks, toast or flatbread.
+5. It keeps covered in the fridge for up to two days.
+6. Add fresh red chilli for heat, and serve with vegetable sticks, toast or flatbread.

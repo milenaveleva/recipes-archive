@@ -280,7 +280,4 @@ createdAt: "2026-12-22"
 3. In a small bowl, stir the Greek yogurt with the sour cream, mustard, honey and a few drops of fresh lemon juice until smooth. Season with salt and freshly ground black pepper to taste.
 4. Pour the silky tartar sauce over the diced vegetables and fold gently with a spatula so the vegetables do not break up but every piece is coated in the creamy sauce.
 5. Sprinkle with finely chopped fresh parsley. Chill for at least 30 minutes before eating so the flavours meld. Serve as a light dish on its own with whole-grain toast, or as a side.
-
-## Tips
-
-- Stored in an airtight container in the fridge it keeps well for 2–3 days, and tastes even better the next day.
+6. Stored in an airtight container in the fridge it keeps well for 2–3 days, and tastes even better the next day.

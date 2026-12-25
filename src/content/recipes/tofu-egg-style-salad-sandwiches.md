@@ -237,8 +237,5 @@ createdAt: "2026-12-22"
 3. In a medium bowl, mix the yogurt, mustard, nutritional yeast, turmeric and salt.
 4. Fold in the tofu, the cucumber with its vinegar, the spring onion greens and dill until evenly coated.
 5. Spread the filling between slices of bread.
-
-## Tips
-
-- The filling keeps for 2–3 days in the fridge.
-- Lettuce cups or crackers work in place of bread.
+6. The filling keeps for 2–3 days in the fridge.
+7. Lettuce cups or crackers work in place of bread.

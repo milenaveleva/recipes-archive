@@ -230,7 +230,4 @@ createdAt: "2026-12-22"
 3. Spoon the dough into a piping bag with a star nozzle. Heat plenty of sunflower oil (at least 600 ml) to 180 °C in a small pan, then pipe the churros straight into the oil, cutting the dough off with scissors. Fry several at a time until golden, about 3-4 minutes depending on size.
 4. Drain the fried churros on kitchen paper to absorb the excess oil, then brush them with the remaining 20 g honey and roll them in the cinnamon.
 5. Finally make the sauce. Chop the chocolate into small pieces and put it in a bowl. Bring the plant-based cream to the boil, and as soon as the first bubbles appear, take it off the heat and pour it straight over the chocolate. Leave for about a minute until the hot cream melts the chocolate. Stir until smooth. If it is too thin, let it cool for a few minutes until it thickens.
-
-## Tips
-
-- Churros are best served fresh and warm with the thick chocolate sauce.
+6. Churros are best served fresh and warm with the thick chocolate sauce.

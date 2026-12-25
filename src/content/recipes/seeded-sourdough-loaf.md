@@ -202,8 +202,5 @@ createdAt: "2026-12-22"
 8. Bake: preheat the oven to 240°C. Just before baking, score the top, which helps the loaf open and gives a lighter crumb. Put it in the oven, pour 50 ml water into the bottom to make steam and bake for 25 minutes.
 9. Open the oven door to let the steam out, lower to 200°C and bake for another 25 minutes without steam.
 10. Turn the loaf out of the tin and let it cool on a rack for as long as you can wait.
-
-## Tips
-
-- Watch the temperature, especially in summer: if the dough or starter gets too warm it turns sour easily and the bread ends up flat and dense. Aim to keep both at about 22–26°C throughout.
-- Baking in a tin helps because a slightly softer dough, common in summer, cannot spread as it would in a proofing basket.
+11. Watch the temperature, especially in summer: if the dough or starter gets too warm it turns sour easily and the bread ends up flat and dense. Aim to keep both at about 22–26°C throughout.
+12. Baking in a tin helps because a slightly softer dough, common in summer, cannot spread as it would in a proofing basket.

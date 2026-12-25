@@ -234,8 +234,5 @@ createdAt: "2026-12-22"
 5. Press the roasted squash cubes and the sage leaves evenly into the dimples, then cover and leave the dough to rise in the tin for another 30 minutes.
 6. Drizzle the top with the remaining tablespoon of olive oil and bake in an oven preheated to 220 °C for 20–25 minutes, until golden with a crisp crust.
 7. Scatter the torn gorgonzola over the hot focaccia straight away so it melts creamily in the residual heat. Before serving, drizzle with the basil sauce and slice straight from the tin.
-
-## Tips
-
-- Strong bread flour's higher protein and gluten content suits a high-hydration focaccia: it rises beautifully and gives an irresistibly crisp crust and a soft, open crumb.
-- Baking the focaccia in a cast-iron pan gives an extra crisp, golden base, thanks to the pan's excellent heat retention.
+8. Strong bread flour's higher protein and gluten content suits a high-hydration focaccia: it rises beautifully and gives an irresistibly crisp crust and a soft, open crumb.
+9. Baking the focaccia in a cast-iron pan gives an extra crisp, golden base, thanks to the pan's excellent heat retention.

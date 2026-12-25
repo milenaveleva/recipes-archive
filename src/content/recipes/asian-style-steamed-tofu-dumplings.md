@@ -293,7 +293,4 @@ createdAt: "2026-12-22"
 3. Roll the dough out 1–2 mm thick, dusting it lightly with cornstarch so it does not stick. Cut out circles 8 cm across. Put a little filling in the middle of each circle and seal into the classic dumpling shape.
 4. Pour enough water into a steamer. When it starts to boil, set the dumplings on the steamer insert, cover and steam over a medium heat for 8 minutes.
 5. Serve the dumplings with a dip made by mixing the remaining 50 ml soy sauce with the honey, chilli flakes, sesame oil and sesame seeds. Garnish with extra sesame seeds and fresh coriander.
-
-## Tips
-
-- Line the steamer insert with baking paper or a cabbage leaf so the dumplings do not stick.
+6. Line the steamer insert with baking paper or a cabbage leaf so the dumplings do not stick.

@@ -249,7 +249,4 @@ updatedAt: "2026-12-22"
 5. Scoop portions onto the sheet and flatten each into a round disc with a fork or the base of a glass.
 6. Bake for 8–12 minutes, depending on thickness, then cool completely on a rack.
 7. Put a generous scoop of banana ice cream on one cookie and press a second cookie on top. Serve at once or freeze to firm up.
-
-## Tips
-
-- Almond milk can replace the water when processing the bananas.
+8. Almond milk can replace the water when processing the bananas.

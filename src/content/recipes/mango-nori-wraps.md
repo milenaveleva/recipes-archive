@@ -206,7 +206,4 @@ updatedAt: "2026-12-22"
 2. Arrange a quarter of the mango, cucumber, tomato, spring onion, sprouts and herbs along the near edge.
 3. Dab a little more juice along the far edge and roll up tightly; cut in half.
 4. Repeat with the rest and serve.
-
-## Tips
-
-- Lemon or lime juice works instead of orange, and microgreens can replace the sprouts.
+5. Lemon or lime juice works instead of orange, and microgreens can replace the sprouts.

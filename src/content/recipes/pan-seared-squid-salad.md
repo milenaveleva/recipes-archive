@@ -256,10 +256,7 @@ createdAt: "2026-12-22"
 4. Finely chop the parsley, chives and garlic, season with lemon juice and salt, and whisk with most of the olive oil into a dressing.
 5. Pat the squid dry and sear it in a hot frying pan in a little olive oil for no more than a minute, then season with salt and pepper.
 6. Serve with the salad and the Mediterranean garlic dressing.
-
-## Tips
-
-- You can make it with prawns or mussels instead of, or alongside, the squid.
-- Any vegetables and salad leaves work as a side.
-- If the squid are larger, cut them into more pieces so they curl into bite-sized pieces.
-- You can marinate the squid with pineapple, papaya or kiwi: their enzymes tenderise it, but take great care not to overcook it.
+7. You can make it with prawns or mussels instead of, or alongside, the squid.
+8. Any vegetables and salad leaves work as a side.
+9. If the squid are larger, cut them into more pieces so they curl into bite-sized pieces.
+10. You can marinate the squid with pineapple, papaya or kiwi: their enzymes tenderise it, but take great care not to overcook it.

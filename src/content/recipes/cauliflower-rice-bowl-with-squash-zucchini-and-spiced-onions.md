@@ -405,8 +405,5 @@ updatedAt: "2026-12-22"
 4. Steam the cauliflower florets for 4–6 minutes until soft, then toss with the paprika, garlic powder, turmeric, cilantro and lemon juice.
 5. Cook the onion in a non-stick pan over medium-high heat for 3–5 minutes until soft. Add the garlic, cumin, turmeric, chili flakes and lemon juice and cook for 1–2 minutes more until fragrant.
 6. Share the cauliflower rice between two bowls and arrange the squash, zucchini, cauliflower and onions on top.
-
-## Tips
-
-- Acorn, butternut or delicata squash all work in place of kabocha.
-- Make a double batch of each vegetable and reheat for quick bowls later.
+7. Acorn, butternut or delicata squash all work in place of kabocha.
+8. Make a double batch of each vegetable and reheat for quick bowls later.

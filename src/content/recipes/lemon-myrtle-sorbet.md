@@ -175,10 +175,7 @@ createdAt: "2026-12-22"
 2. Mix in the lemon and lime juice, both zests and the lemon myrtle.
 3. Pour into a shallow freezer container and freeze for 1½ hours. Break up the ice crystals with a fork, whisk or electric beaters, then return to the freezer.
 4. Repeat the breaking-up every hour for about 4 hours, stopping once the sorbet is firm but still easy to scoop.
-
-## Tips
-
-- The honey syrup can be made a day ahead and kept in the fridge.
-- An ice-cream machine does the job faster: churn the mixture following its instructions.
-- Kaffir lime leaves or a little dried lavender work if you cannot get lemon myrtle.
-- It keeps in an airtight container in the freezer for up to a month.
+5. The honey syrup can be made a day ahead and kept in the fridge.
+6. An ice-cream machine does the job faster: churn the mixture following its instructions.
+7. Kaffir lime leaves or a little dried lavender work if you cannot get lemon myrtle.
+8. It keeps in an airtight container in the freezer for up to a month.

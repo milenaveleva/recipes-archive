@@ -227,7 +227,4 @@ createdAt: "2026-11-14"
 2. Peel the sweet potato and cut it into thin slices. Break the broccoli into florets and cut half of the lemon into thin rounds. Warm the olive oil in a small saucepan over low heat (about 1-2 minutes). Put the sweet potato and lemon slices and the broccoli florets in the tray, sprinkle with salt, pepper and ground chilli, pour over the warm olive oil and toss thoroughly. Lay the salmon fillets on top of the vegetable mixture and season them with salt and pepper as well. Slide the tray into the oven and bake for 20-25 minutes at 180-185 °C.
 3. While the salmon bakes, roughly chop the parsley and crumble the cream cheese.
 4. When the salmon and vegetables are done, take the tray out of the oven. Sprinkle the top with the crumbled cheese and fresh parsley and serve immediately.
-
-## Tips
-
-- Cut the other half of the lemon into wedges and serve it with the salmon, so everyone can squeeze more fresh lemon juice over the fish to taste.
+5. Cut the other half of the lemon into wedges and serve it with the salmon, so everyone can squeeze more fresh lemon juice over the fish to taste.

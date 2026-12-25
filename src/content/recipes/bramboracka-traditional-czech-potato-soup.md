@@ -267,10 +267,7 @@ createdAt: "2026-12-22"
 2. Warm the olive oil in a pot over medium heat and fry the root vegetables in it until golden, stirring often. Add the onions and fry them golden too. Sprinkle in the ground caraway, stir, then add the flour and cook for 1–2 minutes, stirring constantly, until you have a light brown roux.
 3. Season this base with salt and pepper, pour in 1.5 litres of water and bring to the boil, stirring now and then. Add the diced potatoes, bring back to the boil and cook for 10 minutes. Then add the garlic, the soaked mushrooms (with about 100 ml of their soaking water) and the dried marjoram. Stir and cook over lower heat for another 10–12 minutes.
 4. Season the finished soup with salt and pepper to taste and sprinkle with the chopped parsley.
-
-## Tips
-
-- Fry the root vegetables first and add the onions only once they have browned nicely: onions caramelise faster and could burn if added at the start.
-- In season you can of course use fresh mushrooms (about 300 g).
-- Turn the heat down when cooking the roux and take care it doesn't burn, or the soup turns bitter.
-- Use more mushrooms for a stronger flavour. Instead of parsley you can stir fresh marjoram into the soup at the end.
+5. Fry the root vegetables first and add the onions only once they have browned nicely: onions caramelise faster and could burn if added at the start.
+6. In season you can of course use fresh mushrooms (about 300 g).
+7. Turn the heat down when cooking the roux and take care it doesn't burn, or the soup turns bitter.
+8. Use more mushrooms for a stronger flavour. Instead of parsley you can stir fresh marjoram into the soup at the end.

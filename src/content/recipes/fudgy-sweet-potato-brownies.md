@@ -199,7 +199,4 @@ createdAt: "2026-12-22"
 3. Drain the soft sweet potato and mash it thoroughly with a fork. In a medium bowl, mix the mash with the honey, the olive oil and the eggs.
 4. Add the cocoa powder, spelt flour and baking powder and stir until smooth. Finally fold in the chopped chocolate. Pour the batter into the prepared tin.
 5. Bake the brownies at 170-180 °C for about 24-26 minutes. Leave to cool in the tin for at least 30 minutes before cutting into 12 slices and serving.
-
-## Tips
-
-- The brownies are best once completely cool, when they reach their perfect fudgy texture. You can also serve them with a few fresh berries.
+6. The brownies are best once completely cool, when they reach their perfect fudgy texture. You can also serve them with a few fresh berries.

@@ -246,8 +246,5 @@ createdAt: "2026-12-22"
 5. Add the drained tuna and the chopped tomatoes. Season with the dried oregano, salt and freshly ground black pepper. Cook over medium heat for 5 minutes into a thick, juicy ragù, then spoon the hot filling evenly back into the aubergine boats.
 6. Tear or slice the mozzarella into small pieces and spread it over the stuffed aubergines.
 7. Return the tray to the 200 °C oven and bake for 12–15 more minutes, until the mozzarella has melted and browned on top. Sprinkle with freshly chopped parsley and serve warm with whole-grain bread or a fresh salad.
-
-## Tips
-
-- In Spain this classic is often made with white tuna (bonito del norte), which makes the aubergine especially juicy and full-flavoured.
-- For bolder Mediterranean flavours, stir a few chopped black olives or capers into the filling with the tomatoes.
+8. In Spain this classic is often made with white tuna (bonito del norte), which makes the aubergine especially juicy and full-flavoured.
+9. For bolder Mediterranean flavours, stir a few chopped black olives or capers into the filling with the tomatoes.

@@ -169,7 +169,4 @@ createdAt: "2026-12-22"
 3. Stir in the lemon juice, let the mixture cool a little, then blend until completely smooth. For an extra silky texture, press the purée through a fine sieve.
 4. Refrigerate and let it cool completely (overnight if you can).
 5. The next day, pour the mixture into an ice-cream maker and churn according to the machine's instructions. Without an ice-cream maker, put it in the freezer and stir it well every half hour until it reaches the texture you want.
-
-## Tips
-
-- Leave the sorbet at room temperature for a few minutes before scooping.
+6. Leave the sorbet at room temperature for a few minutes before scooping.

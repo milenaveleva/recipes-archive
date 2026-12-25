@@ -307,7 +307,4 @@ createdAt: "2026-12-22"
 11. Toss the cooked green beans in the reduction and season with salt and freshly ground pepper.
 12. Spoon the pea purée onto the plates (you can use a squeeze bottle or a spoon to shape it nicely).
 13. Break the roasted cauliflower into florets and arrange them on the purée. Add the pickled green beans and garnish with fresh dill or pea shoots.
-
-## Tips
-
-- Fry the cauliflower over steady medium heat: as soon as it is amber and fragrant, take it off the heat.
+14. Fry the cauliflower over steady medium heat: as soon as it is amber and fragrant, take it off the heat.

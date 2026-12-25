@@ -267,8 +267,5 @@ createdAt: "2026-12-22"
 7. Fill the aubergines generously with the fragrant tomato and onion filling, drizzle the tops and the dish with the remaining olive oil, then pour about 50 ml water into the bottom of the dish.
 8. Cover the dish with foil and bake for 35 minutes. Then remove the foil, sprinkle with the pine nuts and bake for another 15-20 minutes until the aubergines are butter-soft and golden.
 9. Sprinkle with the remaining fresh parsley before serving. Imam bayildi is best warm or at room temperature, with crusty bread or Greek yogurt.
-
-## Tips
-
-- Imam bayildi is even better the next day, as the olive oil and vegetables meld in the fridge.
-- Toast the pine nuts in a dry pan for 1-2 minutes beforehand for an even more intense nutty aroma.
+10. Imam bayildi is even better the next day, as the olive oil and vegetables meld in the fridge.
+11. Toast the pine nuts in a dry pan for 1-2 minutes beforehand for an even more intense nutty aroma.

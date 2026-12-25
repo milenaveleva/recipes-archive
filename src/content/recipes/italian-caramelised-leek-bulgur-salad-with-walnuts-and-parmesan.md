@@ -259,8 +259,5 @@ createdAt: "2026-12-22"
 5. Make the dressing: whisk the remaining olive oil with the juice and grated zest of the lemon, a pinch of salt and freshly ground black pepper.
 6. In a large salad bowl toss the warm bulgur with the caramelised leeks and the rocket. Drizzle with the lemon dressing and mix gently.
 7. Scatter with the toasted walnuts and plenty of Parmesan shavings. Serve warm or at room temperature.
-
-## Tips
-
-- Caramelise the leeks patiently over medium-low heat so their natural sweetness develops and they stay soft.
-- If making it ahead, add the rocket and walnuts just before serving so they stay fresh and crunchy.
+8. Caramelise the leeks patiently over medium-low heat so their natural sweetness develops and they stay soft.
+9. If making it ahead, add the rocket and walnuts just before serving so they stay fresh and crunchy.

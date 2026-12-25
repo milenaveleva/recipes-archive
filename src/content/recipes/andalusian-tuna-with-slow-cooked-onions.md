@@ -258,7 +258,4 @@ createdAt: "2026-12-22"
 5. Pour in the vegetable stock, lemon juice and white wine vinegar. Boil over a higher heat for 2–3 minutes until you have a silky, aromatic sauce.
 6. Return the seared tuna cubes to the pan with any juices they have released. Gently fold them into the onion ragù and warm over low heat for another 1–2 minutes so the flavours meld, without letting the fish dry out. Remove the bay leaves.
 7. Sprinkle with freshly chopped parsley. Serve warm with crusty whole-grain bread or roast potatoes to mop up the wonderful onion sauce.
-
-## Tips
-
-- Never overcook the tuna! The secret lies in the harmony of a quick sear and slowly caramelised sweet onions.
+8. Never overcook the tuna! The secret lies in the harmony of a quick sear and slowly caramelised sweet onions.

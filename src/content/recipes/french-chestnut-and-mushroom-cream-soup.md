@@ -251,8 +251,5 @@ createdAt: "2026-11-14"
 5. Remove from the heat, add the cream, then blend with an immersion blender until completely silky, smooth and velvety. Taste and adjust the seasoning if necessary.
 6. **Serving:** In a small pan, heat the remaining extra virgin olive oil and fry the reserved mushroom slices until crisp and golden brown, about 2 minutes. Meanwhile slice the fresh baguette.
 7. Ladle the hot, velvety chestnut and mushroom soup into deep plates. Top with the fried mushroom slices, garnish with a few fresh thyme leaves and a few drops of extra virgin olive oil, and serve with crusty baguette.
-
-## Tips
-
-- For an even more intense forest aroma, add 10 g of soaked dried wild mushrooms while cooking, or a little truffle oil when serving.
-- The soup can be made the day before; the flavours of the chestnut and fried mushrooms meld even more by the next day. When reheating, if it is too thick, thin it with a little broth or cream.
+8. For an even more intense forest aroma, add 10 g of soaked dried wild mushrooms while cooking, or a little truffle oil when serving.
+9. The soup can be made the day before; the flavours of the chestnut and fried mushrooms meld even more by the next day. When reheating, if it is too thick, thin it with a little broth or cream.

@@ -156,7 +156,4 @@ updatedAt: "2026-12-22"
 1. Process everything in a food processor until it clumps together.
 2. Line a tray with parchment and press the mixture into an even rectangle about 1 cm thick.
 3. Freeze for at least 30 minutes, then cut into bars.
-
-## Tips
-
-- Keep the bars in the fridge for up to a week, or frozen in an airtight box for up to a month.
+4. Keep the bars in the fridge for up to a week, or frozen in an airtight box for up to a month.

@@ -211,8 +211,5 @@ updatedAt: "2026-12-22"
 4. Fold the berries through with a few light strokes.
 5. Scrape into the tin and bake for 50–60 minutes, until a skewer pushed into the middle comes out clean.
 6. Leave to cool completely before slicing.
-
-## Tips
-
-- Hull strawberries and cut them small before adding them.
-- Coconut milk works in place of almond milk.
+7. Hull strawberries and cut them small before adding them.
+8. Coconut milk works in place of almond milk.

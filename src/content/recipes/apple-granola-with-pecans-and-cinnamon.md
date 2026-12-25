@@ -176,7 +176,4 @@ createdAt: "2026-12-22"
 2. Put the oats in a bowl and add the roughly chopped pecans, the flaxseed, the honey and about 1 tbsp ground cinnamon. Mix thoroughly with the apple purée.
 3. Spread the mixture in a thin layer on a tray lined with baking parchment. Bake in an oven preheated to 175 °C for about 25–30 minutes. Stir a few times while baking so the granola browns evenly and does not clump into large pieces.
 4. After taking it out of the oven, leave it to dry at room temperature for another 2–3 days, then store in an airtight jar or box.
-
-## Tips
-
-- Serve with plain yogurt, kefir or quark for a perfect breakfast.
+5. Serve with plain yogurt, kefir or quark for a perfect breakfast.

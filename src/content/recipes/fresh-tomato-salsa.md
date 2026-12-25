@@ -232,7 +232,4 @@ createdAt: "2026-12-22"
 2. Quarter the tomatoes and remove the firm core together with the seeds. Cut the tomato flesh into small cubes.
 3. In a bowl, mix the onion with the vinegar, lemon juice and garlic. Add the diced tomato, the finely chopped herbs (parsley, basil, thyme) and the olive oil.
 4. Add salt and the chopped chilli to taste, then mix everything well. Let the flavours meld for a little while before serving.
-
-## Tips
-
-- For the best result, use ripe, fleshy tomatoes. For an even more intense flavour, let it rest in the fridge for 30 minutes before serving.
+5. For the best result, use ripe, fleshy tomatoes. For an even more intense flavour, let it rest in the fridge for 30 minutes before serving.

@@ -232,8 +232,5 @@ createdAt: "2026-12-22"
 3. Coat the cheese slices first in flour, then in egg, then in breadcrumbs. For a secure coating and an irresistible crunch, dip them again in the egg and breadcrumbs, pressing the double coating on well.
 4. Heat plenty of sunflower oil in a frying pan over medium heat. Carefully lay in the breaded cheese and fry for 2–3 minutes on each side until evenly golden, then drain on kitchen paper.
 5. Lightly toast the bread slices in a frying pan or toaster. Spread the bottom slices generously with the tartar sauce, lay the hot, melting fried cheese on top, add the red onion rings, cover with the top slices and serve straight away.
-
-## Tips
-
-- Put the breaded cheese slices in the freezer for 10–15 minutes before frying: the coating crisps up perfectly without the cheese running out into the pan.
-- Add lamb's lettuce or gherkins for an even juicier brunch.
+6. Put the breaded cheese slices in the freezer for 10–15 minutes before frying: the coating crisps up perfectly without the cheese running out into the pan.
+7. Add lamb's lettuce or gherkins for an even juicier brunch.

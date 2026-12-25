@@ -210,9 +210,6 @@ createdAt: "2026-12-22"
 2. Heat the olive oil in a pan over medium heat and sweat the onion until translucent. Reduce the heat, add the garlic and stir for 1 minute.
 3. Add the spinach, mix well and braise under a lid for 1 minute. Take off the lid, stir and cook for another minute. Then roughly blend or chop the spinach. Add the eggs and the breadcrumbs, stir and heat through for 1 minute.
 4. Season with salt and freshly ground black pepper and mix well.
-
-## Tips
-
-- Soak the spinach in cold water in a deep bowl so the sand and soil settle at the bottom. Change the water several times.
-- Heat the spinach only briefly: long cooking makes it lose its bright green colour and turn grey.
-- If you are not serving it straight away, stir in a little plant-based cooking cream (about 80 ml) so it keeps its nice green colour.
+5. Soak the spinach in cold water in a deep bowl so the sand and soil settle at the bottom. Change the water several times.
+6. Heat the spinach only briefly: long cooking makes it lose its bright green colour and turn grey.
+7. If you are not serving it straight away, stir in a little plant-based cooking cream (about 80 ml) so it keeps its nice green colour.

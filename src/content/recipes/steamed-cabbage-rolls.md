@@ -328,8 +328,5 @@ updatedAt: "2026-12-22"
 5. Put about ¼ cup of filling near the stem end of a leaf, fold in the sides and roll it up snugly. Set it seam side down in the steamer and repeat until everything is used.
 6. Steam the rolls for 10–12 minutes until the leaves are completely soft.
 7. Meanwhile, whisk the honey, lime juice, chili flakes, garlic powder, paprika and ginger into a smooth sauce, and serve it with the hot rolls.
-
-## Tips
-
-- Button mushrooms can replace the shiitake; rinse them well before chopping.
-- Green cabbage works instead of savoy.
+8. Button mushrooms can replace the shiitake; rinse them well before chopping.
+9. Green cabbage works instead of savoy.

@@ -243,8 +243,5 @@ createdAt: "2026-12-22"
 4. Add the shrimp and toss them in the caramelised onion base for 1–2 minutes until they turn pink.
 5. Pour in the fish sauce and coconut water and sprinkle with the freshly ground black pepper. Bring to the boil, then turn the heat back to medium and simmer uncovered for 6–8 minutes until the sauce thickens and coats the shrimp in a beautifully glossy, sticky glaze.
 6. Scatter the caramelized shrimp with the chopped spring onion greens. Serve straight away with steaming jasmine rice and crisp cucumber slices.
-
-## Tips
-
-- Caramelising takes patience: do not let the honey get too dark or it turns bitter. As soon as it reaches a nice golden-amber colour, add the onions.
-- Coconut water adds natural sweetness and a silky texture to the reduced sauce, perfectly balancing the salty fish sauce and the heat of the pepper.
+7. Caramelising takes patience: do not let the honey get too dark or it turns bitter. As soon as it reaches a nice golden-amber colour, add the onions.
+8. Coconut water adds natural sweetness and a silky texture to the reduced sauce, perfectly balancing the salty fish sauce and the heat of the pepper.

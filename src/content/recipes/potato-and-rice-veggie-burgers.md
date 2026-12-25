@@ -233,7 +233,4 @@ createdAt: "2026-12-22"
 5. Shape the mixture into 8 balls.
 6. Heat the oil in a frying pan or on a barbecue plate over a low-medium heat, then add the balls. After about 5 minutes, press them down gently into patties.
 7. Cook for about 15 minutes in total, turning only once, so each side has time to brown and the burgers hold together.
-
-## Tips
-
-- Leave out the egg and parmesan and add 2 tbsp olive oil to the mixture for an egg-free, dairy-free version.
+8. Leave out the egg and parmesan and add 2 tbsp olive oil to the mixture for an egg-free, dairy-free version.

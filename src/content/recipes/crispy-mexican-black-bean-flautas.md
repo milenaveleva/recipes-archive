@@ -269,8 +269,5 @@ createdAt: "2026-12-22"
 6. Spoon 2–3 tablespoons of the spiced bean mash onto the lower third of each tortilla and roll up into a tight cylinder (flauta).
 7. Heat the remaining sunflower oil in a frying pan over medium-high heat. Lay the flautas in the oil seam-side down so they do not open. Fry, turning, for 4–5 minutes until golden and crisp on all sides, then drain on kitchen paper.
 8. Arrange the crisp flautas on a platter, drizzle with cool plant-based sour cream and sprinkle with crumbled feta and chopped fresh coriander. Serve hot straight away with lime wedges.
-
-## Tips
-
-- You can also bake the flautas in the oven or an air fryer at 200 °C for about 10–12 minutes for a version that needs less oil.
-- Serve with homemade pico de gallo or a guacamole made from ripe avocado for a fuller Mexican street food experience.
+9. You can also bake the flautas in the oven or an air fryer at 200 °C for about 10–12 minutes for a version that needs less oil.
+10. Serve with homemade pico de gallo or a guacamole made from ripe avocado for a fuller Mexican street food experience.

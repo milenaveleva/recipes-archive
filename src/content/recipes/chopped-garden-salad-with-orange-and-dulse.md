@@ -222,7 +222,4 @@ updatedAt: "2026-12-22"
 
 1. Put everything in a large bowl.
 2. Toss until well mixed and eat straight away.
-
-## Tips
-
-- Swap the dill for basil, cilantro, thyme or parsley.
+3. Swap the dill for basil, cilantro, thyme or parsley.

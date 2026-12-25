@@ -287,7 +287,4 @@ updatedAt: "2026-12-22"
 3. Meanwhile whisk the chickpea flour, baking powder, paprika and parsley, then add the water a little at a time to make a thick dough. Roll into small balls; they will swell as they cook.
 4. Drop the dumplings gently into the simmering soup and cook for 8–12 minutes, until a toothpick pushed into the centre of one comes out clean.
 5. Ladle into bowls, scatter with parsley and serve. The soup is best eaten the day it is made.
-
-## Tips
-
-- Water can replace the broth for a lighter soup.
+6. Water can replace the broth for a lighter soup.

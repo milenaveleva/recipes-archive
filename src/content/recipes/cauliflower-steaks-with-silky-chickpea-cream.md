@@ -268,8 +268,5 @@ createdAt: "2026-12-22"
 3. Preheat the oven to 180 °C (fan). Place the cauliflower on a baking tray lined with baking paper. Add the whole head of garlic beside it (best wrapped in foil). Roast for about 20–25 minutes, until the cauliflower is tender and the marinade has caramelised.
 4. For the cream, put the chickpeas, the tahini, the soft flesh of the roasted garlic, the remaining soy sauce and the lemon juice in a blender. Blend until smooth, adding a little water or chickpea cooking liquid as needed for a soft, creamy texture.
 5. To serve, spread a portion of chickpea cream on each plate, lay a cauliflower steak on top and garnish with pea shoots, sunflower seeds and a little chilli oil.
-
-## Tips
-
-- You can roast the garlic as separate cloves, but roasted whole in foil it turns much creamier and sweeter.
-- For extra crunch, toast the sunflower seeds in a dry pan for a few minutes before serving.
+6. You can roast the garlic as separate cloves, but roasted whole in foil it turns much creamier and sweeter.
+7. For extra crunch, toast the sunflower seeds in a dry pan for a few minutes before serving.

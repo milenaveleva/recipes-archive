@@ -211,7 +211,4 @@ createdAt: "2026-12-22"
 4. Put the watermelon steaks on the hot grill and cook for 2–3 minutes per side, until grill marks appear and they caramelise slightly.
 5. To serve, lay the warm watermelon steaks on plates. Scatter over the crumbled feta, the crunchy pistachios and the fresh mint, then season with a pinch of salt and freshly ground black pepper.
 6. Finally drizzle with thick balsamic glaze and serve at once, as a refreshing summer starter or a light dinner.
-
-## Tips
-
-- Chill the watermelon well before grilling, so it caramelises on the outside while staying juicy and cool inside.
+7. Chill the watermelon well before grilling, so it caramelises on the outside while staying juicy and cool inside.

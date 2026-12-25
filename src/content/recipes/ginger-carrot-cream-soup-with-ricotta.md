@@ -262,7 +262,4 @@ createdAt: "2026-12-22"
 3. Season with salt and pepper, then pour in the oat milk and 400 ml water. Stir well and simmer over a low heat for 20–25 minutes, stirring occasionally, until the vegetables are tender.
 4. Add the extra virgin olive oil and the remaining olive oil, then blend the soup with a stick blender until silky smooth.
 5. To serve, top each portion with a spoonful of ricotta, sprinkle with fresh chives and pepper, and finish with a drizzle of extra virgin olive oil.
-
-## Tips
-
-- You will need a stick blender to get a perfectly silky texture.
+6. You will need a stick blender to get a perfectly silky texture.

@@ -185,7 +185,4 @@ createdAt: "2026-11-14"
 3. Add the flour mixed with the baking powder and half of the cheese, and stir into a smooth batter.
 4. Fill a muffin tin and sprinkle the tops with the remaining cheese.
 5. Bake in a preheated oven at 180 °C for about 20 minutes.
-
-## Tips
-
-- For a school snack: in a sealed container in the fridge it keeps for up to 3 days.
+6. For a school snack: in a sealed container in the fridge it keeps for up to 3 days.

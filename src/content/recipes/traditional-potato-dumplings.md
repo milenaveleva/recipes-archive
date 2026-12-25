@@ -180,9 +180,6 @@ createdAt: "2026-12-22"
 1. Bring a large pot of well-salted water to the boil for the dumplings.
 2. In another pot, boil the potatoes in their skins until half-cooked. Once cool, peel them and grate them finely onto a board or into a large bowl. Add the starch, the flour, the eggs and 1 teaspoon of salt, and knead everything as quickly as possible into a soft but firm dough.
 3. On a floured surface, shape the dough into round dumplings about 5 cm across and put them straight into the boiling salted water. Cook for 6–7 minutes. Lift the cooked dumplings out with a slotted spoon into a dish with the olive oil and turn them in it so they do not dry out.
-
-## Tips
-
-- The dough should be neither too stiff nor too soft: add the flour gradually to get the right consistency. Potato dough tends to soften, so work quickly.
-- Cold dumplings can be reheated over steam, and they also freeze well.
-- Let the potatoes cool completely before making the dough, and do not overcook them.
+4. The dough should be neither too stiff nor too soft: add the flour gradually to get the right consistency. Potato dough tends to soften, so work quickly.
+5. Cold dumplings can be reheated over steam, and they also freeze well.
+6. Let the potatoes cool completely before making the dough, and do not overcook them.

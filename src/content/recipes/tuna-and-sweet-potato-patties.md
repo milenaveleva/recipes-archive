@@ -237,8 +237,5 @@ createdAt: "2026-12-22"
 5. Shape into 12 patties about 1.5 cm thick and coat each lightly in the sesame flour.
 6. Brush the patties with oil and fry in a large non-stick pan over a medium heat, in batches, for 4–5 minutes a side until golden.
 7. Move them to the tray and bake for 10–15 minutes, until hot right through. Serve with vegetables or a salad.
-
-## Tips
-
-- Canned salmon works just as well as tuna.
-- Cooked patties freeze well and reheat in a minute or two in the microwave; small ones make good finger food.
+8. Canned salmon works just as well as tuna.
+9. Cooked patties freeze well and reheat in a minute or two in the microwave; small ones make good finger food.

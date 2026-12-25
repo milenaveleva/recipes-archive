@@ -239,7 +239,4 @@ updatedAt: "2026-12-22"
 2. Steam the potatoes, covered, for 5–10 minutes, then add the Brussels sprouts. After another 5 minutes add the asparagus and steam for 5 minutes more, until everything is tender.
 3. Transfer the vegetables to a large bowl and let them cool for 10 minutes.
 4. Add the onion, parsley, basil, thyme, lemon juice, honey, arugula and lettuce, toss well and serve.
-
-## Tips
-
-- Romaine or green leaf lettuce works as well as butterhead.
+5. Romaine or green leaf lettuce works as well as butterhead.

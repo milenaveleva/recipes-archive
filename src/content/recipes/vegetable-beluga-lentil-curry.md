@@ -308,8 +308,5 @@ createdAt: "2026-12-22"
 7. Stir the washed baby spinach into the curry for the last 2 minutes. Once the leaves have wilted in the steam, turn off the heat.
 8. While the curry cooks, rinse the brown basmati rice under cold running water, then put it on to cook in twice its volume of lightly salted cold water. Once boiling, cover and simmer over low heat for about 25 minutes, then turn off the heat and leave it to steam for another 5 minutes.
 9. Ladle the hot beluga lentil curry into deep plates beside the rice. Scatter generously with fresh coriander leaves and serve with lime wedges for squeezing.
-
-## Tips
-
-- Unlike red lentils, black beluga lentils do not collapse into a purée as they cook: they keep their shape and a mildly nutty, full flavour.
-- If you like it hot, add half a teaspoon of chilli flakes or a finely chopped fresh chilli when you fry the onion base.
+10. Unlike red lentils, black beluga lentils do not collapse into a purée as they cook: they keep their shape and a mildly nutty, full flavour.
+11. If you like it hot, add half a teaspoon of chilli flakes or a finely chopped fresh chilli when you fry the onion base.

@@ -242,7 +242,4 @@ createdAt: "2026-12-22"
 6. Whisk the mixture on high speed for about 10 minutes as it cools, until it gains volume. Before it sets, gently fold in the cream, whipped in advance.
 7. Take the cooled sponge out of the mould and peel off the paper. Put it on a serving plate and place a cake ring around it. Spread the lemon mousse on top and chill for a few hours (or overnight).
 8. To decorate, cut the zest of a lemon into thin strips. Dissolve the remaining 22 g honey in 100 ml water, add the zest and simmer for 10 minutes. Dry on kitchen paper and decorate the cake with it.
-
-## Tips
-
-- The lemon mousse is distinctly tart. If you like it sweeter, add more honey to the mousse.
+9. The lemon mousse is distinctly tart. If you like it sweeter, add more honey to the mousse.

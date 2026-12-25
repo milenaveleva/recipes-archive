@@ -232,8 +232,5 @@ createdAt: "2026-12-22"
 3. Put the roasted pepper flesh, the garlic, the cubed feta, the Greek yogurt, the red wine vinegar and 2 tbsp of the olive oil in a food processor or blender.
 4. Blend until creamy, leaving a few small pieces of cheese and pepper for a rustic texture if you like. Taste and season with a pinch of salt if needed.
 5. Spoon the dip into a bowl, drizzle with the remaining olive oil and sprinkle with dried oregano. Serve with freshly toasted warm pita.
-
-## Tips
-
-- For a smokier flavour, roast the peppers over an open flame or on a barbecue.
-- Kept in a well-sealed container in the fridge, the dip stays fresh for 3–4 days. Take it out 15 minutes before serving so the flavours come through at room temperature.
+6. For a smokier flavour, roast the peppers over an open flame or on a barbecue.
+7. Kept in a well-sealed container in the fridge, the dip stays fresh for 3–4 days. Take it out 15 minutes before serving so the flavours come through at room temperature.

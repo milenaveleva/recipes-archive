@@ -262,8 +262,5 @@ updatedAt: "2026-12-22"
 3. Heat a non-stick ceramic waffle iron on high. Spread enough mash over the base to cover it, close the lid and cook for 10–15 minutes until crisp. Repeat with the rest.
 4. For the mushrooms, cook them in a hot non-stick ceramic pan with a splash of water for 5–6 minutes until soft, then take off the heat and stir in the parsley and lemon juice.
 5. Serve the waffles topped with the mushrooms, cucumber, spring onions, cherry tomatoes and a dash of hot sauce.
-
-## Tips
-
-- Cilantro, thyme or oregano can stand in for some of the parsley.
-- The waffles also work as sandwich bread.
+6. Cilantro, thyme or oregano can stand in for some of the parsley.
+7. The waffles also work as sandwich bread.

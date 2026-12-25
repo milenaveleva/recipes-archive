@@ -178,7 +178,4 @@ updatedAt: "2026-12-22"
 1. Blend the frozen banana, fresh banana, water and cinnamon in a blender or food processor until thick and smooth; loosen with a splash more water only if the blades stall.
 2. Spoon the banana cream and the chopped peaches into a glass or cup in alternating layers.
 3. Drizzle with honey if you like and eat straight away, while the cream is still cold.
-
-## Tips
-
-- Coconut water can stand in for the water, and vanilla powder for the cinnamon.
+4. Coconut water can stand in for the water, and vanilla powder for the cinnamon.

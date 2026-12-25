@@ -262,8 +262,5 @@ createdAt: "2026-11-14"
 5. Take the soup off the heat and blend with a hand blender until completely creamy, with a silky velouté texture. Stir in the cream, then return it to the heat and bring together for 1-2 minutes. Taste and, if needed, season with a little more salt and pepper.
 6. **Mushroom garnish and serving:** In a frying pan, heat the remaining 15 g extra virgin olive oil and 1 tablespoon olive oil. Over high heat, sear the reserved 250 g sliced mushrooms until golden brown, 4-5 minutes. Season with salt and pepper only at the end of frying and sprinkle with finely chopped fresh parsley.
 7. Slice the baguette and toast it crisp in a dry frying pan or toaster. Ladle the warm, creamy velouté into bowls, pile the seared parsley mushroom slices on top and serve with fresh, crusty baguette.
-
-## Tips
-
-- Celeriac and mushrooms make a perfect pair: the natural starch and nutty aroma of the celeriac give the French velouté a rich, velvety texture without any added flour.
-- Always make the seared mushroom garnish right before serving, so the mushrooms keep their crunchy texture and don't go soggy on top of the soup.
+8. Celeriac and mushrooms make a perfect pair: the natural starch and nutty aroma of the celeriac give the French velouté a rich, velvety texture without any added flour.
+9. Always make the seared mushroom garnish right before serving, so the mushrooms keep their crunchy texture and don't go soggy on top of the soup.

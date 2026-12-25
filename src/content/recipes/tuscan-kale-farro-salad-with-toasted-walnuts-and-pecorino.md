@@ -258,8 +258,5 @@ createdAt: "2026-12-22"
 6. Make the vinaigrette in a small bowl: whisk the remaining 4 tablespoons olive oil with the rest of the lemon juice, the finely crushed garlic, the Dijon mustard, the honey, the sea salt and freshly ground black pepper until smooth.
 7. Add the cooled farro, the onion slices and three quarters of the toasted walnuts to the massaged kale. Pour over the lemon vinaigrette and toss thoroughly.
 8. Pile the salad onto plates or a platter. Scatter with the reserved toasted walnuts and thin shavings of aged pecorino made with a vegetable peeler. Serve fresh or at room temperature.
-
-## Tips
-
-- Massaging the kale with olive oil and lemon juice is the key step: the rubbing and the acid loosen the tough fibres so the kale wilts and turns pleasantly tender.
-- The salad keeps well in the fridge; the kale leaves do not go soggy even hours later, which makes it a perfect packed lunch for the next day.
+9. Massaging the kale with olive oil and lemon juice is the key step: the rubbing and the acid loosen the tough fibres so the kale wilts and turns pleasantly tender.
+10. The salad keeps well in the fridge; the kale leaves do not go soggy even hours later, which makes it a perfect packed lunch for the next day.

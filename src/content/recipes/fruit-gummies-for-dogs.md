@@ -144,7 +144,4 @@ updatedAt: "2026-12-22"
 6. Take it off the heat and let it cool briefly, stirring slowly.
 7. Pour the mixture into silicone moulds (for example an ice-cube tray or teddy-bear moulds). Put them in the fridge until fully set.
 8. Store in an airtight container or bag in the fridge. The gummies can also be frozen for later.
-
-## Tips
-
-- Natural colour variations: red, beetroot or strawberry juice; pink, diluted beetroot or strawberry juice; orange, carrot or cranberry juice; yellow, egg yolk; green, barley-grass powder or blended spinach; purple, blueberry or blackberry juice; brown, carob flour.
+9. Natural colour variations: red, beetroot or strawberry juice; pink, diluted beetroot or strawberry juice; orange, carrot or cranberry juice; yellow, egg yolk; green, barley-grass powder or blended spinach; purple, blueberry or blackberry juice; brown, carob flour.

@@ -256,8 +256,5 @@ createdAt: "2026-11-14"
 5. **Layering and baking:** Stir two thirds of the pre-fried eggplant cubes into the tomato-rice base, then smooth it all into a medium ovenproof dish or baking tray.
 6. Spread the remaining fried eggplant on top, sprinkle with diced or torn mozzarella, and scatter generously with freshly grated Parmesan.
 7. Put it in the oven and bake for 40-45 minutes (brown arborio takes longer than white; add a splash of hot broth if it dries out) until the rice is perfectly tender, the sauce has thickened and the cheese has melted golden brown and bubbly on top. Let rest for 5 minutes before serving, then sprinkle with the remaining fresh basil.
-
-## Tips
-
-- It is worth lightly salting the eggplant before frying and letting it stand for 10 minutes, then patting it dry with paper towel, so it absorbs less oil and browns beautifully.
-- If you want a really crispy cheesy top layer, switch on the oven's grill function for the last 5 minutes of baking!
+8. It is worth lightly salting the eggplant before frying and letting it stand for 10 minutes, then patting it dry with paper towel, so it absorbs less oil and browns beautifully.
+9. If you want a really crispy cheesy top layer, switch on the oven's grill function for the last 5 minutes of baking!

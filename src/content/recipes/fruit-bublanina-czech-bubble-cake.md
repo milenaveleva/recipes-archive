@@ -213,10 +213,7 @@ createdAt: "2026-12-22"
 2. Separate the eggs. Whisk the whites to stiff peaks. Beat the yolks with the honey and the vanilla in a stand mixer until pale. Add both flours mixed with the baking powder, pour in the oat milk and stir into a smooth batter. Take the bowl off the mixer and gently fold in the egg whites by hand.
 3. Slowly pour the batter into the prepared tin and cover the top with the pitted fruit. Bake for about 30 minutes, until golden brown.
 4. Before serving, drizzle the top of the cake with a little honey.
-
-## Tips
-
-- Use a tin of about 22 × 28 cm.
-- The egg whites are ready when they do not move even if you turn the bowl upside down.
-- Check the cake with a skewer. Slice it only once it has cooled, otherwise it may collapse.
-- You can make it with cherries, sour cherries, strawberries or blueberries.
+5. Use a tin of about 22 × 28 cm.
+6. The egg whites are ready when they do not move even if you turn the bowl upside down.
+7. Check the cake with a skewer. Slice it only once it has cooled, otherwise it may collapse.
+8. You can make it with cherries, sour cherries, strawberries or blueberries.

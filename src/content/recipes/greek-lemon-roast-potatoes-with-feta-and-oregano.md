@@ -238,8 +238,5 @@ createdAt: "2026-12-22"
 4. Cover the tin with foil and bake for 30 minutes, until the potatoes are tender and have soaked up the fragrant lemony stock.
 5. Remove the foil, raise the oven to 220 °C and bake for another 15–20 minutes, until the edges of the potatoes are crisp and golden brown.
 6. Take the tin out of the oven and immediately scatter over the crumbled creamy feta and the finely chopped fresh parsley. Serve warm, with extra lemon wedges.
-
-## Tips
-
-- The secret of the perfect texture: under the foil the potatoes steam in the lemony stock and absorb its flavour, then without the foil at a high heat they get a crisp crust.
-- Serve as a vegetarian main with a fresh Greek salad or tzatziki, or as a side to grilled dishes.
+7. The secret of the perfect texture: under the foil the potatoes steam in the lemony stock and absorb its flavour, then without the foil at a high heat they get a crisp crust.
+8. Serve as a vegetarian main with a fresh Greek salad or tzatziki, or as a side to grilled dishes.

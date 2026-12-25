@@ -236,7 +236,4 @@ createdAt: "2026-12-22"
 4. With lightly floured hands, shape the mixture into about 6–8 flat, palm-sized fritters.
 5. Heat the olive oil in a large frying pan over medium heat. Add the fritters and fry for 3–4 minutes on each side until golden and crisp.
 6. Serve the hot, crisp fritters with the cool garlic sour cream and scatter with fresh dill or spring onion rings.
-
-## Tips
-
-- The softness comes from the crumbly texture of the curd, so do not blend it: just mash it with a fork. If the curd is very wet, add another tablespoon of flour.
+7. The softness comes from the crumbly texture of the curd, so do not blend it: just mash it with a fork. If the curd is very wet, add another tablespoon of flour.

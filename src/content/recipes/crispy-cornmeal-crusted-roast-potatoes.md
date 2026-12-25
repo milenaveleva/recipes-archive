@@ -238,8 +238,5 @@ createdAt: "2026-12-22"
 6. Line a large tray with baking paper and spread the wedges out in a single layer, not touching. Roast in the 210 °C oven for 30–35 minutes until beautifully golden and crisp, turning them carefully once halfway.
 7. While the potatoes roast, make the cool dip: mix the cold sour cream with the finely chopped fresh parsley and a pinch of salt.
 8. Pile the hot, fragrant cornmeal potatoes onto a platter, sprinkle with a little more fresh parsley and serve at once with the cold parsley sour cream.
-
-## Tips
-
-- Parboiling and shaking the potatoes are the key: the cornmeal and oil bake into the roughened surface, so the crust stays crisp for hours.
-- For more heat, add a pinch of hot or smoked paprika to the spice mix.
+9. Parboiling and shaking the potatoes are the key: the cornmeal and oil bake into the roughened surface, so the crust stays crisp for hours.
+10. For more heat, add a pinch of hot or smoked paprika to the spice mix.

@@ -271,7 +271,4 @@ updatedAt: "2026-12-22"
 5. For the filling, cook the wild blueberries, ⅔ cup honey, arrowroot and lemon juice in a large saucepan over medium-high heat, stirring often, until the mixture is very thick.
 6. Pour the filling into the crust, cover with the crumble and bake for 25–35 minutes until the crust is golden.
 7. Cool the pie completely before cutting.
-
-## Tips
-
-- Tapioca starch works in place of the arrowroot.
+8. Tapioca starch works in place of the arrowroot.

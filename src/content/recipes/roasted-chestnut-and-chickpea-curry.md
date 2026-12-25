@@ -288,8 +288,5 @@ createdAt: "2026-12-22"
 6. Add the drained chickpeas and the prepared chestnuts to the sauce. Lower the heat and simmer, covered, for 15–20 minutes, until the sauce thickens and the flavours come together. The sweet chestnuts soften beautifully and enrich the spicy sauce.
 7. Meanwhile make the side: rinse the basmati rice under cold running water until the water runs clear, then cook in twice its volume of lightly salted water for 10–12 minutes. Take off the heat, leave to rest covered for a few minutes, then fluff up with a fork.
 8. Take the curry off the heat, taste and adjust with salt or fresh herbs if needed. Divide the steaming basmati rice between deep plates and ladle the rich chestnut and chickpea curry alongside. Sprinkle with freshly chopped coriander and serve with fresh lime wedges, so everyone can squeeze over a little refreshing acidity.
-
-## Tips
-
-- It is worth toasting the chestnuts briefly in a dry frying pan for 2–3 minutes first, which gives the creamy curry an even more intense, nutty aroma.
-- Leftovers kept in a closed container in the fridge taste even better the next day, as the spices fully permeate the chickpeas and chestnuts. When reheating, add a little water or coconut milk if it has thickened too much.
+9. It is worth toasting the chestnuts briefly in a dry frying pan for 2–3 minutes first, which gives the creamy curry an even more intense, nutty aroma.
+10. Leftovers kept in a closed container in the fridge taste even better the next day, as the spices fully permeate the chickpeas and chestnuts. When reheating, add a little water or coconut milk if it has thickened too much.

@@ -194,9 +194,6 @@ createdAt: "2026-12-22"
 2. Heat 2 tbsp olive oil in a saucepan over medium heat, add the onion and cook until translucent. Add the apple, the honey and the cinnamon sticks and let them caramelise lightly, stirring often. Finally add the parsnips and cook for another 2 minutes.
 3. Pour in 200 ml water, cover and bring to the boil. Turn the heat down low and simmer for about 30 minutes, until all the vegetables are soft.
 4. Take the pan off the heat and remove the cinnamon sticks. Add the remaining olive oil and blend everything with a stick blender until silky smooth. Season with a pinch of salt and stir well.
-
-## Tips
-
-- If you use a sweeter apple, you can reduce the honey.
-- Add the last of the olive oil only at the end, off the heat, and do not boil the purée again; this keeps it creamy and glossy.
-- For an even finer texture, press the purée through a fine sieve.
+5. If you use a sweeter apple, you can reduce the honey.
+6. Add the last of the olive oil only at the end, off the heat, and do not boil the purée again; this keeps it creamy and glossy.
+7. For an even finer texture, press the purée through a fine sieve.

@@ -231,8 +231,5 @@ createdAt: "2026-12-22"
 6. Pour the light, fluffy mixture over the cinnamon pears in the dish and smooth the top.
 7. Bake in the preheated oven for 25–30 minutes until well risen and golden on top.
 8. Drizzle the top with the teaspoon of honey straight out of the oven and serve warm.
-
-## Tips
-
-- Like a true soufflé, it is best fresh: warm, it is at its lightest and airiest.
-- Choose aromatic pears such as Williams or Abate: caramelised with cinnamon and honey they take on a wonderful autumn flavour.
+9. Like a true soufflé, it is best fresh: warm, it is at its lightest and airiest.
+10. Choose aromatic pears such as Williams or Abate: caramelised with cinnamon and honey they take on a wonderful autumn flavour.

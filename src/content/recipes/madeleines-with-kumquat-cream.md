@@ -312,7 +312,4 @@ createdAt: "2026-12-22"
 3. Simmer the sliced kumquats, the sliced mandarin, the 180 g honey and the water together for about 20–25 minutes. Strain the citrus and keep the syrup. Purée 80 g of the cooked citrus with 80 g of the syrup using a stick blender. Set the remaining kumquat slices aside for decoration.
 4. In a bowl mix the cornstarch, 38 g honey and 1 egg until smooth. Bring the oat milk to the boil with 50 g of the cooled syrup. Pour half the hot liquid into the cornstarch mixture, stir, then pour it all back into the pan and cook until thick (2–3 minutes). Take off the heat and blend in the 1 tbsp olive oil and the citrus purée with a stick blender.
 5. Melt the chocolate with the olive oil over a water bath. Let it cool to just above room temperature. Pipe the cream into the domed side of each madeleine at 3 points. Dip the madeleines halfway into the chocolate, and once set, decorate with the reserved kumquat slices.
-
-## Tips
-
-- Resting the batter is key to getting the characteristic madeleine hump. Do not skip this step.
+6. Resting the batter is key to getting the characteristic madeleine hump. Do not skip this step.

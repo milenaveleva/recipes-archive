@@ -225,10 +225,7 @@ createdAt: "2026-12-22"
 2. Heat the oil in a stockpot over high heat and add the grated carrot, celeriac and parsley root. Fry for 2 minutes, stirring often. Lower the heat to medium, add the leeks, onions, mushrooms and tomatoes and fry for another 8 minutes, stirring often.
 3. Cover with cold water and bring to the boil. Lower the heat and skim off the foam that forms on the surface with a ladle. Add the parsley, thyme, salt and spices. Turn the heat to the lowest setting and simmer slowly, uncovered, for 45 minutes. Do not stir!
 4. Strain the finished stock through a fine sieve into a clean pot and cool it as quickly as possible (for example, by standing the pot in a sink full of iced water). Skim the fat off the top of the cooled stock.
-
-## Tips
-
-- Vegetable stock loses its freshness during long cooking. Unlike other stocks it also loses some aroma when frozen, but it can of course be frozen if needed.
-- Don't over-salt it: use no more than the recipe says.
-- The finer you cut the vegetables, the more colour and flavour they give the stock. Reduce the stock by a third for a more intense flavour.
-- Always cook it uncovered over the lowest possible heat and NEVER stir it, or it will turn cloudy.
+5. Vegetable stock loses its freshness during long cooking. Unlike other stocks it also loses some aroma when frozen, but it can of course be frozen if needed.
+6. Don't over-salt it: use no more than the recipe says.
+7. The finer you cut the vegetables, the more colour and flavour they give the stock. Reduce the stock by a third for a more intense flavour.
+8. Always cook it uncovered over the lowest possible heat and NEVER stir it, or it will turn cloudy.

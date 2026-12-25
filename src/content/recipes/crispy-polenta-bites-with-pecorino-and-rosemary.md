@@ -163,9 +163,6 @@ createdAt: "2026-12-22"
 4. Turn the polenta out onto a board and cut into bite-sized squares or triangles.
 5. Heat the oven to 240 °C. Brush a lined baking tray with half the oil, spread the pieces out on it and brush them with the rest.
 6. Roast for about 20 minutes, until golden and crisp, and serve hot with the remaining cheese and rosemary scattered over.
-
-## Tips
-
-- Start the day before so the polenta has time to set firmly.
-- Thyme, oregano or chives work too; use half the amount if dried.
-- Use regular polenta rather than instant.
+7. Start the day before so the polenta has time to set firmly.
+8. Thyme, oregano or chives work too; use half the amount if dried.
+9. Use regular polenta rather than instant.

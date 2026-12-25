@@ -161,7 +161,4 @@ createdAt: "2026-12-22"
 3. Preheat the oven to 250 °C. Put the tray on the bottom shelf and lower the temperature to 220 °C (fan). Bake for about 4 minutes, until the breads puff up and begin to brown lightly. Turn them over and bake the other side for another 2–3 minutes.
 4. Take the baked pitas off the tray, gently press the air out of them through a tea towel, stack them and close them in an airtight container.
 5. Pita is best freshly baked, but kept airtight it lasts for several days.
-
-## Tips
-
-- Before serving, fill them with fresh vegetables, or use them to scoop up creamy hummus.
+6. Before serving, fill them with fresh vegetables, or use them to scoop up creamy hummus.

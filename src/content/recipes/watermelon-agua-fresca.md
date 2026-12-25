@@ -145,7 +145,4 @@ updatedAt: "2026-12-22"
 1. Run the watermelon through a juicer and pour the juice into a jug.
 2. Stir in the lime juice and honey, taste and add a little more of either if needed.
 3. Serve straight away over ice or chill until needed.
-
-## Tips
-
-- No juicer? Blend everything until smooth, then strain through a fine sieve.
+4. No juicer? Blend everything until smooth, then strain through a fine sieve.

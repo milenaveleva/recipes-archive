@@ -227,9 +227,6 @@ updatedAt: "2026-12-22"
 1. Put the mango, wild blueberries, strawberries if using, cilantro, barley grass powder, spirulina, dulse, honey if using, and the water in a high-speed blender.
 2. Blend for 3–5 minutes until completely smooth, adding a little more liquid only if needed; it should stay thick.
 3. Spoon into a bowl, top with sliced banana and fresh berries, and eat straight away.
-
-## Tips
-
-- If the green powders taste strong to you, start with half the amount and build up.
-- Where wild blueberries are not available, blackberries are the closest swap.
-- Coconut water or fresh orange juice can replace the water.
+4. If the green powders taste strong to you, start with half the amount and build up.
+5. Where wild blueberries are not available, blackberries are the closest swap.
+6. Coconut water or fresh orange juice can replace the water.

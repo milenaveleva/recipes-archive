@@ -222,8 +222,5 @@ createdAt: "2026-12-22"
 4. Add the remaining 1 tablespoon of olive oil to the oil left in the pan. Add the thinly sliced garlic and fry over low-medium heat for about 1 minute until fragrant and pale golden (do not let it burn).
 5. Pour the broth into the pan and bubble it over high heat for 2–3 minutes until the sauce thickens slightly. Take off the heat and stir in the finely chopped parsley.
 6. Lay the crisp trout on plates, spoon over the hot garlic sauce and serve at once with whole-grain bread or boiled new potatoes.
-
-## Tips
-
-- The key to perfectly crisp skin is a completely dry fish before it goes into the flour.
-- Whole trout yields about 60 % edible fish once head, bones and skin trimmings are set aside.
+7. The key to perfectly crisp skin is a completely dry fish before it goes into the flour.
+8. Whole trout yields about 60 % edible fish once head, bones and skin trimmings are set aside.

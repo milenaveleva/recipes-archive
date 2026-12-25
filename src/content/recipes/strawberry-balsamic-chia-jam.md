@@ -172,7 +172,4 @@ createdAt: "2026-12-22"
 
 1. Warm the strawberries with the salt in a small saucepan over a medium heat, crushing them with a potato masher or fork as they heat, until steaming, juicy and broken down. Take the pan off the heat.
 2. Stir in the balsamic, honey and vanilla, then the chia seeds. Leave for 5 minutes to thicken, taste for sweetness and spoon into a jar.
-
-## Tips
-
-- Eat it warm or chill it; it keeps in the fridge for up to 10 days.
+3. Eat it warm or chill it; it keeps in the fridge for up to 10 days.

@@ -267,8 +267,5 @@ createdAt: "2026-12-22"
 5. Pour in the hot vegetable stock, stir and bring to the boil. Turn the heat down, cover and simmer for 15 minutes so the mushrooms give the soup their full flavour.
 6. Stir in the plant-based cooking cream and the chopped tarragon and simmer for 2 more minutes over low heat until velvety and creamy. Season to taste with salt, freshly ground black pepper and a few drops of fresh lemon juice, which lifts the anise character of the tarragon.
 7. Ladle the hot, silky soup into deep bowls. Garnish with the reserved golden mushrooms and fresh tarragon leaves. Serve with fresh, crusty whole-grain baguette.
-
-## Tips
-
-- Do not overcrowd the pot when frying the oyster mushrooms: they only develop a deep brown crust when they fry rather than stew in their own juice.
-- For a creamier, smoother texture, blend half of the soup with a stick blender before adding the cream and tarragon, then stir it back into the pot.
+8. Do not overcrowd the pot when frying the oyster mushrooms: they only develop a deep brown crust when they fry rather than stew in their own juice.
+9. For a creamier, smoother texture, blend half of the soup with a stick blender before adding the cream and tarragon, then stir it back into the pot.

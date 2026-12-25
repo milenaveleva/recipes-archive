@@ -240,7 +240,4 @@ createdAt: "2026-12-22"
 4. Move the pan off the heat, sprinkle in the sweet paprika, stir, then add the diced tomatoes. Season with salt and pepper and simmer, covered, for 8–10 minutes until you have a juicy summer lecsó.
 5. Grill the halloumi slices on a grill pan or in a dry frying pan for 2 minutes on each side until nicely golden.
 6. Toss the crisp gnocchi through the lecsó, spoon into deep plates, lay the warm halloumi on top and scatter with fresh basil leaves.
-
-## Tips
-
-- The gnocchi go straight into the pan without boiling, so they turn crisp outside and soft inside and soak up the lecsó juices beautifully.
+7. The gnocchi go straight into the pan without boiling, so they turn crisp outside and soft inside and soak up the lecsó juices beautifully.

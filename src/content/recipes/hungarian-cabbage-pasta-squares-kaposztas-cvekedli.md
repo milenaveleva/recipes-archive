@@ -194,8 +194,5 @@ createdAt: "2026-12-22"
 5. Meanwhile, bring a large pot of salted water to the boil and cook the pasta squares for the time on the packet, then drain.
 6. Take the golden cabbage off the heat, season generously with freshly ground black pepper and toss thoroughly with the warm pasta.
 7. Serve immediately, piping hot, with extra black pepper to taste.
-
-## Tips
-
-- The secret of good cvekedli is patience: don't rush the cabbage over high heat or it will burn. Slow, even frying gives the characteristic sweet, caramelised flavour.
-- Freshly ground black pepper is the soul of the dish, so don't be shy with it.
+8. The secret of good cvekedli is patience: don't rush the cabbage over high heat or it will burn. Slow, even frying gives the characteristic sweet, caramelised flavour.
+9. Freshly ground black pepper is the soul of the dish, so don't be shy with it.

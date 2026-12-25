@@ -255,8 +255,5 @@ createdAt: "2026-12-22"
 4. Toast the pine nuts in a dry frying pan over low heat, shaking constantly, for 2–3 minutes until golden, then tip them straight into a small bowl.
 5. In a large salad bowl, combine the warm farro with the roasted aubergine and tomatoes. Make the dressing by mixing the remaining 1 tablespoon of olive oil with the balsamic vinegar and a little salt and pepper, then toss it through the grain.
 6. Gently fold in the rocket. Divide among plates, crumble or spoon the fresh ricotta on top, and scatter with the toasted pine nuts and torn basil leaves. Serve lukewarm or at room temperature.
-
-## Tips
-
-- Season the ricotta with a little pepper before serving for a richer flavour.
-- This filling grain salad also packs well for lunch the next day; add the rocket and basil just before eating.
+7. Season the ricotta with a little pepper before serving for a richer flavour.
+8. This filling grain salad also packs well for lunch the next day; add the rocket and basil just before eating.

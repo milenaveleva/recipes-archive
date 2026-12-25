@@ -241,8 +241,5 @@ createdAt: "2026-12-22"
 6. Spread the creamy quark mixture in the prepared dish and put it on the middle shelf of the oven. Bake for about 35–40 minutes until the top is golden and the soufflé has risen nicely. Do not open the oven door during the first 25 minutes.
 7. While it bakes, stir the cold sour cream smooth with the vanilla extract in a small bowl.
 8. Let the warm soufflé rest for 5 minutes out of the oven, then drizzle the top with the 15 g honey. Cut into squares or larger slices and serve topped with the cold vanilla sour cream.
-
-## Tips
-
-- For a silky result, rest the mixture for 10–15 minutes after adding the semolina: it swells, so the soufflé is both stable and light.
-- For an autumn touch, soak the raisins for a few minutes in a little warm apple or orange juice.
+9. For a silky result, rest the mixture for 10–15 minutes after adding the semolina: it swells, so the soufflé is both stable and light.
+10. For an autumn touch, soak the raisins for a few minutes in a little warm apple or orange juice.

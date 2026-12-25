@@ -148,7 +148,4 @@ createdAt: "2026-12-22"
 1. Thinly brush both sides of each slice of bread with the olive oil. Lay the Edam slices on half of the bread slices, then cover with the remaining slices.
 2. Heat a frying pan over a medium heat and put in the sandwiches. Cook for about 2 minutes until the undersides are golden and crisp.
 3. Turn the sandwiches over, cover the pan with a lid and cook for another 2 minutes. The lid helps the cheese melt perfectly inside while the bread turns golden.
-
-## Tips
-
-- For the perfect result, use a lid for the second half of the cooking, so the cheese is sure to melt to a creamy texture.
+4. For the perfect result, use a lid for the second half of the cooking, so the cheese is sure to melt to a creamy texture.

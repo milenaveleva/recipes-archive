@@ -179,7 +179,4 @@ createdAt: "2026-12-22"
 6. Bake the boats for about 20 minutes until golden brown.
 7. Take them out of the oven and let them rest for about 5 minutes.
 8. With a spatula, carefully lift and turn the boats over so the caramelised fruit side is on top. Drizzle with the remaining honey and garnish with fresh mint.
-
-## Tips
-
-- Serve with a spoonful of Greek yogurt for an even creamier treat.
+9. Serve with a spoonful of Greek yogurt for an even creamier treat.

@@ -261,8 +261,5 @@ createdAt: "2026-12-22"
 4. In a small bowl, whisk the remaining 2 tablespoons of olive oil with the balsamic vinegar and a pinch of salt and pepper into a smooth dressing.
 5. In a large salad bowl, toss the cooled bulgur with the garlicky fried aubergine, the halved cherry tomatoes and half the rocket. Drizzle with the balsamic dressing and mix gently so the flavours come together.
 6. Before serving, pile the salad into deep plates, top with the remaining rocket, scatter with the toasted walnuts and fresh basil leaves and shave over plenty of parmesan.
-
-## Tips
-
-- The salad is also great cold the next day for lunch or a picnic, as the bulgur soaks up even more of the balsamic and herb flavours.
-- For a heartier dish, add some drained cannellini beans.
+7. The salad is also great cold the next day for lunch or a picnic, as the bulgur soaks up even more of the balsamic and herb flavours.
+8. For a heartier dish, add some drained cannellini beans.

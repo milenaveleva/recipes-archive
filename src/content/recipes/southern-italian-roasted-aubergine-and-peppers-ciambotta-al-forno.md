@@ -230,8 +230,5 @@ createdAt: "2026-12-22"
 5. Drizzle generously with the olive oil, then sprinkle with the dried oregano, salt and black pepper. Toss well by hand or with two spoons so the oil and spices coat every piece.
 6. Roast in the preheated oven for 35–40 minutes, until the aubergine is soft and creamy and the peppers are lightly caramelised at the edges. Turn gently once halfway.
 7. Take the vegetables out of the oven, let them rest for 3–5 minutes, then scatter with freshly torn basil leaves. Serve on its own as a light vegetarian dinner with crusty whole-wheat ciabatta, or as a side for fish.
-
-## Tips
-
-- To make it richer, scatter cubed mozzarella or crumbled salty cheese over the top for the last 10 minutes of roasting so it melts beautifully.
-- Ciambotta al forno is also fantastic the next day, cold or at room temperature, piled onto a slice of sourdough as a bruschetta.
+8. To make it richer, scatter cubed mozzarella or crumbled salty cheese over the top for the last 10 minutes of roasting so it melts beautifully.
+9. Ciambotta al forno is also fantastic the next day, cold or at room temperature, piled onto a slice of sourdough as a bruschetta.

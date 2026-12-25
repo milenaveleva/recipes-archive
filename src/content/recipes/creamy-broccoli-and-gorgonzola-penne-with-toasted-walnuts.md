@@ -254,8 +254,5 @@ createdAt: "2026-11-22"
 6. Pour in the plant-based cooking cream, crumble in the gorgonzola and season with the ground nutmeg, the remaining salt and freshly ground black pepper. Stir over low heat for 2–3 minutes, until the cheese has melted completely and forms a silky sauce.
 7. Add the drained broccoli and penne to the sauce. Pour in 3–4 tablespoons of the reserved pasta water and toss over high heat for 1 minute, so that the creamy sauce coats the pasta perfectly.
 8. Divide among warm plates and sprinkle with the crunchy toasted walnuts and freshly grated Parmesan. Serve immediately, piping hot.
-
-## Tips
-
-- Pasta water is an indispensable part of the sauce: its starch helps emulsify the plant-based cooking cream and the melting cheese, so the sauce does not split but stays velvety smooth.
-- If you prefer milder flavours, choose sweet Gorgonzola Dolce; if you like a stronger, spicier profile, Gorgonzola Piccante is the perfect choice.
+9. Pasta water is an indispensable part of the sauce: its starch helps emulsify the plant-based cooking cream and the melting cheese, so the sauce does not split but stays velvety smooth.
+10. If you prefer milder flavours, choose sweet Gorgonzola Dolce; if you like a stronger, spicier profile, Gorgonzola Piccante is the perfect choice.

@@ -257,8 +257,5 @@ createdAt: "2026-12-22"
 8. Place the parcels on a baking tray lined with baking paper, 3–4 cm apart, and cover to rest for another 15 minutes. Preheat the oven to 180 °C (top and bottom heat).
 9. Beat the third egg (or the reserved white mixed with it) with a fork and brush the tops of the parcels thinly and evenly. Bake in the preheated oven for 22–25 minutes, until golden brown.
 10. Leave to cool on a rack until warm, then drizzle with the 23 g honey before serving. Lovely with fresh fruit, milky coffee or hot tea for breakfast.
-
-## Tips
-
-- A little semolina in the quark filling is key: it binds the moisture released during baking so the pastry does not go soggy and the filling stays silky.
-- Press the corners of the parcels together firmly and twist the knot slightly so they do not burst open in the oven.
+11. A little semolina in the quark filling is key: it binds the moisture released during baking so the pastry does not go soggy and the filling stays silky.
+12. Press the corners of the parcels together firmly and twist the knot slightly so they do not burst open in the oven.

@@ -216,7 +216,4 @@ updatedAt: "2026-12-22"
 4. Mix the apple, honey, cinnamon, lemon juice and tapioca starch in a small bowl.
 5. Roll the dough between two sheets of parchment to about 6 mm thick and cut 10 cm rounds. Put 1–2 tbsp of filling on each, fold over and press the edges closed with a fork, pinching any tears together.
 6. Brush the pies lightly with honey and bake for 25–30 minutes, turning them halfway, until browned. Cool for 5 minutes before serving.
-
-## Tips
-
-- Potato starch works in place of tapioca starch.
+7. Potato starch works in place of tapioca starch.

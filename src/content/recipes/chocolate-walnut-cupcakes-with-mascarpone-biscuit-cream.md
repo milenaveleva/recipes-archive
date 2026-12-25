@@ -269,7 +269,4 @@ createdAt: "2026-12-22"
 4. Sift the flour with the baking powder, baking soda and salt, then stir in the toasted walnuts.
 5. Whisk the eggs with the honey on the highest speed of a stand mixer until thick. Turn the speed down to the lowest and add the walnut flour, the cocoa mixture and the yogurt alternately, a spoonful at a time. Fill the cases almost to the top and bake for 15–20 minutes in an oven preheated to 180 °C. Check with a skewer that they are done. Leave the cupcakes to cool completely before decorating.
 6. The mascarpone and cream must both be well chilled. Put them in a bowl with the honey and whisk into a smooth cream. Start on low speed, then increase the speed after a minute and whisk for about 1.5 minutes until almost ready. Then turn the speed down again and finish whisking so the cream is firm enough without being overwhipped. Crush or finely chop the remaining 6 biscuits and gently fold them into the cream. Fill a piping bag fitted with a wide nozzle and pipe the cream onto the cupcakes. Chill for at least an hour before serving.
-
-## Tips
-
-- Use a wide nozzle so the biscuit pieces do not get stuck.
+7. Use a wide nozzle so the biscuit pieces do not get stuck.

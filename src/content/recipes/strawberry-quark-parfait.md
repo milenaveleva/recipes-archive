@@ -173,7 +173,4 @@ createdAt: "2026-12-22"
 1. First make the strawberry sauce: put the frozen strawberries (400 g) in a small saucepan with 2 tbsp water and cook over medium heat for 10–15 minutes until they break down. Then mash with a fork and leave to cool for 20–30 minutes.
 2. Meanwhile, toast the oats with the flaked almonds in a non-stick frying pan, stirring constantly, until golden (about 3–5 minutes over medium heat).
 3. Mix half of the cooked strawberries with the quark, then start layering. Set out 3 glasses of about 200 ml and layer in this order: strawberry sauce, quark cream, toasted oats with almonds. Repeat the layers once more. Finally slice the fresh strawberries (100 g) and decorate the parfaits with them. Chill for at least 15 minutes before serving.
-
-## Tips
-
-- This fruity parfait makes a great snack. For breakfast, increase the oats to 120 g in total.
+4. This fruity parfait makes a great snack. For breakfast, increase the oats to 120 g in total.

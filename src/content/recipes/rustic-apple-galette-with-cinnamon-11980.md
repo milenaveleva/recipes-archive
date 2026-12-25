@@ -236,7 +236,4 @@ createdAt: "2026-12-22"
 6. Bake in the preheated oven at 170 °C for 45-50 minutes until the pastry is golden brown.
 7. Leave to cool for at least 30 minutes after baking.
 8. Drizzle the cooled galette with the honey, cut it into 8 slices and serve. You can serve a little plant-based sour cream alongside.
-
-## Tips
-
-- You can also top the galette with a spoonful of plant-based sour cream when serving.
+9. You can also top the galette with a spoonful of plant-based sour cream when serving.

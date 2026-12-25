@@ -280,8 +280,5 @@ createdAt: "2026-12-22"
 6. Pour the sauce over the prawns and add the olive oil. Shake and toss the pan vigorously (the lúc lắc technique) for 1 minute until the prawns are coated in a glossy, thick glaze. Turn off the heat.
 7. Make a bed of mixed salad leaves and halved cherry tomatoes on each plate. Pile the hot prawns on top with all the garlicky sauce from the pan.
 8. Serve with the steaming rice, lime wedges and the pepper and lime dip on the side.
-
-## Tips
-
-- Lúc lắc means "shaking" and refers to tossing the pan: the key is maximum heat and constant movement, so the prawns sear outside and stay juicy inside.
-- Make sure the prawns are completely dry when they go into the hot pan, otherwise they steam instead of browning.
+9. Lúc lắc means "shaking" and refers to tossing the pan: the key is maximum heat and constant movement, so the prawns sear outside and stay juicy inside.
+10. Make sure the prawns are completely dry when they go into the hot pan, otherwise they steam instead of browning.

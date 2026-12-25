@@ -236,7 +236,4 @@ createdAt: "2026-12-22"
 1. In a large bowl, mix the Dijon mustard, olive oil, freshly squeezed lemon juice and the tuna with its liquid. Season with salt and pepper to taste.
 2. Peel the onion and slice it into thin rings. Seed the red pepper, then dice it finely together with the cucumber and tomato. Add all the chopped vegetables to the tuna base and toss well.
 3. Divide the salad between four plates, crumble the white cheese over the top and serve.
-
-## Tips
-
-- Serve with fresh whole-wheat baguette or pita.
+4. Serve with fresh whole-wheat baguette or pita.

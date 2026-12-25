@@ -160,8 +160,5 @@ createdAt: "2026-12-22"
 2. Pour the mixture into ice-lolly moulds and freeze for at least 4 hours.
 3. Before serving, leave the lollies at room temperature for a moment, or hold the moulds briefly under lukewarm running water, so they slide out easily.
 4. To make them more special, dip the lollies in melted dark chocolate, or just drizzle a little over them, and sprinkle with crushed freeze-dried fruit.
-
-## Tips
-
-- For a sweeter lolly, blend in a little honey.
-- Stored in an airtight box in the freezer, the lollies keep for up to 2 weeks.
+5. For a sweeter lolly, blend in a little honey.
+6. Stored in an airtight box in the freezer, the lollies keep for up to 2 weeks.

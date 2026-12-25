@@ -245,8 +245,5 @@ createdAt: "2026-12-22"
 7. Heat the sunflower oil to 175–180 °C in a deep frying pan or pot (a small piece of dough dropped in should sizzle and rise to the surface at once).
 8. Carefully lower the filled pizzas into the hot oil and fry for 2–3 minutes on each side until beautifully puffed, golden and crisp, spooning hot oil over the tops as they fry.
 9. Lift the fried pizzas onto a plate lined with kitchen paper, let them cool for 2 minutes, then serve hot with the cheese still molten inside.
-
-## Tips
-
-- A perfect seal is key: make sure the dough edges are dry and pressed firmly together before the pizzas go into the hot oil.
-- For extra aroma, stir a little grated lemon zest or a pinch of chilli flakes into the ricotta cream.
+10. A perfect seal is key: make sure the dough edges are dry and pressed firmly together before the pizzas go into the hot oil.
+11. For extra aroma, stir a little grated lemon zest or a pinch of chilli flakes into the ricotta cream.

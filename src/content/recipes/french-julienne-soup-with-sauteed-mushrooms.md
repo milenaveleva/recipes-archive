@@ -265,8 +265,5 @@ createdAt: "2026-11-14"
 4. Pour in the first 100 ml of vegetable broth with a squeeze of lemon juice and boil over lively heat for 1–2 minutes. Then pour in the rest of the warm vegetable broth and season with fine salt and ground black pepper. From the boil, simmer on low heat for 8–10 minutes so the vegetables become perfectly tender but keep their shape and colour.
 5. While the soup simmers, heat the remaining additional olive oil in a separate pan over high heat. Add the sliced cremini in a single layer (do not overcrowd the pan). Cook for 4–5 minutes without stirring until the underside is deep golden, then toss and sauté another 2–3 minutes seasoned with a pinch of salt and pepper until temptingly caramelised.
 6. **Serving:** Ladle the simmering, fragrant julienne soup into deep plates. Pile plenty of the freshly seared, crispy cremini on top and sprinkle with fresh chopped parsley. Serve hot, with crusty French baguette if you like.
-
-## Tips
-
-- Don't overcook the julienne vegetables: the basic rule of French cooking is that the vegetable strips should keep their delicate texture and bright colour in the clear broth.
-- Always start searing mushrooms in a dry, hot pan so they don't release water and steam but develop a nicely caramelised crust that gives the soup a special nutty aroma.
+7. Don't overcook the julienne vegetables: the basic rule of French cooking is that the vegetable strips should keep their delicate texture and bright colour in the clear broth.
+8. Always start searing mushrooms in a dry, hot pan so they don't release water and steam but develop a nicely caramelised crust that gives the soup a special nutty aroma.

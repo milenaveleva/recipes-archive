@@ -230,7 +230,4 @@ createdAt: "2026-11-14"
 3. While the corn cooks, mix the Greek yogurt, plant-based sour cream, lime juice, finely crushed garlic and a pinch of salt in a bowl until you get a smooth cream.
 4. Brush the grilled corn with olive oil (optional), then coat generously with the prepared creamy sauce. Sprinkle with grated cheddar, chilli flakes, chopped coriander and crumbled nachos for extra crunch.
 5. Serve the elotes immediately while hot, so the flavours are at their best.
-
-## Tips
-
-- If you like sweet and salty combinations, drizzle a little honey over the finished corn for an extra flavour twist.
+6. If you like sweet and salty combinations, drizzle a little honey over the finished corn for an extra flavour twist.

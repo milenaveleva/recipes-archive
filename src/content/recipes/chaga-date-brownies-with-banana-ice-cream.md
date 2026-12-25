@@ -220,7 +220,4 @@ updatedAt: "2026-12-22"
 4. Spread the batter in the dish and bake for 22–25 minutes until the top is set. Cool completely on a rack.
 5. For the ice cream, blend the frozen bananas with the water until smooth, scraping down the sides and adding liquid only as needed.
 6. Serve the brownies with the banana ice cream, or freeze the ice cream briefly first if you like it firmer.
-
-## Tips
-
-- Orange juice or almond milk gives the banana ice cream a different flavour from water.
+7. Orange juice or almond milk gives the banana ice cream a different flavour from water.

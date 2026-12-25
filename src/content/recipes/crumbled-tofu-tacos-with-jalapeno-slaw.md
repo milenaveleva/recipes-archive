@@ -343,7 +343,4 @@ createdAt: "2026-12-22"
 4. While it bakes, toss the cabbage, carrot, coriander, jalapeños, yoghurt, salt and lime juice together for the slaw.
 5. Stir the yoghurt, hot sauce, lime juice and salt together for the spicy sauce.
 6. Warm the tortillas, fill them with the tofu crumbles and slaw, and spoon the sauce over the top.
-
-## Tips
-
-- For a taco salad, make four times the slaw, use it as the base and scatter the tofu, sauce and some crushed tortilla chips on top.
+7. For a taco salad, make four times the slaw, use it as the base and scatter the tofu, sauce and some crushed tortilla chips on top.

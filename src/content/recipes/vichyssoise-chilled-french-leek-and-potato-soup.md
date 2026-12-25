@@ -226,8 +226,5 @@ createdAt: "2026-12-22"
 4. Take the soup off the heat and blend it with a stick blender until completely silky and smooth. Stir in the plant-based cooking cream, then season with a little more salt and freshly ground pepper if needed.
 5. Let the soup cool to room temperature, then chill it in the fridge for at least 3–4 hours (or overnight) until ice-cold.
 6. To serve, ladle the cold vichyssoise into deep plates or bowls and sprinkle generously with finely chopped fresh chives.
-
-## Tips
-
-- The secret of a perfectly silky, pale vichyssoise is sweating the leeks slowly without letting them colour; for an even smoother texture, pass the blended soup through a sieve.
-- In a hurry, set the pot in an ice-water bath to cool the soup quickly before it goes into the fridge.
+7. The secret of a perfectly silky, pale vichyssoise is sweating the leeks slowly without letting them colour; for an even smoother texture, pass the blended soup through a sieve.
+8. In a hurry, set the pot in an ice-water bath to cool the soup quickly before it goes into the fridge.

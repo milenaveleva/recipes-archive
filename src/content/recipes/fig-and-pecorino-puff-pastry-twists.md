@@ -177,7 +177,4 @@ createdAt: "2026-12-22"
 2. Preheat the oven to 200 °C.
 3. Divide the puff pastry in two and roll each piece out on a floured surface to 2 mm thick. Brush both sheets with egg yolk.
 4. Spread one sheet with the fig jam and sprinkle with the grated pecorino. Cover with the other sheet (egg side down) and press them gently together. Cut the pastry into 1 cm wide strips, twist them into spirals and place on a tray lined with baking paper. Bake in the hot oven for 15–20 minutes, until golden.
-
-## Tips
-
-- Serve the twists as an elegant party nibble; the sweet-salty combination of fig and pecorino is addictive. Store in a dry place and eat them fresh if you can.
+5. Serve the twists as an elegant party nibble; the sweet-salty combination of fig and pecorino is addictive. Store in a dry place and eat them fresh if you can.

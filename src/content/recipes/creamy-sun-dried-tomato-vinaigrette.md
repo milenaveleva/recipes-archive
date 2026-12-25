@@ -193,7 +193,4 @@ createdAt: "2026-11-29"
 1. Put everything in a blender and blend until completely smooth.
 2. Add a splash of water, a little at a time, until the dressing pours easily, then taste and adjust the lemon and cayenne.
 3. Keep in a sealed jar in the fridge for up to 5 days.
-
-## Tips
-
-- Cashew butter or a seed butter works in place of the tahini, and apple cider vinegar in place of the lemon juice.
+4. Cashew butter or a seed butter works in place of the tahini, and apple cider vinegar in place of the lemon juice.

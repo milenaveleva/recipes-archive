@@ -243,8 +243,5 @@ createdAt: "2026-12-22"
 6. Spread a little of the white bean ragout over the base of a medium ovenproof dish or tray, lay a layer of the roasted eggplant on top, then cover with the rest of the ragout.
 7. Tear the mozzarella over the top and sprinkle evenly with the freshly grated Parmesan.
 8. Bake in the 200 °C oven for 20–25 minutes until the cheese has melted completely and turned a deep golden brown. Rest for 5 minutes before serving.
-
-## Tips
-
-- Serve with whole-grain sourdough to mop up the rich garlic and rosemary sauce.
-- Leftovers keep in the fridge for 2–3 days and taste even better reheated, as the flavours meld.
+9. Serve with whole-grain sourdough to mop up the rich garlic and rosemary sauce.
+10. Leftovers keep in the fridge for 2–3 days and taste even better reheated, as the flavours meld.

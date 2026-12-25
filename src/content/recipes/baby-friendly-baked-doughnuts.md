@@ -174,8 +174,5 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Whisk the banana and the applesauce with the oat milk until frothy, then add the oil and the flour mixed with the baking powder. Fill a silicone or non-stick doughnut mould and bake at 190°C for 20-22 minutes. You can tell from the colour when they are done.
-
-## Tips
-
-- Makes 10 doughnuts; a serving is 2.
-- Perfect for children as they are; adults can dip them in cinnamon too. Best dipped in applesauce!
+2. Makes 10 doughnuts; a serving is 2.
+3. Perfect for children as they are; adults can dip them in cinnamon too. Best dipped in applesauce!

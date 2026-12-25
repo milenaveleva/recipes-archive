@@ -165,8 +165,5 @@ updatedAt: "2026-12-22"
 
 1. Feed the mint, sage, mango, wild blueberries and carrots through a juicer one after another.
 2. Pour into a small glass and drink straight away.
-
-## Tips
-
-- 1 tsp pure wild blueberry juice or powder can replace the berries; stir it into the finished juice.
-- Blackberries can stand in for wild blueberries.
+3. 1 tsp pure wild blueberry juice or powder can replace the berries; stir it into the finished juice.
+4. Blackberries can stand in for wild blueberries.

@@ -235,8 +235,5 @@ createdAt: "2026-12-22"
 4. Add the sun-dried tomatoes cut into strips and fry for 2 minutes so they release their deep, sweet flavour. Season with freshly ground black pepper.
 5. Tip the cooked pasta into the pan with the sun-dried tomato base. Add 4–5 tablespoons of the reserved cooking water and toss over high heat for 1 minute, until the oil and the starchy water form a glossy, creamy coating on the pasta.
 6. Take the pan off the heat and stir in half of the finely grated Parmesan and the torn basil leaves. Serve in warm deep plates, topped generously with the golden garlic crumbs and the remaining Parmesan.
-
-## Tips
-
-- The oil in the sun-dried tomato jar is full of flavour: use 1–2 tablespoons of it alongside the olive oil for frying.
-- Sprinkle the pangrattato over the pasta only just before serving, so it does not soak up the sauce and stays crisp in every bite.
+7. The oil in the sun-dried tomato jar is full of flavour: use 1–2 tablespoons of it alongside the olive oil for frying.
+8. Sprinkle the pangrattato over the pasta only just before serving, so it does not soak up the sauce and stays crisp in every bite.

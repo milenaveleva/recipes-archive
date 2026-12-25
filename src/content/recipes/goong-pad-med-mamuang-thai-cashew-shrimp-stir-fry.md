@@ -255,8 +255,5 @@ createdAt: "2026-12-22"
 5. Pour the remaining oil into the pan, stir in the chopped garlic and chilli, and after 30 seconds add the shrimp. Fry over high heat, shaking briskly, for 2 minutes until the shrimp turn a nice pink.
 6. Add the red pepper and spring onion and stir-fry for another 1–2 minutes, so the vegetables stay crunchy.
 7. Finally pour the sauce into the wok and return the toasted cashews. Bring everything to the boil for 1 minute, until the thick, glossy glaze coats the ingredients evenly. Serve immediately with the hot rice.
-
-## Tips
-
-- Watch the cashews closely: as soon as they turn pale gold, take them out of the pan, because they keep darkening from their own heat and burn easily.
-- The secret of wok dishes is maximum heat and dry ingredients. Always pat the shrimp completely dry before frying so they sear in moments instead of releasing liquid.
+8. Watch the cashews closely: as soon as they turn pale gold, take them out of the pan, because they keep darkening from their own heat and burn easily.
+9. The secret of wok dishes is maximum heat and dry ingredients. Always pat the shrimp completely dry before frying so they sear in moments instead of releasing liquid.

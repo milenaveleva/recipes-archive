@@ -174,7 +174,4 @@ createdAt: "2026-12-22"
 1. Preheat the oven to 180 °C and line a muffin tin with paper cases.
 2. Mix all the ingredients in a bowl: the oil, sour cream, cocoa powder, honey, vanilla extract and brown rice flour. Stir until smooth.
 3. Spoon the batter into the paper cases and bake in the preheated oven for about 35–40 minutes. Check with a skewer that they are cooked through.
-
-## Tips
-
-- You can fold a handful of chopped nuts into the batter.
+4. You can fold a handful of chopped nuts into the batter.

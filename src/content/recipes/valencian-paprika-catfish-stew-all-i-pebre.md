@@ -232,8 +232,5 @@ createdAt: "2026-12-22"
 5. Add the potatoes and a little salt. Bring to the boil, then lower the heat and simmer, covered, for about 15–18 minutes until the potatoes are almost tender.
 6. Gently place the seasoned catfish among the potatoes in the bubbling paprika stew. Don't stir hard with a spoon; just shake the pan gently so the fish doesn't break up. Cook for another 8–10 minutes over low heat.
 7. When the catfish is silky and tender, sprinkle with freshly chopped parsley and serve at once, with crusty bread for mopping up the rich garlic and paprika sauce.
-
-## Tips
-
-- The secret of a traditional Valencian all i pebre is cracking the potatoes (chascar): push the knife only halfway in, then twist to snap off the piece. The starch released from the rough surface gives the sauce its perfect silky thickness.
-- Catfish is juicy and has few bones, but don't overcook it: 8–10 minutes is just enough to keep it tender.
+8. The secret of a traditional Valencian all i pebre is cracking the potatoes (chascar): push the knife only halfway in, then twist to snap off the piece. The starch released from the rough surface gives the sauce its perfect silky thickness.
+9. Catfish is juicy and has few bones, but don't overcook it: 8–10 minutes is just enough to keep it tender.

@@ -254,7 +254,4 @@ updatedAt: "2026-12-22"
 4. Stir in the tomato paste and cook for 1–2 minutes until it darkens slightly. Add the crushed tomatoes and water and simmer for at least 15 minutes, then stir in the pumpkin mixture and season with salt and pepper.
 5. Toss the pasta through the sauce, loosening with a little water if it is very thick, and spread it in a baking dish.
 6. Scatter the breadcrumbs evenly over the top and bake for 10–15 minutes until golden and crisp. Let it settle for a few minutes before serving.
-
-## Tips
-
-- 1½ cups ready-made pumpkin purée can replace the fresh pumpkin; blend it with the almond milk.
+7. 1½ cups ready-made pumpkin purée can replace the fresh pumpkin; blend it with the almond milk.

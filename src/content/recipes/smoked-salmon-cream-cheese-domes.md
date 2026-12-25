@@ -174,8 +174,5 @@ createdAt: "2026-11-14"
 3. Fill the prepared bowls with the cheese and salmon cream. Fold the overhanging salmon slices over the filling, then fold the edges of the film tightly over it.
 4. Refrigerate the bowls for at least 30 minutes so the flavours come together and the mousse sets.
 5. Before serving, carefully turn out of the bowls, remove the film and garnish with fresh dill. Serve with toast.
-
-## Tips
-
-- Grate only the yellow zest of the lemon; the white part can be bitter.
-- You will get the nicest shape with bowls about 8 cm in diameter and 5 cm high.
+6. Grate only the yellow zest of the lemon; the white part can be bitter.
+7. You will get the nicest shape with bowls about 8 cm in diameter and 5 cm high.

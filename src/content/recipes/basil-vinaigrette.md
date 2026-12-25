@@ -186,7 +186,4 @@ createdAt: "2026-12-22"
 2. Put the garlic, shallots, basil, lemon juice, cider vinegar and extra virgin olive oil in a blender.
 3. Add the salt and freshly ground white pepper, then blend everything until smooth and emulsified.
 4. Pour the finished vinaigrette into a clean jar and keep it in the fridge until serving.
-
-## Tips
-
-- This dressing is excellent with fresh garden salads, tomato dishes or roasted vegetables. It keeps for 3–4 days in the fridge.
+5. This dressing is excellent with fresh garden salads, tomato dishes or roasted vegetables. It keeps for 3–4 days in the fridge.

@@ -300,8 +300,5 @@ createdAt: "2026-12-22"
 13. Bake for about 55 minutes until deep brown and baked through (if the top browns too quickly towards the end, cover it loosely with foil).
 14. Meanwhile make the honey: bring the 38 g honey and the water to the boil in a small saucepan and boil for 2 minutes until clear.
 15. Brush the hot honey over the babka as soon as it comes out of the oven, then let it cool in the tin before slicing.
-
-## Tips
-
-- Freezing the log for 15 minutes after rolling is essential: the chocolate filling sets slightly, so the log halves and braids beautifully without smearing.
-- Brushing the hot loaf with hot syrup gives it a lovely shine and seals the crumb, so the babka stays moist and tender for days.
+16. Freezing the log for 15 minutes after rolling is essential: the chocolate filling sets slightly, so the log halves and braids beautifully without smearing.
+17. Brushing the hot loaf with hot syrup gives it a lovely shine and seals the crumb, so the babka stays moist and tender for days.

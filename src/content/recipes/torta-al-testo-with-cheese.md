@@ -223,8 +223,5 @@ createdAt: "2026-12-22"
 6. As soon as you take a hot flatbread out of the pan, carefully slice it in half horizontally with a sharp bread knife, like a pocket.
 7. Pile the sliced mozzarella and the grated or thinly shaved pecorino onto the steaming inside so the cheese starts melting straight away in the hot bread.
 8. Add the fresh rocket, sprinkle with a little ground black pepper, drizzle with the remaining olive oil, then put the top half back on. Cut into wedges and serve hot.
-
-## Tips
-
-- The secret of Umbrian torta al testo is cooking it dry in a cast-iron pan without any fat: that gives it its characteristic crisp, blistered crust while the inside stays soft and fluffy.
-- Fill it straight out of the pan: the heat of the freshly cooked bread melts the pecorino and mozzarella into an irresistibly creamy filling.
+9. The secret of Umbrian torta al testo is cooking it dry in a cast-iron pan without any fat: that gives it its characteristic crisp, blistered crust while the inside stays soft and fluffy.
+10. Fill it straight out of the pan: the heat of the freshly cooked bread melts the pecorino and mozzarella into an irresistibly creamy filling.

@@ -228,8 +228,5 @@ createdAt: "2026-12-22"
 6. Place the plum turnovers on a baking tray lined with baking paper. Lightly beat the egg with a fork and brush the tops of the pastry with it.
 7. Bake in an oven preheated to 180 °C (top and bottom heat) for about 22–25 minutes, until golden.
 8. Take the pastries out of the oven, let them cool a little, then drizzle with honey before serving.
-
-## Tips
-
-- Choose ripe but firm-fleshed plums, as they make the tender pastry less soggy during baking.
-- You can also sprinkle a little ground almond under the semolina, which makes the filling even more fragrant.
+9. Choose ripe but firm-fleshed plums, as they make the tender pastry less soggy during baking.
+10. You can also sprinkle a little ground almond under the semolina, which makes the filling even more fragrant.

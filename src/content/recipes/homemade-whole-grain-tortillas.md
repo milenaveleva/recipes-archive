@@ -183,7 +183,4 @@ createdAt: "2026-12-22"
 1. Weigh 150 g of the spelt flour, the cornmeal and the baking powder into a large bowl and mix well. Add the solid olive oil, the sunflower oil, 100 ml of water and a pinch of salt. Knead by hand into an elastic but firm dough. Dust the work surface with the remaining 15 g of spelt flour, turn the dough out onto it and knead thoroughly once more. Return it to the bowl and leave to rest for 15 minutes.
 2. Divide the dough into 4 equal parts. Shape each into a ball, then roll it out with a rolling pin into a round flatbread about 4 mm thick. Heat a non-stick frying pan dry over medium heat. Cook each tortilla for 1-2 minutes per side; it is ready when the dough starts to puff up and small brown spots appear. Take the flatbreads out and cover them straight away with a clean tea towel.
 3. Leave the tortillas under the tea towel for at least 10 minutes so the steam softens them. Then fill them with your favourite toppings.
-
-## Tips
-
-- The tortillas stay softest when wrapped in a tea towel straight after cooking, so they keep softening in their own steam.
+4. The tortillas stay softest when wrapped in a tea towel straight after cooking, so they keep softening in their own steam.

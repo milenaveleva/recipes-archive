@@ -255,9 +255,6 @@ createdAt: "2026-12-22"
 4. Cut the peeled tomatoes into smaller pieces and add them to the pan. Simmer for 2–3 minutes, stirring now and then.
 5. Add the drained beans, the passata and the tomato paste. Season with salt and pepper to taste. Stir, bring to the boil and cook for 1–2 minutes, until the sauce thickens and the flavours come together.
 6. Toast the bread until crisp and spoon the beans on top. Crumble the feta over and sprinkle with freshly chopped chives.
-
-## Tips
-
-- For an even bolder flavour, add smoked paprika or a pinch of ground cumin.
-- Instead of feta you can use goat's cheese or grated cheddar; cool cottage cheese also balances the heat nicely.
-- A fried egg on top makes it even more filling.
+7. For an even bolder flavour, add smoked paprika or a pinch of ground cumin.
+8. Instead of feta you can use goat's cheese or grated cheddar; cool cottage cheese also balances the heat nicely.
+9. A fried egg on top makes it even more filling.

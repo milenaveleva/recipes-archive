@@ -246,7 +246,4 @@ createdAt: "2026-11-29"
 3. Meanwhile bring a medium saucepan of water to the boil, add the lentils, lower the heat and simmer uncovered for 18–20 minutes, until just tender. Drain and rinse under cold water.
 4. Put the cooked vegetables and lentils in a high-speed blender with the cumin, cider vinegar, lime juice, olive oil and chocolate and blend into a thick purée, thinning with a little of the cooking water if needed.
 5. Spoon into a bowl and top with the hemp seeds.
-
-## Tips
-
-- The vegetables and lentils can also be served whole instead of blended, dressed with the same seasonings.
+6. The vegetables and lentils can also be served whole instead of blended, dressed with the same seasonings.

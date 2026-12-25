@@ -298,7 +298,4 @@ createdAt: "2026-12-22"
 5. Meanwhile, make the frosting. Beat the olive oil with the honey in a bowl, then work in the cream cheese until smooth.
 6. Cut the cooled cake in half horizontally. Spread the bottom layer with some of the frosting, put the top layer on it, then spread the rest of the frosting over the top and sides of the cake.
 7. Sprinkle the cake with the reserved chopped walnuts. Cut into 10 slices and serve.
-
-## Tips
-
-- The cake tastes even better if it rests in the fridge for a few hours before serving so the flavours can meld.
+8. The cake tastes even better if it rests in the fridge for a few hours before serving so the flavours can meld.

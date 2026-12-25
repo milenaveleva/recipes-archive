@@ -155,7 +155,4 @@ createdAt: "2026-12-22"
 3. Line up unsalted peanuts in the peanut butter to make the monster's teeth. Let the children pick teeth of the right size!
 4. Melt the dark chocolate over a water bath. Put a small dot of melted chocolate on each banana slice: these are the monsters' eyes.
 5. Push a toothpick into each banana slice and fix the other end into the apple wedges to make the eyes. Serve straight away!
-
-## Tips
-
-- To stop the apple browning, brush the cut surfaces with a little lemon juice.
+6. To stop the apple browning, brush the cut surfaces with a little lemon juice.

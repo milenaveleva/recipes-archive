@@ -175,7 +175,4 @@ createdAt: "2026-12-22"
 4. Put the tray with the loaf in the oven and bake for 10 minutes at 225-230 °C.
 5. Lower the oven temperature to 195-200 °C and bake the bread for another 18-20 minutes.
 6. After baking, take the bread out of the oven and leave it to cool for 30-60 minutes. It is then ready to serve.
-
-## Tips
-
-- The bread is done when it sounds hollow when tapped on the bottom.
+7. The bread is done when it sounds hollow when tapped on the bottom.

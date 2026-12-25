@@ -206,7 +206,4 @@ createdAt: "2026-12-22"
 3. Heat the oven to 180 °C and line a large baking tray with baking paper.
 4. Roll the dough into 30 walnut-sized balls and space them about 5 cm apart on the tray; leave them unflattened, as they spread in the oven.
 5. Bake for about 10 minutes, until the tops start to crack. Let them firm up on the tray for a few minutes, then move to a rack to cool.
-
-## Tips
-
-- Keep them in an airtight container.
+6. Keep them in an airtight container.

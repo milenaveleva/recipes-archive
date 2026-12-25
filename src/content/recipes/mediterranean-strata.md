@@ -282,7 +282,4 @@ createdAt: "2026-12-22"
 6. Pour the egg mixture over the bread and mix well so the bread is moistened everywhere and soaks up the liquid. Leave to rest for about 10 minutes.
 7. Preheat the oven to 180°C. Oil an ovenproof dish of about 20x30 cm with a little olive oil and spread the mixture in it.
 8. Bake in the preheated oven for 35-40 minutes, until the top is golden and crisp and the inside is set. Let it rest for 5-10 minutes before serving.
-
-## Tips
-
-- Sprinkle with fresh basil or parsley when serving for an even fresher Mediterranean touch.
+9. Sprinkle with fresh basil or parsley when serving for an even fresher Mediterranean touch.

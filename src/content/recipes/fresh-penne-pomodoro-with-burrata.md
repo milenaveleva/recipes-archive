@@ -256,8 +256,5 @@ createdAt: "2026-11-22"
 3. Add the halved cherry tomatoes and the extra virgin olive oil to the sauce and cook for another 15 minutes, until the tomatoes are soft and the sauce is silky.
 4. Meanwhile, cook the penne in plenty of salted water according to the packet until "al dente" (firm to the bite). Drain and toss it straight into the tomato sauce. Heat together briefly so the flavours meld.
 5. To serve, place the burrata on top of the pasta and gently tear it open so the creamy centre runs out. Drizzle with a little olive oil, sprinkle with fresh rocket and garnish with Parmesan shavings.
-
-## Tips
-
-- Burrata tastes best when taken out of the fridge 15-20 minutes before serving so it is at room temperature.
-- The recipe is for a single serving. The source cooks the sauce with butter, which is replaced here by extra virgin olive oil.
+6. Burrata tastes best when taken out of the fridge 15-20 minutes before serving so it is at room temperature.
+7. The recipe is for a single serving. The source cooks the sauce with butter, which is replaced here by extra virgin olive oil.

@@ -211,9 +211,6 @@ createdAt: "2026-12-22"
 1. Preheat the oven to 180 °C. Oil a baking tin and dust it with flour.
 2. Put all the ingredients except the jam into a food processor and mix on medium speed for 3–4 minutes. Pour the batter into the prepared tin and smooth the top. Spoon the jam into a piping bag and pipe a diagonal lattice over the raw batter.
 3. Put the tin in the preheated oven and bake for 20 minutes. Leave the cake to cool in the tin, then cut it into slices.
-
-## Tips
-
-- You can add half a teaspoon of ground cinnamon to the batter.
-- Instead of plum jam you can use any other characterful, tarter jam.
-- The cake is done when a toothpick inserted in the middle comes out dry.
+4. You can add half a teaspoon of ground cinnamon to the batter.
+5. Instead of plum jam you can use any other characterful, tarter jam.
+6. The cake is done when a toothpick inserted in the middle comes out dry.

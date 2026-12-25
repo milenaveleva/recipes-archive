@@ -208,7 +208,4 @@ createdAt: "2026-12-22"
 2. Halve the tomatoes and dice them with the cucumber, then put both in a small bowl.
 3. Add the parsley and mint, spoon over the olive oil and lime juice, season with the salt and some pepper and stir.
 4. Slice the tofu on a plate, season it lightly and pile the salad and its juices on top.
-
-## Tips
-
-- Garlic-infused olive oil in place of half the olive oil adds a savoury note.
+5. Garlic-infused olive oil in place of half the olive oil adds a savoury note.

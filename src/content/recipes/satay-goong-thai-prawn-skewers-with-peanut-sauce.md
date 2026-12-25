@@ -289,8 +289,5 @@ createdAt: "2026-12-22"
 6. Thread the marinated prawns onto the soaked skewers, 3–4 per skewer. Heat the sunflower oil in a grill pan or frying pan over high heat.
 7. Cook the skewers for 2 minutes on each side until pink and lightly caramelised at the edges.
 8. Serve the skewers straight away with the warm peanut sauce, the rice, the cucumber slices and the remaining lime wedges.
-
-## Tips
-
-- Soaking wooden skewers matters both in a pan and on a barbecue: it stops them catching fire on the hot surface.
-- If the peanut sauce gets too thick, loosen it with a tablespoon or two of warm water or coconut milk.
+9. Soaking wooden skewers matters both in a pan and on a barbecue: it stops them catching fire on the hot surface.
+10. If the peanut sauce gets too thick, loosen it with a tablespoon or two of warm water or coconut milk.

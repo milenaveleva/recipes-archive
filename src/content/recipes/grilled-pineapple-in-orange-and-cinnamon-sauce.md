@@ -171,7 +171,4 @@ createdAt: "2026-12-22"
 
 1. Peel the pineapple and cut it into slices of even thickness. Remove the hard core with a round cutter. Brush the rings with honey and grill on both sides until nicely caramelised.
 2. In a frying pan, heat 2 tbsp honey until it turns a light caramel colour. Pour in the orange juice, add the cinnamon stick and stir until smooth. Add the grilled pineapple rings and reduce the sauce by two thirds. Serve straight away, each portion with a scoop of vanilla ice cream.
-
-## Tips
-
-- Use good-quality 100 % orange juice for the fullest flavour.
+3. Use good-quality 100 % orange juice for the fullest flavour.

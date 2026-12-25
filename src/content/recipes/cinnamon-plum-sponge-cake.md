@@ -245,8 +245,5 @@ createdAt: "2026-12-22"
 6. Spread the batter in the prepared tin. Cover the top closely with the plum wedges cut side up and drizzle evenly with the cinnamon honey.
 7. Bake in the preheated oven for 35–40 minutes until the cake is golden and the plums are soft and lightly caramelised (check with a skewer).
 8. Leave in the tin until warm, then drizzle with the ½ tbsp honey and serve cut into slices.
-
-## Tips
-
-- Add a pinch of ground cardamom or cloves to the batter for a spicier, autumnal cake.
-- Served warm with a spoonful of cold Greek yogurt it becomes an even grander dessert.
+9. Add a pinch of ground cardamom or cloves to the batter for a spicier, autumnal cake.
+10. Served warm with a spoonful of cold Greek yogurt it becomes an even grander dessert.

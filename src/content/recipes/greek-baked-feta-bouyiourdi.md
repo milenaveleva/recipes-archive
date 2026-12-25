@@ -214,8 +214,5 @@ createdAt: "2026-12-22"
 4. Top the feta with the remaining tomato, pepper and garlic. Sprinkle generously with dried oregano and a pinch of chilli flakes to taste, then drizzle the top with the remaining 2 tablespoons of extra virgin olive oil.
 5. Bake in the preheated oven for 15–20 minutes, until the feta is soft and its edges and the tomatoes are lightly browned.
 6. Take the hot dish out of the oven. Slice the baguette (toast it lightly if you like) and serve it alongside the bubbling, spiced baked feta for dipping.
-
-## Tips
-
-- For an even creamier, richer dish, sprinkle a little grated cheese (such as gouda or kasseri) over the feta for the last 5 minutes of baking.
-- A few pitted kalamata olives make a lovely, authentic Greek addition.
+7. For an even creamier, richer dish, sprinkle a little grated cheese (such as gouda or kasseri) over the feta for the last 5 minutes of baking.
+8. A few pitted kalamata olives make a lovely, authentic Greek addition.

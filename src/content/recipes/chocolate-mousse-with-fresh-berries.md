@@ -224,7 +224,4 @@ createdAt: "2026-12-22"
 4. Whip half the cream (180 ml) to stiff peaks, then gently fold it into the chocolate mixture.
 5. Layer sponge fingers and berries in the bottom of the glasses, then pour the chocolate mousse on top, leaving about 0.5 cm below the rim. Chill in the fridge for at least 20 minutes.
 6. To serve, whip the remaining cream (180 ml) and decorate the desserts with it. Add the quartered strawberries and fresh mint leaves.
-
-## Tips
-
-- Use 6 elegant dessert glasses and a hand whisk for the perfect texture.
+7. Use 6 elegant dessert glasses and a hand whisk for the perfect texture.

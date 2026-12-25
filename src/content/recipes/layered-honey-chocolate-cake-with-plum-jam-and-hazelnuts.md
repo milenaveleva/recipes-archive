@@ -282,7 +282,4 @@ createdAt: "2026-12-22"
 14. Grind the layer kept for decoration to fine crumbs in a food processor.
 15. Stack the layers, spreading them alternately with chocolate cream and plum jam (scatter hazelnuts over the jam). The second-to-last layer should get jam.
 16. Cover the top layer and the side of the cake with the remaining chocolate cream. Press the crumbs onto the side. Decorate the top with the remaining hazelnuts or the biscuits.
-
-## Tips
-
-- To make the cake even moister, drizzle the layers with a little plum compote juice before spreading the cream.
+17. To make the cake even moister, drizzle the layers with a little plum compote juice before spreading the cream.

@@ -214,8 +214,5 @@ createdAt: "2026-12-22"
 3. Grease a large roasting tin with half of the olive oil. Add the potatoes, apples and red onion, then the crushed garlic and the rosemary.
 4. Drizzle the rest of the olive oil over the vegetables, season evenly with salt and freshly ground black pepper and toss well with your hands or a wooden spoon so the oil and seasoning coat every piece. Spread out in a single layer.
 5. Roast in the preheated oven for about 40–45 minutes, until the potatoes are golden and crisp outside and soft inside and the apple and onion are nicely caramelised. Turn the vegetables carefully with a spatula halfway through. Serve hot, on its own as a vegetable dish or as a side.
-
-## Tips
-
-- Choose a firm, tart autumn apple (such as Jonagold or Granny Smith): it holds its shape while roasting and contrasts nicely with the potatoes.
-- For more flavour, scatter a few toasted walnuts or a little crumbled feta over the top for the last 10 minutes.
+6. Choose a firm, tart autumn apple (such as Jonagold or Granny Smith): it holds its shape while roasting and contrasts nicely with the potatoes.
+7. For more flavour, scatter a few toasted walnuts or a little crumbled feta over the top for the last 10 minutes.

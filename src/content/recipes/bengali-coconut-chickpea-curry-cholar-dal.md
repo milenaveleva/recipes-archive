@@ -276,8 +276,5 @@ createdAt: "2026-12-22"
 8. Gently crush some of the chickpeas against the bottom of the pan with the back of a wooden spoon; this thickens the sauce naturally and makes it creamy.
 9. Taste and adjust the salt if needed. Remove the bay leaves before serving.
 10. Ladle the warm curry into deep bowls and top with the reserved toasted coconut, crunchy cashews and chopped fresh coriander. Serve hot with the brown basmati rice.
-
-## Tips
-
-- For an even richer flavour, squeeze a few drops of fresh lime juice over the curry before serving.
-- Cholar dal is traditionally also served with warm Indian flatbread such as puri or naan.
+11. For an even richer flavour, squeeze a few drops of fresh lime juice over the curry before serving.
+12. Cholar dal is traditionally also served with warm Indian flatbread such as puri or naan.

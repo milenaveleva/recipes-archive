@@ -205,7 +205,4 @@ createdAt: "2026-12-22"
 3. Shape the dough into a ball and leave it in the bowl. Cover with cling film and leave to rest for 30 minutes.
 4. After resting, shape the dough into an oval about 30 cm long and 2 cm high. Place it on the lined tray, then press irregular dimples about 0.5 cm deep into it with your fingers. Finally brush with the remaining olive oil and bake in the preheated oven for 18–22 minutes.
 5. Take the baked focaccia off the tray, leave it to cool for at least 20 minutes, then slice and serve.
-
-## Tips
-
-- The focaccia is even better dipped in extra virgin olive oil when served.
+6. The focaccia is even better dipped in extra virgin olive oil when served.

@@ -253,8 +253,5 @@ createdAt: "2026-12-22"
 4. Heat 1 tablespoon of the olive oil in a frying pan. Add the chickpeas, sprinkle with the cumin and a little salt and toast over medium heat for 4–5 minutes until fragrant and golden. Take off the heat and let them cool to lukewarm.
 5. In a small bowl, whisk the remaining olive oil with the lemon juice, salt and freshly ground black pepper.
 6. In a large bowl, toss the parsley, mint, cucumber, tomato and red onion. Add the lukewarm chickpeas and the pomegranate seeds, pour over the lemon dressing, toss gently and serve straight away.
-
-## Tips
-
-- The secret of tabbouleh is a sharp knife: chop the herbs with clean cuts rather than crushing them, so the parsley stays crisp and fresh.
-- Serve with warm whole-wheat pitta or a spoonful of plain yogurt for an even richer meal.
+7. The secret of tabbouleh is a sharp knife: chop the herbs with clean cuts rather than crushing them, so the parsley stays crisp and fresh.
+8. Serve with warm whole-wheat pitta or a spoonful of plain yogurt for an even richer meal.

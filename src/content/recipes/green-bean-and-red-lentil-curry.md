@@ -289,8 +289,5 @@ createdAt: "2026-12-22"
 5. Add the green beans and simmer, covered, for another 10–12 minutes until the lentils are soft and thickened and the beans are tender but still have a bite. If it gets too thick, loosen with a little water.
 6. Meanwhile, cook the brown basmati rice in twice its volume of lightly salted water until tender, then fluff with a fork.
 7. Season the curry with freshly squeezed lime juice, taste and add more salt if needed. Serve with the warm rice, scattered generously with chopped coriander.
-
-## Tips
-
-- For extra heat, fry a finely chopped fresh chilli with the onion.
-- Frozen green beans work too: add them straight from frozen to the hot curry for the last 8–10 minutes.
+8. For extra heat, fry a finely chopped fresh chilli with the onion.
+9. Frozen green beans work too: add them straight from frozen to the hot curry for the last 8–10 minutes.

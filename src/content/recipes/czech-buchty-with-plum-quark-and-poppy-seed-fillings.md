@@ -315,7 +315,4 @@ createdAt: "2026-12-22"
 7. Roll out the risen dough on a floured surface to 1 cm thick and cut out rounds with a glass. Put 1 teaspoon of filling in the middle of each round, fold the edges over and press them firmly together with your fingers. Roll into a ball in your palms and place seam side down on the floured worktop.
 8. Grease a baking tin with some of the olive oil and arrange the buns side by side. Brush every bun all over with oil, then brush the tops with the rest. Put the tin in the oven and bake for 50–60 minutes until golden brown.
 9. As soon as the buns come out of the oven, brush them while still hot with the remaining 2 tbsp olive oil.
-
-## Tips
-
-- The dough makes about 24 buns; a portion is two buns.
+10. The dough makes about 24 buns; a portion is two buns.

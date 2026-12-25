@@ -246,7 +246,4 @@ createdAt: "2026-12-22"
 2. Meanwhile rinse the pearl barley well. Heat 1 tbsp olive oil in a pot and toast the barley for 1–2 minutes until it smells nutty. Add twice its volume of lightly salted water, bring to the boil, cover and simmer for about 25–30 minutes until pleasantly chewy. Drain and let it cool to room temperature.
 3. Toast the walnuts in a dry pan over medium heat for 2–3 minutes, taking care they do not burn, then chop roughly. For the dressing whisk the remaining olive oil with the balsamic vinegar, honey, crushed garlic and the rest of the salt and pepper.
 4. In a large bowl toss the warm barley with the roasted celeriac and the dressing so the barley soaks up the flavours. Gently fold in the rocket, then crumble the gorgonzola on top and scatter with the toasted walnuts. Serve warm or cold.
-
-## Tips
-
-- The bold, creamy gorgonzola pairs beautifully with the sweet, nutty celeriac; for a milder flavour use gorgonzola dolce.
+5. The bold, creamy gorgonzola pairs beautifully with the sweet, nutty celeriac; for a milder flavour use gorgonzola dolce.

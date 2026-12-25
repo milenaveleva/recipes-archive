@@ -168,7 +168,4 @@ createdAt: "2026-12-22"
 2. Add the vinegar, 100 ml water, the honey and the salt, then blend lightly with a stick blender.
 3. With the blender running, slowly pour in the olive oil until a silky emulsion forms.
 4. Finally, stir in the remaining chopped shallot. Chill before serving so the flavours can meld.
-
-## Tips
-
-- The dressing keeps for up to a week in the fridge in a tightly sealed jar.
+5. The dressing keeps for up to a week in the fridge in a tightly sealed jar.

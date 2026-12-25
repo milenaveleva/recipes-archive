@@ -172,7 +172,4 @@ createdAt: "2026-12-22"
 1. Finely chop the onion. Seed the kápia pepper, cut it into thirds or quarters, then dice it as finely as possible.
 2. Stir the sweet paprika into 1 tbsp olive oil.
 3. Put the quark, the salt and the remaining olive oil in a food processor and blend on medium speed until smooth and creamy. Turn the machine to its lowest setting and add the paprika oil, then fold in the chopped vegetables. Scrape the sides of the bowl with a spatula and give a final short mix until the colour is even.
-
-## Tips
-
-- The spread is also excellent without the paprika and pepper, made just with spring onion or chives.
+4. The spread is also excellent without the paprika and pepper, made just with spring onion or chives.

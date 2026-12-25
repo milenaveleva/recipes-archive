@@ -188,8 +188,5 @@ createdAt: "2026-12-22"
 1. Toast the macadamias, pumpkin seeds and sesame seeds in a dry frying pan for a couple of minutes, stirring all the time so nothing scorches. Tip into a bowl to cool.
 2. Put the saltbush, cumin and coriander seeds and pepper in the same pan and toast for 1–2 minutes until fragrant and browned. Let cool.
 3. Combine everything and stir well, or pulse briefly in a food processor for a finer mix.
-
-## Tips
-
-- Kept airtight, it lasts about a month.
-- Sprinkle over salads, soups and dips, or press onto fish fillets before cooking.
+4. Kept airtight, it lasts about a month.
+5. Sprinkle over salads, soups and dips, or press onto fish fillets before cooking.

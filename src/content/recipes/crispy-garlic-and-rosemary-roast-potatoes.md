@@ -224,7 +224,4 @@ createdAt: "2026-12-22"
 3. In a large bowl, toss the dry potato wedges with the olive oil, the crushed garlic, caraway seeds, sweet paprika, salt, freshly ground black pepper and the rosemary sprigs, so that every piece is evenly coated.
 4. Spread the seasoned potatoes in a single layer on a large baking tray lined with baking paper, making sure the pieces do not overlap. Roast in the preheated oven for about 40–45 minutes. Halfway through (after about 20–25 minutes), turn the potatoes with a spatula so that they brown and crisp evenly on all sides.
 5. When the potatoes are crisp and golden outside and creamy-soft inside, take them out of the oven. Sprinkle with freshly chopped parsley and serve hot on their own with pickles, or as a side dish.
-
-## Tips
-
-- The secret of perfectly crisp roast potatoes is thorough drying: wet potatoes steam in the tray instead of forming a crisp crust.
+6. The secret of perfectly crisp roast potatoes is thorough drying: wet potatoes steam in the tray instead of forming a crisp crust.

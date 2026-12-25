@@ -242,8 +242,5 @@ createdAt: "2026-12-22"
 6. Add the prawns and the sliced chilli. Cook for another 3–4 minutes until the prawns turn pink and tender. Don't overcook them, so they stay juicy.
 7. Turn off the heat and squeeze in the fresh lime juice for the perfect sweet-sour balance.
 8. Ladle the hot, creamy pineapple prawn curry into deep plates and scatter generously with roughly chopped fresh coriander. Serve with the steaming jasmine rice.
-
-## Tips
-
-- Gaeng kua sapparod is all about the vibrant harmony of spicy curry, silky coconut milk and sweet pineapple. If the pineapple is very sweet, add a little more lime juice for a sharper contrast.
-- Instead of fresh pineapple you can use good canned pineapple chunks, well drained, to make it even faster on a busy weeknight.
+9. Gaeng kua sapparod is all about the vibrant harmony of spicy curry, silky coconut milk and sweet pineapple. If the pineapple is very sweet, add a little more lime juice for a sharper contrast.
+10. Instead of fresh pineapple you can use good canned pineapple chunks, well drained, to make it even faster on a busy weeknight.

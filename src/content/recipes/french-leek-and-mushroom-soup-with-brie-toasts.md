@@ -283,8 +283,5 @@ createdAt: "2026-12-22"
 7. Preheat the oven to 200 °C. Cut the baguette diagonally into finger-thick slices, drizzle with a little olive oil and lay a thick slice of brie on each.
 8. Place the bread slices on a baking tray and bake for 5–7 minutes until crisp and the brie has melted and browned temptingly on top.
 9. Ladle the hot, fragrant soup into deep bowls, sprinkle with a few fresh thyme leaves and serve with the warm, melting brie toasts.
-
-## Tips
-
-- For an extra French bistro touch, add a thin slice of pear or a few drops of honey to the brie toasts.
-- Leftover soup keeps in the fridge for 2–3 days; loosen it with a little water when reheating.
+10. For an extra French bistro touch, add a thin slice of pear or a few drops of honey to the brie toasts.
+11. Leftover soup keeps in the fridge for 2–3 days; loosen it with a little water when reheating.

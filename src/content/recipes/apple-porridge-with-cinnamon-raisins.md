@@ -212,7 +212,4 @@ updatedAt: "2026-12-22"
 1. Put the apples, cinnamon, vanilla, dates, honey and lemon juice in a food processor and pulse just until combined but still a little chunky.
 2. Spoon into bowls and stir through the raisins.
 3. Scatter with walnuts and coconut and serve.
-
-## Tips
-
-- Rotate the toppings from day to day: chopped fresh fruit, berries or seeds all work.
+4. Rotate the toppings from day to day: chopped fresh fruit, berries or seeds all work.

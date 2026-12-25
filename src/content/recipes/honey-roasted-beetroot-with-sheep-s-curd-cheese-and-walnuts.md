@@ -253,8 +253,5 @@ createdAt: "2026-12-22"
 6. In a small bowl, mash the sheep's curd cheese with the plant-based sour cream until smooth and creamy. Season with a little freshly ground black pepper if you like.
 7. Arrange the hot or warm roasted beetroot on a platter or plates and spoon the soft cheese cream over the top, where the heat of the beetroot will melt it slightly.
 8. Scatter with the toasted walnuts and finely chopped parsley. Serve as a filling vegetarian main on its own or with fresh whole-grain sourdough bread.
-
-## Tips
-
-- Wear thin rubber gloves when peeling and cutting beetroot so it doesn't stain your hands.
-- Goat cheese or creamy feta also work in place of the sheep's curd cheese; for a more substantial meal, serve with cooked lentils or buckwheat.
+9. Wear thin rubber gloves when peeling and cutting beetroot so it doesn't stain your hands.
+10. Goat cheese or creamy feta also work in place of the sheep's curd cheese; for a more substantial meal, serve with cooked lentils or buckwheat.

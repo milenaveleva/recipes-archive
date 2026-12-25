@@ -232,8 +232,5 @@ createdAt: "2026-11-14"
 6. **Tossing and serving:** When the pasta is almost done, ladle 1–1.5 ladlefuls of starchy pasta water into the spring onion base. Add the olive oil too and swirl the pan in circular motions until a silky, glossy emulsion forms.
 7. Using tongs, transfer the cooked spaghetti directly into the pan with the sauce. Toss vigorously for 1–2 minutes over higher heat so the sauce coats the strands perfectly. If needed, add a little more cooking water.
 8. Remove the pan from the heat and toss in the finely grated Parmesan, the fresh organic lemon zest and the reserved dark green spring onion rings. Season with freshly ground pepper to taste and serve immediately, sprinkled with extra Parmesan.
-
-## Tips
-
-- The combination of starchy pasta water and olive oil creates the pasta's irresistible creamy sauce without any cream.
-- The freshness of the lemon zest wonderfully balances the sweetness of the caramelised onion and the richness of the olive oil.
+9. The combination of starchy pasta water and olive oil creates the pasta's irresistible creamy sauce without any cream.
+10. The freshness of the lemon zest wonderfully balances the sweetness of the caramelised onion and the richness of the olive oil.

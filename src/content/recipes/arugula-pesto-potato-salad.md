@@ -310,7 +310,4 @@ updatedAt: "2026-12-22"
 4. Meanwhile, pulse the basil, arugula, garlic, honey, lemon zest, lemon juice and salt in a food processor to a slightly textured pesto, adding ice water to loosen. Adjust the lemon and salt to taste.
 5. Let the potatoes cool for 10–15 minutes until just warm, then tip them into a large bowl with the radishes, cucumber, spring onions and arugula.
 6. Pour over the pesto, toss gently and serve straight away.
-
-## Tips
-
-- Make the pesto ahead and toss everything together once the potatoes come out of the oven; the salad is best eaten freshly mixed.
+7. Make the pesto ahead and toss everything together once the potatoes come out of the oven; the salad is best eaten freshly mixed.

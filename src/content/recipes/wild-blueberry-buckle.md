@@ -289,7 +289,4 @@ updatedAt: "2026-12-22"
 5. Fold in the blueberries gently, pour the batter into the tin and scatter the streusel evenly over the top.
 6. Bake for 45–50 minutes, until a skewer pushed into the middle comes out clean.
 7. Leave in the tin for 5 minutes, then release the sides and cool on a rack. It is at its best the day it is baked.
-
-## Tips
-
-- Light coconut milk can replace the almond milk.
+8. Light coconut milk can replace the almond milk.

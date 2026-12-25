@@ -186,8 +186,5 @@ createdAt: "2026-12-22"
 1. Quarter the cabbage and remove the core. Slice it into thin strips, then squeeze it well with your hands so it softens a little. Finely chop the parsley.
 2. In a small bowl, mix the vinegar, oil and honey until the honey has fully dissolved. Season with salt and pepper, then add the chopped parsley.
 3. In a large salad bowl, toss the sliced cabbage with the grated horseradish and the dressing. Leave in the fridge for at least 2 hours before serving so the flavours can meld. Stir again before eating.
-
-## Tips
-
-- For an even more intense flavour, use freshly grated horseradish instead of jarred.
-- The salad is even better the next day, so it is worth making ahead.
+4. For an even more intense flavour, use freshly grated horseradish instead of jarred.
+5. The salad is even better the next day, so it is worth making ahead.

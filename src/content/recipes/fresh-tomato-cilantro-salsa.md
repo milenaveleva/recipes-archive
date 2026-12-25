@@ -182,7 +182,4 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Put everything in a mixing bowl and stir well. Let it stand for a few minutes so the flavours mingle before serving.
-
-## Tips
-
-- Half a jalapeño can replace the serrano for milder heat.
+2. Half a jalapeño can replace the serrano for milder heat.

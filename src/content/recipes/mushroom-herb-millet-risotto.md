@@ -236,7 +236,4 @@ updatedAt: "2026-12-22"
 2. Cook the onion and mushrooms in a large nonstick pot over medium-high heat for 3–5 minutes until soft, then add the garlic for another 2–3 minutes and turn the heat down to medium-low.
 3. Stir in the millet, paprika, thyme, oregano and about a third of the broth. Cook for 17–20 minutes, stirring every few minutes and ladling in more broth whenever the pot looks dry, until the millet is tender and creamy.
 4. Stir in the parsley and the salt (if using) and serve hot.
-
-## Tips
-
-- Basil can replace some or all of the parsley.
+5. Basil can replace some or all of the parsley.

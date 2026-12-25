@@ -229,7 +229,4 @@ createdAt: "2026-12-22"
 2. Roast at 200–205 °C for 20–25 minutes.
 3. Take the dish out, grate the mozzarella over the top on the coarse side of a grater (or tear it over), then return it to the oven for another 10–15 minutes, until the cheese has melted and turned golden.
 4. Divide into portions, sprinkle with roughly chopped fresh basil and serve.
-
-## Tips
-
-- Drizzle with a little extra virgin olive oil or balsamic glaze to serve.
+5. Drizzle with a little extra virgin olive oil or balsamic glaze to serve.

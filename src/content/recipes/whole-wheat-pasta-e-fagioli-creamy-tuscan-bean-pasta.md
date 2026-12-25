@@ -268,8 +268,5 @@ createdAt: "2026-11-14"
 4. Stir in the mashed and whole white beans, then pour in the warm vegetable broth. Season with salt and freshly ground black pepper. Bring to a boil, then add the dry pasta.
 5. Cook over medium heat, stirring often like a risotto, for 12–14 minutes (whole-wheat pasta takes a little longer) until the pasta is al dente and the starch forms a creamy sauce with the bean puree. If it gets too thick, add a little more broth or water.
 6. **Serving:** Remove from the heat, stir in half of the freshly grated Parmesan, drizzle with a little more extra virgin olive oil, then sprinkle with the remaining Parmesan and rosemary and serve immediately, hot.
-
-## Tips
-
-- Mashing half the beans is the secret of the especially creamy sauce without adding any cream or extra fat.
-- It is best with short tube pasta (chifferi, ditalini or conchiglie), because these shapes trap the bean sauce perfectly.
+7. Mashing half the beans is the secret of the especially creamy sauce without adding any cream or extra fat.
+8. It is best with short tube pasta (chifferi, ditalini or conchiglie), because these shapes trap the bean sauce perfectly.

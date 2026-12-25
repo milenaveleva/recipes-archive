@@ -289,8 +289,5 @@ createdAt: "2026-12-22"
 6. Pour in the chopped tomatoes and the coconut milk and stir in the drained chickpeas. Season with the salt, stir well and bring to the boil.
 7. Add the chopped kale gradually, folding it into the hot curry (the leaves wilt quickly in the sauce). Lower the heat, cover and simmer for 10–12 minutes, until the kale is tender but still bright green and the sauce has thickened.
 8. Turn off the heat and squeeze the fresh lime juice into the hot curry. Spoon steaming basmati rice onto plates, top with the kale and chickpea curry and scatter generously with fresh coriander.
-
-## Tips
-
-- Cut out the tougher kale stalks and use only the curly leaves, as they are the most tender in the curry.
-- The dish is fully vegan and gluten-free. For extra heat, fry a sliced green chilli with the ginger.
+9. Cut out the tougher kale stalks and use only the curly leaves, as they are the most tender in the curry.
+10. The dish is fully vegan and gluten-free. For extra heat, fry a sliced green chilli with the ginger.

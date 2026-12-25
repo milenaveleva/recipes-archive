@@ -198,7 +198,4 @@ updatedAt: "2026-12-22"
 1. Shave the zucchini lengthwise into wide ribbons with a vegetable peeler.
 2. Mash the avocado with the lemon juice and salt until smooth, then stir in the carrot, bell pepper, cucumber and cilantro.
 3. Spread the filling over the ribbons, roll each one up, and serve straight away.
-
-## Tips
-
-- Spread the filling on homemade red lentil tortillas instead, roll them up and slice into pinwheels.
+4. Spread the filling on homemade red lentil tortillas instead, roll them up and slice into pinwheels.

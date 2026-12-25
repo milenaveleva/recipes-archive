@@ -301,8 +301,5 @@ createdAt: "2026-12-22"
 5. Bring to the boil, then turn the heat down low. Cover and simmer for 20–25 minutes, stirring now and then, until the lentils are silky and creamy and the sprouts are tender but still hold their shape. If it gets too thick, add a little more broth or water.
 6. Meanwhile, cook the brown basmati rice in twice its volume of lightly salted water until tender, then let it rest covered for a few minutes.
 7. Take the thick, fragrant dahl off the heat and squeeze in the lime juice. Serve in deep bowls with the warm rice, scattered with roughly chopped coriander.
-
-## Tips
-
-- Searing the sprouts first gives them a sweet, nutty caramelised edge that contrasts beautifully with the creamy, spiced lentils.
-- For more heat, fry half a finely chopped fresh chilli with the garlic, or add a pinch of chilli flakes.
+8. Searing the sprouts first gives them a sweet, nutty caramelised edge that contrasts beautifully with the creamy, spiced lentils.
+9. For more heat, fry half a finely chopped fresh chilli with the garlic, or add a pinch of chilli flakes.

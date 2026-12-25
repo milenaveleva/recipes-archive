@@ -231,7 +231,4 @@ createdAt: "2026-12-22"
 5. Toss the drained hot tagliatelle straight into the celeriac pan. Add about 100 ml of the pasta water and toss vigorously so the olive oil and starchy water form a silky, glossy emulsion on the pasta.
 6. Take the pan off the heat and stir in two thirds of the grated Parmesan. Season to taste with salt and freshly ground black pepper.
 7. Serve the warm pasta in deep plates, topped with the chopped toasted hazelnuts, the remaining Parmesan and a few fresh thyme leaves.
-
-## Tips
-
-- The pasta water is key in Italian pasta dishes: its starch turns the olive oil into a smooth, creamy sauce without any cream.
+8. The pasta water is key in Italian pasta dishes: its starch turns the olive oil into a smooth, creamy sauce without any cream.

@@ -210,8 +210,5 @@ createdAt: "2026-12-22"
 3. Heat the remaining olive oil in a large frying pan. Add the grated potato and spread it into one large, even cake. Press it down gently with a spatula so it holds together, tidy the edges, then fry over medium heat for 8–10 minutes until the underside is golden and crisp.
 4. Carefully turn the rösti over (add a little more oil if needed) and fry the other side for another 8–10 minutes, so the potato cooks through and the cake stays in one piece.
 5. Slide the crisp rösti onto a plate, spread it generously with the cold sour cream and lay the smoked salmon slices on top. Garnish with thin half-rings of red onion and fresh dill, then serve warm, drizzled with fresh lemon juice.
-
-## Tips
-
-- The secret of a really crisp rösti is squeezing the potato thoroughly: the drier the grated potato, the crisper the crust.
-- To turn it, slide the rösti onto a large flat plate, put the pan upside down over it and flip it back in one confident move.
+6. The secret of a really crisp rösti is squeezing the potato thoroughly: the drier the grated potato, the crisper the crust.
+7. To turn it, slide the rösti onto a large flat plate, put the pan upside down over it and flip it back in one confident move.

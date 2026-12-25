@@ -180,9 +180,6 @@ createdAt: "2026-12-22"
 2. Preheat the oven to 180 °C. Line a baking tray with baking paper.
 3. Let the rested dough come to room temperature. Then roll it out on a lightly floured surface to 3–4 mm thick. Cut out the shapes you like and place them on the lined tray. Bake in the preheated oven for 8 minutes.
 4. Brush the gingerbread with beaten egg straight after baking so it turns glossy. Lay the brushed biscuits on a hard surface and leave them for at least a day so they do not warp.
-
-## Tips
-
-- Use a dark, Dutch-process cocoa powder.
-- You can mix the dough with a wooden spoon or in a stand mixer.
-- The dough keeps in the fridge for up to a week.
+5. Use a dark, Dutch-process cocoa powder.
+6. You can mix the dough with a wooden spoon or in a stand mixer.
+7. The dough keeps in the fridge for up to a week.

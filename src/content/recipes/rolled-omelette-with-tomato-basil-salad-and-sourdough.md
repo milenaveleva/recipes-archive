@@ -194,7 +194,4 @@ createdAt: "2026-12-22"
 1. Slice the tomatoes into thin half-moons, then mix them in a small bowl with the finely chopped basil, salt and pepper.
 2. Beat the eggs in a medium bowl and season with salt and pepper. Heat the oil in a frying pan (about 18 cm across), pour in the eggs and stir over low-medium heat until most of the omelette has set. Then turn the heat to the lowest setting and wait until the surface is glossy but no longer runny. Roll up the finished omelette and slide it onto a plate.
 3. Serve with fresh sourdough bread and the tomato and basil salad.
-
-## Tips
-
-- For a richer flavour, sprinkle a little grated Parmesan on top.
+4. For a richer flavour, sprinkle a little grated Parmesan on top.

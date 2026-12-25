@@ -235,7 +235,4 @@ createdAt: "2026-11-22"
 3. Finely grate the lemon zest and squeeze out the juice. Pour the lemon juice into the pan and add about 3 tablespoons of the pasta cooking water. Then toss in the cooked pasta and the grated lemon zest.
 4. Sprinkle the grated Parmesan over the hot pasta. Add the chopped basil and season with salt and pepper to taste.
 5. To serve, sprinkle the pasta with larger shavings of pecorino and fresh arugula.
-
-## Tips
-
-- Use a good-quality, preferably organic lemon, as the zest is used in the dish.
+6. Use a good-quality, preferably organic lemon, as the zest is used in the dish.

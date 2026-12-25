@@ -217,7 +217,4 @@ createdAt: "2026-12-22"
 5. Chop the dark chocolate into small pieces and fold three quarters of it into the batter (keep the rest for the tops).
 6. Line a muffin tin with paper cases and spoon in the batter. Sprinkle the tops with the reserved chocolate and bake for 20 minutes.
 7. After baking, leave the muffins to cool in the open oven.
-
-## Tips
-
-- All the ingredients should be at room temperature, so take them out of the fridge at least an hour before baking.
+8. All the ingredients should be at room temperature, so take them out of the fridge at least an hour before baking.

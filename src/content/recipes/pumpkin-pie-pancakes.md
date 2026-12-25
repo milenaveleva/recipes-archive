@@ -246,7 +246,4 @@ updatedAt: "2026-12-22"
 3. In a bowl, whisk the oat flour, cinnamon, nutmeg and baking powder. Add the pumpkin mixture and the honey and stir to a thick but pourable batter, loosening it with a spoonful more almond milk if needed.
 4. Heat a non-stick pan over medium-high heat. Drop in a couple of spoonfuls of batter per pancake and cook for 2–3 minutes a side until browned. Repeat with the rest.
 5. Serve straight away, topped with the whipped cream, pecans and a drizzle of honey.
-
-## Tips
-
-- Leftover whipped coconut cream keeps in the fridge for a couple of days.
+6. Leftover whipped coconut cream keeps in the fridge for a couple of days.

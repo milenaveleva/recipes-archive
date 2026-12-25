@@ -309,8 +309,5 @@ createdAt: "2026-12-22"
 5. Mix the squeezed zucchini with the egg, the grated trappista cheese, the remaining 2 crushed garlic cloves, the breadcrumbs, a little fresh dill, salt and ground black pepper. Work together well and shape into 8 flattish patties.
 6. Heat the remaining sunflower oil in a pan and fry the zucchini fritters over medium heat for 3–4 minutes on each side until golden and crisp.
 7. Ladle the creamy dill squash stew into deep plates and top each with 2 crisp zucchini fritters. Garnish with fresh dill and, if you like, a spoonful of cold sour cream.
-
-## Tips
-
-- The secret of crisp fritters is squeezing the zucchini thoroughly: the drier the grated zucchini, the crisper the crust.
-- For a lighter stew, thicken it with Greek yogurt.
+8. The secret of crisp fritters is squeezing the zucchini thoroughly: the drier the grated zucchini, the crisper the crust.
+9. For a lighter stew, thicken it with Greek yogurt.

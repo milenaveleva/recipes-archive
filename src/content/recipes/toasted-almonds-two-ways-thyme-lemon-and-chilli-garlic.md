@@ -201,7 +201,4 @@ createdAt: "2026-12-22"
 
 1. For the thyme version, start toasting 200 g of the almonds in a dry frying pan. Add the picked thyme leaves, the grated lemon zest and the salt. Drizzle with the lemon juice and toast until golden.
 2. For the chilli version, heat the chilli oil in another frying pan. Add the sliced cayenne chillies and the sliced garlic and fry them. Finally add the remaining 200 g almonds and toast everything together until the almonds take on a good colour.
-
-## Tips
-
-- Toast the almonds over low to medium heat so they don't burn and turn evenly crisp.
+3. Toast the almonds over low to medium heat so they don't burn and turn evenly crisp.

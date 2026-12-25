@@ -209,7 +209,4 @@ createdAt: "2026-12-22"
 2. Make the dough: work the flour (300 g), the olive oil, the egg and the 30 g honey together into a crumbly mixture. Press two-thirds of the dough into the bottom of the tin.
 3. For the filling, mix the yogurt, the 90 g honey and the remaining flour (15 g). Pour it over the base. Toss the blueberries with the lemon juice and cornstarch, then spread them over the filling. Crumble the remaining third of the dough over the top.
 4. Bake for 50-55 minutes at 170-175 °C until the top is golden. Once cooled, cut into squares and serve.
-
-## Tips
-
-- Let the cake cool completely before serving so the filling sets nicely and slices easily.
+5. Let the cake cool completely before serving so the filling sets nicely and slices easily.

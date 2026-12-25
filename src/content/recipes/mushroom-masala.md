@@ -303,7 +303,4 @@ createdAt: "2026-11-29"
 4. Add the tomato and coconut mixture with the turmeric, chilli powder and coriander and stir until the oil starts to separate from the masala.
 5. Add the mushrooms, bell pepper and water, stir well, cover and simmer over low to medium heat for 15–20 minutes.
 6. Season with salt and serve, scattered with chopped coriander if you have it.
-
-## Tips
-
-- ½ cup tomato passata can replace the fresh tomatoes. Serve with brown rice or whole-wheat roti.
+7. ½ cup tomato passata can replace the fresh tomatoes. Serve with brown rice or whole-wheat roti.

@@ -261,6 +261,3 @@ createdAt: "2026-11-14"
 3. Finely chop the red onion and garlic. Dice the tomatoes into pieces about the size of a bean. Thinly slice the spring onions into rings.
 4. In a large bowl combine all the ingredients: the cooked legumes (lentils, beans, chickpeas), the chopped vegetables, the lemon juice and the olive oil. Season with cumin, fresh parsley, salt and pepper.
 5. Let the salad mature for at least 30 minutes at room temperature so the flavours come together well.
-
-## Tips
-

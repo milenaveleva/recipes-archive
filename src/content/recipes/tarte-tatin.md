@@ -201,7 +201,4 @@ createdAt: "2026-12-22"
 3. For the caramel, warm the remaining olive oil in an ovenproof frying pan, then gradually add the honey. Heat over a medium flame until it turns a nice amber colour. Take care not to let it burn or it will turn bitter.
 4. Arrange the apple quarters in the caramel and cook over a medium heat for about 10 minutes so the fruit softens slightly and takes on the caramel flavour. Sprinkle with the ground cinnamon.
 5. Preheat the oven to 180 °C. Roll the pastry out slightly larger than the pan and lay it over the apples. Tuck the edges in down the sides of the apples. Bake for about 20–25 minutes until the pastry is golden. Let it cool for a few minutes, then turn it out onto a plate in one confident movement.
-
-## Tips
-
-- Serve warm with a little plant-based crème fraîche.
+6. Serve warm with a little plant-based crème fraîche.

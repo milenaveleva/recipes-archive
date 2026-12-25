@@ -250,7 +250,4 @@ createdAt: "2026-12-22"
 6. Spread the drained white beans evenly over the bottom of a baking dish. Drizzle with half the garlic and paprika sauce and sprinkle with the remaining salt and pepper and half the chopped parsley.
 7. Lay the seared cod on the beans, skin side down, and spoon the rest of the thick sauce and garlic slices over the top.
 8. Bake for 10–12 minutes until the fish is cooked through, lightly browned on top and the beans have taken on the smoky flavours. Scatter with fresh parsley and serve hot with whole-grain bread.
-
-## Tips
-
-- Cod overcooks easily: take it out as soon as the flesh turns snow-white and separates into flakes, so it stays moist.
+9. Cod overcooks easily: take it out as soon as the flesh turns snow-white and separates into flakes, so it stays moist.

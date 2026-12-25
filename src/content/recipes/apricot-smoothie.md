@@ -160,7 +160,4 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Blend all the ingredients until smooth and serve at once.
-
-## Tips
-
-- Frozen banana or extra apricots can replace the mango, and coconut water the orange juice.
+2. Frozen banana or extra apricots can replace the mango, and coconut water the orange juice.

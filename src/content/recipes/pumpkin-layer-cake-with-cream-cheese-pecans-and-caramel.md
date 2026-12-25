@@ -342,7 +342,4 @@ createdAt: "2026-12-22"
 8. Cut both sponges in half horizontally. Spread the layers with the apricot spread and the frosting and stack them. Chill for at least an hour.
 9. For the caramel, heat 80 g honey with 4 tbsp water in a saucepan until it darkens. Add the cream and simmer until thickened. Pour over the cake while still warm.
 10. For the candied pumpkin, cut the reserved pumpkin into thin strips. Bring 50 ml water to the boil with 100 g honey, add the pumpkin and simmer for 5 minutes. Drain and use to decorate the cake.
-
-## Tips
-
-- Decorate with extra pecans or edible flowers for a more festive look.
+11. Decorate with extra pecans or edible flowers for a more festive look.

@@ -272,7 +272,4 @@ updatedAt: "2026-12-22"
 4. Divide the dough into pieces and roll each out 3–5 mm thick on a lightly floured surface. If it cracks, knead in a few drops of warm water.
 5. Cook the flatbreads in a hot non-stick skillet for 3–4 minutes per side until browned in spots.
 6. Serve the dip with the warm flatbreads and the cucumber wedges.
-
-## Tips
-
-- Mint can replace some or all of the parsley, and cayenne the chipotle.
+7. Mint can replace some or all of the parsley, and cayenne the chipotle.

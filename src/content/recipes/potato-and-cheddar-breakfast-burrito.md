@@ -208,7 +208,4 @@ createdAt: "2026-12-22"
 4. Fold in the two sides of each tortilla over the filling, then roll up tightly from the bottom edge.
 5. Put the burritos back in the pan, seam side down, and toast them in the dry pan over medium heat for 1–2 minutes on each side, until golden and crisp.
 6. Take the burritos out of the pan and serve straight away.
-
-## Tips
-
-- Serve with fresh salsa or plant-based sour cream for an even richer meal.
+7. Serve with fresh salsa or plant-based sour cream for an even richer meal.

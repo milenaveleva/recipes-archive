@@ -199,8 +199,5 @@ createdAt: "2026-12-22"
 2. About 10 minutes before taking the batter out of the fridge, preheat the oven to 180 °C and prepare 6 small ramekins of about 150 ml.
 3. When the resting time is up, take the batter out of the fridge. Divide the berries evenly between the ramekins, then pour the batter over them. Put the filled ramekins in the preheated oven and bake at 170-180 °C for 30-35 minutes.
 4. Take the clafoutis out of the oven and serve warm.
-
-## Tips
-
-- Any other fruit works in place of the berries; just cut it into small dice.
-- The clafoutis can also be baked in one larger dish (about 25 cm across) and divided into portions after baking.
+5. Any other fruit works in place of the berries; just cut it into small dice.
+6. The clafoutis can also be baked in one larger dish (about 25 cm across) and divided into portions after baking.

@@ -181,8 +181,5 @@ createdAt: "2026-11-14"
 2. Spread a third of the honey-salt paste over the bottom of a dish just large enough for the fish. Place the salmon fillet on it skin side down, cover with the fresh dill, then spread the remaining paste over the flesh.
 3. Cover tightly with plastic wrap and refrigerate to cure for 12-16 hours.
 4. After curing, rinse the salmon under cold running water and pat thoroughly dry. With a long, sharp knife, cut thin 2-3 mm slices, holding the knife at an angle. Serve with blini or toast.
-
-## Tips
-
-- When grating the lemon zest, make sure only the yellow part goes into the dish, because the white pith is bitter.
-- For a more authentic experience, serve the finished gravlax with a dill-mustard sauce.
+5. When grating the lemon zest, make sure only the yellow part goes into the dish, because the white pith is bitter.
+6. For a more authentic experience, serve the finished gravlax with a dill-mustard sauce.

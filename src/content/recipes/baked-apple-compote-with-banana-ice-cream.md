@@ -194,7 +194,4 @@ updatedAt: "2026-12-22"
 3. Toss the apples with the honey and lemon juice and spread them in one baking dish or several ramekins.
 4. Bake for 30–45 minutes until the apples are soft, then scatter the mulberries over and bake for 10 minutes more, until lightly browned.
 5. Let the compote stand for 10–15 minutes so the juices thicken, then serve warm with scoops of banana ice cream.
-
-## Tips
-
-- Unsweetened almond milk can loosen the banana ice cream instead of water.
+6. Unsweetened almond milk can loosen the banana ice cream instead of water.

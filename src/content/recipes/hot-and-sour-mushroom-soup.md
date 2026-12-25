@@ -283,8 +283,5 @@ createdAt: "2026-12-22"
 5. Whisk the soy sauce, both vinegars and the honey together, pour into the pan and let it bubble for a minute, then add the stock and some black pepper.
 6. Turn the heat down. Mix the cornstarch with the warm water, stir it into the soup and simmer for 3 minutes, then add the edamame and simmer for 6 minutes more.
 7. Add the tofu cubes for the last minute to warm through. Taste, adding more soy sauce, vinegar or chilli if needed, and serve topped with the reserved chilli slices.
-
-## Tips
-
-- Canned button mushrooms and bamboo shoots are easiest to find in Asian grocers.
-- Choose a vegetable stock made without onion or garlic.
+8. Canned button mushrooms and bamboo shoots are easiest to find in Asian grocers.
+9. Choose a vegetable stock made without onion or garlic.

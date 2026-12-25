@@ -174,7 +174,4 @@ createdAt: "2026-12-22"
 
 1. Put the green beans in lightly salted boiling water and cook uncovered just until they are still firm, crunchy and bright green. In Japan properly cooked green beans should keep their shape and not bend. Cool them straight away in cold water or over a bowl of ice so they keep their fresh green colour. Drain and cut into pieces about 4 cm long.
 2. In a bowl mix the miso paste, mirin and mustard, then add the grated lemon zest. Add the beans and toss thoroughly so the dressing coats them all over.
-
-## Tips
-
-- Sprinkle with a few sesame seeds when serving for an even more authentic touch.
+3. Sprinkle with a few sesame seeds when serving for an even more authentic touch.

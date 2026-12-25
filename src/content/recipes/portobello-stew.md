@@ -263,8 +263,5 @@ updatedAt: "2026-12-22"
 3. Add the garlic, carrots, potatoes, thyme and rosemary and stir. Pour in the water with the tomato paste, bring to a boil and simmer uncovered for 15–20 minutes, until the potatoes and carrots are tender.
 4. To thicken, stir the arrowroot into the cold water, pour it into the stew and simmer for 2–3 minutes more.
 5. Serve hot, sprinkled with parsley.
-
-## Tips
-
-- Portobellini (baby portobello) mushrooms work just as well.
-- A vegetable broth can replace the water for a richer stew.
+6. Portobellini (baby portobello) mushrooms work just as well.
+7. A vegetable broth can replace the water for a richer stew.

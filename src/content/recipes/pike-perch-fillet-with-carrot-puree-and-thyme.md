@@ -229,9 +229,6 @@ createdAt: "2026-12-22"
 4. Peel the carrots and cut them into large chunks. Put them into a saucepan with the vegetable broth, the 11 tablespoons of olive oil and 1 teaspoon of salt, and bring to the boil. Turn the heat down and cook until the carrots are completely tender and the liquid has reduced to a syrupy consistency.
 5. Blend everything thoroughly with a stick blender, then press it through a fine sieve into a clean pan for a perfectly silky texture.
 6. Season with more salt if needed, or thin it with a little warm vegetable broth if it is too thick.
-
-## Tips
-
-- You can use water for the purée in place of broth, but the broth gives a deeper flavour.
-- Serve on warmed plates so the fish and purée stay warm longer.
-- About half of the frying and basting oil stays in the pan, so half is counted.
+7. You can use water for the purée in place of broth, but the broth gives a deeper flavour.
+8. Serve on warmed plates so the fish and purée stay warm longer.
+9. About half of the frying and basting oil stays in the pan, so half is counted.

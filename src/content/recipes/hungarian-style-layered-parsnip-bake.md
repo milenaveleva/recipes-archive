@@ -279,8 +279,5 @@ createdAt: "2026-11-14"
 6. Drizzle over a third of the plant-based sour cream and egg mixture, then sprinkle with a third of the grated Trappist cheese. Repeat the layering with the remaining vegetables and onion, and finish the top with the remaining custard, a drizzle of the remaining olive oil and plenty of grated cheese.
 7. **Baking and serving:** Place the dish in an oven preheated to 190 °C and bake on top and bottom heat for 35-40 minutes, until the cheese layer is golden and crisp on top and the vegetables are juicy and tender.
 8. Take it out of the oven and let the parsnip bake rest for at least 10 minutes so the custard sets and the slices serve nicely. Sprinkle with finely chopped fresh parsley before serving.
-
-## Tips
-
-- The natural sweetness of parsnip caramelises beautifully during baking; the paprika and the acidity of the plant-based sour cream strike a perfect balance with it.
-- It goes excellently with a fresh, crunchy pickled sweet pepper or sour pickled cucumber, which makes the homely flavour experience even more complete.
+9. The natural sweetness of parsnip caramelises beautifully during baking; the paprika and the acidity of the plant-based sour cream strike a perfect balance with it.
+10. It goes excellently with a fresh, crunchy pickled sweet pepper or sour pickled cucumber, which makes the homely flavour experience even more complete.

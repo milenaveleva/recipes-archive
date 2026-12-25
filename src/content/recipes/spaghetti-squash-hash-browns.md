@@ -155,8 +155,5 @@ updatedAt: "2026-12-22"
 4. Scrape the flesh into strands with a fork, put them in a bowl and mix in the herbs.
 5. Shape the mixture into patties and press each one between kitchen towels to squeeze out as much liquid as you can.
 6. Brown the patties in a non-stick pan over medium-high heat for 5–6 minutes per side. Serve hot, scattered with green onions.
-
-## Tips
-
-- Thyme works in place of rosemary, and parsley in place of green onions.
-- Chopped tomato or a fresh salsa goes well on top.
+7. Thyme works in place of rosemary, and parsley in place of green onions.
+8. Chopped tomato or a fresh salsa goes well on top.

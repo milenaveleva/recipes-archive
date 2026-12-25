@@ -284,7 +284,4 @@ updatedAt: "2026-12-22"
 7. Pour into a saucepan and cook over medium-high heat, stirring often, until very thick.
 8. Let it cool a little, spread it into the tart shell and refrigerate for at least 3 hours to set.
 9. Top with berries just before serving.
-
-## Tips
-
-- Blackberries and blueberries work as well as raspberries, alone or mixed.
+10. Blackberries and blueberries work as well as raspberries, alone or mixed.

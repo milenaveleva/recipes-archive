@@ -155,7 +155,4 @@ createdAt: "2026-12-22"
 2. Put all the ingredients in the bowl: the egg yolks, coconut milk, tapioca starch, honey and vanilla seeds. Whisk by hand for about 2–3 minutes until frothy and thickened.
 3. Take the pudding off the heat and leave it to cool for at least 20 minutes.
 4. Spoon the pudding into glasses and chill for another 15 minutes until completely cold. Serve with a spoonful of quark or fresh seasonal fruit.
-
-## Tips
-
-- For an even creamier finish, top with fresh berries or desiccated coconut before serving.
+5. For an even creamier finish, top with fresh berries or desiccated coconut before serving.

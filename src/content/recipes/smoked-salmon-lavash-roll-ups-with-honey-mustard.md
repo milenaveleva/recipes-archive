@@ -183,7 +183,4 @@ createdAt: "2026-12-22"
 3. Arrange the smoked salmon slices over the spread and scatter with the baby spinach leaves.
 4. Roll up tightly like a pancake, then cut with a sharp knife into slices about 1.5 cm wide.
 5. Serve straight away, or chill until serving.
-
-## Tips
-
-- For something extra special, sprinkle a little fresh dill over the cream cheese.
+6. For something extra special, sprinkle a little fresh dill over the cream cheese.

@@ -254,7 +254,4 @@ createdAt: "2026-12-22"
 3. Add the remaining oil to the pan with the potato and the water, cover with the lid slightly open and cook for 5–8 minutes until the potato starts to soften, lowering the heat if it bubbles hard and adding a splash more water if the pan dries out.
 4. Uncover, add the ½ tsp salt, some pepper, the paprika, cumin, turmeric and thyme, and cook for 2–3 minutes more, stirring often, until the potato is tender.
 5. Stir in the spinach and spring onion greens, crumble the tofu back into the pan, add the tamari and cook for 1–2 minutes until the spinach has wilted and everything is hot.
-
-## Tips
-
-- A drizzle of garlic-infused olive oil at the end adds garlic flavour.
+6. A drizzle of garlic-infused olive oil at the end adds garlic flavour.

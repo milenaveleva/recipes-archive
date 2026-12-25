@@ -269,7 +269,4 @@ createdAt: "2026-12-22"
 4. Heat oil in a frying pan and lay the fish in skin side down. For the first few seconds press it down with your fingers so it does not curl up. Fry until the skin is golden brown and crisp.
 5. Turn the fillets over and add the olive oil to the pan. Cook for about 1 more minute (depending on the thickness of the fillet), basting the fish with the hot oil. When it is done, take it out of the pan.
 6. Place the fish in the middle of the plate. Enrich the sauce with the finger lime pearls and pour it around the fish. Garnish with rice crisps (rice paper fried in hot oil) and herb oil if you like.
-
-## Tips
-
-- For the herb oil, blend 30 g fresh herbs (such as coriander) with 100 ml oil and a pinch of salt, then strain.
+7. For the herb oil, blend 30 g fresh herbs (such as coriander) with 100 ml oil and a pinch of salt, then strain.

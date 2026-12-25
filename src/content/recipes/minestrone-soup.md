@@ -293,7 +293,4 @@ createdAt: "2026-11-14"
 3. Add the celery, carrot and onion to the hot oil and fry over high heat for about five minutes until the vegetables start to take on colour. Add the crushed garlic and fry for another minute. Then add the canned chopped tomatoes, the finely chopped basil and parsley, the potatoes and the fennel. Stir in the cooked beans and chickpeas as well.
 4. Season with salt and pepper, then pour in the vegetable broth. Cover and simmer over low heat for about an hour. If the soup becomes too thick, add a little more water. For the last 10-12 minutes, add the dry whole-wheat small pasta and the chopped kale. Top up the liquid if needed.
 5. Serve with freshly grated Grana Padano and a drizzle of olive oil.
-
-## Tips
-
-- The soup is even better if you top it with a little fresh pesto when serving.
+6. The soup is even better if you top it with a little fresh pesto when serving.

@@ -251,7 +251,4 @@ createdAt: "2026-12-22"
 3. Meanwhile fry the shiitake in the remaining olive oil in a frying pan. Leave small caps whole and halve larger ones. Season with salt and pepper and sprinkle with the caraway seeds. Set aside for serving.
 4. After 30 minutes remove the thyme sprigs. Blend the soup with a stick blender until completely smooth. Pour in the plant cream, but do not boil it any more. If it is too thick, thin it with a little unsweetened oat milk. Taste and season with salt and pepper as needed.
 5. Serve the soup garnished with the fried shiitake and fresh radish sprouts.
-
-## Tips
-
-- For an even silkier texture, pass the soup through a fine sieve after blending.
+6. For an even silkier texture, pass the soup through a fine sieve after blending.

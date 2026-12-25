@@ -202,7 +202,4 @@ createdAt: "2026-12-22"
 2. Meanwhile cut the zucchini into rounds about 0.5 cm thick. Put them in a bowl, salt them and leave for 10-15 minutes to release their juice. Pour off the excess water, sprinkle with the dried rosemary and toss.
 3. Towards the end of the rising time, preheat the oven to 180-185°C. Line a baking tray (about 30x40 cm) with baking paper. Turn the risen dough onto the tray and press it out with your fingers so it is at least 2 cm thick. Spread the rosemary zucchini slices evenly on top. Bake for 35-40 minutes.
 4. Take the focaccia out of the oven and leave it to cool in the tray for at least 30 minutes. Serve sliced.
-
-## Tips
-
-- The focaccia is even better drizzled with a little extra virgin olive oil just before serving.
+5. The focaccia is even better drizzled with a little extra virgin olive oil just before serving.

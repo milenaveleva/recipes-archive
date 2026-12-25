@@ -269,7 +269,4 @@ createdAt: "2026-11-22"
 4. **Making the sauce:** Make the creamy sauce: in a blender or tall container, combine the cooked white beans, lemon juice, 2 tablespoons of olive oil, nutritional yeast, onion granules, vegetable broth, salt and pepper. Add the peeled garlic too, then blend with a stick blender until completely smooth.
 5. **Assembly and serving:** In a large frying pan, heat 2 tablespoons of olive oil over medium heat. Add the chopped onion and the broccoli stem and fry for 2-3 minutes. Add the cooked pasta and the broccoli florets and fry for another 3-4 minutes. Finally pour in the prepared sauce, lower the heat and, tossing thoroughly, cook for 4-5 more minutes, until the sauce coats the pasta creamily.
 6. Divide the finished dish between plates, sprinkle with the pine nuts and serve warm.
-
-## Tips
-
-- When serving, you can drizzle over a little fresh lemon juice and garnish with fresh basil leaves for an even fresher taste.
+7. When serving, you can drizzle over a little fresh lemon juice and garnish with fresh basil leaves for an even fresher taste.

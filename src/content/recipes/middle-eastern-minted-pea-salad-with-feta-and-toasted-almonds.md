@@ -276,8 +276,5 @@ createdAt: "2026-12-22"
 4. In a small bowl, whisk the olive oil with the freshly squeezed lemon juice, the crushed garlic, the ground cumin, the salt and the freshly ground black pepper until smooth.
 5. In a large mixing bowl, toss the blanched peas with the diced cucumber, red onion, mint and parsley. Pour over the spiced lemon and olive oil dressing and mix well.
 6. Pile the salad onto a platter or plates, crumble the creamy feta over the top and scatter with the crisp toasted almonds. Serve straight away with warm toasted pita.
-
-## Tips
-
-- The ice bath is key when blanching the peas: it keeps them emerald green and crisp-sweet.
-- For a heartier salad, cut the pitas into triangles and bake them in the oven until golden to serve as pita chips alongside.
+7. The ice bath is key when blanching the peas: it keeps them emerald green and crisp-sweet.
+8. For a heartier salad, cut the pitas into triangles and bake them in the oven until golden to serve as pita chips alongside.

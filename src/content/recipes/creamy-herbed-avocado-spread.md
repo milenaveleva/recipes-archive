@@ -206,7 +206,4 @@ createdAt: "2026-12-22"
 1. Halve the avocados, remove the stones and scoop the flesh into a tall container. Add the Greek yogurt and blend with a stick blender until completely smooth and creamy.
 2. Peel the red onion, dice it very finely and add it to the avocado mixture. Peel the garlic and press it into the bowl. Add the lemon juice and the finely chopped fresh herbs (basil and parsley).
 3. Mix everything well and season with salt and freshly ground black pepper to taste. Serve with fresh toast or vegetable sticks.
-
-## Tips
-
-- If you like it spicy, add a little chopped chilli or cayenne pepper.
+4. If you like it spicy, add a little chopped chilli or cayenne pepper.

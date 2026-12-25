@@ -240,8 +240,5 @@ createdAt: "2026-12-22"
 4. Add the remaining olive oil to the same pan, then add the flaked almonds. Stir over medium heat for 2–3 minutes, until the almonds are golden. Take care not to burn them.
 5. Take the pan off the heat and squeeze in the juice of half the lemon, which makes the hot almond oil sizzle. Stir in half of the finely chopped parsley.
 6. Spoon the hot almond oil generously over the fried trout, sprinkle with the remaining parsley and serve with the rest of the lemon cut into wedges. Fresh whole-wheat bread or boiled potatoes go perfectly with it.
-
-## Tips
-
-- The key to crisp skin is making sure it is completely dry before dusting the fish in flour.
-- Watch the almonds as they toast: if they get too dark they turn bitter, so squeeze in the lemon juice as soon as they are golden.
+7. The key to crisp skin is making sure it is completely dry before dusting the fish in flour.
+8. Watch the almonds as they toast: if they get too dark they turn bitter, so squeeze in the lemon juice as soon as they are golden.

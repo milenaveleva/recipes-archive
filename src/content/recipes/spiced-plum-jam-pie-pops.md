@@ -219,7 +219,4 @@ createdAt: "2026-12-22"
 3. Grind or crush the cloves and star anise in a mortar and mix thoroughly into the plum jam.
 4. Roll the rested dough out thinly and cut 6 cm rounds (or other shapes). Cut a small decorative shape out of the centre of half the rounds. Lay a stick on each whole round so its end reaches the centre, pressing it gently into the dough. Put a generous teaspoon of spiced jam in the middle and cover with a cut-out round. Press the edges firmly with a fork for a decorative border. Place the pies on a lined baking tray, brush with the oat milk mixed with the remaining honey.
 5. Bake for 15–20 minutes in an oven preheated to 200 °C. Leave to cool on the tray.
-
-## Tips
-
-- You will need 6 skewers cut in half. Use different cutters for the centre, such as stars or hearts, to suit the occasion.
+6. You will need 6 skewers cut in half. Use different cutters for the centre, such as stars or hearts, to suit the occasion.

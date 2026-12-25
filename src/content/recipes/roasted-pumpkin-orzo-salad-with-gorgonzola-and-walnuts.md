@@ -258,8 +258,5 @@ createdAt: "2026-12-22"
 4. Make the dressing in a small bowl: whisk the remaining 1½ tablespoons of olive oil with the balsamic vinegar, honey and a pinch of salt and pepper until smooth.
 5. In a large salad bowl, combine the warm orzo, the roasted pumpkin and onion and the fresh spinach leaves. Drizzle with the honey-balsamic dressing and toss gently so the spinach wilts slightly from the warmth.
 6. To serve, crumble the creamy gorgonzola over the salad and sprinkle with the toasted walnuts. Serve lukewarm or at room temperature as a main course.
-
-## Tips
-
-- For a milder flavour, use goat's cheese or feta instead of gorgonzola.
-- The salad also makes an excellent packed lunch the next day; the flavours meld even more in the fridge.
+7. For a milder flavour, use goat's cheese or feta instead of gorgonzola.
+8. The salad also makes an excellent packed lunch the next day; the flavours meld even more in the fridge.

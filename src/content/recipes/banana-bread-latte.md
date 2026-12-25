@@ -205,8 +205,5 @@ createdAt: "2026-12-22"
 4. Put as much syrup in the bottom of each glass as you like for sweetness (about 2 tablespoons).
 5. Brew 1 or 2 espressos into each glass, then pour over the warm, frothed oat milk.
 6. Garnish the foam with a little ground cinnamon. Enjoy a cosy coffee break!
-
-## Tips
-
-- The riper and browner the banana, the deeper and more caramel-like the syrup. The leftover syrup keeps for days in a sealed jar in the fridge and is great in porridge or bakes too.
-- The recipe makes about five times more syrup than two lattes need; only a fifth of it is counted in the nutrition.
+7. The riper and browner the banana, the deeper and more caramel-like the syrup. The leftover syrup keeps for days in a sealed jar in the fridge and is great in porridge or bakes too.
+8. The recipe makes about five times more syrup than two lattes need; only a fifth of it is counted in the nutrition.

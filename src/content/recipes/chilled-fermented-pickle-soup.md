@@ -230,8 +230,5 @@ createdAt: "2026-12-22"
 4. Cut the sourdough into small cubes. Heat a little olive oil in a pan and fry the bread cubes over a medium heat until golden and crisp.
 5. Chill the soup well before serving (at least 30 minutes).
 6. Ladle the soup into bowls and top with the reserved diced cucumber, the remaining dill, the warm croutons and a few drops of olive oil.
-
-## Tips
-
-- The soup is even more refreshing chilled for 1–2 hours before serving, or with an ice cube or two in each bowl.
-- Made with lactose-free Greek yogurt it suits lactose-intolerant diners too.
+7. The soup is even more refreshing chilled for 1–2 hours before serving, or with an ice cube or two in each bowl.
+8. Made with lactose-free Greek yogurt it suits lactose-intolerant diners too.

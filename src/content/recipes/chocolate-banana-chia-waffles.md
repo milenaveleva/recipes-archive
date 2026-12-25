@@ -214,7 +214,4 @@ createdAt: "2026-12-22"
 1. Mash the banana thoroughly with a fork. Melt the dark chocolate with the olive oil over a bain-marie or in the microwave.
 2. Mix the mashed banana with the melted chocolate, then add the eggs, hazelnut butter, chia seeds and baking powder. Work into an even batter and leave to rest for 10 minutes so the chia seeds swell.
 3. Preheat the waffle iron. Cook the waffles for about 10 minutes until cooked through. Serve with fresh (or thawed) berries and a spoonful of plant-based sour cream.
-
-## Tips
-
-- For a richer treat, add an extra spoonful of hazelnut butter.
+4. For a richer treat, add an extra spoonful of hazelnut butter.

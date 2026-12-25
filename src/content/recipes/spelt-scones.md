@@ -207,8 +207,5 @@ createdAt: "2026-12-22"
 2. In another bowl beat the oat milk with the egg, then pour it into the dry ingredients. Knead into a compact dough, then knead briefly on a floured board. Roll the dough out about 1.5 cm thick and cut out 5 cm rounds with a glass.
 3. Place the rounds on a baking tray lined with baking paper, brush the tops with beaten egg and bake at 200 °C for about 10 minutes, until golden brown.
 4. Serve with the fruit spread and the plant-based sour cream.
-
-## Tips
-
-- Scones are best served while still warm.
-- Do not knead the dough for too long, or the scones will be hard after baking.
+5. Scones are best served while still warm.
+6. Do not knead the dough for too long, or the scones will be hard after baking.

@@ -209,8 +209,5 @@ createdAt: "2026-12-22"
 3. Add the oats, flaxseed, hemp seeds, cinnamon and salt and stir hard with a fork until every oat is coated; if it seems dry, knead it with your hands. Fold in the pumpkin seeds and cranberries.
 4. With damp hands, press the mixture firmly and evenly into the tin, rinsing your hands whenever it starts to stick.
 5. Bake for 30 minutes, until golden at the edges. Cool in the tin for 10 minutes, lift out by the paper and cut into 12 bars, then let them cool completely before eating, as they are soft while warm.
-
-## Tips
-
-- For a peanut and ginger version, swap the pumpkin seeds and cranberries for 35 g chopped salted peanuts and 40 g diced crystallised ginger.
-- No square tin? Shape the mixture into a 23 cm square on a lined baking tray.
+6. For a peanut and ginger version, swap the pumpkin seeds and cranberries for 35 g chopped salted peanuts and 40 g diced crystallised ginger.
+7. No square tin? Shape the mixture into a 23 cm square on a lined baking tray.

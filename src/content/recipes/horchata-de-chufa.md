@@ -145,7 +145,4 @@ updatedAt: "2026-12-22"
 2. Blend them with the measured water, cinnamon and dates, if using, for 3–4 minutes until very smooth.
 3. Strain through a nut-milk bag, squeezing well.
 4. Drink straight away or keep in a sealed bottle in the fridge for 2–3 days.
-
-## Tips
-
-- Sesame seeds can be used instead of tiger nuts.
+5. Sesame seeds can be used instead of tiger nuts.

@@ -244,7 +244,4 @@ createdAt: "2026-12-22"
 3. Put the eggs in water and boil for exactly 5 minutes from when it comes to the boil (so the yolks stay soft). Pour off the hot water, cool them in cold water and peel.
 4. Cook the udon noodles according to the packet instructions, timing them to be ready with the soup. Divide the noodles between bowls.
 5. Add the fresh spinach to the soup and let it just wilt; season with salt if needed. Serve straight away: ladle the soup over the noodles, top with the halved eggs and sprinkle with the reserved spring onion and the sesame seeds.
-
-## Tips
-
-- For a more filling bowl, add some diced tofu.
+6. For a more filling bowl, add some diced tofu.

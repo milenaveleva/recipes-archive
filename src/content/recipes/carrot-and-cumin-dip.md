@@ -159,7 +159,4 @@ createdAt: "2026-12-22"
 1. Boil the carrots in a large pan of salted water for about 30 minutes, until completely tender, then drain.
 2. Tip them into a food processor with the oil and cumin and blend until smooth.
 3. Season with salt and pepper and serve with rice crackers and raw vegetable sticks such as cucumber and green pepper.
-
-## Tips
-
-- It keeps for two days in a sealed container in the fridge.
+4. It keeps for two days in a sealed container in the fridge.

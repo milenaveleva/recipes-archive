@@ -263,8 +263,5 @@ createdAt: "2026-12-22"
 4. Meanwhile drop the tagliatelle into the rapidly boiling water and cook until al dente (1 minute less than the time on the packet). Before draining, scoop out and set aside 150–200 ml of the starchy cooking water.
 5. Put the drained hot tagliatelle straight into the mushroom pan. Add the remaining olive oil, half of the grated Parmesan and about 100 ml of the reserved cooking water. Over medium heat, shake and toss the pasta quickly for 1–2 minutes, until the oil, starchy water and Parmesan form a silky, creamy emulsion on the strands.
 6. Take it off the heat and toss in the finely chopped fresh parsley. Serve immediately in deep plates, sprinkled with the remaining Parmesan and a little more freshly ground black pepper.
-
-## Tips
-
-- Never wash wild mushrooms under running water: they soak up moisture and steam instead of browning in the pan. A soft brush or damp kitchen paper is enough to clean them.
-- The secret of the silky Italian sauce is tossing the starchy pasta water with the fat: constant shaking makes a perfectly creamy emulsion coat the tagliatelle without any cream.
+7. Never wash wild mushrooms under running water: they soak up moisture and steam instead of browning in the pan. A soft brush or damp kitchen paper is enough to clean them.
+8. The secret of the silky Italian sauce is tossing the starchy pasta water with the fat: constant shaking makes a perfectly creamy emulsion coat the tagliatelle without any cream.

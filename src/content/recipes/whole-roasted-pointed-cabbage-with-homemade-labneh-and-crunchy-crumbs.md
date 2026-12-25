@@ -225,8 +225,5 @@ createdAt: "2026-11-14"
 2. Halve the cabbages lengthwise and sprinkle with salt so it gets between the leaves; if the cabbages are large, cut them into quarters instead.
 3. Brush the cut surface with olive oil, season with pepper and place cut side up in a 140 °C oven for at least 1 hour, until the inside no longer feels hard when pierced with a sharp knife. Then turn the oven up to 200 °C so the cabbage caramelises slightly.
 4. Toast the seeds in the remaining olive oil, then the panko, and serve the roasted cabbage with the homemade labneh, the toasted seeds and soy sauce livened up with a few drops of lemon juice.
-
-## Tips
-
-- Any winter vegetable benefits from long roasting.
-- Labneh is a great accompaniment to sandwiches or any vegetarian dish.
+5. Any winter vegetable benefits from long roasting.
+6. Labneh is a great accompaniment to sandwiches or any vegetarian dish.

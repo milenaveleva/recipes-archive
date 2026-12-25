@@ -308,7 +308,4 @@ updatedAt: "2026-12-22"
 4. For the filling, mix the tomato, zucchini, olives, basil, salt and pepper.
 5. Roll a small handful of dough into a ball and press a hollow into the centre. Spoon in a couple of teaspoons each of sauce and filling, pinch the dough closed and smooth the seams. Repeat with the rest.
 6. Cook the pockets in a non-stick pan over medium-low heat for 5–10 minutes per side until browned and crisp. For an extra-crisp finish, bake them at 180°C (350°F) for another 20 minutes.
-
-## Tips
-
-- Serve any leftover tomato sauce on the side for dipping.
+7. Serve any leftover tomato sauce on the side for dipping.

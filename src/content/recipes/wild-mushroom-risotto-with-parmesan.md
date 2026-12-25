@@ -272,7 +272,4 @@ createdAt: "2026-12-22"
 6. Pour in 200 ml of the broth with the lemon juice all at once and let it bubble briskly for a couple of minutes.
 7. Then add the remaining broth, season with salt and pepper, and cook over low heat, stirring now and then, for about 30 minutes until the rice is al dente (soft outside with a slight bite in the centre). Check from time to time and add a little more hot broth or water if needed.
 8. When the rice is ready, take it off the heat and stir in the remaining 1½ tbsp olive oil, the finely chopped fresh parsley and the grated parmesan. The finished risotto should be soft, velvety and creamy, spreading gently on the plate when served.
-
-## Tips
-
-- The secret of a perfect Italian risotto is the mantecatura: beating in the oil and finely grated parmesan off the heat gives it its irresistibly silky, creamy texture.
+9. The secret of a perfect Italian risotto is the mantecatura: beating in the oil and finely grated parmesan off the heat gives it its irresistibly silky, creamy texture.

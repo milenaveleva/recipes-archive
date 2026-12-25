@@ -245,8 +245,5 @@ createdAt: "2026-12-22"
 4. Add the toasted pine nuts, the salt and freshly ground black pepper, and drizzle with 40 ml of the olive oil. Mix the filling well until it is moist and crumbly.
 5. Place the pepper halves cut side up in a lightly oiled baking tin or ovenproof dish. Spoon in the spiced Sicilian crumb filling, press it down lightly, and drizzle the tops with the remaining 10 ml of olive oil.
 6. Bake in the preheated oven for 30–35 minutes, until the peppers are soft and the parmesan crumbs on top form a crisp, golden crust. Let them rest for 5–10 minutes before serving.
-
-## Tips
-
-- In Sicily a spoonful of soaked raisins is often added to the filling, giving a pleasant sweet contrast to the salty capers and olives.
-- Serve as a vegetarian main with a crisp green salad, or as a Mediterranean side with grilled dishes.
+7. In Sicily a spoonful of soaked raisins is often added to the filling, giving a pleasant sweet contrast to the salty capers and olives.
+8. Serve as a vegetarian main with a crisp green salad, or as a Mediterranean side with grilled dishes.

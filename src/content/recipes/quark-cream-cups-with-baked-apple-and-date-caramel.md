@@ -232,7 +232,4 @@ createdAt: "2026-12-22"
 2. Preheat the oven to 180 °C. Peel and core the apples and cut them into small cubes. Toss with the cinnamon and spread on a lined baking tray. Bake for 15 minutes.
 3. Crush the biscuits into small pieces. For the cream, mix the quark, yogurt, ricotta and vanilla extract.
 4. Put a layer of cream in the bottom of each glass. Sprinkle with crushed biscuits, drizzle with date caramel and add some baked apple. Repeat the layers with the remaining cream, caramel and apple. Finish with roughly chopped hazelnuts.
-
-## Tips
-
-- Toast the hazelnuts in a dry pan before using them for a deeper flavour.
+5. Toast the hazelnuts in a dry pan before using them for a deeper flavour.

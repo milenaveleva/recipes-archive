@@ -148,7 +148,4 @@ updatedAt: "2026-12-22"
 1. Put the tea bags in a mug and pour over the hot water.
 2. Steep for at least 15 minutes, then remove the tea bags.
 3. Stir in honey and lemon to taste.
-
-## Tips
-
-- A 2.5 cm piece of grated fresh ginger, strained out after steeping, can replace the tea bags.
+4. A 2.5 cm piece of grated fresh ginger, strained out after steeping, can replace the tea bags.

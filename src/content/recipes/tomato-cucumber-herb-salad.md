@@ -279,8 +279,5 @@ updatedAt: "2026-12-22"
 1. Combine the tomatoes, cucumber, celery, herbs, scallions and greens in a large bowl.
 2. Squeeze the citrus juice over and toss. Alternatively, blend the dressing ingredients until smooth and toss the salad in that instead.
 3. Eat straight away, or divide between two bowls to share.
-
-## Tips
-
-- For a different version, swap the tomato, cucumber and celery for 2 cups sliced red cabbage, 1 cup each of diced carrot, asparagus and radish, 2 cups diced apple and ½ cup cilantro.
-- Lime or orange juice works instead of lemon.
+4. For a different version, swap the tomato, cucumber and celery for 2 cups sliced red cabbage, 1 cup each of diced carrot, asparagus and radish, 2 cups diced apple and ½ cup cilantro.
+5. Lime or orange juice works instead of lemon.

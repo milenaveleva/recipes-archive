@@ -200,7 +200,4 @@ createdAt: "2026-12-22"
 1. Blend the yogurt, hemp seeds, spring onion greens, lemon juice, nutritional yeast, soy sauce, salt and pepper in a food processor until smooth, then scrape into a bowl.
 2. Squeeze as much water as you can out of the thawed spinach and stir it through the dip.
 3. Taste and add more lemon, salt or nutritional yeast as you like, then serve with bread, crackers or raw vegetables. Covered in the fridge, it keeps for 3–4 days.
-
-## Tips
-
-- Silken tofu can replace the yogurt; add an extra squeeze of lemon and a little olive oil to make up for its milder taste.
+4. Silken tofu can replace the yogurt; add an extra squeeze of lemon and a little olive oil to make up for its milder taste.

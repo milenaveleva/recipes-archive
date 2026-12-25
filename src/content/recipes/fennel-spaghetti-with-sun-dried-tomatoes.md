@@ -233,7 +233,4 @@ createdAt: "2026-11-22"
 6. Before draining the pasta, scoop out a cup (about 100 ml) of the starchy cooking water. Drain the spaghetti, then immediately toss it into the fried fennel ragù in the pan.
 7. Pour in half of the reserved cooking water and the remaining 1 tablespoon of olive oil, then toss over a lively heat for 1 minute so that a silky, glossy sauce coats the pasta.
 8. Take it off the heat, sprinkle with the freshly grated Parmesan and the finely chopped parsley. Serve immediately, hot.
-
-## Tips
-
-- Do not throw away the green, dill-like fronds of the fennel: chop them and sprinkle them over the finished dish together with the parsley for extra freshness.
+9. Do not throw away the green, dill-like fronds of the fennel: chop them and sprinkle them over the finished dish together with the parsley for extra freshness.

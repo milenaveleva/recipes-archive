@@ -246,7 +246,4 @@ createdAt: "2026-12-22"
 2. Put the bulgur, cauliflower, salt, crushed coriander, curry powder and raisins in a wide saucepan and mix well. Add the olive oil, pour in 450 ml cold water, then cover and bring to the boil.
 3. Once boiling, cook over moderate heat for 3 minutes, then stir quickly and cover again. Turn the heat to the lowest setting (or off, if your pan has a heavy base) and leave to steam under the lid for another 15–20 minutes, until the bulgur is completely soft and has absorbed the water.
 4. Hard-boil the eggs. Fluff the bulgur with a fork and divide among plates. Serve with cold yogurt mixed with the chopped fresh herbs and the halved boiled eggs for a complete meal.
-
-## Tips
-
-- For a more intense flavour, briefly toast the curry powder and coriander in the olive oil in the pan before adding the bulgur and water.
+5. For a more intense flavour, briefly toast the curry powder and coriander in the olive oil in the pan before adding the bulgur and water.

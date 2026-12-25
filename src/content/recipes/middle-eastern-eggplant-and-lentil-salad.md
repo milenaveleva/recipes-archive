@@ -276,8 +276,5 @@ createdAt: "2026-12-22"
 4. For the dressing, whisk the tahini with the freshly squeezed lemon juice, the crushed garlic, the remaining 2 tablespoons of olive oil and a pinch of salt in a small bowl. Gradually add 2–3 tablespoons of cold water until you have a pale, creamy, silky emulsion.
 5. In a large bowl, gently toss the warm lentils, the spiced roasted eggplant, the thinly sliced red onion and most of the parsley and mint. Stir in 2–3 tablespoons of the tahini dressing so the warm lentils absorb the flavours.
 6. Spoon the salad into deep plates or onto a platter, drizzle with the rest of the silky tahini dressing and scatter generously with the crunchy toasted walnuts, the juicy pomegranate seeds and the remaining fresh herbs. Serve straight away, warm or at room temperature.
-
-## Tips
-
-- Watch the lentils as they cook: do not let them fall apart, so the grains stay whole and firm and the salad has a perfect texture.
-- There is no need to salt and drain the cubed eggplant: roasting at a high temperature gives it a silky inside and a caramelised surface.
+7. Watch the lentils as they cook: do not let them fall apart, so the grains stay whole and firm and the salad has a perfect texture.
+8. There is no need to salt and drain the cubed eggplant: roasting at a high temperature gives it a silky inside and a caramelised surface.

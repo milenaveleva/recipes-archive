@@ -223,8 +223,5 @@ createdAt: "2026-12-22"
 5. Spread the creamy stracchino and the grated or torn mozzarella over one half of each round. Sprinkle with dried oregano and a little black pepper.
 6. Fold the empty half over into a half-moon. Press the edges firmly with your fingers, then crimp all round with the tines of a fork so the cheese cannot run out as it melts.
 7. Heat a heavy frying pan or cast-iron griddle over medium heat without any oil. Cook the crescione for 3–4 minutes on each side until golden-spotted and crisp. Stand them on their curved edge for 1 minute to crisp that side too, then serve hot.
-
-## Tips
-
-- Crescione is a traditional street food from Emilia-Romagna, cooked in a pan without fat so it is crisp outside and wonderfully melting inside.
-- Serve with fresh rocket and cherry tomatoes.
+8. Crescione is a traditional street food from Emilia-Romagna, cooked in a pan without fat so it is crisp outside and wonderfully melting inside.
+9. Serve with fresh rocket and cherry tomatoes.

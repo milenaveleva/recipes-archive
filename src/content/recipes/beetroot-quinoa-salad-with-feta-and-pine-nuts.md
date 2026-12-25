@@ -227,7 +227,4 @@ createdAt: "2026-12-22"
 2. Dice the cooked beetroot, put it in a bowl and drizzle with the balsamic vinegar. Salt lightly and leave in the fridge for 30 minutes so the flavours meld.
 3. Wash the baby spinach and drain well. In a large bowl gently toss the spinach with the marinated beetroot and the cooked quinoa.
 4. To serve, divide the salad between plates, sprinkle with the pine nuts and crumble the feta over the top. Finish with a drizzle of olive oil and balsamic glaze.
-
-## Tips
-
-- Toast the pine nuts in a dry pan for a few minutes until golden before serving for a more intense flavour.
+5. Toast the pine nuts in a dry pan for a few minutes until golden before serving for a more intense flavour.

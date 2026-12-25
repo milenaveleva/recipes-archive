@@ -212,7 +212,4 @@ createdAt: "2026-12-22"
 2. While the potatoes roast, finely chop the parsley and the coriander, then put them in a large bowl. Peel and crush the garlic. Heat 1 tablespoon of oil in a small frying pan over a medium heat. Add the chilli flakes, the crushed garlic and half of the chopped herbs. Fry for 60–90 seconds until fragrant, then pour the mixture into the bowl with the rest of the fresh herbs.
 3. As soon as the potatoes are roasted, take them out of the oven and add them, still hot, to the spiced mixture in the bowl. Finally, squeeze over the lemon juice and toss everything thoroughly.
 4. Divide into two portions and serve warm. Enjoy!
-
-## Tips
-
-- If you do not like coriander, use a double amount of parsley instead. The freshness of the lemon juice is essential to balance the flavours!
+5. If you do not like coriander, use a double amount of parsley instead. The freshness of the lemon juice is essential to balance the flavours!

@@ -254,8 +254,5 @@ createdAt: "2026-11-14"
 6. **Assembly and serving:** Tip the cooked spaghetti directly into the pan with the celeriac. Drizzle with the freshly squeezed lemon juice and the other half of the reserved lemon zest and add about 100 ml of the reserved hot cooking water. Boil over high heat for 1-2 minutes, tossing and shaking continuously, until the olive oil and starchy water form a glossy, silky emulsion around the strands.
 7. Take off the heat, sprinkle with half of the freshly grated Parmesan and the remaining parsley, then toss thoroughly.
 8. Serve the hot spaghetti in deep plates. Sprinkle generously over each portion with the reserved crispy breadcrumbs (pangrattato) and the remaining Parmesan. Eat immediately!
-
-## Tips
-
-- Cutting the celeriac into thin strips is key: julienne strips similar to the thickness of the spaghetti blend perfectly with the pasta and brown evenly in the garlic oil.
-- The starchy pasta water is worth its weight in gold: it helps the olive oil emulsify, so the result is creamy and rich without a sauce and without using cream.
+9. Cutting the celeriac into thin strips is key: julienne strips similar to the thickness of the spaghetti blend perfectly with the pasta and brown evenly in the garlic oil.
+10. The starchy pasta water is worth its weight in gold: it helps the olive oil emulsify, so the result is creamy and rich without a sauce and without using cream.

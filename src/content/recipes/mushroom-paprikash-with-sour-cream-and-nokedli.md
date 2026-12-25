@@ -285,8 +285,5 @@ createdAt: "2026-12-22"
 7. Whisk the sour cream until smooth with the reserved 50 g of flour and 1–2 ladles of the hot mushroom juices to temper it.
 8. Pour the thickened sour cream into the tender mushrooms, stirring constantly. Simmer gently for 2–3 minutes until you have a thick, creamy sauce.
 9. Serve the saucy mushroom paprikash with the fresh nokedli, sprinkled with finely chopped fresh parsley.
-
-## Tips
-
-- Never beat the nokedli dough smooth or let it stand: press it into the boiling water straight after mixing so it stays light and soft.
-- For a richer aroma, add a few soaked and chopped dried wild mushrooms or porcini alongside the cremini.
+10. Never beat the nokedli dough smooth or let it stand: press it into the boiling water straight after mixing so it stays light and soft.
+11. For a richer aroma, add a few soaked and chopped dried wild mushrooms or porcini alongside the cremini.

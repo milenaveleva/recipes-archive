@@ -338,9 +338,6 @@ updatedAt: "2026-12-22"
 3. Add the potatoes, onion powder, garlic powder, paprika, dulse, thyme, rosemary, bay leaf and broth. Bring to a gentle simmer and cook uncovered for 15–20 minutes, until the potatoes are soft.
 4. Whisk the coconut milk with the arrowroot until smooth. Stir the peas into the soup, then the slurry and the salt, and simmer for 1–2 minutes until it thickens.
 5. Take off the heat, remove the bay leaf, stir in the lemon juice and serve in three bowls topped with chives.
-
-## Tips
-
-- Unsweetened almond milk can replace the coconut milk, and potato starch the arrowroot.
-- For a fat-free version, skip the milk slurry and cook the soup in only 950 ml broth. Steam another 450 g diced potatoes, blend them with most of the soup liquid until smooth, and stir the mixture back in with the peas and lemon juice.
-- Dried herbs work too: 1½ tsp thyme and ½ tsp rosemary.
+6. Unsweetened almond milk can replace the coconut milk, and potato starch the arrowroot.
+7. For a fat-free version, skip the milk slurry and cook the soup in only 950 ml broth. Steam another 450 g diced potatoes, blend them with most of the soup liquid until smooth, and stir the mixture back in with the peas and lemon juice.
+8. Dried herbs work too: 1½ tsp thyme and ½ tsp rosemary.

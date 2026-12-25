@@ -280,7 +280,4 @@ createdAt: "2026-12-22"
 4. Meanwhile make the Buffalo sauce: warm the olive oil with the honey in a small pan, then add the sriracha sauce and stir until smooth.
 5. Take the baked cauliflower out of the oven and brush it all over with the spicy sauce. Return to the oven for another 10 minutes, keeping an eye on it so it doesn't burn.
 6. Finally make the dip: mix the Greek yogurt with the crushed garlic, the lemon juice, the finely chopped parsley and the remaining pinch of salt. Serve the hot, crispy cauliflower with the cooling yogurt dip.
-
-## Tips
-
-- For an even crunchier result, mix a little whole-wheat panko into the batter.
+7. For an even crunchier result, mix a little whole-wheat panko into the batter.

@@ -180,7 +180,4 @@ createdAt: "2026-12-22"
 3. Once the dough has cooled to lukewarm, work in the egg and the finely grated parmesan (or trappista) until you have an even dough that holds its shape.
 4. With lightly oiled hands, shape the dough into small walnut-sized balls and place them a little apart on a baking tray lined with baking paper.
 5. Bake in an oven preheated to 200 °C for about 20 minutes, until puffed up and lightly golden on top.
-
-## Tips
-
-- They keep for 2–3 days in a sealed box and can be frozen; warm briefly in the oven or air fryer before eating to make them soft and fresh again.
+6. They keep for 2–3 days in a sealed box and can be frozen; warm briefly in the oven or air fryer before eating to make them soft and fresh again.

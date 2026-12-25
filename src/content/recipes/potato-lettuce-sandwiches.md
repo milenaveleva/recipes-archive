@@ -250,8 +250,5 @@ updatedAt: "2026-12-22"
 2. Cut the potatoes lengthwise into thin slices, lay them out in a single layer and dust them generously with the garlic powder, onion powder, paprika, oregano and chili powder.
 3. Stack 2–3 lettuce leaves into a sturdy base. Add some potato slices, tomato, onion and any of the cucumber, radish and sprouts, then close with 2–3 more leaves.
 4. Repeat with the rest and eat straight away.
-
-## Tips
-
-- Dried basil can replace the oregano, and microgreens the sprouts.
-- A spoonful of ketchup or a potato-based mustard tucked inside goes well.
+5. Dried basil can replace the oregano, and microgreens the sprouts.
+6. A spoonful of ketchup or a potato-based mustard tucked inside goes well.

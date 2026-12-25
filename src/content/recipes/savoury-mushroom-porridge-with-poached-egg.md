@@ -276,7 +276,4 @@ createdAt: "2026-12-22"
 7. Crack the eggs one at a time into a small bowl. Stir the water with a spoon to make a gentle whirlpool and slide an egg carefully into the centre. Cook for exactly 3 minutes: the white should be set and the yolk soft and runny.
 8. Lift the poached egg out carefully with a slotted spoon, blot it gently on kitchen paper and salt it lightly to taste.
 9. Divide the warm, creamy porridge between deep plates, top with the poached eggs, sprinkle with the sliced spring onion and chopped chilli, and grate plenty of parmesan over the top.
-
-## Tips
-
-- The secret of a perfect poached egg is freshness. Cut into the egg at the table so the silky yolk runs into the hot mushroom porridge.
+10. The secret of a perfect poached egg is freshness. Cut into the egg at the table so the silky yolk runs into the hot mushroom porridge.

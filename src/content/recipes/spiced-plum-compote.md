@@ -188,7 +188,4 @@ createdAt: "2026-12-22"
 3. Bring the spiced syrup to the boil over medium heat, then lower the heat and simmer gently for 5–8 minutes so the aromas infuse.
 4. Add the halved plums to the hot syrup and poach them over low heat, barely simmering, for 6–8 minutes, until soft but not falling apart.
 5. Take the pan off the heat and leave the plums to cool in the spiced liquid until lukewarm or cold, so the autumn spices permeate them fully. Lift out the whole spices and serve on its own or with a spoonful of plant-based whipped cream.
-
-## Tips
-
-- Stored in a sterilised jar in the fridge, the compote keeps fresh and tasty for 4–5 days.
+6. Stored in a sterilised jar in the fridge, the compote keeps fresh and tasty for 4–5 days.

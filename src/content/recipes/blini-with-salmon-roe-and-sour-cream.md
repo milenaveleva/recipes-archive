@@ -236,10 +236,7 @@ createdAt: "2026-12-22"
 4. Whisk the egg white to stiff peaks, then gently fold it into the risen batter.
 5. Lightly grease a heavy frying pan with oil and heat it over a medium heat. Spoon in the batter to make small pancakes about 5 cm across. Cook for 1–2 minutes on each side until golden brown.
 6. Serve the warm blini with a spoonful of sour cream, salmon roe, a slice of lemon and fresh dill. Sprinkle with grated lemon zest and the remaining freshly ground pepper.
-
-## Tips
-
-- The milk must not be too hot when you add the yeast, or the heat will kill it.
-- A cast-iron pan is best for cooking blini.
-- Use a good-quality thick sour cream for serving.
-- The salmon roe can be replaced with slices of smoked salmon.
+7. The milk must not be too hot when you add the yeast, or the heat will kill it.
+8. A cast-iron pan is best for cooking blini.
+9. Use a good-quality thick sour cream for serving.
+10. The salmon roe can be replaced with slices of smoked salmon.

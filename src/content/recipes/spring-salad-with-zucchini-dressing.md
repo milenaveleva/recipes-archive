@@ -331,7 +331,4 @@ updatedAt: "2026-12-22"
 1. Blend the zucchini, honey, turmeric, lemon juice, garlic, tahini, mustard powder, cayenne, salt, pepper and water on high until completely smooth.
 2. Put the spinach, romaine, avocado, radishes, pea shoots, peas, cucumber, tomatoes and red cabbage into one big bowl or two smaller ones.
 3. Spoon over the dressing a little at a time, tossing until every leaf is coated, and eat straight away.
-
-## Tips
-
-- Sunflower greens, microgreens, grated carrot, onion or sweet bell pepper all suit the salad too.
+4. Sunflower greens, microgreens, grated carrot, onion or sweet bell pepper all suit the salad too.

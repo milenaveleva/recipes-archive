@@ -262,8 +262,5 @@ createdAt: "2026-11-14"
 4. Sauté half of the onion and garlic in a little olive oil, then add the mushrooms and fry until their own liquid has cooked off. Season with salt, pepper and thyme, add the cream and simmer until it reaches a ragout consistency.
 5. Mix the other half of the onion and garlic with the diced tomatoes, season with fresh herbs, salt, pepper and extra virgin olive oil, and a few drops of wine vinegar if you like.
 6. Serve the toasts with the two toppings and fresh arugula, and spoon over some of the juices that collect from the tomatoes when serving.
-
-## Tips
-
-- Instead of porcini you can use other mushrooms: button, oyster, king oyster or shiitake.
-- If you have it and like it, add a little truffle oil or pâté to the mushroom ragout.
+7. Instead of porcini you can use other mushrooms: button, oyster, king oyster or shiitake.
+8. If you have it and like it, add a little truffle oil or pâté to the mushroom ragout.

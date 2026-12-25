@@ -173,7 +173,4 @@ updatedAt: "2026-12-22"
 
 1. Scoop the passion fruit pulp into a tall glass and stir in the honey, lime juice and grape juice until well mixed.
 2. Bruise the mint leaves between your palms and drop them in. Add the ice and water, stir, garnish with a mint leaf and serve.
-
-## Tips
-
-- Strain out the passion fruit seeds if you prefer a smooth drink.
+3. Strain out the passion fruit seeds if you prefer a smooth drink.

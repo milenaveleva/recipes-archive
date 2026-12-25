@@ -156,7 +156,4 @@ updatedAt: "2026-12-22"
 3. Spread the purée thinly and evenly over the two sheets.
 4. Dry in the oven for 3–4 hours, until the surface no longer feels tacky.
 5. Let it cool, cut into strips and roll them up. Keep in an airtight container.
-
-## Tips
-
-- In a dehydrator, spread the purée about 3 mm thick and dry at 35–38°C for about 8 hours, until it peels away cleanly but is still a little sticky.
+6. In a dehydrator, spread the purée about 3 mm thick and dry at 35–38°C for about 8 hours, until it peels away cleanly but is still a little sticky.

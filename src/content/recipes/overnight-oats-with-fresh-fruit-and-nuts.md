@@ -201,7 +201,4 @@ createdAt: "2026-12-22"
 2. Close the jar or cover the bowl and put it in the fridge for at least 6 hours, ideally overnight.
 3. In the morning take it out of the fridge and stir well. If it is too thick, add a little more oat milk.
 4. To serve, top with fresh berries and crunchy almonds and hazelnuts. Enjoy!
-
-## Tips
-
-- For extra protein, stir a teaspoon of chia seeds into the mixture before the overnight rest.
+5. For extra protein, stir a teaspoon of chia seeds into the mixture before the overnight rest.

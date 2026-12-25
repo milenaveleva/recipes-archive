@@ -240,8 +240,5 @@ updatedAt: "2026-12-22"
 2. Set the pan over medium-high heat and cook, folding gently rather than stirring and breaking up any big lumps, until the mixture is cooked through and looks like scrambled egg. Take off the heat.
 3. In a second pan, cook the onion, zucchini, red pepper and tomatoes for 8–10 minutes until soft and the tomatoes start to burst, adding a splash of water if they stick.
 4. Fold the vegetables into the scramble and serve straight away, scattered with parsley.
-
-## Tips
-
-- Other good additions: asparagus, mushrooms, spinach, broccoli, chives or spring onions, with avocado slices or arugula on the side.
-- Use potato flakes with no added oil or additives.
+5. Other good additions: asparagus, mushrooms, spinach, broccoli, chives or spring onions, with avocado slices or arugula on the side.
+6. Use potato flakes with no added oil or additives.

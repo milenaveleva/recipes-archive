@@ -217,9 +217,6 @@ createdAt: "2026-12-22"
 5. Gently fold in the blueberries.
 6. Spoon the batter into the cases until each is about two-thirds full and scatter a pinch of almond flour over each one.
 7. Bake for 25–30 minutes, until golden and a skewer pushed into the centre comes out clean. Cool on a rack.
-
-## Tips
-
-- For a nut-free batch, use oat bran and oat milk and leave out the almond flour and almond milk.
-- They keep for a few days in an airtight tin and freeze well.
-- A few tablespoons of chopped dark chocolate stirred into the dry ingredients turns them into a treat.
+8. For a nut-free batch, use oat bran and oat milk and leave out the almond flour and almond milk.
+9. They keep for a few days in an airtight tin and freeze well.
+10. A few tablespoons of chopped dark chocolate stirred into the dry ingredients turns them into a treat.

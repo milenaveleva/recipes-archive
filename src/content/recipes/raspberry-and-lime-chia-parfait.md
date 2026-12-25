@@ -217,7 +217,4 @@ updatedAt: "2026-12-22"
 1. Mash the raspberries thoroughly with a fork in a bowl.
 2. Stir in the almond milk, honey, lime zest, lime juice and chia seeds. Leave for 2–3 hours, until thick and set.
 3. Spoon into two jars or bowls and top with banana slices, raspberries and blueberries.
-
-## Tips
-
-- Coconut milk makes a richer pudding; regular blueberries work in place of wild ones.
+4. Coconut milk makes a richer pudding; regular blueberries work in place of wild ones.

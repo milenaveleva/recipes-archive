@@ -172,7 +172,4 @@ createdAt: "2026-12-22"
 
 1. Blend the water, strawberries, hemp seeds, honey, vanilla and salt on high for about 45 seconds until smooth.
 2. Pour into jars and refrigerate; give it a shake before pouring, as it separates on standing.
-
-## Tips
-
-- It keeps for up to 4 days in the fridge, and leftovers can be frozen in ice-cube trays for smoothies.
+3. It keeps for up to 4 days in the fridge, and leftovers can be frozen in ice-cube trays for smoothies.

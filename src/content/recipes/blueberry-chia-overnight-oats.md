@@ -184,7 +184,4 @@ createdAt: "2026-12-22"
 1. The evening before, stir the almond milk, oats, chia seeds, honey and cinnamon together in a bowl.
 2. Share the mixture between three jars or bowls, scatter the blueberries over the top, cover and refrigerate overnight or for at least 5–6 hours.
 3. Spoon the yogurt on top just before eating.
-
-## Tips
-
-- Loosen the oats with a splash more milk or water in the morning if they have set too thick.
+4. Loosen the oats with a splash more milk or water in the morning if they have set too thick.

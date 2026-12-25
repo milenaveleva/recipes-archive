@@ -234,8 +234,5 @@ createdAt: "2026-12-22"
 3. Wash the plums, halve and stone them, then cut into quarters or thick wedges. Heat 1 tablespoon of the olive oil in the same frying pan, drizzle in the honey and 1 tablespoon of the balsamic vinegar. Add the plum wedges cut side down and cook over high heat for 3–4 minutes until the edges caramelise beautifully but the fruit still holds its shape.
 4. In a large mixing bowl, whisk the remaining olive oil and balsamic vinegar with a pinch of salt and freshly ground black pepper into a smooth dressing. Toss in the still-warm orzo and the fresh, crisp rocket.
 5. Divide the orzo salad between plates. Top with the honey-balsamic caramelised plums, crumble over the soft goat cheese and scatter with the toasted walnuts. Drizzle with the spiced balsamic juices left in the pan and serve straight away.
-
-## Tips
-
-- Choose ripe but still firm plums, which caramelise nicely with the honey and balsamic vinegar without falling apart.
-- The goat cheese softens creamily on the warm pasta, and the sweet acidity of the balsamic vinegar brings out the flavour of the autumn plums.
+6. Choose ripe but still firm plums, which caramelise nicely with the honey and balsamic vinegar without falling apart.
+7. The goat cheese softens creamily on the warm pasta, and the sweet acidity of the balsamic vinegar brings out the flavour of the autumn plums.

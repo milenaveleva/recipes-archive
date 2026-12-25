@@ -183,8 +183,5 @@ createdAt: "2026-12-22"
 3. Preheat the oven to 250 °C. Dust a baking tray lightly with flour.
 4. Divide the risen dough in two and shape each half into a loaf on the floured surface. Place them smooth side down (seam side up) in proving baskets or bowls lightly dusted with rye flour and leave to rise for another 50 minutes.
 5. Turn the loaves out onto the tray and put them into the preheated, steam-filled oven. After 3 minutes, open the oven door to let the excess steam escape and lower the temperature to 180 °C. Bake the loaves for 35–40 minutes, until golden brown and hollow-sounding.
-
-## Tips
-
-- To steam the oven, spray water onto the oven walls with a plant mister after preheating until a cloud of steam forms, then put the tray in immediately.
-- Each loaf cuts into about 12 slices.
+6. To steam the oven, spray water onto the oven walls with a plant mister after preheating until a cloud of steam forms, then put the tray in immediately.
+7. Each loaf cuts into about 12 slices.

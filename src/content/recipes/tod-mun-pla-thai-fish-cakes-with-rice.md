@@ -275,8 +275,5 @@ createdAt: "2026-12-22"
 6. Heat the sunflower oil in a frying pan over medium-high heat. Fry the fish cakes for 3–4 minutes on each side until golden and crisp. Drain on kitchen paper.
 7. For the cucumber salad, dice the cucumber finely, mix it with the sweet chilli sauce and a little fresh lime juice, and scatter with the roughly chopped peanuts.
 8. Serve the crisp Tod Mun Pla with the jasmine rice and the sweet chilli cucumber salad, garnished with lime wedges and chopped fresh coriander.
-
-## Tips
-
-- The springy texture comes from processing the fish thoroughly. Chill the mixture for 15 minutes before shaping and it is even easier to handle.
-- Slice the green beans as thinly as possible so they turn pleasantly crisp-tender inside the cakes in the few minutes of frying.
+9. The springy texture comes from processing the fish thoroughly. Chill the mixture for 15 minutes before shaping and it is even easier to handle.
+10. Slice the green beans as thinly as possible so they turn pleasantly crisp-tender inside the cakes in the few minutes of frying.

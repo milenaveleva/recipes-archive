@@ -247,8 +247,5 @@ updatedAt: "2026-12-22"
 4. Make the dressing in a small bowl: mix the remaining 3 tablespoons of olive oil, the grated lemon zest and freshly squeezed juice, the crushed garlic, the salt and freshly ground black pepper.
 5. In a large salad bowl, toss the cooked orzo with the seared artichokes, the drained capers and the finely chopped parsley. Pour over the lemon dressing and mix well.
 6. Scatter the toasted almonds and freshly shaved parmesan on top. Serve lukewarm or chilled as a main course.
-
-## Tips
-
-- If you make it ahead for the next day's lunch, add the parmesan and toasted almonds just before eating so the almonds stay crunchy.
-- Make it richer with a handful of fresh rocket or a few Taggiasca olives.
+7. If you make it ahead for the next day's lunch, add the parmesan and toasted almonds just before eating so the almonds stay crunchy.
+8. Make it richer with a handful of fresh rocket or a few Taggiasca olives.

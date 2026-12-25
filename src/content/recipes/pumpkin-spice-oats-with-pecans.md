@@ -223,7 +223,4 @@ createdAt: "2026-12-22"
 1. Warm the pumpkin, water, honey and spices in a small saucepan over a medium heat, stirring, until steaming, then take it off the heat.
 2. Stir in the coconut butter, oats and hemp seeds and keep stirring until the oats have softened and everything is hot.
 3. Top with the pecans and eat straight away.
-
-## Tips
-
-- Coconut butter is puréed coconut flesh, not coconut oil; it melts into the oats and makes them creamy.
+4. Coconut butter is puréed coconut flesh, not coconut oil; it melts into the oats and makes them creamy.

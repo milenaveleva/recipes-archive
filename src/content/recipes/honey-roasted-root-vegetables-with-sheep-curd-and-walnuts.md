@@ -262,8 +262,5 @@ createdAt: "2026-12-22"
 5. Spread the vegetables in a single layer and roast for 30–35 minutes until caramelised outside and butter-soft inside, turning them once halfway through.
 6. In the last 5 minutes scatter the walnuts over the tray and crumble the sheep curd evenly on top, then return to the oven for 5 more minutes until the walnuts are toasted and the cheese softly melts.
 7. Take out of the oven, rest for 2–3 minutes and serve warm as a hearty vegetable main, or with crusty whole-grain bread.
-
-## Tips
-
-- Beetroot softens more slowly than carrot, so cut it slightly smaller for perfectly even cooking.
-- For a creamier plate, serve with a spoonful of cold herbed plant-based sour cream, which pairs beautifully with the salty sheep curd and honeyed vegetables.
+8. Beetroot softens more slowly than carrot, so cut it slightly smaller for perfectly even cooking.
+9. For a creamier plate, serve with a spoonful of cold herbed plant-based sour cream, which pairs beautifully with the salty sheep curd and honeyed vegetables.

@@ -290,7 +290,4 @@ createdAt: "2026-12-22"
 6. Add the kohlrabi and the chickpeas, then pour in the chopped tomatoes and the coconut milk. Season with the salt and stir well.
 7. Bring to the boil, then lower the heat, half-cover and simmer for 18–20 minutes until the kohlrabi is tender but still has a pleasant bite and the sauce has thickened.
 8. Take the curry off the heat and stir in the lime juice. Spoon the hot rice into bowls, top generously with the curry and finish with chopped fresh coriander.
-
-## Tips
-
-- Don't throw away the tender inner kohlrabi leaves: chop them finely and stir them into the sauce for the last 3 minutes of cooking.
+9. Don't throw away the tender inner kohlrabi leaves: chop them finely and stir them into the sauce for the last 3 minutes of cooking.

@@ -269,8 +269,5 @@ createdAt: "2026-12-22"
 5. Take the pan off the heat, sprinkle with the sweet paprika, ground caraway and freshly ground pepper. Stir well, then add the diced tomatoes and courgettes.
 6. Return to the heat, season with the rest of the salt, cover and cook over medium heat for 10–12 minutes, until the vegetables release their juices and the courgette is pleasantly tender but still has bite.
 7. Spoon the hot, fragrant courgette lecsó onto plates with the toasted tarhonya and sprinkle generously with chopped fresh parsley.
-
-## Tips
-
-- For extra creaminess, top each plate with a spoonful of cold plant-based sour cream.
-- Courgette softens very quickly: take care not to overcook it, so the vegetables keep a slight bite.
+8. For extra creaminess, top each plate with a spoonful of cold plant-based sour cream.
+9. Courgette softens very quickly: take care not to overcook it, so the vegetables keep a slight bite.

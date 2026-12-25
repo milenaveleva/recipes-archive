@@ -253,8 +253,5 @@ createdAt: "2026-12-22"
 6. Preheat the oven to 220 °C. Place the filled dough on a lined baking tray, brush the top thinly with the last of the olive oil and prick it in several places with a fork so the steam can escape.
 7. Bake for 25–30 minutes until golden and crisp outside, with the cheese richly melted between the layers.
 8. Leave to cool for 10 minutes, then cut into thick slices to show off the beautiful layers and melting cheese.
-
-## Tips
-
-- The essence of scaccia is a very thinly rolled dough: the thinner it is, the crisper and more distinct the cheesy layers become.
-- It can be served lukewarm or at room temperature for a picnic or snack; the cheesy layers are irresistible even when cooled.
+9. The essence of scaccia is a very thinly rolled dough: the thinner it is, the crisper and more distinct the cheesy layers become.
+10. It can be served lukewarm or at room temperature for a picnic or snack; the cheesy layers are irresistible even when cooled.

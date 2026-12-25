@@ -218,7 +218,4 @@ createdAt: "2026-12-22"
 3. Season with a pinch of salt and pepper, add 1 tbsp water and mix well.
 4. Crack the eggs onto the tomato base, season with salt and pepper and cover the pan. Cook for about 3 minutes, or until the whites have set.
 5. Slide onto a plate and garnish with the remaining fresh basil. Serve with fresh bread or toast.
-
-## Tips
-
-- For a richer flavour, sprinkle a little grated parmesan or crumbled feta over the top when serving.
+6. For a richer flavour, sprinkle a little grated parmesan or crumbled feta over the top when serving.

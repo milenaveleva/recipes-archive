@@ -211,8 +211,5 @@ createdAt: "2026-12-22"
 4. Place the base on baking paper, drizzle with a little olive oil, then scatter evenly with the drained, torn mozzarella and half of the finely grated aged pecorino.
 5. Slide into the hot oven and bake for 8–10 minutes, until the cheese has melted to golden and the edge of the crust is crisp and nicely blistered.
 6. Take the hot pizza out of the oven. Immediately sprinkle with the remaining freshly grated pecorino, which melts softly in the heat, then grind over plenty of black pepper for the classic Roman flavour. Slice and serve hot.
-
-## Tips
-
-- For the most intense aroma, toast the black peppercorns in a dry frying pan for 1 minute just before using, then crush them coarsely in a mortar.
-- Pecorino is naturally salty and punchy, so the topping needs no extra salt.
+7. For the most intense aroma, toast the black peppercorns in a dry frying pan for 1 minute just before using, then crush them coarsely in a mortar.
+8. Pecorino is naturally salty and punchy, so the topping needs no extra salt.

@@ -233,8 +233,5 @@ createdAt: "2026-12-22"
 5. Turn the heat down low, crumble the gorgonzola into the pan and pour in about 100 ml hot pasta water. Stir constantly until the cheese melts into a silky, velvety emulsion.
 6. Toss the drained hot penne into the pan. Shake and toss vigorously for 1–2 minutes so the creamy gorgonzola sauce coats every piece of pasta. Add a little more cooking water if needed for a perfectly saucy texture.
 7. Serve in warm deep plates. Sprinkle generously with the toasted walnuts, grated Parmesan and the reserved finely chopped fennel fronds. Finish with freshly ground black pepper.
-
-## Tips
-
-- Starchy pasta water works wonders: mixed with gorgonzola it forms a perfect silky emulsion without any cream.
-- For a milder flavour use sweet Gorgonzola Dolce; if you prefer a sharper, bolder taste, Gorgonzola Piccante is the best choice.
+8. Starchy pasta water works wonders: mixed with gorgonzola it forms a perfect silky emulsion without any cream.
+9. For a milder flavour use sweet Gorgonzola Dolce; if you prefer a sharper, bolder taste, Gorgonzola Piccante is the best choice.

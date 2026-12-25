@@ -243,8 +243,5 @@ createdAt: "2026-12-22"
 6. Add the crushed garlic to the oil left in the pan and fry for half a minute, then stir in the sweet potato purée, a pinch of ground nutmeg and the remaining salt and pepper. Add enough pasta water to make a silky, creamy sauce.
 7. Toss the hot drained tagliatelle and the remaining sweet potato cubes in the sauce. Sprinkle with the freshly grated Parmesan and mix well so the sauce coats the pasta beautifully.
 8. Serve immediately while hot, sprinkled with the crisp fried sage leaves and extra Parmesan.
-
-## Tips
-
-- The starchy pasta water is key to Italian sauces: it makes the emulsion of oil and sweet potato purée truly silky and clingy.
-- For an even richer texture, scatter a few toasted walnuts or hazelnuts on top at the end for crunch.
+9. The starchy pasta water is key to Italian sauces: it makes the emulsion of oil and sweet potato purée truly silky and clingy.
+10. For an even richer texture, scatter a few toasted walnuts or hazelnuts on top at the end for crunch.

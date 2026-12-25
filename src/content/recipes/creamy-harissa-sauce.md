@@ -186,7 +186,4 @@ createdAt: "2026-11-29"
 
 1. Put all the ingredients in a blender and blend until completely smooth.
 2. Add water a spoonful at a time until the sauce is pourable, then taste and adjust with more honey or lemon.
-
-## Tips
-
-- 1 tbsp mellow miso can take the place of the nutritional yeast for a saltier, deeper flavour.
+3. 1 tbsp mellow miso can take the place of the nutritional yeast for a saltier, deeper flavour.

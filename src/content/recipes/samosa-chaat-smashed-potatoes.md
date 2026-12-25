@@ -377,7 +377,4 @@ updatedAt: "2026-12-22"
 5. Toss the potatoes with the lime juice, honey and garam masala. Space them out on the second sheet and press each one flat with the base of a glass. Roast for 30–40 minutes until crisp and browned.
 6. For the chutney, blend the mint, cilantro, garlic, ginger, lime juice and honey until smooth.
 7. Pile the tomatoes, onion, hot pepper, mint, cilantro and a squeeze of lime over the potatoes, scatter with the chickpeas, spoon over the chutney and serve straight away.
-
-## Tips
-
-- To mix your own garam masala, combine ½ tsp ground cumin, ½ tsp ground coriander, ¼ tsp ground cardamom, ¼ tsp cinnamon, ¼ tsp chili powder, ⅛ tsp ground cloves and ⅛ tsp ground nutmeg.
+8. To mix your own garam masala, combine ½ tsp ground cumin, ½ tsp ground coriander, ¼ tsp ground cardamom, ¼ tsp cinnamon, ¼ tsp chili powder, ⅛ tsp ground cloves and ⅛ tsp ground nutmeg.

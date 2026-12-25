@@ -268,8 +268,5 @@ updatedAt: "2026-12-22"
 3. Add the broth, tomatoes, potatoes, carrot, paprika, onion powder, honey and bay leaves. Bring to the boil, then simmer for 30–40 minutes, stirring occasionally, until the vegetables are soft and the sauce has thickened.
 4. Take off the heat, remove the bay leaves, stir in the coconut milk and season with salt.
 5. Scatter with parsley and serve.
-
-## Tips
-
-- Serve over mashed potatoes, millet or whole-grain pasta.
-- 2 tbsp sweet paprika plus 1 tbsp smoked paprika can replace the Hungarian paprika.
+6. Serve over mashed potatoes, millet or whole-grain pasta.
+7. 2 tbsp sweet paprika plus 1 tbsp smoked paprika can replace the Hungarian paprika.

@@ -228,8 +228,5 @@ createdAt: "2026-12-22"
 5. Heat a grill pan or outdoor grill to medium-high. Brush the skewers generously with the honey-chilli glaze.
 6. Grill the skewers for 2–3 minutes on each side until the cheese is golden and crisp and the vegetables are lightly charred. Brush with the rest of the glaze once more while grilling.
 7. Serve warm, scattered with fresh mint leaves and garnished with lime wedges.
-
-## Tips
-
-- Fold the zucchini ribbons like an accordion: they look great on the skewer and cook evenly.
-- Serve with a fresh Greek salad or warm whole-wheat pita for a complete summer lunch or dinner.
+8. Fold the zucchini ribbons like an accordion: they look great on the skewer and cook evenly.
+9. Serve with a fresh Greek salad or warm whole-wheat pita for a complete summer lunch or dinner.

@@ -179,7 +179,4 @@ createdAt: "2026-12-22"
 1. Wash the chives and chop them finely.
 2. Crack the eggs into a bowl and add the chopped chives, salt and pepper. Whisk thoroughly by hand.
 3. Heat the oil in a frying pan over high heat. Pour in the egg mixture and spread it evenly with a circular motion. As soon as the edges start to set, carefully turn the omelette over and cook until the centre is set too.
-
-## Tips
-
-- Serve with fresh sourdough bread or a light green salad for a more complete breakfast.
+4. Serve with fresh sourdough bread or a light green salad for a more complete breakfast.

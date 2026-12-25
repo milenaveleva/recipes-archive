@@ -178,7 +178,4 @@ updatedAt: "2026-12-22"
 2. Press the mixture firmly over the base of a 20 cm (8-inch) tart tin and freeze for 30 minutes.
 3. Blend the mango with the lime juice and zest, and the curry powder if you want a gently spiced note, until smooth.
 4. Pour the filling over the crust and freeze for another 15 minutes to set before slicing.
-
-## Tips
-
-- Scatter coconut flakes over the top before serving, if you like.
+5. Scatter coconut flakes over the top before serving, if you like.

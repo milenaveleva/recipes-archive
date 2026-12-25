@@ -185,8 +185,5 @@ updatedAt: "2026-12-22"
 
 1. Feed the wild blueberries, chives, basil, alfalfa sprouts, lime, celery and grapes (if using) through a juicer one after another.
 2. Pour into a small glass and drink straight away.
-
-## Tips
-
-- 1 tsp pure wild blueberry juice or powder can replace the berries; stir it into the finished juice.
-- Broccoli, clover or sunflower sprouts work in place of alfalfa; radish or mustard sprouts make it fiery.
+3. 1 tsp pure wild blueberry juice or powder can replace the berries; stir it into the finished juice.
+4. Broccoli, clover or sunflower sprouts work in place of alfalfa; radish or mustard sprouts make it fiery.

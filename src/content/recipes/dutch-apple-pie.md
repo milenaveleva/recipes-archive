@@ -295,7 +295,4 @@ updatedAt: "2026-12-22"
 6. For the filling, toss the apple slices with the honey, potato starch, cinnamon and lemon juice in a very large bowl.
 7. Pack the apples tightly into the crust and scatter the crumble over. Bake for 30 minutes until the crust is golden, then cover loosely and bake for 20–30 minutes more until the apples are tender.
 8. Let the pie cool for at least an hour before slicing.
-
-## Tips
-
-- A spoonful of whipped coconut cream is a good finish.
+9. A spoonful of whipped coconut cream is a good finish.

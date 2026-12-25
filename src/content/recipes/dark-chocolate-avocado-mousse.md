@@ -213,7 +213,4 @@ createdAt: "2026-11-14"
 2. Let the melted chocolate cool for 5 minutes.
 3. Halve the avocados, remove the stones and spoon the flesh into a food processor fitted with the blade. Add the oat milk, dates, applesauce, honey and melted chocolate. Blend for 3-4 minutes until the mixture is perfectly smooth.
 4. Spoon the cream into 4 medium bowls or glasses, sprinkle with hazelnuts, decorate each with a square of 70% dark chocolate and serve immediately.
-
-## Tips
-
-- Any other plant-based milk works too. Serve with fresh berries instead of (or alongside) the chopped hazelnuts.
+5. Any other plant-based milk works too. Serve with fresh berries instead of (or alongside) the chopped hazelnuts.

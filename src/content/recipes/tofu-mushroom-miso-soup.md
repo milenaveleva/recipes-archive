@@ -219,7 +219,4 @@ createdAt: "2026-11-29"
 2. Lower the heat, add the tamari, tofu and cabbage and simmer for 6–8 minutes, until the cabbage is tender.
 3. Take the pan off the heat and stir in the dissolved miso; do not let the soup boil again once the miso is in.
 4. Ladle into bowls and scatter the scallions on top. Add more broth if you like it thinner.
-
-## Tips
-
-- The soup freezes well; the tofu turns firmer and chewier after thawing.
+5. The soup freezes well; the tofu turns firmer and chewier after thawing.

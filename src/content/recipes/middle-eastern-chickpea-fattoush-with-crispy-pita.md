@@ -313,8 +313,5 @@ createdAt: "2026-12-22"
 5. In a small bowl, mix the remaining olive oil, the freshly squeezed lemon juice, crushed garlic, salt and freshly ground black pepper into a silky dressing.
 6. In a large salad bowl, mix the romaine, cucumber, tomatoes, radishes, red onion and fresh herbs. Drizzle with the dressing and toss gently.
 7. Scatter the slightly cooled spiced crispy chickpeas and the baked pita chips on top. Crumble over the feta and garnish with fresh pomegranate seeds. Serve straight away, so the pita chips and chickpeas stay crisp.
-
-## Tips
-
-- The salad is best when the pita and spiced chickpeas are mixed with the fresh vegetables right before serving, so they stay as crisp as possible.
-- For a more authentic touch, sprinkle the pita with a little za'atar or sumac before baking.
+8. The salad is best when the pita and spiced chickpeas are mixed with the fresh vegetables right before serving, so they stay as crisp as possible.
+9. For a more authentic touch, sprinkle the pita with a little za'atar or sumac before baking.

@@ -233,8 +233,5 @@ createdAt: "2026-12-22"
 4. Heat a frying pan or garden grill to medium-high.
 5. Cook the skewers for 2–3 minutes on each side, until nicely pink and lightly charred.
 6. Serve the hot skewers drizzled with the reserved fresh chimichurri and with lemon wedges.
-
-## Tips
-
-- If you use wooden skewers, soak them in water for 20 minutes before grilling so they don't burn.
-- Don't overcook the shrimp: 2–3 minutes per side is plenty, otherwise they dry out.
+7. If you use wooden skewers, soak them in water for 20 minutes before grilling so they don't burn.
+8. Don't overcook the shrimp: 2–3 minutes per side is plenty, otherwise they dry out.

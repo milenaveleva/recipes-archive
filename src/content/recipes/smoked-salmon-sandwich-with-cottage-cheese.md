@@ -219,7 +219,4 @@ createdAt: "2026-12-22"
 
 1. Cut the whole-wheat baguette in half, then slice it open lengthways. In a small bowl, lightly break up the curds of the cottage cheese with a fork.
 2. Add the finely chopped chives, salt, pepper and chilli powder and mix well. Spread the mixture over the bottom half of the baguette. Lay the smoked salmon, red onion rings and fresh rocket on top, and close with the other half.
-
-## Tips
-
-- For a creamier spread, blend the cottage cheese smooth with a stick blender before adding the seasonings.
+3. For a creamier spread, blend the cottage cheese smooth with a stick blender before adding the seasonings.

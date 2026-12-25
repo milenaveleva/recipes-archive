@@ -271,8 +271,5 @@ createdAt: "2026-11-14"
 8. **Glazing and serving:** Return the crispy fried tofu to the wok with the spring onions. Stir the gochujang glaze once more, then pour it directly into the hot pan.
 9. Toss quickly for 1 minute: the glaze thickens immediately from the heat and forms a beautifully glossy, sticky coating on the crispy tofu cubes.
 10. Turn off the heat under the wok and drizzle with the fragrant toasted sesame oil. Sprinkle with the fresh green spring onion rings and toasted sesame seeds. Serve immediately, hot, accompanied by steamed brown jasmine rice.
-
-## Tips
-
-- The secret to truly crispy tofu is the starch: the cornstarch coating sets immediately in the hot oil and creates a crunchy protective layer that keeps its texture even after the sticky glaze is poured over.
-- In wok dishes, preparation (mise en place) is key: measure out all the ingredients and mix the glaze before turning on the wok, because the frying and thickening happens in just 7-8 minutes!
+11. The secret to truly crispy tofu is the starch: the cornstarch coating sets immediately in the hot oil and creates a crunchy protective layer that keeps its texture even after the sticky glaze is poured over.
+12. In wok dishes, preparation (mise en place) is key: measure out all the ingredients and mix the glaze before turning on the wok, because the frying and thickening happens in just 7-8 minutes!

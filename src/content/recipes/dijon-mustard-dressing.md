@@ -145,7 +145,4 @@ createdAt: "2026-12-22"
 
 1. Put the Dijon mustard and balsamic vinegar into a tall, narrow container and blend well with a stick blender.
 2. While blending continuously, pour in the oil in a thin stream until you have a thick, smooth emulsion. Finally season with a pinch of salt, stir and chill before serving so the flavours meld.
-
-## Tips
-
-- The dressing keeps in a tightly closed jar in the fridge for up to a week. Shake before use!
+3. The dressing keeps in a tightly closed jar in the fridge for up to a week. Shake before use!

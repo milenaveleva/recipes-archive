@@ -268,8 +268,5 @@ createdAt: "2026-12-22"
 7. Preheat the oven to 200 °C (grill setting). Cut the baguette into diagonal slices, lay them on a tray lined with baking paper, top each with a slice of goat cheese and sprinkle with a little thyme.
 8. Bake the toasts for about 5-7 minutes, until the cheese melts and browns lightly on top.
 9. Ladle the hot red onion soup into bowls and serve with the freshly baked, crisp goat cheese toasts.
-
-## Tips
-
-- The secret of the perfect flavour is slow, patient caramelising: never rush the onions over high heat, as they easily turn bitter.
-- Leftover soup keeps fresh for up to 3 days in an airtight container in the fridge; loosen it with a little broth or water when reheating.
+10. The secret of the perfect flavour is slow, patient caramelising: never rush the onions over high heat, as they easily turn bitter.
+11. Leftover soup keeps fresh for up to 3 days in an airtight container in the fridge; loosen it with a little broth or water when reheating.

@@ -237,7 +237,4 @@ createdAt: "2026-12-22"
 3. Meanwhile make the dip: mix the sour cream with 1 tbsp of olive oil and the chopped chives. Season with salt and pepper, then chill in the fridge.
 4. Slice the sun-dried tomatoes and use a vegetable peeler to shave the Parmesan.
 5. To serve, top each fritter with a little rocket, a spoonful of the sour cream dip and a piece of sun-dried tomato, then sprinkle with Parmesan shavings.
-
-## Tips
-
-- The fritters can be served warm or cold; both make an excellent party bite.
+6. The fritters can be served warm or cold; both make an excellent party bite.

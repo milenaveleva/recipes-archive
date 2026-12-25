@@ -249,7 +249,4 @@ createdAt: "2026-12-22"
 
 1. Cook the brown basmati rice from dry according to the packet instructions. Cut the tempeh into small cubes, chop the onion finely, mince the garlic and grate the ginger. Heat the oil in a frying pan, add the onion and cook for about 2 minutes until soft. Then add the garlic and ginger and fry briefly, about 30 seconds. Stir in the curry paste and the peanut butter and fry a little until fragrant. Pour in the coconut milk and the vegetable broth, stir, and let it simmer gently.
 2. Add the tempeh cubes and cook for about 10 minutes until the sauce thickens. Finally, add the baby spinach (or green beans) and the lime juice and cook for another 2 minutes. Taste and season with salt as needed. Serve with the brown basmati rice.
-
-## Tips
-
-- For a crispier texture, fry the tempeh separately in a little oil before serving.
+3. For a crispier texture, fry the tempeh separately in a little oil before serving.

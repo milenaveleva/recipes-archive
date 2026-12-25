@@ -263,7 +263,4 @@ updatedAt: "2026-12-22"
 3. Meanwhile, toss the potato cubes with the onion powder, garlic powder and paprika and spread them in a single layer on the second sheet. Roast for 20–30 minutes until crisp and golden. For extra crunch, steam the cubes for 10 minutes before seasoning and roasting.
 4. Let the tomatoes cool for 10 minutes, then blend them with the oregano, chili flakes, honey and broth until smooth. Add the basil and blend briefly again.
 5. Ladle into bowls, top with the potato croutons and a few basil leaves, and serve.
-
-## Tips
-
-- Water can replace the broth for a lighter soup.
+6. Water can replace the broth for a lighter soup.

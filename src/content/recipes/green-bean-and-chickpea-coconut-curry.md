@@ -290,8 +290,5 @@ createdAt: "2026-12-22"
 6. Pour in the chopped tomatoes and the coconut milk, stir well and bring to the boil. Add the cooked chickpeas and the green beans and season with salt.
 7. Lower the heat and simmer, covered, for 12–15 minutes until the beans are tender but still have a little bite and the sauce is thick and creamy.
 8. Take the pan off the heat and squeeze in the fresh lime juice. Serve the hot curry with the steaming rice in deep plates, scattered generously with roughly chopped fresh coriander.
-
-## Tips
-
-- If you like it hotter, fry a finely sliced red chilli with the onion.
-- Frozen cut green beans work perfectly too; shorten the cooking time by 3–4 minutes.
+9. If you like it hotter, fry a finely sliced red chilli with the onion.
+10. Frozen cut green beans work perfectly too; shorten the cooking time by 3–4 minutes.

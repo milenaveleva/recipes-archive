@@ -366,7 +366,4 @@ createdAt: "2026-12-22"
 8. Slice the radishes paper-thin, put them into the cooled pickling liquid and leave them for at least 2 hours (ideally overnight). Drain before serving.
 9. Cut the bread slices into rectangles and toast them golden in a frying pan with the 1 tsp olive oil.
 10. Spread the toasted bread with Greek yogurt and pile the pickled radish slices on top. Garnish with fresh oregano. Serve the soup with the toasts.
-
-## Tips
-
-- While the radishes pickle, the red wine vinegar gives them a beautiful bright pink colour that looks wonderful against the pale green soup.
+11. While the radishes pickle, the red wine vinegar gives them a beautiful bright pink colour that looks wonderful against the pale green soup.

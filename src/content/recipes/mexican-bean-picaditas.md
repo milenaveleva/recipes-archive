@@ -285,8 +285,5 @@ createdAt: "2026-12-22"
 7. Take the cakes out of the pan and, while they are hot (mind the steam; you can use a tea towel or kitchen paper), pinch up the edges all round with your fingers into a rim and pinch the middle lightly in a few places. This characteristic pinching (pellizcada) makes the rim that stops the topping running off.
 8. Put the pan back on the heat and warm the remaining 2 tablespoons of olive oil. Lay in the pinched picaditas rim side up and fry over medium heat for 2–3 minutes, until the undersides are crisp and golden. Meanwhile spoon a little of the hot oil into the hollows too.
 9. Spread the hollow of each hot, crisp cake generously with the warm black bean purée. Top with the fresh tomato-jalapeño salsa, crumble over plenty of salty feta, drizzle with cold sour cream and finish with the reserved red onion rings and fresh coriander leaves. Serve at once, hot, with fresh lime wedges.
-
-## Tips
-
-- Do the pinching while the cakes are hot, straight after the first cooking: once the dough cools it loses its elasticity and cracks. If it feels too hot, use a clean tea towel to shape them.
-- The masa dough can be made a little ahead; keep it covered with a damp cloth so it doesn't dry out.
+10. Do the pinching while the cakes are hot, straight after the first cooking: once the dough cools it loses its elasticity and cracks. If it feels too hot, use a clean tea towel to shape them.
+11. The masa dough can be made a little ahead; keep it covered with a damp cloth so it doesn't dry out.

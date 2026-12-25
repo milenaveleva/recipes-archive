@@ -194,7 +194,4 @@ createdAt: "2026-12-22"
 3. Divide the egg mixture between the holes of a lightly oiled or paper-lined 12-hole muffin tin.
 4. Sprinkle the tops evenly with the remaining grated cheddar.
 5. Bake in an oven preheated to 180 °C for about 15–18 minutes, until nicely risen and the egg is fully set.
-
-## Tips
-
-- For a school snack they keep for up to 3 days in a sealed container in the fridge, and are great cold or gently warmed.
+6. For a school snack they keep for up to 3 days in a sealed container in the fridge, and are great cold or gently warmed.

@@ -235,7 +235,4 @@ createdAt: "2026-12-22"
 4. Heat 1 tbsp rapeseed oil in the pan over medium heat, add the onion and fry for 3-5 minutes over medium-high heat. Then add the garlic and the frozen spinach and cook over medium heat for 2-3 minutes, until the spinach wilts. Finally pour in the plant-based cream, let it bubble for 30-60 seconds, then tip the mixture into the egg bowl. If any cream is left in the pan, wipe it out with kitchen paper.
 5. Heat another 1 tbsp rapeseed oil in the pan over high heat, add the potato slices and fry for 5-7 minutes. Take the pan off the heat, pour the cheese, spinach and egg mixture over the potatoes, and put the pan in the preheated oven. Bake for 20-22 minutes at 190-200 °C.
 6. Cut the frittata into 3 portions and serve.
-
-## Tips
-
-- Serve with a fresh tomato salad or a little plant-based sour cream.
+7. Serve with a fresh tomato salad or a little plant-based sour cream.

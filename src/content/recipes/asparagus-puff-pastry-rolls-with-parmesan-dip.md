@@ -233,7 +233,4 @@ createdAt: "2026-12-22"
 3. Lay an asparagus spear on the pastry so the tip sticks out. Brush one long side of the pastry with egg yolk. Fold the short bottom edge over the end of the spear, season with salt and pepper, then roll it up in the pastry. Repeat with every spear, then put them in the freezer for 10 minutes.
 4. Finally deep-fry the rolls in hot oil until golden brown.
 5. In a bowl, mix the Greek yogurt with the plant-based sour cream. Add the vinegar, the oat milk and the grated parmesan. Stir well, taste, and season with the remaining salt and pepper. Mix again thoroughly.
-
-## Tips
-
-- Do not throw away the woody ends of the asparagus: they make an excellent base for vegetable soup!
+6. Do not throw away the woody ends of the asparagus: they make an excellent base for vegetable soup!

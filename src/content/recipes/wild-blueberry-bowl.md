@@ -154,7 +154,4 @@ updatedAt: "2026-12-22"
 
 1. Put the frozen blueberries, mango, banana and water in a blender and blend until thick and smooth. If the blades stall, add a splash more water, but only just enough to keep it moving.
 2. Scrape into a bowl and finish with your choice of toppings.
-
-## Tips
-
-- Topping ideas: sliced banana, strawberries, raspberries, a pinch of cinnamon, shredded coconut, chopped walnuts or granola.
+3. Topping ideas: sliced banana, strawberries, raspberries, a pinch of cinnamon, shredded coconut, chopped walnuts or granola.

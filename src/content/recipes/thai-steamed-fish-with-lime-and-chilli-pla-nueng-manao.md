@@ -217,8 +217,5 @@ createdAt: "2026-12-22"
 2. Set the fish over boiling water, cover and steam for 8–10 minutes, until the flesh is cooked through, flaky and white.
 3. While the fish steams, make the dressing: finely chop the garlic and chillies. In a small bowl mix them with the freshly squeezed lime juice, the fish sauce and the honey until it has completely dissolved.
 4. Take the hot steamed fish out of the steamer, spoon over plenty of the spicy lime dressing, sprinkle with freshly chopped coriander and serve at once with fragrant steamed jasmine rice.
-
-## Tips
-
-- For an even more intense citrus flavour, stir a pinch of finely grated unwaxed lime zest into the dressing.
-- Instead of cod, pike-perch, sea bass or salmon work beautifully too.
+5. For an even more intense citrus flavour, stir a pinch of finely grated unwaxed lime zest into the dressing.
+6. Instead of cod, pike-perch, sea bass or salmon work beautifully too.

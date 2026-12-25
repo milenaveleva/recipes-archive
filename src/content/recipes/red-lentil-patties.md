@@ -268,7 +268,4 @@ createdAt: "2026-12-22"
 4. Once the mixture is even, add the flour and mix thoroughly with a wooden spoon.
 5. Shape the mixture into 10 patties, put them on the prepared tray and bake for 20–25 minutes at 180–185 °C.
 6. Serve with the plant-based sour cream dip and the potatoes.
-
-## Tips
-
-- Serve the patties on their own with a light dip, or as a main course with boiled or roast potatoes. You can also stir fresh parsley into the mixture for extra freshness.
+7. Serve the patties on their own with a light dip, or as a main course with boiled or roast potatoes. You can also stir fresh parsley into the mixture for extra freshness.

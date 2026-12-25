@@ -263,7 +263,4 @@ createdAt: "2026-12-22"
 6. Bake at 150 °C (no fan) for about 75 minutes. It is ready when the top is set but still springy to the touch. Leave to cool in the oven with the door ajar.
 7. For the sauce, heat 220 g honey with about 65 ml water in a saucepan until it turns a deep golden colour (do not stir). Take off the heat, add the remaining 2½ tbsp olive oil and the cream, then return to the heat and cook until thickened. Stir in the second pinch of salt. Pour over the cake.
 8. To decorate, toast the walnuts, then toss them in the 36 g honey. Slice the remaining 150 g banana and toss the slices in the remaining 22 g honey. Decorate the cake and chill it well before serving (ideally overnight).
-
-## Tips
-
-- The water bath helps the cheesecake bake evenly and stops the top from cracking.
+9. The water bath helps the cheesecake bake evenly and stops the top from cracking.

@@ -238,8 +238,5 @@ createdAt: "2026-12-22"
 4. Stir the olive purée into the cheese sauce until it turns an even ash-grey. Season with freshly ground black pepper and, if needed, a very little salt (the cheese and olives are both salty).
 5. Toss the cooked penne into the sauce and add a few spoonfuls of the reserved pasta water. Shake vigorously over medium heat for 1 minute to emulsify the sauce into a glossy, creamy coating on every piece of pasta.
 6. Divide the pasta between warmed deep plates. Sprinkle generously with freshly grated Parmesan and finely chopped parsley and serve at once, piping hot.
-
-## Tips
-
-- The starchy pasta water is the key to a silky sauce: add it a little at a time while tossing so the cheese and cream form a perfect emulsion.
-- Use good pitted Kalamata or ripe black olives for the deepest, most authentic flavour.
+7. The starchy pasta water is the key to a silky sauce: add it a little at a time while tossing so the cheese and cream form a perfect emulsion.
+8. Use good pitted Kalamata or ripe black olives for the deepest, most authentic flavour.

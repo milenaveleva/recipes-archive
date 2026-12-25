@@ -248,7 +248,4 @@ createdAt: "2026-11-14"
 6. Toast the baguettes and brush or drizzle with the herb olive oil.
 7. Season the steamed mussels with salt, pepper and lemon juice if needed, and add a generous drizzle of herb olive oil.
 8. Serve hot and fresh, with the baguette.
-
-## Tips
-
-- As a starter, 250 g of mussels per person is enough; as a main course, count on at least 500-600 g per person.
+9. As a starter, 250 g of mussels per person is enough; as a main course, count on at least 500-600 g per person.

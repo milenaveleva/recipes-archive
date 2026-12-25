@@ -228,8 +228,5 @@ createdAt: "2026-12-22"
 2. Stir in the sour cream: lower the heat, add the silky sour cream, the salt, freshly ground black pepper and a pinch of sweet paprika. Bring to a gentle simmer, stirring, for 2–3 minutes until thick and velvety. Finally season with 1 teaspoon (about 5 ml) of the vinegar for a pleasant tang, then keep the sauce warm over the lowest heat.
 3. Poach the eggs: bring water to the boil in a deeper pan, then turn it down to a gentle simmer. Add the remaining 25 ml vinegar to the water. Crack the eggs one by one into small bowls. Stir a whirlpool into the centre of the water with a spoon and gently slide in the eggs. Simmer quietly for 3–3½ minutes, until the whites have set but the yolks are still runny and creamy. Lift them out with a slotted spoon and drain on kitchen paper.
 4. To serve, spoon the hot seasoned sour cream sauce into deep plates and remove the bay leaves. Carefully set the soft, wobbly poached eggs on top. Sprinkle with finely chopped fresh parsley and a breath of paprika. Serve at once with fresh toasted sourdough bread.
-
-## Tips
-
-- Use the freshest eggs you can for poaching, as their whites hold together better in the water.
-- Adjust the vinegar in the sauce to taste: add it gradually, tasting as you go, for a milder or tangier flavour.
+5. Use the freshest eggs you can for poaching, as their whites hold together better in the water.
+6. Adjust the vinegar in the sauce to taste: add it gradually, tasting as you go, for a milder or tangier flavour.

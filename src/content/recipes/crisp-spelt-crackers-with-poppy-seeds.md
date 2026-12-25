@@ -168,7 +168,4 @@ createdAt: "2026-12-22"
 1. Weigh out the ingredients, then knead them together well by hand on a board or in a bowl until you have an elastic dough.
 2. Wrap the dough in cling film and leave it to rest in the fridge for at least 30 minutes.
 3. Preheat the oven to 180 °C. Roll the rested dough out on a floured surface to about 2 mm thick, using only as much flour as stops it sticking. Cut out shapes of your choice and place them on a baking tray lined with baking paper. Bake for 18–20 minutes, until golden brown.
-
-## Tips
-
-- Serve the crackers with homemade körözött, hummus or a cheese spread. Kept in an airtight box, they stay crisp for days.
+4. Serve the crackers with homemade körözött, hummus or a cheese spread. Kept in an airtight box, they stay crisp for days.

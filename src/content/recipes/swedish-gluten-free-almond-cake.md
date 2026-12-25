@@ -208,7 +208,4 @@ createdAt: "2026-12-22"
 3. Meanwhile, mix the oat milk, the remaining 40 g honey, the cornstarch and the vanilla in a saucepan. Cook over medium heat until thick (about 7–9 minutes from the boil). Take off the heat, then stir in the quark, the sour cream and the egg yolks.
 4. Spread the custard over the baked base, then sprinkle with the remaining 50 g almond flour. Return to the oven and bake for a further 30–35 minutes.
 5. Leave to cool completely after baking, then chill for at least 7 hours (ideally overnight). Slice to serve.
-
-## Tips
-
-- Spread the base with a little good-quality fruit spread before adding the custard to make it even more special.
+6. Spread the base with a little good-quality fruit spread before adding the custard to make it even more special.

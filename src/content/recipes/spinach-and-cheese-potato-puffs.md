@@ -255,7 +255,4 @@ createdAt: "2026-12-22"
 4. In a large bowl, mix the grated potato, the spinach and onion mixture, the egg yolks, the oat milk, the grated cheese, the flour and the spices (nutmeg, salt, pepper). Work the mixture together thoroughly.
 5. Spoon the mixture into a piping bag and pipe puffs about 3-4 cm across and 3 cm high onto the tray. Without a piping bag you can shape small mounds with two spoons.
 6. Bake in the preheated oven for 20-25 minutes until golden brown. Serve immediately, while hot.
-
-## Tips
-
-- It is worth cooking the potatoes the day before: cold, drier potatoes are easier to work with and the puffs keep their shape better.
+7. It is worth cooking the potatoes the day before: cold, drier potatoes are easier to work with and the puffs keep their shape better.

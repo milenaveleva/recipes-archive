@@ -204,7 +204,4 @@ updatedAt: "2026-12-22"
 3. Whisk the oil with the turmeric, cumin, garlic, salt and pepper and brush it over both sides of the slices.
 4. Roast for 15–20 minutes until tender, checking often as ovens vary.
 5. Scatter with basil and serve.
-
-## Tips
-
-- Parsley, cilantro, thyme or spring onions all make good garnishes.
+6. Parsley, cilantro, thyme or spring onions all make good garnishes.

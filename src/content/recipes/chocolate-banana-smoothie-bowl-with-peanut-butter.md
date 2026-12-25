@@ -184,7 +184,4 @@ createdAt: "2026-12-22"
 1. Peel 2 medium bananas (about 300 g), slice them thinly and freeze for at least 4 hours (or overnight). Set the third banana aside for the topping.
 2. Put the frozen banana slices into a high-powered blender. Add the cocoa powder, oat milk and 20 g of the peanut butter and blend until completely smooth and creamy. Spoon into a bowl.
 3. Slice the reserved fresh banana. Top the bowl with the desiccated coconut, chopped dark chocolate and banana slices. Finally drizzle over the remaining 5 g of peanut butter and serve straight away.
-
-## Tips
-
-- Freeze the bananas when they are ripe and their skins are starting to brown: that is when they are sweetest.
+4. Freeze the bananas when they are ripe and their skins are starting to brown: that is when they are sweetest.

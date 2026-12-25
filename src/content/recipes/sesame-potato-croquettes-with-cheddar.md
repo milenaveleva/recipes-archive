@@ -190,7 +190,4 @@ createdAt: "2026-12-22"
 3. Shape the mixture into balls about 2–2.5 cm across. Roll each ball in sesame seeds, then place them on a tray lined with baking paper.
 4. Bake the croquettes at 160–170 °C for 12–15 minutes until golden and crisp.
 5. Meanwhile make the dip: mix the plant-based sour cream with the lime juice and the remaining salt. Serve the warm croquettes with the cold dip.
-
-## Tips
-
-- Serve the croquettes as a classic side with roasts, or as a snack on their own with the lime dip.
+6. Serve the croquettes as a classic side with roasts, or as a snack on their own with the lime dip.

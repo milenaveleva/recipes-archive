@@ -218,8 +218,5 @@ updatedAt: "2026-12-22"
 1. Bring the broth, bay leaf and split peas to the boil in a large pot, then simmer for about an hour, stirring now and then, until the peas are nearly soft.
 2. Add the leek, onion, celery, carrot and potato and simmer for 25–30 minutes more, until the soup is thick and the vegetables are tender. Remove the bay leaf and season with salt.
 3. Serve hot, scattered with parsley.
-
-## Tips
-
-- Water works in place of the broth.
-- The soup thickens and tastes even better the next day; cool leftovers before chilling.
+4. Water works in place of the broth.
+5. The soup thickens and tastes even better the next day; cool leftovers before chilling.

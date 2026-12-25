@@ -284,7 +284,4 @@ createdAt: "2026-12-22"
 4. While the eggs cook, warm the 2.75 tbsp of olive oil in a small pan and stir in the sriracha sauce. Keep stirring until you have a smooth sauce.
 5. Once the eggs are ready, sprinkle the shakshuka with crumbled feta, add the pickled onion, drizzle with the sriracha oil and finally garnish with fresh coriander and chilli flakes.
 6. Serve straight away, ideally with crusty bread, baguette or pitta.
-
-## Tips
-
-- You can roast the sweet potatoes the day before, so breakfast comes together much faster in the morning. Sprinkle toasted seeds or sesame on top for extra crunch.
+7. You can roast the sweet potatoes the day before, so breakfast comes together much faster in the morning. Sprinkle toasted seeds or sesame on top for extra crunch.

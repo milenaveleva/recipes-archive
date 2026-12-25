@@ -202,7 +202,4 @@ createdAt: "2026-12-22"
 3. In a large bowl, mix the dry ingredients: the whole spelt flour, the cocoa powder and the baking powder. Peel the bananas, mash them with a fork and add them to the flour mixture with the buttermilk, the egg and the rapeseed oil. Mix to a smooth batter.
 4. Finally, fold in the roughly chopped dark chocolate and the squeezed grated zucchini. Pour the batter into the prepared tin.
 5. Bake at 175–180 °C for about 40–45 minutes. Leave the cake to cool completely before slicing and serving.
-
-## Tips
-
-- It is even better served with a few fresh berries.
+6. It is even better served with a few fresh berries.

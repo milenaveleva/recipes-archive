@@ -265,7 +265,4 @@ createdAt: "2026-12-22"
 3. Peel the carrot and onion, then dice them finely together with the zucchini and celery. In a large bowl, mix the chopped vegetables with the cooked rice, lemon zest, grated Parmesan, oat milk, flour, thyme, drained tuna and olive oil. Season with salt and pepper and mix thoroughly.
 4. Spread the mixture in the prepared dish and bake at 185–190 °C for 50–55 minutes, until the top is golden brown.
 5. Take it out of the oven, let it rest for a few minutes, then divide into portions and serve warm.
-
-## Tips
-
-- Sprinkle with fresh parsley or extra Parmesan when serving for an even richer flavour.
+6. Sprinkle with fresh parsley or extra Parmesan when serving for an even richer flavour.

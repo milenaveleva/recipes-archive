@@ -154,7 +154,4 @@ updatedAt: "2026-12-22"
 1. Put the barley grass powder, lemon juice and honey in a large jug and whisk until the honey has dissolved and no clumps of powder remain.
 2. Stir in the cold water.
 3. Add the ice and pour into glasses.
-
-## Tips
-
-- Use up to 3 tsp of barley grass powder for a stronger, greener flavour.
+4. Use up to 3 tsp of barley grass powder for a stronger, greener flavour.

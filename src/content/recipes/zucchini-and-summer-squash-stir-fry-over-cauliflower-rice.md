@@ -232,7 +232,4 @@ updatedAt: "2026-12-22"
 3. Put the zucchini, squash, garlic, green onion and chilli flakes in a large non-stick pan or wok over medium-high heat and stir-fry for 5–6 minutes until the squash begins to soften.
 4. Add the honey and lemon juice and keep cooking until the vegetables are tender.
 5. Spoon the stir fry over the cauliflower rice to serve.
-
-## Tips
-
-- Lime juice works as well as lemon.
+6. Lime juice works as well as lemon.

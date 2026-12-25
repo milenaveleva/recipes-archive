@@ -303,8 +303,5 @@ createdAt: "2026-12-22"
 5. Add the cubed sweet potato, the rinsed lentils, the chopped tomatoes, half of the coconut milk (200 ml) and about 200 ml water. Season with the salt and stir well.
 6. Bring to the boil, then simmer half-covered over low heat for about 20 minutes, until the sweet potato is soft and the lentils have broken down until silky. Pour in the remaining coconut milk (200 ml) and simmer for 2–3 more minutes to get a thick, creamy sauce.
 7. Take the pan off the heat and squeeze in the juice of half the lime to balance the flavours. Serve the dahl in deep bowls with the warm rice, scatter generously with chopped fresh coriander and serve with lime wedges.
-
-## Tips
-
-- Red lentils need no soaking: they cook quickly and their natural starch makes the sauce wonderfully creamy.
-- Leftover dahl tastes even better the next day as the flavours meld. If it thickens too much on reheating, loosen it with a little water or coconut milk.
+8. Red lentils need no soaking: they cook quickly and their natural starch makes the sauce wonderfully creamy.
+9. Leftover dahl tastes even better the next day as the flavours meld. If it thickens too much on reheating, loosen it with a little water or coconut milk.

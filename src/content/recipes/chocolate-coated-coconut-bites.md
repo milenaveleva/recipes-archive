@@ -147,7 +147,4 @@ createdAt: "2026-12-22"
 1. Get a food processor or blender ready. Put in the desiccated coconut, most of the olive oil and the honey, and blend until the ingredients come together completely. Press the mixture firmly into the hollows of ice-cube trays. Put them in the freezer for at least 30 minutes to set.
 2. Once the coconut mixture has set, make the chocolate coating over a pan of simmering water. Bring a little water to the boil in a saucepan and set a heatproof bowl over it so that it does not touch the water. Break the dark chocolate into the bowl and add the remaining olive oil. Melt the chocolate over a low heat, stirring constantly, until smooth and glossy (about 3-4 minutes).
 3. Take the coconut cubes out of the freezer, pop them out of the moulds and dip each one into the melted chocolate with a fork. Place them on baking parchment, leave to set for 1-2 minutes, then serve. They keep fresh for days in the fridge.
-
-## Tips
-
-- If you have no ice-cube tray, shape the mixture by hand into small balls or bars before freezing.
+4. If you have no ice-cube tray, shape the mixture by hand into small balls or bars before freezing.

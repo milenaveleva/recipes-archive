@@ -313,8 +313,5 @@ updatedAt: "2026-12-22"
 5. Scrape the batter into the tin and bake for 50–60 minutes, until a skewer pushed into the middle comes out clean. Leave in the tin for 5 minutes, then lift out onto a rack to cool completely.
 6. For the icing, blend the cashews, honey and orange juice in a high-speed blender until perfectly smooth, scraping down the sides as you go.
 7. Spread the icing over the cooled cake, scatter with pomegranate seeds and cut into squares.
-
-## Tips
-
-- Water can replace the orange juice in the icing.
-- The cake is also good plain, without the icing.
+8. Water can replace the orange juice in the icing.
+9. The cake is also good plain, without the icing.

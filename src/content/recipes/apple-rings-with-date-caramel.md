@@ -225,8 +225,5 @@ updatedAt: "2026-12-22"
 2. Lay each apple on its side and cut it into slices about 5 mm thick. Stamp out the core of each slice with a small round cutter or bottle cap and drop the rings straight into the lemon water so they stay pale.
 3. Blend the dates, vanilla, water and the rest of the lemon juice into a thick, smooth caramel.
 4. Lift the rings out of the water and pat them dry. Spread each with caramel and finish with raspberries, raisins, mulberries, coconut and a drizzle of honey.
-
-## Tips
-
-- If the dates are dry, soak them in warm water for a few minutes before blending.
-- The toppings are optional; use any combination.
+5. If the dates are dry, soak them in warm water for a few minutes before blending.
+6. The toppings are optional; use any combination.

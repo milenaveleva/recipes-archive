@@ -210,8 +210,5 @@ createdAt: "2026-12-22"
 4. Pour the hot vanilla milk evenly over the sliced rolls. Turn them carefully with a wooden spoon so every slice soaks up the sweet milk without breaking up.
 5. Grease a baking tin or ovenproof dish with the remaining olive oil. Layer in half of the soaked rolls, sprinkle evenly with half of the lemony walnuts, then cover with the remaining rolls and scatter the rest of the walnuts on top.
 6. Bake in the oven preheated to 180 °C (top and bottom heat) for 20–25 minutes, until the walnuts on top are lightly toasted and the roll tips are crisp. Serve warm, drizzled with a little extra honey if you like.
-
-## Tips
-
-- For a richer dessert, serve it with warm vanilla custard or homemade apricot jam.
-- Rolls that are a few days old and slightly dry work best, as they hold their shape after the hot milk is poured over.
+7. For a richer dessert, serve it with warm vanilla custard or homemade apricot jam.
+8. Rolls that are a few days old and slightly dry work best, as they hold their shape after the hot milk is poured over.

@@ -243,7 +243,4 @@ createdAt: "2026-12-22"
 5. Roll the dough up from the long side, then cut it into 12 equal pieces. Arrange the rolls in the prepared dish.
 6. Beat the egg with the water in a glass and brush the tops of the rolls with it.
 7. Bake at 170–175 °C for about 30–32 minutes until golden brown. Serve warm or cold.
-
-## Tips
-
-- Drizzle with a little honey before serving for an even sweeter treat.
+8. Drizzle with a little honey before serving for an even sweeter treat.

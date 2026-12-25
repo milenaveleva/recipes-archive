@@ -233,8 +233,5 @@ createdAt: "2026-12-22"
 7. Leave the dough in the tray to rest for another 15 minutes while you preheat the oven to 180 °C (top and bottom heat).
 8. Bake in the preheated oven for 30–35 minutes until golden and soft and the plums release their juice and caramelise with the honey.
 9. Let it cool until warm, drizzle with the 15 g honey just before serving and cut into squares.
-
-## Tips
-
-- If the plums are very juicy, sprinkle the dough with 1 tbsp whole-wheat semolina before arranging the fruit.
-- Serve warm with vanilla custard for a festive dessert.
+10. If the plums are very juicy, sprinkle the dough with 1 tbsp whole-wheat semolina before arranging the fruit.
+11. Serve warm with vanilla custard for a festive dessert.

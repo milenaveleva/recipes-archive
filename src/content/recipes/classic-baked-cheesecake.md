@@ -191,7 +191,4 @@ createdAt: "2026-12-22"
 7. Pour the filling over the biscuit base and leave to rest for 5 minutes so air bubbles can escape.
 8. Boil 1.5–2 litres of water. Set the tin in a larger roasting tin and pour in enough hot water to come halfway up the side of the cake tin. Bake for 30 minutes without opening the oven.
 9. It is done when the edges are set but the centre still wobbles like jelly. Bake for another 5–10 minutes if needed. Turn off the oven, open the door a crack and let the cake cool slowly in the water bath. Once completely cool, refrigerate for at least 8 hours.
-
-## Tips
-
-- Cut the cake most neatly with a knife dipped in hot water and wiped dry. If the top cracks, decorate it with fruit.
+10. Cut the cake most neatly with a knife dipped in hot water and wiped dry. If the top cracks, decorate it with fruit.

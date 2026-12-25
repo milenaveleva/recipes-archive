@@ -251,7 +251,4 @@ createdAt: "2026-12-22"
 5. Add the olive oil and the 80 g honey and rub everything together quickly with your fingertips until you have a moist, lumpy crumble.
 6. Scatter the crumble evenly over the spiced pears and bake in the preheated oven for about 40 minutes. (If the top browns too much while the pears are still firm, cover loosely with foil.)
 7. Leave the crumble to cool for a few minutes, then serve warm with a scoop of cold vanilla ice cream.
-
-## Tips
-
-- A perfect crumble has a golden, crisp top over juicy, meltingly soft fruit; the contrast of the hot fruit and the cold melting ice cream is what makes it unforgettable.
+8. A perfect crumble has a golden, crisp top over juicy, meltingly soft fruit; the contrast of the hot fruit and the cold melting ice cream is what makes it unforgettable.

@@ -272,7 +272,4 @@ createdAt: "2026-12-22"
 4. Drain the hot pasta straight over the peas, then run cold water over both, stirring, until everything is cool.
 5. Tip the pasta and peas into a large bowl with the broccoli, celery, spring onion greens, dill and half of the dressing and mix well. Add the rest of the dressing, the sunflower seeds and the nutritional yeast and mix again.
 6. Serve straight away, or chill for 30–60 minutes first for a fuller flavour.
-
-## Tips
-
-- Leftovers keep for up to 5 days in the fridge; loosen them with a spoonful of extra dressing before serving.
+7. Leftovers keep for up to 5 days in the fridge; loosen them with a spoonful of extra dressing before serving.

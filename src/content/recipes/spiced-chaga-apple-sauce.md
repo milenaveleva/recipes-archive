@@ -160,7 +160,4 @@ updatedAt: "2026-12-22"
 
 1. Put everything in a blender and blend to a smooth sauce, scraping down the sides as needed.
 2. Eat straight away, or keep it covered in the fridge until needed.
-
-## Tips
-
-- Pears make an equally good sauce, and nutmeg can replace the cloves.
+3. Pears make an equally good sauce, and nutmeg can replace the cloves.

@@ -175,8 +175,5 @@ updatedAt: "2026-12-22"
 1. Lay the lettuce leaves out flat on a platter.
 2. Fill each leaf with cucumber, then banana slices and raspberries.
 3. Squeeze a little orange juice over the filling, roll the leaves up and eat straight away.
-
-## Tips
-
-- Swap in baby spinach or sprouts for the cucumber, mango or orange for the banana, and blackberries or strawberries for the raspberries.
-- Kale leaves can be used as wraps instead of lettuce.
+4. Swap in baby spinach or sprouts for the cucumber, mango or orange for the banana, and blackberries or strawberries for the raspberries.
+5. Kale leaves can be used as wraps instead of lettuce.

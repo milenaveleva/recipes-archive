@@ -270,8 +270,5 @@ createdAt: "2026-12-22"
 8. Cover the dish with foil and bake at 180 °C for 15 minutes so the layers heat through and the bread soaks up the flavours.
 9. Remove the foil, sprinkle the top generously with the rest of the grated cheese and bake uncovered for another 10–12 minutes until golden and bubbling.
 10. Rest for 5 minutes out of the oven, sprinkle with finely chopped fresh parsley and serve hot, cut into squares, as a hearty autumn breakfast or family brunch.
-
-## Tips
-
-- Only dip the rolls into the milk for a moment, otherwise they get soggy. One- or two-day-old, slightly dry rolls work best, as they soak up the sour cream and egg sauce perfectly. About half of the milk is left in the dish.
-- Tossing the onion rings in flour gives them their sweet, caramelised crunch, and the leftover onion oil adds great depth to the bake.
+11. Only dip the rolls into the milk for a moment, otherwise they get soggy. One- or two-day-old, slightly dry rolls work best, as they soak up the sour cream and egg sauce perfectly. About half of the milk is left in the dish.
+12. Tossing the onion rings in flour gives them their sweet, caramelised crunch, and the leftover onion oil adds great depth to the bake.

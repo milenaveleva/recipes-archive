@@ -259,8 +259,5 @@ createdAt: "2026-12-22"
 4. Wash the pointed peppers and halve them lengthways, keeping the stalks on, then carefully remove the seeds and membranes. Brush the insides of the pepper boats thinly with oil and salt them lightly.
 5. Lightly oil a baking tin or ovenproof dish. Fill the peppers generously with the millet and cheese filling and arrange them side by side in the dish.
 6. Sprinkle the tops with the grated trappista cheese. Bake in an oven preheated to 190 °C for 25–30 minutes, until the peppers are tender and the cheese is golden brown. Serve warm with fresh dill and extra sour cream if you like.
-
-## Tips
-
-- Rinsing the millet with hot water before cooking makes it neutral and mildly nutty and removes any bitter aftertaste.
-- A little smoked cheese suits the sharp sheep's cheese very well: swap part of the trappista for grated smoked cheese.
+7. Rinsing the millet with hot water before cooking makes it neutral and mildly nutty and removes any bitter aftertaste.
+8. A little smoked cheese suits the sharp sheep's cheese very well: swap part of the trappista for grated smoked cheese.

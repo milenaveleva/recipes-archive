@@ -272,7 +272,4 @@ createdAt: "2026-12-22"
 2. Heat the oil in a medium pan over high heat and fry the prepared vegetables for about 2 minutes. Stir in the tomato paste and fry for 1 more minute. Add the chopped tomatoes, then fill the empty can twice with water and add it (about 800 ml). Add the chilli powder, oregano, paprika and bay leaf and stir. Cover and simmer over medium heat for 35–45 minutes, until the sweet potato is tender.
 3. Meanwhile, clean the bell peppers, remove the cores and cut them into cubes the same size as the sweet potato. When the sweet potato is soft, add the peppers to the pan and cook for another 3–5 minutes, until tender but still crunchy.
 4. Divide the vegetable chilli between 3 plates. Before serving, sprinkle each portion with freshly chopped parsley or coriander.
-
-## Tips
-
-- Serve with a spoonful of plant-based sour cream or avocado slices for an even creamier dish.
+5. Serve with a spoonful of plant-based sour cream or avocado slices for an even creamier dish.

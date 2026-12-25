@@ -246,8 +246,5 @@ createdAt: "2026-12-22"
 5. Fry the fritters for 3–4 minutes on each side until crisp and golden. Lift them onto a plate lined with kitchen paper.
 6. For the garlic sour cream, mix the plant-based sour cream with the remaining crushed garlic clove, a pinch of salt and half the finely chopped parsley.
 7. Serve the hot, crisp fritters straight away with the cool garlic sour cream, scattered with the remaining parsley.
-
-## Tips
-
-- Squeezing the grated vegetables well is key: wrapped in a clean tea towel, the excess juice comes out even more easily.
-- A little grated cheese or toasted pumpkin seeds on top make this homely dish even richer.
+8. Squeezing the grated vegetables well is key: wrapped in a clean tea towel, the excess juice comes out even more easily.
+9. A little grated cheese or toasted pumpkin seeds on top make this homely dish even richer.

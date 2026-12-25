@@ -170,7 +170,4 @@ updatedAt: "2026-12-22"
 1. Drop the mint, barley grass powder, honey, lime juice and lime wedges into a tall glass.
 2. Press and twist with a muddler or the end of a rolling pin until the mint is bruised and fragrant.
 3. Pack the glass with crushed ice, pour over the sparkling water and stir once. Garnish with a mint sprig and drink straight away.
-
-## Tips
-
-- Top up with a second cup of sparkling water for a lighter drink.
+4. Top up with a second cup of sparkling water for a lighter drink.

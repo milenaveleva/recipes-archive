@@ -296,8 +296,5 @@ createdAt: "2026-12-22"
 5. Fold in the finely sliced spring onions and half of the parsley. Taste and add a pinch more salt or lemon juice if needed. Shape small, elongated köfte in your palm, pressing finger ridges into them.
 6. Separate the lettuce into leaves, wash and dry them, and arrange them on a large platter as a bed. Halve or quarter the cherry tomatoes, slice or dice the cucumber and scatter them among the leaves.
 7. Nestle the köfte into the lettuce leaves, sprinkle with the remaining parsley and garnish with lemon wedges. They are best wrapped in a lettuce leaf and eaten with a squeeze of lemon.
-
-## Tips
-
-- Mercimek köftesi is best at room temperature or lightly chilled, so it can be made hours ahead for a picnic or a party platter.
-- If you like heat, knead a teaspoon of Turkish pepper paste or a pinch of chilli flakes into the mixture.
+8. Mercimek köftesi is best at room temperature or lightly chilled, so it can be made hours ahead for a picnic or a party platter.
+9. If you like heat, knead a teaspoon of Turkish pepper paste or a pinch of chilli flakes into the mixture.

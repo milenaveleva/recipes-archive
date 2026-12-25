@@ -240,8 +240,5 @@ createdAt: "2026-12-22"
 6. Before draining the pasta, scoop out 150–200 ml of the starchy cooking water. Drain the penne and tip it straight into the pan with the fried cabbage.
 7. Take the pan off the heat, spoon in the 150 g ricotta, and add the grated lemon zest, 1–2 tablespoons fresh lemon juice, half of the grated Parmesan and about 100 ml pasta water. Toss well until the ricotta emulsifies with the water and Parmesan into a silky, creamy sauce that coats the pasta.
 8. If needed, add a few more spoonfuls of cooking water to get a perfectly silky texture. Serve warm in deep plates, sprinkled with the remaining Parmesan, extra lemon zest and freshly ground black pepper to taste.
-
-## Tips
-
-- Pointed cabbage is naturally sweeter and has much softer leaves than white cabbage, so it cooks through in the pan in moments without blanching.
-- The secret of the sauce is the starchy pasta water: stir the ricotta and Parmesan in with the warm water off the heat so it does not split, and you get an irresistibly silky sauce.
+9. Pointed cabbage is naturally sweeter and has much softer leaves than white cabbage, so it cooks through in the pan in moments without blanching.
+10. The secret of the sauce is the starchy pasta water: stir the ricotta and Parmesan in with the warm water off the heat so it does not split, and you get an irresistibly silky sauce.

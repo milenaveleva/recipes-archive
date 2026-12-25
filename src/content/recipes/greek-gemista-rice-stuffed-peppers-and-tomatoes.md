@@ -284,8 +284,5 @@ createdAt: "2026-12-22"
 4. Stand the hollowed peppers and tomatoes snugly side by side in an oiled baking tray or ovenproof dish. Fill them with the herby rice mixture, leaving a little space at the top because the rice will swell further as it bakes.
 5. Put the tops back on the vegetables. Drizzle with the remaining olive oil (2 tablespoons), then pour about 50–100 ml of water into the bottom of the tray so the vegetables steam gently and stay juicy.
 6. Cover the tray with foil and bake at 190 °C for 35 minutes. Then remove the foil and bake for another 15–20 minutes, until the skins of the vegetables are lightly browned and caramelised. Leave to rest for 10 minutes before serving, then crumble fresh feta over the top.
-
-## Tips
-
-- Gemista is even better the next day, once the flavours have fully come together. It is also excellent cold or at room temperature as a summer dish.
-- Leave out the feta to make the dish fully vegan.
+7. Gemista is even better the next day, once the flavours have fully come together. It is also excellent cold or at room temperature as a summer dish.
+8. Leave out the feta to make the dish fully vegan.

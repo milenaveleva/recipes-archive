@@ -151,7 +151,4 @@ updatedAt: "2026-12-22"
 
 1. Blend the bananas, blueberries, lemon juice and vanilla, if using, until smooth, scraping down the jug as needed.
 2. Pour into small glasses or jars and chill for at least 3 hours, or overnight, until set.
-
-## Tips
-
-- Ground cinnamon or cardamom can take the place of the vanilla.
+3. Ground cinnamon or cardamom can take the place of the vanilla.

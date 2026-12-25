@@ -245,8 +245,5 @@ createdAt: "2026-12-22"
 5. While the vegetables roast, make the tahini dressing: in a small bowl, whisk the tahini with the freshly squeezed lemon juice, the remaining olive oil, a pinch of salt and 2–3 tablespoons of lukewarm water until creamy and smooth.
 6. Remove the pomegranate seeds. Spread the baby spinach over a large bowl or platter as a bed, then pile the slightly cooled roasted squash and crisp chickpeas on top.
 7. Crumble the feta over the top, scatter with the pomegranate seeds and drizzle generously with the lemon-tahini dressing. Serve immediately.
-
-## Tips
-
-- To remove pomegranate seeds easily, hold the halved fruit cut side down in your palm over a bowl and tap the skin firmly with a wooden spoon.
-- If the dressing thickens too much while whisking, add 1–2 more teaspoons of lukewarm water until creamy.
+8. To remove pomegranate seeds easily, hold the halved fruit cut side down in your palm over a bowl and tap the skin firmly with a wooden spoon.
+9. If the dressing thickens too much while whisking, add 1–2 more teaspoons of lukewarm water until creamy.

@@ -310,9 +310,6 @@ createdAt: "2026-11-26"
 4. For the topping, drain the cashews and blend them with the arrowroot, onion powder, garlic powder, lemon juice, paprika, salt and ½ cup water until completely smooth.
 5. Whisk the cashew mixture in a small saucepan over medium-high heat until thick, then take it off the heat.
 6. Ladle the soup into ovenproof bowls, lay a slice of toast spread with a few spoonfuls of cashew cheese on each and broil for 2 to 3 minutes until browned. Serve at once.
-
-## Tips
-
-- Water can stand in for the broth.
-- No ovenproof bowls? Broil the topped toasts on a tray and float them on the soup.
-- The topping is optional; the soup is good on its own.
+7. Water can stand in for the broth.
+8. No ovenproof bowls? Broil the topped toasts on a tray and float them on the soup.
+9. The topping is optional; the soup is good on its own.

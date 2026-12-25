@@ -148,8 +148,5 @@ createdAt: "2026-12-22"
 3. Break the chocolate into the bowl and add the olive oil. When the water starts to boil, lower the heat and melt the chocolate over the steam, stirring constantly.
 4. Take the chocolate off the steam. Take the yogurt-coated cherries out of the freezer and dip them one by one into the melted chocolate. Put them back on the paper and return them to the freezer for 5–10 minutes, until the chocolate sets.
 5. Serve straight away, or keep them in the freezer, where they last up to 3 months.
-
-## Tips
-
-- The recipe makes 10 bonbons: 2 per serving.
-- Strawberries or raspberries work just as well as cherries.
+6. The recipe makes 10 bonbons: 2 per serving.
+7. Strawberries or raspberries work just as well as cherries.

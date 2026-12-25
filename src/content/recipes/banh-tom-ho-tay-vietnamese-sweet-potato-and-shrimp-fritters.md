@@ -287,8 +287,5 @@ createdAt: "2026-11-14"
 5. **Frying until golden brown and serving:** In a deeper pan, heat the sunflower oil to medium-high heat (about 170-175 °C). Put a portion of the battered sweet potato strips on a flat slotted spatula or ladle, shape it into a palm-sized fritter, then lay 1-2 shrimp on top, pressing them lightly into the mixture.
 6. Carefully slide the shaped fritter into the hot oil. Fry for 3-4 minutes per side until the sweet potato is crispy golden and the shrimp is nicely pink. Lift out onto a rack or paper towel to drain.
 7. Serve the hot, crispy fritters with fresh, crunchy lettuce leaves, plenty of fresh coriander and mint leaves, and the mixed nước chấm dipping sauce. For the traditional Hanoi experience, wrap a piece of fritter in a lettuce leaf together with the herbs and dip it into the tasty sauce!
-
-## Tips
-
-- The secret to the super-crispy texture is the ratio of brown rice flour to cornstarch, and drying the sweet potato thoroughly. Turmeric not only gives the fritters a beautiful golden-yellow colour but also a delicate, warm aroma.
-- When eating, always wrap the crispy fritter in a fresh lettuce leaf with mint and coriander: the fresh greens perfectly offset the sweetness of the fried sweet potato and the spicy sauce.
+8. The secret to the super-crispy texture is the ratio of brown rice flour to cornstarch, and drying the sweet potato thoroughly. Turmeric not only gives the fritters a beautiful golden-yellow colour but also a delicate, warm aroma.
+9. When eating, always wrap the crispy fritter in a fresh lettuce leaf with mint and coriander: the fresh greens perfectly offset the sweetness of the fried sweet potato and the spicy sauce.

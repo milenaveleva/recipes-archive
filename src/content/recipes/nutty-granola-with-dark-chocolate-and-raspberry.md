@@ -243,7 +243,4 @@ createdAt: "2026-12-22"
 
 1. Put the seeds (sunflower, pumpkin, sesame), the nuts (almonds, walnuts) and the coconut in a bowl and mix well. Roughly chop the walnuts or almonds if they are large. Add the olive oil and the cinnamon and mix again. Spread the mixture on a lined baking tray and bake at 160 °C for 15 minutes.
 2. Meanwhile, melt the dark chocolate with the water. After 15 minutes, take out the granola, pour the chocolate over it and toss well. Return it to the oven for another 3–4 minutes; watch it, as it burns easily. Take it out, leave to cool and stir in the freeze-dried raspberries.
-
-## Tips
-
-- Serve the granola with plain yogurt or quark, or on its own as a healthy snack.
+3. Serve the granola with plain yogurt or quark, or on its own as a healthy snack.

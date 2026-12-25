@@ -279,8 +279,5 @@ updatedAt: "2026-12-22"
 3. Add the onion, carrot, tomato and mushrooms and simmer for 4–6 minutes until just tender.
 4. Stir in the curry paste, chili (if using), honey, coconut aminos (if using), lime juice, coconut milk, spring onions and cilantro, and salt to taste. Simmer for 3–4 minutes more.
 5. Ladle into bowls and top with extra cilantro.
-
-## Tips
-
-- Fresh ginger can stand in for galangal.
-- For a homemade red curry paste, pound or blend toasted coriander and cumin seeds with dried and fresh red chilies, shallot, galangal, garlic, lemongrass, lime leaves, cilantro and lime zest; it keeps in the fridge for about a week.
+6. Fresh ginger can stand in for galangal.
+7. For a homemade red curry paste, pound or blend toasted coriander and cumin seeds with dried and fresh red chilies, shallot, galangal, garlic, lemongrass, lime leaves, cilantro and lime zest; it keeps in the fridge for about a week.

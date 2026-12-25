@@ -213,7 +213,4 @@ createdAt: "2026-11-14"
 5. Reduce the heat, add the gorgonzola and a little of the reserved pasta water. Melt the cheese until creamy, stirring constantly, then season with freshly ground black pepper.
 6. Toss the cooked tagliatelle directly into the sauce. If needed, loosen the sauce with more cooking water so it coats the pasta strands silkily.
 7. **Serving:** Divide the hot pasta among deep plates, sprinkle with the reserved fragrant toasted walnuts and freshly grated Parmesan, and finish with another touch of black pepper. Serve immediately!
-
-## Tips
-
-- For the creamiest result choose gorgonzola dolce, and always keep some of the starchy pasta cooking water, as it helps emulsify the cheese sauce!
+8. For the creamiest result choose gorgonzola dolce, and always keep some of the starchy pasta cooking water, as it helps emulsify the cheese sauce!

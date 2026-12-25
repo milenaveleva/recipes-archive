@@ -260,7 +260,4 @@ createdAt: "2026-12-22"
 1. Bring a large pot of water to the boil, drop in the broccoli florets for 1–2 minutes, then drain and run them under cold water. Tip into a large salad bowl to cool.
 2. While the broccoli cools, whisk the yoghurt, vinegar, honey, mustard, salt and pepper together in a jug.
 3. Add the spinach, capsicum, sun-dried tomatoes, feta, walnuts and spring onion greens to the bowl, pour over the dressing and toss gently until everything is lightly coated.
-
-## Tips
-
-- A few spoonfuls of canned lentils or chickpeas turn it into a light meal.
+4. A few spoonfuls of canned lentils or chickpeas turn it into a light meal.

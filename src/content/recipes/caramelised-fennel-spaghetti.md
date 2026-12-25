@@ -250,8 +250,5 @@ createdAt: "2026-11-22"
 5. Pour half of the reserved pasta water into the pan, add the extra olive oil and the freshly squeezed lemon juice. Stir with quick movements so that the starchy water and the fat form a silky emulsion.
 6. **Assembly and serving:** Pour the drained hot spaghetti straight into the fennel sauce in the pan. Sprinkle over the grated lemon zest, the freshly ground black pepper and half of the finely grated pecorino. Over medium heat, tossing and shaking continuously for 1 minute, toss until the sauce coats the strands beautifully (add a few more tablespoons of cooking water if needed).
 7. Divide the pasta among deep plates. Sprinkle with the toasted pine nuts, the reserved fresh fennel fronds and the remaining grated pecorino. Serve immediately, piping hot.
-
-## Tips
-
-- Do not throw away the fennel fronds: their aniseed-like, refreshing aroma is the perfect garnish and flavour booster when serving.
-- The pasta water is key: its starch, mixed with the olive oil, thickens the sauce naturally without needing any cream.
+8. Do not throw away the fennel fronds: their aniseed-like, refreshing aroma is the perfect garnish and flavour booster when serving.
+9. The pasta water is key: its starch, mixed with the olive oil, thickens the sauce naturally without needing any cream.

@@ -204,7 +204,4 @@ createdAt: "2026-12-22"
 1. Put the finely chopped parsley, garlic, shallots, oregano, chili, red wine vinegar, salt and pepper in a food processor. Pulse a few times to chop, but take care not to make it completely creamy: the texture should stay slightly chunky.
 2. Transfer the mixture to a bowl, pour in the extra virgin olive oil and mix well.
 3. Serve alongside grilled vegetables, halloumi or fish, or use it as a marinade before cooking. For the best result, let it stand for at least 20 minutes before serving so the flavours come together.
-
-## Tips
-
-- Kept in the fridge, chimichurri lasts up to a week, and its flavour only deepens over time.
+4. Kept in the fridge, chimichurri lasts up to a week, and its flavour only deepens over time.

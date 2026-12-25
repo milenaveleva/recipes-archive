@@ -278,8 +278,5 @@ createdAt: "2026-12-22"
 6. Add the chopped tomatoes with their juice. Season with a little more salt and pepper, then cover and simmer the sofrito over low heat for 12–15 minutes until thick, silky and rich.
 7. Turn the heat down, carefully return the seared tuna and its resting juices to the thick tomato sauce. Toss gently and warm through quietly for 2 more minutes so the flavours come together while the tuna stays tender. Remove the bay leaves.
 8. Take off the heat and sprinkle with finely chopped fresh parsley. Serve hot, with crusty whole-wheat bread or steamed brown rice to mop up every drop of the rich tomato sauce.
-
-## Tips
-
-- The golden rule for tuna: do not overcook it. A quick sear and a short rest in the sauce keep it buttery and juicy.
-- For an Andalusian tapas feel, add a handful of pitted Spanish green olives or a teaspoon of capers to the sauce at the end.
+9. The golden rule for tuna: do not overcook it. A quick sear and a short rest in the sauce keep it buttery and juicy.
+10. For an Andalusian tapas feel, add a handful of pitted Spanish green olives or a teaspoon of capers to the sauce at the end.

@@ -248,7 +248,4 @@ createdAt: "2026-12-22"
 5. Add the radicchio strips and toss over high heat for 1–2 minutes until slightly wilted but still crunchy. Season with a pinch of salt and freshly ground black pepper.
 6. Pour the broth into the pan and bring to the boil. Add the half-cooked spaghetti and a little of the reserved cooking water. Stirring constantly over medium heat, cook the pasta directly in the liquid for another 4–5 minutes (the risottata method), until it is al dente and the liquid has reduced to a glossy sauce around it.
 7. Take the pan off the heat. Stir in half of the finely grated pecorino so the pasta gets a silky, creamy coating. Serve straight away in deep plates, topped with the toasted walnuts and the remaining pecorino.
-
-## Tips
-
-- Finishing the pasta in the pan liquid (risottata) lets the spaghetti absorb all its flavour.
+8. Finishing the pasta in the pan liquid (risottata) lets the spaghetti absorb all its flavour.

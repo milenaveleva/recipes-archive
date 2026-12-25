@@ -343,8 +343,5 @@ updatedAt: "2026-12-22"
 5. Bake for 35–40 minutes, until golden on top and firm outside. They stay soft in the centre, so lift them gently.
 6. Meanwhile, blend the zucchini, date, garlic, tahini, lemon juice, dill, mint, salt and water until smooth.
 7. Pile the falafel on a bed of butter lettuce, or tuck them into single lettuce cups, add the cucumber, tomatoes, cabbage and carrot, and spoon the sauce over.
-
-## Tips
-
-- The falafel also make a good filling for a wrap.
-- Without the tahini sauce, a squeeze of lime and chili works as a lighter dressing.
+8. The falafel also make a good filling for a wrap.
+9. Without the tahini sauce, a squeeze of lime and chili works as a lighter dressing.

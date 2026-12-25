@@ -262,8 +262,5 @@ createdAt: "2026-12-22"
 4. Meanwhile, stir the sour cream with the whole-wheat flour and a few tablespoons of the warm cooking liquid in a small bowl until lump-free. Pour the roux into the pan in a thin stream, stirring constantly. Simmer gently over low heat for another 2–3 minutes, until the stew thickens silkily. Stir in half of the chopped parsley and take off the heat.
 5. Heat the remaining olive oil in a frying pan. Add the breadcrumbs and toast, stirring constantly, for 2–3 minutes until golden and crisp. Stir in the rest of the parsley at the end.
 6. Ladle the hot, creamy főzelék into deep plates and sprinkle generously with the warm, fragrant toasted crumbs. Serve with whole-wheat bread or on its own.
-
-## Tips
-
-- If the kohlrabi had tender, bright green inner leaves, slice them thinly and cook them in with the parsley for extra flavour.
-- Adjust the consistency with the amount of broth: for a looser stew, add a little more warm broth.
+7. If the kohlrabi had tender, bright green inner leaves, slice them thinly and cook them in with the parsley for extra flavour.
+8. Adjust the consistency with the amount of broth: for a looser stew, add a little more warm broth.

@@ -257,8 +257,5 @@ createdAt: "2026-12-22"
 6. Preheat the oven to 200 °C (grill setting). Slice the baguette into finger-thick rounds, lay them on a baking tray and top the larger slices with thick slices of the creamy Camembert.
 7. Put the cheese toasts into the hot oven for 5–7 minutes, until the Camembert is temptingly melted and the edges of the bread are golden.
 8. Ladle the hot soup into deep bowls, float a melting Camembert toast on top of each and serve immediately, steaming hot.
-
-## Tips
-
-- For an even richer bowl, drizzle a few drops of acacia honey over the Camembert toasts or scatter them with roughly crushed walnuts.
-- Do not rush the caramelising: a low flame and patience bring out the natural sweetness and deep flavour of the onions.
+9. For an even richer bowl, drizzle a few drops of acacia honey over the Camembert toasts or scatter them with roughly crushed walnuts.
+10. Do not rush the caramelising: a low flame and patience bring out the natural sweetness and deep flavour of the onions.

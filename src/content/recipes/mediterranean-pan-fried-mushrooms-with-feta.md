@@ -222,8 +222,5 @@ createdAt: "2026-12-22"
 2. Heat the olive oil in a large frying pan over medium heat. Add the crushed garlic and the mushrooms and fry for 4–5 minutes until golden brown.
 3. Add the zucchini and the halved cherry tomatoes. Season with oregano, a pinch of salt and freshly ground black pepper. Fry for another 3–4 minutes until the vegetables soften slightly but stay crisp.
 4. Take the pan off the heat, crumble the feta over the warm vegetables and serve straight away, on its own or with fresh bread.
-
-## Tips
-
-- Serve with crusty whole-grain sourdough or pita bread for dipping.
-- Don't wash the mushrooms in water before frying; just wipe them with kitchen paper so they brown nicely.
+5. Serve with crusty whole-grain sourdough or pita bread for dipping.
+6. Don't wash the mushrooms in water before frying; just wipe them with kitchen paper so they brown nicely.

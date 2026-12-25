@@ -172,8 +172,5 @@ createdAt: "2026-12-22"
 4. Pile the kale on one tray, sprinkle over the oil, nutritional yeast, paprika and salt and turn the leaves lightly with your hands until evenly seasoned, without rubbing or crushing them.
 5. Spread the kale in a single layer over both trays and bake for 8 minutes. Swap the trays round and bake for another 5–8 minutes, checking often, until the leaves are dry and crisp.
 6. Let them cool on the trays for a couple of minutes; they crisp further as they cool.
-
-## Tips
-
-- Store any leftovers in an airtight container with a sheet of kitchen paper to absorb moisture.
-- Swapping 1 tsp of the oil for hot sauce gives the chips a kick.
+7. Store any leftovers in an airtight container with a sheet of kitchen paper to absorb moisture.
+8. Swapping 1 tsp of the oil for hot sauce gives the chips a kick.

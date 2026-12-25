@@ -237,7 +237,4 @@ createdAt: "2026-12-22"
 3. Pour the glaze over the fish, add the lemon slices and cook for about 3 minutes on each side. Then lift the fish out of the pan.
 4. Stir the chopped parsley into the glaze left in the pan and let it bubble and reduce for a few minutes, until it is as thick as honey.
 5. Serve the fish with the thick glaze poured over it, garnished with fresh mustard cress.
-
-## Tips
-
-- Serve with steamed brown rice or a light green salad so the flavours of the glaze come through.
+6. Serve with steamed brown rice or a light green salad so the flavours of the glaze come through.

@@ -278,7 +278,4 @@ createdAt: "2026-12-22"
 12. Stir the squash purée into the cooked rice.
 13. Add the finely grated Parmesan, stir, and season with salt and pepper to taste.
 14. The risotto should be soft and loose, spreading gently on the plate.
-
-## Tips
-
-- The secret of a perfect risotto is constant stirring and adding the broth gradually, which makes it really creamy.
+15. The secret of a perfect risotto is constant stirring and adding the broth gradually, which makes it really creamy.

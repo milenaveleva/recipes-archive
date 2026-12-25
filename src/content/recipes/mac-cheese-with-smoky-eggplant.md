@@ -323,7 +323,4 @@ updatedAt: "2026-12-22"
 5. Blend the potatoes and carrot with the onion powder, garlic, smoked paprika and lemon juice, adding the almond milk gradually until the sauce is smooth and pourable.
 6. Boil the pasta in plenty of water until al dente, following the packet timing, and drain.
 7. Return the pasta to the pot with the sauce and peas and stir over low heat until the peas are hot. Fold in the eggplant and serve.
-
-## Tips
-
-- Water can replace the almond milk in the sauce.
+8. Water can replace the almond milk in the sauce.

@@ -263,7 +263,4 @@ updatedAt: "2026-12-22"
 5. Layer the sliced potatoes in a medium baking dish, scattering onion, broccoli, mushrooms and parsley between the layers. Spread the sauce over the top.
 6. Bake for 40–50 minutes until the potatoes are tender and the top is browned; cover the dish if the top colours before the potatoes are done.
 7. Leave to settle for 10–15 minutes before serving.
-
-## Tips
-
-- The add-ins are flexible: use any or all of them.
+8. The add-ins are flexible: use any or all of them.

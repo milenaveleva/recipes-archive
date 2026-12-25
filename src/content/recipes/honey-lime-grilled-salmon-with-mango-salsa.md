@@ -233,8 +233,5 @@ createdAt: "2026-12-22"
 3. Rinse the salmon fillet, pat it dry with kitchen paper and season both sides with salt and pepper. In a small bowl, stir the honey, the juice of the other lime and 1 tablespoon of extra virgin olive oil until smooth.
 4. Heat a grill pan over medium-high heat. Lay the salmon fillets in the hot pan skin side down and cook for 3–4 minutes. Turn the salmon, brush it with the honey-lime glaze and cook for another 2–3 minutes, until the outside caramelises but the inside stays juicy and tender.
 5. Put the salmon on plates, spoon plenty of the cool mango salsa alongside and garnish with extra lime slices. Serve straight away, while warm.
-
-## Tips
-
-- For a spicier salsa, stir in a little finely chopped fresh chilli or jalapeño.
-- Take care not to overcook the salmon: it is best when the inside is still slightly pink and tender.
+6. For a spicier salsa, stir in a little finely chopped fresh chilli or jalapeño.
+7. Take care not to overcook the salmon: it is best when the inside is still slightly pink and tender.

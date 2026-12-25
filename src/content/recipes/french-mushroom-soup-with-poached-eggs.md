@@ -301,7 +301,4 @@ createdAt: "2026-12-22"
 8. Bring a pan of water to the boil for the eggs, add the vinegar, then lower the heat to a gentle simmer (about 80–85 °C). Stir a gentle whirlpool into the water with a wooden spoon and slide in the eggs one at a time from a small bowl. Poach for 3 minutes, until the whites are set but the yolks are still runny. Lift out with a slotted spoon onto kitchen paper.
 9. Slice the baguette and toast it golden and crisp in a dry frying pan or toaster.
 10. Ladle the hot, creamy mushroom soup generously into deep plates. Set a poached egg in the centre of each, and garnish with the browned mushrooms, the rest of the tarragon and a little freshly ground black pepper. Serve with the crisp baguette.
-
-## Tips
-
-- The secret of a perfect poached egg is a fresh egg and gently simmering, vinegared water. Do not let the water boil hard, or it will tear the white apart.
+11. The secret of a perfect poached egg is a fresh egg and gently simmering, vinegared water. Do not let the water boil hard, or it will tear the white apart.

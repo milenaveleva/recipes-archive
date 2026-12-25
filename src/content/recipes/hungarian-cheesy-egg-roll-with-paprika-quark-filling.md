@@ -226,8 +226,5 @@ createdAt: "2026-12-22"
 4. While the egg sheet cools, make the creamy quark filling: mash the quark with a fork, then mix it smooth with the sour cream and the paprika. Dice the spring onions and the kapia pepper very finely and fold them into the quark cream.
 5. Lay the lukewarm egg sheet flat on the work surface. Spread the paprika and spring-onion quark cream evenly over it, leaving a finger-wide border around the edges.
 6. Using the baking paper, roll it up tightly from the long side. Wrap it in the paper and let it rest for 10–15 minutes so it slices neatly. Serve cut into diagonal slices.
-
-## Tips
-
-- The roll is perfect both warm and chilled: cold, it slices even more neatly, so you can make it the evening before a lazy weekend brunch.
-- For more flavour, mix a little finely chopped fresh dill or a pinch of smoked paprika into the quark cream.
+7. The roll is perfect both warm and chilled: cold, it slices even more neatly, so you can make it the evening before a lazy weekend brunch.
+8. For more flavour, mix a little finely chopped fresh dill or a pinch of smoked paprika into the quark cream.

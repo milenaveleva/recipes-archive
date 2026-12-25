@@ -312,7 +312,4 @@ updatedAt: "2026-12-22"
 6. Brown them in a large non-stick skillet over medium-high heat for 4 to 6 minutes per side, until crisp.
 7. For the sauce, blend the zucchini, cashews, lemon juice, onion powder, garlic powder and salt until very smooth, adding a splash of water if needed, then stir in the dill.
 8. Serve the hot pierogi with the sauce alongside.
-
-## Tips
-
-- Chives can replace the dill in the sauce.
+9. Chives can replace the dill in the sauce.

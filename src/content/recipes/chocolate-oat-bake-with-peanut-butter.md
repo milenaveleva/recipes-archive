@@ -179,7 +179,4 @@ createdAt: "2026-12-22"
 2. In a bowl mix all the ingredients: the oats, soy milk, chopped dark chocolate, vanilla extract, honey, peanut butter and a pinch of salt. Stir until evenly combined.
 3. Spread the mixture in the prepared tin and bake for 35 minutes.
 4. Let it cool completely in the tin before slicing. Serve at room temperature, topped with fresh fruit or a little plant-based whipped cream.
-
-## Tips
-
-- It is even better drizzled with a little melted dark chocolate before serving.
+5. It is even better drizzled with a little melted dark chocolate before serving.

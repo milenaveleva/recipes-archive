@@ -190,8 +190,5 @@ createdAt: "2026-12-22"
 2. Whisk the eggs in a large bowl, then stir in the chopped capsicum, tomato, basil and spring onion greens with the salt.
 3. Pour the mixture into the tray and scatter the cheese over the top.
 4. Bake for 25–30 minutes, until puffed and set.
-
-## Tips
-
-- They freeze well; reheat for 30–60 seconds in the microwave.
-- Zucchini, spinach or other vegetables you like can go into the egg mixture too.
+5. They freeze well; reheat for 30–60 seconds in the microwave.
+6. Zucchini, spinach or other vegetables you like can go into the egg mixture too.

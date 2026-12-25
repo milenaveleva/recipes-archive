@@ -249,8 +249,5 @@ createdAt: "2026-11-14"
 4. For the sauce, chop the remaining two cloves of garlic and the red chilli and crush them in a mortar or food processor. Add the fish sauce, honey and freshly squeezed lime juice. Stir until the honey dissolves, giving a balanced, spicy sauce.
 5. **Cooking and serving:** Heat a grill pan to medium-high with the remaining 1 tablespoon of sunflower oil. Place the sea bass fillets skin side down in the hot pan and cook for 3-4 minutes until the skin is nice and crisp. Then carefully turn them over and cook the flesh side for another 2 minutes until done.
 6. Place the crispy fillets on plates with the steamed brown jasmine rice, drizzle with the spicy lemongrass-chilli sauce, and serve immediately garnished with fresh coriander leaves and lime wedges.
-
-## Tips
-
-- Sea bass skin gets truly crisp if you pat it completely dry with a paper towel before cooking and, once in the hot pan, gently press it down with a spatula for the first 30 seconds so it does not curl up.
-- If the outer layer of the lemongrass is woody, remove the first 1-2 layers and use only the tender, lower white-pale green part of the stalk for the delicate seasoning.
+7. Sea bass skin gets truly crisp if you pat it completely dry with a paper towel before cooking and, once in the hot pan, gently press it down with a spatula for the first 30 seconds so it does not curl up.
+8. If the outer layer of the lemongrass is woody, remove the first 1-2 layers and use only the tender, lower white-pale green part of the stalk for the delicate seasoning.

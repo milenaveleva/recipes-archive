@@ -183,7 +183,4 @@ updatedAt: "2026-12-22"
 2. Scoop the cantaloupe and honeydew into balls with a melon baller.
 3. Thread the melon balls onto the skewers, alternating with blueberries, and finish each with a watermelon star.
 4. If you like, stir the lime zest into the honey and drizzle it over the stars just before serving.
-
-## Tips
-
-- A canary melon can replace the cantaloupe.
+5. A canary melon can replace the cantaloupe.

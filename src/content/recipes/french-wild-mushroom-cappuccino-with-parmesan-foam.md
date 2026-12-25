@@ -245,8 +245,5 @@ createdAt: "2026-12-22"
 6. For the Parmesan foam, gently warm the milk in a small saucepan with the remaining olive oil and the finely grated Parmesan. Heat only until the cheese melts; do not boil.
 7. Froth the warm Parmesan milk with a milk frother or stick blender until a soft, airy, thick foam forms on top.
 8. Pour the hot soup into cups or small bowls and gently spoon the Parmesan foam on top. Finish with a little ground pepper and a few fresh thyme leaves.
-
-## Tips
-
-- For the best cappuccino texture, froth the foam with a handheld or electric milk frother just before serving.
-- Serve with freshly toasted whole-wheat baguette slices.
+9. For the best cappuccino texture, froth the foam with a handheld or electric milk frother just before serving.
+10. Serve with freshly toasted whole-wheat baguette slices.

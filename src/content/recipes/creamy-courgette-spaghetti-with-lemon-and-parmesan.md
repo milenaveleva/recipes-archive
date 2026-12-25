@@ -258,7 +258,4 @@ createdAt: "2026-11-22"
 3. Before draining the pasta, ladle out 200 ml of the cooking water, then drain the spaghetti.
 4. Heat 2 tablespoons of oil in a frying pan over medium heat. Add the chopped onion, garlic and courgette cubes and fry for 2 minutes. Then pour in 100-200 ml of the reserved cooking water, add the courgette ribbons, the plant-based cooking cream, the grated lemon zest, salt and pepper. Cook everything together for 1 minute. Finally fold in the drained spaghetti and the chopped parsley.
 5. Divide the finished courgette spaghetti into 4 portions, sprinkle with the grated Parmesan and garnish with fresh basil. Serve warm.
-
-## Tips
-
-- For a vegan version, use soy cooking cream and a vegan Parmesan substitute.
+6. For a vegan version, use soy cooking cream and a vegan Parmesan substitute.

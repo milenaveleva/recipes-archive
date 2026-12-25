@@ -205,7 +205,4 @@ createdAt: "2026-12-22"
 1. In a bowl, mix the dressing ingredients: the white wine vinegar, honey, salt and pepper. Add about 50 ml water and stir until the honey and salt have completely dissolved.
 2. Wash the tomatoes and cut them into cubes or wedges as you like. Add them to the dressing with the finely chopped onion and the chopped parsley.
 3. Finally drizzle with the sunflower oil and toss gently. Chill for 10–15 minutes before serving so the flavours come together.
-
-## Tips
-
-- You can serve the salad straight away, but it is even more refreshing chilled. It goes very well with paprika potatoes.
+4. You can serve the salad straight away, but it is even more refreshing chilled. It goes very well with paprika potatoes.

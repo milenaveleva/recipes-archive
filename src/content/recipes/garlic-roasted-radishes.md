@@ -196,7 +196,4 @@ updatedAt: "2026-12-22"
 2. Toss the radishes with the garlic, lemon juice, rosemary, pepper and salt.
 3. Spread them out in one layer and roast for 30–40 minutes, stirring halfway, until tender and crisp at the edges.
 4. Cool for 5 minutes and serve scattered with parsley.
-
-## Tips
-
-- Chives work in place of the parsley.
+5. Chives work in place of the parsley.

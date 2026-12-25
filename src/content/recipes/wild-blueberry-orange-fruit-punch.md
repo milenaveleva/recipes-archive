@@ -185,7 +185,4 @@ updatedAt: "2026-12-22"
 1. Stir the honey into the orange juice until dissolved, then pour into a large pitcher with the blueberry juice.
 2. Add the apple, peach, strawberries and orange slices, top up with sparkling water if using, and stir.
 3. Serve straight away, spooning some fruit into each glass.
-
-## Tips
-
-- A nectarine or pear works in place of the peach.
+4. A nectarine or pear works in place of the peach.

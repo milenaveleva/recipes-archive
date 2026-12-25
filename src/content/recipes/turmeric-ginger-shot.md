@@ -147,7 +147,4 @@ updatedAt: "2026-12-01"
 1. Roughly chop the ginger.
 2. Blend the ginger with the lemon juice, turmeric and water until smooth.
 3. Strain through a fine sieve, pressing on the pulp, and drink straight away or keep in a sealed jar in the fridge for up to a week.
-
-## Tips
-
-- Orange juice in place of the water makes a sweeter shot.
+4. Orange juice in place of the water makes a sweeter shot.

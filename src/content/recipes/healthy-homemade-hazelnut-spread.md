@@ -161,7 +161,4 @@ createdAt: "2026-12-22"
 2. Put the hazelnuts in a tea towel and rub them hard with your hands; this way the skins come off easily. Pick out the clean nuts, put them in a food processor and grind them as finely as possible. Stop the machine now and then and scrape down the sides so you get an evenly smooth butter.
 3. Add the olive oil, cocoa powder, honey and 60 ml of water. Keep blending until everything comes together into a silky smooth spread. If your machine is weaker, take breaks so it doesn't overheat.
 4. Store the spread in the fridge and eat it as soon as possible.
-
-## Tips
-
-- You can adjust the consistency with the amount of water: for a thinner spread, add a little more.
+5. You can adjust the consistency with the amount of water: for a thinner spread, add a little more.

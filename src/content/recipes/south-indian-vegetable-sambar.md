@@ -306,8 +306,5 @@ createdAt: "2026-12-22"
 6. Bring to the boil, then cover and simmer over low heat for about 20–25 minutes, until the lentils and vegetables are completely tender and the stew has thickened to a creamy consistency.
 7. Take off the heat and stir in the fresh lemon juice, which gives sambar its traditional pleasantly tangy South Indian flavour. Add more salt if needed.
 8. Serve warm with the basmati rice, generously sprinkled with fresh chopped coriander.
-
-## Tips
-
-- Sambar is traditionally made with tamarind, which fresh lemon juice replaces perfectly for the characteristic mildly sour flavour.
-- It can be enriched with other seasonal vegetables too: zucchini, squash or green beans all go beautifully in this hearty Indian one-pot dish.
+9. Sambar is traditionally made with tamarind, which fresh lemon juice replaces perfectly for the characteristic mildly sour flavour.
+10. It can be enriched with other seasonal vegetables too: zucchini, squash or green beans all go beautifully in this hearty Indian one-pot dish.

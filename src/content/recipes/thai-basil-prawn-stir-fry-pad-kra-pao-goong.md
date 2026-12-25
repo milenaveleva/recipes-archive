@@ -270,8 +270,5 @@ createdAt: "2026-12-22"
 6. Add the prawns and toss over high heat for 1–2 minutes until pink. Pour in the sauce and bubble for 1 minute so it coats the prawns.
 7. Turn off the heat, add the basil leaves and toss quickly so they just wilt in the residual heat and release their aroma.
 8. Spoon the hot rice into deep plates, top with the saucy basil prawns and a crisp fried egg, and serve with lime wedges.
-
-## Tips
-
-- For a real Thai wok experience the pan must be very hot and the cooking should take only a few minutes, so the prawns stay tender and juicy.
-- Add the basil only at the very end, off the heat, so it keeps its bright green colour and fresh aroma.
+9. For a real Thai wok experience the pan must be very hot and the cooking should take only a few minutes, so the prawns stay tender and juicy.
+10. Add the basil only at the very end, off the heat, so it keeps its bright green colour and fresh aroma.

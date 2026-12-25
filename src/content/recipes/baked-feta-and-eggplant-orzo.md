@@ -257,8 +257,5 @@ createdAt: "2026-12-22"
 4. Bake in the oven at 200 °C for 25–30 minutes, until the orzo has absorbed the liquid and is tender and the feta is soft and lightly browned on top.
 5. Take the tray out of the oven. Break up the hot baked feta with a wooden spoon or fork and stir it through the orzo and the juicy vegetables so it coats every grain.
 6. Grate over the zest of the washed lemon, add a few drops of fresh lemon juice and scatter with torn fresh basil leaves. Serve hot straight away.
-
-## Tips
-
-- For a richer flavour, scatter a handful of black Kalamata olives into the tray before baking.
-- Leftovers are excellent the next day: reheat in a pan with a few drops of water or olive oil to bring back the creaminess.
+7. For a richer flavour, scatter a handful of black Kalamata olives into the tray before baking.
+8. Leftovers are excellent the next day: reheat in a pan with a few drops of water or olive oil to bring back the creaminess.

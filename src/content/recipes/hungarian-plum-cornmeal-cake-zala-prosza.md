@@ -254,8 +254,5 @@ createdAt: "2026-12-22"
 8. Sprinkle the plums with the ground cinnamon, then dot the remaining 100 g of plant-based sour cream between the plums with a small spoon.
 9. Bake in the preheated oven for 35–40 minutes until the edges are golden and crisp, the fruit is soft and the centre has set.
 10. Take out of the oven and leave to cool in the tin for at least 15–20 minutes so it slices neatly. Before serving, drizzle the top with honey, then cut into squares.
-
-## Tips
-
-- The secret of a cornmeal prósza is the resting time: in 10–15 minutes the grains soak up the yogurt and sour cream, so after baking the inside stays creamy and soft rather than dry or hard.
-- If your plums are on the tart side, drizzle a little extra honey over the fruit along with the cinnamon before baking for a more caramelised flavour.
+11. The secret of a cornmeal prósza is the resting time: in 10–15 minutes the grains soak up the yogurt and sour cream, so after baking the inside stays creamy and soft rather than dry or hard.
+12. If your plums are on the tart side, drizzle a little extra honey over the fruit along with the cinnamon before baking for a more caramelised flavour.

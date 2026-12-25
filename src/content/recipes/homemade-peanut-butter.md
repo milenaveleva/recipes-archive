@@ -126,9 +126,6 @@ createdAt: "2026-12-22"
 
 1. Tip the peanuts into a food processor and run it for about 5 minutes, stopping to scrape down the sides now and then. The nuts go from crumbs to a thick paste and finally to a smooth, runny butter.
 2. Season with salt if you like, then spoon into a clean jar with a lid.
-
-## Tips
-
-- It keeps for about a week at room temperature or a month in the fridge.
-- If your processor struggles, warm the peanuts in a 150 °C oven for 10 minutes first to loosen their oils.
-- Blend in a little honey for a sweeter spread.
+3. It keeps for about a week at room temperature or a month in the fridge.
+4. If your processor struggles, warm the peanuts in a 150 °C oven for 10 minutes first to loosen their oils.
+5. Blend in a little honey for a sweeter spread.

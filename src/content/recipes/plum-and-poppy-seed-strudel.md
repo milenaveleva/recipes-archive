@@ -217,7 +217,4 @@ createdAt: "2026-12-22"
 6. Using the tea towel, roll the strudel up tightly and fold in the two ends so the filling does not run out. Lift it onto the tray.
 7. Brush the top of the strudel with the remaining olive oil, then bake in the preheated oven for about 25–30 minutes until golden brown and crisp.
 8. Leave it to cool for 10–15 minutes, then slice and drizzle the top with the 15 g honey.
-
-## Tips
-
-- Serve warm with a scoop of vanilla ice cream or vanilla custard for the perfect Sunday treat.
+9. Serve warm with a scoop of vanilla ice cream or vanilla custard for the perfect Sunday treat.

@@ -181,8 +181,5 @@ updatedAt: "2026-12-22"
 4. Add the ice water and salt and process to a smooth paste, scraping down the bowl now and then.
 5. Thin with more ice water a spoonful at a time if needed, then taste and add more lemon or salt.
 6. Spoon into a clean jar. It keeps in the fridge for a few days, or freeze it in an ice cube tray.
-
-## Tips
-
-- Pine nuts can replace the walnuts.
-- For a nut-free version, leave out the walnuts and blend in half a celery stalk and a teaspoon of raw honey to soften the basil.
+7. Pine nuts can replace the walnuts.
+8. For a nut-free version, leave out the walnuts and blend in half a celery stalk and a teaspoon of raw honey to soften the basil.

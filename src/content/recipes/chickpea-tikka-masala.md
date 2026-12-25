@@ -293,8 +293,5 @@ updatedAt: "2026-12-22"
 4. Add the tomatoes, broth, chickpeas, tomato paste, 180 ml of the coconut milk and the curry leaves, if using. Simmer for 15–25 minutes until the sauce has thickened.
 5. Take the pot off the heat, stir in the rest of the coconut milk and season with salt, if using.
 6. Steam the cauliflower rice for 3–4 minutes and serve the curry over it, scattered with cilantro.
-
-## Tips
-
-- Swap the chickpeas for about 1½ cups of mixed vegetables such as cauliflower, broccoli, carrot or bell pepper.
-- Brown rice, quinoa or millet also work as the base.
+7. Swap the chickpeas for about 1½ cups of mixed vegetables such as cauliflower, broccoli, carrot or bell pepper.
+8. Brown rice, quinoa or millet also work as the base.

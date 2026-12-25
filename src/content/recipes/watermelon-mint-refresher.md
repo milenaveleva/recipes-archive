@@ -136,7 +136,4 @@ updatedAt: "2026-12-22"
 
 1. Blend the watermelon, mint and lime juice on high for about a minute.
 2. Strain into glasses and serve.
-
-## Tips
-
-- Cut stars from extra watermelon with a cookie cutter and perch them on the rim of each glass.
+3. Cut stars from extra watermelon with a cookie cutter and perch them on the rim of each glass.

@@ -284,8 +284,5 @@ createdAt: "2026-12-22"
 7. Return the crisp tofu to the wok. Stir the bulgogi sauce again and pour it straight into the hot wok.
 8. Toss quickly over high heat for 1–2 minutes: the cornstarch thickens the sauce in seconds into a glossy, rich glaze that coats the tofu and vegetables.
 9. Turn off the heat. Drizzle with the toasted sesame oil and sprinkle with the reserved spring onion greens and the golden sesame seeds. Serve hot straight away with the rice, cooked in twice its volume of lightly salted water until tender.
-
-## Tips
-
-- The secret of crisp tofu is pressing it: if you have time, weigh down the wrapped block (for example with a chopping board and a tin) for 10 minutes so it forms a beautiful crust in the hot wok without releasing liquid.
-- Stir-frying is all about speed: have every ingredient and the sauce measured out next to the wok before you start, as the cooking takes only 6–8 minutes.
+10. The secret of crisp tofu is pressing it: if you have time, weigh down the wrapped block (for example with a chopping board and a tin) for 10 minutes so it forms a beautiful crust in the hot wok without releasing liquid.
+11. Stir-frying is all about speed: have every ingredient and the sauce measured out next to the wok before you start, as the cooking takes only 6–8 minutes.

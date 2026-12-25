@@ -268,7 +268,4 @@ createdAt: "2026-12-22"
 5. In a small bowl, whisk the remaining 2 tablespoons of olive oil with the balsamic vinegar, honey and the remaining salt and pepper.
 6. In a large bowl, toss the still-warm bulgur with the roasted beetroot and onion, then pour over the balsamic dressing.
 7. Just before serving, gently fold in the rocket, crumble the goat cheese over the top and scatter with the toasted walnuts. Serve warm or lukewarm.
-
-## Tips
-
-- With pre-cooked vacuum-packed beetroot the roasting time halves to about 12–15 minutes.
+8. With pre-cooked vacuum-packed beetroot the roasting time halves to about 12–15 minutes.

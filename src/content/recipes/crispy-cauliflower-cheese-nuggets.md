@@ -197,7 +197,4 @@ createdAt: "2026-12-22"
 2. Put the dried cauliflower in a bowl, crack in the egg and mash until smooth. Then mix in the cornmeal crumbs, the grated edam, the oregano and salt to taste. Put the bowl in the fridge and start preheating the oven to 200°C.
 3. Once the oven is hot, line a baking tray with baking paper and take the cauliflower mixture out of the fridge. Shape it into discs or any shapes you like on the tray, about 0.5-1 cm thick. Bake the nuggets at 190-200°C for 15-20 minutes, until golden brown.
 4. Let the cauliflower cheese nuggets cool a little, then serve.
-
-## Tips
-
-- Serve with a fresh dip, such as garlicky plant-based sour cream or tomato sauce!
+5. Serve with a fresh dip, such as garlicky plant-based sour cream or tomato sauce!

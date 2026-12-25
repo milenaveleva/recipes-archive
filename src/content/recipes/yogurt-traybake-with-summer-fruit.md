@@ -232,7 +232,4 @@ createdAt: "2026-12-22"
 4. Use a spoon to dot small blobs of the quark filling over the batter.
 5. Arrange the cleaned fruit, cut up where needed, over the top, then drizzle with the vanilla and scatter over the flaked almonds.
 6. Bake in a fan oven at 160 °C for about 40–50 minutes. The time depends on the size of the tray and how juicy the fruit is. Check with a skewer. Cut into 16 slices.
-
-## Tips
-
-- If you use tarter fruit, drizzle a little more honey over it before baking.
+7. If you use tarter fruit, drizzle a little more honey over it before baking.

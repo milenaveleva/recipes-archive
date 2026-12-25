@@ -178,8 +178,5 @@ createdAt: "2026-12-22"
 3. Put the chickpeas, dates, peanut butter and cinnamon in a food processor and blend to a smooth paste.
 4. Shape the mixture into small balls with your palms.
 5. Roll the balls in desiccated coconut or cocoa powder as you like. They can be served straight away, but the texture is even better after a spell in the fridge.
-
-## Tips
-
-- If the mixture is too soft, chill it for 15–20 minutes before shaping.
-- Try other nut butters too, such as almond or cashew butter, for variety.
+6. If the mixture is too soft, chill it for 15–20 minutes before shaping.
+7. Try other nut butters too, such as almond or cashew butter, for variety.

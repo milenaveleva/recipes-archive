@@ -275,8 +275,5 @@ createdAt: "2026-12-22"
 5. While the soup simmers, make the dumpling dough: in a bowl, beat the 3¼ tablespoons of olive oil with the egg, a pinch of salt and half the chopped parsley until smooth. Gradually work in the flour until you have a silky, soft dumpling dough.
 6. Using two teaspoons, drop neat little dumplings into the simmering soup. Cook them covered over low heat for 5–6 minutes, until they are light and float to the surface.
 7. Take the soup off the heat, remove the woody thyme stems and stir in the remaining parsley. Serve piping hot in deep bowls.
-
-## Tips
-
-- For the lightest dumplings, beat the fat and egg together well and don't overmix the dough once the flour is in.
-- For a deeper woodland flavour, replace some of the mushrooms with dried or frozen porcini soaked in warm water.
+8. For the lightest dumplings, beat the fat and egg together well and don't overmix the dough once the flour is in.
+9. For a deeper woodland flavour, replace some of the mushrooms with dried or frozen porcini soaked in warm water.

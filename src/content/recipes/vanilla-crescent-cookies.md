@@ -212,7 +212,4 @@ updatedAt: "2026-12-22"
 5. Cut each log into 10 pieces, roll each into a short rope and bend it into a crescent on the baking sheet.
 6. Bake for 8–10 minutes until just golden; the cookies firm up as they cool. Leave to cool completely.
 7. Warm the glaze honey with the vanilla until runny and brush a thin layer over each crescent.
-
-## Tips
-
-- The cookies keep for 1–2 days in an airtight tin at room temperature.
+8. The cookies keep for 1–2 days in an airtight tin at room temperature.

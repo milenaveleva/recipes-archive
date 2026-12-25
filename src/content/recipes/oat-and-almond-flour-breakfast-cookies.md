@@ -247,7 +247,4 @@ createdAt: "2026-12-22"
 3. In a smaller bowl, beat the mashed banana with the olive oil and honey, then pour it into the dry mix and stir until there are no dry pockets.
 4. With damp hands, take scoops of about 60 ml of the mixture and pat each into a round about 5 cm wide. They hold their shape in the oven, so they can sit close together on one tray; rinse your hands whenever the mixture starts to cling.
 5. Bake for 17–19 minutes, until the bases are golden and the tops are colouring. Leave them on the tray for 5 minutes, then cool fully on a rack.
-
-## Tips
-
-- Store airtight at room temperature for up to 3 days, or freeze for up to a month; a frozen cookie thaws in 10–15 minutes.
+6. Store airtight at room temperature for up to 3 days, or freeze for up to a month; a frozen cookie thaws in 10–15 minutes.

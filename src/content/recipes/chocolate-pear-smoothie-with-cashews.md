@@ -176,7 +176,4 @@ createdAt: "2026-12-22"
 2. Put the pear pieces in a blender, add the cashews and the whole cardamom pods (or just their seeds for a stronger flavour), the cocoa powder and the honey, then pour in the soy milk.
 3. Blend until completely smooth and creamy.
 4. Pour into glasses and top each with a slice of fresh pear and a few roughly crushed cashews.
-
-## Tips
-
-- For an even creamier result, soak the cashews in water for 1–2 hours before using them.
+5. For an even creamier result, soak the cashews in water for 1–2 hours before using them.

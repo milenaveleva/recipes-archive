@@ -214,7 +214,4 @@ createdAt: "2026-12-22"
 4. Pour about 2–3 tablespoons of water into the bottom of the dish so the steam softens the skins at the start of baking and they don't split.
 5. Bake at 180 °C for 25–30 minutes until the apple flesh is butter-soft and the walnut filling is fragrant and lightly caramelised.
 6. Leave to cool for a few minutes, then serve warm, spooned over with the honeyed juices from the bottom of the dish. A spoonful of thick Greek yogurt goes well alongside.
-
-## Tips
-
-- Choose firm, slightly tart autumn apples (such as Idared, Jonagold or Boskoop): they hold their shape while baking and balance the sweet honey perfectly.
+7. Choose firm, slightly tart autumn apples (such as Idared, Jonagold or Boskoop): they hold their shape while baking and balance the sweet honey perfectly.

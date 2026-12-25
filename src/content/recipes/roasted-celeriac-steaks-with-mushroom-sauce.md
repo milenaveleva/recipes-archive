@@ -256,8 +256,5 @@ createdAt: "2026-12-22"
 5. In another frying pan, heat the remaining tablespoon of sunflower oil and 1½ tablespoons of olive oil. Add the chopped onion and soften for 3–4 minutes until translucent. Add the remaining crushed garlic and the sliced mushrooms. Fry over high heat until the mushrooms release their liquid, it evaporates, and they take on a nice brown colour.
 6. Pour in the remaining 150 ml of vegetable stock and the plant-based cooking cream. Season with salt and pepper to taste, bring to the boil, then simmer gently for 5–6 minutes until reduced to a silky sauce.
 7. Place the hot, tender celeriac steaks on plates, spoon over the rich, creamy mushroom sauce and sprinkle with freshly chopped parsley.
-
-## Tips
-
-- For a deeper, woodland flavour, soak a few dried porcini in the stock alongside the cremini.
-- The celeriac steak is a satisfying main on its own, but a light green salad or a potato mash goes beautifully with it.
+8. For a deeper, woodland flavour, soak a few dried porcini in the stock alongside the cremini.
+9. The celeriac steak is a satisfying main on its own, but a light green salad or a potato mash goes beautifully with it.

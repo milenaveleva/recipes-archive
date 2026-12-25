@@ -230,8 +230,5 @@ createdAt: "2026-12-22"
 5. Pour into a lidded jar and leave in the fridge to cool completely.
 6. Whisk briefly before using.
 7. Assemble the pavlova just before serving. Whip the plant-based cream. Set the meringue on a serving plate. Spread mango curd over the base (keep a little back for decorating), layer the whipped cream over it, then the remaining curd (drag a spoon or fork through it for a marbled look). Decorate with the melon pieces.
-
-## Tips
-
-- Use room-temperature egg whites; they whisk up better.
-- The mango curd can be made a day ahead.
+8. Use room-temperature egg whites; they whisk up better.
+9. The mango curd can be made a day ahead.

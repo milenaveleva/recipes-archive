@@ -279,7 +279,4 @@ createdAt: "2026-12-22"
 1. In a bowl mix the flour, oat milk, eggs, a pinch of nutmeg, a pinch of salt and most of the 2¼ tbsp olive oil, keeping a little back for the pan. Whisk by hand or with a mixer until smooth. Heat a non-stick frying pan over medium heat, brush it with a little olive oil and pour in a ladleful of batter. Swirl it to spread evenly over the pan. Cook for about 1 minute, then flip and cook the other side until golden. Repeat until the batter is used up; it makes 8 crêpes.
 2. Finely chop the shallots; wash and chop the spinach. Clean and slice the mushrooms. Soften the shallots in the ¾ tbsp olive oil until translucent, add the mushrooms and the fresh thyme and fry until tender. Add the spinach in batches and wait for it to wilt. Then stir in the crushed garlic and the remaining nutmeg, season with salt and pepper and cook together for another 5 minutes. If the mushrooms and spinach release water, pour it off.
 3. Pile some of the spinach and mushroom mixture onto each crêpe and scatter with crumbled Roquefort. Fold the crêpes into quarters and serve warm, two per person.
-
-## Tips
-
-- Instead of Roquefort you can use another blue cheese, such as Gorgonzola, for a milder flavour.
+4. Instead of Roquefort you can use another blue cheese, such as Gorgonzola, for a milder flavour.

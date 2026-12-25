@@ -173,7 +173,4 @@ createdAt: "2026-12-22"
 
 1. Blend the tahini, water, lemon juice, honey, olive oil, salt and chilli flakes with a stick blender in a wide jar, or whisk them in a small bowl, until smooth.
 2. Keep it in a jar in the fridge until needed.
-
-## Tips
-
-- It thickens as it chills; whisk in a splash of water or lemon juice to loosen it again.
+3. It thickens as it chills; whisk in a splash of water or lemon juice to loosen it again.

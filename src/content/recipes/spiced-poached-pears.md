@@ -173,8 +173,5 @@ createdAt: "2026-12-22"
 2. Add the honey, cloves, cinnamon and star anise, then bring to the boil.
 3. Lower the heat and simmer for about 20 minutes, until the pears are soft but not falling apart.
 4. Serve the pears warm straight away, or fill them into clean jars and preserve them in a water bath at 85 °C for 30 minutes.
-
-## Tips
-
-- The pears should be soft, but do not let them fall apart.
-- The lemon juice keeps the pears pale so they do not brown.
+5. The pears should be soft, but do not let them fall apart.
+6. The lemon juice keeps the pears pale so they do not brown.

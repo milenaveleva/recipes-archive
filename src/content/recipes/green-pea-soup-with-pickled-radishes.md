@@ -274,7 +274,4 @@ createdAt: "2026-12-22"
 2. When the potato is soft, add the frozen peas. Let them thaw and cook for 2 minutes at most, so the peas keep their bright green colour.
 3. Blend the soup until smooth with a stick blender, then press it through a sieve for a silkier texture. Season with freshly ground pepper, the ume vinegar and a pinch of salt.
 4. Slice the radishes thinly. In a bowl mix the honey, the vinegar and the 1 tsp salt, then pour over the hot water. Add the radish slices and leave to pickle (ideally for a day, but even a few hours makes a big difference). To serve, drain the radish slices and arrange them on top of the soup.
-
-## Tips
-
-- The radishes take up about a fifth of the pickling liquid; the rest is discarded.
+5. The radishes take up about a fifth of the pickling liquid; the rest is discarded.

@@ -280,8 +280,5 @@ createdAt: "2026-12-22"
 5. In a small bowl, stir the tahini smooth with the olive oil, the fresh lemon juice, the crushed garlic, ground cumin, salt and freshly ground black pepper. If it is too thick, loosen it with a tablespoon of cold water.
 6. In a large mixing bowl, toss the drained white beans, the diced cucumber, the halved cherry tomatoes and the sliced red onion with the tahini dressing.
 7. Pile the salad onto plates, top with the halved boiled eggs and sprinkle generously with the chopped parsley and mint. Serve with warm whole-wheat pita or crusty bread.
-
-## Tips
-
-- Warm the beans briefly in a frying pan with a little olive oil before serving so they soak up even more of the cumin and lemon dressing.
-- For a more filling meal, crumble a little feta over the top or serve with warm garlic pita.
+8. Warm the beans briefly in a frying pan with a little olive oil before serving so they soak up even more of the cumin and lemon dressing.
+9. For a more filling meal, crumble a little feta over the top or serve with warm garlic pita.

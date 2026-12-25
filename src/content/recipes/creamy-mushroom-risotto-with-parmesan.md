@@ -242,7 +242,4 @@ createdAt: "2026-12-22"
 6. Meanwhile, finely grate the Parmesan.
 7. When all the stock is absorbed and the rice is tender but still has bite, take the pan off the heat. Stir in the remaining olive oil and 80 g of the grated Parmesan. Taste and season with salt and pepper as needed.
 8. Divide the risotto between plates, sprinkle with the remaining Parmesan and serve at once.
-
-## Tips
-
-- Always add the stock hot so the rice keeps cooking without cooling down.
+9. Always add the stock hot so the rice keeps cooking without cooling down.

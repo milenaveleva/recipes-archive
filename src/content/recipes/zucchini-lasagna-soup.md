@@ -347,8 +347,5 @@ updatedAt: "2026-12-22"
 5. For the mushroom mince, cook the mushrooms in a dry non-stick frying pan over medium-high heat for 5–8 minutes until soft. Add the remaining garlic and onion powder, paprika, 2 tbsp tomato paste and lemon juice and cook for 1–2 minutes more, until the pan is dry and the mushrooms are browned.
 6. Drop the zucchini ribbons into the soup and simmer for 3–5 minutes until tender.
 7. Ladle into two bowls and top each with spoonfuls of the potato cheese, the mushroom mince and fresh basil.
-
-## Tips
-
-- Water works in place of the broth, with a lighter flavour.
-- 4 cups diced fresh tomatoes can replace the crushed tomatoes.
+8. Water works in place of the broth, with a lighter flavour.
+9. 4 cups diced fresh tomatoes can replace the crushed tomatoes.

@@ -303,7 +303,4 @@ createdAt: "2026-12-22"
 7. Finally stir in the asparagus and the rinsed white beans. Heat through, then remove from the heat and stir in the chopped parsley. Season with salt and pepper to taste.
 8. Preheat the oven to 160 °C. Rub the Parmesan, breadcrumbs and olive oil together with your fingers, spread on a baking tray lined with baking paper and bake for 5 minutes until golden. Leave to cool.
 9. To serve, sprinkle the cassoulet with the crisp Parmesan crumb.
-
-## Tips
-
-- You can use vegetable stock instead of water for a richer flavour. The ice bath keeps the asparagus bright green and crisp.
+10. You can use vegetable stock instead of water for a richer flavour. The ice bath keeps the asparagus bright green and crisp.

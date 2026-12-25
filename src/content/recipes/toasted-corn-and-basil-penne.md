@@ -226,8 +226,5 @@ createdAt: "2026-12-22"
 4. Add the drained penne straight to the pan with the corn. Add the remaining olive oil and about 100 ml of the reserved hot cooking water. Toss vigorously over high heat for 1 minute, until the oil and starchy water form a glossy, silky emulsion.
 5. Take the pan off the heat. Stir in two thirds of the freshly grated Parmesan and the hand-torn basil leaves. Add a little more cooking water if needed for a creamy texture.
 6. Serve immediately in deep plates, topped with the remaining Parmesan, a few drops of olive oil and fresh basil leaves.
-
-## Tips
-
-- Do not be afraid to brown the corn in the pan: the caramelised sugars give the dish a rich sweetness that contrasts with the salty Parmesan and fresh basil.
-- The starchy pasta water is essential for a silky sauce; add it hot and little by little.
+7. Do not be afraid to brown the corn in the pan: the caramelised sugars give the dish a rich sweetness that contrasts with the salty Parmesan and fresh basil.
+8. The starchy pasta water is essential for a silky sauce; add it hot and little by little.

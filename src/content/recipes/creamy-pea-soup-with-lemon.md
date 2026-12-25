@@ -189,7 +189,4 @@ createdAt: "2026-12-22"
 1. First finely chop the onion and the garlic. Heat the oil in a medium saucepan and sweat the onion over low to medium heat until translucent (about 4 minutes).
 2. Add the garlic and fry for 1 more minute. Then add the peas, pour in the stock, bring to the boil and simmer for 15 minutes over low to medium heat.
 3. Finally, blend the soup smooth with a stick blender, season with salt and lemon juice, and serve.
-
-## Tips
-
-- Serve with toasted bread croutons or a little plant-based cooking cream for an even creamier soup.
+4. Serve with toasted bread croutons or a little plant-based cooking cream for an even creamier soup.

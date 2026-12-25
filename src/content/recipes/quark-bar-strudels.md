@@ -148,7 +148,4 @@ createdAt: "2026-12-22"
 5. Roll the strips up around the bars one at a time, folding back the overhanging sides at every quarter turn.
 6. Put the little strudels in an oiled baking tray or ovenproof dish and brush the tops thinly with olive oil.
 7. Bake in an oven preheated to 220°C for just 5 minutes.
-
-## Tips
-
-- Always use frozen quark bars: that is what gives the strudel its creamy, light filling while the pastry stays extra crisp.
+8. Always use frozen quark bars: that is what gives the strudel its creamy, light filling while the pastry stays extra crisp.

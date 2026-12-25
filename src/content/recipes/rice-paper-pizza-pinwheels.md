@@ -167,7 +167,4 @@ createdAt: "2026-12-22"
 3. Roll up each topped sheet tightly into a cylinder and leave on the board for 1–2 minutes so the rolls stick together nicely.
 4. With a sharp knife, cut the rolls into 2–3 cm wide pinwheels and place them on a baking tray brushed thinly with the olive oil or lined with baking paper.
 5. Bake in an oven preheated to 200 °C for about 10–12 minutes, until the cheese has melted and the pinwheels are crisp and golden.
-
-## Tips
-
-- For a school snack, they keep in a sealed container in the fridge for up to 2 days and are great cold or warmed through.
+6. For a school snack, they keep in a sealed container in the fridge for up to 2 days and are great cold or warmed through.

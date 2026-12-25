@@ -214,7 +214,4 @@ createdAt: "2026-11-29"
 2. Put the seeds in a blender with the tahini, capers, parsley, chives, tarragon, lemon juice, garlic and miso.
 3. Add about 120 ml cold water and blend until smooth and creamy, adding more water a spoonful at a time until it pours.
 4. Taste, add more lemon juice if you like, and keep in a sealed jar in the fridge for up to 5 days.
-
-## Tips
-
-- Any soft fresh herbs can stand in for the parsley, chives and tarragon; 2 tbsp nutritional yeast can replace the miso.
+5. Any soft fresh herbs can stand in for the parsley, chives and tarragon; 2 tbsp nutritional yeast can replace the miso.

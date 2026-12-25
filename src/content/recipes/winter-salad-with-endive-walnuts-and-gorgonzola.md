@@ -236,8 +236,5 @@ createdAt: "2026-12-22"
 4. If the dressing is too thick, thin it with a spoonful of water or apple juice.
 5. Peel the pears, cut them into wedges and drizzle them straight away with the citrus juice so they do not brown.
 6. To serve, arrange the endive leaves on the plate with the pear wedges, toasted walnuts and pieces of blue cheese, and finish with the colourful leaves and the dressing.
-
-## Tips
-
-- It also works with another cheese, or with apple in place of the pear.
-- Endive is slightly bitter; if you do not like that, use another salad leaf.
+7. It also works with another cheese, or with apple in place of the pear.
+8. Endive is slightly bitter; if you do not like that, use another salad leaf.

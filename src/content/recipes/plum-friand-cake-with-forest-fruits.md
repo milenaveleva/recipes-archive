@@ -203,7 +203,4 @@ createdAt: "2026-12-22"
 4. In a large bowl, mix the whole-grain spelt flour, the ground almonds and the baking powder. Add the yolk mixture and stir it in; you will get a fairly thick batter. Finally, fold in the egg-white foam gently in several additions.
 5. Pour the batter into the prepared tin and spread the fruit evenly over the top. Bake at 170-180 °C for 30-35 minutes.
 6. When the time is up, take out the tin, cover it with foil and return it to the oven for another 8-10 minutes until golden. Let it cool, then cut into 6 portions and serve.
-
-## Tips
-
-- You can serve the cake with a little Greek yogurt for an even creamier treat.
+7. You can serve the cake with a little Greek yogurt for an even creamier treat.

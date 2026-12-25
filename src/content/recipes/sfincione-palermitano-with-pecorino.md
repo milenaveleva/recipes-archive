@@ -252,8 +252,5 @@ createdAt: "2026-12-22"
 6. Preheat the oven to 220 °C (top and bottom heat). Cut half of the pecorino into small 0.5 cm cubes and finely grate the other half. Press the pecorino cubes into the surface of the risen dough.
 7. Spread the cooled onion and tomato sauce evenly over the dough. Sprinkle with the grated pecorino, then finish with the breadcrumbs, which give the traditional crunchy top. Drizzle with a few drops of olive oil.
 8. Bake in the hot oven for 22–25 minutes, until the base and edges are golden brown and the crumb and cheese layer is beautifully crisp. Leave to cool in the tray for 10 minutes, then cut into squares and serve.
-
-## Tips
-
-- The secret of a traditional Sicilian sfincione is the balance of the sweet stewed onion and the bold, salty aged pecorino. The breadcrumbs not only give a crunchy crust but also protect the cheese and the juicy sauce from drying out.
-- Toast the breadcrumbs lightly in a dry frying pan for 1 minute with a pinch of oregano before sprinkling, for an even deeper aroma.
+9. The secret of a traditional Sicilian sfincione is the balance of the sweet stewed onion and the bold, salty aged pecorino. The breadcrumbs not only give a crunchy crust but also protect the cheese and the juicy sauce from drying out.
+10. Toast the breadcrumbs lightly in a dry frying pan for 1 minute with a pinch of oregano before sprinkling, for an even deeper aroma.

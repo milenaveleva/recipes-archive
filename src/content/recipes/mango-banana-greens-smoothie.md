@@ -243,7 +243,4 @@ updatedAt: "2026-12-22"
 1. Put the mango, banana and water in a blender.
 2. Add as many of the add-ins as you like; using all of them makes the fullest version.
 3. Blend until completely smooth and drink straight away.
-
-## Tips
-
-- Any mix of the add-ins works, so try different combinations.
+4. Any mix of the add-ins works, so try different combinations.

@@ -258,7 +258,4 @@ createdAt: "2026-12-22"
 3. Add the carrots first, stirring and covering for a couple of minutes, then the zucchini and green pepper, then the mushrooms and bean sprouts, stirring and covering for about a minute after each addition.
 4. Pour in the soy sauce and vinegar and toss until everything is just tender.
 5. Off the heat, stir in the basil and scatter with sesame seeds. Serve straight away, on its own or with brown rice or noodles.
-
-## Tips
-
-- Cubes of firm tofu or a handful of prawns turn it into a more substantial meal.
+6. Cubes of firm tofu or a handful of prawns turn it into a more substantial meal.

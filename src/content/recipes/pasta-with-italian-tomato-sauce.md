@@ -249,7 +249,4 @@ createdAt: "2026-12-22"
 6. Blend the cooked sauce with a stick blender until silky smooth. For an even finer texture, pass it through a sieve.
 7. Finally stir in the honey well, to balance the acidity of the tomatoes.
 8. Meanwhile cook the pasta in salted boiling water until al dente, then drain. Serve the sauce with the freshly cooked pasta and top generously with grated Parmesan.
-
-## Tips
-
-- Garnish with fresh basil for an even more authentic touch.
+9. Garnish with fresh basil for an even more authentic touch.

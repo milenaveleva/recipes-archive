@@ -225,8 +225,5 @@ updatedAt: "2026-12-22"
 4. Spread the fries out on the sheets without crowding. Bake for 15 minutes, then turn and spread them out again, giving the paler ones more room. Bake for 10–15 minutes more, stirring every few minutes and lifting out pieces as they crisp; they catch quickly.
 5. For the dip, whisk the honey, mustard powder, lemon juice and turmeric together.
 6. Serve the fries hot with the honey mustard.
-
-## Tips
-
-- An air fryer at 200°C (400°F) does the job in 10–15 minutes; shake the basket every 5 minutes.
-- Homemade ketchup is a good second dip.
+7. An air fryer at 200°C (400°F) does the job in 10–15 minutes; shake the basket every 5 minutes.
+8. Homemade ketchup is a good second dip.

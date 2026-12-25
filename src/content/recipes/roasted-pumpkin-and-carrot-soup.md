@@ -248,8 +248,5 @@ createdAt: "2026-12-22"
 3. Add the roasted vegetables, stock and water, cover and bring to the boil, then turn the heat down and simmer, covered, for 15 minutes.
 4. Take the lid off and let the soup cool for about 15 minutes.
 5. Blend in batches, or with a stick blender, until smooth, and reheat to serve.
-
-## Tips
-
-- It freezes well, so a double batch is worth making.
-- A spoonful of plain yoghurt on top is a good finish.
+6. It freezes well, so a double batch is worth making.
+7. A spoonful of plain yoghurt on top is a good finish.

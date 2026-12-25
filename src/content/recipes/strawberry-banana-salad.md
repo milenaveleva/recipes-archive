@@ -186,8 +186,5 @@ updatedAt: "2026-12-22"
 
 1. Put the strawberries, bananas, greens and basil in a bowl and toss gently.
 2. Whisk the orange juice and honey together, pour over the salad, toss once more and serve right away.
-
-## Tips
-
-- For a creamy dressing, blend ⅓ cup strawberries and ⅓ cup banana with 1–3 tbsp water, 1 tsp lemon juice and 2 basil leaves.
-- Butter lettuce can replace some or all of the spinach, and sage can stand in for basil.
+3. For a creamy dressing, blend ⅓ cup strawberries and ⅓ cup banana with 1–3 tbsp water, 1 tsp lemon juice and 2 basil leaves.
+4. Butter lettuce can replace some or all of the spinach, and sage can stand in for basil.

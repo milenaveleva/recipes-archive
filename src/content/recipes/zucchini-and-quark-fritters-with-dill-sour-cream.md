@@ -234,8 +234,5 @@ createdAt: "2026-12-22"
 2. In a bowl, mix the squeezed zucchini, the quark, eggs, flour and crushed garlic. Season with salt and black pepper.
 3. Heat the sunflower oil in a frying pan. Drop tablespoons of the mixture into the pan and fry over a medium heat until golden on both sides (about 3–4 minutes per side). Drain on kitchen paper.
 4. Mix the sour cream with the finely chopped dill and a pinch of salt. Serve the warm, crisp fritters with the cool dill dip.
-
-## Tips
-
-- For extra crisp fritters, add 2 tbsp breadcrumbs or toasted sunflower seeds to the mixture.
-- They crisp up again in a 180 °C oven in 5 minutes the next day.
+5. For extra crisp fritters, add 2 tbsp breadcrumbs or toasted sunflower seeds to the mixture.
+6. They crisp up again in a 180 °C oven in 5 minutes the next day.

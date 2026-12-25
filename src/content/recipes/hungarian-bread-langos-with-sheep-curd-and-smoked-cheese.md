@@ -262,7 +262,4 @@ createdAt: "2026-12-22"
 6. Spread evenly with the garlic sour cream, crumble over the sheep curd cheese and scatter with the onion slices and the grated smoked cheese.
 7. Bake in an oven preheated to 220 °C for 18–22 minutes, until the edge of the dough is golden brown and crisp and the cheese has melted and browned.
 8. After baking, sprinkle with the freshly chopped dill, cut into squares and serve warm.
-
-## Tips
-
-- For an extra crisp base, oil the tray thinly instead of using baking paper and bake on the lowest shelf of the oven.
+9. For an extra crisp base, oil the tray thinly instead of using baking paper and bake on the lowest shelf of the oven.

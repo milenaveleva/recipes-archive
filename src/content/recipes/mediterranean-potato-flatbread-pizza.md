@@ -376,7 +376,4 @@ updatedAt: "2026-12-22"
 5. Spread with the marinara and top with the zucchini, onion, mushrooms, pepper and cherry tomato. Bake for 25–35 minutes until firm and browned at the edges.
 6. Meanwhile, process the basil, walnuts, garlic and salt with half the lemon juice, then adjust the lemon to taste and add ice water until smooth, scraping down the sides.
 7. Spoon the pesto over the hot flatbread, add a few basil leaves and serve warm.
-
-## Tips
-
-- Pine nuts (2 tbsp) can replace the walnuts in the pesto.
+8. Pine nuts (2 tbsp) can replace the walnuts in the pesto.

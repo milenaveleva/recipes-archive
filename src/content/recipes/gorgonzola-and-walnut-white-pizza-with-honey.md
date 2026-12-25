@@ -250,8 +250,5 @@ createdAt: "2026-12-22"
 5. Spread the bases thinly with the mascarpone. Scatter evenly with the torn mozzarella and crumbled gorgonzola, then sprinkle with the roughly chopped walnuts and finely chopped fresh rosemary.
 6. Bake in the preheated hot oven for 10–12 minutes, until the edges are golden and crisp and the cheeses are bubbling and melted.
 7. Just before serving, drizzle the hot pizzas with the honey, slice and enjoy warm, with its perfect balance of sweet and savoury.
-
-## Tips
-
-- The walnuts taste even better if you toast them lightly in a dry frying pan for 1–2 minutes before topping the pizza.
-- If you like a bit of heat, stir a pinch of chilli flakes into the honey when serving.
+8. The walnuts taste even better if you toast them lightly in a dry frying pan for 1–2 minutes before topping the pizza.
+9. If you like a bit of heat, stir a pinch of chilli flakes into the honey when serving.

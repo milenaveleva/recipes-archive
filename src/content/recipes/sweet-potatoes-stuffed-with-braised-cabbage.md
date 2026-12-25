@@ -254,7 +254,4 @@ updatedAt: "2026-12-22"
 3. Add the cabbage, salt and 120 ml water, cover and cook over medium heat for 30–40 minutes until the cabbage is tender, stirring occasionally and adding a splash more water if it dries out. Squeeze in the lemon half at the end.
 4. Split the sweet potatoes, mash each side lightly with a fork and pack in as much cabbage as they will hold.
 5. Just before serving, warm the olive oil, honey, lemon juice and ginger in a small pan over medium-high heat, stirring for 1–2 minutes until it bubbles and thickens slightly. Spoon it over the potatoes and finish with parsley.
-
-## Tips
-
-- Double the sauce if you are serving four.
+6. Double the sauce if you are serving four.

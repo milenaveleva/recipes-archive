@@ -212,7 +212,4 @@ updatedAt: "2026-12-22"
 3. Mix the salt, garlic powder, cumin, paprika, chili powder and cayenne in a small bowl. Grease two baking trays lightly with olive oil, lay the slices out without overlapping, brush the tops with a little more oil and sprinkle the spice mix over.
 4. Bake for 25 minutes, then lift off any chips that are already crisp. Return the trays for 5 minutes, pick out the crisp ones again, and give the rest another 3–5 minutes if needed. They firm up further as they cool.
 5. Eat within a few hours, while they are at their crunchiest, plain or with guacamole.
-
-## Tips
-
-- Orange-fleshed sweet potatoes give the crispest chips; other varieties need slightly different timings.
+6. Orange-fleshed sweet potatoes give the crispest chips; other varieties need slightly different timings.

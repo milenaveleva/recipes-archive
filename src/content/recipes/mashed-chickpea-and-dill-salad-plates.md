@@ -243,9 +243,6 @@ updatedAt: "2026-12-22"
 2. Mash the chickpeas in a bowl until mostly smooth, leaving a few chunks.
 3. Stir in the shallots, celery, mustard, tahini, lemon juice, dill, salt and dulse until well combined.
 4. Arrange the greens, tomato and cucumber on two plates and spoon the chickpea salad on top.
-
-## Tips
-
-- Use it as a filling for lettuce cups, nori rolls or wraps.
-- It keeps for up to 3 days in the fridge, and the flavour improves.
-- Mash longer for a creamier texture, or less for more bite.
+5. Use it as a filling for lettuce cups, nori rolls or wraps.
+6. It keeps for up to 3 days in the fridge, and the flavour improves.
+7. Mash longer for a creamier texture, or less for more bite.

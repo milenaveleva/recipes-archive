@@ -292,8 +292,5 @@ updatedAt: "2026-12-22"
 2. Rinse the mushrooms well, then thread them onto the skewers with the pineapple, tomatoes, zucchini, pepper and onion. Lay the skewers in a dish or on a tray.
 3. Whisk all the marinade ingredients together, brush it generously over the skewers and leave them to marinate for at least 3 hours, or overnight.
 4. Heat the oven to 200°C (400°F), lay the skewers on a baking sheet and roast for 10–12 minutes until the vegetables are tender. Serve hot.
-
-## Tips
-
-- For raw kabobs, skip the soaking and roasting and serve after marinating, or dry them in a dehydrator at 46°C (115°F) for 2–3 hours.
-- Pineapple juice works in place of orange juice in the marinade.
+5. For raw kabobs, skip the soaking and roasting and serve after marinating, or dry them in a dehydrator at 46°C (115°F) for 2–3 hours.
+6. Pineapple juice works in place of orange juice in the marinade.

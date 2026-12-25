@@ -223,7 +223,4 @@ createdAt: "2026-12-22"
 2. Trim the green beans, cut them in half and steam or boil for 3–4 minutes until just tender. Drain and cool.
 3. Whisk the garlic-infused oil, balsamic vinegar, both mustards and the pepper together.
 4. Put the potatoes, beans, chives, parsley and walnuts in a large bowl, pour over the dressing and toss well. Keep chilled until serving.
-
-## Tips
-
-- A few halved hard-boiled eggs, sliced radishes or baby spinach leaves make it more substantial.
+5. A few halved hard-boiled eggs, sliced radishes or baby spinach leaves make it more substantial.

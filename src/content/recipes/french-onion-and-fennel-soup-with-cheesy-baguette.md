@@ -270,8 +270,5 @@ createdAt: "2026-12-22"
 7. Meanwhile cut the baguette into finger-thick slices and toast them lightly on both sides in the oven or a dry pan.
 8. Remove the bay leaves and thyme sprigs, then ladle the hot soup into ovenproof bowls.
 9. Lay 2 slices of toasted baguette on each bowl, sprinkle generously with the grated Emmental and bake in a 200 °C oven for 5–7 minutes, until the cheese melts and turns golden. Garnish with the reserved fennel fronds.
-
-## Tips
-
-- Caramelising is the soul of the soup: do not rush it, as slow cooking makes the vegetables' natural sugars truly sweet and aromatic.
-- Without ovenproof bowls, grill the cheesy baguette slices on a tray and lay them on the hot soup just before serving.
+10. Caramelising is the soul of the soup: do not rush it, as slow cooking makes the vegetables' natural sugars truly sweet and aromatic.
+11. Without ovenproof bowls, grill the cheesy baguette slices on a tray and lay them on the hot soup just before serving.

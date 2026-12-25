@@ -310,8 +310,5 @@ createdAt: "2026-12-22"
 7. In a separate pot, cook the brown basmati rice in twice its volume of lightly salted boiling water for 25–30 minutes, then leave it to steam under the lid.
 8. When the curry sauce has thickened, take it off the heat and gently fold in the crisp kofta from the oven so the sauce coats them without making them fall apart.
 9. Serve in deep bowls with the hot basmati rice, drizzle with freshly squeezed lime juice and scatter generously with finely chopped fresh coriander.
-
-## Tips
-
-- Rest the kofta mixture for 10 minutes before shaping so the flour absorbs the moisture and the balls are easier to form.
-- For an even silkier sauce, blend the tomato and coconut base with a stick blender before folding in the baked kofta.
+10. Rest the kofta mixture for 10 minutes before shaping so the flour absorbs the moisture and the balls are easier to form.
+11. For an even silkier sauce, blend the tomato and coconut base with a stick blender before folding in the baked kofta.

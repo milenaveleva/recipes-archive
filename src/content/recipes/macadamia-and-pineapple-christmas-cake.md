@@ -263,7 +263,4 @@ createdAt: "2026-12-22"
 5. Sift the rice flour with the baking powder and fold it in with the oat milk until just combined.
 6. Spread the mixture in the tin, smooth the top and bake for about 1¾ hours, until a skewer pushed into the centre comes out clean.
 7. Cool in the tin and cut into 12 slices while still slightly warm.
-
-## Tips
-
-- The cake can be made several days ahead and keeps for up to a week in an airtight tin; warm slices briefly before serving if you like.
+8. The cake can be made several days ahead and keeps for up to a week in an airtight tin; warm slices briefly before serving if you like.

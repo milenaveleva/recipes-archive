@@ -257,8 +257,5 @@ createdAt: "2026-11-14"
 4. To the hot pan, add the chopped garlic, ginger and the white part of the spring onions and stir-fry for half a minute until fragrant. Add the shiitake and stir-fry over lively heat for 2–3 minutes until soft and lightly coloured.
 5. Add the pak choi to the wok too and toss for 1–2 minutes so it stays crisp. Return the crispy smoked tofu to the pan, then stir the prepared sauce and pour it over the ingredients. Bring to a boil for 1 minute, stirring constantly, until the glaze thickens and coats the vegetables and tofu glossily.
 6. **Serving:** Remove from the heat and sprinkle with the green part of the spring onions and the sesame seeds. Serve immediately with fresh brown jasmine rice, or on its own as a light, protein-rich dinner.
-
-## Tips
-
-- Smoked tofu gives the stir-fry a special, deep aroma, and the cornstarch sauce clings silkily to each bite.
-- Keep the wok at a constantly high temperature so the pak choi and mushrooms stay fresh and crisp and don't release excess liquid.
+7. Smoked tofu gives the stir-fry a special, deep aroma, and the cornstarch sauce clings silkily to each bite.
+8. Keep the wok at a constantly high temperature so the pak choi and mushrooms stay fresh and crisp and don't release excess liquid.

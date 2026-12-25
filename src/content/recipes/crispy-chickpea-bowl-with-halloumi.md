@@ -234,7 +234,4 @@ createdAt: "2026-12-22"
 4. Pat the chickpeas dry. Heat a little olive oil in a frying pan, add the chickpeas and sprinkle with the smoked paprika, salt and pepper. Fry for 5–7 minutes until golden and crisp, then tip into a bowl.
 5. In the same pan, fry the halloumi slices for 2 minutes per side until nicely browned.
 6. Divide the tzatziki between plates, top with the crispy chickpeas, the halloumi and the cherry tomatoes. Drizzle with a little olive oil and serve straight away.
-
-## Tips
-
-- For even crisper chickpeas, roast them in the oven or an air fryer at 200 °C for 15 minutes.
+7. For even crisper chickpeas, roast them in the oven or an air fryer at 200 °C for 15 minutes.

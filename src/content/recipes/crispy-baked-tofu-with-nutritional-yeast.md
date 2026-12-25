@@ -177,7 +177,4 @@ createdAt: "2026-12-22"
 3. Toss the tofu with the oil in a bowl. Stir the nutritional yeast, cornstarch, salt and pepper together separately, scatter them over and toss with your hands until no dry powder is left.
 4. Spread the pieces over the tray with space around each one so air can circulate.
 5. Roast for 20 minutes, turn the pieces, and roast for another 10–20 minutes until deep golden and crisp; smaller or drier pieces are done sooner.
-
-## Tips
-
-- Leftovers keep in the fridge for 3–4 days and are good cold or reheated. Dividing the tray into 2 portions instead of 4 makes a more filling main.
+6. Leftovers keep in the fridge for 3–4 days and are good cold or reheated. Dividing the tray into 2 portions instead of 4 makes a more filling main.

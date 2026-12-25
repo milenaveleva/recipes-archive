@@ -291,8 +291,5 @@ createdAt: "2026-12-22"
 7. Meanwhile, cook the brown basmati rice covered in twice its volume of lightly salted water for about 25 minutes, then take it off the heat, leave it covered to rest for a few minutes and finally fluff the grains with a fork.
 8. Turn off the heat under the curry. Squeeze in the fresh lime juice and taste: adjust with a little more salt or a few drops of lime juice if needed.
 9. Spoon the steaming basmati rice into deep plates, ladle the rich broccoli and chickpea curry alongside and scatter generously with freshly chopped coriander leaves. Serve hot.
-
-## Tips
-
-- If you like it spicy, fry a finely chopped fresh chilli with the onion base.
-- Do not overcook the broccoli: it is best when it keeps its fresh green colour and pleasant crunch.
+10. If you like it spicy, fry a finely chopped fresh chilli with the onion base.
+11. Do not overcook the broccoli: it is best when it keeps its fresh green colour and pleasant crunch.

@@ -293,8 +293,5 @@ createdAt: "2026-12-22"
 6. Toast the peanuts in a dry frying pan over low heat until fragrant and crunchy, then chop roughly.
 7. Open the hot parcels carefully to let the fragrant steam escape. Lift out the cod and spoon over the lemongrass juices from the parcel.
 8. Top the fish with the spring onion oil, plenty of toasted peanuts, coriander leaves and thinly sliced red chilli. Serve with the steaming rice and lime wedges for squeezing.
-
-## Tips
-
-- Use only the pale, tender lower third of the lemongrass stalks for the marinade: it is the most aromatic and the easiest to chop.
-- Seal the parcel well but leave a little room inside, so the cod steams in its own juices and stays soft and moist.
+9. Use only the pale, tender lower third of the lemongrass stalks for the marinade: it is the most aromatic and the easiest to chop.
+10. Seal the parcel well but leave a little room inside, so the cod steams in its own juices and stays soft and moist.

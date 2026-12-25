@@ -243,8 +243,5 @@ createdAt: "2026-12-22"
 4. Slide the oval bases onto baking paper, drizzle with the remaining 10 ml of olive oil, then slip onto the hot tray and pre-bake on the lower-middle shelf for about 6–8 minutes, until slightly set and puffed.
 5. Take out the pre-baked pinsa, scatter evenly with the drained, torn mozzarella, then sprinkle with the finely grated Parmesan. Return to the oven for 4–5 minutes, until the cheese has fully melted and is bubbling and the edge of the dough is golden and crisp.
 6. As soon as it comes out, place the room-temperature burrata in the centre of the hot pinsa and carefully cut a cross into it so the creamy inside spreads out. Garnish with fresh basil leaves, sprinkle with a pinch of ground black pepper, slice and enjoy warm.
-
-## Tips
-
-- The special thing about a real Roman pinsa is the added rice flour and the high hydration: the rice flour keeps the dough from becoming dense, so it turns out very crisp outside and cloud-light inside.
-- Never bake the burrata with the dough in the hot oven! Cold or lukewarm creamy burrata placed on the hot pinsa gives the unforgettable contrast of textures that Italians love.
+7. The special thing about a real Roman pinsa is the added rice flour and the high hydration: the rice flour keeps the dough from becoming dense, so it turns out very crisp outside and cloud-light inside.
+8. Never bake the burrata with the dough in the hot oven! Cold or lukewarm creamy burrata placed on the hot pinsa gives the unforgettable contrast of textures that Italians love.

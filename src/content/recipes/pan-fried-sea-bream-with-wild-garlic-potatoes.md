@@ -241,8 +241,5 @@ createdAt: "2026-11-14"
 5. Toss the greens and the cooked potatoes in this sauce.
 6. Fry the fish fillets in a hot, preferably non-stick pan in a little oil until crisp, then add a small drizzle of olive oil and baste the fish with the hot oil.
 7. Serve with the silky vegetables.
-
-## Tips
-
-- The fish can be replaced with other fish fillets.
-- Vary the vegetables to taste; the potatoes can be left out or swapped for zucchini, broccoli, kohlrabi and so on if you want a low-carb version.
+8. The fish can be replaced with other fish fillets.
+9. Vary the vegetables to taste; the potatoes can be left out or swapped for zucchini, broccoli, kohlrabi and so on if you want a low-carb version.

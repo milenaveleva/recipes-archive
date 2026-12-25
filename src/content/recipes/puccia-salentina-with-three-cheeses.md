@@ -234,8 +234,5 @@ createdAt: "2026-12-22"
 6. Take the hot puccias out of the oven and let them cool for just 1–2 minutes. Cut into the side of each with a sharp knife to make a pocket and let some of the steam escape.
 7. Spoon the soft ricotta inside the hot breads, pack generously with sliced or torn fresh mozzarella, sprinkle with grated parmesan and season with a little freshly ground black pepper.
 8. Add the fragrant basil leaves, drizzle with the remaining tablespoon of olive oil and close the bread. The hot dough gently melts the cheeses, so eat straight away while crisp and oozing.
-
-## Tips
-
-- The secret of puccia is the high heat: the hot oven and preheated tray shock the dough, so the steam inside suddenly puffs it up and forms a perfect pocket for the cheeses.
-- For a creamier, smokier filling, add a little smoked scamorza alongside the mozzarella.
+9. The secret of puccia is the high heat: the hot oven and preheated tray shock the dough, so the steam inside suddenly puffs it up and forms a perfect pocket for the cheeses.
+10. For a creamier, smokier filling, add a little smoked scamorza alongside the mozzarella.

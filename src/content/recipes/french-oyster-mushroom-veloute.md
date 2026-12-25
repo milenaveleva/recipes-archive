@@ -255,7 +255,4 @@ createdAt: "2026-12-22"
 5. Pour in the 100 ml of stock and the lemon juice and let it bubble for 2 minutes to deglaze the pan. Then add the hot vegetable stock, season with salt and pepper to taste, and simmer gently for 15 minutes.
 6. Take the soup off the heat and blend it with a stick blender until completely smooth and silky. Stir in the plant-based cooking cream and bring it back to the boil for one more minute so the flavours come together.
 7. Slice the baguette and toast it in a frying pan or toaster until golden. Ladle the hot velouté into deep plates, arrange the reserved crisp oyster mushroom pieces on top, garnish with fresh thyme and serve with the crunchy baguette.
-
-## Tips
-
-- Never wash oyster mushrooms under running water, as they soak up moisture; wiping them dry with kitchen paper is enough, and then they form a lovely golden crust when fried.
+8. Never wash oyster mushrooms under running water, as they soak up moisture; wiping them dry with kitchen paper is enough, and then they form a lovely golden crust when fried.

@@ -252,8 +252,5 @@ createdAt: "2026-12-22"
 3. Bring a large pan of lightly salted water to the boil. With wet hands, shape walnut- to ping-pong-ball-sized dumplings. Cook them in gently simmering water for about 6–8 minutes; once they float, cook for 2 more minutes, then lift them out with a slotted spoon.
 4. Heat the olive oil in a wide frying pan over medium heat and toss the drained dumplings in it until lightly golden.
 5. Divide the warm dumplings between deep plates. Spoon plenty of cool plant-based sour cream over the top and scatter with the remaining dill. Season with freshly ground black pepper and serve straight away.
-
-## Tips
-
-- Any stale bread or rolls work here, including whole-grain sourdough.
-- For a juicier dish, scatter a little fried onion or sliced spring onion over the dumplings before serving.
+6. Any stale bread or rolls work here, including whole-grain sourdough.
+7. For a juicier dish, scatter a little fried onion or sliced spring onion over the dumplings before serving.

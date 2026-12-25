@@ -219,7 +219,4 @@ updatedAt: "2026-12-22"
 3. Whisk the tomato paste with the water, pour over the potatoes and toss to coat. Add the rice flour, smoked paprika, cayenne, garlic powder and salt and toss again.
 4. Spread the potatoes in one layer on a lined baking tray and roast for 25–30 minutes, turning halfway, until crisp; give them a few minutes longer if needed.
 5. Squeeze over the lemon juice, scatter with parsley and serve.
-
-## Tips
-
-- Aquafaba (the liquid from a can of chickpeas) in place of the water helps the coating cling.
+6. Aquafaba (the liquid from a can of chickpeas) in place of the water helps the coating cling.

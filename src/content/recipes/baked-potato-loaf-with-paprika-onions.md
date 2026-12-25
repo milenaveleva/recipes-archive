@@ -268,8 +268,5 @@ createdAt: "2026-12-22"
 5. Spread the potato mixture evenly in the tin about 3–4 cm thick (or shape it into a rustic long loaf). Sprinkle the top with the remaining breadcrumbs and drizzle with the last 1 tbsp of olive oil.
 6. Bake on the middle shelf of the hot oven for 35–40 minutes, until the top is golden and crisp and the middle is cooked through and soft. For an even crisper crust, switch to fan or grill for the last 5 minutes.
 7. Take it out of the oven and let it rest in the tin for 5–10 minutes so it slices easily. Serve cut into squares or slices, topped with cold sour cream, with gherkins or pickles on the side.
-
-## Tips
-
-- Grated cheese stirred into the mixture makes it even richer.
-- Drain the boiled potatoes very well so they are not watery: you will need fewer breadcrumbs and the loaf stays silkier.
+8. Grated cheese stirred into the mixture makes it even richer.
+9. Drain the boiled potatoes very well so they are not watery: you will need fewer breadcrumbs and the loaf stays silkier.

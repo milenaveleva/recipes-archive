@@ -297,8 +297,5 @@ createdAt: "2026-12-22"
 5. Meanwhile, cook the brown basmati rice in a separate pan in twice its volume of lightly salted water until tender.
 6. When the lentils are creamy, stir in the chopped fresh spinach. Cook for another 2–3 minutes, just until the spinach wilts and stays bright green. Turn off the heat and season with the fresh lemon juice.
 7. Serve the hot spinach and lentil curry with steaming basmati rice, topped with a spoonful of plain yogurt and a sprinkle of freshly chopped coriander.
-
-## Tips
-
-- For a vegan version, use thick coconut yogurt or coconut cream instead of the plain yogurt.
-- Dal palak tastes even better reheated the next day, so it is great for meal prep. It keeps for 3–4 days in an airtight container in the fridge.
+8. For a vegan version, use thick coconut yogurt or coconut cream instead of the plain yogurt.
+9. Dal palak tastes even better reheated the next day, so it is great for meal prep. It keeps for 3–4 days in an airtight container in the fridge.

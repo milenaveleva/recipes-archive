@@ -258,7 +258,4 @@ createdAt: "2026-12-22"
 3. Heat the remaining 3 tablespoons of olive oil in a deep frying pan. Add the finely chopped garlic and the chilli flakes and fry for half a minute until fragrant. Add the drained cauliflower florets and the raisins and fry over medium-high heat for 5–6 minutes, until the edges of the florets are nicely browned.
 4. Lift the cooked pasta straight into the cauliflower pan with a little of the cooking water (about half a ladle). Toss well over high heat for 1 minute so the silky sauce coats the spaghetti. Stir in the toasted pine nuts and the finely chopped parsley.
 5. Serve straight away in deep plates, sprinkled generously with the crisp toasted breadcrumbs and finely grated aged pecorino.
-
-## Tips
-
-- In Sicilian cooking, toasted breadcrumbs are the 'poor man's parmesan', giving the saucy pasta an irresistible crunch.
+6. In Sicilian cooking, toasted breadcrumbs are the 'poor man's parmesan', giving the saucy pasta an irresistible crunch.

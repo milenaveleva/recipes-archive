@@ -264,8 +264,5 @@ createdAt: "2026-12-22"
 5. Add the prawns and red pepper and stir-fry, tossing constantly, for 1½–2 minutes until the prawns turn pink and are cooked through.
 6. Add the remaining tablespoon of oil and the drained noodles, then pour over the prepared sauce at once. Toss quickly over high heat for 1–2 minutes so the noodles take on the deep colour of the sauce and char slightly (wok hei).
 7. Turn off the heat, add the spring onions and the generous handful of fresh basil leaves. Toss in the residual heat just until the basil wilts, then serve piping hot.
-
-## Tips
-
-- The secret of perfect drunken noodles is a smoking-hot wok: fry everything quickly over high heat so the noodles caramelise instead of going soggy.
-- Add the basil only at the very end, off the heat, so its aromatic oils do not evaporate and it stays fresh.
+8. The secret of perfect drunken noodles is a smoking-hot wok: fry everything quickly over high heat so the noodles caramelise instead of going soggy.
+9. Add the basil only at the very end, off the heat, so its aromatic oils do not evaporate and it stays fresh.

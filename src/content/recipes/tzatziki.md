@@ -145,8 +145,5 @@ createdAt: "2026-12-22"
 2. Drain off any liquid from the chopped cucumber, then stir the cucumber and mint into the yoghurt.
 3. Mix in the garlic-infused oil, taste and add more cucumber or mint if you like.
 4. Chill and serve cold as a dip, with grilled fish, roast potatoes or rice dishes, or in sandwiches.
-
-## Tips
-
-- It keeps in the fridge for up to 2 weeks.
-- For a garlic-free version, use 1 tbsp plain olive oil and stir in 2 tbsp chopped chives or spring onion greens.
+5. It keeps in the fridge for up to 2 weeks.
+6. For a garlic-free version, use 1 tbsp plain olive oil and stir in 2 tbsp chopped chives or spring onion greens.

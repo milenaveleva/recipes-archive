@@ -253,8 +253,5 @@ createdAt: "2026-12-22"
 5. Arrange the cinnamon-lemon apple wedges evenly in the greased dish, then carefully and evenly pour the runny batter over them.
 6. Bake in the preheated oven at 180 °C for 40–45 minutes, until the centre has set and the top is an appetising golden brown.
 7. Take it out of the oven and let it cool in the dish for 15–20 minutes so the custard sets enough to slice. Drizzle with the 6 g honey before serving and slice while still warm.
-
-## Tips
-
-- The batter is unusually thin, almost liquid; don't worry, the eggs and flour set it into a creamy, pudding-like layer as it bakes.
-- A slightly tart autumn apple (such as Jonagold or Idared) suits it particularly well, balancing the sweetness of the silky custard.
+8. The batter is unusually thin, almost liquid; don't worry, the eggs and flour set it into a creamy, pudding-like layer as it bakes.
+9. A slightly tart autumn apple (such as Jonagold or Idared) suits it particularly well, balancing the sweetness of the silky custard.

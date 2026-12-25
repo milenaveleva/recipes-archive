@@ -249,7 +249,4 @@ createdAt: "2026-12-22"
 6. Turn the baked bears out onto a rack straight away and leave them to cool completely.
 7. While the bears cool, make the chocolate filling. Put the peeled banana, the peeled and stoned avocado, 20 g honey and the remaining 20 g cocoa powder into a food processor and blend into a smooth cream. Spoon the cream into a piping bag and fill the cooled bears with it.
 8. Serve the bears straight after filling. Instead of the chocolate filling, you can also push a cube of chocolate of your choice into each one before baking, so that it is completely covered by the batter.
-
-## Tips
-
-- If you have no teddy-bear mould, use a muffin tin.
+9. If you have no teddy-bear mould, use a muffin tin.

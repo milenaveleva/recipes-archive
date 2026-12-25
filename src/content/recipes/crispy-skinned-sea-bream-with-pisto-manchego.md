@@ -243,8 +243,5 @@ createdAt: "2026-12-22"
 5. Heat the remaining 1 tbsp olive oil in a non-stick pan over medium-high heat. Lay the fillets in skin side down and press them gently with a spatula for the first 30 seconds. Fry for 3–4 minutes until the skin is golden and crisp.
 6. Carefully turn the fillets and cook for another 1–2 minutes, until just cooked through but still juicy. Take off the heat and squeeze over some lemon juice.
 7. Spoon the warm pisto onto the middle of the plates, lay the crispy fish on top and serve with lemon wedges.
-
-## Tips
-
-- The secret of crisp fish skin is a completely dry surface: blot the skin as dry as possible before it goes into the pan.
-- Cook the vegetables slowly and gently so their natural sweetness comes through in the silky tomato sauce.
+8. The secret of crisp fish skin is a completely dry surface: blot the skin as dry as possible before it goes into the pan.
+9. Cook the vegetables slowly and gently so their natural sweetness comes through in the silky tomato sauce.

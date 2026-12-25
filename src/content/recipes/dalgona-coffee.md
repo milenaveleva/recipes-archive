@@ -161,7 +161,4 @@ createdAt: "2026-12-22"
 1. Put the instant coffee and honey in a tall container and add 2 tbsp hot water. Whisk with a hand mixer until you have a thick, stiff, light brown foam.
 2. Put ice cubes in the glasses and fill them about three quarters full with oat milk.
 3. Divide the whipped coffee foam over the top of the glasses. Stir before drinking.
-
-## Tips
-
-- For the best foam, make sure the water is really hot and be patient when whisking.
+4. For the best foam, make sure the water is really hot and be patient when whisking.

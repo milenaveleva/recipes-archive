@@ -196,7 +196,4 @@ createdAt: "2026-12-22"
 1. Drizzle the kale pieces with the teaspoon of oil, season with salt and roast at 180 °C for about 7 minutes, until crisp.
 2. Meanwhile, cook the pasta in lightly salted water. Make the dressing: in a small bowl, mix the Greek yogurt and the mustard. Season with salt and pepper to taste.
 3. Cut the radishes into small pieces, then toss everything together in a bowl.
-
-## Tips
-
-- Instead of curly kale you can use spinach or chard, whichever you have to hand.
+4. Instead of curly kale you can use spinach or chard, whichever you have to hand.

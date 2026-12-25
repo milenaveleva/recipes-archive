@@ -255,8 +255,5 @@ createdAt: "2026-12-22"
 4. Pour the excess oil out of the pan, leaving just a thin layer (about 1 tablespoon). Add the chopped garlic, red chilli and the white parts of the spring onions to the hot pan and stir-fry quickly for 30 seconds until intensely fragrant.
 5. Return the crispy prawns to the pan with the spring onion greens. Sprinkle evenly with the salt, pepper and honey seasoning and toss vigorously in the hot wok for 30–40 seconds so the seasoning and aromatics coat every prawn.
 6. Serve the hot, fragrant salt and pepper prawns straight away with steaming jasmine rice, fresh cucumber slices and lime wedges. Squeeze the lime over the prawns just before eating.
-
-## Tips
-
-- Drying the prawns is essential: moisture turns to steam in the pan and stops a crisp crust from forming. Always pat them well with kitchen paper before coating.
-- For the traditional Vietnamese 'Muối Tiêu Chanh' dip, mix salt, black pepper and freshly squeezed lime juice in a small bowl: the citrusy, salty combination is the perfect partner for the crisp prawns.
+7. Drying the prawns is essential: moisture turns to steam in the pan and stops a crisp crust from forming. Always pat them well with kitchen paper before coating.
+8. For the traditional Vietnamese 'Muối Tiêu Chanh' dip, mix salt, black pepper and freshly squeezed lime juice in a small bowl: the citrusy, salty combination is the perfect partner for the crisp prawns.

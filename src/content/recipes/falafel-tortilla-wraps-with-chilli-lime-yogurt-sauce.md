@@ -313,7 +313,4 @@ createdAt: "2026-12-22"
 6. For the chilli-lime sauce, mix all its ingredients and chill until serving.
 7. Warm the tortillas in a dry frying pan.
 8. Fold the tortillas in half, fill them with lettuce and falafel, drizzle generously with the chilli-lime sauce, and squeeze over the lime. Enjoy!
-
-## Tips
-
-- You can also bake the falafel in the oven, brushed with a little oil, for a lighter version.
+9. You can also bake the falafel in the oven, brushed with a little oil, for a lighter version.

@@ -184,7 +184,4 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Put the almond milk, kale, pineapple, hemp seeds, almond butter and lemon slice in a blender and blend on high for about a minute until smooth. For a colder drink, add a couple of ice cubes and blend briefly again.
-
-## Tips
-
-- Measure the almond butter exactly: a level tablespoon keeps the smoothie low in FODMAPs.
+2. Measure the almond butter exactly: a level tablespoon keeps the smoothie low in FODMAPs.

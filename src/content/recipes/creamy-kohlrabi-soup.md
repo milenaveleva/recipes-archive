@@ -211,10 +211,7 @@ createdAt: "2026-12-22"
 2. Heat the olive oil in a saucepan over medium heat, add the onion and sweat until translucent. Add the grated kohlrabi and fry for 3 minutes, stirring often. Sprinkle with the flour, lower the heat and toast for another minute, stirring constantly.
 3. Pour in the stock, bring to the boil, then turn the heat down. Add salt and freshly ground pepper and simmer uncovered for 10 minutes, stirring now and then. Add the nutmeg, stir and simmer gently for another 10 minutes.
 4. Pour in the plant-based cream, stir, bring to the boil and take off the heat after half a minute. Season with more salt if needed. Sprinkle with chopped fresh parsley to serve.
-
-## Tips
-
-- Use fresh kohlrabi, as older ones can be woody.
-- Don't let the onion brown, as that changes the flavour of the soup.
-- The soup can also be made without the cream; in that case use 1.2 l of stock.
-- You can blend the soup smooth with a stick blender at the end, and serve it with toasted bread cubes.
+5. Use fresh kohlrabi, as older ones can be woody.
+6. Don't let the onion brown, as that changes the flavour of the soup.
+7. The soup can also be made without the cream; in that case use 1.2 l of stock.
+8. You can blend the soup smooth with a stick blender at the end, and serve it with toasted bread cubes.

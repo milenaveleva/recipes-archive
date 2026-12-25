@@ -266,8 +266,5 @@ createdAt: "2026-12-22"
 7. Slice the baguette. Heat the remaining olive oil in a frying pan and toast the baguette slices golden on both sides, sprinkling them with the grated Parmesan at the end so it melts on.
 8. In the same pan, quickly sear the reserved portobello slices until crisp.
 9. Ladle the hot, silky velouté into bowls, top with the seared portobello and a few fresh thyme leaves, and serve with the warm Parmesan baguette.
-
-## Tips
-
-- For an even deeper woodland aroma, add a few dried porcini to the broth along with the portobello.
-- A squeeze of fresh lemon juice at the end brings out the earthy umami of the mushrooms.
+10. For an even deeper woodland aroma, add a few dried porcini to the broth along with the portobello.
+11. A squeeze of fresh lemon juice at the end brings out the earthy umami of the mushrooms.

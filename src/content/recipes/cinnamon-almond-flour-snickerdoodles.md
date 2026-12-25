@@ -199,8 +199,5 @@ createdAt: "2026-12-22"
 3. Add the almond flour, arrowroot, the remaining 1 tsp cinnamon, baking powder and salt and beat until a soft dough comes together.
 4. Roll 2 tbsp portions of dough into balls, set them on the tray and press each down to about 1 cm thick. Brush the tops thinly with the glazing honey and dust them with the reserved cinnamon.
 5. Bake for 14–16 minutes, until the bases are golden and the tops feel dry but still very soft. Let them cool completely on the tray.
-
-## Tips
-
-- Leave them uncovered for the first day so they stay soft rather than soggy, then cover loosely.
-- Tablespoon-sized balls make about 24 smaller cookies; bake those for 8–9 minutes.
+6. Leave them uncovered for the first day so they stay soft rather than soggy, then cover loosely.
+7. Tablespoon-sized balls make about 24 smaller cookies; bake those for 8–9 minutes.

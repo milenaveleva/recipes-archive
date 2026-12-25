@@ -259,8 +259,5 @@ createdAt: "2026-12-22"
 5. Place small mounds of filling on one pasta sheet, well spaced. Brush the dough around the filling with a little egg white, then cover with the other sheet. Press the dough down around the mounds, making sure no air is trapped. Cut into equal pieces with a pasta cutter or knife and press the edges together firmly.
 6. Bring about 4 litres of water to the boil in a large pan with 2 teaspoons of salt. When the water boils, carefully add the ravioli (not all at once, so they do not stick together) and simmer for about 8 minutes.
 7. Serve the ravioli on the garlicky ricotta spinach, sprinkled with the remaining fresh chives and grated lemon zest to taste.
-
-## Tips
-
-- Use as little flour as possible when rolling, so the pasta does not dry out.
-- If you have no pasta cutter, cut out round shapes with the rim of a glass.
+8. Use as little flour as possible when rolling, so the pasta does not dry out.
+9. If you have no pasta cutter, cut out round shapes with the rim of a glass.

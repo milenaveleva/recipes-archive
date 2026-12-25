@@ -241,8 +241,5 @@ createdAt: "2026-11-22"
 5. Pour the plant-based cooking cream over the caramelised onions in the pan and heat together for 2-3 minutes. Season with freshly ground black pepper and a little salt as needed.
 6. Stir the grated Parmesan and the drained pasta into the sauce. If the sauce is too thick, add 50-100 ml of the reserved pasta water to get a perfectly creamy coating.
 7. Serve hot, sprinkled with freshly chopped parsley and a little more grated Parmesan.
-
-## Tips
-
-- Do not rush the caramelising of the onions over high heat, because they will burn instead of browning. Slow, patient cooking brings out their natural sugars and sweet flavour.
-- Also try it with penne, rigatoni or tagliatelle, as their surface holds the thick, creamy sauce very well.
+8. Do not rush the caramelising of the onions over high heat, because they will burn instead of browning. Slow, patient cooking brings out their natural sugars and sweet flavour.
+9. Also try it with penne, rigatoni or tagliatelle, as their surface holds the thick, creamy sauce very well.

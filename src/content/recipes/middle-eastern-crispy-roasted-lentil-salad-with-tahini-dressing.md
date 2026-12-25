@@ -287,8 +287,5 @@ createdAt: "2026-11-14"
 4. Cut the cucumber into small cubes and the red onion into thin half-moons or fine dice. Wash and drain the fresh spinach and mint, and finely chop the mint leaves. Halve the pomegranate and remove the juicy seeds.
 5. **Assembly and serving:** In a large salad bowl, mix the fresh spinach, diced cucumber, red onion and chopped fresh mint. Drizzle with half of the silky tahini dressing and toss gently.
 6. To serve, pile the fresh salad base into deep plates. Scatter the still-warm crispy spiced roasted lentils on top, crumble over the creamy feta and sprinkle generously with ruby-red pomegranate seeds. Finally drizzle with the remaining tahini dressing and serve immediately.
-
-## Tips
-
-- The key to crispy lentils is thorough drying: press the rinsed lentils firmly with paper towels before roasting so they crisp up in the tray instead of steaming.
-- The tahini may thicken at first when you add the cold water, but with continuous whisking it becomes a beautifully smooth, silky emulsion within 1-2 minutes.
+7. The key to crispy lentils is thorough drying: press the rinsed lentils firmly with paper towels before roasting so they crisp up in the tray instead of steaming.
+8. The tahini may thicken at first when you add the cold water, but with continuous whisking it becomes a beautifully smooth, silky emulsion within 1-2 minutes.

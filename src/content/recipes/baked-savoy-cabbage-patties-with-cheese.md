@@ -218,7 +218,4 @@ createdAt: "2026-12-22"
 3. When the cabbage is cooked, drain it, rinse it with cold water and squeeze out the excess moisture thoroughly.
 4. Preheat the oven to 180-185°C. Line a baking tray with baking paper. Separate the eggs: put the whites in a tall mixing bowl and the yolks in a larger bowl. Add the cooked cabbage, the breadcrumbs, the grated cheese, the nutmeg, the olive oil, salt and pepper to the yolks and mix well. Add a pinch of salt to the whites and whisk to stiff peaks (about 2-3 minutes). Gently fold the whites into the cabbage mixture. Shape the mixture into patties about 7-8 cm across and 0.5-1 cm thick on the tray.
 5. Bake the patties in the preheated oven for 23-25 minutes, until golden brown.
-
-## Tips
-
-- Serve with plant-based sour cream or a garlic dip for an even fuller flavour.
+6. Serve with plant-based sour cream or a garlic dip for an even fuller flavour.

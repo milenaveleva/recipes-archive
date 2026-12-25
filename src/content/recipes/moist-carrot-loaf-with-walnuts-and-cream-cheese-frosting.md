@@ -264,7 +264,4 @@ createdAt: "2026-12-22"
 2. Peel and finely grate the carrots. Finely chop the walnuts. In a large bowl, combine the spelt flour, grated carrot, eggs, 40 g of the honey, the sunflower oil, ginger, nutmeg, 2 teaspoons of the vanilla extract, the cinnamon, baking powder, raisins, 50 g of the chopped walnuts and a pinch of salt. Mix the batter thoroughly.
 3. Pour the batter into the prepared tin and bake in the preheated oven for 35–40 minutes. Take it out and let it cool completely (about 1 hour).
 4. For the frosting, in a small bowl stir the cream cheese with the olive oil, the remaining honey and the remaining vanilla extract until smooth. Spread the thick frosting over the cooled loaf and sprinkle with the remaining chopped walnuts. Chill for at least 45 minutes before serving.
-
-## Tips
-
-- The loaf is even moister if it rests overnight in the fridge before serving.
+5. The loaf is even moister if it rests overnight in the fridge before serving.

@@ -257,7 +257,4 @@ createdAt: "2026-12-22"
 3. Lower the oven to 160 °C. Spread the pistachios on a tray and toast them for 10 minutes. Leave to cool, then chop roughly. Set aside.
 4. Finely chop the chilli. In a small bowl, whisk the lime juice with the honey and the remaining olive oil. Add the chopped chilli and the coriander, season with salt and pepper and leave for 20 minutes for the flavours to blend.
 5. Toss half of the pistachios with the roasted squash. To serve, drizzle with the dressing and the Greek yogurt, then sprinkle with the remaining pistachios and the crispy fried onion.
-
-## Tips
-
-- Do not roast the squash too soft: it should keep a little bite so the textures stand out.
+6. Do not roast the squash too soft: it should keep a little bite so the textures stand out.

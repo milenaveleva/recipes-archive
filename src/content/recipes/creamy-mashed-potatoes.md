@@ -162,9 +162,6 @@ createdAt: "2026-12-22"
 2. Drain the tender potatoes and press them through a potato ricer, or mash them thoroughly in a clean saucepan.
 3. Warm the olive oil in a small pan until hot, then remove from the heat. Bring the cream to the boil in another pan and remove it from the heat as well.
 4. Set the pan of potatoes over the lowest possible heat and gradually whisk in the hot olive oil with a hand whisk. Then add the hot cream in batches. Season with salt as needed and whisk until smooth.
-
-## Tips
-
-- As you whisk the mash, water keeps evaporating from the potatoes, which intensifies the flavour.
-- Whisking in the hot cream makes the mash lighter and airier.
-- The mash is excellent the next day too: just add a few spoonfuls of oat milk and reheat, stirring constantly.
+5. As you whisk the mash, water keeps evaporating from the potatoes, which intensifies the flavour.
+6. Whisking in the hot cream makes the mash lighter and airier.
+7. The mash is excellent the next day too: just add a few spoonfuls of oat milk and reheat, stirring constantly.

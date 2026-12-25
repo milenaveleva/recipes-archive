@@ -194,7 +194,4 @@ createdAt: "2026-11-14"
 1. Rinse the rice thoroughly in cold water until the water runs clear, to remove excess starch. Then put it in a saucepan and pour in the coconut milk.
 2. Cook for about 40-45 minutes until the rice is soft (brown rice takes much longer than white; add more coconut or oat milk as it thickens). Stir continuously, and if necessary add a little oat milk to reach the desired consistency. Let the rice pudding cool.
 3. To serve, divide the rice between bowls. Decorate with fresh blueberries, coconut chips and other fruit. The coconut almond butter is the crowning touch and gives the dish a special flavour. Thanks to the natural sweetness of the coconut, no added sugar is needed, but it can be sweetened with honey if you like.
-
-## Tips
-
-- Instead of coconut almond butter you can use plain almond butter mixed with a little shredded coconut.
+4. Instead of coconut almond butter you can use plain almond butter mixed with a little shredded coconut.

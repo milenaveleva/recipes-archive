@@ -230,8 +230,5 @@ createdAt: "2026-12-22"
 6. Bring a large pot of lightly salted water to the boil. Lower the dumplings in carefully and, once they rise to the surface, simmer for another 3–4 minutes. Lift out with a slotted spoon and drain well.
 7. Meanwhile, heat the olive oil in a frying pan, add the breadcrumbs and toast, stirring constantly, until golden and fragrant.
 8. Roll the drained dumplings thoroughly in the hot toasted breadcrumbs. Drizzle with the 30 g honey and serve warm.
-
-## Tips
-
-- Rice the potatoes while warm, but only knead in the flour and egg once they have cooled completely, otherwise the dough absorbs extra flour and turns heavy.
-- Make the apple filling ahead and chill it so it doesn't soften the cool potato dough while you fill the dumplings.
+9. Rice the potatoes while warm, but only knead in the flour and egg once they have cooled completely, otherwise the dough absorbs extra flour and turns heavy.
+10. Make the apple filling ahead and chill it so it doesn't soften the cool potato dough while you fill the dumplings.

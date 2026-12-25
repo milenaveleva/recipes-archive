@@ -212,8 +212,5 @@ createdAt: "2026-12-22"
 5. Halve or quarter the washed new potatoes, toss with 1½ tablespoons of the olive oil and spread on a separate tray. Put both trays in the 200 °C oven: bake the fish for 25–30 minutes until the salt crust is rock-hard and lightly golden, and roast the potatoes until tender and crisp.
 6. Rest the fish for 5 minutes out of the oven. Carefully crack the hardened salt crust with the back of a knife or a kitchen mallet and lift it off in large pieces.
 7. The skin peels away easily together with the crust. Lift out the juicy, tender fillets, drizzle with fresh lemon juice and the remaining olive oil and serve straight away with the roast new potatoes.
-
-## Tips
-
-- Always leave the scales on when baking fish in a salt crust: they form a natural protective layer, so the salt does not penetrate the flesh and the fish steams gently and stays juicy under the crust.
-- Use the leftover egg yolks in another dish, such as a custard.
+8. Always leave the scales on when baking fish in a salt crust: they form a natural protective layer, so the salt does not penetrate the flesh and the fish steams gently and stays juicy under the crust.
+9. Use the leftover egg yolks in another dish, such as a custard.

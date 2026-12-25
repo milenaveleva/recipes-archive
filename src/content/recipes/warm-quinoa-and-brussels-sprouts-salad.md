@@ -298,7 +298,4 @@ updatedAt: "2026-12-22"
 4. Meanwhile rinse the quinoa, put it in a saucepan with the water and bring to the boil. Cover, turn the heat to low and cook for about 15 minutes until the water is absorbed. Leave covered off the heat for 5 minutes, then fluff with a fork.
 5. Whisk the honey, lemon juice, mustard powder and salt for the dressing, thinning with a spoonful of water if needed.
 6. Combine the quinoa, roasted vegetables, parsley, arugula and apple in a large bowl, pour over the dressing and toss gently. Serve warm.
-
-## Tips
-
-- Butternut or kabocha squash can replace the pumpkin.
+7. Butternut or kabocha squash can replace the pumpkin.

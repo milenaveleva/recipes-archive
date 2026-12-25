@@ -200,8 +200,5 @@ createdAt: "2026-12-22"
 5. Sprinkle the bread in the pan generously with the cheese mixture so that some of it spills over the edges. Once cooked, this forms the crisp cheese crust.
 6. Toast over a low heat for 3–5 minutes, until the cheese starts to melt and the edges turn golden. Then put the pan in the preheated oven and bake for another 2–3 minutes, until the bread is nicely crisp.
 7. Take the pan out of the oven (mind the hot handle!) and carefully lift out the bread with the baking paper. Sprinkle with chopped chives, then flip the slices onto each other to close the sandwiches.
-
-## Tips
-
-- Sweet and savoury: drizzle with a little honey or spread with cranberry sauce to serve; both go beautifully with the cheese.
-- Extra crunch: mix a little grated Parmesan into the olive oil and brush it on the outside of the bread before toasting.
+8. Sweet and savoury: drizzle with a little honey or spread with cranberry sauce to serve; both go beautifully with the cheese.
+9. Extra crunch: mix a little grated Parmesan into the olive oil and brush it on the outside of the bread before toasting.

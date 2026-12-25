@@ -239,8 +239,5 @@ createdAt: "2026-11-22"
 4. **Cooking the pasta, tossing and serving:** Meanwhile, bring plenty of water to the boil in a large pot, salt it well, and cook the penne for 1 minute less than the packet time, to al dente. Before draining, scoop out about 150 ml of starchy cooking water.
 5. Tip the cooked penne straight into the pan of vegetables. Sprinkle with about 100 ml of the pasta water and toss intensely over high heat for 1–2 minutes, so that the starchy water and the olive oil form a silky, glossy emulsion on the pasta.
 6. Take off the heat, sprinkle over the roughly torn fresh basil leaves and half of the freshly grated Parmesan. Mix gently, then serve immediately in deep plates, garnished with the remaining Parmesan and extra basil.
-
-## Tips
-
-- The pan should be big enough that the vegetables fry and do not steam – the intense frying of the mushrooms and pepper gives Ortolana its authentic, full flavour.
-- The pasta water is a real kitchen miracle: its starch helps form a glossy, saucy sauce with the olive oil that clings perfectly to the ridges of the penne.
+7. The pan should be big enough that the vegetables fry and do not steam – the intense frying of the mushrooms and pepper gives Ortolana its authentic, full flavour.
+8. The pasta water is a real kitchen miracle: its starch helps form a glossy, saucy sauce with the olive oil that clings perfectly to the ridges of the penne.

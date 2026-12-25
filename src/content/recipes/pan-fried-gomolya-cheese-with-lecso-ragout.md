@@ -244,8 +244,5 @@ createdAt: "2026-12-22"
 5. In another frying pan (or griddle pan) heat the remaining olive oil until hot. Add the gomolya slices and fry over high heat for 2–3 minutes per side, until a golden, crisp crust forms outside and the inside is pleasantly melted.
 6. Toast the sourdough slices in a dry frying pan or toaster.
 7. Divide the warm lecsó ragout between plates, lay the freshly fried gomolya slices on top, sprinkle with finely chopped fresh parsley and serve immediately with the crisp sourdough toast.
-
-## Tips
-
-- Always put gomolya into a very hot pan thinly coated with fat, and do not move it while it fries until the golden crust has formed underneath.
-- If you like it spicy, slice a little hot Hungarian pepper into the lecsó ragout.
+8. Always put gomolya into a very hot pan thinly coated with fat, and do not move it while it fries until the golden crust has formed underneath.
+9. If you like it spicy, slice a little hot Hungarian pepper into the lecsó ragout.

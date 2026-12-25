@@ -193,7 +193,4 @@ createdAt: "2026-12-22"
 1. Put the lemon in a bowl, cover it with water and add the vinegar. Leave for a few minutes, then rinse well and slice. Pick the mint leaves and chop them roughly.
 2. Bring 500 ml of water to the boil, take it off the heat, let it cool a little and stir in the honey until dissolved; leave to cool completely. Then add the chopped mint and the lemon slices. Leave to steep in a cool place for 12–24 hours. Finally strain through a fine sieve or a clean tea towel, pour into a well-sealed jar and keep in the fridge.
 3. Fill the glasses with ice. Pour 20 ml of the mint cordial into each glass, then add the apple juice. Top up with sparkling water, stir gently and garnish with a slice of lime or lemon and a sprig of fresh mint.
-
-## Tips
-
-- Kept in the fridge, the leftover mint cordial lasts for weeks for other lemonades and drinks. The recipe makes about 780 ml of cordial; each spritz uses 20 ml, so the nutrition counts only that share.
+4. Kept in the fridge, the leftover mint cordial lasts for weeks for other lemonades and drinks. The recipe makes about 780 ml of cordial; each spritz uses 20 ml, so the nutrition counts only that share.

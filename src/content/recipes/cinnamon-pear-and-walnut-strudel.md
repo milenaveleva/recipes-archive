@@ -216,8 +216,5 @@ createdAt: "2026-12-22"
 4. Lay a sheet of filo on a clean tea towel and brush it thinly with olive oil, then lay 2 more sheets on top, brushing each with olive oil. Sprinkle evenly with the breadcrumbs so they soak up the pear juices.
 5. Spread the spiced pear and walnut filling over the bottom third of the pastry, then use the tea towel to roll the strudel up tightly. Place it on the tray and brush the top with the remaining olive oil.
 6. Bake in the preheated oven for about 25–30 minutes until the pastry is deep golden and crisp. Leave to cool until lukewarm, drizzle with a little honey and serve in slices.
-
-## Tips
-
-- Stir a handful of raisins or a few toasted almonds into the filling for extra texture.
-- It is best served lukewarm with a smooth vanilla custard.
+7. Stir a handful of raisins or a few toasted almonds into the filling for extra texture.
+8. It is best served lukewarm with a smooth vanilla custard.

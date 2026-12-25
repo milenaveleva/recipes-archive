@@ -256,8 +256,5 @@ createdAt: "2026-12-22"
 5. Put the whole-wheat flour in a shallow dish and turn the drained fish cubes in it. Gently shake off the excess flour.
 6. Heat the sunflower oil in a frying pan to medium-high. Fry the fish in batches for 3–4 minutes until golden and crisp on all sides. Lift onto kitchen paper to absorb the excess oil.
 7. Serve immediately, piping hot, with fresh lemon wedges. Crisp outside, wonderfully juicy and spicy inside.
-
-## Tips
-
-- The secret of a perfectly crisp crust is to pat the fish dry of the marinade before frying and to put it into the hot oil as soon as it is floured.
-- In Andalusia it is often eaten with a fresh green salad.
+8. The secret of a perfectly crisp crust is to pat the fish dry of the marinade before frying and to put it into the hot oil as soon as it is floured.
+9. In Andalusia it is often eaten with a fresh green salad.

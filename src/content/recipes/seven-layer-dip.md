@@ -496,8 +496,5 @@ updatedAt: "2026-12-22"
 4. Guacamole: mash the avocado flesh with a fork, leaving some chunks, then fold in the garlic, onion, cilantro, jalapeño, lime juice and tomato. Season to taste.
 5. Salsa: stir all the salsa ingredients together in a bowl.
 6. Spread the beans over the base of a shallow dish, then layer on the guacamole, salsa and queso. Scatter the red pepper, spring onions, cilantro and olives over the top and serve straight away.
-
-## Tips
-
-- Pinto beans work just as well as black beans.
-- Add up to ½ tsp chipotle powder for a smokier, hotter bean layer.
+7. Pinto beans work just as well as black beans.
+8. Add up to ½ tsp chipotle powder for a smokier, hotter bean layer.

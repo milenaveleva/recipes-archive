@@ -277,8 +277,5 @@ createdAt: "2026-12-22"
 6. Turn the heat down to medium, pour the curry, coconut milk and egg mixture over the vegetables, and return the shrimp to the pan. Stir gently and constantly for about 1–2 minutes, until the egg thickens into a silky, creamy sauce; don't let it dry out into scrambled egg.
 7. Take the pan off the heat and fold in the green spring onion tops.
 8. Spoon the steaming jasmine rice into deep plates, top with the silky curry shrimp and its sauce, and sprinkle with fresh coriander. Serve hot.
-
-## Tips
-
-- The secret of Pad Pong Karee is the texture of the egg: lower the heat and stir only until the sauce is silky and soft, barely set.
-- For more heat, slice a little fresh red chilli into the sauce or drizzle Thai chilli oil on top.
+9. The secret of Pad Pong Karee is the texture of the egg: lower the heat and stir only until the sauce is silky and soft, barely set.
+10. For more heat, slice a little fresh red chilli into the sauce or drizzle Thai chilli oil on top.

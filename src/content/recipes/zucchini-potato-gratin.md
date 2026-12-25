@@ -230,7 +230,4 @@ createdAt: "2026-11-14"
 4. Meanwhile, finely grate the mozzarella and mix it in a small bowl with the cream, eggs, and a little salt and pepper.
 5. When the baking time is up, take the dish out of the oven, pour over the mozzarella-egg mixture, then return it to the oven for another 12–15 minutes until the top browns nicely.
 6. Divide the finished gratin into 4 portions and serve warm.
-
-## Tips
-
-- Serve with fresh thyme or a little extra grated cheese for even more flavour.
+7. Serve with fresh thyme or a little extra grated cheese for even more flavour.

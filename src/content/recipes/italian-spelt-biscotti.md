@@ -172,7 +172,4 @@ createdAt: "2026-12-22"
 2. In a large bowl, combine the spelt flour, honey, olive oil, baking powder, egg, nutmeg and a pinch of salt. Knead into a smooth dough. Place it on the tray, shape it into a loaf about 1.5 cm high and bake at 175–180 °C for 25 minutes.
 3. Take the tray out of the oven and, with a bread knife, cut the loaf diagonally into slices about 1 cm thick. Lay the slices back on the tray and bake for another 5 minutes at 175–180 °C. Turn them over and bake for 5 more minutes at the same temperature, until golden and crisp.
 4. Let the biscotti cool for at least 10 minutes before serving. Best dunked in coffee!
-
-## Tips
-
-- Drizzle the finished biscotti with melted dark chocolate for an extra treat.
+5. Drizzle the finished biscotti with melted dark chocolate for an extra treat.

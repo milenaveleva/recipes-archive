@@ -258,8 +258,5 @@ createdAt: "2026-11-22"
 5. Drain the cooked spaghetti and the soft cauliflower (set aside a mug of pasta cooking water!), then tip them straight into the pan with the onion and garlic base.
 6. Pour in 1-2 ladlefuls of pasta cooking water, sprinkle with the grated Parmesan, salt and freshly ground black pepper, then shake and toss over high heat for 1-2 minutes until a silky, creamy emulsion coats the pasta and cauliflower.
 7. **Serving:** Divide the pasta between deep plates, sprinkle generously with the crispy pine nut and parsley breadcrumbs and a little more freshly grated Parmesan. Serve immediately, hot!
-
-## Tips
-
-- In Sicilian cuisine, toasted breadcrumbs (pangrattato) are traditionally known as the poor man's cheese, giving pasta an irresistible crunchy texture and nutty aroma.
-- If you like richer Mediterranean flavours, you can fry 2-3 chopped anchovy fillets or 1 tablespoon of soaked golden raisins into the ragù together with the onion.
+8. In Sicilian cuisine, toasted breadcrumbs (pangrattato) are traditionally known as the poor man's cheese, giving pasta an irresistible crunchy texture and nutty aroma.
+9. If you like richer Mediterranean flavours, you can fry 2-3 chopped anchovy fillets or 1 tablespoon of soaked golden raisins into the ragù together with the onion.

@@ -210,7 +210,4 @@ updatedAt: "2026-12-22"
 1. Combine the oats, water, banana and dates in a small pan and bring to a simmer.
 2. Cover and cook for 5–10 minutes, stirring often and adding more water if it thickens too much, until the oats are soft.
 3. Spoon into a bowl, top with the banana slices, date, peach and raspberries, drizzle with honey and serve.
-
-## Tips
-
-- Nectarine or kiwi can replace the peach, and any berries work.
+4. Nectarine or kiwi can replace the peach, and any berries work.

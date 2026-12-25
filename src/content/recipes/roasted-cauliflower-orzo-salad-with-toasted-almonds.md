@@ -259,8 +259,5 @@ createdAt: "2026-12-22"
 4. In a small bowl, whisk the remaining olive oil with the lemon juice, the finely grated lemon zest and a pinch of salt and pepper into a smooth emulsion.
 5. In a large salad bowl, toss the drained orzo with the still-warm spiced cauliflower, the sun-dried tomatoes cut into strips and the rocket. Pour over the lemon dressing and mix gently so every bite is coated.
 6. Pile onto plates and top with the toasted almonds and shavings of parmesan. Best served warm or at room temperature.
-
-## Tips
-
-- It makes a great packed lunch the next day; if you make it ahead, add the rocket and almonds just before eating so they stay fresh and crunchy.
-- A teaspoon or two of the oil from the sun-dried tomatoes in the dressing gives an even deeper Mediterranean flavour.
+7. It makes a great packed lunch the next day; if you make it ahead, add the rocket and almonds just before eating so they stay fresh and crunchy.
+8. A teaspoon or two of the oil from the sun-dried tomatoes in the dressing gives an even deeper Mediterranean flavour.

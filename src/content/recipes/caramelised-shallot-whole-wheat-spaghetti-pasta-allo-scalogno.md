@@ -250,8 +250,5 @@ createdAt: "2026-11-14"
 6. Pour about 100 ml of the pasta water onto the tomato and shallot base and stir into a smooth, glossy sauce. Add the remaining olive oil and toss in the cooked spaghetti.
 7. Sprinkle with half of the grated Parmesan and emulsify the pasta with vigorous stirring so the sauce coats the strands perfectly. Add a little more cooking water if needed.
 8. Serve immediately hot, sprinkled with the remaining freshly grated Parmesan and the chopped parsley.
-
-## Tips
-
-- Shallots have a higher natural sugar content than onions, so they caramelise more easily, but keep the heat moderate so they do not burn.
-- Thoroughly frying the tomato paste is an essential step: it loses its raw acidity and turns into a deep, rich umami flavour.
+9. Shallots have a higher natural sugar content than onions, so they caramelise more easily, but keep the heat moderate so they do not burn.
+10. Thoroughly frying the tomato paste is an essential step: it loses its raw acidity and turns into a deep, rich umami flavour.

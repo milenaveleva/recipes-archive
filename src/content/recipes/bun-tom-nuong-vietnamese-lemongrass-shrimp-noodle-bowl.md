@@ -283,8 +283,5 @@ createdAt: "2026-11-14"
 6. **Cooking and assembly:** Heat a wok or frying pan over high heat with 1 tablespoon (15 ml) of sunflower oil. Add the remaining chopped shallots, then the marinated shrimp, and fry over high heat for 1.5-2 minutes per side until nicely pink and lightly caramelised.
 7. Assemble the bowls: divide the whole-wheat thin noodles between two deep bowls. Arrange the crunchy carrot and cucumber strips, the fresh mint and the coriander alongside.
 8. Place the hot, fragrant lemongrass shrimp on the noodles. Sprinkle generously with the crushed roasted peanuts and serve drizzled with the homemade nước chấm.
-
-## Tips
-
-- Always rinse Vietnamese whole-wheat thin noodles thoroughly under cold running water in a sieve before serving - this gives you separate, springy strands that soak up the dressing perfectly.
-- For an extra crispy texture, fry part of the shallots separately in oil until crisp (hành phi) and sprinkle them over the bowl when serving.
+9. Always rinse Vietnamese whole-wheat thin noodles thoroughly under cold running water in a sieve before serving - this gives you separate, springy strands that soak up the dressing perfectly.
+10. For an extra crispy texture, fry part of the shallots separately in oil until crisp (hành phi) and sprinkle them over the bowl when serving.

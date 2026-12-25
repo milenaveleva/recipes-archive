@@ -284,7 +284,4 @@ createdAt: "2026-12-22"
 4. Season the cornstarch with salt and pepper in a shallow dish. Coat each tempeh slice in it, dip it in the batter so it is well covered, then press it into the panko.
 5. Heat the lemongrass oil in a frying pan and fry the tempeh in batches, turning, until golden and crisp on all sides.
 6. Serve on the rice, scattered with extra spring onion greens, with a sweet chilli sauce for dipping if you like.
-
-## Tips
-
-- Firm tofu can be crumbed and fried the same way.
+7. Firm tofu can be crumbed and fried the same way.

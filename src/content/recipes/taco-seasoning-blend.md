@@ -177,7 +177,4 @@ createdAt: "2026-12-22"
 
 1. Put all the spices and the salt in a clean jar that holds about 250 ml and stir until evenly mixed.
 2. Close the lid tightly and keep the jar at room temperature; it stays good for about 6 months.
-
-## Tips
-
-- Leave the salt out if you prefer to season each dish separately.
+3. Leave the salt out if you prefer to season each dish separately.

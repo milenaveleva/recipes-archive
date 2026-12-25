@@ -167,7 +167,4 @@ createdAt: "2026-12-22"
 2. Cut the core out of the middle of each apple ring (for example with a round cutter or apple corer) to get doughnut-shaped rings.
 3. Spread the tops of the apple rings evenly with the peanut butter.
 4. Drizzle thinly with honey, then sprinkle with a pinch of ground cinnamon and the crunchy granola.
-
-## Tips
-
-- For a school snack, they are best made just before leaving in the morning. You can slow the browning of the apple by brushing the rings with a few drops of fresh lemon juice after slicing.
+5. For a school snack, they are best made just before leaving in the morning. You can slow the browning of the apple by brushing the rings with a few drops of fresh lemon juice after slicing.

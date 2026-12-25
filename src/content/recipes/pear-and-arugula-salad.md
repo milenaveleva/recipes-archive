@@ -199,7 +199,4 @@ updatedAt: "2026-12-22"
 1. Toss the arugula, cranberries and walnuts together in a wide bowl or on a platter, then fan the pear slices over the top.
 2. Whisk the lemon juice, honey and mustard powder until smooth, adding the grated garlic if you want a sharper dressing.
 3. Pour the dressing over the salad just before it goes to the table.
-
-## Tips
-
-- Raisins or pomegranate seeds can replace the cranberries, and pecans the walnuts.
+4. Raisins or pomegranate seeds can replace the cranberries, and pecans the walnuts.

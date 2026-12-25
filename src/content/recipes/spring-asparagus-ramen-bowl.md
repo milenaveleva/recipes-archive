@@ -242,7 +242,4 @@ createdAt: "2026-12-22"
 8. Heat the dashi broth.
 9. Cook the ramen noodles from dry in plenty of boiling water according to the packet instructions, then rinse with hot water.
 10. To serve, divide the noodles between bowls, pour over the hot dashi broth and top with the asparagus, sugar snap peas, mushrooms, tofu, spring onions, halved eggs, nori and toasted sesame seeds.
-
-## Tips
-
-- When peeling the asparagus, make sure all the woody parts are removed so it is truly enjoyable.
+11. When peeling the asparagus, make sure all the woody parts are removed so it is truly enjoyable.

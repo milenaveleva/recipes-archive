@@ -244,8 +244,5 @@ createdAt: "2026-12-22"
 4. In a bowl, mix the squeezed cucumber with the Greek yogurt, the chopped dill, the remaining olive oil, the remaining lemon juice and a pinch of salt and pepper. Chill until serving.
 5. Thread the marinated shrimp onto wooden or metal skewers. Cook them in a hot frying pan or on a grill for 2–3 minutes per side, until nicely pink and juicy.
 6. Warm the pitas in the pan or the oven. Serve the hot skewers with the cool tzatziki and the warm pita.
-
-## Tips
-
-- If you use wooden skewers, soak them in water for 15 minutes before grilling so they don't burn.
-- Squeezing the cucumber well is the key to a thick, creamy tzatziki.
+7. If you use wooden skewers, soak them in water for 15 minutes before grilling so they don't burn.
+8. Squeezing the cucumber well is the key to a thick, creamy tzatziki.

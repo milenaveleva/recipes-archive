@@ -229,8 +229,5 @@ createdAt: "2026-12-22"
 3. Lightly oil a medium pie dish or baking tin with olive oil. Lay in a sheet of filo with its edges slightly overhanging and brush it thinly with olive oil. Repeat with 4–5 more sheets, brushing each lightly with olive oil.
 4. Pour the pepper and feta filling onto the filo base and spread it evenly. Fold the overhanging edges over the filling, then cover with the remaining filo sheets, brushing each layer with olive oil.
 5. Brush the top generously with the remaining olive oil, score the portions with a sharp knife (without cutting all the way through) and sprinkle evenly with sesame seeds. Bake at 180 °C for 35–40 minutes until the pastry is golden and crisp. Let it cool for 10–15 minutes before serving so it slices neatly.
-
-## Tips
-
-- For a deeper flavour, char the peppers in a dry pan or on a grill before baking.
-- It is best lukewarm: rest it a little before slicing so the creamy feta filling sets.
+6. For a deeper flavour, char the peppers in a dry pan or on a grill before baking.
+7. It is best lukewarm: rest it a little before slicing so the creamy feta filling sets.

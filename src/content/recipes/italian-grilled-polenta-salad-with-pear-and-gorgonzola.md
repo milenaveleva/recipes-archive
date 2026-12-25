@@ -245,8 +245,5 @@ createdAt: "2026-11-14"
 5. Lightly toast the walnuts in a dry pan over medium heat for 2 minutes, then chop coarsely.
 6. **Dressing and assembly:** Make the dressing: in a small bowl mix the remaining 1 tablespoon of extra virgin olive oil, the balsamic vinegar, the honey, a pinch of salt and the freshly ground black pepper.
 7. In a large bowl toss the washed arugula with half of the dressing. Divide among salad plates, pile on the crisp warm polenta cubes and the caramelised pear. Crumble the creamy gorgonzola over the top, sprinkle with the fragrant toasted walnuts and drizzle with the remaining dressing. Serve immediately!
-
-## Tips
-
-- The polenta can be cooked the night before and left to set in the fridge, so the salad can be assembled in 15 minutes for lunch or dinner.
-- Instead of gorgonzola, milder camembert or goat cheese also goes very well with the sweet pear and crunchy walnuts.
+8. The polenta can be cooked the night before and left to set in the fridge, so the salad can be assembled in 15 minutes for lunch or dinner.
+9. Instead of gorgonzola, milder camembert or goat cheese also goes very well with the sweet pear and crunchy walnuts.

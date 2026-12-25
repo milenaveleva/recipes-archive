@@ -206,8 +206,5 @@ updatedAt: "2026-12-22"
 2. Process the frozen bananas with the vanilla in a food processor until smooth and creamy like soft-serve, adding water a spoonful at a time if the blades stall.
 3. Spoon a layer of banana ice cream into 2 glasses, scatter over a few mulberries, then add a layer of jam. Repeat the layers.
 4. Finish with fresh blackberries and a drizzle of honey and serve straight away.
-
-## Tips
-
-- Coconut water can loosen the banana instead of plain water.
-- Buy vanilla powder that is pure ground vanilla bean with nothing added.
+5. Coconut water can loosen the banana instead of plain water.
+6. Buy vanilla powder that is pure ground vanilla bean with nothing added.

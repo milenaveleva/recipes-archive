@@ -184,8 +184,5 @@ createdAt: "2026-12-22"
 
 1. Put everything in a blender and blend until thick and completely smooth.
 2. Pour into a bowl and eat straight away.
-
-## Tips
-
-- A frozen banana or a couple of ice cubes makes it colder and thicker.
-- Top with sliced strawberries, a few peanuts and extra chia seeds for crunch.
+3. A frozen banana or a couple of ice cubes makes it colder and thicker.
+4. Top with sliced strawberries, a few peanuts and extra chia seeds for crunch.

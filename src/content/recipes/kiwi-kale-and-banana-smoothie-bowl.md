@@ -188,8 +188,5 @@ createdAt: "2026-12-22"
 
 1. Blend the banana, oat milk, kiwi, kale, Kakadu plum powder and ice until smooth, adding a splash more milk or another ice cube to get the thickness you want.
 2. Pour into a bowl, add your toppings and eat straight away.
-
-## Tips
-
-- Good toppings: a spoonful of granola, peanut butter, chia seeds or coconut yoghurt.
-- Leave out the Kakadu plum powder if you cannot find it.
+3. Good toppings: a spoonful of granola, peanut butter, chia seeds or coconut yoghurt.
+4. Leave out the Kakadu plum powder if you cannot find it.

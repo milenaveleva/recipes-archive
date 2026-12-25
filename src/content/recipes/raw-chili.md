@@ -417,8 +417,5 @@ updatedAt: "2026-12-22"
 3. Drain the sun-dried tomatoes and put them in the processor with the fresh tomatoes, date, cumin, coriander, paprika, chili powder, oregano, garlic, lime juice, dulse and hot pepper. Process for 2–3 minutes until smooth, scraping down the sides.
 4. Add the zucchini, red pepper, onion, celery and cilantro and pulse just a few times, so the chili stays chunky.
 5. Divide between two bowls and top with the mushroom mince, lime wedges, cilantro and chili slices.
-
-## Tips
-
-- Rinse the mushrooms well in warm water before chopping.
-- A pinch of cayenne can replace the chili powder; 1 tsp dried oregano can replace the fresh.
+6. Rinse the mushrooms well in warm water before chopping.
+7. A pinch of cayenne can replace the chili powder; 1 tsp dried oregano can replace the fresh.

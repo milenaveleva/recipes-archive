@@ -193,9 +193,6 @@ createdAt: "2026-12-22"
 2. When the potatoes are almost soft, pour off about half of the water, leaving the rest in the pot with the potatoes. Quickly mash the hot potatoes with a potato masher.
 3. With the handle of a wooden spoon, poke holes in the potato mash all the way to the bottom of the pot. Sprinkle the flour over the top and cover. The flour steams better through the holes. Leave it in a warm place for at least 10–12 minutes. Then mash the steamed flour and potatoes together thoroughly once more and stir until smooth with a wooden spoon.
 4. With a spoon dipped in hot olive oil, scoop dumplings (škubánky) from the dough. On the plate, sprinkle them with the ground poppy seeds, drizzle with the honey and finally with the warm olive oil.
-
-## Tips
-
-- Use only as much water to cook the potatoes as just covers them.
-- For steaming, you can also cover the pot with a clean tea towel before putting on the lid, so less steam escapes.
-- Škubánky can also be served with quark.
+5. Use only as much water to cook the potatoes as just covers them.
+6. For steaming, you can also cover the pot with a clean tea towel before putting on the lid, so less steam escapes.
+7. Škubánky can also be served with quark.

@@ -153,7 +153,4 @@ createdAt: "2026-12-22"
 3. Shape it into a long log and cut it into 12 even pieces.
 4. Press each piece flat with your palm, then roll it out into a thin round.
 5. Warm a little oil in a frying pan over a medium heat and cook the rounds one or two at a time for 1–2 minutes a side, until browned in spots.
-
-## Tips
-
-- Brush the hot breads with garlic-infused olive oil or scatter over chopped fresh herbs for extra flavour.
+6. Brush the hot breads with garlic-infused olive oil or scatter over chopped fresh herbs for extra flavour.

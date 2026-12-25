@@ -287,7 +287,4 @@ createdAt: "2026-12-22"
 5. Bring the soup to the boil, then simmer, covered, over low heat for 15 minutes so the flavours blend.
 6. Take the thyme sprigs out of the soup. Pour in the cooking cream and boil for another 2 minutes, until silky and creamy. Taste and add salt and pepper if needed.
 7. Ladle the hot mushroom ragout soup into bowls, sprinkle generously with fresh chopped parsley and serve with a crusty French baguette.
-
-## Tips
-
-- The mushroom soaking liquid is a concentrated umami bomb: never pour it away, because it gives the soup its deep, rich flavour.
+8. The mushroom soaking liquid is a concentrated umami bomb: never pour it away, because it gives the soup its deep, rich flavour.

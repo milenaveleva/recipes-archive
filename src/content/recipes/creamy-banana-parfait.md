@@ -215,7 +215,4 @@ createdAt: "2026-12-22"
 2. Meanwhile, peel the bananas and slice them into rounds about 4 mm thick. In a bowl, mix the ingredients for the oat layer (olive oil, honey, oats, cinnamon), then divide the mixture between the bottoms of two glasses of about 250 ml.
 3. Take the cooled pudding out of the fridge, remove the film and whisk it smooth. Divide half the pudding between the glasses over the oat layer, then top with half the banana slices. Layer the rest of the pudding on top, and finish with the remaining banana.
 4. Chill the filled glasses for at least 30 minutes, though the parfait can also be served straight away.
-
-## Tips
-
-- Before serving, you can sprinkle the top with a little extra cinnamon or chopped hazelnuts.
+5. Before serving, you can sprinkle the top with a little extra cinnamon or chopped hazelnuts.

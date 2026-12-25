@@ -267,8 +267,5 @@ createdAt: "2026-11-22"
 5. Meanwhile, boil plenty of salted water in a large pot and cook the spaghetti until al dente. Drain the pasta, but keep 1 ladleful (about 80 ml) of the pasta cooking water.
 6. Toss the hot pasta directly into the fennel sauce in the pan. Pour in the reserved pasta cooking water, grate in the zest of the organic lemon and squeeze in its juice. Toss over high heat for 1–2 minutes, so that the silky emulsion coats the strands perfectly.
 7. Serve in deep plates: sprinkle with the toasted pine nuts, the fresh fennel fronds and the crunchy, spiced Sicilian breadcrumbs.
-
-## Tips
-
-- In Sicilian cooking, toasted spiced breadcrumbs (mollica atturrata) are the "poor man's Parmesan", which gives pasta dishes an irresistible crunchy texture.
-- If you like extra spicy flavours, feel free to add a few anchovies to the sauce when heating the oil for an even richer Mediterranean taste.
+8. In Sicilian cooking, toasted spiced breadcrumbs (mollica atturrata) are the "poor man's Parmesan", which gives pasta dishes an irresistible crunchy texture.
+9. If you like extra spicy flavours, feel free to add a few anchovies to the sauce when heating the oil for an even richer Mediterranean taste.

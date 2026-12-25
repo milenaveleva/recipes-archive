@@ -187,7 +187,4 @@ updatedAt: "2026-12-22"
 3. Slice two of the bananas and lay them over the crust. Chill while you make the filling.
 4. Blend 3 cups of the blueberries with the remaining banana and the honey until smooth. Pour into the crust and scatter the last cup of whole blueberries on top.
 5. Set in the fridge overnight, or in the freezer for 2–3 hours, before slicing.
-
-## Tips
-
-- Walnuts can replace the coconut; use extra mulberries for a fat-free crust. Mango works in place of the banana in the filling.
+6. Walnuts can replace the coconut; use extra mulberries for a fat-free crust. Mango works in place of the banana in the filling.

@@ -260,8 +260,5 @@ createdAt: "2026-11-14"
 3. Pour in the vegetable broth and soy sauce. Bring to the boil, then reduce to a simmer. Carefully slide the diced tofu into the soup, season with salt and pepper to taste, and cook over low heat for 5 minutes.
 4. Mix the cornstarch with 2 tablespoons of cold water until lump-free, then pour it slowly into the simmering soup, stirring continuously. Let it thicken for 1 minute to get a pleasantly silky texture.
 5. **Finishing and serving:** Stir the soup in a circular motion to create a gentle whirlpool, then drizzle in the beaten egg in a thin stream. Leave it untouched for a few seconds so lovely egg ribbons form, then gently pull through with a wooden spoon. Turn off the heat, drizzle with the fragrant sesame oil, sprinkle with the reserved green spring onion rings, and serve hot.
-
-## Tips
-
-- The secret of perfect egg ribbons: always add the starch to the soup before the egg, because the slightly thickened broth stops the egg strands from sinking and helps create a fluffy texture.
-- If you like it spicier, add a few drops of chilli oil to your bowl or sprinkle with fresh cilantro when serving.
+6. The secret of perfect egg ribbons: always add the starch to the soup before the egg, because the slightly thickened broth stops the egg strands from sinking and helps create a fluffy texture.
+7. If you like it spicier, add a few drops of chilli oil to your bowl or sprinkle with fresh cilantro when serving.

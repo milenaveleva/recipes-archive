@@ -249,7 +249,4 @@ updatedAt: "2026-12-22"
 3. Add the garlic, ginger and carrot and cook for 2–3 minutes. Add the potato flakes, turmeric, black salt and water and stir for 3–4 minutes until the flakes look like soft scrambled egg.
 4. Add the rice, peas and coconut aminos and fry over high heat for 3–4 minutes, stirring often, until lightly toasted.
 5. Stir through the spring onion and serve.
-
-## Tips
-
-- Cooked quinoa or raw cauliflower rice can replace the brown rice.
+6. Cooked quinoa or raw cauliflower rice can replace the brown rice.

@@ -288,8 +288,5 @@ createdAt: "2026-12-22"
 4. For the dressing, mix the tahini, freshly squeezed lemon juice, crushed garlic, 2 tablespoons of olive oil, a pinch of salt and ground black pepper in a small bowl. Add 2–3 tablespoons of cold water and whisk into a silky, creamy dressing.
 5. In a large salad bowl, toss the cooled spiced lentils with the chopped parsley and mint, two-thirds of the pomegranate seeds and the toasted walnuts.
 6. Divide the salad between plates, drizzle generously with the creamy lemon-garlic tahini dressing and top with the crisp fried onions and the reserved pomegranate seeds. Serve straight away.
-
-## Tips
-
-- Do not overcook the lentils, so they keep their shape and a pleasant bite in the salad.
-- For more heat, stir a pinch of chilli flakes or a teaspoon of pomegranate molasses into the tahini dressing.
+7. Do not overcook the lentils, so they keep their shape and a pleasant bite in the salad.
+8. For more heat, stir a pinch of chilli flakes or a teaspoon of pomegranate molasses into the tahini dressing.

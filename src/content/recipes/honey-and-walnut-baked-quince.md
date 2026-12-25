@@ -196,8 +196,5 @@ createdAt: "2026-12-22"
 2. Place the quince halves cut side up in a lined baking dish. Pour about 100–150 ml water into the bottom of the dish so the quinces do not dry out and soften perfectly in the steam.
 3. Drizzle a little olive oil into the hollow of each quince half, sprinkle generously with ground cinnamon, then drizzle evenly with the honey (4 tbsp in total). Cover the dish with foil and bake in the preheated oven for 35–40 minutes, until the quinces are almost tender when pierced with a fork.
 4. While the quinces bake, roughly chop the walnuts on a board. Remove the foil, spoon the chopped walnuts into the hollows and over the quinces, then baste with the thick, caramelised juices from the bottom of the dish. Return to the oven uncovered for 10–15 minutes more, until the quinces are completely soft and the walnuts are toasted and crisp. Serve warm or lukewarm.
-
-## Tips
-
-- Serve on its own, or with a spoonful of thick Greek yogurt.
-- For a spicier version, add a pinch of ground cloves or star anise to the honey with the cinnamon before baking.
+5. Serve on its own, or with a spoonful of thick Greek yogurt.
+6. For a spicier version, add a pinch of ground cloves or star anise to the honey with the cinnamon before baking.

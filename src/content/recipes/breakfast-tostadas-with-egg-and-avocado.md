@@ -235,7 +235,4 @@ createdAt: "2026-12-22"
 3. Pour the rapeseed oil into the pan and fry the eggs: crack them carefully into the pan so the yolks stay whole. Season with salt and pepper and fry over a low to medium heat for 6–8 minutes. When done, take the pan off the heat but leave the eggs in it.
 4. Prepare the rest: peel and stone the avocado and slice it thinly. Finely shred the lettuce. Finely dice the tomato, put it in a bowl, crumble in the queso fresco and season with a little salt and pepper.
 5. Spread the drained red beans over the tortillas, mashing them lightly with a fork. Scatter over the shredded lettuce and top each with a fried egg. Garnish with the avocado slices and the tomato and cheese mixture. Finally sprinkle with chilli flakes and serve straight away.
-
-## Tips
-
-- For a creamier base, mash the avocado with a little lime juice and salt and spread it on the tortillas.
+6. For a creamier base, mash the avocado with a little lime juice and salt and spread it on the tortillas.

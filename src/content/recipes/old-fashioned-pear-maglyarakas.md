@@ -276,9 +276,6 @@ createdAt: "2026-12-22"
 8. While it bakes, whisk the egg whites with the pinch of salt to soft peaks, then gradually add the remaining 60 g honey and whisk to a glossy, stiff meringue.
 9. Take the pudding out of the oven and turn the temperature down to 150 °C. Spread the meringue over the top and use a spoon to make decorative swirls and peaks.
 10. Return it to the oven for another 12–15 minutes, until the top of the meringue is pale golden and crisp. Let it cool until lukewarm, then serve in slices.
-
-## Tips
-
-- Choose ripe but still firm pears (such as Williams), so they keep their juicy texture and don't fall apart as they stew.
-- Whisk the egg whites in a completely clean, grease-free bowl; a few drops of lemon juice make the meringue more stable and glossy.
-- Stale, 1–2-day-old rolls are best: they soak up the vanilla milk perfectly without turning soggy.
+11. Choose ripe but still firm pears (such as Williams), so they keep their juicy texture and don't fall apart as they stew.
+12. Whisk the egg whites in a completely clean, grease-free bowl; a few drops of lemon juice make the meringue more stable and glossy.
+13. Stale, 1–2-day-old rolls are best: they soak up the vanilla milk perfectly without turning soggy.

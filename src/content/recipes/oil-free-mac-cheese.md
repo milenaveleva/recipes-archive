@@ -227,7 +227,4 @@ updatedAt: "2026-12-22"
 2. Steam the potatoes and carrot, covered, for 10–15 minutes until tender.
 3. Blend them with the garlic powder, onion powder, paprika, oregano, turmeric, lemon juice, salt and water until smooth.
 4. Return the pasta to the pot, pour in the sauce and warm through for 3–5 minutes, stirring. Season with pepper and serve.
-
-## Tips
-
-- Vegetable broth in place of the water gives a richer sauce.
+5. Vegetable broth in place of the water gives a richer sauce.

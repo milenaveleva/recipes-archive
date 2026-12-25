@@ -215,7 +215,4 @@ createdAt: "2026-12-22"
 3. Wash and drain the squid tubes, then drizzle with the remaining olive oil and half the lime juice, and season with pepper.
 4. Remove the rosemary sprigs from the spinach mixture, then stuff the squid with it. Close the openings with a skewer or toothpick.
 5. Cook the squid on a hot grill or in a frying pan for 3–4 minutes per side, until nicely coloured and cooked through. Serve drizzled with the remaining lime juice.
-
-## Tips
-
-- If you have no grill, a ridged cast-iron pan gives a perfect result in the kitchen.
+6. If you have no grill, a ridged cast-iron pan gives a perfect result in the kitchen.

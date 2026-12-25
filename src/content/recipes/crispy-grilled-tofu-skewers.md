@@ -189,7 +189,4 @@ createdAt: "2026-12-22"
 4. Thread the pieces onto the skewers with a little space between them so the edges can crisp.
 5. Grill for about 15 minutes in total, turning two or three times, until golden and crunchy all over. In the oven, lay them on a lined tray and roast for 15 minutes, turn, and roast 10–15 minutes more.
 6. Serve hot with a dipping sauce.
-
-## Tips
-
-- The ginger-lime peanut sauce from this collection is a natural partner. In the oven you can roast the tofu loose and skewer it afterwards.
+7. The ginger-lime peanut sauce from this collection is a natural partner. In the oven you can roast the tofu loose and skewer it afterwards.

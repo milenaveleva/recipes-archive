@@ -179,9 +179,6 @@ createdAt: "2026-12-22"
 1. Peel the apples, cut them into eighths and remove the cores. Put them in a saucepan, drizzle with the lemon juice and pour over 700 ml water.
 2. Add the honey, cinnamon sticks, star anise, cloves and lemon zest.
 3. Simmer over a low heat for about 20 minutes, until the apples are tender but not falling apart. Remove the whole spices and zest. The compote is best served lukewarm.
-
-## Tips
-
-- Use only the yellow zest of the lemon; the white pith can be bitter.
-- The apples should be soft, but take care not to overcook them.
-- The lemon juice keeps the apples pale so they do not brown.
+4. Use only the yellow zest of the lemon; the white pith can be bitter.
+5. The apples should be soft, but take care not to overcook them.
+6. The lemon juice keeps the apples pale so they do not brown.

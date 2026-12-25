@@ -172,7 +172,4 @@ updatedAt: "2026-12-22"
 
 1. Put everything in a blender and blend until smooth, adding the orange juice gradually until the smoothie is as thick as you like it.
 2. Drink straight away.
-
-## Tips
-
-- Coconut water, or a mix of coconut water and orange juice, also works as the liquid.
+3. Coconut water, or a mix of coconut water and orange juice, also works as the liquid.

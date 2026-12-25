@@ -197,9 +197,6 @@ createdAt: "2026-12-22"
 5. With lightly oiled hands, roll small spoonfuls into balls.
 6. Roll the balls in the rest of the teff or the coconut and set them on a lined tray.
 7. Keep in an airtight container in the fridge.
-
-## Tips
-
-- Chia seeds work for the coating if you cannot find teff.
-- For a nut-free batch, use roasted pumpkin or sunflower seeds for the macadamias.
-- A little grated orange zest gives them a chocolate-orange flavour.
+8. Chia seeds work for the coating if you cannot find teff.
+9. For a nut-free batch, use roasted pumpkin or sunflower seeds for the macadamias.
+10. A little grated orange zest gives them a chocolate-orange flavour.

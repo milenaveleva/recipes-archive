@@ -225,8 +225,5 @@ createdAt: "2026-12-22"
 2. Shake the lime juice, sesame oil, soy sauce, honey and ginger together in a jar.
 3. Put the noodles, cabbage and coriander in a large serving dish, pour over the dressing and toss.
 4. Scatter with the peanuts and serve.
-
-## Tips
-
-- Cubed smoked tofu or shelled edamame turn it into a heartier meal.
-- Any crunchy, crisp and green vegetables work here, so it is a good way to use up what is in the fridge.
+5. Cubed smoked tofu or shelled edamame turn it into a heartier meal.
+6. Any crunchy, crisp and green vegetables work here, so it is a good way to use up what is in the fridge.

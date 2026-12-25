@@ -203,8 +203,5 @@ createdAt: "2026-12-22"
 1. Cut both melons into cubes. Peel the cucumber, halve it lengthways, scrape out the seeds and slice it. Put everything in a large bowl.
 2. Cut the feta into cubes too and add it to the melon and cucumber.
 3. Add the olive oil, lemon juice, salt, pepper and the finely chopped mint. Toss gently and chill well before serving.
-
-## Tips
-
-- Assemble the salad just before serving so the melon doesn't release too much juice.
-- A drizzle of balsamic glaze makes it even more special.
+4. Assemble the salad just before serving so the melon doesn't release too much juice.
+5. A drizzle of balsamic glaze makes it even more special.

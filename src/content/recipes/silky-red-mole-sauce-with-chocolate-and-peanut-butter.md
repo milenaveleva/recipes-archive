@@ -253,9 +253,6 @@ createdAt: "2026-12-22"
 2. Pour in the stock and stir, then turn the heat to medium and add the tomatoes, spring onion greens, peanut butter, cocoa, chocolate, honey and salt. Stir and scrape the base of the pan until the chocolate melts and the sauce reaches a gentle boil, then take it off the heat.
 3. Transfer to a blender, cover the lid with a thick tea towel to guard against splashes, and blend on high for about 2 minutes until silky.
 4. Pour back into the pan and simmer over a medium heat, stirring constantly, for about 3 minutes until it thickens to a gravy-like consistency. Loosen with a spoonful of hot water if needed and season to taste.
-
-## Tips
-
-- Use a plain chile powder whose only ingredient is red chile.
-- Serve over roast vegetables, grilled fish or rice, or use it as an enchilada sauce.
-- It keeps for 3 days in the fridge or 3 months in the freezer.
+5. Use a plain chile powder whose only ingredient is red chile.
+6. Serve over roast vegetables, grilled fish or rice, or use it as an enchilada sauce.
+7. It keeps for 3 days in the fridge or 3 months in the freezer.

@@ -193,7 +193,4 @@ updatedAt: "2026-12-22"
 2. Mix the onion flakes, garlic granules, sesame seeds, poppy seeds and salt in a bowl.
 3. Halve the potatoes and press each cut face firmly into the seasoning.
 4. Arrange cut side up on the sheet and bake for 30–40 minutes until tender and crisp. Serve hot.
-
-## Tips
-
-- In an air fryer they take 25–30 minutes.
+5. In an air fryer they take 25–30 minutes.

@@ -225,8 +225,5 @@ createdAt: "2026-12-22"
 3. Drain on kitchen paper and keep warm in a low oven.
 4. Add the remaining oil and fry the rest of the mixture the same way.
 5. Serve hot, scattered with dill.
-
-## Tips
-
-- For an egg-free version, mix 2 tbsp ground flaxseed with 5 tbsp water, leave it to thicken and use it to bind the mixture.
-- Cooled fritters keep for up to a week in the fridge and also freeze well.
+6. For an egg-free version, mix 2 tbsp ground flaxseed with 5 tbsp water, leave it to thicken and use it to bind the mixture.
+7. Cooled fritters keep for up to a week in the fridge and also freeze well.

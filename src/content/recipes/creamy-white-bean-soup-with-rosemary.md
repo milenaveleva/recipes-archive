@@ -203,7 +203,4 @@ createdAt: "2026-12-22"
 4. Heat the sunflower oil in a saucepan over medium heat. Add the chopped garlic and fry for 2-3 minutes until fragrant.
 5. Pour the blended bean base into the pan, add the dried rosemary, the remaining whole beans and salt and pepper to taste. Bring to the boil over high heat, then lower the heat, cover and cook for 10-11 minutes.
 6. Turn off the heat and serve the hot soup immediately. You can serve toasted bread alongside.
-
-## Tips
-
-- For an even creamier texture, add a little plant-based cooking cream at the end of cooking.
+7. For an even creamier texture, add a little plant-based cooking cream at the end of cooking.

@@ -219,8 +219,5 @@ createdAt: "2026-12-22"
 4. Add the remaining olive oil to the pan. Lay in the parenica slices and fry over high heat for 1–2 minutes on each side, until a golden, crisp crust forms underneath while the inside stays creamy. Transfer the cheese to a plate.
 5. Crack the 4 eggs into the hot pan and fry over medium heat until the whites have set but the yolks are still runny (about 3 minutes). Season with a little salt and freshly ground black pepper.
 6. Arrange the fried parenica on plates with the eggs alongside. Pile the sautéed pepper rings on top, sprinkle with sweet paprika and the reserved spring onion greens. Serve immediately with the hot, crisp sourdough for dipping.
-
-## Tips
-
-- Always fry parenica quickly in a very hot pan so it browns on the outside before it melts into the pan.
-- Smoked cheese is naturally salty, so season the eggs very lightly.
+7. Always fry parenica quickly in a very hot pan so it browns on the outside before it melts into the pan.
+8. Smoked cheese is naturally salty, so season the eggs very lightly.

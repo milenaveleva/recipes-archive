@@ -254,8 +254,5 @@ createdAt: "2026-12-22"
 5. Preheat the oven to 220 °C (grill function if you have it). Lay the fried rounds on a tray lined with baking paper.
 6. Spread each round with the tomato, season with a little black pepper, tear over the creamy mozzarella and sprinkle generously with the finely grated Parmesan.
 7. Bake in the hot oven for 4–5 minutes, until the cheese has melted completely and browned in places. Garnish with fresh basil leaves and serve piping hot.
-
-## Tips
-
-- For a richer flavour use smoked mozzarella (scamorza) on top, which makes it taste even more southern Italian.
-- Watch the oil temperature: if it is not hot enough the dough soaks up oil; if it is too hot it burns outside before it cooks through.
+8. For a richer flavour use smoked mozzarella (scamorza) on top, which makes it taste even more southern Italian.
+9. Watch the oil temperature: if it is not hot enough the dough soaks up oil; if it is too hot it burns outside before it cooks through.

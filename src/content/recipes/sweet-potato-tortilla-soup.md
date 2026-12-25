@@ -261,7 +261,4 @@ updatedAt: "2026-12-22"
 2. Add the tomatoes, broth, tomato paste, chipotle, cumin, coriander, paprika and honey, cover and simmer for 20 minutes.
 3. Stir in the sweet potato and lime juice and cook for another 10–15 minutes until the sweet potato is very soft.
 4. Ladle into bowls and top with the reserved onion and some cilantro.
-
-## Tips
-
-- Water can be used instead of broth for a lighter soup.
+5. Water can be used instead of broth for a lighter soup.

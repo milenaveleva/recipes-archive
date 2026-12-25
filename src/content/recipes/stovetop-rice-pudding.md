@@ -171,9 +171,6 @@ createdAt: "2026-12-22"
 2. Turn the heat down, add the rice and honey and let it simmer gently.
 3. Stir often, scraping the base so nothing catches, for about 40–45 minutes, until the rice is very soft and the pudding as thick as you like it. Add a splash more milk if it gets too thick, or cook a little longer if it is runny.
 4. Spoon into bowls and serve warm, or chill it, topped with cinnamon and blueberries.
-
-## Tips
-
-- A cinnamon stick or a strip of orange or lemon zest simmered with the rice adds flavour; remove it before serving.
-- To serve it cold without a skin forming, set the bowl of pudding in a larger bowl of ice and stir until cool.
-- Refrigerate within 2 hours; it keeps for 3 days.
+5. A cinnamon stick or a strip of orange or lemon zest simmered with the rice adds flavour; remove it before serving.
+6. To serve it cold without a skin forming, set the bowl of pudding in a larger bowl of ice and stir until cool.
+7. Refrigerate within 2 hours; it keeps for 3 days.

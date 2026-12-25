@@ -217,7 +217,4 @@ updatedAt: "2026-12-22"
 2. Add the potatoes and cabbage and stir, then pour in the broth and add the bay leaf. Bring to a boil, lower the heat, cover and simmer for 20–25 minutes until the vegetables are tender.
 3. Add the peas and simmer for 5–10 minutes more.
 4. Remove the bay leaf, season with salt and pepper and stir in the dill. Serve hot.
-
-## Tips
-
-- Chopped green beans can replace the peas, and parsley or chives the dill.
+5. Chopped green beans can replace the peas, and parsley or chives the dill.

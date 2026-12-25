@@ -268,7 +268,4 @@ createdAt: "2026-12-22"
 2. Poach the eggs. Bring water to the boil with the vinegar in a small pan. Crack an egg into a small bowl. When the water starts to boil, turn down the heat, stir a whirlpool into the water and gently slide in the egg. Cook for 3 minutes, then lift it out with a slotted spoon and drain on kitchen paper. Repeat with the other egg.
 3. Warm the remaining olive oil in a small frying pan and heat the paprika, turmeric and the rest of the cumin in it over low heat until fragrant. Take care not to burn it!
 4. Place the soft eggs on the yogurt, scatter the pieces of smoked trout around them, then drizzle with the warm spiced oil. Sprinkle with fresh dill and serve with warm rosemary focaccia.
-
-## Tips
-
-- A poached egg is at its best when the yolk is still runny. If you are nervous about poaching, use a soft-boiled egg instead.
+5. A poached egg is at its best when the yolk is still runny. If you are nervous about poaching, use a soft-boiled egg instead.

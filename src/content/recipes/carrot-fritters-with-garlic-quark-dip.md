@@ -235,7 +235,4 @@ createdAt: "2026-12-22"
 1. Peel the carrots and grate them finely. Put them in a bowl and add the finely chopped spring onion, one crushed garlic clove, the thyme leaves, the eggs and the flour. Season with salt and pepper and mix well into a cohesive, slightly sticky batter.
 2. Heat the oil in a frying pan. When it is hot, spoon in mounds of the batter and flatten them into small fritters. Fry on both sides until golden and crisp. Lift them onto paper towels to drain.
 3. Finally make the dip: mix the quark with the other crushed garlic clove and the finely chopped parsley. Season with salt and stir well. Serve the warm carrot fritters with the cool garlic quark dip.
-
-## Tips
-
-- The quark dip gets even creamier with a spoonful of plain yogurt stirred in.
+4. The quark dip gets even creamier with a spoonful of plain yogurt stirred in.

@@ -238,8 +238,5 @@ createdAt: "2026-12-22"
 4. Add the celery and the halved cherry tomatoes. Season with salt and pepper and fry over higher heat for 4–5 minutes until the celery is tender-crisp and the tomatoes start to collapse and release their sweet juices.
 5. Tip the drained hot penne into the vegetables. Add about 80–100 ml of the reserved cooking water and half of the grated Parmesan, then toss over low heat for 1–2 minutes until the pasta has a silky, glossy coating.
 6. Turn off the heat and stir in the finely chopped parsley. Serve hot, topped with the remaining Parmesan and a few drops of olive oil.
-
-## Tips
-
-- Don't discard the tender celery leaves: chop them with the parsley and stir them into the pasta for extra aroma.
-- The starchy pasta water is essential: tossed with the olive oil and Parmesan, it forms a creamy natural emulsion without any cream.
+7. Don't discard the tender celery leaves: chop them with the parsley and stir them into the pasta for extra aroma.
+8. The starchy pasta water is essential: tossed with the olive oil and Parmesan, it forms a creamy natural emulsion without any cream.

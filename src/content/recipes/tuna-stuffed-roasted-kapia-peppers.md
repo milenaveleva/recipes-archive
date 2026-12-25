@@ -257,8 +257,5 @@ createdAt: "2026-12-22"
 3. In a bowl, mix the drained tuna, chopped cherry tomatoes, olives, capers, crushed garlic and half of the chopped parsley. Season with the dried oregano, a little salt, freshly ground black pepper and 1 tablespoon of the olive oil.
 4. Place the pepper boats in a baking tray lined with baking paper. Fill them evenly with the tuna filling, sprinkle with the grated parmesan and drizzle the tops with the remaining olive oil.
 5. Roast at 200 °C for about 25 minutes, until the peppers are soft and the parmesan on top is golden and crisp. Sprinkle with the remaining fresh parsley before serving.
-
-## Tips
-
-- For a more filling dish, stir 2 tablespoons of cooked quinoa or couscous into the filling.
-- A crisp green salad and a slice of toasted whole-grain sourdough go well alongside.
+6. For a more filling dish, stir 2 tablespoons of cooked quinoa or couscous into the filling.
+7. A crisp green salad and a slice of toasted whole-grain sourdough go well alongside.

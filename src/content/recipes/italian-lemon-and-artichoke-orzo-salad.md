@@ -245,7 +245,4 @@ createdAt: "2026-12-22"
 4. Make the dressing: in a small bowl, whisk the finely grated zest and juice of the lemon with the extra virgin olive oil, salt and freshly ground black pepper.
 5. In a large salad bowl, toss the cooled orzo with the cherry tomatoes, artichokes and mozzarella. Pour over the lemon dressing and mix well so the flavours coat every grain.
 6. Sprinkle with the finely chopped fresh basil and the toasted pine nuts. Serve straight away, lukewarm or chilled, as a filling main course.
-
-## Tips
-
-- The salad can be made ahead and keeps for 2 days in the fridge. If it has stood, refresh it with a little extra olive oil and lemon juice before serving.
+7. The salad can be made ahead and keeps for 2 days in the fridge. If it has stood, refresh it with a little extra olive oil and lemon juice before serving.

@@ -261,8 +261,5 @@ createdAt: "2026-12-22"
 4. Put the soft roasted carrots and the sweet roasted garlic into a food processor or blender. Add the ricotta, half the grated Parmesan, the finely grated zest of the lemon and 1 teaspoon of freshly squeezed lemon juice. Pour in 150 ml of the hot pasta water and ½ tablespoon of the olive oil, then blend into a completely silky, creamy sauce. Taste and add a pinch more salt and pepper if needed.
 5. Pour the velvety carrot sauce into a wide frying pan and warm it through over low heat. Toss in the hot drained tagliatelle. If it is too thick, add a little more of the reserved pasta water so the sauce coats the ribbons in a glossy, loose layer.
 6. Divide the pasta between deep plates. Sprinkle with the remaining Parmesan and the crisp toasted almonds, garnish with a few fresh thyme leaves and finish with a few drops of the remaining olive oil. Serve immediately, piping hot.
-
-## Tips
-
-- Roasting the carrots is the key step: the natural sugars released as they caramelise give the sauce a deep, complex flavour, balanced perfectly by the mild ricotta and the freshness of the lemon zest.
-- Starchy pasta water works magic in Italian pasta dishes: it helps the vegetable purée and the fat of the cheese emulsify, so the sauce turns velvety smooth and clings to the pasta.
+7. Roasting the carrots is the key step: the natural sugars released as they caramelise give the sauce a deep, complex flavour, balanced perfectly by the mild ricotta and the freshness of the lemon zest.
+8. Starchy pasta water works magic in Italian pasta dishes: it helps the vegetable purée and the fat of the cheese emulsify, so the sauce turns velvety smooth and clings to the pasta.

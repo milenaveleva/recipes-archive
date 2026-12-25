@@ -205,9 +205,6 @@ createdAt: "2026-12-22"
 5. Sprinkle the dough rounds with rice flour and place them on the prepared tray. Cover and leave to rise for another 30 minutes in a warm place.
 6. Heat a heavy cast-iron or steel frying pan over a medium heat, then turn the heat down to a third. Pour 1 tablespoon of oil into the hot pan and add the dough rounds, rice-floured side down first.
 7. Cook the muffins for 6–7 minutes on each side until golden brown. Leave the finished muffins to cool on a rack.
-
-## Tips
-
-- You will need a round cutter about 8 cm across.
-- Only grease the pan thinly with oil; there is no need to fry the muffins in a lot of fat.
-- To serve, don't cut them with a knife: pierce them all round with a fork and pull them apart. This keeps the typical holey texture that soaks up a topping so well.
+8. You will need a round cutter about 8 cm across.
+9. Only grease the pan thinly with oil; there is no need to fry the muffins in a lot of fat.
+10. To serve, don't cut them with a knife: pierce them all round with a fork and pull them apart. This keeps the typical holey texture that soaks up a topping so well.

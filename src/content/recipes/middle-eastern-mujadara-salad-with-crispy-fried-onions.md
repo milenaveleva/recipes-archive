@@ -276,8 +276,5 @@ createdAt: "2026-12-22"
 5. In a small bowl, mix the remaining olive oil with the freshly squeezed lemon juice, ground cumin, salt and freshly ground black pepper.
 6. In a large salad bowl, toss the cooled lentils and bulgur with the cucumber, tomatoes and fresh herbs in the lemon-cumin dressing.
 7. Just before serving, pile the golden crispy onions on top, scatter with the juicy pomegranate seeds and crumble over the creamy feta.
-
-## Tips
-
-- The salad is excellent warm or cold, and its flavours come together even more by the next day, so it makes a perfect make-ahead lunch.
-- For a vegan version, simply leave out the feta or use a plant-based alternative.
+8. The salad is excellent warm or cold, and its flavours come together even more by the next day, so it makes a perfect make-ahead lunch.
+9. For a vegan version, simply leave out the feta or use a plant-based alternative.

@@ -176,8 +176,5 @@ createdAt: "2026-12-22"
 
 1. Rinse and drain the capers, then chop them finely. Grate the gherkins finely. Cut the onion into very small dice.
 2. Put the Greek yogurt in a bowl and add the capers, gherkins, onion, honey and lemon juice. Season to taste with salt and freshly ground pepper. Mix well and chill in the fridge for half an hour.
-
-## Tips
-
-- You can stir a chopped hard-boiled egg into the sauce, or add a pinch of cayenne pepper or a few drops of Tabasco.
-- A teaspoon of Dijon mustard also works well; in that case leave out the honey.
+3. You can stir a chopped hard-boiled egg into the sauce, or add a pinch of cayenne pepper or a few drops of Tabasco.
+4. A teaspoon of Dijon mustard also works well; in that case leave out the honey.

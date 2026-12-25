@@ -196,7 +196,4 @@ createdAt: "2026-12-22"
 5. When the time is up, pour off the hot water and cool the eggs under cold running water for exactly a minute and a half. The eggs stay warm inside but the shells come off more easily.
 6. Carefully crack the eggs and spoon them into the glasses. Break them up a little with a spoon so the yolks start to run.
 7. Season with salt and pepper to taste, sprinkle with the fresh herbs and serve with the warm toast.
-
-## Tips
-
-- Try it with a little grated parmesan on top, or with smoked salmon and caviar for a truly luxurious breakfast.
+8. Try it with a little grated parmesan on top, or with smoked salmon and caviar for a truly luxurious breakfast.

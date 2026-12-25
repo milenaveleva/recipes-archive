@@ -244,8 +244,5 @@ createdAt: "2026-12-22"
 5. Take the pan off the heat and stir in the sweet paprika, ground caraway and salt. Immediately pour in about 100 ml of water so the paprika keeps its bright colour and sweet flavour.
 6. Return to the heat and stir in the cubed vegetables and the mushrooms. Add enough water (about 200 ml) to half-cover the vegetables. Cover and simmer over moderate heat for 20 minutes, until the vegetables are butter-soft and the sauce has thickened nicely.
 7. Serve hot with fresh nokedli, tarhonya, steamed brown rice or a thick slice of whole-grain bread. Garnish with a spoonful of plant-based sour cream or fresh parsley if you like.
-
-## Tips
-
-- Use any root vegetables, squash, kohlrabi or cooked soup vegetables left in the fridge; add cooked vegetables only for the last 5 minutes so they do not fall apart.
-- For a thicker, richer sauce, finely grate a small potato into the stew: it gives a natural creaminess.
+8. Use any root vegetables, squash, kohlrabi or cooked soup vegetables left in the fridge; add cooked vegetables only for the last 5 minutes so they do not fall apart.
+9. For a thicker, richer sauce, finely grate a small potato into the stew: it gives a natural creaminess.

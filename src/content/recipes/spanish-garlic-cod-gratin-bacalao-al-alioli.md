@@ -225,8 +225,5 @@ createdAt: "2026-12-22"
 5. Spread the garlic alioli generously over the top of the fillets so that it covers them evenly.
 6. Bake in the preheated oven for 12–15 minutes, until the cod flakes easily and the alioli on top is golden and starting to blister.
 7. Take out of the oven, sprinkle with finely chopped fresh parsley and serve warm with crusty whole-wheat bread or steamed vegetables.
-
-## Tips
-
-- For deeper Basque-Catalan flavour, stir a few chopped black olives or a teaspoon of smoked paprika into the pepper base.
-- Do not overbake the cod: as soon as the alioli is golden and the flesh flakes, take it out so it stays juicy.
+8. For deeper Basque-Catalan flavour, stir a few chopped black olives or a teaspoon of smoked paprika into the pepper base.
+9. Do not overbake the cod: as soon as the alioli is golden and the flesh flakes, take it out so it stays juicy.

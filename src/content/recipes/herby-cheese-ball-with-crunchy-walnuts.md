@@ -185,7 +185,4 @@ createdAt: "2026-12-22"
 2. Finely chop the chives and chop the walnuts with a knife or in a food processor. Put both on a deep plate and mix.
 3. Shape the cheese mixture into one large ball with your hands and roll it in the chive and walnut mixture. Chill for about 30–60 minutes before serving.
 4. The cheese ball keeps up to 5 days in the fridge in an airtight container or wrapped in cling film.
-
-## Tips
-
-- Fresh parsley can replace the spring onion in the cheese mixture.
+5. Fresh parsley can replace the spring onion in the cheese mixture.

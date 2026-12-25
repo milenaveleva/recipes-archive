@@ -197,9 +197,6 @@ createdAt: "2026-12-22"
 1. Peel the potatoes and cut them into roughly 1 cm cubes. Peel the garlic and slice it thinly.
 2. Warm the olive oil in a pot over medium heat, add the potatoes and fry them golden brown, stirring often. Add the sliced garlic and the bay leaves, fry for 1 minute, then pour in the stock. Turn up the heat and bring the soup to the boil, then lower the heat.
 3. Season with salt and pepper, add the marjoram and simmer over low heat for 20 minutes. Serve with croutons.
-
-## Tips
-
-- Don't let the garlic brown too much when frying, or the soup can turn bitter.
-- Rub the dried marjoram between your palms to release more of its aroma.
-- The soup can also be served with cooked barley.
+4. Don't let the garlic brown too much when frying, or the soup can turn bitter.
+5. Rub the dried marjoram between your palms to release more of its aroma.
+6. The soup can also be served with cooked barley.

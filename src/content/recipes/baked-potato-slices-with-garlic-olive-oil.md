@@ -170,9 +170,6 @@ createdAt: "2026-12-22"
 3. Tip the baked potatoes into a bowl, salt them well and serve with the freshly made garlic oil.
 4. Pour the olive oil into a small bowl.
 5. Halve the garlic lengthways and remove the green germ (this makes it easier to digest). Crush or grate the garlic, then add it to the oil. Season with salt and mix well.
-
-## Tips
-
-- The baking time depends on the season and the potato variety; check for tenderness with a fork.
-- This dish is traditionally eaten with the hands: guests spoon the garlic oil onto the hot potato slices to taste.
-- Removing the garlic germ helps prevent heartburn and makes the dish lighter.
+6. The baking time depends on the season and the potato variety; check for tenderness with a fork.
+7. This dish is traditionally eaten with the hands: guests spoon the garlic oil onto the hot potato slices to taste.
+8. Removing the garlic germ helps prevent heartburn and makes the dish lighter.

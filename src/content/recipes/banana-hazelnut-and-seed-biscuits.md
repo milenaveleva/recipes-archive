@@ -208,9 +208,6 @@ createdAt: "2026-12-22"
 3. Drop 12 rounded spoonfuls onto the tray and flatten each one a little with the back of the spoon.
 4. Bake for about 12 minutes, until golden.
 5. Leave on the tray for 10 minutes to firm up before serving or packing away.
-
-## Tips
-
-- Pulse the oats briefly in a blender first for a finer texture.
-- Linseeds can take the place of the sunflower seeds.
-- They keep for a couple of days in a sealed bag, or longer in a tin lined with baking paper.
+6. Pulse the oats briefly in a blender first for a finer texture.
+7. Linseeds can take the place of the sunflower seeds.
+8. They keep for a couple of days in a sealed bag, or longer in a tin lined with baking paper.

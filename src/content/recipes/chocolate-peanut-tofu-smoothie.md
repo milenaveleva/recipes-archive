@@ -168,7 +168,4 @@ createdAt: "2026-12-22"
 
 1. Put the tofu, almond milk, peanuts, cocoa and dates into a high-speed blender.
 2. Blend for 30 seconds, building from medium to high speed, then scrape down the sides and blend on high for another 30 seconds until completely smooth.
-
-## Tips
-
-- Two tablespoons of peanut butter can stand in for the salted peanuts.
+3. Two tablespoons of peanut butter can stand in for the salted peanuts.

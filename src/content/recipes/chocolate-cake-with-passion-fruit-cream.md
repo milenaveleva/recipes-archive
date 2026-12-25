@@ -345,7 +345,4 @@ createdAt: "2026-12-22"
 10. The next day, pour the plant-based whipping cream into the chilled base and whisk briefly on low speed until it just comes together and firms up. Take care not to overwhip.
 11. Cook the berries with the honey and vanilla in a saucepan. Sprinkle in the agar, stir and simmer for 2 minutes until it dissolves. Leave in the fridge to cool completely.
 12. Cut the sponge in half horizontally. Spread the berry jelly over the bottom layer and put the top layer back on. Cover the top with the whipped cream and decorate with the reserved passion fruit pulp.
-
-## Tips
-
-- The cake tastes even better after a few hours in the fridge before serving, so the flavours can meld.
+13. The cake tastes even better after a few hours in the fridge before serving, so the flavours can meld.

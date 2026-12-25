@@ -267,8 +267,5 @@ createdAt: "2026-12-22"
 4. In a small bowl, make the dressing: whisk the olive oil with the juice and finely grated zest of the lemon, the salt and the freshly ground black pepper until creamy and evenly combined.
 5. In a large bowl, toss the cooled bulgur with the cherry tomatoes, sun-dried tomatoes, olives and mini mozzarella. Pour over the lemon dressing, then gently fold in the arugula and the hand-torn basil leaves.
 6. Serve in deep bowls, sprinkled generously with the crunchy toasted pistachios. Perfect fresh, warm or cold as a main course.
-
-## Tips
-
-- Soak the bulgur in hot vegetable broth instead of water for a more aromatic base.
-- If you make it ahead, fold in the arugula and pistachios only just before serving so they stay fresh and crunchy.
+7. Soak the bulgur in hot vegetable broth instead of water for a more aromatic base.
+8. If you make it ahead, fold in the arugula and pistachios only just before serving so they stay fresh and crunchy.

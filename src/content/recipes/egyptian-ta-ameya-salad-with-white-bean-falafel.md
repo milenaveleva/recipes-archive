@@ -293,8 +293,5 @@ createdAt: "2026-12-22"
 6. Quarter the cucumber lengthwise and slice it. Halve the cherry tomatoes. In a bowl, toss the vegetables with the olive oil, half of the lemon juice and a pinch of salt.
 7. In a small bowl, whisk the tahini with the remaining lemon juice, the remaining cumin, a pinch of salt and 2–3 tbsp cold water into a creamy, pale dressing.
 8. Pile the cucumber and tomato salad into deep bowls, top with the hot, crisp ta'ameya and drizzle generously with the tahini dressing. Serve at once.
-
-## Tips
-
-- The secret of crisp ta'ameya is drying the beans well before blending, so the mixture is not too wet and the patties hold together in the pan.
-- It is a filling vegetarian main on its own, but warm pita or pickled vegetables make it heartier still.
+9. The secret of crisp ta'ameya is drying the beans well before blending, so the mixture is not too wet and the patties hold together in the pan.
+10. It is a filling vegetarian main on its own, but warm pita or pickled vegetables make it heartier still.

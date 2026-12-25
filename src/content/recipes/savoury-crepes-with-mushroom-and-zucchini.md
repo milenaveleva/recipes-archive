@@ -278,7 +278,4 @@ createdAt: "2026-12-22"
 3. Gently fry the finely chopped onion and crushed garlic in the olive oil. Add the sliced mushrooms and the grated zucchini and fry over a high heat for 5–7 minutes until the vegetables are tender.
 4. Season with salt and black pepper, then stir in the sour cream and the grated trappista. Let the cheese melt into a creamy sauce.
 5. Fill the crêpes with the warm mushroom and zucchini mixture, fold them up and serve straight away.
-
-## Tips
-
-- For extra juicy crêpes, sprinkle a little more cheese over the filled rolls and bake for 5 minutes.
+6. For extra juicy crêpes, sprinkle a little more cheese over the filled rolls and bake for 5 minutes.

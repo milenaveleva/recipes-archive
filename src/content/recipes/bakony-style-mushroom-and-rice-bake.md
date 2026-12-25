@@ -271,7 +271,4 @@ createdAt: "2026-12-22"
 6. Spread half of the rice over the bottom of an ovenproof dish, cover evenly with the mushroom ragout, then top with the rest of the rice.
 7. Pour the parsley and sour cream mixture over the top so it reaches everywhere, then scatter generously with the grated trappista cheese.
 8. Bake in the preheated oven at 180 °C for 25–30 minutes until the cheese has melted and turned golden. Leave to rest for 5–10 minutes before serving so it slices neatly.
-
-## Tips
-
-- Leftover rice of any kind works well here; the creamy topping keeps even slightly dry grains moist.
+9. Leftover rice of any kind works well here; the creamy topping keeps even slightly dry grains moist.

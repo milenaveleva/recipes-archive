@@ -192,7 +192,4 @@ createdAt: "2026-12-22"
 2. Heat the olive oil in a saucepan, add the sliced leek and shallot and soften over medium heat for about 5 minutes. Pour in the vegetable broth and bring to the boil. Lower the heat and simmer for 10–15 minutes, until the leek is completely soft.
 3. While the soup cooks, make the croutons: cut the bread into small cubes. Heat a dry frying pan, add the bread cubes and toast over medium heat until golden on all sides (about 5 minutes).
 4. Take the soup off the heat and blend it completely smooth with a stick blender. Stir in the cooking cream, then season with salt and pepper. Divide between 4 bowls, scatter with the freshly toasted croutons and serve hot.
-
-## Tips
-
-- For an even silkier result, pass the soup through a fine sieve after blending.
+5. For an even silkier result, pass the soup through a fine sieve after blending.

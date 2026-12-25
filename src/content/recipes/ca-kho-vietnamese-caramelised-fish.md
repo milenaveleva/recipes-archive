@@ -239,7 +239,4 @@ createdAt: "2026-12-22"
 3. Put the fish in the pan and add the shallots, ginger (or galangal), kaffir lime leaves and chilli. Pour in the fish sauce, then add hot water and cover. Simmer over low heat for about 30–40 minutes, until the liquid has reduced to a creamy sauce.
 4. Sprinkle with fresh dill or coriander.
 5. Season with salt to taste and serve with the jasmine rice.
-
-## Tips
-
-- The sauce is perfect when it turns almost syrupy around the fish.
+6. The sauce is perfect when it turns almost syrupy around the fish.

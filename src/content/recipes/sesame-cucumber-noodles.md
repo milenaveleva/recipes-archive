@@ -222,7 +222,4 @@ updatedAt: "2026-12-22"
 1. Whisk the sesame seeds, lemon juice, honey, ginger, garlic and cayenne together in a large bowl.
 2. Add the cucumber noodles, carrot and cilantro and toss until evenly dressed.
 3. Divide between two bowls and eat straight away, before the cucumber releases its water.
-
-## Tips
-
-- Lime juice works in place of lemon.
+4. Lime juice works in place of lemon.

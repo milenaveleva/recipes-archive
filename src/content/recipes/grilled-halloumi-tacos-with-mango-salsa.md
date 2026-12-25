@@ -239,8 +239,5 @@ createdAt: "2026-12-22"
 3. Cut the halloumi into strips or slices about 1 cm thick. Heat 1 tablespoon of olive oil in a frying pan over medium heat and fry the cheese for 2–3 minutes on each side until beautifully golden and crisp.
 4. Warm the tortillas in a dry frying pan for 30 seconds on each side so they become soft and fragrant.
 5. Fill each warm tortilla with the crisp, hot halloumi, spoon over plenty of the fresh, fruity mango salsa and garnish with extra coriander leaves and lime wedges.
-
-## Tips
-
-- For more heat, stir a little chopped jalapeño or smoked chipotle flakes into the mango salsa.
-- Serve the halloumi freshly fried, straight from the pan: it is best and crispiest while warm.
+6. For more heat, stir a little chopped jalapeño or smoked chipotle flakes into the mango salsa.
+7. Serve the halloumi freshly fried, straight from the pan: it is best and crispiest while warm.

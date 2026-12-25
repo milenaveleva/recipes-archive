@@ -145,7 +145,4 @@ updatedAt: "2026-12-22"
 1. Check the persimmons for seeds and pick out any before dicing.
 2. Blend the persimmons with the cinnamon and nutmeg until completely smooth.
 3. Spoon into bowls and serve right away.
-
-## Tips
-
-- Any variety works as long as the fruit is fully ripe and soft.
+4. Any variety works as long as the fruit is fully ripe and soft.

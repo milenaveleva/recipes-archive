@@ -200,7 +200,4 @@ createdAt: "2026-12-22"
 4. Fold the whites gently into the dry mixture, then fold in the honey, oil and vanilla.
 5. Fill each hole about two-thirds full and set two raspberries on top of each.
 6. Bake for 20 minutes. Cool in the tin for 10 minutes, then lift onto a rack to cool completely.
-
-## Tips
-
-- The six leftover yolks are just right for a batch of vanilla custard.
+7. The six leftover yolks are just right for a batch of vanilla custard.

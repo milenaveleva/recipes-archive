@@ -211,7 +211,4 @@ createdAt: "2026-12-22"
 4. Meanwhile, peel the garlic.
 5. Peel the cooled peppers and put them into a blender. Add the cooked beans, the rest of the olive oil, the basil, garlic, vinegar and lemon juice. Blend until creamy, then season with salt and pepper.
 6. Keep the spread in the fridge in a tightly closed container. It keeps for 3–4 days.
-
-## Tips
-
-- Serve on fresh bread or toast, garnished with fresh basil, finely chopped chilli or spring onion.
+7. Serve on fresh bread or toast, garnished with fresh basil, finely chopped chilli or spring onion.

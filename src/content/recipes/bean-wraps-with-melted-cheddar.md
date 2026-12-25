@@ -269,7 +269,4 @@ createdAt: "2026-12-22"
 6. Lay out the tortillas and pile a quarter of the bean mixture in the middle of each. Top with salad leaves and the diced tomato, then sprinkle generously with grated cheddar.
 7. Fold two opposite sides of each tortilla over the filling, then roll it up tightly from the bottom edge into a wrap. Heat a clean frying pan, dry, over medium heat. Place the wraps in it seam side down so they seal. Toast for 2-3 minutes on each side until golden and crisp and the cheese inside has melted.
 8. Serve immediately, with guacamole, plant-based sour cream or salsa if you like.
-
-## Tips
-
-- Serve the wraps with homemade or shop-bought guacamole, cooling plant-based sour cream and a spicy tomato salsa for the full Mexican experience.
+9. Serve the wraps with homemade or shop-bought guacamole, cooling plant-based sour cream and a spicy tomato salsa for the full Mexican experience.

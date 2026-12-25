@@ -242,7 +242,4 @@ createdAt: "2026-12-22"
 6. When the water has nearly gone, add another ladleful, again just enough to cover the rice. Continue like this until the rice is al dente (soft outside, with a slight bite in the middle). Brown risotto rice takes about 35–40 minutes. Stir very often!
 7. When half of the last addition of water has evaporated and the rice has the right texture, take it off the heat. Stir in the Parmesan, then the cold olive oil a little at a time, and finally 3 tablespoons of the remaining olive oil. If it is too thick, loosen it with a little hot water until creamy. Season with salt and pepper and let it rest for 1 minute.
 8. Halve the asparagus tips lengthwise. Heat the last 2 tablespoons of olive oil in a frying pan over high heat, add the asparagus tips and sear for 1.5 minutes, stirring constantly. Season with a pinch of salt and pepper, then place them on top of each portion of risotto.
-
-## Tips
-
-- The secret of a real Italian risotto is constant stirring and adding the liquid gradually, so the rice releases its starch and forms a creamy emulsion with the oil and cheese. Use vegetable broth in place of water for a deeper flavour.
+9. The secret of a real Italian risotto is constant stirring and adding the liquid gradually, so the rice releases its starch and forms a creamy emulsion with the oil and cheese. Use vegetable broth in place of water for a deeper flavour.

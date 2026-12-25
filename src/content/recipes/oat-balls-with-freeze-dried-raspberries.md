@@ -168,7 +168,4 @@ createdAt: "2026-12-22"
 2. Shape the mixture into 16 small balls with your palms.
 3. Crush the freeze-dried raspberries finely and roll the balls in them. Chopped pistachios or walnuts also work for coating.
 4. Store the finished balls in an airtight container in a cool place. They keep for up to 2 weeks.
-
-## Tips
-
-- If the mixture is too dry, add a teaspoon of water or orange juice to make it easier to shape.
+5. If the mixture is too dry, add a teaspoon of water or orange juice to make it easier to shape.

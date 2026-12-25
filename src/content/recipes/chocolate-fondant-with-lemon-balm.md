@@ -188,7 +188,4 @@ createdAt: "2026-12-22"
 3. Finally fold in the sifted flour with a spatula. Grease the moulds with olive oil; you can line their sides with baking paper to make turning them out easier. Divide the mixture between the moulds, leaving about 1 cm below the rim.
 4. Rest the moulds in the fridge for at least 1 hour. This helps the centre of the fondant stay molten after baking.
 5. Preheat the oven to 180 °C (fan). Depending on the size of the moulds, bake for 8–10 minutes. It is worth baking just one first as a test: the top should be crusted and the sides set enough to turn it out while the centre stays runny. Serve straight away!
-
-## Tips
-
-- Serve with fresh berries or a scoop of vanilla ice cream for the perfect contrast.
+6. Serve with fresh berries or a scoop of vanilla ice cream for the perfect contrast.

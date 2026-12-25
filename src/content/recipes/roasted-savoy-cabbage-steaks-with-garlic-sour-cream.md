@@ -234,8 +234,5 @@ createdAt: "2026-12-22"
 4. Move the seared cabbage steaks to the prepared tray and roast in the preheated oven for 18–20 minutes, until meltingly tender inside with crisp edges.
 5. While the cabbage roasts, mix the cold sour cream in a small bowl with the remaining 2 cloves of crushed garlic and a pinch of salt and pepper. Toast the sunflower seeds in a dry frying pan over low heat for 2–3 minutes until fragrant.
 6. To serve, spread a generous layer of the cold garlic sour cream over each plate, place the hot cabbage steaks on top, then sprinkle with the toasted sunflower seeds and fresh parsley.
-
-## Tips
-
-- Slice the cabbage through the core: it holds the leaves neatly together while they cook.
-- For an even bolder flavour, crumble a little salty sheep's curd cheese or smoked cheese over the hot cabbage when serving.
+7. Slice the cabbage through the core: it holds the leaves neatly together while they cook.
+8. For an even bolder flavour, crumble a little salty sheep's curd cheese or smoked cheese over the hot cabbage when serving.

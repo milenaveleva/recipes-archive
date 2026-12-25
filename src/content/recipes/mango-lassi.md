@@ -177,7 +177,4 @@ createdAt: "2026-12-22"
 1. Cut the mango into cubes and put it in a tall container. If you use frozen mango there is no need to wait for it to thaw; you can blend it straight away.
 2. Pour in the oat milk and blend with a stick blender until completely smooth and creamy.
 3. Add the Greek yogurt, the honey and a pinch of ground cardamom, then blend again thoroughly. Pour into a glass and serve at once.
-
-## Tips
-
-- If you use fresh mango, add a few ice cubes to the blender so the drink is properly ice-cold.
+4. If you use fresh mango, add a few ice cubes to the blender so the drink is properly ice-cold.

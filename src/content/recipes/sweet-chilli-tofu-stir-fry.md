@@ -257,8 +257,5 @@ createdAt: "2026-12-22"
 6. Add the broccoli florets and the pepper strips. Stir-fry over high heat, stirring constantly, for 3–4 minutes, so the vegetables stay crunchy.
 7. Return the crisp tofu to the wok and pour over the sweet chilli sauce. Toss quickly and stir-fry for another 1–2 minutes, until the silky, glossy glaze coats the tofu and vegetables.
 8. Take the wok off the heat. Serve immediately, hot, sprinkled with toasted sesame seeds and the reserved spring onion greens. It is perfect on its own or with steamed brown jasmine rice.
-
-## Tips
-
-- The secret of crisp tofu is to blot off the excess moisture thoroughly before cubing it and tossing it in the starch.
-- For more zing, add a few drops of fresh lime juice or a little fresh chilli.
+9. The secret of crisp tofu is to blot off the excess moisture thoroughly before cubing it and tossing it in the starch.
+10. For more zing, add a few drops of fresh lime juice or a little fresh chilli.

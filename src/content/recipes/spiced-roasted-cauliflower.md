@@ -179,7 +179,4 @@ createdAt: "2026-12-22"
 1. Break the cauliflower into florets. Halve or quarter the larger pieces so they are all roughly the same size and cook evenly.
 2. In a bowl, mix the oil with the smoked paprika, ground cumin and salt. Add the florets to the spiced oil and toss well so every piece is coated.
 3. Spread the cauliflower in a single layer on a lined baking tray or grill tray. Cook on a hot grill or in a 200 °C oven for 10–15 minutes, until tender and starting to brown at the edges, turning once or twice.
-
-## Tips
-
-- Serve with a fresh herb yogurt or a garlic dip for a fuller dish.
+4. Serve with a fresh herb yogurt or a garlic dip for a fuller dish.

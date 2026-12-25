@@ -266,8 +266,5 @@ updatedAt: "2026-12-22"
 2. Squeeze the soft garlic out of its skins into a blender, add the water, chickpea flour, lemon juice, herbs, nutmeg, pepper and salt and blend to a smooth batter.
 3. Pour the batter into a large bowl, stir in the roasted vegetables and tip into a quiche dish lined with baking paper.
 4. Bake for 30–35 minutes, opening the oven door briefly halfway through to let out steam, until browned on top and a skewer comes out clean. Cool a little before slicing.
-
-## Tips
-
-- Bake the mixture in a 12-hole muffin tin lined with paper cases for individual quiches.
-- It freezes well; peel off the paper first.
+5. Bake the mixture in a 12-hole muffin tin lined with paper cases for individual quiches.
+6. It freezes well; peel off the paper first.

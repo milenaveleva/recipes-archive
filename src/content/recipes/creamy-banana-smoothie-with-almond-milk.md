@@ -159,7 +159,4 @@ createdAt: "2026-12-22"
 2. Put the banana pieces, almond milk, yogurt and vanilla extract in a blender.
 3. Blend until completely smooth and creamy.
 4. Pour into glasses and serve straight away. For a colder drink, use frozen banana pieces.
-
-## Tips
-
-- For extra protein, add a tablespoon of almond butter.
+5. For extra protein, add a tablespoon of almond butter.

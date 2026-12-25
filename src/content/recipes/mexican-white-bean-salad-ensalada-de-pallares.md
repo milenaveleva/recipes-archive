@@ -224,7 +224,4 @@ createdAt: "2026-12-22"
 1. Soak the white beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Cut the tomatoes, red onion and chili into small dice and put them in a bowl.
 3. Add the other ingredients: the white beans, the finely chopped coriander and the oregano. Season with freshly ground black pepper, lime juice and white wine vinegar to taste. Toss well and serve fresh.
-
-## Tips
-
-- The salad is even better if you leave it in the fridge for 30 minutes before serving so the flavours can come together.
+4. The salad is even better if you leave it in the fridge for 30 minutes before serving so the flavours can come together.

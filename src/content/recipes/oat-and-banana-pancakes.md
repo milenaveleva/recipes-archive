@@ -218,8 +218,5 @@ createdAt: "2026-12-22"
 4. Brush a non-stick frying pan with a little oil and set it over a medium heat.
 5. Drop in about 2 tbsp of batter per pancake, spreading to roughly 9 cm across, and cook until bubbles appear on top, turning the heat down if they brown too fast.
 6. Flip and cook for about a minute more until golden underneath. Repeat with the rest, oiling the pan as needed.
-
-## Tips
-
-- They freeze well stacked with squares of baking paper between them; reheat briefly in the microwave or a dry pan.
-- Serve with fresh berries, kiwi or grapes, yoghurt, a drizzle of honey or a spread of peanut butter.
+7. They freeze well stacked with squares of baking paper between them; reheat briefly in the microwave or a dry pan.
+8. Serve with fresh berries, kiwi or grapes, yoghurt, a drizzle of honey or a spread of peanut butter.

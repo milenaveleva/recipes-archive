@@ -172,7 +172,4 @@ updatedAt: "2026-12-22"
 4. Work the dry mixture into the warm mash until you have a smooth dough with no dry starch left.
 5. Roll into balls about the size of a golf ball, set them on the sheet and brush the tops lightly with honey.
 6. Bake for 25–30 minutes, until golden underneath and cracked on top.
-
-## Tips
-
-- The salt makes a big difference to the flavour.
+7. The salt makes a big difference to the flavour.

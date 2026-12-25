@@ -122,7 +122,4 @@ createdAt: "2026-12-22"
 2. Lift them out of the water, let them cool, and cut the kernels off with a sharp knife.
 3. Pack the kernels into sterilised jars and pour over enough of the cooking water to cover them well. Screw the lids on tightly and steam-process the jars for 1 hour.
 4. Let them cool, and they are ready for the pantry!
-
-## Tips
-
-- Drain the kernels before use; most of the salt stays in the brine.
+5. Drain the kernels before use; most of the salt stays in the brine.

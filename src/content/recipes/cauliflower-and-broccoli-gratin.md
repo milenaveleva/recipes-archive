@@ -267,8 +267,5 @@ createdAt: "2026-12-22"
 6. In another pan, heat the olive oil over a medium heat. Sprinkle in the flour and stir for 2 minutes to make a light roux.
 7. Remove the onion from the milk, then pour the milk into the roux, stirring constantly. Season with salt to taste and cook for 2 minutes over a low heat. Finally, blend with a stick blender into a silky béchamel sauce.
 8. Arrange the cooked cauliflower and broccoli in an ovenproof dish, pour over the béchamel and sprinkle with the grated Parmesan. Bake in the preheated oven for 5 minutes until the cheese has melted and browned.
-
-## Tips
-
-- Plunging the vegetables into iced water (blanching) helps keep their bright colour and crunch.
-- Sprinkle with fresh parsley when serving.
+9. Plunging the vegetables into iced water (blanching) helps keep their bright colour and crunch.
+10. Sprinkle with fresh parsley when serving.

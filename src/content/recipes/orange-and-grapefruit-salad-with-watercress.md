@@ -178,7 +178,4 @@ updatedAt: "2026-12-22"
 1. Cut the peel and white pith away from the orange and grapefruit, slice them thinly and halve any large slices.
 2. Spread the watercress and lettuce on a platter and arrange the citrus on top.
 3. Scatter over the cranberries, pour over the orange juice and serve straight away.
-
-## Tips
-
-- Dried cherries can replace the cranberries.
+4. Dried cherries can replace the cranberries.

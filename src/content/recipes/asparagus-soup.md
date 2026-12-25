@@ -167,8 +167,5 @@ createdAt: "2026-11-14"
 4. Measure out 1 litre of the cooking water and blend it thoroughly with the asparagus pieces. Strain through a fine sieve.
 5. Bring to a boil with the cream, then remove from the heat, add 45 g olive oil and season with salt to taste.
 6. Warm the remaining olive oil and the white asparagus tips thoroughly in a preheated pan together with the green asparagus. Return the warm asparagus to the soup and pour in the oil left in the pan. Serve.
-
-## Tips
-
-- Put cooked green asparagus into ice water right away to prevent browning and keep it crisp.
-- You can add toasted bread cubes to the finished soup; if you have stale rolls, you can cut those into small cubes instead.
+7. Put cooked green asparagus into ice water right away to prevent browning and keep it crisp.
+8. You can add toasted bread cubes to the finished soup; if you have stale rolls, you can cut those into small cubes instead.

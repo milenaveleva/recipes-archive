@@ -199,7 +199,4 @@ updatedAt: "2026-12-22"
 1. Halve, pit and peel the avocados and put the flesh in a medium bowl. Mash with a fork or potato masher, leaving some larger pieces.
 2. Fold in the garlic, onion, cilantro, jalapeño, lime juice and pomegranate seeds. Season to taste.
 3. Serve straight away with extra pomegranate seeds scattered on top, or chill until needed.
-
-## Tips
-
-- White onion works in place of red.
+4. White onion works in place of red.

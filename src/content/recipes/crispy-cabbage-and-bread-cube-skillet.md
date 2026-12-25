@@ -191,8 +191,5 @@ createdAt: "2026-12-22"
 4. While the cabbage browns, slice the stale rolls or cut them into 1–2 cm cubes. Heat the remaining tablespoon of olive oil in another frying pan, add the bread cubes and toss for a few minutes until crisp at the edges.
 5. Tip the crisp bread cubes straight onto the caramelised cabbage. Fry over high heat for another 1–2 minutes, shaking or stirring gently, so the bread soaks up the rich, peppery flavour of the cabbage but stays crisp.
 6. Serve immediately, while hot. Add extra freshly ground black pepper on the plate to taste.
-
-## Tips
-
-- Cooked carrots left over from a vegetable soup are a good addition: toss them in with the bread cubes.
-- Stale whole-wheat rolls or braided bread work just as well; braided bread gives a lovely sweet-peppery contrast.
+7. Cooked carrots left over from a vegetable soup are a good addition: toss them in with the bread cubes.
+8. Stale whole-wheat rolls or braided bread work just as well; braided bread gives a lovely sweet-peppery contrast.

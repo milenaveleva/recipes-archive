@@ -242,8 +242,5 @@ createdAt: "2026-12-22"
 3. Split the focaccia in half horizontally and toast both sides in a dry frying pan.
 4. Mix the crème fraîche with the finely chopped dill and the smoked paprika. Season with salt and pepper. Spread this rémoulade over the inside of the toasted focaccia.
 5. Arrange the grilled vegetables on the bottom half, then lay the smoked salmon slices on top. Drizzle with the remaining olive oil, season with pepper and cover with the top half of the focaccia.
-
-## Tips
-
-- You can also cook the vegetables in a griddle pan for the characteristic stripes.
-- The fried vegetables are drained on kitchen paper; about half of the frying oil is counted.
+6. You can also cook the vegetables in a griddle pan for the characteristic stripes.
+7. The fried vegetables are drained on kitchen paper; about half of the frying oil is counted.

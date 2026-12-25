@@ -233,8 +233,5 @@ createdAt: "2026-12-22"
 6. Spread the roasted potato slices over the bottom of a round or rectangular ovenproof dish. Layer the roasted aubergine on top, then finish with the roasted pepper strips.
 7. Pour the hot tomato sauce evenly over the vegetable layers and smooth it out.
 8. Return the dish to the 200 °C oven for another 12–15 minutes so the flavours meld and the sauce bubbles with the vegetables. Leave to cool for 5–10 minutes before serving with fresh, crusty whole-grain bread.
-
-## Tips
-
-- Tumbet is excellent hot as a main course, or warm or cold as a tapa or side dish; the flavours are even better the next day.
-- For an extra Mediterranean touch, scatter a few pine nuts over the top before the final bake.
+9. Tumbet is excellent hot as a main course, or warm or cold as a tapa or side dish; the flavours are even better the next day.
+10. For an extra Mediterranean touch, scatter a few pine nuts over the top before the final bake.

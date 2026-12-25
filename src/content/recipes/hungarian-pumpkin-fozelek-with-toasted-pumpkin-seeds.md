@@ -282,8 +282,5 @@ createdAt: "2026-12-22"
 5. In a small bowl whisk the plant-based sour cream with the flour and 1–2 tbsp of the hot cooking liquid until smooth. Drizzle this into the gently simmering főzelék, stirring constantly, then add the apple cider vinegar for a gently tangy balance. Simmer over low heat for another 2–3 minutes until silky and thick.
 6. Heat a dry frying pan, add the pumpkin seeds and toast over medium heat, shaking constantly, for 2–3 minutes until golden and fragrant, then tip onto a plate straight away so they do not burn.
 7. Spoon the hot főzelék into deep plates, top with a little extra plant-based sour cream if you like, scatter generously with the toasted pumpkin seeds and garnish with finely chopped fresh parsley.
-
-## Tips
-
-- Adjust the texture to taste: leave more whole cubes for a rustic főzelék, or purée half of the cooked pumpkin before thickening for an extra silky one.
-- Besides the crunchy seeds, a fried or poached egg or seared tofu slices make a great topping.
+8. Adjust the texture to taste: leave more whole cubes for a rustic főzelék, or purée half of the cooked pumpkin before thickening for an extra silky one.
+9. Besides the crunchy seeds, a fried or poached egg or seared tofu slices make a great topping.

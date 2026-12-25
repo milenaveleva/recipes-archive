@@ -242,7 +242,4 @@ createdAt: "2026-12-22"
 2. Heat plenty of oil to about 180 °C in a pan. Beat the eggs in a bowl.
 3. Toss the zucchini batons first in the flour, then in the beaten egg and finally in the breadcrumbs. Fry them straight away in the hot oil until golden brown. Lift the fries onto a plate lined with kitchen paper to soak up the excess fat.
 4. Finely chop the chives, parsley and mint. Mix them with the sour cream, the grated lemon zest and the remaining salt, then chill so the flavours can meld. (Grate only the yellow zest of the lemon; the white pith is bitter.)
-
-## Tips
-
-- For a lighter version, use Greek yogurt for the dip.
+5. For a lighter version, use Greek yogurt for the dip.

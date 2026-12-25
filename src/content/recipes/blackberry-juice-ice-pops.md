@@ -124,7 +124,4 @@ updatedAt: "2026-12-22"
 1. Drop a few blackberries into each ice-pop mould.
 2. Fill the moulds with the blackberry juice.
 3. Put on the lids or push in the sticks and freeze until solid.
-
-## Tips
-
-- To make the juice at home, run about 2 litres of fresh blackberries through a masticating juicer, or blend them with a splash of water and strain.
+4. To make the juice at home, run about 2 litres of fresh blackberries through a masticating juicer, or blend them with a splash of water and strain.

@@ -266,8 +266,5 @@ createdAt: "2026-12-22"
 8. Heat plenty of sunflower oil to about 175–180 °C in a deep frying pan or saucepan (it's ready when a small piece of dough rises straight away and sizzles).
 9. Carefully lower 2–3 panzerotti into the hot oil and fry for about 2–3 minutes per side, until golden and crisp. (They can also be baked: brush them thinly with olive oil and bake on a tray in an oven preheated to 200 °C for about 18–20 minutes.)
 10. Lift the panzerotti onto a plate lined with kitchen paper, let them cool for 2–3 minutes, then serve warm while the cheese is still stretchy.
-
-## Tips
-
-- The secret of perfect panzerotti is a tight seal: lightly moisten the edge of the dough with water before pressing, so the hot steam and melted cheese don't burst the dough during frying.
-- Drain the mozzarella well on kitchen paper and squeeze it before use, so excess moisture doesn't make the filling runny.
+11. The secret of perfect panzerotti is a tight seal: lightly moisten the edge of the dough with water before pressing, so the hot steam and melted cheese don't burst the dough during frying.
+12. Drain the mozzarella well on kitchen paper and squeeze it before use, so excess moisture doesn't make the filling runny.

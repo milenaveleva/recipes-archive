@@ -275,7 +275,4 @@ createdAt: "2026-12-22"
 2. Heat the olive oil in a saucepan over medium heat, add the onions and fry until golden, stirring now and then. Add the garlic and stir. Add the mushrooms and stir again. Add the caraway, the sweet and hot paprika and stir again. Sprinkle in the flour and toast for 1 minute.
 3. Add the herb bundle, pour in 750 ml of boiling water, season with salt and pepper and bring to the boil. Turn the heat down to a third and simmer for 14 minutes. Add the marjoram and cook for another 2 minutes. Remove the herb bundle and add more salt if needed.
 4. The soup is best served with fresh bread.
-
-## Tips
-
-- Two tablespoons of fresh marjoram can be replaced with one tablespoon of dried.
+5. Two tablespoons of fresh marjoram can be replaced with one tablespoon of dried.

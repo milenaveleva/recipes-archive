@@ -260,8 +260,5 @@ createdAt: "2026-12-22"
 5. Remove the bay leaves and thyme sprigs from the soup. Turn the heat down low and, whisking the soup constantly with a whisk or fork, drizzle in the egg whites to form fine, silky strands.
 6. In a small bowl, whisk the egg yolks smooth with the red wine vinegar and 2–3 tablespoons of the hot soup to temper them. Turn off the heat, then pour the yolk mixture slowly into the hot soup, stirring briskly, until it turns wonderfully velvety (do not boil it again).
 7. Toast the sourdough slices until crisp and golden. Put a slice of toast in the bottom of each deep plate, ladle the hot, silky garlic and onion soup over it and serve straight away.
-
-## Tips
-
-- The heart of tourin is the creamy mixture of egg yolk and red wine vinegar: once the yolks are in, do not let the soup boil, or it will curdle.
-- For a richer flavour, sprinkle a little grated cheese over the toast before serving.
+8. The heart of tourin is the creamy mixture of egg yolk and red wine vinegar: once the yolks are in, do not let the soup boil, or it will curdle.
+9. For a richer flavour, sprinkle a little grated cheese over the toast before serving.

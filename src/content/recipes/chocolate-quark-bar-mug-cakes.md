@@ -186,7 +186,4 @@ createdAt: "2026-12-22"
 3. Place half a quark bar in the middle of each oiled mug.
 4. Spoon the batter into the mugs.
 5. Cook in the microwave at 900 W for 40 seconds and serve straight away.
-
-## Tips
-
-- Microwaves vary in power; if the cake seems too dry, shorten the cooking time. The right setting differs from oven to oven.
+6. Microwaves vary in power; if the cake seems too dry, shorten the cooking time. The right setting differs from oven to oven.

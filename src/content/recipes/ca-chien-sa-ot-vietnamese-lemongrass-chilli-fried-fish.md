@@ -252,8 +252,5 @@ createdAt: "2026-12-22"
 3. Meanwhile, cook the rice in salted water according to the packet until tender, and slice the cucumber into thin rounds.
 4. Heat the sunflower oil in a large frying pan over medium-high heat. Add the marinated fish together with the lemongrass clinging to it and fry for 3–4 minutes on each side until the crust is golden and crisp while the inside stays juicy.
 5. Serve the crisp lemongrass fish with the steaming jasmine rice, cucumber slices, fresh coriander and lime wedges on top.
-
-## Tips
-
-- The finer you chop the lemongrass, the better it clings to the fish, forming an irresistibly crisp, fragrant crust as it fries.
-- If you like extra heat, serve a small bowl of chilli fish-sauce dip (nước chấm) on the side.
+6. The finer you chop the lemongrass, the better it clings to the fish, forming an irresistibly crisp, fragrant crust as it fries.
+7. If you like extra heat, serve a small bowl of chilli fish-sauce dip (nước chấm) on the side.

@@ -293,7 +293,4 @@ createdAt: "2026-12-22"
 6. Add the tablespoon of balsamic vinegar and let it thicken slightly, then pour in the cream. Season with salt and pepper and cook for 1 minute, stirring constantly.
 7. Stir in the diced tomatoes, cook for another minute, then remove from the heat. Finally stir in the fresh herbs (basil, chives) and adjust the seasoning to taste.
 8. To serve, pour the sauce onto the plate and set a roasted portobello in the middle.
-
-## Tips
-
-- Do not wash portobello mushrooms in water; clean them with a damp paper towel or a mushroom brush so they do not soak up moisture.
+9. Do not wash portobello mushrooms in water; clean them with a damp paper towel or a mushroom brush so they do not soak up moisture.

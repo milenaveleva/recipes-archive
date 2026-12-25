@@ -238,7 +238,4 @@ createdAt: "2026-12-22"
 5. In a saucepan, heat the sour cherries with 20 g honey and a little of their juice. Sprinkle in the agar, bring to the boil and simmer for 2 minutes until it dissolves, then take off the heat. Chill to cool.
 6. In a bowl, mix the quark, plant-based sour cream and 55 g honey. In another bowl, whip the plant-based cream until stiff, then gently fold it into the quark mixture. Divide the cream in two: stir the remaining 75 ml lemon juice into one half and the finely chopped strawberries into the other.
 7. Roughly crush the biscuits. Layer the biscuit crumbs, the two quark creams, the cherry jelly and the fresh berries in the glasses in any order you like. Decorate the tops with fresh fruit and the homemade meringues.
-
-## Tips
-
-- You can also crumble the meringues in place of (or as well as) the biscuits for an extra crunchy layer.
+8. You can also crumble the meringues in place of (or as well as) the biscuits for an extra crunchy layer.

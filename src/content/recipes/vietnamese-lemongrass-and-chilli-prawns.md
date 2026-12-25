@@ -265,8 +265,5 @@ createdAt: "2026-12-22"
 5. Add the prawns and stir-fry over high heat for 2-3 minutes until pink and seared.
 6. Pour in the sauce, toss, and let it caramelise for 1 minute so it coats the prawns. Stir in the spring onions, then take off the heat.
 7. Serve the hot lemongrass prawns with the rice, scatter with fresh coriander and drizzle with fresh lime juice.
-
-## Tips
-
-- The lower white and pale green part of the lemongrass is the most tender; chop it as finely as you can for the most intense aroma.
-- If you like it hotter, leave the chilli seeds in when frying.
+8. The lower white and pale green part of the lemongrass is the most tender; chop it as finely as you can for the most intense aroma.
+9. If you like it hotter, leave the chilli seeds in when frying.

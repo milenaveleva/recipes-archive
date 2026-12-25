@@ -233,8 +233,5 @@ createdAt: "2026-11-26"
 3. Warm the sauce gently in a large saucepan without letting it get hot, which makes it gluey.
 4. Add the zucchini noodles and toss until coated.
 5. Divide between bowls, scatter with cilantro and serve straight away.
-
-## Tips
-
-- For a heartier bowl, use 225 g dry brown rice noodles, cooked in salted water and drained, in place of the zucchini.
-- Add up to 1 tsp chipotle seasoning for more heat.
+6. For a heartier bowl, use 225 g dry brown rice noodles, cooked in salted water and drained, in place of the zucchini.
+7. Add up to 1 tsp chipotle seasoning for more heat.

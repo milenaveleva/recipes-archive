@@ -263,8 +263,5 @@ createdAt: "2026-12-22"
 7. Brush a deep baking tin thinly with olive oil. Place the buns seam side down, snugly side by side, and brush their sides with the remaining olive oil so they pull apart easily later. Cover and leave to rise for another 20–25 minutes.
 8. Brush the tops of the risen buns with the beaten egg. Bake in an oven preheated to 180 °C (top and bottom heat) for 25–30 minutes until golden brown and fluffy.
 9. Let them cool to lukewarm in the tin, then carefully pull the buns apart and drizzle with the 15 g honey to serve.
-
-## Tips
-
-- Always let the stewed apple filling cool completely before spooning it onto the yeast dough, otherwise the warm fruit makes the dough soggy.
-- Brush the sides of the buns well when you put them in the tin, so they separate neatly after baking. Two buns make one serving.
+10. Always let the stewed apple filling cool completely before spooning it onto the yeast dough, otherwise the warm fruit makes the dough soggy.
+11. Brush the sides of the buns well when you put them in the tin, so they separate neatly after baking. Two buns make one serving.

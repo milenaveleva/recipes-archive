@@ -207,8 +207,5 @@ createdAt: "2026-12-22"
 2. Halve the avocados around the stone and twist to separate the halves. Remove the stone, scoop the flesh out of the skin with a spoon and slice it thinly.
 3. Arrange the mozzarella, avocado and tomato slices alternately on a platter so they overlap like roof tiles. Scatter the cherry tomatoes and red onion on top. Season with salt and pepper to taste.
 4. Finally drizzle the salad with extra virgin olive oil and garnish with fresh basil leaves. Serve straight away.
-
-## Tips
-
-- Use truly ripe, ready-to-eat avocados for the best creamy texture.
-- Before serving you can also drizzle the salad with a little balsamic glaze for extra tang.
+5. Use truly ripe, ready-to-eat avocados for the best creamy texture.
+6. Before serving you can also drizzle the salad with a little balsamic glaze for extra tang.

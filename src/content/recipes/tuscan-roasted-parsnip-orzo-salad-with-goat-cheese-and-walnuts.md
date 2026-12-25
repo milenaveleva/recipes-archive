@@ -261,7 +261,4 @@ createdAt: "2026-12-22"
 5. In a small bowl, whisk the remaining olive oil with the balsamic vinegar, the honey and a pinch of salt and pepper.
 6. In a large mixing bowl, toss the cooked orzo with the hot roasted parsnips and the Tuscan balsamic dressing.
 7. Just before serving, gently fold in the rocket, crumble the soft goat cheese over the top and scatter with the crunchy toasted walnuts. Serve lukewarm as a main course.
-
-## Tips
-
-- Roasting brings out the parsnips' natural sweetness, which the tangy balsamic and soft goat cheese balance perfectly.
+8. Roasting brings out the parsnips' natural sweetness, which the tangy balsamic and soft goat cheese balance perfectly.

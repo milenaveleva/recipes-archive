@@ -228,7 +228,4 @@ createdAt: "2026-12-22"
 5. Sprinkle the pizzas with the grated mozzarella and crumble over the feta and the cheddar. Finally top with the halved tomatoes and the blanched spinach.
 6. If you like, add sliced black olives on top.
 7. Bake for 8–10 minutes, until the cheese has melted and the edges of the pitas are crisp. Serve warm.
-
-## Tips
-
-- Spray the pitas lightly with water before baking so they do not dry out too much in the oven.
+8. Spray the pitas lightly with water before baking so they do not dry out too much in the oven.

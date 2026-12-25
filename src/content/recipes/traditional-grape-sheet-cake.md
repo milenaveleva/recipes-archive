@@ -242,8 +242,5 @@ createdAt: "2026-12-22"
 6. Spread the batter in the prepared tin, then scatter the grapes evenly over the top, pressing them lightly into the batter.
 7. Bake in the preheated oven for 30–35 minutes, until golden and a skewer comes out clean.
 8. Leave to cool to lukewarm in the tin, then cut into slices and drizzle the top with the ½ tbsp honey just before serving.
-
-## Tips
-
-- Use a mix of white and red grapes for an even prettier result.
-- If your grapes have seeds, remove them from the halved grapes before placing them on the batter.
+9. Use a mix of white and red grapes for an even prettier result.
+10. If your grapes have seeds, remove them from the halved grapes before placing them on the batter.

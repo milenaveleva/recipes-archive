@@ -254,8 +254,5 @@ createdAt: "2026-12-22"
 6. Lift the cooked pasta straight into the pan with the caramelised cabbage. Add the rest of the olive oil and about 100–150 ml of the hot cooking water.
 7. Over medium heat, toss and stir constantly for 1–2 minutes (mantecatura) until the starchy water, oil and cabbage form a silky, glossy emulsion that coats every strand.
 8. Turn off the heat and stir in half of the freshly grated parmesan. Serve in warm bowls, scattered with the toasted walnuts, the remaining parmesan and a little freshly ground black pepper.
-
-## Tips
-
-- Balsamic vinegar not only pairs beautifully with the cabbage and walnuts; its acidity also keeps the red cabbage a vivid crimson, so the pasta looks stunning too.
-- For an even richer dish, dot a little crumbled gorgonzola or creamy goat cheese over the pasta with the parmesan.
+9. Balsamic vinegar not only pairs beautifully with the cabbage and walnuts; its acidity also keeps the red cabbage a vivid crimson, so the pasta looks stunning too.
+10. For an even richer dish, dot a little crumbled gorgonzola or creamy goat cheese over the pasta with the parmesan.

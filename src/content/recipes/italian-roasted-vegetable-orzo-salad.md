@@ -259,8 +259,5 @@ createdAt: "2026-12-22"
 4. Toast the pine nuts in a dry frying pan over medium heat for 2–3 minutes, shaking constantly, until golden, then tip onto a plate to cool.
 5. In a large mixing bowl, mix the cooked orzo with the basil pesto and the remaining olive oil. Fold in the roasted vegetables and the olives.
 6. Divide the salad between deep plates or a large platter. Spoon the fresh, silky ricotta on top, sprinkle with the toasted pine nuts and garnish with fresh basil leaves. Delicious warm or cold.
-
-## Tips
-
-- Make ahead: the orzo base tossed with the vegetables and pesto keeps covered in the fridge for 2–3 days. Add the toasted pine nuts, ricotta and fresh basil just before serving.
-- For a heartier version, add roasted chickpeas for extra protein.
+7. Make ahead: the orzo base tossed with the vegetables and pesto keeps covered in the fridge for 2–3 days. Add the toasted pine nuts, ricotta and fresh basil just before serving.
+8. For a heartier version, add roasted chickpeas for extra protein.

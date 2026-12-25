@@ -165,7 +165,4 @@ createdAt: "2026-12-22"
 2. Using a spoon, shape the thickened mixture into 10 equal mounds on the lined tray. Put them in the freezer for at least 1 hour until completely firm.
 3. Melt the dark chocolate with a teaspoon of olive oil over a pan of simmering water. Dip the frozen raspberry rounds one by one in the melted chocolate so they are fully coated.
 4. Put the bites back on the paper and let them set for 1-2 minutes (the cold raspberry makes the chocolate set quickly). Serve straight away, or keep in the fridge.
-
-## Tips
-
-- You can also use fresh raspberries; in that case, too, mash them well with a fork before mixing with the chia seeds.
+5. You can also use fresh raspberries; in that case, too, mash them well with a fork before mixing with the chia seeds.

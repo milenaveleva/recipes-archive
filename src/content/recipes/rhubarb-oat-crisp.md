@@ -269,7 +269,4 @@ createdAt: "2026-12-22"
 3. Without washing the bowl, mix the oats, hemp seeds, walnuts, olive oil, honey, vanilla, cinnamon and salt for the topping.
 4. Scatter the topping evenly over the rhubarb and bake for 45–55 minutes, until the top is golden and the fruit is bubbling and thick.
 5. Let it cool for at least 10 minutes; it is good warm, at room temperature or cold.
-
-## Tips
-
-- Covered, it keeps for a day at room temperature or up to 4 days in the fridge.
+6. Covered, it keeps for a day at room temperature or up to 4 days in the fridge.

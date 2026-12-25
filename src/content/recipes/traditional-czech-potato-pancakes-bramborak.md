@@ -221,9 +221,6 @@ createdAt: "2026-12-22"
 1. Peel the garlic and press it. Coarsely grate two thirds of the potatoes and finely grate the remaining third. Gently squeeze the grated potato to remove the excess water.
 2. Add the eggs, salt, pepper, garlic, marjoram, flour and oat milk. Mix the batter thoroughly.
 3. Heat the olive oil in a frying pan over medium heat. Ladle the batter into the pan and shape it into pancakes. Fry both sides until golden brown. Lower the heat if needed so they don't burn.
-
-## Tips
-
-- If the batter is too thick, thin it with a little oat milk.
-- Adjust the amount of garlic to taste, and taste the first pancake to check the seasoning.
-- Don't skimp on the oil: in plenty of fat the pancakes cook more evenly.
+4. If the batter is too thick, thin it with a little oat milk.
+5. Adjust the amount of garlic to taste, and taste the first pancake to check the seasoning.
+6. Don't skimp on the oil: in plenty of fat the pancakes cook more evenly.

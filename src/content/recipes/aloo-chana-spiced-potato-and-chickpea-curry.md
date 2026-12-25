@@ -290,8 +290,5 @@ createdAt: "2026-12-22"
 7. Add the drained chickpeas to the potato ragout. Cover and cook for another 10–12 minutes, until the potatoes are completely soft and the sauce is thick and creamy.
 8. Meanwhile, cook the basmati rice in twice its volume of lightly salted water over low heat until tender, then turn off the heat and leave it covered for 5 minutes.
 9. Turn off the heat under the curry. Season with freshly squeezed lime juice, sprinkle with finely chopped fresh coriander and serve with the steaming basmati rice.
-
-## Tips
-
-- For an even silkier sauce, mash 2–3 tablespoons of the chickpeas and potatoes with a fork in the sauce at the end of cooking: the curry thickens naturally.
-- Leftover curry keeps in the fridge for 3–4 days, and the Indian spices taste even more harmonious the next day.
+10. For an even silkier sauce, mash 2–3 tablespoons of the chickpeas and potatoes with a fork in the sauce at the end of cooking: the curry thickens naturally.
+11. Leftover curry keeps in the fridge for 3–4 days, and the Indian spices taste even more harmonious the next day.

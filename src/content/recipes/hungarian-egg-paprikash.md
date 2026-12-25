@@ -264,8 +264,5 @@ createdAt: "2026-12-22"
 5. In a small bowl, whisk the plant-based sour cream with the flour and a few spoonfuls of the hot paprika sauce until smooth. Pour it into the pan while stirring and simmer on low heat for 2–3 minutes until velvety and creamy.
 6. Lay the halved eggs yolk side up in the hot sauce. Spoon some sauce over them and warm through for 1–2 minutes; it does not need to boil again.
 7. Scatter generously with finely chopped fresh parsley before serving. Serve warm with crusty whole-grain bread for a Hungarian weekend brunch.
-
-## Tips
-
-- For eggs that peel easily, put them in cold water straight after boiling and crack the shell gently all round so the water seeps under the membrane.
-- For an even silkier sauce, blend the onion and pepper base with a stick blender before adding the sour cream.
+8. For eggs that peel easily, put them in cold water straight after boiling and crack the shell gently all round so the water seeps under the membrane.
+9. For an even silkier sauce, blend the onion and pepper base with a stick blender before adding the sour cream.

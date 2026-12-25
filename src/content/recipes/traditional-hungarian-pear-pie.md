@@ -239,8 +239,5 @@ createdAt: "2026-12-22"
 8. Spread the cooled, fragrant pear filling evenly over the pastry.
 9. Roll out the smaller piece of dough, cut it into 1.5 cm strips and weave them into a lattice on top. Beat the remaining egg with a fork and brush it over the lattice.
 10. Bake in the preheated oven for 35–40 minutes until the pie is golden and crisp. Leave to cool in the tin, then cut into squares or slices.
-
-## Tips
-
-- If the pears are very juicy, press out the excess juice gently in a sieve after stewing, before spreading the filling on the pastry.
-- Instead of semolina, you can sprinkle the base with finely ground walnuts for an even richer autumn flavour.
+11. If the pears are very juicy, press out the excess juice gently in a sieve after stewing, before spreading the filling on the pastry.
+12. Instead of semolina, you can sprinkle the base with finely ground walnuts for an even richer autumn flavour.

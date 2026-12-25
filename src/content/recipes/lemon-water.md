@@ -119,9 +119,6 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Squeeze the lemon half into the water, stir and drink.
-
-## Tips
-
-- Lime works in place of lemon, and you can use as much citrus as you like.
-- Stir in 1 tsp raw honey and a little freshly grated ginger for a warmer flavour.
-- It is best made fresh; if prepared ahead, keep it sealed in the fridge and drink within a day.
+2. Lime works in place of lemon, and you can use as much citrus as you like.
+3. Stir in 1 tsp raw honey and a little freshly grated ginger for a warmer flavour.
+4. It is best made fresh; if prepared ahead, keep it sealed in the fridge and drink within a day.

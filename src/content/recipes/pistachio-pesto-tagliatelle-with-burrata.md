@@ -231,7 +231,4 @@ createdAt: "2026-11-22"
 4. **Assembly:** Cook the tagliatelle al dente according to the packet instructions. Before draining, set aside a ladleful of the cooking water.
 5. Mix the warm pasta with the freshly made pistachio pesto and add 2–3 tablespoons of cooking water so the sauce coats the pasta beautifully.
 6. Serve the pasta in deep plates, top with the halved fresh burrata, and sprinkle with the reserved pistachios and fresh basil leaves.
-
-## Tips
-
-- If you want an even creamier texture, add the pasta cooking water gradually while mixing in the pesto.
+7. If you want an even creamier texture, add the pasta cooking water gradually while mixing in the pesto.

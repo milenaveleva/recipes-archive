@@ -248,7 +248,4 @@ createdAt: "2026-12-22"
 2. In a medium saucepan, heat the 2 tbsp olive oil over medium heat. Add the drained chickpeas and the chopped onion and fry for 3-4 minutes, stirring occasionally. Then add the peeled garlic, curry powder, paprika, cumin and the remaining olive oil, and fry for another 1-2 minutes. Pour in the vegetable stock, season with salt and pepper, and cook over medium heat until the chickpeas are completely tender.
 3. When the cooking time is up, turn off the heat, pour in the plant-based cream and blend the soup with a stick blender until completely smooth and creamy.
 4. Divide the finished soup among 4 bowls and serve warm.
-
-## Tips
-
-- When serving, drizzle the soup with a little olive oil and garnish with fresh cress or coriander.
+5. When serving, drizzle the soup with a little olive oil and garnish with fresh cress or coriander.

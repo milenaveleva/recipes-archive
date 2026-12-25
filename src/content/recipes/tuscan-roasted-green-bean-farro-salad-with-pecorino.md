@@ -243,8 +243,5 @@ createdAt: "2026-12-22"
 4. Add the green beans, season with salt and pepper, and fry for 6–8 minutes until bright green and lightly caramelised. At the end add the thinly sliced sun-dried tomatoes, toss for 1 minute, then take the pan off the heat.
 5. In a small bowl, mix the remaining 3 tablespoons of olive oil with the crushed garlic, the freshly squeezed juice and finely grated zest of the lemon, and the salt and pepper.
 6. In a large salad bowl, toss the warm farro with the roasted green beans, the sun-dried tomatoes and the dressing. Fold in the fresh rocket, then scatter over the toasted almonds and the thinly shaved pecorino. Serve warm.
-
-## Tips
-
-- For a smokier, more intense flavour, roast the green beans in a griddle pan or in an oven preheated to 220 °C for 12–15 minutes.
-- Parmesan or Grana Padano works just as well as pecorino; for a vegan version, swap the cheese for toasted pine nuts or nutritional yeast flakes.
+7. For a smokier, more intense flavour, roast the green beans in a griddle pan or in an oven preheated to 220 °C for 12–15 minutes.
+8. Parmesan or Grana Padano works just as well as pecorino; for a vegan version, swap the cheese for toasted pine nuts or nutritional yeast flakes.

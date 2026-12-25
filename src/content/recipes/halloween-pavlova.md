@@ -230,8 +230,5 @@ createdAt: "2026-12-22"
 6. Take it off the heat, carefully stir in the olive oil, then pour in the 50 ml cream and the pinch of salt. Return to the heat for half a minute until it becomes a silky sauce, then leave to cool to room temperature.
 7. Whip the cold whipping cream (175 ml) with the vanilla paste to a stiff, airy cream.
 8. Assemble just before serving: put the first meringue disc on a plate, spread with half of the vanilla cream, sprinkle with half of the roughly chopped pecans and drizzle with the salted honey sauce. Put the second disc on top, cover with the remaining cream, pecans and sauce, and finally decorate the top with the little meringue ghosts.
-
-## Tips
-
-- The secret of a perfectly firm meringue is a clean, completely grease-free bowl and room-temperature egg whites. Always add the honey gradually, a spoonful at a time.
-- The meringue discs and ghosts can be baked 1–2 days ahead: stored in an airtight box in a dry place they stay perfectly crisp.
+9. The secret of a perfectly firm meringue is a clean, completely grease-free bowl and room-temperature egg whites. Always add the honey gradually, a spoonful at a time.
+10. The meringue discs and ghosts can be baked 1–2 days ahead: stored in an airtight box in a dry place they stay perfectly crisp.

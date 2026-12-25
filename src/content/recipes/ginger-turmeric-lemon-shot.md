@@ -157,7 +157,4 @@ createdAt: "2026-12-22"
 1. Put the ginger, honey, lemon juice, water and turmeric into a small blender and blend on high for about 45 seconds until completely liquid.
 2. Drink it as it is, or for a smoother result pour it through a nut-milk bag or very fine sieve and squeeze out the pulp.
 3. Keep it in a sealed jar in the fridge for up to a week and stir before each use. Have about 60 ml as a shot, or top it up with boiling or sparkling water.
-
-## Tips
-
-- Freeze any extra in an ice-cube tray.
+4. Freeze any extra in an ice-cube tray.

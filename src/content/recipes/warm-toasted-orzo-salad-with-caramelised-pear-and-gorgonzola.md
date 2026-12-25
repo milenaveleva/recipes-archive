@@ -243,8 +243,5 @@ createdAt: "2026-12-22"
 4. Wash and core the pears and cut into thin wedges or dice. Heat 1 tablespoon of the olive oil in the same pan, drizzle in the honey, then add the pear slices. Fry over higher heat for 3–4 minutes until the edges caramelise but the pears keep their shape.
 5. Toss the warm orzo with the fresh rocket in a large bowl so the leaves just wilt slightly in the heat. Season with a little freshly ground black pepper and the remaining olive oil.
 6. Divide the warm pasta salad between plates, top with the caramelised pear, crumble over the tangy, creamy gorgonzola and scatter with the toasted walnuts. Finish with a few drops of thick balsamic vinegar and serve warm or lukewarm.
-
-## Tips
-
-- Choose slightly firm ripe pears (such as Bosc or Abate) that hold their shape while frying and do not turn mushy.
-- The salty, creamy tang of the gorgonzola and the warmth of the orzo make a lovely pairing as the cheese gently melts over the pasta.
+7. Choose slightly firm ripe pears (such as Bosc or Abate) that hold their shape while frying and do not turn mushy.
+8. The salty, creamy tang of the gorgonzola and the warmth of the orzo make a lovely pairing as the cheese gently melts over the pasta.

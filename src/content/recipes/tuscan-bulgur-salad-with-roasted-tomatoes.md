@@ -276,8 +276,5 @@ createdAt: "2026-12-22"
 5. In a small bowl, whisk the remaining 3 tbsp olive oil with the white wine vinegar and season with salt and freshly ground black pepper.
 6. In a large salad bowl, combine the cooled bulgur, the roasted tomatoes with their juices, the red onion, sun-dried tomatoes, olives and rocket. Pour over the dressing and toss well.
 7. Before serving, sprinkle with the toasted pine nuts, parmesan shavings and fresh basil leaves. Excellent warm or chilled as a complete summer main.
-
-## Tips
-
-- The salad tastes even better the next day once the flavours have mingled in the fridge, so it is ideal for picnics or a packed lunch.
-- For a more filling salad, add crispy roasted chickpeas.
+8. The salad tastes even better the next day once the flavours have mingled in the fridge, so it is ideal for picnics or a packed lunch.
+9. For a more filling salad, add crispy roasted chickpeas.

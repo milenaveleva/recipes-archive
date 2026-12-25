@@ -238,8 +238,5 @@ createdAt: "2026-12-22"
 5. Pour most of the oil out of the pan, leaving only about 1 tablespoon. Add the chopped garlic and chilli and fry for half a minute until fragrant.
 6. Add the honey, fish sauce, lime juice and 2 tablespoons of water. Simmer over low heat for 1–2 minutes until the honey dissolves and the sauce thickens slightly.
 7. Arrange the crisp cod on plates, pour over the hot three-flavour chilli sauce and scatter with fresh coriander. Serve straight away with the steaming jasmine rice.
-
-## Tips
-
-- The secret of perfect crispness is drying the fish completely with kitchen paper before frying, so the cornstarch forms a thin, crisp crust.
-- The sauce rests on three pillars: sour (lime), sweet and salty (fish sauce). Taste as it simmers and adjust to your liking.
+8. The secret of perfect crispness is drying the fish completely with kitchen paper before frying, so the cornstarch forms a thin, crisp crust.
+9. The sauce rests on three pillars: sour (lime), sweet and salty (fish sauce). Taste as it simmers and adjust to your liking.

@@ -250,7 +250,4 @@ createdAt: "2026-12-22"
 1. Heat a frying pan and add the rapeseed oil. When the oil is hot, add the salmon fillets and fry them golden on both sides. Take the salmon out of the pan (it doesn't need to be cooked through) and set it aside. Add the olive oil to the pan and cook the finely chopped onion until translucent, then add the sliced garlic.
 2. Add the halved cherry tomatoes and fry for another two minutes until they soften. Stir in the tomato paste and fry for one more minute, stirring constantly. Pour in the vegetable stock and the cooking cream, season with salt and pepper, and stir into a smooth sauce.
 3. Return the salmon to the sauce and let it simmer gently until the sauce is velvety and thick and the salmon is cooked through; this takes a few minutes. Finally stir in the baby spinach and the finely chopped basil. Serve with fresh pasta or roast potatoes.
-
-## Tips
-
-- A little grated Parmesan makes the sauce even richer.
+4. A little grated Parmesan makes the sauce even richer.

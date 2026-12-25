@@ -288,8 +288,5 @@ createdAt: "2026-12-22"
 4. In a small bowl, whisk the olive oil with the lemon juice, crushed garlic, cumin, salt and freshly ground black pepper.
 5. In a large salad bowl, mix the cooled peas with the cucumber, red onion, herbs and two-thirds of the pomegranate seeds. Pour over the dressing and toss well so the flavours mingle.
 6. Divide between plates, crumble the feta over the top and scatter with the toasted walnuts and the remaining pomegranate seeds. Serve with warm whole-wheat pita as a filling main course.
-
-## Tips
-
-- Timing is everything: start tasting the peas after 20 minutes so they keep their bite and do not turn to purée.
-- For a more Persian or Levantine character, sprinkle a teaspoon of sumac or a little za'atar over the salad before serving.
+7. Timing is everything: start tasting the peas after 20 minutes so they keep their bite and do not turn to purée.
+8. For a more Persian or Levantine character, sprinkle a teaspoon of sumac or a little za'atar over the salad before serving.

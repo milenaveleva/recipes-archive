@@ -276,8 +276,5 @@ createdAt: "2026-12-22"
 6. Dip the warm, softened tortillas straight into the hot black bean sauce so it coats them generously on all sides. Sprinkle the inside with a little crumbled cheese, fold them in half or into quarters and arrange them side by side on serving plates. Spoon over extra hot bean sauce.
 7. Arrange the finely chopped red onion, the sliced ripe avocado and the fresh coriander leaves neatly over the saucy enfrijoladas.
 8. Drizzle with cool plant-based sour cream, sprinkle with the rest of the crumbled cheese and squeeze over the lime juice. Serve immediately, piping hot.
-
-## Tips
-
-- If the black bean sauce thickens too much while warming, loosen it with a little warm water or vegetable stock until perfectly silky.
-- Do not fry the corn tortillas for too long: if they dry out and turn crisp, they break easily when folded.
+9. If the black bean sauce thickens too much while warming, loosen it with a little warm water or vegetable stock until perfectly silky.
+10. Do not fry the corn tortillas for too long: if they dry out and turn crisp, they break easily when folded.

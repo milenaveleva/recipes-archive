@@ -223,7 +223,4 @@ createdAt: "2026-12-22"
 3. Toss the radicchio leaves or wedges with a little olive oil and sear them in a hot griddle pan for 1–2 minutes, so the edges caramelise slightly and lose their raw bitterness. Cut into bite-sized pieces.
 4. In a small bowl whisk the remaining olive oil with the balsamic vinegar, honey, salt and freshly ground black pepper.
 5. In a large salad bowl toss the warm barley with the grilled radicchio and the dressing. Crumble the gorgonzola on top, scatter with the toasted walnuts and serve warm or at room temperature.
-
-## Tips
-
-- Grilling gives the radicchio a sweet, smoky note that contrasts beautifully with the salty, creamy gorgonzola and the tangy balsamic.
+6. Grilling gives the radicchio a sweet, smoky note that contrasts beautifully with the salty, creamy gorgonzola and the tangy balsamic.

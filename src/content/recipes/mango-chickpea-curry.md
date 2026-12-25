@@ -300,8 +300,5 @@ createdAt: "2026-12-22"
 8. Bring to the boil, then lower the heat, cover and simmer for about 12–15 minutes, until the sauce thickens and the flavours come together. Stir in the diced fresh mango for the last 3 minutes, so it warms through but stays juicy.
 9. Take the pan off the heat and squeeze in the fresh lime juice for a lively citrus balance.
 10. Spoon the steaming brown basmati rice into deep bowls, ladle the silky mango chickpea curry over it and sprinkle generously with chopped fresh coriander. Serve with extra lime wedges.
-
-## Tips
-
-- For an even creamier texture, mash a fifth of the drained chickpeas with a fork before stirring them into the coconut sauce.
-- If you like heat, fry half a finely chopped chilli with the garlic in the spice base.
+11. For an even creamier texture, mash a fifth of the drained chickpeas with a fork before stirring them into the coconut sauce.
+12. If you like heat, fry half a finely chopped chilli with the garlic in the spice base.

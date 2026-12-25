@@ -153,7 +153,4 @@ updatedAt: "2026-12-22"
 
 1. Pulse the bananas, apple and cinnamon in a food processor until creamy but still a little chunky.
 2. Spoon into a bowl and top with the raisins and an extra dusting of cinnamon.
-
-## Tips
-
-- Other toppings that work: chopped apple or pear, fresh berries, dried wild blueberries, cranberries or chopped nuts.
+3. Other toppings that work: chopped apple or pear, fresh berries, dried wild blueberries, cranberries or chopped nuts.

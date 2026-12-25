@@ -282,7 +282,4 @@ createdAt: "2026-12-22"
 3. Meanwhile make the sauce: in a small bowl, mix the soy sauce, vegetable stock, honey and the remaining cornstarch (about 2 tablespoons). Season with a little salt and pepper and set aside.
 4. Lift the fried tofu into a bowl. In the same pan, fry the garlic, ginger and carrot for 2–3 minutes. Then add the broccoli, pepper, spring onions and frozen green beans. Stir-fry for another 2–3 minutes, then return the tofu to the pan.
 5. Stir the sauce again and pour it into the pan. Cook for 2–3 minutes, stirring constantly, until the sauce thickens. Take off the heat and season with salt and pepper to taste. Serve with brown rice or rice noodles.
-
-## Tips
-
-- Garnish with white sesame seeds and fresh coriander for a more authentic Asian flavour.
+6. Garnish with white sesame seeds and fresh coriander for a more authentic Asian flavour.

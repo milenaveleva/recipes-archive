@@ -212,7 +212,4 @@ updatedAt: "2026-12-22"
 4. Pulse the sauce with the basil in a blender or food processor a few times, leaving it chunky.
 5. Toss the zucchini noodles in a hot non-stick frying pan for 2–3 minutes until just tender.
 6. Share the noodles between two bowls, spoon the sauce over and finish with a few basil leaves.
-
-## Tips
-
-- 2 cups crushed tomatoes from a jar can replace the fresh ones and roughly halve the simmering time.
+7. 2 cups crushed tomatoes from a jar can replace the fresh ones and roughly halve the simmering time.

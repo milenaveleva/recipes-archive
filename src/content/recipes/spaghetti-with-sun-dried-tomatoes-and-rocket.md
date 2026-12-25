@@ -231,7 +231,4 @@ createdAt: "2026-11-22"
 3. In another, dry frying pan, toast the pine nuts until light brown, then set aside. Briefly scald the rocket with hot water; it loses volume and its flavour becomes milder.
 4. As soon as the pasta is ready, drain it and mix it into the tomato base. Add the prepared rocket, then season with salt and pepper to taste. Toss everything thoroughly.
 5. To serve, sprinkle with grated Parmesan and the toasted pine nuts.
-
-## Tips
-
-- For an even more intense flavour, use a little of the seasoned oil from the sun-dried tomatoes to fry the shallots.
+6. For an even more intense flavour, use a little of the seasoned oil from the sun-dried tomatoes to fry the shallots.

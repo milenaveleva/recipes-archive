@@ -222,7 +222,4 @@ createdAt: "2026-12-22"
 4. Meanwhile, make the filling: mix the quark, the cream cheese and the honey, then beat until smooth.
 5. Spread the filling over the cooled sponge. Lay the peeled bananas lengthways along the edge where you start rolling, then carefully roll up the sponge. Chill for at least 2 hours.
 6. Slice the chilled roll and serve.
-
-## Tips
-
-- You can also roll up the sponge while still warm with the help of a tea towel; it stays more flexible and will not crack when you fill it.
+7. You can also roll up the sponge while still warm with the help of a tea towel; it stays more flexible and will not crack when you fill it.

@@ -239,7 +239,4 @@ createdAt: "2026-12-22"
 4. Take the pan off the heat and blend with a stick blender until completely silky. Stir in the plant-based cooking cream, return to the heat and bring just to the boil, about 1 minute. Taste and adjust the seasoning if needed.
 5. Cut the day-old bread into 1–1.5 cm cubes. Heat the remaining olive oil in a frying pan and fry the bread cubes for a few minutes until golden and crisp.
 6. Ladle the hot soup into bowls, scatter with the crisp croutons and garnish with finely chopped fresh parsley. Serve at once.
-
-## Tips
-
-- For livelier croutons, add a pinch of smoked paprika or some crushed garlic to the pan while they fry.
+7. For livelier croutons, add a pinch of smoked paprika or some crushed garlic to the pan while they fry.

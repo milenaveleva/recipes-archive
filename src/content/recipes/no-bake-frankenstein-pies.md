@@ -243,8 +243,5 @@ createdAt: "2026-12-22"
 6. With the blender running, pour in the olive oil in a thin stream and blend until completely smooth.
 7. Pour the green cream into the pie bases, smooth the tops and freeze for at least 2 hours, until the olive oil sets and the cream is firm.
 8. Melt the dark chocolate over steam, put it into a small baking-paper cone or a bag with the corner snipped off, and draw Frankenstein faces (hair, eyes, mouth and scars) on top of the set pies. Keep in the fridge until serving.
-
-## Tips
-
-- The spinach adds no vegetable taste to the dessert, only the bright natural green colour: the honey, vanilla and the soft, sweetish cashews come through.
-- For an even silkier cream, use a high-powered blender or smoothie maker to purée the cashews and spinach.
+9. The spinach adds no vegetable taste to the dessert, only the bright natural green colour: the honey, vanilla and the soft, sweetish cashews come through.
+10. For an even silkier cream, use a high-powered blender or smoothie maker to purée the cashews and spinach.

@@ -194,7 +194,4 @@ createdAt: "2026-12-22"
 6. Using a spray bottle, spray water onto the walls of the hot oven until steam forms. Work quickly so the heat does not escape. Put the tray in immediately, close the door and bake for 2 minutes.
 7. Lower the temperature to 200 °C and bake the baguettes for 20 minutes, until dark brown and crisp.
 8. Leave the baguettes to cool on a wire rack.
-
-## Tips
-
-- The water really must be ice-cold. Put it in the fridge the night before, or chill it with ice cubes and strain before use.
+9. The water really must be ice-cold. Put it in the fridge the night before, or chill it with ice cubes and strain before use.

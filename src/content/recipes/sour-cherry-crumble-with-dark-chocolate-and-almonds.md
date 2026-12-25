@@ -215,8 +215,5 @@ createdAt: "2026-12-22"
 3. Reduce the heat to a third and stir in the chopped chocolate and the sliced almonds. As soon as the chocolate has melted, add the breadcrumbs. Mix well, then take the pan off the heat. Fill heatproof ramekins two-thirds full with the mixture.
 4. In a bowl, combine the remaining 3 tablespoons of olive oil with the honey for the crumble and the flour. Work it together with your hands until crumbly. Scatter the crumble over the cherry mixture right up to the rims. Set the ramekins on a baking tray and bake in the preheated oven for 5 minutes.
 5. Delicious warm or cold.
-
-## Tips
-
-- In season, use fresh pitted sour cherries, or even firm pears, apples or rhubarb.
-- The ideal ramekins are 8 cm across and 5 cm high.
+6. In season, use fresh pitted sour cherries, or even firm pears, apples or rhubarb.
+7. The ideal ramekins are 8 cm across and 5 cm high.

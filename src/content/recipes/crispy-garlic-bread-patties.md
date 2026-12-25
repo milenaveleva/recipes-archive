@@ -285,8 +285,5 @@ createdAt: "2026-12-22"
 6. Heat the rest of the sunflower oil in a frying pan over medium heat (about a finger deep). Add the patties, taking care not to crowd the pan.
 7. Fry the patties for 3–4 minutes on each side until golden brown and crisp, then lift them onto a tray lined with kitchen paper to soak up the excess oil.
 8. Serve the crisp patties fresh and warm with cold, creamy sour cream, alongside a fresh salad or on top of a vegetable stew.
-
-## Tips
-
-- Leftover stale rolls work just as well; adjust the amount of liquid to how dry the bread is.
-- You can also bake the patties in the oven or an air fryer at 190 °C for about 15–20 minutes: they use less oil and turn out even lighter.
+9. Leftover stale rolls work just as well; adjust the amount of liquid to how dry the bread is.
+10. You can also bake the patties in the oven or an air fryer at 190 °C for about 15–20 minutes: they use less oil and turn out even lighter.

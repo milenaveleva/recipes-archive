@@ -238,7 +238,4 @@ createdAt: "2026-12-22"
 3. Add the fruit, cheese, black olives and walnuts to the lettuce.
 4. For the dressing, put the orange juice, honey, olive oil and the avocado flesh in a bowl. Blend with a stick blender until creamy and emulsified.
 5. Drizzle the salad with the dressing, toss gently and serve straight away.
-
-## Tips
-
-- Toast the walnuts in a dry frying pan for a few minutes before serving to bring out their flavour.
+6. Toast the walnuts in a dry frying pan for a few minutes before serving to bring out their flavour.

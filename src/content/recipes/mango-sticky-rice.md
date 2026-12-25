@@ -214,8 +214,5 @@ createdAt: "2026-12-22"
 3. Gently mix the hot steamed rice with the coconut syrup in a bowl, then leave it to rest for 20 minutes so the rice soaks up the flavours.
 4. For the salted coconut sauce, bring the remaining 80 ml coconut milk to the boil with a pinch of salt. In a small bowl stir the rice flour and the water until smooth, then pour it into the coconut milk. Boil briefly until it thickens. This sauce is poured over the rice when serving.
 5. To serve, put the sticky rice on a plate next to the sliced mango and drizzle with the salted coconut sauce.
-
-## Tips
-
-- Thai sticky rice gives the most authentic result, but round-grain rice works if you can't find it.
-- Sprinkle with toasted sesame seeds or mung beans for a more authentic finish.
+6. Thai sticky rice gives the most authentic result, but round-grain rice works if you can't find it.
+7. Sprinkle with toasted sesame seeds or mung beans for a more authentic finish.

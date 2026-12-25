@@ -257,8 +257,5 @@ updatedAt: "2026-12-22"
 3. Tip the salsa into a nut-milk bag or muslin set over a bowl and squeeze gently to drain off the juice (drink it separately). Return the drained salsa to the processor.
 4. Add the cumin, paprika, chili powder, curry powder and chili flakes and pulse a few more times to mix.
 5. Spoon the salsa over the cauliflower rice and serve.
-
-## Tips
-
-- Sliced avocado makes a good addition.
-- The salsa keeps for 3–4 days in the fridge; make the cauliflower rice fresh.
+6. Sliced avocado makes a good addition.
+7. The salsa keeps for 3–4 days in the fridge; make the cauliflower rice fresh.

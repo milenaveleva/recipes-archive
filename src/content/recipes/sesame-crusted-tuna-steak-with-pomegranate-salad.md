@@ -310,8 +310,5 @@ createdAt: "2026-12-22"
 3. Meanwhile make the dressing: in a small bowl mix the olive oil, honey, water and rice vinegar. Season with salt and pepper.
 4. Sear the tuna in a frying pan or on a grill: cook each side briefly on a very hot surface for 1.5–2 minutes. The inside should stay nicely pink.
 5. Toss the salad leaves with the dressing, the radish sprouts and the pomegranate seeds. Serve with the sliced tuna, sprinkle with fresh coriander and drizzle with lemon juice.
-
-## Tips
-
-- Do not overcook the tuna or it will dry out. Aim for rare or medium-rare, with a bright pink centre.
-- About 30 % of the marinade clings to the fish; the rest is left in the dish.
+6. Do not overcook the tuna or it will dry out. Aim for rare or medium-rare, with a bright pink centre.
+7. About 30 % of the marinade clings to the fish; the rest is left in the dish.

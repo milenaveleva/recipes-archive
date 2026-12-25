@@ -221,8 +221,5 @@ createdAt: "2026-12-22"
 2. Peel the carrots and the garlic and cut the carrots into smaller pieces. Put them in the baking dish, drizzle with the sunflower oil, season with salt and toss well. Roast for 20 minutes at 190-200°C. Then pour in 50 ml water and roast for another 15-20 minutes, until the carrots are completely soft.
 3. Put the roasted vegetables into the blender together with the juices left in the dish. Add the lemon juice, the olive oil and the quark, then blend until silky smooth. Taste and add a little more salt if needed.
 4. Serve with fresh bread and garnish the top with fresh cress. It keeps for 2-3 days in the fridge.
-
-## Tips
-
-- Cut the carrots into even pieces so that they roast at the same rate.
-- For an even creamier texture, you can use a creamy quark.
+5. Cut the carrots into even pieces so that they roast at the same rate.
+6. For an even creamier texture, you can use a creamy quark.

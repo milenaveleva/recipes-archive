@@ -260,8 +260,5 @@ createdAt: "2026-11-14"
 6. **Assembling and serving the salad:** In a small bowl, whisk the remaining extra virgin olive oil with the remaining balsamic vinegar, fine salt and freshly ground black pepper until you get a glossy, silky dressing.
 7. In a spacious mixing bowl, toss the lukewarm barley with the caramelised leeks and the fresh rocket. Drizzle with the balsamic dressing and toss gently.
 8. Divide the salad among plates. Sprinkle with the toasted walnuts and garnish generously with thinly shaved Parmesan. Serve warm or lukewarm!
-
-## Tips
-
-- It is worth caramelising the leeks patiently over low heat, because that way their natural sugars come through best alongside the salty Parmesan and fresh rocket.
-- The salad is fantastic cold as next-day lunch too: the pearl barley absorbs the olive oil and balsamic flavours perfectly without getting soggy.
+9. It is worth caramelising the leeks patiently over low heat, because that way their natural sugars come through best alongside the salty Parmesan and fresh rocket.
+10. The salad is fantastic cold as next-day lunch too: the pearl barley absorbs the olive oil and balsamic flavours perfectly without getting soggy.

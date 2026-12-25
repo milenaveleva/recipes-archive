@@ -289,7 +289,4 @@ createdAt: "2026-12-22"
 6. Heat 2 tbsp oil in a frying pan and fry the tofu cubes over medium heat for 12-15 minutes until golden and crisp on all sides.
 7. Drain the cooked potatoes, add the olive oil and start mashing with an electric whisk, gradually adding the oat milk until you reach the consistency you like. Salt to taste.
 8. Serve the fried lentil tofu with the creamy mash and the cold tartare sauce. Garnish with sliced spring onion.
-
-## Tips
-
-- You can stir smoked paprika into the lentil tofu mixture for extra depth of flavour.
+9. You can stir smoked paprika into the lentil tofu mixture for extra depth of flavour.

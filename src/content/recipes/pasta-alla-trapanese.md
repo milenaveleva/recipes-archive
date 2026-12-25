@@ -228,8 +228,5 @@ createdAt: "2026-11-22"
 4. **Cook and assemble:** In the boiling water, cook the pasta for 1 minute less than the packet says, so that it stays perfectly al dente. Before draining, scoop out a small cup (about 50–80 ml) of the cooking water.
 5. Immediately tip the hot, drained pasta into a large bowl or pan and pour over the fresh, raw Sicilian tomato and almond pesto. Add a little warm cooking water and toss thoroughly, so that the sauce coats the pasta beautifully.
 6. Serve immediately in deep plates, garnished with the remaining freshly grated Parmesan and a few fresh basil leaves.
-
-## Tips
-
-- The point of the sauce is freshness: the pesto does not need to be cooked! The hot pasta and the warm cooking water warm it just enough for the flavours to develop perfectly.
-- In the Trapani region it is traditionally made with busiate or fusilli, because the almond pesto clings fantastically to the twisted shapes.
+7. The point of the sauce is freshness: the pesto does not need to be cooked! The hot pasta and the warm cooking water warm it just enough for the flavours to develop perfectly.
+8. In the Trapani region it is traditionally made with busiate or fusilli, because the almond pesto clings fantastically to the twisted shapes.

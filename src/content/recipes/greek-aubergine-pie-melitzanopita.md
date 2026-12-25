@@ -257,8 +257,5 @@ createdAt: "2026-12-22"
 4. Brush a roughly 20 × 30 cm baking dish or pie tin thinly with olive oil. Lay half of the filo sheets in the dish with the edges overhanging slightly, brushing a little olive oil between each layer.
 5. Spread the aubergine and feta filling evenly over the pastry. Fold the overhanging edges back over the filling, then cover with the remaining filo sheets, brushing each with olive oil. With a sharp knife, carefully score the top layers into portions (without cutting through to the bottom), brush the top with the last of the oil and sprinkle generously with sesame seeds.
 6. Bake at 190 °C for 35–40 minutes until the pastry is beautifully golden and crisp. Leave to rest for 10–15 minutes before slicing. Best served with a fresh Greek salad or tzatziki.
-
-## Tips
-
-- Filo sheets dry out quickly in the air, so keep the ones you are not using covered with a clean, slightly damp tea towel while you layer.
-- A handful of toasted pine nuts or roughly chopped walnuts folded into the filling adds extra texture.
+7. Filo sheets dry out quickly in the air, so keep the ones you are not using covered with a clean, slightly damp tea towel while you layer.
+8. A handful of toasted pine nuts or roughly chopped walnuts folded into the filling adds extra texture.

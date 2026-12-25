@@ -309,7 +309,4 @@ createdAt: "2026-12-22"
 4. For the dressing, mix the tahini in a small bowl with the freshly squeezed lemon juice, the crushed garlic, the remaining 2 tbsp olive oil, salt and pepper. Add 2–3 tbsp cold water and whisk to a smooth, creamy, pourable sauce.
 5. Put the washed baby spinach, the drained lentils, the roasted spiced carrots and the red onion in a large salad bowl. Toss gently.
 6. Drizzle the salad with the creamy tahini dressing, crumble the feta over the top and scatter with the toasted walnuts, the ruby pomegranate seeds and the chopped parsley and mint. Serve lukewarm or at room temperature.
-
-## Tips
-
-- Watch the lentils' cooking time closely: as soon as they are pleasantly tender (about 8–10 minutes), rinse them with cold water to stop the cooking, so they keep a perfect texture in the salad.
+7. Watch the lentils' cooking time closely: as soon as they are pleasantly tender (about 8–10 minutes), rinse them with cold water to stop the cooking, so they keep a perfect texture in the salad.

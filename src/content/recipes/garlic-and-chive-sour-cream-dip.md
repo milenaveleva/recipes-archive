@@ -157,7 +157,4 @@ createdAt: "2026-12-22"
 1. In a bowl, mix the sour cream, the crushed garlic and the chopped chives.
 2. Season with salt and mix everything together thoroughly.
 3. Chill for a short while before serving so the flavours come together.
-
-## Tips
-
-- For a milder flavour, halve the garlic cloves and remove the green germ in the middle before crushing them.
+4. For a milder flavour, halve the garlic cloves and remove the green germ in the middle before crushing them.

@@ -261,8 +261,5 @@ createdAt: "2026-12-22"
 6. Add the hot stock a ladleful at a time, as for a classic risotto. Cook over medium heat, stirring often, for 35–40 minutes until the barley is tender but still pleasantly chewy and the pumpkin has turned creamy.
 7. Take off the heat and stir in the remaining olive oil and the freshly grated parmesan until silky and creamy. Stir in the fried mushrooms, keeping a little back for the top.
 8. Spoon the warm risotto into deep plates, top with the reserved mushrooms, scatter with the toasted pumpkin seeds and add a little more parmesan to taste.
-
-## Tips
-
-- Barley cooks more slowly than risotto rice but is far richer in fibre and has a pleasant nutty flavour.
-- Some of the pumpkin deliberately breaks down into a thick, creamy sauce around the barley while the larger pieces stay whole.
+9. Barley cooks more slowly than risotto rice but is far richer in fibre and has a pleasant nutty flavour.
+10. Some of the pumpkin deliberately breaks down into a thick, creamy sauce around the barley while the larger pieces stay whole.

@@ -246,8 +246,5 @@ createdAt: "2026-12-22"
 6. Spoon some batter into the waffle iron (about 2–3 tablespoons per waffle), close and cook for 4–5 minutes until golden and crisp.
 7. Meanwhile, finely chop the dill and slice the spring onions, then stir half of the dill into the cold sour cream.
 8. Serve the hot, crisp waffles spread with the dill sour cream and sprinkled with the spring onions and the remaining dill.
-
-## Tips
-
-- Sheep's curd cheese is naturally salty, so season the batter sparingly: a pinch of salt is plenty.
-- For a spicier finish, sprinkle a little sweet or smoked paprika over the waffles before serving.
+9. Sheep's curd cheese is naturally salty, so season the batter sparingly: a pinch of salt is plenty.
+10. For a spicier finish, sprinkle a little sweet or smoked paprika over the waffles before serving.

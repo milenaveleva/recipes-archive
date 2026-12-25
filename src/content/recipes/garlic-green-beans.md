@@ -190,7 +190,4 @@ updatedAt: "2026-12-22"
 2. Warm the oil in a large pan and cook the shallot for 2–3 minutes until translucent.
 3. Add the garlic, pepper flakes and beans and toss for 2–3 minutes until the garlic crisps and the beans are tender.
 4. Season with salt, stir in the lemon juice and serve.
-
-## Tips
-
-- Use a splash of water in place of the oil for an oil-free version; the garlic will be softer.
+5. Use a splash of water in place of the oil for an oil-free version; the garlic will be softer.

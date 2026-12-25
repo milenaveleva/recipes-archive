@@ -253,7 +253,4 @@ createdAt: "2026-12-22"
 7. Spoon the rich, spiced rice filling into the hollows of the pre-baked squash halves, slightly heaped on top.
 8. Mix the remaining sour cream with 1 clove of crushed garlic and a pinch of salt, spoon it over the filling and sprinkle generously with the rest of the grated cheese.
 9. Return the tray to the 200 °C oven for 15 minutes, until the cheese is melted, golden and crisp on top. Serve hot, garnished with fresh parsley.
-
-## Tips
-
-- With Hokkaido squash the skin becomes completely edible after baking, so it needs no peeling. With butternut squash, scoop the soft flesh out of the skin as you eat.
+10. With Hokkaido squash the skin becomes completely edible after baking, so it needs no peeling. With butternut squash, scoop the soft flesh out of the skin as you eat.

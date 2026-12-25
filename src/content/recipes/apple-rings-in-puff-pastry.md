@@ -166,7 +166,4 @@ createdAt: "2026-12-22"
 6. In a small bowl, beat the egg with the ground cinnamon, then brush the tops of the apple rings generously with it.
 7. Bake in a preheated oven at 180 °C for about 25 minutes until golden brown.
 8. Drizzle the baked apple rings with honey while still warm.
-
-## Tips
-
-- Serve with a spoonful of Greek yogurt.
+9. Serve with a spoonful of Greek yogurt.

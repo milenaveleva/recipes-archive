@@ -240,8 +240,5 @@ createdAt: "2026-12-22"
 3. When the water is at a rolling boil, add the orecchiette. For the last 3 minutes of cooking, add the kale to the boiling water too, so it softens perfectly with the pasta and stays bright green. Before draining, scoop out about 150 ml of the starchy cooking water: it is the base of the silky sauce.
 4. Heat the remaining olive oil in a large, deep frying pan. Add the thinly sliced garlic and the chilli flakes and fry gently over low heat for about 1 minute, just until the garlic releases its aroma without burning. Tip in the drained hot pasta and kale, pour in the reserved cooking water and toss vigorously over high heat for 1–2 minutes until the oil and starch emulsify into a glossy sauce that coats the pasta.
 5. Take the pan off the heat and add the freshly grated Parmesan, the finely grated zest of the organic lemon, a few drops of lemon juice and freshly ground black pepper. Toss well, then divide straight away between deep plates. Scatter generously with the crisp toasted crumbs (pangrattato) and serve hot.
-
-## Tips
-
-- Starchy cooking water is the secret of creamy, silky Italian pasta sauces without cream: simmered with the hot oil it forms a natural emulsion that clings perfectly to the cupped orecchiette.
-- Lemon zest balances the earthy character of the kale, and the crisp pangrattato adds an exciting texture.
+6. Starchy cooking water is the secret of creamy, silky Italian pasta sauces without cream: simmered with the hot oil it forms a natural emulsion that clings perfectly to the cupped orecchiette.
+7. Lemon zest balances the earthy character of the kale, and the crisp pangrattato adds an exciting texture.

@@ -243,8 +243,5 @@ createdAt: "2026-11-14"
 3. Meanwhile, toast the almonds in a dry pan over medium heat for 2–3 minutes until fragrant and crunchy, then set aside to cool.
 4. Make the dressing: in a small bowl, whisk the remaining extra virgin olive oil with the Modena balsamic vinegar, honey, a pinch of salt and freshly ground black pepper until you get a silky emulsion.
 5. **Assembly:** In a large salad bowl, mix the still-warm millet with the fresh arugula and two thirds of the dressing. Pile onto plates, top with the warm roasted pear wedges, crumble over the creamy goat cheese, sprinkle with the toasted almonds and finally drizzle with the remaining balsamic dressing. Serve immediately while lukewarm.
-
-## Tips
-
-- You can also throw 1–2 sprigs of fresh thyme or rosemary onto the tray with the pears for more intense Tuscan herbiness.
-- Excellent as a lukewarm autumn dinner or as a cold office lunch the next day; the millet beautifully absorbs the flavours of the honey-balsamic dressing.
+6. You can also throw 1–2 sprigs of fresh thyme or rosemary onto the tray with the pears for more intense Tuscan herbiness.
+7. Excellent as a lukewarm autumn dinner or as a cold office lunch the next day; the millet beautifully absorbs the flavours of the honey-balsamic dressing.

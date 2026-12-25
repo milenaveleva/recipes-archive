@@ -207,7 +207,4 @@ updatedAt: "2026-12-22"
 2. Add the potatoes and broth, cover and simmer for 10 minutes until the potatoes and carrots are almost soft, then uncover and cook for 5 minutes more.
 3. Stir in the cabbage and cook for 2–3 minutes until it wilts.
 4. Take off the heat, stir through the dill and parsley and serve.
-
-## Tips
-
-- Water works in place of the broth, with a lighter flavour.
+5. Water works in place of the broth, with a lighter flavour.

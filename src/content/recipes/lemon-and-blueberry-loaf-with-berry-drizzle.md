@@ -285,7 +285,4 @@ createdAt: "2026-12-22"
 9. Leave the cake to cool completely before taking it out of the tin.
 10. Mix the lemon juice with 1 tablespoon of honey, and the berry purée with the other tablespoon of honey.
 11. Drizzle the cake first with the lemon honey, then with the berry mixture to make a pretty pattern.
-
-## Tips
-
-- If you have no fresh blueberries, use frozen ones, but do not let them thaw and coat them well in cornflour.
+12. If you have no fresh blueberries, use frozen ones, but do not let them thaw and coat them well in cornflour.

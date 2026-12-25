@@ -254,8 +254,5 @@ createdAt: "2026-12-22"
 4. Pour the 100 ml vegetable broth and the lemon juice over the mushrooms and boil for 2 minutes to loosen the tasty bits stuck to the bottom. Add the vegetable stock, bring to the boil, then simmer over low heat for 15 minutes.
 5. Meanwhile preheat the oven grill to 200 °C. Slice the baguette, lay the slices on a lined baking tray and toast for 4–5 minutes until lightly crisp.
 6. Ladle the hot soup into ovenproof bowls. Place 2 toasted baguette slices on top of each and scatter generously with the grated Emmental. Put under the grill on the top shelf for 5–7 minutes until the cheese has melted and turned golden. Serve at once, piping hot.
-
-## Tips
-
-- For the deepest flavour, brown the mushrooms over high heat without salting them at first, so they fry and caramelise instead of stewing.
-- If you have no ovenproof bowls, grill the cheese toasts on a separate tray and lay them on the hot soup when serving.
+7. For the deepest flavour, brown the mushrooms over high heat without salting them at first, so they fry and caramelise instead of stewing.
+8. If you have no ovenproof bowls, grill the cheese toasts on a separate tray and lay them on the hot soup when serving.

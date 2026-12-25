@@ -186,7 +186,4 @@ createdAt: "2026-12-22"
 3. Divide the risen dough into two equal parts and shape each into a log about 3 cm thick. Cut each log into 25 equal pieces.
 4. Roll each piece into a stick about 10 cm long and place on a baking tray lined with baking paper. Brush the tops with the second egg, beaten. Sprinkle with poppy seeds, sesame seeds or caraway if you like. Leave to rise on the tray for another 30 minutes.
 5. Bake in a preheated 175 °C fan oven for about 20 minutes until golden brown. Leave to cool on the tray.
-
-## Tips
-
-- Sprinkle the sticks with coarse salt before baking for extra crunch.
+6. Sprinkle the sticks with coarse salt before baking for extra crunch.

@@ -251,8 +251,5 @@ createdAt: "2026-12-22"
 7. Sprinkle evenly with the flaked almonds, which toast to a fragrant crunch while baking.
 8. Bake in the preheated oven for 30–35 minutes, until the cake is golden and a skewer comes out dry.
 9. Leave in the tin until warm, then drizzle the top with the 15 g honey, slice and serve.
-
-## Tips
-
-- If the peaches are very juicy, toss the slices in 1 tsp starch or a little semolina before arranging them so the cake does not go soggy.
-- Serve warm with a spoonful of cold Greek yogurt.
+10. If the peaches are very juicy, toss the slices in 1 tsp starch or a little semolina before arranging them so the cake does not go soggy.
+11. Serve warm with a spoonful of cold Greek yogurt.

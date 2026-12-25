@@ -242,7 +242,4 @@ createdAt: "2026-12-22"
 5. Mix the dressing in a small bowl: the remaining 3 tablespoons extra virgin olive oil, the freshly squeezed juice and finely grated zest of the lemon, a pinch of salt and freshly ground black pepper.
 6. In a large salad bowl, toss together the warm cooked farro, the sautéed cabbage, the rinsed cannellini beans and the sun-dried tomatoes. Pour over the lemon and olive oil dressing and mix gently.
 7. Just before serving, scatter with freshly shaved Parmesan. Serve warm or at room temperature as a filling main course.
-
-## Tips
-
-- The salad makes an excellent lunch the next day, as the farro grains soak up the lemony, seasoned dressing.
+8. The salad makes an excellent lunch the next day, as the farro grains soak up the lemony, seasoned dressing.

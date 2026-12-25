@@ -186,7 +186,4 @@ createdAt: "2026-12-22"
 
 1. Pick the parsley leaves from the stalks. Put the parsley, walnuts, peeled garlic and grated Parmesan into a food processor and blend as finely as possible.
 2. Finally add the olive oil and lemon juice. Blend again until smooth, then season with a little salt to taste.
-
-## Tips
-
-- The pesto is excellent spread on whole-grain sourdough bread or with salmon: spread a tablespoon of pesto on a salmon fillet and bake at 200 °C for 12 minutes.
+3. The pesto is excellent spread on whole-grain sourdough bread or with salmon: spread a tablespoon of pesto on a salmon fillet and bake at 200 °C for 12 minutes.

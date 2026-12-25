@@ -321,7 +321,4 @@ createdAt: "2026-12-22"
 5. While the rice cooks, heat another frying pan until very hot with the 1¾ tablespoons of olive oil and the remaining tablespoon of the 2 tablespoons. Add the remaining 2 crushed garlic cloves and the dried squid rings and tentacles. Sear over high heat for just 2–3 minutes so they stay tender. Season with salt and pepper, then toss in the roasted artichokes and capers to warm through.
 6. Take the risotto off the heat for the classic mantecatura: stir in the remaining 3½ tablespoons of olive oil and 100 g of the finely grated Parmesan. Season with salt, freshly ground black pepper and a pinch of nutmeg. Cover for 2 minutes so it becomes perfectly silky and flowing.
 7. To serve, divide the black risotto between deep plates and pile the seared squid, artichokes and capers on top. Sprinkle with fresh parsley and the remaining 20 g grated Parmesan.
-
-## Tips
-
-- The secret of tender squid is lightning-fast cooking: 2–3 minutes in a hot pan is all it needs. Overcooked, it turns rubbery.
+8. The secret of tender squid is lightning-fast cooking: 2–3 minutes in a hot pan is all it needs. Overcooked, it turns rubbery.

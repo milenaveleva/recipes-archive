@@ -264,7 +264,4 @@ createdAt: "2026-11-14"
 3. **Making the fritter mixture and frying:** Mix the grated Trappista cheese, eggs, whole-wheat flour, breadcrumbs, finely chopped fresh parsley, marjoram, salt and freshly ground black pepper into the grated celeriac. Shape the mixture into flat patties the size of a palm. If it is too soft, add a little more breadcrumbs.
 4. In a frying pan, heat sunflower oil over medium heat. Place the patties in and fry for 4-5 minutes per side until beautifully golden brown and crisp and the cheese has melted inside. Drain them on paper towels.
 5. **Serving:** Mix the plant-based sour cream with the 2 reserved cloves of crushed garlic and a pinch of salt. Serve the hot, crispy cheesy celeriac fritters immediately with the cool garlic dip.
-
-## Tips
-
-- Squeezing out the celeriac thoroughly is the key to a crispy result: the less moisture left in it, the easier it is to shape and the better the crust it gets during frying.
+6. Squeezing out the celeriac thoroughly is the key to a crispy result: the less moisture left in it, the easier it is to shape and the better the crust it gets during frying.

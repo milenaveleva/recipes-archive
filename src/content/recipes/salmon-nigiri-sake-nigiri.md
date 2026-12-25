@@ -153,7 +153,4 @@ createdAt: "2026-12-22"
 1. Cut the salmon fillet across the grain into thin slices. Make sure the fish is fresh and of top quality.
 2. Cook the rice and let it cool. Take a little (about 16 g) cooked, cooled rice in your palm and shape it into an oblong. With a finger, put a little wasabi in the centre of the salmon slice, then place the rice on the fish and press gently together into the nigiri shape.
 3. Serve the nigiri with soy sauce flavoured with wasabi and pickled ginger. The ginger cleanses the palate between bites.
-
-## Tips
-
-- Always dip the fish side of the sushi into the soy sauce, not the rice, so it does not fall apart.
+4. Always dip the fish side of the sushi into the soy sauce, not the rice, so it does not fall apart.

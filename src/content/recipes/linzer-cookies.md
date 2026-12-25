@@ -168,7 +168,4 @@ createdAt: "2026-12-22"
 2. Wrap in cling film and chill for 20 minutes. Roll it out 2 mm thick and cut out the cookies.
 3. Bake in an oven at 180°C for 6-8 minutes.
 4. Sandwich the cookies with the fruit spread.
-
-## Tips
-
-- The tray makes about 15 sandwiched cookies.
+5. The tray makes about 15 sandwiched cookies.

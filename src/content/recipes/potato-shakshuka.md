@@ -262,8 +262,5 @@ updatedAt: "2026-12-22"
 4. Add the tomatoes, water and tomato paste, bring to a simmer and cook for 5 minutes.
 5. Nestle the potatoes into the sauce, cover and cook for 5–10 minutes until they are completely tender.
 6. Scatter with parsley and cilantro and serve hot from the pan.
-
-## Tips
-
-- Orange or yellow peppers work as well as red.
-- Vegetable broth can replace the water for a deeper sauce.
+7. Orange or yellow peppers work as well as red.
+8. Vegetable broth can replace the water for a deeper sauce.

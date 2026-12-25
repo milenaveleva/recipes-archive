@@ -222,8 +222,5 @@ createdAt: "2026-12-22"
 5. Drizzle the bases with the remaining olive oil, tear over the drained mozzarella, add the smoked cheese cut into strips, sprinkle with the finely grated Parmesan and top with the fresh basil leaves.
 6. Slide the pizzas onto the hot tray and bake at 250 °C for 7–9 minutes, until golden and blistered and the cheeses have melted and browned slightly.
 7. Straight out of the oven, while still hot, use a spatula to fold each pizza in half and then in half again (wallet style). Wrap in baking paper or a napkin and serve immediately, piping hot.
-
-## Tips
-
-- Fold the pizza right out of the oven: that's when the dough is still soft and pliable and the hot cheese trapped between the layers stretches creamily.
-- In Naples the folded pizza is street food eaten by hand from a paper bag on the go, and it makes a perfect comforting dish for get-togethers too.
+8. Fold the pizza right out of the oven: that's when the dough is still soft and pliable and the hot cheese trapped between the layers stretches creamily.
+9. In Naples the folded pizza is street food eaten by hand from a paper bag on the go, and it makes a perfect comforting dish for get-togethers too.

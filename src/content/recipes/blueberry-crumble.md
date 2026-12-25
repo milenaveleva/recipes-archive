@@ -185,7 +185,4 @@ createdAt: "2026-12-22"
 3. Scatter the frozen blueberries over the base of the dish, add the cornstarch and toss together. Spread the oat mixture evenly over the top so it covers the fruit completely.
 4. Bake at 180–185 °C for 15–20 minutes, until the top is golden brown and crisp.
 5. Take it out of the oven, let it cool a little, then divide into 6 portions and serve. It is best warm.
-
-## Tips
-
-- Garnish with fresh blueberries or a spoonful of Greek yogurt when serving.
+6. Garnish with fresh blueberries or a spoonful of Greek yogurt when serving.

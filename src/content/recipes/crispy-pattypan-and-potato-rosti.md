@@ -230,7 +230,4 @@ createdAt: "2026-12-22"
 2. Add the beaten eggs and the flour and season with freshly ground black pepper. Mix the batter well.
 3. Heat the sunflower oil in a frying pan. Shape medium-sized pancakes from the mixture and fry over a medium heat for 3–4 minutes per side, until golden and crisp. Drain on kitchen paper.
 4. For the dip, mix the sour cream with the finely chopped dill, the crushed garlic and a pinch of salt to taste. Serve the hot, crisp rösti with the cold dip.
-
-## Tips
-
-- For an even crisper rösti, wrap the grated vegetables in a tea towel and squeeze them completely dry before frying.
+5. For an even crisper rösti, wrap the grated vegetables in a tea towel and squeeze them completely dry before frying.

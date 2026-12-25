@@ -165,8 +165,5 @@ updatedAt: "2026-12-22"
 
 1. Put the bananas, date, cherries, water and barley grass powder in a high-speed blender and blend until smooth.
 2. Pour into a glass and serve.
-
-## Tips
-
-- Coconut water can replace the water.
-- Double the quantities for a more filling, meal-sized smoothie.
+3. Coconut water can replace the water.
+4. Double the quantities for a more filling, meal-sized smoothie.

@@ -209,8 +209,5 @@ createdAt: "2026-12-22"
 6. Spread the lukewarm peppery potato filling in a strip along the bottom third of the pastry, fold the sides in slightly, then use the tea towel to roll the strudel up tightly.
 7. Place the strudel on the prepared tray. Whisk the egg with the sour cream, brush it generously over the top and sides of the strudel, then prick it in a few places with a fork to let the steam escape.
 8. Bake in the preheated oven for 25–30 minutes until the top is golden and crisp. Leave to rest for 10 minutes before slicing.
-
-## Tips
-
-- The soul of a Hungarian potato strudel is plenty of black pepper, which gives the creamy potato a pleasant warmth.
-- For a richer flavour, stir a little sweet paprika into the fried onion.
+9. The soul of a Hungarian potato strudel is plenty of black pepper, which gives the creamy potato a pleasant warmth.
+10. For a richer flavour, stir a little sweet paprika into the fried onion.

@@ -220,7 +220,4 @@ createdAt: "2026-12-22"
 2. Meanwhile make the pesto. In a food processor blend the pistachios, half the sprouts, half the grated Parmesan and most of the olive oil (about 6 tbsp). If it is too thick, add a little more oil. Season with salt.
 3. Heat the remaining olive oil in a frying pan, add the sliced garlic and fry until golden. Add the zucchini spaghetti and cook for a few minutes until tender but still crisp.
 4. Gently toss in the pesto and the chopped sun-dried tomatoes, then season with pepper. Serve sprinkled with the remaining grated Parmesan and the fresh sprouts.
-
-## Tips
-
-- For an even creamier pesto, add a little fresh basil.
+5. For an even creamier pesto, add a little fresh basil.

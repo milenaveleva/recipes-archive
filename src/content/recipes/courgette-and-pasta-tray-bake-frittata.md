@@ -246,7 +246,4 @@ createdAt: "2026-11-22"
 4. **Assembly and baking:** In a large bowl, beat the eggs, then stir in the grated courgette, the onion and the parsley. Season the mixture with chilli flakes, sweet paprika, salt and pepper.
 5. Drain the cooked pasta, rinse it with cold water, drain it thoroughly, then add it to the egg and vegetable mixture. Toss thoroughly and pour into the prepared tray.
 6. Cut the tomatoes into thicker slices and arrange them on top of the frittata. Bake at 170-180 °C for about 25-30 minutes, until the egg has set and the top is golden brown. Serve with basil pesto if you like.
-
-## Tips
-
-- The frittata is excellent cold too, so it is perfect as lunch the next day.
+7. The frittata is excellent cold too, so it is perfect as lunch the next day.

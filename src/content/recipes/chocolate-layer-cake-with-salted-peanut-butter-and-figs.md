@@ -339,7 +339,4 @@ createdAt: "2026-12-22"
 6. Chop the chocolate. Heat 100 ml of the cream (do not boil), pour it over the chocolate, wait 30 seconds, then stir until smooth. Chill until set. Once set, beat in 3½ tbsp olive oil, then fold in the remaining 60 ml cream, whipped.
 7. For the peanut layer, beat 3 tbsp olive oil with the 40 g honey and half of the 36 g honey. Add the cinnamon, sea salt and mascarpone and beat briefly until smooth. Mix in the peanut butter.
 8. Cut the sponge in half horizontally. Spread the bottom layer with the fig spread, then with the chocolate cream. Put the second sponge layer on top, spread with the peanut cream and finish with the meringue layer. Chill for at least 2 hours. To serve, decorate with fresh fig wedges and sage leaves and drizzle with the remaining honey.
-
-## Tips
-
-- The meringue layer is best when crisp outside and still a little chewy inside.
+9. The meringue layer is best when crisp outside and still a little chewy inside.

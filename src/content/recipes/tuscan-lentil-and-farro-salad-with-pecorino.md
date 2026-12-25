@@ -259,8 +259,5 @@ createdAt: "2026-12-22"
 6. In a large mixing bowl, toss the lukewarm farro and lentils with the sun-dried tomato strips and the fresh rocket.
 7. Drizzle with the lemon-garlic dressing and toss well so it coats everything evenly.
 8. Divide the salad between deep plates, scatter with the toasted pine nuts and top with the freshly shaved pecorino.
-
-## Tips
-
-- Cook the lentils and farro together in boiling salted water: their cooking times are the same (about 20–25 minutes), so both keep a perfect texture.
-- This hearty salad is good lukewarm or cold. If you make it ahead, add the rocket and cheese just before eating so the leaves stay crisp.
+9. Cook the lentils and farro together in boiling salted water: their cooking times are the same (about 20–25 minutes), so both keep a perfect texture.
+10. This hearty salad is good lukewarm or cold. If you make it ahead, add the rocket and cheese just before eating so the leaves stay crisp.

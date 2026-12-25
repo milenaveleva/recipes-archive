@@ -235,8 +235,5 @@ createdAt: "2026-12-22"
 5. Add the green beans and the white parts of the spring onions to the same hot pan. Stir-fry, tossing, for 3–4 minutes so they stay crunchy. Add the crushed garlic for the last half minute, taking care not to burn it.
 6. Return the fried tofu to the vegetables, pour over the peanut sauce and toss quickly for 1 minute until the sauce coats everything nicely.
 7. Take off the heat and scatter with the sliced spring onion greens and roughly chopped unsalted peanuts. Serve hot on its own or with brown jasmine rice.
-
-## Tips
-
-- For extra-crisp tofu, toss the cubes in 1 teaspoon of cornflour before frying.
-- Leftovers keep well in an airtight container in the fridge; they are good the next day cold or reheated in a frying pan.
+8. For extra-crisp tofu, toss the cubes in 1 teaspoon of cornflour before frying.
+9. Leftovers keep well in an airtight container in the fridge; they are good the next day cold or reheated in a frying pan.

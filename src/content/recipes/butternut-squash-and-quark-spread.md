@@ -208,7 +208,4 @@ createdAt: "2026-12-22"
 3. Peel the squash, cut it into roughly 2 cm cubes and put it in a bowl. Drizzle with 2 tbsp olive oil, add 3 pinches of salt and 2 pinches of freshly ground pepper, and toss well. Spread the squash in a single layer on a baking tray and roast in the hot oven for 30 minutes. Tip the roasted squash into a bowl and leave to cool.
 4. Blend the cooled squash with the remaining olive oil, then stir in the quark and the finely chopped coriander. Season with salt and pepper to taste and chill in the fridge.
 5. Before serving, sprinkle the spread with the toasted pumpkin seeds and serve with fresh sourdough bread.
-
-## Tips
-
-- You will need a stick blender.
+6. You will need a stick blender.

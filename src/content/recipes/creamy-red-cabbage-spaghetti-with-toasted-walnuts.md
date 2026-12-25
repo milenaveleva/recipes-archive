@@ -227,8 +227,5 @@ createdAt: "2026-12-22"
 4. Bring a large pot of salted water to the boil and cook the spaghetti al dente according to the packet. Before draining, scoop out a mug of the pasta water.
 5. Tip the hot spaghetti straight into the pan with the red cabbage sauce. Toss over low heat, add half of the finely grated Parmesan and, if needed, a few tablespoons of pasta water to make it silky.
 6. Divide between deep plates and top with the toasted walnuts, the remaining Parmesan, finely grated lemon zest and a little freshly ground black pepper.
-
-## Tips
-
-- The lemon juice is key: it balances the natural sweetness of the cabbage and keeps the sauce a brilliant purple.
-- For an even creamier texture, stir 1–2 tablespoons of ricotta into the sauce with the Parmesan.
+7. The lemon juice is key: it balances the natural sweetness of the cabbage and keeps the sauce a brilliant purple.
+8. For an even creamier texture, stir 1–2 tablespoons of ricotta into the sauce with the Parmesan.

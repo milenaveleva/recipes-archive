@@ -274,7 +274,4 @@ createdAt: "2026-12-22"
 5. Immediately pour in the passata and the warm vegetable broth, then add the rinsed brown rice. Return to the heat, season with salt, bring to the boil, then cover and simmer gently for 30–35 minutes, until the rice and vegetables are tender and the rice has thickened the soup to a silky consistency.
 6. Taste and adjust with a little more salt or pepper; if the tomatoes are sharp, soften the flavour with a touch of honey.
 7. Ladle the hot soup into deep bowls, scatter generously with freshly chopped parsley and serve with a spoonful of cold plant-based sour cream.
-
-## Tips
-
-- Any vegetables left over in the fridge, such as kohlrabi or green peas, suit the Hungarian tomato base.
+8. Any vegetables left over in the fridge, such as kohlrabi or green peas, suit the Hungarian tomato base.

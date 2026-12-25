@@ -308,7 +308,4 @@ createdAt: "2026-11-14"
 4. Pour in about 900 ml of water (or vegetable broth), salt and sprinkle with freshly ground black pepper. Bring to the boil, then turn the heat to low, cover the pot and simmer for 35-40 minutes (brown basmati takes longer than white; add a little more water if it gets dry) until the lentils are creamy-soft and the rice has absorbed the spiced liquid. Stir occasionally so it does not stick.
 5. When the rice and lentils are tender, add the frozen green peas, the fresh baby spinach and the garam masala. Gently fold together, cover again and leave on the heat for another 2-3 minutes until the spinach leaves wilt slightly and the peas warm through. Taste and, if needed, adjust the seasoning with a little salt.
 6. **Serving:** Take the pot off the heat and serve the warm, creamy khichdi in deep bowls. Sprinkle generously with fresh chopped cilantro and drizzle with freshly squeezed lemon juice. A spoon of cooling plain yogurt or crispy Indian papadum goes excellently with it.
-
-## Tips
-
-- The texture of the khichdi can be adjusted to taste: if you want a softer, creamier, risotto-like one-pot, add another 100-150 ml of hot water or broth at the end of cooking. By the next day the rice and lentils thicken further, so when reheating it is worth loosening with a little water.
+7. The texture of the khichdi can be adjusted to taste: if you want a softer, creamier, risotto-like one-pot, add another 100-150 ml of hot water or broth at the end of cooking. By the next day the rice and lentils thicken further, so when reheating it is worth loosening with a little water.

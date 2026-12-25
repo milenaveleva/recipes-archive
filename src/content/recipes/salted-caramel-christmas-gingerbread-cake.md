@@ -285,7 +285,4 @@ createdAt: "2026-12-22"
 4. Spread the cooled gingerbread layers with the mascarpone cream, stack them, and spread a thin layer around the outside as well. Chill the cake for a few hours so the layers soften, the cream sets and the flavours come together.
 5. For the caramel, heat the remaining 400 ml of plant-based whipping cream until it just starts to boil, then take it off the heat. Cook the honey in a pan, stirring, until it turns a light caramel colour, then take it off the heat and add the hot cream and the salt and stir (the caramel firms up a little from the hot cream but melts again as it cooks). Return it to the heat and cook for 10-15 minutes, stirring constantly, until thick but still pourable.
 6. Let the caramel cool to room temperature. Take the chilled cake out of the fridge and pour the cooled salted caramel over it. Return it to the fridge for a little while so the caramel sets.
-
-## Tips
-
-- The gingerbread dough lines follow the Kifli Séf gingerbread recipe that the original points to.
+7. The gingerbread dough lines follow the Kifli Séf gingerbread recipe that the original points to.

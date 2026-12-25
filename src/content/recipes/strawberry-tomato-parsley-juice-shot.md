@@ -174,8 +174,5 @@ updatedAt: "2026-12-22"
 1. Hull the strawberries if they are fresh.
 2. Feed the strawberries, tomato, lemon, parsley, lettuce and celery through a juicer in that order.
 3. Pour into a small glass and drink straight away.
-
-## Tips
-
-- ¼ cup cherry tomatoes can replace the half tomato.
-- Butter lettuce works as well as green leaf.
+4. ¼ cup cherry tomatoes can replace the half tomato.
+5. Butter lettuce works as well as green leaf.

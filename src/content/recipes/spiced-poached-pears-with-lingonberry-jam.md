@@ -180,7 +180,4 @@ createdAt: "2026-12-22"
 1. Peel the pears, halve them lengthways and scoop out the cores with a teaspoon.
 2. In a deep frying pan over medium heat, warm the honey with 80 ml water until it turns a light amber. Carefully pour in the 400 ml water and the lemon juice.
 3. Add the cinnamon stick, star anise and the prepared pears. Turn the heat down and poach the pears for 5–10 minutes until half soft (this depends on the variety and ripeness). Take off the heat and leave the pears in the spiced syrup for another 3–5 minutes. Serve each with a teaspoon of lingonberry jam and a spoonful of the syrup.
-
-## Tips
-
-- Use firm pears so they hold their shape while poaching.
+4. Use firm pears so they hold their shape while poaching.

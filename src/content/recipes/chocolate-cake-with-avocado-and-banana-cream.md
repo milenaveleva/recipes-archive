@@ -240,7 +240,4 @@ createdAt: "2026-12-22"
 4. While the sponge cools, make the chocolate cream: in the food processor, blend the remaining 300 g banana, the peeled avocados, the remaining 30 g cocoa powder and 20 g honey until completely smooth.
 5. Spread the cream evenly over the cooled sponge. Chill the cake for at least 2 hours so the flavours meld and the cream sets.
 6. To serve, decorate with fresh strawberry slices.
-
-## Tips
-
-- Use the ripest bananas and avocados you can find: they give the cake its natural sweetness and creaminess.
+7. Use the ripest bananas and avocados you can find: they give the cake its natural sweetness and creaminess.

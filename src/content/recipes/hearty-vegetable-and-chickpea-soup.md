@@ -279,9 +279,6 @@ createdAt: "2026-12-22"
 4. Add the swede and simmer for 5 minutes, then add the potatoes, carrot and pumpkin and cook for 10 minutes more.
 5. Stir in the eggplant, cabbage, red pepper and chickpeas and simmer for about 5 minutes.
 6. Finally add the silverbeet and parsley, simmer for 2 minutes and season with salt.
-
-## Tips
-
-- Parsnip, turnip, spinach, kale or zucchini can stand in for some of the vegetables.
-- Chilli, paprika, cumin, turmeric or garam masala give it a different character; a dash of soy sauce can do the job of the salt.
-- It freezes well in portions.
+7. Parsnip, turnip, spinach, kale or zucchini can stand in for some of the vegetables.
+8. Chilli, paprika, cumin, turmeric or garam masala give it a different character; a dash of soy sauce can do the job of the salt.
+9. It freezes well in portions.

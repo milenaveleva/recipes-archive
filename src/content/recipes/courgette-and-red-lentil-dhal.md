@@ -309,8 +309,5 @@ createdAt: "2026-12-22"
 4. Sprinkle over the turmeric, ground cumin and garam masala. Fry the spices for 30 seconds, stirring constantly, so they release their full aroma.
 5. Add the rinsed lentils, diced courgette, canned tomatoes and coconut milk. Pour in about 200 ml of water, season with salt and mix well. Bring to the boil, then turn the heat down low, cover and simmer for 15–18 minutes, until the lentils and courgette are tender and the sauce has thickened creamily.
 6. Taste the dhal and adjust the salt if needed. Divide the steaming brown basmati rice between plates, ladle over a generous portion of creamy courgette dhal, then top with freshly chopped coriander and a sprinkle of fresh lime juice.
-
-## Tips
-
-- To make it even heartier, toss in a handful of fresh baby spinach for the last 2 minutes of cooking.
-- The flavours of the dhal deepen by the next day: it keeps for 3–4 days in a closed box in the fridge, and a little water or coconut milk brings back its creamy texture when reheating.
+7. To make it even heartier, toss in a handful of fresh baby spinach for the last 2 minutes of cooking.
+8. The flavours of the dhal deepen by the next day: it keeps for 3–4 days in a closed box in the fridge, and a little water or coconut milk brings back its creamy texture when reheating.

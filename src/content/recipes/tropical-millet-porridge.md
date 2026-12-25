@@ -213,7 +213,4 @@ createdAt: "2026-12-22"
 2. Pour in the boiling water, add the salt, cover and cook on the lowest heat for 15–20 minutes, until the water is mostly absorbed and the grains are tender. Leave to stand, covered, for 5 minutes.
 3. Stir in the soy milk until creamy, adding a little more if needed, then mix in the coconut and cinnamon.
 4. Divide between two bowls, top with banana and strawberries and drizzle with honey.
-
-## Tips
-
-- To get ahead, cook the millet the night before and keep it in the fridge; in the morning break it up with a fork, add the milk and warm it in the microwave before adding the toppings.
+5. To get ahead, cook the millet the night before and keep it in the fridge; in the morning break it up with a fork, add the milk and warm it in the microwave before adding the toppings.

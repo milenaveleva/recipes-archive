@@ -197,7 +197,4 @@ createdAt: "2026-12-22"
 3. Cook the mixture for a few minutes until the excess moisture evaporates and it reaches the creamy texture you want. If it seems too dry, add a little plant milk or plant-based cream.
 4. Just before serving, stir in the ground black pepper and the black salt (kala namak). Add the black salt only at the end so it keeps its characteristic eggy aroma.
 5. Serve with fresh vegetables and crusty whole-wheat bread.
-
-## Tips
-
-- The sulphurous aroma of black salt (kala namak) gives the scramble its real eggy flavour, so don't leave it out.
+6. The sulphurous aroma of black salt (kala namak) gives the scramble its real eggy flavour, so don't leave it out.

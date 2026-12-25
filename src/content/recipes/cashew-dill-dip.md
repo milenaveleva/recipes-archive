@@ -174,7 +174,4 @@ createdAt: "2026-12-22"
 1. Put all the ingredients into a blender.
 2. Start on low to break up the cashews, then raise the speed step by step to medium-high and blend for 1–2 minutes until the dip is completely smooth.
 3. Serve with raw vegetables or crackers, or spoon it over grain bowls, pasta or baked tofu.
-
-## Tips
-
-- Garnish with a little extra chopped dill and finely diced cucumber.
+4. Garnish with a little extra chopped dill and finely diced cucumber.

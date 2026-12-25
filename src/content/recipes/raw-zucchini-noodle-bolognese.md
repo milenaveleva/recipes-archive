@@ -272,7 +272,4 @@ updatedAt: "2026-12-22"
 2. Set aside 1 cup (70 g) of the mushrooms. Put everything else except the noodles in a food processor and process into a thick, chunky sauce.
 3. Slice the reserved mushrooms and stir them through the sauce.
 4. Pile the sauce generously over the noodles and serve.
-
-## Tips
-
-- Cucumber noodles work in place of zucchini.
+5. Cucumber noodles work in place of zucchini.

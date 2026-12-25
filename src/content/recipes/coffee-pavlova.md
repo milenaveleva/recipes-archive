@@ -195,7 +195,4 @@ createdAt: "2026-12-22"
 3. Add a pinch of salt to the egg whites and whisk to stiff peaks. Whisking constantly on high speed, add the coffee honey a spoonful at a time (work each spoonful in well), then mix in the starch and the vinegar.
 4. Pile the meringue into the circle on the baking paper. Put the tray on the bottom shelf of the oven and immediately lower the temperature to 150 °C. Bake for 1 hour. The pavlova should be crisp outside and soft inside. Turn the oven off and leave the pavlova to cool completely with the door closed. The surface may crack as it cools; this is completely normal.
 5. Whip the cream. Top the cooled meringue with the whipped cream, dust with cocoa and decorate with fruit if you like. Serve straight away so the meringue does not soften from the cream.
-
-## Tips
-
-- Pomegranate seeds go beautifully with it and add freshness to this light cake.
+6. Pomegranate seeds go beautifully with it and add freshness to this light cake.

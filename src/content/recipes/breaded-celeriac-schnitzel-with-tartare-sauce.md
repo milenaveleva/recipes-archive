@@ -246,8 +246,5 @@ createdAt: "2026-12-22"
 5. Heat the sunflower oil in a frying pan to a medium heat. Fry the breaded celeriac for 3–4 minutes per side until evenly golden and crisp. Drain off the excess fat on kitchen paper.
 6. In a small bowl, stir the plant-based sour cream, Greek yogurt, mustard and fresh lemon juice until smooth. Season to taste with a pinch of salt and ground black pepper.
 7. Serve the hot, crisp breaded celeriac with the homemade tartare sauce, alongside parsley potatoes or steamed brown rice.
-
-## Tips
-
-- Par-boiling is the key to perfect breaded celeriac: without it the coating would burn before the thick slices were tender.
-- Stir a little finely chopped fresh parsley or chives into the tartare sauce for extra freshness.
+8. Par-boiling is the key to perfect breaded celeriac: without it the coating would burn before the thick slices were tender.
+9. Stir a little finely chopped fresh parsley or chives into the tartare sauce for extra freshness.

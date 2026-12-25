@@ -177,8 +177,5 @@ createdAt: "2026-12-22"
 2. In a pan, mix 500 ml water, the honey and the lemon zest, and bring to the boil over a medium heat. Simmer until syrupy, then add the sliced ginger.
 3. Cook for another 2 minutes, then leave the ginger syrup to cool to room temperature and strain it.
 4. For each glass, pour 5 tablespoons of ginger syrup and 2 tablespoons of lemon juice into a 300 ml glass. Add a few ice cubes, then top up with 200 ml chilled sparkling mineral water. Stir well.
-
-## Tips
-
-- For a prettier glass, add lemon slices and a few slices of fresh ginger.
-- Strained, the ginger syrup keeps for longer in a sealed jar in the fridge.
+5. For a prettier glass, add lemon slices and a few slices of fresh ginger.
+6. Strained, the ginger syrup keeps for longer in a sealed jar in the fridge.

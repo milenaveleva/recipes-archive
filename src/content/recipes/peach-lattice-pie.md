@@ -255,8 +255,5 @@ createdAt: "2026-12-22"
 5. Roll out the remaining third of the dough, cut it into strips about 1.5 cm wide and weave them into a lattice over the pie. Brush the lattice with the reserved egg white (or the second egg, beaten) for a golden colour.
 6. Bake in an oven preheated to 180 °C (top and bottom heat) for 35–40 minutes, until the lattice is golden and the peach filling gently bubbles.
 7. Let the pie cool completely in the tin so the fruit filling sets and slices cleanly.
-
-## Tips
-
-- If the peaches are very juicy, sprinkle 1–2 tbsp of ground whole-wheat biscuits or semolina over the base as well as the starch.
-- Serve lukewarm with a spoonful of plant-based whipped cream for a summery dessert.
+8. If the peaches are very juicy, sprinkle 1–2 tbsp of ground whole-wheat biscuits or semolina over the base as well as the starch.
+9. Serve lukewarm with a spoonful of plant-based whipped cream for a summery dessert.

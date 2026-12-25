@@ -136,7 +136,4 @@ createdAt: "2026-12-22"
 1. Put all the ingredients in a blender and blend until smooth.
 2. Pour the mixture into ice-lolly moulds and freeze for at least 4 hours.
 3. Before serving, leave the lollies at room temperature for a moment, or hold the moulds briefly under lukewarm running water, so they slide out easily.
-
-## Tips
-
-- For a sweeter lolly, blend in a little honey.
+4. For a sweeter lolly, blend in a little honey.

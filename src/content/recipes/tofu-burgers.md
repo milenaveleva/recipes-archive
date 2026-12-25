@@ -227,8 +227,5 @@ createdAt: "2026-12-22"
 4. Pulse until the mixture clumps into a thick, dough-like mass. If it is too tacky to shape, leave it for 2–3 minutes to firm up.
 5. Split it into four and press each portion firmly into a patty about 1 cm thick and 8–10 cm across.
 6. To pan-fry, warm the oil in a non-stick frying pan over a medium heat and cook the patties for 5–7 minutes a side until a golden crust forms, turning the heat down if they colour too quickly. To grill, oil the grates and cook for 7–10 minutes a side until marked.
-
-## Tips
-
-- The patties can be shaped a day ahead and kept in the fridge between sheets of baking paper.
-- Serve in buns with your favourite barbecue or teriyaki sauce.
+7. The patties can be shaped a day ahead and kept in the fridge between sheets of baking paper.
+8. Serve in buns with your favourite barbecue or teriyaki sauce.

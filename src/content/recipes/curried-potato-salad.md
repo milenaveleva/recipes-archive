@@ -227,7 +227,4 @@ updatedAt: "2026-12-22"
 3. Toss the cold potatoes, peas, green onions and cilantro together in a large bowl.
 4. Whisk the curry powder, garlic powder, lemon juice, salt and tahini, adding the water gradually until the dressing is smooth and pourable.
 5. Pour the dressing over the salad and toss to coat. Serve straight away or keep chilled.
-
-## Tips
-
-- For a fat-free version, skip the tahini and the water.
+6. For a fat-free version, skip the tahini and the water.

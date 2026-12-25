@@ -121,7 +121,4 @@ updatedAt: "2026-12-22"
 
 1. Stir the juice and spirulina together in a jug until no streaks remain.
 2. Pour into popsicle moulds, add the lids or sticks and freeze until solid, at least 4 hours.
-
-## Tips
-
-- Pineapple juice works too. Choose a juice that is 100% fruit with nothing added.
+3. Pineapple juice works too. Choose a juice that is 100% fruit with nothing added.

@@ -228,7 +228,4 @@ createdAt: "2026-12-22"
 6. Bake for 9–10 minutes, until the tops feel dry and set; they firm up further as they cool. Slide the paper onto a wire rack and let them cool completely.
 7. Melt the chocolate in a heatproof bowl over a pan of barely simmering water, or in short bursts in the microwave, then stir in the remaining peppermint extract and let it cool slightly.
 8. Dip the top of each cookie in the chocolate, set them on a lined tray and chill in the freezer for at least 15 minutes until the coating hardens.
-
-## Tips
-
-- Keep the cookies in the fridge.
+9. Keep the cookies in the fridge.

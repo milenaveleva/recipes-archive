@@ -221,7 +221,4 @@ createdAt: "2026-11-14"
 3. Add the warm grilled peaches and the sliced sun-dried tomatoes.
 4. Take the burrata out of its liquid, tear it into smaller pieces and place it on the plate on top of the warm peaches so it melts slightly from the heat.
 5. Finally garnish with fresh basil leaves, season with a pinch of salt and ground black pepper, and drizzle with the remaining olive oil and balsamic glaze. Serve immediately.
-
-## Tips
-
-- Take the burrata out of the fridge 15–20 minutes before serving so it reaches the perfect creamy texture at room temperature!
+6. Take the burrata out of the fridge 15–20 minutes before serving so it reaches the perfect creamy texture at room temperature!

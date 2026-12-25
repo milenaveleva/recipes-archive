@@ -261,7 +261,4 @@ createdAt: "2026-12-22"
 4. Halve the cherry tomatoes, cut the sun-dried tomatoes into strips, cut the marinated artichokes into bite-sized pieces and halve the olives. If you use mini mozzarella balls, drain them (or dice the mozzarella).
 5. Add the cooled orzo to the dressing in the bowl, then fold in the prepared vegetables, the artichokes, the olives and the mozzarella.
 6. Just before serving, gently fold in the fresh rocket and torn basil leaves, then sprinkle with the toasted pine nuts. Serve fresh, at room temperature or lightly chilled.
-
-## Tips
-
-- The salad can be made ahead, but add the fresh rocket and the toasted pine nuts only just before serving so they stay crisp.
+7. The salad can be made ahead, but add the fresh rocket and the toasted pine nuts only just before serving so they stay crisp.

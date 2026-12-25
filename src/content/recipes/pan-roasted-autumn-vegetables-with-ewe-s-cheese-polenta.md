@@ -308,8 +308,5 @@ createdAt: "2026-12-22"
 6. Take it off the heat and stir in the olive oil, the sour cream and two-thirds of the crumbled ewe's cheese. Stir until smooth and silky.
 7. Toast the pumpkin seeds in a dry frying pan for 2–3 minutes until golden, then set aside to cool.
 8. Spoon the warm, creamy ewe's cheese polenta into deep plates. Pile the juicy roasted autumn vegetables and mushrooms on top. Sprinkle with the remaining crumbled ewe's cheese, the crunchy pumpkin seeds and freshly chopped parsley.
-
-## Tips
-
-- Ewe's cheese is naturally salty and full-flavoured, so salt the polenta cooking water sparingly.
-- For an even creamier polenta, replace half of the cooking water with unsweetened oat milk.
+9. Ewe's cheese is naturally salty and full-flavoured, so salt the polenta cooking water sparingly.
+10. For an even creamier polenta, replace half of the cooking water with unsweetened oat milk.

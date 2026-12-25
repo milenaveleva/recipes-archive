@@ -219,7 +219,4 @@ createdAt: "2026-12-22"
 2. Lay the sliced Camembert on the toasts, then put them in the oven briefly until the cheese melts nicely.
 3. Once out of the oven, gently spread the melted cheese over the bread with a fork. Slice the avocados and drizzle straight away with the lemon juice so they do not brown. Pile the avocado slices and the sliced strawberries on the cheese toasts.
 4. Finally, season lightly with salt, sprinkle with black sesame seeds and roughly crushed pink peppercorns, and garnish with fresh chopped basil.
-
-## Tips
-
-- Crack the pink peppercorns in a mortar or with the flat of a knife just before serving to release their aroma.
+5. Crack the pink peppercorns in a mortar or with the flat of a knife just before serving to release their aroma.

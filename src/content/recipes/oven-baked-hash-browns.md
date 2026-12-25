@@ -197,7 +197,4 @@ updatedAt: "2026-12-22"
 4. Scoop ¼-cup portions onto the sheet and press each into a patty about 1 cm thick.
 5. Bake for 10 minutes, flip carefully with a thin spatula and bake for another 15–20 minutes until tender inside and crisp outside.
 6. Scatter with chives and serve hot with ketchup.
-
-## Tips
-
-- Hot sauce is a good alternative to ketchup.
+7. Hot sauce is a good alternative to ketchup.

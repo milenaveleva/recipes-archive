@@ -213,7 +213,4 @@ createdAt: "2026-12-22"
 2. Hard-boil the eggs (about 7–9 minutes, depending on size). Once cool, peel and dice them.
 3. Wash the radishes and slice them into thin rounds. In a bowl, mix them with the peas, the eggs, the lemon juice and the Greek yogurt.
 4. Season with salt and pepper. Finally fold in the finely chopped wild garlic and sprinkle with fresh radish sprouts to serve.
-
-## Tips
-
-- When wild garlic is out of season, use chives or spring onions instead.
+5. When wild garlic is out of season, use chives or spring onions instead.

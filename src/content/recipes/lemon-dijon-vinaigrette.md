@@ -161,7 +161,4 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Put the olive oil, lemon juice, mustard, honey, salt and pepper in a jar, close it and shake hard until creamy (or whisk it in a bowl).
-
-## Tips
-
-- It keeps in the fridge for up to a week; shake again before using.
+2. It keeps in the fridge for up to a week; shake again before using.

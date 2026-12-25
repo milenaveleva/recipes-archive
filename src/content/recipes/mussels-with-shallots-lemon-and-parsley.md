@@ -221,10 +221,7 @@ createdAt: "2026-12-22"
 3. Add the rinsed mussels and stir for half a minute. Pour in the broth and 1½ tablespoons of the lemon juice, add 2 pinches of pepper, cover and steam for 3 minutes.
 4. Remove the lid, add 50 ml hot water, stir, cover again and steam for another 2 minutes. Take off the heat and discard any mussels that have not opened. Add the remaining lemon juice and salt if needed. Stir in the remaining olive oil and the chopped parsley and toss well.
 5. Serve with bread and a lemon wedge.
-
-## Tips
-
-- Fresh mussels should be closed, not dried out, and cooked within 3 days of leaving the farm, or the same day if eaten raw. Scrub them thoroughly with a brush, and after cooking throw away any that have not opened.
-- If a mussel is slightly open, hold it in the fingers of one hand and tap it firmly with the other. If it is fresh and alive, it will close.
-- If you don't buy pre-cleaned mussels, pull the beard off each one by hand; it usually sticks out between the shells. Only then soak them in ice-cold water, changing the water several times.
-- Soak the cleaned mussels in cold water for a few minutes so they release any sand.
+6. Fresh mussels should be closed, not dried out, and cooked within 3 days of leaving the farm, or the same day if eaten raw. Scrub them thoroughly with a brush, and after cooking throw away any that have not opened.
+7. If a mussel is slightly open, hold it in the fingers of one hand and tap it firmly with the other. If it is fresh and alive, it will close.
+8. If you don't buy pre-cleaned mussels, pull the beard off each one by hand; it usually sticks out between the shells. Only then soak them in ice-cold water, changing the water several times.
+9. Soak the cleaned mussels in cold water for a few minutes so they release any sand.

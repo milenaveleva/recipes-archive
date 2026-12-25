@@ -185,7 +185,4 @@ createdAt: "2026-12-22"
 1. Preheat the oven to 180 °C and line a small baking tin (about 25 × 30 cm) with baking paper.
 2. In a large bowl, thoroughly mix the oats, honey, olive oil, vanilla extract, peanut butter, dried cranberries and a pinch of salt. Press the mixture firmly into the tin, first with your palm and then with the bottom of a glass, so no air pockets remain and the bars do not crumble when cut.
 3. Bake at 170–180 °C for about 20–25 minutes until golden brown. Lift out of the tin, let it cool for at least 35 minutes, then cut into rectangular bars with a sharp knife (a bread knife works best).
-
-## Tips
-
-- For crunchier bars, add a few chopped walnuts or pumpkin seeds to the mixture.
+4. For crunchier bars, add a few chopped walnuts or pumpkin seeds to the mixture.

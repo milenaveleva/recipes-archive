@@ -219,7 +219,4 @@ createdAt: "2026-12-22"
 4. Tear the drained mozzarella over it, crumble on the gorgonzola, then sprinkle generously with the grated parmesan.
 5. Put the pizza into the hot oven and bake for 12-15 minutes, until the cheese is golden and bubbling and the edges of the crust are crisp.
 6. Take it out, drizzle with the remaining olive oil, scatter with fresh basil leaves, slice and serve hot.
-
-## Tips
-
-- For more character, drizzle a few drops of good acacia honey or balsamic glaze over the hot pizza.
+7. For more character, drizzle a few drops of good acacia honey or balsamic glaze over the hot pizza.

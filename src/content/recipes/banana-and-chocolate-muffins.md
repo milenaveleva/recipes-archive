@@ -222,7 +222,4 @@ createdAt: "2026-12-22"
 4. Chop the white chocolate into small pieces and gently fold it into the batter. Take care not to overmix.
 5. Divide the batter between the prepared moulds and put them in the hot oven. Bake at 175-180 °C for about 30-35 minutes.
 6. Take the muffins out of the oven and leave them to cool in the moulds for 10 minutes. Then remove them and let them rest for about an hour before serving.
-
-## Tips
-
-- Use the ripest, brown-speckled bananas you can find, as they give the muffins the best flavour and texture.
+7. Use the ripest, brown-speckled bananas you can find, as they give the muffins the best flavour and texture.

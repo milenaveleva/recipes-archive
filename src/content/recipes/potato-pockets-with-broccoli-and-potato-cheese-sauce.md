@@ -304,7 +304,4 @@ updatedAt: "2026-12-22"
 4. Steam the broccoli until tender, then toss it with the lemon juice and a pinch of salt.
 5. Roll a portion of dough into a ball, press a hollow into it and spoon in some sauce and broccoli. Pinch the dough closed and smooth it over. Repeat with the rest.
 6. Cook the pockets in a non-stick pan for 5–10 minutes per side until browned and crisp. For extra crunch, finish them in the oven at 180°C (350°F) for 20 minutes.
-
-## Tips
-
-- Vegetable broth can replace the water in the sauce.
+7. Vegetable broth can replace the water in the sauce.

@@ -294,7 +294,4 @@ updatedAt: "2026-12-22"
 3. Add the chickpeas and salt, if using, and blend for 2–3 minutes until the hummus is completely smooth, loosening with a splash more water if needed.
 4. Spread the hummus over a wide, shallow plate and dust with the paprika and oregano.
 5. Scatter over the cucumber, tomatoes, onion, parsley, olives and lemon zest, squeeze over the last of the lemon juice and serve.
-
-## Tips
-
-- Choose olives packed without citric acid.
+6. Choose olives packed without citric acid.

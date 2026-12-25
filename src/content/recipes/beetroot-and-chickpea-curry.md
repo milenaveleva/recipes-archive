@@ -286,8 +286,5 @@ createdAt: "2026-12-22"
 6. Add the diced beetroot and the rinsed chickpeas. Pour in the chopped tomatoes and the creamy coconut milk. Season with salt and stir well.
 7. Bring the curry to the boil, then lower the heat to low-medium. Cover and simmer for about 20–25 minutes, until the beetroot is tender and the sauce has thickened nicely. Add a little water if it gets too thick.
 8. Take the curry off the heat and squeeze in fresh lime juice to taste. Serve warm with the fragrant basmati rice, scattered generously with freshly chopped coriander.
-
-## Tips
-
-- For a quicker version use pre-cooked beetroot; this cuts the cooking time to about 10 minutes.
-- It keeps for 3–4 days in a well-sealed container in the fridge, and the flavours are even better the next day.
+9. For a quicker version use pre-cooked beetroot; this cuts the cooking time to about 10 minutes.
+10. It keeps for 3–4 days in a well-sealed container in the fridge, and the flavours are even better the next day.

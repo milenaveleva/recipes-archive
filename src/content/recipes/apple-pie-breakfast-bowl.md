@@ -228,7 +228,4 @@ updatedAt: "2026-12-22"
 1. Stir the apple with the honey, cinnamon, nutmeg, ginger and lemon juice and leave for 10–15 minutes so the apple softens and turns syrupy.
 2. Process the frozen banana and vanilla in a food processor or high-speed blender until smooth and creamy, adding water a spoonful at a time only if needed.
 3. Spread the banana ice cream in two bowls, spoon the spiced apple over and finish with the mulberries. Eat straight away.
-
-## Tips
-
-- Crisp, sweet red apples such as Gala, Fuji or Honeycrisp suit this best.
+4. Crisp, sweet red apples such as Gala, Fuji or Honeycrisp suit this best.

@@ -255,8 +255,5 @@ createdAt: "2026-12-22"
 8. Spread the bottom halves with the ricotta, drizzle with a little olive oil, and scatter with the grated or torn mozzarella, dried oregano and ground black pepper.
 9. Put the top halves back on. Brush the tops with the remaining olive oil and sprinkle with the grated Parmesan and a little more oregano.
 10. Return to the hot oven for another 5–6 minutes until the cheeses inside have completely melted and the Parmesan on top is golden. Garnish with fresh basil leaves and serve warm, cut into slices.
-
-## Tips
-
-- The secret of pizzolo is the double bake: the first gives a crisp crust, the second melts the cheeses without drying out the bread.
-- For a more piquant version, add a few olives or thinly sliced sun-dried tomatoes between the cheeses.
+11. The secret of pizzolo is the double bake: the first gives a crisp crust, the second melts the cheeses without drying out the bread.
+12. For a more piquant version, add a few olives or thinly sliced sun-dried tomatoes between the cheeses.

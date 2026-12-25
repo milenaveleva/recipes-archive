@@ -276,8 +276,5 @@ createdAt: "2026-12-22"
 4. Heat a dry frying pan over medium heat, add the walnuts and toast for 2–3 minutes until fragrant and golden. Take off the heat, leave to cool a little, then chop roughly.
 5. In a large bowl, toss the drained beans with the tomatoes, red onion and fresh herbs. Pour over the spiced lemon dressing and mix gently. Leave at room temperature for 5–10 minutes so the flavours come together.
 6. Spoon the salad into a serving bowl or onto plates. Crumble the feta on top and scatter with the toasted walnuts and the pomegranate seeds. Drizzle with a few more drops of olive oil if you like and serve with warm whole-wheat pita.
-
-## Tips
-
-- To prepare ahead, toss the beans with the vegetables and dressing hours in advance and keep in the fridge; add the feta, walnuts and pomegranate just before serving so they stay crunchy and fresh.
-- Rich in fibre and protein, it also works on its own as a filling lunch or dinner.
+7. To prepare ahead, toss the beans with the vegetables and dressing hours in advance and keep in the fridge; add the feta, walnuts and pomegranate just before serving so they stay crunchy and fresh.
+8. Rich in fibre and protein, it also works on its own as a filling lunch or dinner.

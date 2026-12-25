@@ -288,8 +288,5 @@ createdAt: "2026-12-22"
 3. Preheat the oven to 200 °C. Spread the cauliflower on a tray lined with baking paper and roast for 20 minutes until golden.
 4. Meanwhile, cut the iceberg lettuce into strips and cut the carrot into thin matchsticks or grate it coarsely. Halve the avocado and remove the stone and skin. Mash it with a fork, drizzle with the juice of half a lime and season with salt and pepper.
 5. Warm the tortillas in a frying pan. Fill them with the lettuce, carrot and avocado cream. Pile on the roasted cauliflower and sprinkle with crumbled feta. Serve with plant-based sour cream, jalapeño and the rest of the lime juice.
-
-## Tips
-
-- Warm the tortillas just before serving so they stay soft and pliable.
-- For extra-crisp cauliflower, switch the oven to fan mode for the last few minutes of roasting.
+6. Warm the tortillas just before serving so they stay soft and pliable.
+7. For extra-crisp cauliflower, switch the oven to fan mode for the last few minutes of roasting.

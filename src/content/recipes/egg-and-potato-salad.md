@@ -198,7 +198,4 @@ createdAt: "2026-12-22"
 1. Boil the potatoes in their skins in lightly salted water until tender, then let them cool completely. Hard-boil the eggs (about 9–10 minutes), then put them in cold water and peel.
 2. Peel the cooled potatoes, then cut them into roughly 1 cm cubes together with the eggs. Trim the spring onion and slice it finely.
 3. In a bowl, gently toss the diced egg, potato and spring onion with the Greek yogurt and mustard. Season with salt and pepper. Before serving, let it rest in the fridge for at least an hour so the flavours meld.
-
-## Tips
-
-- Finely chopped chives or fresh parsley make the salad even fresher.
+4. Finely chopped chives or fresh parsley make the salad even fresher.

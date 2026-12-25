@@ -280,8 +280,5 @@ createdAt: "2026-12-22"
 7. Smooth the cooled, silky vanilla cream over the apple layer with a spatula.
 8. Carefully lay the second pastry sheet on top and press it down gently with your palms.
 9. Chill the cake in the fridge for at least 4–5 hours (or overnight) so the crisp sheets soften from the fillings. Before serving, drizzle the top thinly with the remaining 20 g honey and cut into equal slices with a sharp knife.
-
-## Tips
-
-- Tart autumn apples (such as Idared or Jonagold) give the best result: their acidity balances the sweet vanilla cream.
-- Always let the slice rest in the fridge overnight: the pastry soaks up the moisture of the apple and cream and slices beautifully the next day.
+10. Tart autumn apples (such as Idared or Jonagold) give the best result: their acidity balances the sweet vanilla cream.
+11. Always let the slice rest in the fridge overnight: the pastry soaks up the moisture of the apple and cream and slices beautifully the next day.

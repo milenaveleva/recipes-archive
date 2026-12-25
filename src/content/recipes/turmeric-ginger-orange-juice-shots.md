@@ -160,7 +160,4 @@ updatedAt: "2026-12-22"
 1. Juice the turmeric, ginger, garlic and oranges one at a time, collecting each juice in its own small cup.
 2. For each shot, stir together 1 tsp turmeric juice, 2 tsp ginger juice, ½ tsp garlic juice and 3 tbsp orange juice in a small glass.
 3. Drink straight away.
-
-## Tips
-
-- How much juice each root gives depends a lot on the juicer, so adjust the amounts to taste.
+4. How much juice each root gives depends a lot on the juicer, so adjust the amounts to taste.

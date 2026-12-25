@@ -266,7 +266,4 @@ createdAt: "2026-12-22"
 3. Pat the salmon fillets dry with kitchen paper and season lightly with salt and pepper. Heat a frying pan or griddle pan over a medium-high heat and cook the salmon skin side down for 3–4 minutes, then turn and cook for another 2–3 minutes, until cooked through.
 4. Meanwhile make the salad: peel and dice the ripe avocado and halve the cherry tomatoes. In a bowl, toss the rocket, avocado and tomatoes with 1–2 tablespoons of the chimichurri.
 5. Pile the avocado salad onto plates, lay the salmon on top and drizzle generously with the chimichurri. Serve with lime wedges.
-
-## Tips
-
-- The chimichurri can be made ahead: it keeps for 3–4 days in the fridge and is also a great dressing for roasted vegetables.
+6. The chimichurri can be made ahead: it keeps for 3–4 days in the fridge and is also a great dressing for roasted vegetables.

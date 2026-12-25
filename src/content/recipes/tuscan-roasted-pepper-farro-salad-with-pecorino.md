@@ -236,8 +236,5 @@ createdAt: "2026-12-22"
 4. Toast the pine nuts in a dry pan over low heat for 2–3 minutes until golden, taking care they do not burn. Set aside to cool.
 5. In a small bowl mix the remaining 3 tbsp olive oil with the balsamic vinegar, finely grated garlic, sea salt and freshly ground black pepper.
 6. In a large salad bowl toss the warm farro with the roasted peppers and the dressing. Fold in the washed, drained rocket, then scatter with the toasted pine nuts and thin shavings of pecorino. Serve straight away.
-
-## Tips
-
-- Cover the roasted peppers for a few minutes after taking them out of the oven; the steam loosens the skins so they peel off easily.
-- The salad is best warm but keeps well as a cold packed lunch the next day.
+7. Cover the roasted peppers for a few minutes after taking them out of the oven; the steam loosens the skins so they peel off easily.
+8. The salad is best warm but keeps well as a cold packed lunch the next day.

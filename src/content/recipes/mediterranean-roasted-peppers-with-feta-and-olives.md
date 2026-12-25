@@ -255,8 +255,5 @@ createdAt: "2026-12-22"
 5. Cut the feta into thick slices or break it into large rustic chunks and arrange on top of the seasoned vegetables. Drizzle a little more olive oil over the feta too.
 6. Put the tray in the preheated oven and roast at 200 °C for about 25–30 minutes, until the peppers are soft and lightly caramelised at the edges and the feta is golden on top.
 7. Take the hot tray out of the oven and leave to rest for 2–3 minutes. Scatter over the fresh basil leaves and serve with fresh, crusty sourdough bread or ciabatta.
-
-## Tips
-
-- If you like it spicy, sprinkle a pinch of chilli flakes into the tray before roasting.
-- The seasoned tomato and olive oil juices in the tray are perfect for dipping, so serve it with fresh bread.
+8. If you like it spicy, sprinkle a pinch of chilli flakes into the tray before roasting.
+9. The seasoned tomato and olive oil juices in the tray are perfect for dipping, so serve it with fresh bread.

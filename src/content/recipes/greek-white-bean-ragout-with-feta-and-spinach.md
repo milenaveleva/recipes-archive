@@ -248,7 +248,4 @@ createdAt: "2026-12-22"
 3. Heat the olive oil in a large saucepan over low heat. Add the crushed garlic and fry over medium heat for 30–60 seconds. Pour in the canned tomatoes, add the quartered cherry tomatoes, the dried oregano and the drained beans. Cook over low-medium heat for 10–12 minutes.
 4. Add the sliced red peppers, the lemon juice and the finely grated zest of half the lemon to the ragout. Cook for another 5 minutes. Finally add the fresh spinach and cook for 1–2 more minutes, until the leaves wilt.
 5. Take the pan off the heat, crumble in the feta and fold it in gently. Divide the ragout into portions and serve with warmed pita.
-
-## Tips
-
-- When zesting the lemon, take only the yellow part; the white pith is bitter. Use an organic lemon.
+6. When zesting the lemon, take only the yellow part; the white pith is bitter. Use an organic lemon.

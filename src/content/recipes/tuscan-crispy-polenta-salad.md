@@ -251,8 +251,5 @@ createdAt: "2026-12-22"
 7. In a large salad bowl, mix the washed and drained rocket with the halved cherry tomatoes and the sun-dried tomato strips.
 8. Drizzle with the balsamic dressing and toss gently so the leaves are evenly coated.
 9. Divide the salad between plates, top with the still-warm crisp polenta cubes, sprinkle with the toasted pine nuts and finish with freshly shaved Parmesan. Serve at once.
-
-## Tips
-
-- You can cook the polenta the evening before and let it set in the fridge; cold, it is even easier to cut into neat cubes.
-- For extra crunch, bake the polenta cubes in a 200 °C fan oven for 20 minutes instead of frying.
+10. You can cook the polenta the evening before and let it set in the fridge; cold, it is even easier to cut into neat cubes.
+11. For extra crunch, bake the polenta cubes in a 200 °C fan oven for 20 minutes instead of frying.

@@ -265,9 +265,6 @@ updatedAt: "2026-12-22"
 3. Stir in the coconut aminos, if using, and the lime juice, then taste and add more lime or a pinch of salt as you like. Lift out the lemongrass.
 4. Meanwhile, steam the cauliflower rice for 5 minutes until just tender.
 5. Serve the curry over the cauliflower rice, scattered with Thai basil.
-
-## Tips
-
-- Bell pepper, carrot, broccoli or cauliflower can replace some of the zucchini.
-- Brown rice, millet or quinoa can be served instead of cauliflower rice.
-- Homemade paste: toast 1 tbsp each coriander and cumin seeds, then blend with 8 dried Thai chilies, 2 long red chilies, 3 lime leaves, 3 tbsp shallot, 2 tbsp galangal or ginger, 5 garlic cloves, 2 stalks lemongrass, 6 cilantro sprigs and 1 tbsp lime zest until smooth.
+6. Bell pepper, carrot, broccoli or cauliflower can replace some of the zucchini.
+7. Brown rice, millet or quinoa can be served instead of cauliflower rice.
+8. Homemade paste: toast 1 tbsp each coriander and cumin seeds, then blend with 8 dried Thai chilies, 2 long red chilies, 3 lime leaves, 3 tbsp shallot, 2 tbsp galangal or ginger, 5 garlic cloves, 2 stalks lemongrass, 6 cilantro sprigs and 1 tbsp lime zest until smooth.

@@ -134,7 +134,4 @@ createdAt: "2026-12-22"
 1. Banana ghosts could not be simpler. Cut the peeled bananas in half with a knife so they can stand on their cut ends.
 2. To keep the bananas from browning, drizzle them with a little lemon juice.
 3. Melt the dark chocolate over steam. Use a toothpick as a brush: dip it into the melted chocolate and draw scary faces on the bananas.
-
-## Tips
-
-- The lemon juice keeps the bananas pale, so the ghosts stay white for longer.
+4. The lemon juice keeps the bananas pale, so the ghosts stay white for longer.

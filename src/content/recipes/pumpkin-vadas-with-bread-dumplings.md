@@ -336,8 +336,5 @@ createdAt: "2026-12-22"
 7. Cut the bread rolls into 1 cm cubes and toast them in 1 tablespoon of oil (or in the oven) until crisp and golden. Add the finely chopped parsley to the toasted bread cubes.
 8. In a bowl, mix the eggs with the oat milk, a little salt and the whole-wheat flour. Fold in the toasted bread cubes and leave the mixture to rest for 10 minutes.
 9. With wet hands, shape walnut-sized or larger dumplings and cook them in lightly salted, gently simmering water for about 8–10 minutes, until they float to the surface. Drain and serve with the hot, creamy pumpkin vadas sauce.
-
-## Tips
-
-- For a deeper, more caramelised flavour, roast the vegetables at 200 °C for 30 minutes instead of simmering them before blending them into the sauce.
-- Slightly stale rolls, or even leftover milk loaf, are perfect for the dumplings.
+10. For a deeper, more caramelised flavour, roast the vegetables at 200 °C for 30 minutes instead of simmering them before blending them into the sauce.
+11. Slightly stale rolls, or even leftover milk loaf, are perfect for the dumplings.

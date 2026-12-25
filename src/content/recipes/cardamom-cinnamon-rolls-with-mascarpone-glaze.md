@@ -247,8 +247,5 @@ createdAt: "2026-12-22"
 9. Bake the rolls in the hot oven for 25 minutes, until golden. Take them out and let them cool completely.
 10. For the glaze, mix the mascarpone with the reserved 2 tablespoons of milk and the teaspoon of honey into a smooth, creamy glaze.
 11. Spread the glaze over the cooled rolls and serve.
-
-## Tips
-
-- Cardamom gives the dough a special Scandinavian character: not overpowering, but a wonderful match for the sweet cinnamon filling.
-- Cut the rolls with clean thread or unflavoured dental floss: a knife would squash the soft yeasted layers, while thread gives beautifully neat spirals.
+12. Cardamom gives the dough a special Scandinavian character: not overpowering, but a wonderful match for the sweet cinnamon filling.
+13. Cut the rolls with clean thread or unflavoured dental floss: a knife would squash the soft yeasted layers, while thread gives beautifully neat spirals.

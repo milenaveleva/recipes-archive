@@ -228,7 +228,4 @@ updatedAt: "2026-12-22"
 4. When the granola smells toasty and starts to brown, stir in the desiccated coconut for the last 3 minutes. Don't bake it any longer, because coconut burns easily and turns bitter.
 5. Take it out of the oven and leave it to cool completely on the tray. Then fill a clean jar with it. It keeps for 2 weeks, or even a month, in a dry place.
 6. Serve with plain yogurt, fresh fruit, or anything you like.
-
-## Tips
-
-- Once the granola has cooled, you can stir in chopped dark chocolate, freeze-dried fruit or toasted coconut chips for something extra special.
+7. Once the granola has cooled, you can stir in chopped dark chocolate, freeze-dried fruit or toasted coconut chips for something extra special.

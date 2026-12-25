@@ -258,8 +258,5 @@ createdAt: "2026-11-14"
 7. **Gently cooking the fish and serving:** Reduce the heat to a gentle simmer, carefully lower the pieces of cod and the remaining tomato wedges into the hot broth. Cook gently, without stirring, for 4-5 minutes until the cod is flaky and snow white.
 8. In the last minute, stir in the crunchy bean sprouts and turn off the heat so the sprouts keep their fresh texture.
 9. Ladle the hot, steaming soup into deep bowls with the tender pieces of fish and vegetables. Sprinkle with sliced spring onions, fresh coriander, chilli and the reserved crispy fried garlic. Serve with warm brown jasmine rice.
-
-## Tips
-
-- Don't overcook the cod: as soon as the flesh turns opaque and flaky, take it off the heat immediately so it stays juicy and tender.
-- If the tamarind paste is very thick, dissolve it in a little warm water before adding it to the soup.
+10. Don't overcook the cod: as soon as the flesh turns opaque and flaky, take it off the heat immediately so it stays juicy and tender.
+11. If the tamarind paste is very thick, dissolve it in a little warm water before adding it to the soup.

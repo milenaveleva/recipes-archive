@@ -261,8 +261,5 @@ createdAt: "2026-12-22"
 4. Put three-quarters of the softened carrots into a tall container or blender, add the ricotta and about 80 ml of the hot pasta water. Blend with a stick blender into a silky smooth sauce. Leave the rest of the carrots in the pan as rustic pieces.
 5. Pour the creamy carrot sauce back into the pan with the remaining carrots. Add the drained hot penne and half of the grated Parmesan. If it seems thick, add 1–2 more tablespoons of pasta water and toss well over high heat for 1 minute so the sauce coats the pasta beautifully.
 6. Serve at once in warmed bowls, topped with the toasted walnuts, the remaining Parmesan and, if you like, fresh thyme or a few drops of extra virgin olive oil.
-
-## Tips
-
-- The starchy pasta water is key: with the soft ricotta it forms a perfectly smooth, creamy emulsion without any cream.
-- If you like a little heat, fry a pinch of chilli flakes with the garlic to balance the sweet carrots.
+7. The starchy pasta water is key: with the soft ricotta it forms a perfectly smooth, creamy emulsion without any cream.
+8. If you like a little heat, fry a pinch of chilli flakes with the garlic to balance the sweet carrots.

@@ -261,8 +261,5 @@ createdAt: "2026-11-14"
 7. Take off the heat, add the olive oil and the cream, then blend with a hand blender until completely velvety and smooth. Taste and, if needed, adjust with more salt and pepper.
 8. **Making the croutons and serving:** While the soup rests, cut the baguette into thin slices or bite-sized cubes. Fry in a pan in a few drops of olive oil until crispy and golden brown.
 9. Ladle the steaming cream soup into bowls, drizzle a few drops of extra virgin olive oil or cream on top and sprinkle with the crispy golden baguette croutons.
-
-## Tips
-
-- Caramelising leeks in the oven is a modern twist on the classic French technique: the natural sugars in the vegetable gain a deep, sweet aroma from browning, which makes the soup taste much fuller and richer than if you simply sweated them.
-- Always roast the garlic cloves in their skins on the tray, so their insides turn creamy and softly sweet without becoming bitter.
+10. Caramelising leeks in the oven is a modern twist on the classic French technique: the natural sugars in the vegetable gain a deep, sweet aroma from browning, which makes the soup taste much fuller and richer than if you simply sweated them.
+11. Always roast the garlic cloves in their skins on the tray, so their insides turn creamy and softly sweet without becoming bitter.
