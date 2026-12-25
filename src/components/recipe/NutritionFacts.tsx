@@ -1,6 +1,6 @@
 /**
  * Per-serving nutrition panel of the recipe page: macros, the vitamins and minerals one
- * serving supplies at 10 %+ of the Daily Value, and what drives the nutrient-balance score.
+ * serving supplies at 10 %+ of the Daily Value.
  * Renders a stored nutrition block or the live one (LiveScores).
  */
 import { round } from '../../lib/recipe';
@@ -18,13 +18,6 @@ export interface NutritionFactsBlock {
     sodium_mg?: number | null;
   } | null;
   micronutrients?: Record<string, number> | null;
-  balance?: {
-    nr?: number | null;
-    lim?: number | null;
-    penalties?: { satFat: number; freeSugar: number; sodium: number } | null;
-    energySources?: { name: string; pct: number }[] | null;
-    coverage?: number | null;
-  } | null;
 }
 
 export default function NutritionFacts({ nutrition }: { nutrition: NutritionFactsBlock }) {
@@ -45,22 +38,6 @@ export default function NutritionFacts({ nutrition }: { nutrition: NutritionFact
   if (!visible.length) return null;
 
   const micros = Object.entries(nutrition?.micronutrients ?? {}).map(([key, pct]) => ({ key, label: micronutrientLabel(key), pct }));
-  const bal = nutrition?.balance;
-  const shownParts = (
-    bal?.penalties
-      ? [
-          { label: 'saturated fat', v: bal.penalties.satFat },
-          { label: 'free sugars', v: bal.penalties.freeSugar },
-          { label: 'sodium', v: bal.penalties.sodium },
-        ]
-      : []
-  )
-    .filter((x) => x.v >= 0.5)
-    .sort((a, b) => b.v - a.v)
-    .map((x) => ({ ...x, r: Math.round(x.v) }))
-    .filter((x) => x.r > 0);
-  const shownLim = shownParts.reduce((t, x) => t + x.r, 0);
-  const showBalance = bal?.nr != null && bal?.lim != null;
 
   return (
     <div className="rounded-xl border border-line bg-card p-5">
@@ -97,26 +74,6 @@ export default function NutritionFacts({ nutrition }: { nutrition: NutritionFact
               </li>
             ))}
           </ul>
-        </div>
-      )}
-      {showBalance && (
-        <div className="mt-4 border-t border-line pt-3 font-ui text-xs leading-relaxed text-ink-soft">
-          <h4 className="mb-1 text-[0.66rem] uppercase tracking-[0.14em] text-ink-faint">Nutrient balance, per 100 kcal</h4>
-          <p>
-            +{round(bal!.nr, 0)} from nutrients to encourage
-            {shownLim > 0
-              ? `, −${shownLim} for ${shownParts.map((x) => `${x.label} ${x.r}`).join(', ')}`
-              : ', nothing lost to nutrients to limit'}
-            .
-          </p>
-          {bal!.energySources && bal!.energySources.length > 0 && (
-            <p>Most energy from {bal!.energySources.map((e) => `${e.name} (${e.pct}%)`).join(', ')}.</p>
-          )}
-          {bal!.coverage != null && bal!.coverage < 0.8 && (
-            <p className="text-ink-faint">
-              Only {Math.round(bal!.coverage * 100)}% of the dish reports every counted nutrient, so the score may read low.
-            </p>
-          )}
         </div>
       )}
     </div>

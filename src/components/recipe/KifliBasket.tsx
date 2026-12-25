@@ -1,5 +1,5 @@
 /**
- * "Add to kifli basket" for one recipe. Reads the servings and switched-off lines from the
+ * "Add to kifli basket" for one recipe, shown only to the owner signed in with GitHub. Reads the servings and switched-off lines from the
  * shared lab store, matches each line to the owner's kifli favourites (`src/lib/kifliBasket.ts`),
  * reads pack sizes, and shows the plan — what goes in, which lines have no favourite or only a
  * sold-out one — before anything is added. Talks to kifli's official MCP server
@@ -10,6 +10,8 @@
 import { useEffect, useState } from 'react';
 import { useLab } from './labStore';
 import { claudeBasketPrompt, planBasket, withPacks, type BasketLine, type BasketPlan, type KifliTerms } from '../../lib/kifliBasket';
+import { onSession } from '../add/auth';
+import { RECIPE_REPO } from '../../core/github';
 import { addToCart, canConnect, connect, disconnect, getFavourites, getPackLabels, isConnected } from '../../lib/kifliMcp';
 
 interface Props {
@@ -18,6 +20,23 @@ interface Props {
   servings: number;
   lines: BasketLine[];
   terms: Record<string, KifliTerms>;
+}
+
+/**
+ * Whether a GitHub token belongs to the archive's owner, asked of GitHub itself (the stored login
+ * is display-only and editable). Cached per token for the page's lifetime.
+ */
+const ownerChecks = new Map<string, Promise<boolean>>();
+function isOwnerToken(token: string): Promise<boolean> {
+  let p = ownerChecks.get(token);
+  if (!p) {
+    p = fetch('https://api.github.com/user', { headers: { authorization: `Bearer ${token}`, accept: 'application/vnd.github+json' } })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((u) => typeof u?.login === 'string' && u.login.toLowerCase() === RECIPE_REPO.owner.toLowerCase())
+      .catch(() => false);
+    ownerChecks.set(token, p);
+  }
+  return p;
 }
 
 type Phase =
@@ -53,6 +72,23 @@ export default function KifliBasket({ slug, title, servings, lines, terms }: Pro
   const [local, setLocal] = useState(false);
   const [connected, setConnected] = useState(false);
   const [phase, setPhase] = useState<Phase>({ kind: 'idle' });
+  // Hidden unless signed in to GitHub as the owner.
+  const [owner, setOwner] = useState(false);
+  useEffect(() => {
+    // Only the latest session's answer counts: a slow check for a token that was signed out
+    // (or replaced) meanwhile is dropped.
+    let latest: string | null = null;
+    const off = onSession((session) => {
+      latest = session?.accessToken ?? null;
+      setOwner(false);
+      const token = latest;
+      if (token) isOwnerToken(token).then((ok) => token === latest && setOwner(ok));
+    });
+    return () => {
+      latest = null;
+      off();
+    };
+  }, []);
   useEffect(() => {
     setLocal(canConnect());
     setConnected(isConnected());
@@ -60,6 +96,8 @@ export default function KifliBasket({ slug, title, servings, lines, terms }: Pro
 
   const current = s.ready ? s.servings : servings;
   const factor = current / servings;
+
+  if (!owner) return null;
 
   async function plan() {
     try {
