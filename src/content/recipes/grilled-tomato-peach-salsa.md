@@ -1,0 +1,175 @@
+---
+title: Grilled Tomato Peach Salsa
+description: Tomatoes and yellow peaches charred on the grill, chopped and stirred with spring onion greens, jalapeño and lime for a smoky, sweet-hot salsa.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2019/07/White-bowl-containing-grilled-tomato-and-peach-salsa-with-spoon-alongside.jpg
+imageAlt: Grilled Tomato Peach Salsa
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-grilled-tomato-peach-salsa/
+  kcalPerServing: 14
+servings: 16
+prepTime: PT10M
+cookTime: PT15M
+totalTime: PT25M
+cuisine: American
+course: Sauce
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 3 medium beefsteak tomatoes, halved
+    quantity: 3
+    unit: medium
+    item: beefsteak tomatoes
+    note: halved
+    grams: 540
+    fdcId: 93000161
+    matchConfidence: high
+    cooking: grilled
+  - raw: 2 medium yellow peaches, halved and stoned
+    quantity: 2
+    unit: medium
+    item: yellow peaches
+    note: halved and stoned
+    grams: 300
+    fdcId: 169928
+    matchConfidence: high
+    cooking: grilled
+  - raw: 2 tsp garlic-infused olive oil
+    quantity: 2
+    unit: tsp
+    item: garlic-infused olive oil
+    grams: 9
+    milliliters: 9.85784
+    fdcId: 171413
+    matchConfidence: medium
+    cooking: grilled
+  - raw: black pepper, to taste
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: grilled
+  - raw: 32 g spring onion greens, chopped
+    quantity: 32
+    unit: g
+    item: spring onion greens
+    note: chopped
+    grams: 32
+    fdcId: 170005
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1/2 jalapeño, seeded and minced
+    quantity: 0.5
+    item: jalapeño
+    note: seeded and minced
+    grams: 7
+    fdcId: 168576
+    matchConfidence: medium
+    cooking: raw
+  - raw: 10 ml lime juice
+    quantity: 10
+    unit: ml
+    item: lime juice
+    grams: 10.2
+    milliliters: 10
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 20
+    energyKj: 85
+    protein_g: 0.5
+    fat_g: 0.6
+    satFat_g: 0.1
+    carbs_g: 3.8
+    fiber_g: 1.1
+    sugar_g: 1.6
+    sodium_mg: 2
+    availableCarb_g: 2.6
+  glycemic:
+    gi: 43
+    gl: 1
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: A
+    points: -5
+    category: general
+    version: "2023"
+    coverage: 0.4
+  inflammation:
+    score: -1.4
+    band: anti-inflammatory
+    method: fii v5
+  balance:
+    score: 9
+    band: excellent
+    nrf: 89.3
+    nr: 92.1
+    lim: 2.8
+    penalties:
+      satFat: 2
+      freeSugar: 0.3
+      sodium: 0.5
+    coverage: 0.4
+    energySources:
+      - name: "yellow peaches"
+        pct: 36
+      - name: "beefsteak tomatoes"
+        pct: 34
+      - name: "garlic-infused olive oil"
+        pct: 25
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 4
+    band: moderate
+    lowFodmap: false
+    load: 1.265
+    ratios:
+      oligos: 0.851
+      fructose: 0.63
+      polyols: 0.199
+      lactose: 0
+    perServing:
+      fructan_g: 0.168
+      gos_g: 0.002
+      excessFructose_g: 0.094
+      lactose_g: 0
+      sorbitol_g: 0.056
+      mannitol_g: 0.023
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Heat a propane or charcoal grill to medium-hot and wipe the clean grates with a little oil.
+2. Meanwhile set the tomato and peach halves cut side up on a rimmed baking sheet, brush them lightly with the garlic-infused oil and season with pepper.
+3. Grill them cut side down until well marked, then turn and grill the skin side, until they are softened and charred in places.
+4. While they cook, put the spring onion greens, as much jalapeño as you like and about 2 teaspoons of lime juice in a non-reactive bowl.
+5. Chop the grilled tomatoes and peaches finely, add them to the bowl and mix. Taste, adding more pepper or lime juice if it needs it, and serve warm or at room temperature.
+6. With a charcoal fire, grill the tomatoes and peaches while the coals are at their hottest; the salsa will be finished by the time the fire has settled to the right heat for the main dish.

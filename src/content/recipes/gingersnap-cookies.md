@@ -1,0 +1,202 @@
+---
+title: Gingersnap Cookies
+description: Small sugar-rolled molasses cookies, spiced with plenty of ginger plus cinnamon and cloves, that bake flat with crackled tops.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2019/12/overhead-image-of-low-FODMAP-gingersnaps-on-decorative-blue-plate-blue-background.jpg
+imageAlt: Gingersnap Cookies
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-gingersnap-cookies/
+  kcalPerServing: 57
+servings: 60
+prepTime: PT10M
+cookTime: PT20M
+totalTime: PT30M
+cuisine: American
+course: Dessert
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 290 g brown rice flour
+    quantity: 290
+    unit: g
+    item: brown rice flour
+    grams: 290
+    fdcId: 81001157
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 tsp baking soda
+    quantity: 2
+    unit: tsp
+    item: baking soda
+    grams: 9.2
+    milliliters: 9.85784
+    fdcId: 175040
+    matchConfidence: medium
+    cooking: baked
+  - raw: 9½ tbsp extra virgin olive oil
+    quantity: 9.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 128.3
+    milliliters: 140.4746
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 197 g honey
+    quantity: 197
+    unit: g
+    item: honey
+    grams: 197
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 1/2 tsp ground ginger
+    quantity: 2.5
+    unit: tsp
+    item: ground ginger
+    grams: 4.3
+    milliliters: 12.322299999999998
+    fdcId: 170926
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp ground cinnamon
+    quantity: 1
+    unit: tsp
+    item: ground cinnamon
+    grams: 2.6
+    milliliters: 4.92892
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1/2 tsp ground cloves
+    quantity: 0.5
+    unit: tsp
+    item: ground cloves
+    grams: 1.1
+    milliliters: 2.46446
+    fdcId: 171321
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 egg
+    quantity: 1
+    item: egg
+    grams: 50
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 60 ml honey, not blackstrap
+    quantity: 60
+    unit: ml
+    item: honey
+    note: not blackstrap
+    grams: 86
+    milliliters: 60
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 53
+    energyKj: 220
+    protein_g: 0.5
+    fat_g: 2.4
+    satFat_g: 0.4
+    carbs_g: 7.9
+    fiber_g: 0.2
+    sugar_g: 3.9
+    sodium_mg: 44
+    availableCarb_g: 7.6
+  glycemic:
+    gi: 63
+    gl: 5
+    giBand: medium
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 99
+  nutriScore:
+    grade: E
+    points: 19
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.7
+    band: mildly-pro-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.01
+  balance:
+    score: 1
+    band: poor
+    nrf: -8
+    nr: 13.8
+    lim: 21.7
+    penalties:
+      satFat: 3.4
+      freeSugar: 14.7
+      sodium: 3.6
+    coverage: 1
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 36
+      - name: "brown rice flour"
+        pct: 34
+      - name: "honey"
+        pct: 27
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.62
+    ratios:
+      oligos: 0.014
+      fructose: 0.613
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.001
+      gos_g: 0.004
+      excessFructose_g: 0.245
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Put the oven racks in the upper and lower thirds, heat the oven to 180°C (350°F) and line two half-sheet pans with parchment.
+2. Whisk the flour and baking soda in a bowl.
+3. With an electric mixer, beat the soft olive oil until pale and fluffy. Add 198 g of the honey a little at a time and keep beating until light, scraping the bowl as needed. Mix in the ginger, cinnamon and cloves, then the egg, then the molasses, beating until evenly combined.
+4. Add the dry mixture in three additions, mixing well each time.
+5. Put the rest of the honey in a shallow bowl. Roll the dough into balls about 2.5 cm across, roll each one in the honey until coated and set them on the pans with room to spread.
+6. Bake for 15 to 20 minutes, rotating the pans and switching their shelves halfway, until the cookies have flattened, the tops have cracked a little and they feel just firm. They harden further on cooling, so take care not to under- or overbake.
+7. Cool them completely on the pans on wire racks. They keep in an airtight container at room temperature for up to 5 days.

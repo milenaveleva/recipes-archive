@@ -1,0 +1,172 @@
+---
+title: Hash Brown Potatoes
+description: Coarsely grated raw potatoes rinsed, wrung dry and fried as one big cake in butter and oil until crisp and golden on both sides, with spring onion greens through them.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2019/05/overhead-image-of-low-fodmap-hash-browns-with-ham-and-eggs.jpg
+imageAlt: Hash Brown Potatoes
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-hash-brown-potatoes/
+  kcalPerServing: 304
+servings: 4
+prepTime: PT10M
+cookTime: PT25M
+totalTime: PT35M
+cuisine: American
+course: Side Dish
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 680 g russet potatoes, peeled
+    quantity: 680
+    unit: g
+    item: russet potatoes
+    note: peeled
+    grams: 680
+    fdcId: 170027
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 tbsp spring onion greens, finely chopped
+    quantity: 2
+    unit: tbsp
+    item: spring onion greens
+    note: finely chopped
+    grams: 12
+    milliliters: 29.5736
+    fdcId: 170005
+    matchConfidence: medium
+    cooking: fried
+  - raw: black pepper, to taste
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: fried
+  - raw: 2½ tbsp extra virgin olive oil
+    quantity: 2.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 33.8
+    milliliters: 36.967
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 3 tbsp canola oil
+    quantity: 3
+    unit: tbsp
+    item: canola oil
+    grams: 42
+    milliliters: 44.3604
+    fdcId: 84006159
+    matchConfidence: high
+    cooking: fried
+nutrition:
+  perServing:
+    energyKcal: 305
+    energyKj: 1275
+    protein_g: 3.7
+    fat_g: 19.1
+    satFat_g: 2
+    carbs_g: 31
+    fiber_g: 2.3
+    sugar_g: 1.1
+    sodium_mg: 9
+    availableCarb_g: 28.7
+  glycemic:
+    gi: 73
+    gl: 21
+    giBand: high
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 100
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.02
+  balance:
+    score: 3
+    band: low
+    nrf: 23.2
+    nr: 26.6
+    lim: 3.4
+    penalties:
+      satFat: 3.2
+      freeSugar: 0
+      sodium: 0.1
+    coverage: 1
+    energySources:
+      - name: "russet potatoes"
+        pct: 44
+      - name: "canola oil"
+        pct: 31
+      - name: "extra virgin olive oil"
+        pct: 25
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB6: 33
+    vitE: 21
+    copper: 19
+    vitK: 18
+    potassium: 15
+    manganese: 13
+    niacin: 11
+    magnesium: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.752
+    ratios:
+      oligos: 0.74
+      fructose: 0.024
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.145
+      gos_g: 0.003
+      excessFructose_g: 0.004
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Shred the potatoes on the coarse side of a box grater straight into a big bowl of cold water and swish them about until the water turns milky.
+2. Tip them into a colander and press out what water you can, then bundle them in a clean tea towel and twist hard over the sink until they are as dry as possible.
+3. Put the dry potato in a clean bowl, add the spring onion greens, toss and season well with pepper.
+4. Warm half the olive oil and half the oil in a heavy 25 cm frying pan. When hot, add the potatoes, turn them through the fat, then spread them into an even layer reaching the edges and press it down firmly.
+5. Fry over medium heat for 10 to 15 minutes, without stirring, until the underside is deep golden; lift an edge to check.
+6. Turn the cake over in 3 or 4 pieces with a wide spatula, adding the rest of the olive oil and oil if the pan looks dry. It may break up, which is fine; just get the pale side down.
+7. Cook for at least another 10 minutes, until the second side is well browned, the potato is tender and there are plenty of crunchy edges. Serve hot.
+8. Starting from raw grated potato means no par-boiling step, as long as the shreds are squeezed really dry.

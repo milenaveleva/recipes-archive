@@ -1,0 +1,170 @@
+---
+title: Chex Mix Snack
+description: Crisp rice cereal squares, mixed nuts and mini pretzels tossed in garlic butter and Worcestershire sauce, then slow-baked until lightly golden.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2018/07/low-FODMAP-serving-size-of-our-Chex-Mix-snack.jpg
+imageAlt: Chex Mix Snack
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-chex-mix-snack/
+  kcalPerServing: 138
+servings: 24
+prepTime: PT5M
+cookTime: PT45M
+totalTime: PT50M
+cuisine: American
+course: Snack
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 1½ tbsp garlic-infused olive oil
+    quantity: 1.5
+    unit: tbsp
+    item: garlic-infused olive oil
+    grams: 20.3
+    milliliters: 22.1802
+    fdcId: 171413
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 tsp Worcestershire sauce
+    quantity: 2
+    unit: tsp
+    item: Worcestershire sauce
+    grams: 11.5
+    milliliters: 9.85784
+    fdcId: 171610
+    matchConfidence: high
+    cooking: baked
+  - raw: 1/8 tsp cayenne pepper
+    quantity: 0.125
+    unit: tsp
+    item: cayenne pepper
+    grams: 0.2
+    milliliters: 0.616115
+    fdcId: 170932
+    matchConfidence: medium
+    cooking: baked
+  - raw: 90 g puffed rice cereal squares
+    quantity: 90
+    unit: g
+    item: puffed rice cereal squares
+    grams: 90
+    fdcId: 2779248
+    matchConfidence: medium
+    cooking: baked
+    proxyOk: true
+  - raw: 70 g mixed nuts (peanuts, almonds, macadamias, pecans)
+    quantity: 70
+    unit: g
+    item: mixed nuts
+    note: peanuts, almonds, macadamias, pecans
+    grams: 70
+    fdcId: 170585
+    matchConfidence: high
+    cooking: baked
+  - raw: 30 g mini pretzels
+    quantity: 30
+    unit: g
+    item: mini pretzels
+    grams: 30
+    fdcId: 172749
+    matchConfidence: medium
+    cooking: baked
+    proxyOk: true
+nutrition:
+  perServing:
+    energyKcal: 45
+    energyKj: 190
+    protein_g: 1
+    fat_g: 2.7
+    satFat_g: 0.4
+    carbs_g: 4.7
+    fiber_g: 0.4
+    sugar_g: 0.3
+    sodium_mg: 16
+    availableCarb_g: 4.3
+  glycemic:
+    gi: 74
+    gl: 3
+    giBand: high
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 97
+  nutriScore:
+    grade: C
+    points: 4
+    category: general
+    version: "2023"
+    coverage: 0.34
+  inflammation:
+    score: 0
+    band: neutral
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 17.1
+    nr: 24.1
+    lim: 7
+    penalties:
+      satFat: 4.4
+      freeSugar: 1
+      sodium: 1.5
+    coverage: 0.34
+    energySources:
+      - name: "mixed nuts"
+        pct: 39
+      - name: "puffed rice cereal squares"
+        pct: 32
+      - name: "garlic-infused olive oil"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  processing:
+    minimallyProcessedPct: 87.1
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.172
+    ratios:
+      oligos: 0.163
+      fructose: 0.018
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.029
+      gos_g: 0.019
+      excessFructose_g: 0.003
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Heat the oven to 120 °C with a rack in the middle and have a rimmed baking sheet ready.
+2. In a large microwave-safe bowl, heat the olive oil with the garlic-infused oil. Whisk in the Worcestershire sauce and the cayenne if using.
+3. Add the cereal, nuts and pretzels and fold gently until everything is evenly, if thinly, coated. Spread the mix out on the baking sheet.
+4. Bake for 30 to 45 minutes, stirring once halfway, until lightly golden. Cool on the tray set on a rack, then eat straight away or keep in an airtight container in a cool spot for up to a week.
+5. Use cereal, nuts and pretzels from freshly opened packets: the crisper they start, the better the finished mix.

@@ -1,0 +1,173 @@
+---
+title: Grilled Calamari Steaks
+description: Calamari steaks seared for just a minute or two a side on a very hot grill, then finished with olive oil, parsley and lemon.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2017/07/Calamari-steak-copy-855x570.jpg
+imageAlt: Grilled Calamari Steaks
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/grilled-calamari-steaks/
+  kcalPerServing: 156
+servings: 4
+prepTime: PT5M
+cookTime: PT4M
+totalTime: PT9M
+cuisine: Greek
+course: Main Course
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 680 g calamari steaks
+    quantity: 680
+    unit: g
+    item: calamari steaks
+    grams: 680
+    fdcId: 174223
+    matchConfidence: medium
+    cooking: grilled
+    proxyOk: true
+  - raw: 2 tbsp extra virgin olive oil
+    quantity: 2
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: grilled
+  - raw: black pepper, to taste
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tbsp flat-leaf parsley, chopped
+    quantity: 2
+    unit: tbsp
+    item: flat-leaf parsley
+    note: chopped
+    grams: 7.5
+    milliliters: 29.5736
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 lemon, cut into wedges
+    quantity: 1
+    item: lemon
+    note: cut into wedges
+    grams: 92
+    fdcId: 86000021
+    matchConfidence: high
+    eatenFraction: 0.3
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 220
+    energyKj: 921
+    protein_g: 26.6
+    fat_g: 9.2
+    satFat_g: 1.6
+    carbs_g: 5.8
+    fiber_g: 0.2
+    sugar_g: 0.2
+    sodium_mg: 76
+    availableCarb_g: 5.6
+  glycemic:
+    gi: 10
+    gl: 1
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: A
+    points: -5
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.02
+  balance:
+    score: 7
+    band: high
+    nrf: 52.6
+    nr: 57.7
+    lim: 5.1
+    penalties:
+      satFat: 3.5
+      freeSugar: 0
+      sodium: 1.5
+    coverage: 1
+    energySources:
+      - name: "calamari steaks"
+        pct: 71
+      - name: "extra virgin olive oil"
+        pct: 27
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 358
+    selenium: 139
+    vitB12: 87
+    riboflavin: 43
+    phosphorus: 30
+    vitK: 29
+    zinc: 24
+    niacin: 22
+    vitE: 21
+    choline: 20
+    vitC: 15
+    pantothenicAcid: 14
+    magnesium: 14
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.019
+    ratios:
+      oligos: 0.019
+      fructose: 0
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.004
+      gos_g: 0
+      excessFructose_g: 0
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Take the calamari out of the fridge about 30 minutes before cooking so it loses its chill; thaw frozen steaks first as the pack directs.
+2. Get a cast-iron grill pan or an outdoor grill as hot as it will go. The steaks must cook fast, or they turn rubbery.
+3. Dry the calamari thoroughly with kitchen paper so it sears well, then toss it in a bowl with about half the oil to coat it lightly. Hold off on seasoning until after cooking, since salt pulls out moisture and the steaks would steam.
+4. Grill the steaks for 1 to 2 minutes on each side, until lightly coloured. Lay them on a platter, season with pepper, drizzle over the rest of the oil, scatter with parsley and serve with the lemon wedges.

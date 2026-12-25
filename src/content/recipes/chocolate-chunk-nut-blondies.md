@@ -1,0 +1,204 @@
+---
+title: Chocolate Chunk Nut Blondies
+description: Chewy brown-sugar bars studded with dark chocolate chunks and toasted pecans and walnuts, baked in one square tin and cut into 25 pieces.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2017/07/Blondies-stacked-copy.jpg
+imageAlt: Chocolate Chunk Nut Blondies
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/chocolate-chunk-nut-blondies/
+  kcalPerServing: 134
+servings: 25
+prepTime: PT10M
+cookTime: PT25M
+totalTime: PT35M
+cuisine: American
+course: Dessert
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 182 g brown rice flour
+    quantity: 182
+    unit: g
+    item: brown rice flour
+    grams: 182
+    fdcId: 81001157
+    matchConfidence: medium
+    cooking: baked
+  - raw: ½ tsp baking powder
+    quantity: 0.5
+    unit: tsp
+    item: baking powder
+    grams: 2.3
+    milliliters: 2.46446
+    fdcId: 172804
+    matchConfidence: medium
+    cooking: baked
+  - raw: 6½ tbsp extra virgin olive oil
+    quantity: 6.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 87.8
+    milliliters: 96.1142
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 160 g honey
+    quantity: 160
+    unit: g
+    item: honey
+    grams: 160
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tsp vanilla extract
+    quantity: 2
+    unit: tsp
+    item: vanilla extract
+    grams: 8.4
+    milliliters: 9.85784
+    fdcId: 173471
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 egg
+    quantity: 1
+    item: egg
+    grams: 50
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 140 g dark chocolate (60–70 % cacao), cut into chunks
+    quantity: 140
+    unit: g
+    item: dark chocolate (60–70 % cacao)
+    note: cut into chunks
+    grams: 140
+    fdcId: 170273
+    matchConfidence: medium
+    cooking: baked
+  - raw: 25 g pecan halves, toasted and chopped
+    quantity: 25
+    unit: g
+    item: pecan halves
+    note: toasted and chopped
+    grams: 25
+    fdcId: 170182
+    matchConfidence: medium
+    cooking: baked
+  - raw: 25 g walnut halves, toasted and chopped
+    quantity: 25
+    unit: g
+    item: walnut halves
+    note: toasted and chopped
+    grams: 25
+    fdcId: 170187
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 129
+    energyKj: 538
+    protein_g: 1.5
+    fat_g: 7.7
+    satFat_g: 2.1
+    carbs_g: 14
+    fiber_g: 1.1
+    sugar_g: 6.7
+    sodium_mg: 12
+    availableCarb_g: 13
+  glycemic:
+    gi: 60
+    gl: 8
+    giBand: medium
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 99
+  nutriScore:
+    grade: D
+    points: 18
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.4
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: 0.9
+    nr: 19.7
+    lim: 18.8
+    penalties:
+      satFat: 8.1
+      freeSugar: 10.3
+      sodium: 0.4
+    coverage: 1
+    energySources:
+      - name: "dark chocolate (60–70 % cacao)"
+        pct: 26
+      - name: "extra virgin olive oil"
+        pct: 24
+      - name: "brown rice flour"
+        pct: 21
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 21
+    copper: 16
+  processing:
+    minimallyProcessedPct: 74
+    ultraProcessedPct: 26
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.86
+    ratios:
+      oligos: 0.059
+      fructose: 0.83
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.01
+      gos_g: 0.007
+      excessFructose_g: 0.332
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Set a shelf in the middle of the oven and heat it to 180°C. Line a 20 cm square tin with foil or baking paper and grease it.
+2. Combine the dry ingredients (flour and baking powder) in a small bowl using a whisk.
+3. Heat the olive oil in a pan or in a large microwave-safe bowl, move it to a mixing bowl if needed, and let it cool until just warm. Whisk in the honey and vanilla, then the egg.
+4. Fold in the flour mixture until a few streaks remain, then add the chocolate and nuts and fold only until mixed. Spread the batter in the tin and level the top.
+5. Bake for 20–25 minutes, until puffed and light golden, the edges are pulling away from the tin and a toothpick from the centre carries a few moist crumbs.
+6. Cool in the tin on a rack for 10 minutes, lift out by the lining and let cool completely. Peel off the lining and cut into a 5 by 5 grid. Keep the bars airtight at room temperature for 3 days, or wrap them one by one and freeze for a month.
+7. 192 g of chocolate chips can stand in for the chunks if you want to skip the chopping.

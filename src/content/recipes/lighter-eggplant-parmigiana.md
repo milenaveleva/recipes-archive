@@ -1,0 +1,197 @@
+---
+title: Lighter Eggplant Parmigiana
+description: Roasted rather than fried aubergine slices layered with tomato sauce, mozzarella and Parmesan and baked until bubbling.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2019/09/overhead-view-of-low-FODMAP-eggplant-parmigiana-in-white-casserole-on-cooling-rack.jpg
+imageAlt: Lighter Eggplant Parmigiana
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/lighter-low-fodmap-eggplant-parmigiana/
+  kcalPerServing: 345
+servings: 8
+prepTime: PT10M
+cookTime: PT1H
+totalTime: PT1H10M
+cuisine: Italian
+course: Main Course
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 4 tbsp garlic-infused olive oil, divided
+    quantity: 4
+    unit: tbsp
+    item: garlic-infused olive oil
+    note: divided
+    grams: 54
+    milliliters: 59.1472
+    fdcId: 171413
+    matchConfidence: medium
+    cooking: baked
+  - raw: 910 g aubergine, trimmed and cut into 6 mm rounds
+    quantity: 910
+    unit: g
+    item: aubergine
+    note: trimmed and cut into 6 mm rounds
+    grams: 910
+    fdcId: 169228
+    matchConfidence: high
+    cooking: baked
+  - raw: black pepper, to taste
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+  - raw: 225 g part-skim mozzarella, shredded
+    quantity: 225
+    unit: g
+    item: part-skim mozzarella
+    note: shredded
+    grams: 225
+    fdcId: 171244
+    matchConfidence: medium
+    cooking: baked
+  - raw: 100 g grated Parmesan
+    quantity: 100
+    unit: g
+    item: grated Parmesan
+    grams: 100
+    fdcId: 173431
+    matchConfidence: medium
+    cooking: baked
+  - raw: 720 ml marinara sauce
+    quantity: 720
+    unit: ml
+    item: marinara sauce
+    grams: 760.8
+    milliliters: 720
+    fdcId: 171192
+    matchConfidence: high
+    cooking: baked
+  - raw: 10 g basil leaves, fresh, torn
+    quantity: 10
+    unit: g
+    item: basil leaves
+    note: fresh, torn
+    grams: 10
+    fdcId: 172232
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 271
+    energyKj: 1134
+    protein_g: 13.9
+    fat_g: 17.5
+    satFat_g: 6.5
+    carbs_g: 15.8
+    fiber_g: 5.2
+    sugar_g: 9.3
+    sodium_mg: 817
+    availableCarb_g: 10.5
+  glycemic:
+    gi: 11
+    gl: 1
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: C
+    points: 5
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.01
+  balance:
+    score: 4
+    band: low
+    nrf: 28.6
+    nr: 56
+    lim: 27.4
+    penalties:
+      satFat: 12
+      freeSugar: 2.2
+      sodium: 13.1
+    coverage: 1
+    energySources:
+      - name: "part-skim mozzarella"
+        pct: 31
+      - name: "garlic-infused olive oil"
+        pct: 22
+      - name: "grated Parmesan"
+        pct: 19
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    calcium: 30
+    niacin: 28
+    vitE: 25
+    phosphorus: 25
+    vitK: 23
+    selenium: 23
+    copper: 21
+    riboflavin: 19
+    manganese: 18
+    vitB6: 17
+    zinc: 16
+    vitB12: 15
+    vitA: 14
+    potassium: 13
+    magnesium: 11
+    pantothenicAcid: 10
+    folate: 10
+  processing:
+    minimallyProcessedPct: 32.7
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 6
+    band: moderate
+    lowFodmap: false
+    load: 1.863
+    ratios:
+      oligos: 1.288
+      fructose: 0.19
+      polyols: 0.626
+      lactose: 0.334
+    perServing:
+      fructan_g: 0.365
+      gos_g: 0.021
+      excessFructose_g: 0.029
+      lactose_g: 0.334
+      sorbitol_g: 0.125
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Set racks in the upper and lower thirds of the oven and heat it to 200°C. Get out two large rimmed baking sheets.
+2. Brush each sheet with 1 tablespoon of the garlic oil and lay the aubergine rounds on them; a little overlap is fine. Brush the tops with the remaining oil and season with pepper.
+3. Roast for about 15 minutes, turn the slices, swap the trays between racks and turn them around, then roast about 15 minutes more until soft.
+4. Spread 240 ml of the sauce over the base of a 23 x 33 cm baking dish. Lay in half the aubergine, scatter over half of each cheese and spoon 240 ml of sauce on top. Repeat with the remaining aubergine, the last of the sauce and the rest of the cheese.
+5. Bake for 25 to 30 minutes, until the sauce bubbles and the cheese has browned in spots. Rest at least 5 minutes, then scatter over the basil and serve.
+6. It is good at room temperature as well, and improves after a night in the fridge under foil. Reheat covered with foil in a 180°C oven, or in the microwave.
+7. Peel the aubergine first if it is older and its skin has turned tough.

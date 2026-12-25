@@ -1,0 +1,146 @@
+---
+title: Cranberry Sauce with Orange Marmalade
+description: A quick, glossy cranberry sauce simmered with bitter orange marmalade, orange juice and a stick of cinnamon.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2018/11/overhead-view-of-Low-FODMAP-Cranberry-Sauce-with-Orange-Marmalade-with-silver-spoon-alongside.jpg
+imageAlt: Cranberry Sauce with Orange Marmalade
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/fodmap-it-cranberry-sauce-with-orange-marmalade/
+  kcalPerServing: 57
+servings: 24
+prepTime: PT5M
+cookTime: PT10M
+totalTime: PT15M
+cuisine: American
+course: Condiment
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 340 g cranberries
+    quantity: 340
+    unit: g
+    item: cranberries
+    grams: 340
+    fdcId: 171722
+    matchConfidence: high
+    cooking: boiled
+  - raw: 360 ml bitter orange marmalade
+    quantity: 360
+    unit: ml
+    item: bitter orange marmalade
+    grams: 480
+    milliliters: 360
+    fdcId: 169641
+    matchConfidence: medium
+    cooking: boiled
+    proxyOk: true
+  - raw: 165 ml orange juice
+    quantity: 165
+    unit: ml
+    item: orange juice
+    grams: 173
+    milliliters: 165
+    fdcId: 169098
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 cinnamon stick (7.5 cm)
+    quantity: 1
+    item: cinnamon stick
+    note: 7.5 cm
+    matchConfidence: none
+    excludeFromNutrition: true
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 65
+    energyKj: 273
+    protein_g: 0.2
+    fat_g: 0
+    satFat_g: 0
+    carbs_g: 16.2
+    fiber_g: 0.7
+    sugar_g: 10.9
+    sodium_mg: 7
+    availableCarb_g: 15.5
+  glycemic:
+    gi: 61
+    gl: 9
+    giBand: medium
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 12
+  nutriScore:
+    grade: C
+    points: 9
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.1
+    band: neutral
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -9.7
+    nr: 22.3
+    lim: 32
+    penalties:
+      satFat: 0
+      freeSugar: 31.5
+      sodium: 0.4
+    coverage: 1
+    energySources:
+      - name: "bitter orange marmalade"
+        pct: 85
+      - name: "cranberries"
+        pct: 10
+      - name: "orange juice"
+        pct: 5
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  processing:
+    minimallyProcessedPct: 14.9
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.082
+    ratios:
+      oligos: 0.019
+      fructose: 0.072
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.004
+      gos_g: 0
+      excessFructose_g: 0.029
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Put the cranberries, marmalade, orange juice and cinnamon stick in a medium saucepan and stir them together well.
+2. Bring to a gentle simmer over low to medium heat and cook for 5–10 minutes, stirring now and then, until the berries burst and the sauce turns thick and shiny.
+3. Let it cool, lift out the cinnamon stick and keep the sauce in a sealed container in the fridge for up to 4 days. Let it come back to room temperature before serving.
+4. Sort through the cranberries before cooking and throw out any that are soft or bruised, along with stray stems and leaves.

@@ -1,0 +1,154 @@
+---
+title: Chocolate Bark with Fresh Pomegranate Seeds
+description: A simple homemade chocolate of cacao butter, cacao powder and syrup poured over a bed of jewel-like pomegranate seeds and broken into shards.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2018/07/Chocolate-Bark-w.-Fresh-Pomegranate-Seeds.jpg
+imageAlt: Chocolate Bark with Fresh Pomegranate Seeds
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/chocolate-bark-with-fresh-pomegranate-seeds/
+  kcalPerServing: 128
+servings: 20
+prepTime: PT1H10M
+cookTime: PT5M
+totalTime: PT1H15M
+cuisine: American
+course: Dessert
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 87 g pomegranate seeds
+    quantity: 87
+    unit: g
+    item: pomegranate seeds
+    grams: 87
+    fdcId: 169134
+    matchConfidence: medium
+    cooking: raw
+  - raw: 125 g cacao butter, coarsely chopped
+    quantity: 125
+    unit: g
+    item: cacao butter
+    note: coarsely chopped
+    grams: 125
+    fdcId: 94828296
+    matchConfidence: medium
+    cooking: raw
+  - raw: 85 g raw cacao powder
+    quantity: 85
+    unit: g
+    item: raw cacao powder
+    grams: 85
+    fdcId: 169593
+    matchConfidence: medium
+    cooking: raw
+  - raw: 120 ml honey
+    quantity: 120
+    unit: ml
+    item: honey
+    grams: 171.9
+    milliliters: 120
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 103
+    energyKj: 430
+    protein_g: 0.9
+    fat_g: 7.2
+    satFat_g: 4.3
+    carbs_g: 9.7
+    fiber_g: 1.2
+    sugar_g: 7.7
+    sodium_mg: 2
+    availableCarb_g: 8.5
+  glycemic:
+    gi: 61
+    gl: 5
+    giBand: medium
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 83
+  nutriScore:
+    grade: E
+    points: 22
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.8
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -17.8
+    nr: 16.9
+    lim: 34.7
+    penalties:
+      satFat: 20.9
+      freeSugar: 13.7
+      sodium: 0.1
+    coverage: 1
+    energySources:
+      - name: "cacao butter"
+        pct: 55
+      - name: "honey"
+        pct: 25
+      - name: "raw cacao powder"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 19
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 4
+    band: moderate
+    lowFodmap: false
+    load: 1.217
+    ratios:
+      oligos: 0.008
+      fructose: 1.213
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.002
+      gos_g: 0
+      excessFructose_g: 0.485
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Line a rimmed baking tray with baking paper and spread the pomegranate seeds over it in a roughly 30 cm square.
+2. Melt the cacao butter gently in a small pan over low heat. Off the heat, whisk in the cacao powder and honey until glossy and completely smooth.
+3. Straight away, pour the chocolate over the seeds and spread it with a spatula to cover the square evenly.
+4. Chill for about an hour, until firm, then snap it into pieces of 2.5–7.5 cm.
+5. Keep the bark in a sealed container in the fridge and eat it within 3 to 5 days, while the seeds are still fresh.
+6. Use plump, very fresh pomegranate seeds; wet or soft ones spoil the bark quickly.

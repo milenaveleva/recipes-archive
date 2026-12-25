@@ -1,0 +1,170 @@
+---
+title: Ginger Cranberry Sauce with Tangerines
+description: Cranberries cooked down with thin slices of whole tangerine, orange juice and fresh ginger into a chunky, tangy holiday sauce.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2020/10/closeup-up-horizontal-shot-of-cranberry-sauce-in-footed-glass-dish-e1602503547156.jpg
+imageAlt: Ginger Cranberry Sauce with Tangerines
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-ginger-cranberry-sauce-with-tangerines/
+  kcalPerServing: 127
+servings: 12
+prepTime: PT10M
+cookTime: PT1H10M
+totalTime: PT1H20M
+cuisine: American
+course: Condiment
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 360 ml water
+    quantity: 360
+    unit: ml
+    item: water
+    grams: 360.6
+    milliliters: 360
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 200 g honey
+    quantity: 200
+    unit: g
+    item: honey
+    grams: 200
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: 240 ml fresh orange juice
+    quantity: 240
+    unit: ml
+    item: fresh orange juice
+    grams: 251.6
+    milliliters: 240
+    fdcId: 169098
+    matchConfidence: high
+    cooking: boiled
+  - raw: 4 tangerines, thinly sliced, seeds removed
+    quantity: 4
+    item: tangerines
+    note: thinly sliced, seeds removed
+    grams: 350
+    fdcId: 89028935
+    matchConfidence: medium
+    cooking: boiled
+    proxyOk: true
+  - raw: 455 g cranberries
+    quantity: 455
+    unit: g
+    item: cranberries
+    grams: 455
+    fdcId: 171722
+    matchConfidence: high
+    cooking: boiled
+  - raw: 4 g fresh ginger, finely grated
+    quantity: 4
+    unit: g
+    item: fresh ginger
+    note: finely grated
+    grams: 4
+    fdcId: 169231
+    matchConfidence: high
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 88
+    energyKj: 370
+    protein_g: 0.5
+    fat_g: 0.2
+    satFat_g: 0
+    carbs_g: 22.9
+    fiber_g: 1.9
+    sugar_g: 19
+    sodium_mg: 2
+    availableCarb_g: 21
+  glycemic:
+    gi: 60
+    gl: 13
+    giBand: medium
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 91
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.6
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.02
+  balance:
+    score: 2
+    band: poor
+    nrf: 15.5
+    nr: 50.6
+    lim: 35.1
+    penalties:
+      satFat: 0.1
+      freeSugar: 34.9
+      sodium: 0.1
+    coverage: 1
+    energySources:
+      - name: "honey"
+        pct: 57
+      - name: "cranberries"
+        pct: 20
+      - name: "tangerines"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 25
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 6.456
+    ratios:
+      oligos: 0.256
+      fructose: 6.328
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.051
+      gos_g: 0
+      excessFructose_g: 0.949
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. In a non-reactive saucepan, combine 240 ml of the water with the honey and orange juice, then add the tangerine slices.
+2. Bring it to the boil over medium-high heat, lower the heat, set the lid ajar and let it bubble gently for about an hour, until the peel is tender.
+3. Pour in the rest of the water, add the cranberries and ginger and simmer for roughly 10 minutes more, until the berries burst.
+4. Let the sauce cool before serving. It keeps in a sealed container in the fridge for up to 4 days; let it come back to room temperature before it goes to the table.

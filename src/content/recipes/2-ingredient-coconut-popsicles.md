@@ -1,0 +1,125 @@
+---
+title: 2-Ingredient Coconut Popsicles
+description: Rich ice pops made by blending chilled full-fat coconut milk with a little syrup and freezing overnight.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2019/07/bite-taken-out-of-low-FODMAP-coconut-popsicles.jpg
+imageAlt: 2-Ingredient Coconut Popsicles
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-2-ingredient-coconut-popsicles/
+  kcalPerServing: 87
+servings: 6
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Dessert
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 370 g reduced-fat coconut milk, chilled
+    quantity: 370
+    unit: g
+    item: reduced-fat coconut milk
+    note: chilled
+    grams: 370
+    fdcId: 9000104
+    matchConfidence: high
+    cooking: raw
+  - raw: 60 ml honey
+    quantity: 60
+    unit: ml
+    item: honey
+    grams: 86
+    milliliters: 60
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 92
+    energyKj: 386
+    protein_g: 0.5
+    fat_g: 5.3
+    satFat_g: 4.7
+    carbs_g: 12.5
+    fiber_g: 0
+    sugar_g: 12.4
+    sodium_mg: 4
+    availableCarb_g: 12.5
+  glycemic:
+    gi: 58
+    gl: 7
+    giBand: medium
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 94
+  nutriScore:
+    grade: D
+    points: 11
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 1.3
+    band: pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -38.7
+    nr: 12.3
+    lim: 51
+    penalties:
+      satFat: 25.3
+      freeSugar: 25.5
+      sodium: 0.2
+    coverage: 1
+    energySources:
+      - name: "reduced-fat coconut milk"
+        pct: 53
+      - name: "honey"
+        pct: 47
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  processing:
+    minimallyProcessedPct: 47.3
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 5.044
+    ratios:
+      oligos: 0.169
+      fructose: 4.959
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.042
+      gos_g: 0.009
+      excessFructose_g: 0.744
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Put the cold coconut milk and the honey in a blender, cover and blend until completely smooth.
+2. Divide between ice-pop moulds, push in the sticks and freeze overnight.
+3. To unmould, hold the outside of the mould under warm running water for a few seconds. Serve at once; they keep in the freezer for up to 4 days.
+4. Light coconut milk also works, though the pops come out less creamy.

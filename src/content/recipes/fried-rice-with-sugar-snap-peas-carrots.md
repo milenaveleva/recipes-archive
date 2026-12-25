@@ -1,0 +1,214 @@
+---
+title: Fried Rice with Sugar Snap Peas & Carrots
+description: A quick wok-fried rice with diced carrot, sliced sugar snap peas, spring onion greens and scrambled egg, seasoned with oyster sauce and toasted sesame oil.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2019/04/overhead-image-of-low-FODMAP-fried-rice-with-sugar-snap-peas-and-carrots-on-a-blue-plate.jpg
+imageAlt: Fried Rice with Sugar Snap Peas & Carrots
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-fried-rice-with-sugar-snap-peas-carrots/
+  kcalPerServing: 425
+servings: 4
+prepTime: PT10M
+cookTime: PT10M
+totalTime: PT20M
+cuisine: Chinese
+course: Main Course
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 2 tbsp garlic-infused olive oil
+    quantity: 2
+    unit: tbsp
+    item: garlic-infused olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: medium
+    cooking: fried
+  - raw: 32 g spring onion greens, chopped
+    quantity: 32
+    unit: g
+    item: spring onion greens
+    note: chopped
+    grams: 32
+    fdcId: 170005
+    matchConfidence: medium
+    cooking: fried
+  - raw: 3 medium carrots, diced
+    quantity: 3
+    unit: medium
+    item: carrots
+    note: diced
+    grams: 183
+    fdcId: 170393
+    matchConfidence: high
+    cooking: fried
+  - raw: 12 sugar snap peas, sliced
+    quantity: 12
+    item: sugar snap peas
+    note: sliced
+    grams: 60
+    fdcId: 170010
+    matchConfidence: medium
+    cooking: fried
+  - raw: 3 eggs, beaten
+    quantity: 3
+    item: eggs
+    note: beaten
+    grams: 150
+    fdcId: 171287
+    matchConfidence: high
+    cooking: fried
+  - raw: 320 g brown rice, dry
+    quantity: 320
+    unit: g
+    item: brown rice
+    note: dry
+    grams: 320
+    fdcId: 169703
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 60 ml oyster sauce
+    quantity: 60
+    unit: ml
+    item: oyster sauce
+    grams: 73
+    milliliters: 60
+    fdcId: 174529
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tbsp toasted sesame oil
+    quantity: 1
+    unit: tbsp
+    item: toasted sesame oil
+    grams: 13.6
+    milliliters: 14.7868
+    fdcId: 171016
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp hot sauce
+    quantity: 1
+    unit: tsp
+    item: hot sauce
+    grams: 6.5
+    milliliters: 4.92892
+    fdcId: 171186
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 475
+    energyKj: 1989
+    protein_g: 12
+    fat_g: 16.5
+    satFat_g: 3.1
+    carbs_g: 69.7
+    fiber_g: 4.8
+    sugar_g: 3.9
+    sodium_mg: 624
+    availableCarb_g: 64.8
+  glycemic:
+    gi: 67
+    gl: 43
+    giBand: medium
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 94
+  nutriScore:
+    grade: B
+    points: 2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.1
+    band: neutral
+    method: fii v5
+  balance:
+    score: 3
+    band: low
+    nrf: 26
+    nr: 35.1
+    lim: 9
+    penalties:
+      satFat: 3.3
+      freeSugar: 0.1
+      sodium: 5.7
+    coverage: 1
+    energySources:
+      - name: "brown rice"
+        pct: 62
+      - name: "garlic-infused olive oil"
+        pct: 13
+      - name: "eggs"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 105
+    selenium: 48
+    vitA: 44
+    niacin: 38
+    copper: 36
+    thiamin: 34
+    vitB6: 31
+    phosphorus: 27
+    vitK: 26
+    pantothenicAcid: 26
+    magnesium: 26
+    riboflavin: 23
+    choline: 22
+    zinc: 22
+    vitE: 16
+    vitB12: 15
+    vitC: 13
+    iron: 13
+    folate: 11
+    potassium: 10
+  processing:
+    minimallyProcessedPct: 97.7
+    ultraProcessedPct: 2.3
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 3.354
+    ratios:
+      oligos: 2.952
+      fructose: 0.348
+      polyols: 0.458
+      lactose: 0
+    perServing:
+      fructan_g: 0.538
+      gos_g: 0.069
+      excessFructose_g: 0.052
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0.092
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Cook the brown rice in plenty of boiling water until tender; drain.
+2. Set a wok or large heavy frying pan over medium-high heat, add the oil and wait until it shimmers. Stir-fry the spring onion greens for about 30 seconds, just until they start to wilt.
+3. Add the carrots and snap peas and keep them moving for 1 to 2 minutes, until crisp-tender.
+4. Pour in the eggs and give them about 5 seconds to begin setting, then add the rice and fold the egg up through it with a spatula until everything is evenly mixed.
+5. Stir in the oyster sauce and sesame oil, add hot sauce to taste and serve at once.

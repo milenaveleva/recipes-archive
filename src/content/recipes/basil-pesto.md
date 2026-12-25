@@ -1,0 +1,153 @@
+---
+title: Basil Pesto
+description: A food-processor pesto of fresh basil, pine nuts and Parmigiano Reggiano bound with garlic-infused olive oil.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2017/06/Basil-pesto-in-dish-copy-e1541977832277.jpg
+imageAlt: Basil Pesto
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/basil-pesto/
+  kcalPerServing: 422
+servings: 4
+prepTime: PT10M
+totalTime: PT10M
+cuisine: Italian
+course: Sauce
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 96 g basil leaves, fresh
+    quantity: 96
+    unit: g
+    item: basil leaves
+    note: fresh
+    grams: 96
+    fdcId: 172232
+    matchConfidence: high
+    cooking: raw
+  - raw: 11 tbsp garlic-infused olive oil
+    quantity: 11
+    unit: tbsp
+    item: garlic-infused olive oil
+    grams: 148.5
+    milliliters: 162.6548
+    fdcId: 171413
+    matchConfidence: medium
+    cooking: raw
+  - raw: 44 g pine nuts
+    quantity: 44
+    unit: g
+    item: pine nuts
+    grams: 44
+    fdcId: 170591
+    matchConfidence: high
+    cooking: raw
+  - raw: 66 g Parmigiano Reggiano, finely grated
+    quantity: 66
+    unit: g
+    item: Parmigiano Reggiano
+    note: finely grated
+    grams: 66
+    fdcId: 96166000
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 473
+    energyKj: 1980
+    protein_g: 7.6
+    fat_g: 49.7
+    satFat_g: 8.7
+    carbs_g: 2.1
+    fiber_g: 0.8
+    sugar_g: 0.5
+    sodium_mg: 101
+    availableCarb_g: 1.3
+  glycemic:
+    gi: 20
+    gl: 0
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: D
+    points: 16
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.7
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 14.3
+    nr: 24.5
+    lim: 10.2
+    penalties:
+      satFat: 9.2
+      freeSugar: 0
+      sodium: 0.9
+    coverage: 0.81
+    energySources:
+      - name: "garlic-infused olive oil"
+        pct: 69
+      - name: "pine nuts"
+        pct: 16
+      - name: "Parmigiano Reggiano"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 107
+    manganese: 54
+    vitE: 44
+    copper: 27
+    calcium: 18
+    magnesium: 12
+  processing:
+    minimallyProcessedPct: 86.2
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.272
+    ratios:
+      oligos: 0.272
+      fructose: 0
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.067
+      gos_g: 0.014
+      excessFructose_g: 0
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Put the basil, oil and pine nuts into a food processor with the metal blade. Pulse a few times to chop, then run the machine until it turns into a paste, scraping the bowl down once or twice.
+2. Add the grated cheese and process again until it is mixed in and fairly smooth; a little texture is fine.
+3. Spoon the pesto into an airtight container and pour a thin film of oil over the surface so it keeps its green colour. It keeps in the fridge for up to a week with shop-bought garlic oil, or 3 days with freshly made oil. For longer storage, freeze it in small portions for up to a month and thaw overnight in the fridge.

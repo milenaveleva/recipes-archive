@@ -1,0 +1,267 @@
+---
+title: Loaded Vegetarian Stuffing
+description: Oven-dried bread cubes folded with buttery leek greens, celery, mushrooms and kale, plus roasted squash, chestnuts, grapes and fresh herbs, baked until crisp on top.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2019/11/Loaded-Low-FODMAP-Vegetarian-Stuffing-in-oval-dish-on-gray-backdrop.jpg
+imageAlt: Loaded Vegetarian Stuffing
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/loaded-low-fodmap-vegetarian-stuffing/
+  kcalPerServing: 259
+servings: 12
+prepTime: PT10M
+cookTime: PT1H45M
+totalTime: PT1H55M
+cuisine: American
+course: Side Dish
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 600 ml vegetable broth
+    quantity: 600
+    unit: ml
+    item: vegetable broth
+    grams: 560.5
+    milliliters: 600
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: baked
+  - raw: 455 g whole-wheat bread, cubed with crusts
+    quantity: 455
+    unit: g
+    item: whole-wheat bread
+    note: cubed with crusts
+    grams: 455
+    fdcId: 9000124
+    matchConfidence: high
+    cooking: baked
+  - raw: 8½ tbsp garlic-infused olive oil
+    quantity: 8.5
+    unit: tbsp
+    item: garlic-infused olive oil
+    grams: 114.8
+    milliliters: 125.6878
+    fdcId: 171413
+    matchConfidence: medium
+    cooking: fried
+  - raw: 72 g leek greens, finely chopped
+    quantity: 72
+    unit: g
+    item: leek greens
+    note: finely chopped
+    grams: 72
+    fdcId: 81006308
+    matchConfidence: medium
+    cooking: fried
+  - raw: 32 g spring onion greens, finely chopped
+    quantity: 32
+    unit: g
+    item: spring onion greens
+    note: finely chopped
+    grams: 32
+    fdcId: 170005
+    matchConfidence: medium
+    cooking: fried
+  - raw: 2 celery stalks, finely chopped
+    quantity: 2
+    item: celery stalks
+    note: finely chopped
+    grams: 80
+    fdcId: 169988
+    matchConfidence: medium
+    cooking: fried
+  - raw: 115 g oyster mushrooms, chopped
+    quantity: 115
+    unit: g
+    item: oyster mushrooms
+    note: chopped
+    grams: 115
+    fdcId: 168580
+    matchConfidence: high
+    cooking: fried
+  - raw: 115 g curly kale, stemmed and finely chopped
+    quantity: 115
+    unit: g
+    item: curly kale
+    note: stemmed and finely chopped
+    grams: 115
+    fdcId: 94295455
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tbsp marjoram, fresh, chopped
+    quantity: 1
+    unit: tbsp
+    item: marjoram
+    note: fresh, chopped
+    grams: 1.7
+    milliliters: 14.7868
+    fdcId: 170928
+    matchConfidence: medium
+    cooking: fried
+  - raw: 225 g kabocha squash, peeled and diced
+    quantity: 225
+    unit: g
+    item: kabocha squash
+    note: peeled and diced
+    grams: 225
+    fdcId: 81006048
+    matchConfidence: high
+    cooking: boiled
+  - raw: 170 g cooked peeled chestnuts, chopped
+    quantity: 170
+    unit: g
+    item: cooked peeled chestnuts
+    note: chopped
+    grams: 170
+    fdcId: 170190
+    matchConfidence: medium
+    cooking: baked
+  - raw: 150 g red seedless grapes, halved
+    quantity: 150
+    unit: g
+    item: red seedless grapes
+    note: halved
+    grams: 150
+    fdcId: 174683
+    matchConfidence: high
+    cooking: baked
+  - raw: 8 g flat-leaf parsley, chopped
+    quantity: 8
+    unit: g
+    item: flat-leaf parsley
+    note: chopped
+    grams: 8
+    fdcId: 170416
+    matchConfidence: high
+    cooking: baked
+  - raw: black pepper, to taste
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 304
+    energyKj: 1274
+    protein_g: 9.2
+    fat_g: 12.2
+    satFat_g: 1.8
+    carbs_g: 41.7
+    fiber_g: 6.5
+    sugar_g: 8.4
+    sodium_mg: 414
+    availableCarb_g: 35
+  glycemic:
+    gi: 58
+    gl: 20
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 76
+  nutriScore:
+    grade: C
+    points: 4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.1
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.01
+  balance:
+    score: 6
+    band: moderate
+    nrf: 39.5
+    nr: 50
+    lim: 10.4
+    penalties:
+      satFat: 3
+      freeSugar: 1.5
+      sodium: 5.9
+    coverage: 1
+    energySources:
+      - name: "whole-wheat bread"
+        pct: 48
+      - name: "garlic-infused olive oil"
+        pct: 28
+      - name: "cooked peeled chestnuts"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 64
+    selenium: 28
+    copper: 28
+    vitE: 27
+    vitK: 27
+    vitC: 25
+    thiamin: 24
+    niacin: 21
+    magnesium: 15
+    riboflavin: 14
+    vitB6: 14
+    phosphorus: 13
+    pantothenicAcid: 12
+    iron: 12
+    calcium: 11
+    zinc: 11
+    vitA: 10
+    folate: 10
+    potassium: 10
+  processing:
+    minimallyProcessedPct: 51.1
+    ultraProcessedPct: 48.1
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 4.696
+    ratios:
+      oligos: 3.477
+      fructose: 1.116
+      polyols: 1.322
+      lactose: 0
+    perServing:
+      fructan_g: 0.643
+      gos_g: 0.17
+      excessFructose_g: 0.167
+      lactose_g: 0
+      sorbitol_g: 0.024
+      mannitol_g: 0.505
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Heat the oven to 135°C. Line a rimmed baking sheet with baking paper and grease a 2.8-litre casserole dish.
+2. Boil or steam the diced squash until only just tender, drain well and set aside.
+3. Spread the bread cubes on the sheet and dry them in the oven for 35 to 45 minutes, shaking the tray a few times so they toast evenly. Then raise the oven to 180°C.
+4. Meanwhile, heat the olive oil with the garlic oil in a large frying pan over medium heat. Add the leek and spring onion greens, celery and mushrooms and cook slowly for several minutes until very soft; taking your time here builds the flavour. Stir in the kale and 1 tablespoon of marjoram and cook a few minutes more, until the kale wilts but stays bright green.
+5. Transfer the vegetables to a large bowl and fold through the squash, chestnuts, grapes and parsley. Add the toasted bread and mix thoroughly, then pour in enough broth to moisten it evenly; it should feel slightly damp rather than dry. Season with pepper if it needs it.
+6. Pack it into the casserole and seal with foil. (At this stage it can be chilled overnight; let it come back to room temperature before baking.)
+7. Bake covered for 30 minutes, uncover, splash in a little more broth if it looks dry, and bake 15 to 20 minutes longer until piping hot with a crisp top.
+8. Order the cooked chestnuts ahead if your shop does not stock them; they are easy to buy online.

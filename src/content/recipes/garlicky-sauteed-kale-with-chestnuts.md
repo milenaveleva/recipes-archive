@@ -1,0 +1,164 @@
+---
+title: Garlicky Sautéed Kale with Chestnuts
+description: Curly kale turned in garlic-scented oil until just wilted, with chopped chestnuts and a splash of orange juice for sweetness.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2019/10/overhead-view-of-Garlicky-Low-FODMAP-Saut%C3%A9ed-Kale-with-Chestnuts-in-oval-decorative-bowl.jpg
+imageAlt: Garlicky Sautéed Kale with Chestnuts
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/garlicky-low-fodmap-sauteed-kale-with-chestnuts/
+  kcalPerServing: 118
+servings: 10
+prepTime: PT5M
+cookTime: PT5M
+totalTime: PT10M
+cuisine: American
+course: Side Dish
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 4 tbsp garlic-infused olive oil
+    quantity: 4
+    unit: tbsp
+    item: garlic-infused olive oil
+    grams: 54
+    milliliters: 59.1472
+    fdcId: 171413
+    matchConfidence: medium
+    cooking: fried
+  - raw: 570 g curly kale, stemmed and torn into bite-sized pieces
+    quantity: 570
+    unit: g
+    item: curly kale
+    note: stemmed and torn into bite-sized pieces
+    grams: 570
+    fdcId: 94295455
+    matchConfidence: medium
+    eatenFraction: 0.7
+    cooking: fried
+  - raw: 170 g roasted chestnuts, chopped
+    quantity: 170
+    unit: g
+    item: roasted chestnuts
+    note: chopped
+    grams: 170
+    fdcId: 170190
+    matchConfidence: medium
+    cooking: fried
+  - raw: 30 ml orange juice
+    quantity: 30
+    unit: ml
+    item: orange juice
+    grams: 31.4
+    milliliters: 30
+    fdcId: 169098
+    matchConfidence: high
+    cooking: fried
+  - raw: black pepper, to taste
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 114
+    energyKj: 479
+    protein_g: 2.4
+    fat_g: 6.1
+    satFat_g: 0.9
+    carbs_g: 14.6
+    fiber_g: 4.6
+    sugar_g: 3.2
+    sodium_mg: 12
+    availableCarb_g: 9.9
+  glycemic:
+    gi: 30
+    gl: 3
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 3
+  nutriScore:
+    grade: A
+    points: -3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.01
+  balance:
+    score: 9
+    band: excellent
+    nrf: 110.4
+    nr: 115.1
+    lim: 4.7
+    penalties:
+      satFat: 3.8
+      freeSugar: 0.5
+      sodium: 0.4
+    coverage: 1
+    energySources:
+      - name: "garlic-infused olive oil"
+        pct: 42
+      - name: "roasted chestnuts"
+        pct: 36
+      - name: "curly kale"
+        pct: 21
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 52
+    vitA: 20
+    vitE: 11
+    calcium: 10
+    copper: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.379
+    ratios:
+      oligos: 0.42
+      fructose: 0.75
+      polyols: 0.419
+      lactose: 0
+    perServing:
+      fructan_g: 0.065
+      gos_g: 0.055
+      excessFructose_g: 0.112
+      lactose_g: 0
+      sorbitol_g: 0.084
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Warm the oil in a large, wide frying pan over low to medium heat. Add the kale and keep lifting and turning it with tongs so every piece gets coated and cooks evenly.
+2. Once the leaves start to collapse, add the chestnuts and orange juice and keep tossing until the kale is wilted but still vivid green with a little bite. Season with pepper and serve at once.
+3. The kale weight is as bought, with stems; the stems account for a good share of it.

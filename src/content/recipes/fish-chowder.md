@@ -1,0 +1,271 @@
+---
+title: Fish Chowder
+description: A creamy New England-style chowder of mild white fish, potatoes and sweet root vegetables simmered in clam juice with thyme and bay.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2019/10/closeup-of-low-FODMAP-fish-chowder-on-spoon-and-in-rustic-blue-bowl.jpg
+imageAlt: Fish Chowder
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-fish-chowder/
+  kcalPerServing: 434
+servings: 6
+prepTime: PT10M
+cookTime: PT20M
+totalTime: PT30M
+cuisine: American
+course: Soup
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 1 tbsp extra virgin olive oil
+    quantity: 1
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 36 g leek greens, finely chopped
+    quantity: 36
+    unit: g
+    item: leek greens
+    note: finely chopped
+    grams: 36
+    fdcId: 81006308
+    matchConfidence: medium
+    cooking: fried
+  - raw: 2 medium carrots, chopped
+    quantity: 2
+    unit: medium
+    item: carrots
+    note: chopped
+    grams: 122
+    fdcId: 170393
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 medium parsnips, chopped
+    quantity: 2
+    unit: medium
+    item: parsnips
+    note: chopped
+    grams: 169.1
+    fdcId: 84006328
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 stalk celery, diced
+    quantity: 1
+    unit: stalk
+    item: celery
+    note: diced
+    grams: 64
+    fdcId: 169988
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1½ tsp thyme leaves, fresh
+    quantity: 1.5
+    unit: tsp
+    item: thyme leaves
+    note: fresh
+    grams: 1.2
+    milliliters: 7.39338
+    fdcId: 173470
+    matchConfidence: high
+    cooking: boiled
+  - raw: 480 ml clam juice
+    quantity: 480
+    unit: ml
+    item: clam juice
+    grams: 490.2
+    milliliters: 480
+    fdcId: 171882
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 240 ml water
+    quantity: 240
+    unit: ml
+    item: water
+    grams: 240.4
+    milliliters: 240
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 445 g russet potatoes, peeled and cut into chunks
+    quantity: 445
+    unit: g
+    item: russet potatoes
+    note: peeled and cut into chunks
+    grams: 445
+    fdcId: 170027
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 bay leaf
+    quantity: 1
+    item: bay leaf
+    fdcId: 170917
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 570 g haddock fillets
+    quantity: 570
+    unit: g
+    item: haddock fillets
+    grams: 570
+    fdcId: 86000582
+    matchConfidence: high
+    cooking: boiled
+  - raw: 240 ml plant-based cooking cream
+    quantity: 240
+    unit: ml
+    item: plant-based cooking cream
+    grams: 240
+    milliliters: 240
+    fdcId: 82011214
+    matchConfidence: high
+    cooking: boiled
+  - raw: black pepper, to taste
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tbsp flat-leaf parsley, finely chopped
+    quantity: 2
+    unit: tbsp
+    item: flat-leaf parsley
+    note: finely chopped
+    grams: 7.5
+    milliliters: 29.5736
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp chives, fresh, snipped
+    quantity: 1
+    unit: tbsp
+    item: chives
+    note: fresh, snipped
+    grams: 3
+    milliliters: 14.7868
+    fdcId: 169994
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 281
+    energyKj: 1176
+    protein_g: 21.3
+    fat_g: 9.1
+    satFat_g: 1.1
+    carbs_g: 30.1
+    fiber_g: 3.4
+    sugar_g: 6.7
+    sodium_mg: 439
+    availableCarb_g: 26.3
+  glycemic:
+    gi: 52
+    gl: 14
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 63
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.02
+  balance:
+    score: 6
+    band: moderate
+    nrf: 45.1
+    nr: 55.8
+    lim: 10.7
+    penalties:
+      satFat: 2
+      freeSugar: 1.9
+      sodium: 6.8
+    coverage: 1
+    energySources:
+      - name: "haddock fillets"
+        pct: 26
+      - name: "plant-based cooking cream"
+        pct: 22
+      - name: "russet potatoes"
+        pct: 21
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 33
+    vitB6: 22
+    vitA: 21
+    copper: 20
+    potassium: 19
+    vitE: 18
+    vitC: 14
+    magnesium: 14
+    manganese: 13
+    folate: 11
+    niacin: 10
+    iron: 10
+  processing:
+    minimallyProcessedPct: 64.4
+    ultraProcessedPct: 21.6
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 4.985
+    ratios:
+      oligos: 2.597
+      fructose: 2.95
+      polyols: 0.737
+      lactose: 0
+    perServing:
+      fructan_g: 0.372
+      gos_g: 0.147
+      excessFructose_g: 0.443
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0.147
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Heat the olive oil in a large heavy casserole over low to medium heat and cook the leek greens gently for 3 to 5 minutes, until soft but not coloured. Stir in the carrots, parsnips, celery and thyme and cook for a minute so they are coated in the olive oil.
+2. Pour in the clam juice and water, add the potatoes and bay leaf, cover and simmer for about 15 minutes, until all the vegetables are tender. Crush some of the vegetables against the side of the pot with a spoon or masher so their starch thickens the broth.
+3. Lower the heat, add the fish and the cream and keep the chowder below a simmer until the fish turns opaque and breaks into flakes; do not let it boil. Remove the bay leaf and season with pepper. It is good straight away and even better after resting for an hour.
+4. Ladle into bowls and scatter with parsley and chives if you like. Without the herbs, the chowder keeps overnight in the fridge; rewarm it very gently, never letting it boil.

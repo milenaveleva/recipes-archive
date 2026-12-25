@@ -1,0 +1,266 @@
+---
+title: Black Forest Cake
+description: Two dark chocolate cake layers filled with cherry-studded chocolate whipped cream, covered in more of the cream and decorated with piped rosettes and whole cherries.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2019/01/black-forest-cake-closeup.jpg
+imageAlt: Black Forest Cake
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-black-forest-cake/
+  kcalPerServing: 345
+servings: 20
+prepTime: PT20M
+totalTime: PT20M
+cuisine: German
+course: Dessert
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 399 g brown rice flour
+    group: Chocolate Cake
+    quantity: 399
+    unit: g
+    item: brown rice flour
+    grams: 399
+    fdcId: 81001157
+    matchConfidence: medium
+    cooking: baked
+  - raw: 297 g honey
+    group: Chocolate Cake
+    quantity: 297
+    unit: g
+    item: honey
+    grams: 297
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 56 g natural cocoa powder, sifted
+    group: Chocolate Cake
+    quantity: 56
+    unit: g
+    item: natural cocoa powder
+    note: sifted
+    grams: 56
+    fdcId: 169593
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 tsp baking soda
+    group: Chocolate Cake
+    quantity: 2
+    unit: tsp
+    item: baking soda
+    grams: 9.2
+    milliliters: 9.85784
+    fdcId: 175040
+    matchConfidence: medium
+    cooking: baked
+  - raw: 480 ml water, at room temperature
+    group: Chocolate Cake
+    quantity: 480
+    unit: ml
+    item: water
+    note: at room temperature
+    grams: 480.8
+    milliliters: 480
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: baked
+  - raw: 165 ml canola oil
+    group: Chocolate Cake
+    quantity: 165
+    unit: ml
+    item: canola oil
+    grams: 156.2
+    milliliters: 165
+    fdcId: 84006159
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tbsp apple cider vinegar
+    group: Chocolate Cake
+    quantity: 2
+    unit: tbsp
+    item: apple cider vinegar
+    grams: 30
+    milliliters: 29.5736
+    fdcId: 173469
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tbsp vanilla extract
+    group: Chocolate Cake
+    quantity: 1
+    unit: tbsp
+    item: vanilla extract
+    grams: 12.6
+    milliliters: 14.7868
+    fdcId: 173471
+    matchConfidence: high
+    cooking: baked
+  - raw: 240 g canned dark sweet cherries, drained
+    group: Filling and Cream
+    quantity: 240
+    unit: g
+    item: canned dark sweet cherries
+    note: drained
+    grams: 240
+    fdcId: 173957
+    matchConfidence: high
+    cooking: raw
+  - raw: 480 ml plant-based cooking cream
+    group: Filling and Cream
+    quantity: 480
+    unit: ml
+    item: plant-based cooking cream
+    grams: 480
+    milliliters: 480
+    fdcId: 82011214
+    matchConfidence: high
+    cooking: raw
+  - raw: 23 g honey
+    group: Filling and Cream
+    quantity: 23
+    unit: g
+    item: honey
+    grams: 23
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 21 g cocoa powder, sifted
+    group: Filling and Cream
+    quantity: 21
+    unit: g
+    item: cocoa powder
+    note: sifted
+    grams: 21
+    fdcId: 169593
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp vanilla extract
+    group: Filling and Cream
+    quantity: 1
+    unit: tsp
+    item: vanilla extract
+    grams: 4.2
+    milliliters: 4.92892
+    fdcId: 173471
+    matchConfidence: high
+    cooking: raw
+  - raw: 20 g dark chocolate, shaved
+    group: Filling and Cream
+    quantity: 20
+    unit: g
+    item: dark chocolate
+    note: shaved
+    grams: 20
+    fdcId: 170273
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 258
+    energyKj: 1080
+    protein_g: 3.2
+    fat_g: 13.2
+    satFat_g: 1.8
+    carbs_g: 33.3
+    fiber_g: 2.1
+    sugar_g: 15.2
+    sodium_mg: 135
+    availableCarb_g: 31.2
+  glycemic:
+    gi: 63
+    gl: 20
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 92
+  nutriScore:
+    grade: D
+    points: 11
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0
+    band: neutral
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: 6.3
+    nr: 22.5
+    lim: 16.2
+    penalties:
+      satFat: 3.6
+      freeSugar: 10.4
+      sodium: 2.3
+    coverage: 1
+    energySources:
+      - name: "brown rice flour"
+        pct: 28
+      - name: "canola oil"
+        pct: 27
+      - name: "honey"
+        pct: 19
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 45
+    copper: 28
+    vitE: 20
+    magnesium: 12
+  processing:
+    minimallyProcessedPct: 81.4
+    ultraProcessedPct: 16.4
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 6.577
+    ratios:
+      oligos: 0.684
+      fructose: 5.556
+      polyols: 0.68
+      lactose: 0
+    perServing:
+      fructan_g: 0.046
+      gos_g: 0.096
+      excessFructose_g: 0.833
+      lactose_g: 0
+      sorbitol_g: 0.136
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. For the cake, heat the oven to 180°C. Grease two 20 cm round tins, line the bases with baking paper and grease the paper.
+2. Whisk the flour, honey, cocoa and baking soda in a large bowl. In another bowl, whisk the water, oil, vinegar and vanilla. Pour the liquid into the dry mix and whisk until smooth, divide between the tins and rap them on the counter to knock out air bubbles.
+3. Bake for 25–35 minutes, until a skewer comes out with a few moist crumbs. Cool in the tins for 15 minutes, turn out, peel off the paper and let the layers cool completely.
+4. Level the tops of the cooled layers with a serrated knife, keeping the trimmings and crumbling them for decoration.
+5. Set aside 8 whole cherries for the top and blot them very dry. Chop the remaining cherries.
+6. Put the cream, honey, cocoa and vanilla into a chilled bowl and beat with an electric mixer to soft peaks, then a few seconds longer until stiff; stop before it turns grainy.
+7. Move about a third of the chocolate cream to a small bowl and fold the chopped cherries into it for the filling.
+8. Put one layer on a serving plate, spread the cherry filling over it to within about 6 mm of the edge, and set the second layer on top. Cover the top and sides with most of the remaining chocolate cream, smoothing it with a palette knife, and press cake crumbs around the base if you like.
+9. Spoon the rest of the cream into a piping bag fitted with a star nozzle and pipe rosettes over the top. Scatter shaved chocolate in the centre. The cake can be chilled under a cover overnight; set a reserved cherry on each rosette just before serving.

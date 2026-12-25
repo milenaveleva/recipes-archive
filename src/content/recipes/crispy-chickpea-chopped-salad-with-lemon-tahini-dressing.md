@@ -1,0 +1,301 @@
+---
+title: Crispy Chickpea Chopped Salad with Lemon Tahini Dressing
+description: Oven-crisped, smoked-paprika chickpeas tossed with chopped romaine, parsley, tomatoes and cucumber in a lemony tahini and Dijon dressing.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2025/01/closeup-Low-FODMAP-Crispy-Chickpea-Chopped-Salad-with-Lemon-Tahini-Dressing-hand-holding-plate.jpg
+imageAlt: Crispy Chickpea Chopped Salad with Lemon Tahini Dressing
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-crispy-chickpea-chopped-salad-with-lemon-tahini-dressing/
+  kcalPerServing: 252
+servings: 6
+prepTime: PT15M
+cookTime: PT25M
+totalTime: PT40M
+cuisine: American
+course: Main Course
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 92 g chickpeas, dry
+    group: Crispy Chickpeas
+    quantity: 92
+    unit: g
+    item: chickpeas
+    note: dry
+    grams: 92
+    fdcId: 173756
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tbsp garlic-infused olive oil
+    group: Crispy Chickpeas
+    quantity: 1
+    unit: tbsp
+    item: garlic-infused olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: medium
+    cooking: baked
+  - raw: black pepper, to taste
+    group: Crispy Chickpeas
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: baked
+  - raw: ⅛ tsp smoked paprika
+    group: Crispy Chickpeas
+    quantity: 0.125
+    unit: tsp
+    item: smoked paprika
+    grams: 0.3
+    milliliters: 0.616115
+    fdcId: 9000108
+    matchConfidence: medium
+    cooking: raw
+  - raw: 141 g romaine lettuce, shredded
+    group: Salad
+    quantity: 141
+    unit: g
+    item: romaine lettuce
+    note: shredded
+    grams: 141
+    fdcId: 169247
+    matchConfidence: high
+    cooking: raw
+  - raw: 16 g curly parsley, chopped
+    group: Salad
+    quantity: 16
+    unit: g
+    item: curly parsley
+    note: chopped
+    grams: 16
+    fdcId: 84006322
+    matchConfidence: high
+    cooking: raw
+  - raw: 32 g spring onion greens, chopped
+    group: Salad
+    quantity: 32
+    unit: g
+    item: spring onion greens
+    note: chopped
+    grams: 32
+    fdcId: 170005
+    matchConfidence: medium
+    cooking: raw
+  - raw: 140 g cherry tomatoes, halved
+    group: Salad
+    quantity: 140
+    unit: g
+    item: cherry tomatoes
+    note: halved
+    grams: 140
+    fdcId: 84009190
+    matchConfidence: high
+    cooking: raw
+  - raw: 100 g cucumber, chopped
+    group: Salad
+    quantity: 100
+    unit: g
+    item: cucumber
+    note: chopped
+    grams: 100
+    fdcId: 168409
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 ml lemon juice
+    group: Tahini Dressing
+    quantity: 30
+    unit: ml
+    item: lemon juice
+    grams: 30.9
+    milliliters: 30
+    fdcId: 167747
+    matchConfidence: high
+    eatenFraction: 0.75
+    cooking: raw
+  - raw: 1 tsp garlic seasoning
+    group: Tahini Dressing
+    quantity: 1
+    unit: tsp
+    item: garlic seasoning
+    milliliters: 4.92892
+    fdcId: 93000519
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 4 tbsp garlic-infused olive oil
+    group: Tahini Dressing
+    quantity: 4
+    unit: tbsp
+    item: garlic-infused olive oil
+    grams: 54
+    milliliters: 59.1472
+    fdcId: 171413
+    matchConfidence: medium
+    eatenFraction: 0.75
+    cooking: raw
+  - raw: 2 tbsp tahini, well stirred
+    group: Tahini Dressing
+    quantity: 2
+    unit: tbsp
+    item: tahini
+    note: well stirred
+    grams: 30
+    milliliters: 29.5736
+    fdcId: 169410
+    matchConfidence: medium
+    eatenFraction: 0.75
+    cooking: raw
+  - raw: 1 tbsp Dijon mustard
+    group: Tahini Dressing
+    quantity: 1
+    unit: tbsp
+    item: Dijon mustard
+    grams: 15
+    milliliters: 14.7868
+    fdcId: 82011013
+    matchConfidence: high
+    eatenFraction: 0.75
+    cooking: raw
+  - raw: 1 tbsp red wine vinegar
+    group: Tahini Dressing
+    quantity: 1
+    unit: tbsp
+    item: red wine vinegar
+    grams: 14.9
+    milliliters: 14.7868
+    fdcId: 82011220
+    matchConfidence: high
+    eatenFraction: 0.75
+    cooking: raw
+  - raw: ⅛ tsp dried oregano
+    group: Tahini Dressing
+    quantity: 0.125
+    unit: tsp
+    item: dried oregano
+    grams: 0.1
+    milliliters: 0.616115
+    fdcId: 171328
+    matchConfidence: medium
+    cooking: raw
+  - raw: black pepper, to taste
+    group: Tahini Dressing
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 178
+    energyKj: 743
+    protein_g: 4.7
+    fat_g: 12.1
+    satFat_g: 1.6
+    carbs_g: 14.3
+    fiber_g: 3.6
+    sugar_g: 3.3
+    sodium_mg: 55
+    availableCarb_g: 10.6
+  glycemic:
+    gi: 32
+    gl: 3
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 74
+  nutriScore:
+    grade: A
+    points: -4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.7
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.02
+  balance:
+    score: 6
+    band: moderate
+    nrf: 42.3
+    nr: 48.3
+    lim: 6.1
+    penalties:
+      satFat: 4.6
+      freeSugar: 0.1
+      sodium: 1.4
+    coverage: 1
+    energySources:
+      - name: "garlic-infused olive oil"
+        pct: 45
+      - name: "chickpeas"
+        pct: 33
+      - name: "tahini"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 37
+    manganese: 37
+    folate: 21
+    copper: 19
+    vitA: 14
+    vitC: 14
+    vitE: 11
+    thiamin: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 3.54
+    ratios:
+      oligos: 2.845
+      fructose: 1.306
+      polyols: 0.085
+      lactose: 0
+    perServing:
+      fructan_g: 0.485
+      gos_g: 0.228
+      excessFructose_g: 0.196
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0.017
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
+2. Chickpeas: heat the oven to 220°C with a rack in the middle. Spread the drained chickpeas on a clean linen tea towel, fold it over and rub briskly so the chickpeas roll against each other and shed their skins; discard the skins.
+3. Spread the chickpeas on a large baking sheet, toss them with 1 tablespoon of the oil. Roast for 20 to 25 minutes, until dry and lightly coloured. Dust with the smoked paprika and leave to cool while you prepare the rest.
+4. Salad: in a mixing bowl, toss together the romaine, parsley, spring onion greens, tomatoes and cucumber.
+5. Dressing: in a small bowl, whisk the lemon juice with the garlic seasoning, then whisk in the remaining oil, the tahini, mustard, vinegar and oregano until smooth. Season generously with pepper.
+6. Add the chickpeas to the vegetables and pour over about half the dressing, adding more to taste; around three quarters is usually right, and the rest keeps for another salad. Serve straight away, as it is best freshly dressed, though leftovers hold overnight in the fridge for a packed lunch.

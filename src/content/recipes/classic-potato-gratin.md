@@ -1,0 +1,189 @@
+---
+title: Classic Potato Gratin
+description: Thinly sliced potatoes simmered briefly in half-and-half with thyme and nutmeg, then baked under Gruyère until golden and bubbling.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2018/03/overhead-shot-of-potato-gratin-in-an-oval-casserole.jpg
+imageAlt: Classic Potato Gratin
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/classic-potato-gratin/
+  kcalPerServing: 152
+servings: 14
+prepTime: PT15M
+cookTime: PT40M
+totalTime: PT55M
+cuisine: French
+course: Side Dish
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 1 tsp extra virgin olive oil, for the dish
+    quantity: 1
+    unit: tsp
+    item: extra virgin olive oil
+    note: for the dish
+    grams: 4.5
+    milliliters: 4.92892
+    fdcId: 171413
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: baked
+  - raw: 910 g russet potatoes, peeled
+    quantity: 910
+    unit: g
+    item: russet potatoes
+    note: peeled
+    grams: 910
+    fdcId: 170027
+    matchConfidence: high
+    cooking: baked
+  - raw: 720 ml plant-based cooking cream
+    quantity: 720
+    unit: ml
+    item: plant-based cooking cream
+    grams: 720
+    milliliters: 720
+    fdcId: 82011214
+    matchConfidence: high
+    cooking: baked
+  - raw: black pepper, to taste
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: baked
+  - raw: ¼ tsp thyme leaves, fresh
+    quantity: 0.25
+    unit: tsp
+    item: thyme leaves
+    note: fresh
+    grams: 0.2
+    milliliters: 1.23223
+    fdcId: 173470
+    matchConfidence: high
+    cooking: baked
+  - raw: pinch of ground nutmeg
+    quantity: 1
+    unit: pinch
+    item: ground nutmeg
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 171326
+    matchConfidence: medium
+    cooking: baked
+  - raw: 115 g Gruyère cheese, grated
+    quantity: 115
+    unit: g
+    item: Gruyère cheese
+    note: grated
+    grams: 115
+    fdcId: 171242
+    matchConfidence: high
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 164
+    energyKj: 684
+    protein_g: 5.5
+    fat_g: 10.3
+    satFat_g: 2.4
+    carbs_g: 12.8
+    fiber_g: 0.9
+    sugar_g: 1.3
+    sodium_mg: 75
+    availableCarb_g: 12
+  glycemic:
+    gi: 66
+    gl: 8
+    giBand: medium
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 91
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.01
+  balance:
+    score: 5
+    band: moderate
+    nrf: 32.1
+    nr: 41.5
+    lim: 9.4
+    penalties:
+      satFat: 7.4
+      freeSugar: 0
+      sodium: 2
+    coverage: 1
+    energySources:
+      - name: "plant-based cooking cream"
+        pct: 48
+      - name: "russet potatoes"
+        pct: 31
+      - name: "Gruyère cheese"
+        pct: 21
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitE: 18
+    vitB6: 14
+    copper: 14
+  processing:
+    minimallyProcessedPct: 31.5
+    ultraProcessedPct: 47.8
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 4
+    band: moderate
+    lowFodmap: false
+    load: 1.083
+    ratios:
+      oligos: 1.083
+      fructose: 0
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.042
+      gos_g: 0.175
+      excessFructose_g: 0
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Put a shelf in the middle of the oven and heat it to 200°C (400°F). Rub the inside of a shallow 2.8 litre baking dish with the olive oil.
+2. With a sharp knife or a mandoline, slice the potatoes into very thin rounds, about 3 mm thick, keeping the slices whole where you can.
+3. Tip the potatoes into a wide, heavy saucepan with the half-and-half, plenty of pepper and the thyme and nutmeg. Bring to a lively simmer over medium heat and cook for 3 minutes, shaking the pan now and then.
+4. Pour everything into the baking dish, nudge the potatoes and liquid level with a spatula, and scatter the cheese over the top.
+5. Bake for 35 to 45 minutes, until a knife slides easily through the potatoes and the top is golden and bubbling. It may look runny at first; let it rest on a rack for at least 15 minutes to firm up, then serve warm or at room temperature.
+6. Slice the potatoes really thin, or they will not cook through in time; a mandoline or the slicing disc of a food processor gives even 3 mm slices.
+7. Emmental or Comté also work well in place of the Gruyère.

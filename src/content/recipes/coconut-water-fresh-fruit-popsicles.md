@@ -1,0 +1,127 @@
+---
+title: Coconut Water Fresh Fruit Popsicles
+description: Small ice pops of fresh fruit pieces frozen in unsweetened coconut water.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2018/06/IMG_6761.jpg
+imageAlt: Coconut Water Fresh Fruit Popsicles
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/coconut-water-fresh-fruit-popsicles/
+  kcalPerServing: 22
+servings: 8
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Dessert
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 160 g grapes, cut small
+    quantity: 160
+    unit: g
+    item: grapes
+    note: cut small
+    grams: 160
+    fdcId: 174683
+    matchConfidence: high
+    cooking: raw
+  - raw: 360 ml coconut water, unsweetened
+    quantity: 360
+    unit: ml
+    item: coconut water
+    note: unsweetened
+    grams: 365.2
+    milliliters: 360
+    fdcId: 170174
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 22
+    energyKj: 94
+    protein_g: 0.5
+    fat_g: 0.1
+    satFat_g: 0.1
+    carbs_g: 5.3
+    fiber_g: 0.7
+    sugar_g: 4.3
+    sodium_mg: 48
+    availableCarb_g: 4.3
+  glycemic:
+    gi: 46
+    gl: 2
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 80
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0
+    band: neutral
+    method: fii v5
+  balance:
+    score: 6
+    band: moderate
+    nrf: 40.6
+    nr: 62.5
+    lim: 22
+    penalties:
+      satFat: 2
+      freeSugar: 10.6
+      sodium: 9.4
+    coverage: 1
+    energySources:
+      - name: "grapes"
+        pct: 61
+      - name: "coconut water"
+        pct: 39
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.76
+    ratios:
+      oligos: 0.089
+      fructose: 0.716
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.02
+      gos_g: 0.003
+      excessFructose_g: 0.286
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Cut the fruit into pieces small enough to fit your ice-pop moulds and drop a few into each mould.
+2. Fill the moulds with coconut water, leaving a little room at the top for the liquid to expand as it freezes. Fit the lids and sticks and freeze overnight. They keep for a long time, though the fruit tastes best within a week.
+3. To release the pops, run the outside of the moulds briefly under warm water, then serve.

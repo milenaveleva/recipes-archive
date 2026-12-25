@@ -1,0 +1,155 @@
+---
+title: Bloody Eyeball Mocktails
+description: A Halloween party drink of cranberry juice and sparkling water with lychee-and-blueberry eyeballs bobbing in each glass.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2018/10/Bloody-eyeball-Cocktails-and-Mocktails-closeup-drink-from-side-in-clear-glass.jpg
+imageAlt: Bloody Eyeball Mocktails
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/bloody-eyeball-cocktails-mocktails/
+  kcalPerServing: 100
+servings: 4
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Drink
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 8 lychees, peeled and pitted
+    quantity: 8
+    item: lychees
+    note: peeled and pitted
+    grams: 80
+    fdcId: 81007144
+    matchConfidence: high
+    cooking: raw
+  - raw: 16 blueberries
+    quantity: 16
+    item: blueberries
+    grams: 24
+    fdcId: 171711
+    matchConfidence: high
+    cooking: raw
+  - raw: 600 ml cranberry juice
+    quantity: 600
+    unit: ml
+    item: cranberry juice
+    grams: 610
+    milliliters: 600
+    fdcId: 2003594
+    matchConfidence: medium
+    cooking: raw
+  - raw: 400 ml sparkling water
+    quantity: 400
+    unit: ml
+    item: sparkling water
+    grams: 400
+    milliliters: 400
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+  - raw: 400 g ice
+    quantity: 400
+    unit: g
+    item: ice
+    grams: 400
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 63
+    energyKj: 265
+    protein_g: 0.2
+    fat_g: 0.6
+    satFat_g: 0
+    carbs_g: 15.2
+    fiber_g: 0.3
+    sugar_g: 8.8
+    sodium_mg: 14
+    availableCarb_g: 14.8
+  glycemic:
+    gi: 25
+    gl: 4
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 25
+  nutriScore:
+    grade: B
+    points: 1
+    category: beverage
+    version: "2023"
+    coverage: 0.6
+  inflammation:
+    score: 0.1
+    band: neutral
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 15.4
+    nr: 32.8
+    lim: 17.4
+    penalties:
+      satFat: 0.1
+      freeSugar: 16.4
+      sodium: 0.9
+    coverage: 0.6
+    energySources:
+      - name: "cranberry juice"
+        pct: 75
+      - name: "lychees"
+        pct: 19
+      - name: "blueberries"
+        pct: 5
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 15
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.566
+    ratios:
+      oligos: 0
+      fructose: 0.036
+      polyols: 0.53
+      lactose: 0
+    perServing:
+      fructan_g: 0
+      gos_g: 0
+      excessFructose_g: 0.005
+      lactose_g: 0
+      sorbitol_g: 0.106
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Make the eyeballs: push a small blueberry deep into the cavity of each lychee, then fit a second blueberry snugly into the opening so it shows like a pupil; pick berries to match the size of each hole. Allow two eyeballs per glass. They can be made the day before and kept covered in the fridge.
+2. Just before serving, fill each glass with ice, pour in the cranberry juice and top up with the sparkling water.
+3. Lower two eyeballs gently into each drink and serve at once. For a gorier look, thin a dab of red gel food colouring with a drop of water and paint thin streaks on the lychees with a small brush.

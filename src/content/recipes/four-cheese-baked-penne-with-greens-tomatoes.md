@@ -1,0 +1,260 @@
+---
+title: Four Cheese Baked Penne with Greens & Tomatoes
+description: Penne bound in a Havarti and Parmigiano white sauce with cottage cheese, feta, cherry tomatoes and greens, packed into a springform tin and baked until crisp on top, then cut into wedges.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2017/08/Four-Cheese-Baked-Penne-cropped-copy-e1694817508947.jpg
+imageAlt: Four Cheese Baked Penne with Greens & Tomatoes
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/four-cheese-baked-penne/
+  kcalPerServing: 574
+servings: 8
+prepTime: PT10M
+cookTime: PT50M
+totalTime: PT1H
+cuisine: Italian
+course: Main Course
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 4 tbsp extra virgin olive oil, divided
+    quantity: 4
+    unit: tbsp
+    item: extra virgin olive oil
+    note: divided
+    grams: 54
+    milliliters: 59.1472
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 200 g Parmigiano Reggiano, grated, divided
+    quantity: 200
+    unit: g
+    item: Parmigiano Reggiano
+    note: grated, divided
+    grams: 200
+    fdcId: 96166000
+    matchConfidence: medium
+    cooking: baked
+  - raw: 36 g brown rice flour
+    quantity: 36
+    unit: g
+    item: brown rice flour
+    grams: 36
+    fdcId: 81001157
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 960 ml oat milk, unsweetened, at room temperature
+    quantity: 960
+    unit: ml
+    item: oat milk
+    note: unsweetened, at room temperature
+    grams: 988.9
+    milliliters: 960
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: boiled
+  - raw: 85 g Havarti, coarsely shredded
+    quantity: 85
+    unit: g
+    item: Havarti
+    note: coarsely shredded
+    grams: 85
+    fdcId: 87007757
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 egg, at room temperature
+    quantity: 1
+    item: egg
+    note: at room temperature
+    grams: 50
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: black pepper, to taste
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+  - raw: 640 g whole-wheat penne, dry
+    quantity: 640
+    unit: g
+    item: whole-wheat penne
+    note: dry
+    grams: 640
+    fdcId: 169738
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 20 g baby arugula
+    quantity: 20
+    unit: g
+    item: baby arugula
+    grams: 20
+    fdcId: 169387
+    matchConfidence: medium
+    cooking: baked
+  - raw: 16 g flat-leaf parsley, fresh, finely chopped, divided
+    quantity: 16
+    unit: g
+    item: flat-leaf parsley
+    note: fresh, finely chopped, divided
+    grams: 16
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+  - raw: 210 g cottage cheese
+    quantity: 210
+    unit: g
+    item: cottage cheese
+    grams: 210
+    fdcId: 172179
+    matchConfidence: high
+    cooking: baked
+  - raw: 160 g feta, crumbled
+    quantity: 160
+    unit: g
+    item: feta
+    note: crumbled
+    grams: 160
+    fdcId: 87000108
+    matchConfidence: medium
+    cooking: baked
+  - raw: 213 g cherry tomatoes, halved
+    quantity: 213
+    unit: g
+    item: cherry tomatoes
+    note: halved
+    grams: 213
+    fdcId: 84009190
+    matchConfidence: high
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 650
+    energyKj: 2719
+    protein_g: 30.3
+    fat_g: 27.8
+    satFat_g: 12
+    carbs_g: 74.8
+    fiber_g: 8.1
+    sugar_g: 8.4
+    sodium_mg: 735
+    availableCarb_g: 66.7
+  glycemic:
+    gi: 52
+    gl: 35
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 97
+  nutriScore:
+    grade: B
+    points: 2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.2
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.01
+  balance:
+    score: 2
+    band: poor
+    nrf: 18.6
+    nr: 32.7
+    lim: 14.1
+    penalties:
+      satFat: 9.2
+      freeSugar: 0
+      sodium: 4.9
+    coverage: 0.92
+    energySources:
+      - name: "whole-wheat penne"
+        pct: 43
+      - name: "Parmigiano Reggiano"
+        pct: 15
+      - name: "extra virgin olive oil"
+        pct: 9
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 126
+    manganese: 121
+    copper: 49
+    calcium: 39
+    vitK: 35
+    niacin: 33
+    phosphorus: 33
+    zinc: 31
+    riboflavin: 30
+    magnesium: 29
+    thiamin: 27
+    pantothenicAcid: 23
+    vitB6: 19
+    iron: 17
+    folate: 15
+    vitE: 13
+    vitB12: 12
+    vitC: 11
+  processing:
+    minimallyProcessedPct: 57.6
+    ultraProcessedPct: 8.4
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.648
+    ratios:
+      oligos: 0.869
+      fructose: 0.852
+      polyols: 0
+      lactose: 0.707
+    perServing:
+      fructan_g: 0.186
+      gos_g: 0.072
+      excessFructose_g: 0.128
+      lactose_g: 0.707
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Rub 1 tablespoon of the olive oil generously over the base and sides of a 23 cm springform tin, then scatter 50 g of the Parmigiano all over the buttered surface.
+2. Melt the rest of the olive oil in a medium pan over medium heat, whisk in the flour and let the paste cook for about 2 minutes. Pour in the milk gradually, whisking all the time, then bring it to a simmer and cook for around 10 minutes, whisking often, until thick enough to leave trails.
+3. Keeping the pan on the heat, whisk in the Havarti and 100 g of the Parmigiano until melted. Beat in the egg, season with pepper, then take the sauce off the heat and keep it warm.
+4. Heat the oven to 190°C with a shelf in the centre.
+5. Cook the penne in a large pot of boiling water until al dente, drain it and tip it into a big bowl. Stir in the warm sauce, the arugula and half the parsley, then fold in the cottage cheese, feta and tomatoes.
+6. Press the mixture firmly into the prepared tin and scatter the last 50 g of Parmigiano over the top.
+7. Bake for 30 to 35 minutes, until golden and crisp on top. Let it settle for at least 20 minutes before releasing the tin, then sprinkle with the remaining parsley and cut into wedges. It is good warm or at room temperature, and leftovers reheat well.

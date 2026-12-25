@@ -1,0 +1,214 @@
+---
+title: Gingersnap Granola
+description: Crunchy oat and quinoa-flake granola with a double hit of fresh and ground ginger, warm spices and toasted sliced almonds.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2018/06/ginger-snap-granola-in-blue-and-white-bowl-on-blue-placemat.jpg
+imageAlt: Gingersnap Granola
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/gingersnap-granola/
+  kcalPerServing: 227
+servings: 24
+prepTime: PT5M
+cookTime: PT30M
+totalTime: PT35M
+cuisine: American
+course: Snack
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 297 g rolled oats
+    quantity: 297
+    unit: g
+    item: rolled oats
+    grams: 297
+    fdcId: 89000153
+    matchConfidence: high
+    cooking: baked
+  - raw: 110 g quinoa flakes
+    quantity: 110
+    unit: g
+    item: quinoa flakes
+    grams: 110
+    fdcId: 86001724
+    matchConfidence: medium
+    cooking: baked
+    proxyOk: true
+  - raw: 165 ml safflower oil
+    quantity: 165
+    unit: ml
+    item: safflower oil
+    grams: 152
+    milliliters: 165
+    fdcId: 171026
+    matchConfidence: high
+    cooking: baked
+  - raw: 75 ml honey
+    quantity: 75
+    unit: ml
+    item: honey
+    grams: 107.5
+    milliliters: 75
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 53 g honey
+    quantity: 53
+    unit: g
+    item: honey
+    grams: 53
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 18 g fresh ginger, peeled and finely grated
+    quantity: 18
+    unit: g
+    item: fresh ginger
+    note: peeled and finely grated
+    grams: 18
+    fdcId: 169231
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tbsp ground ginger
+    quantity: 1
+    unit: tbsp
+    item: ground ginger
+    grams: 5.2
+    milliliters: 14.7868
+    fdcId: 170926
+    matchConfidence: medium
+    cooking: baked
+  - raw: ¼ tsp ground coriander
+    quantity: 0.25
+    unit: tsp
+    item: ground coriander
+    grams: 0.5
+    milliliters: 1.23223
+    fdcId: 92006194
+    matchConfidence: high
+    cooking: baked
+  - raw: ¼ tsp ground cinnamon
+    quantity: 0.25
+    unit: tsp
+    item: ground cinnamon
+    grams: 0.7
+    milliliters: 1.23223
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: baked
+  - raw: 43 g sliced almonds
+    quantity: 43
+    unit: g
+    item: sliced almonds
+    grams: 43
+    fdcId: 170567
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 152
+    energyKj: 636
+    protein_g: 2.7
+    fat_g: 8.4
+    satFat_g: 0.6
+    carbs_g: 18
+    fiber_g: 1.9
+    sugar_g: 5.9
+    sodium_mg: 1
+    availableCarb_g: 16.1
+  glycemic:
+    gi: 58
+    gl: 9
+    giBand: medium
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 97
+  nutriScore:
+    grade: C
+    points: 5
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.2
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.07
+  balance:
+    score: 3
+    band: low
+    nrf: 21.4
+    nr: 30.8
+    lim: 9.4
+    penalties:
+      satFat: 2.1
+      freeSugar: 7.2
+      sodium: 0
+    coverage: 1
+    energySources:
+      - name: "safflower oil"
+        pct: 37
+      - name: "rolled oats"
+        pct: 31
+      - name: "honey"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitE: 19
+    manganese: 12
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 6
+    band: moderate
+    lowFodmap: false
+    load: 2.504
+    ratios:
+      oligos: 0.354
+      fructose: 2.327
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.063
+      gos_g: 0.043
+      excessFructose_g: 0.349
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Heat the oven to 165°C with a shelf in the centre and have a rimmed baking tray ready.
+2. In a large bowl, fold together the oats, quinoa flakes, oil, honey, honey, fresh and ground ginger, coriander and cinnamon until everything is evenly moistened, then mix in the almonds. Spread it out evenly on the tray.
+3. Bake for about 15 minutes, stir it so it colours evenly, then bake for another 12 to 15 minutes, until light golden.
+4. Let it cool on the tray on a rack. Store airtight at room temperature for up to a month, or freeze for up to 3 months. Serve with oat milk or yogurt, or eat it by the handful.
+5. Ground spices fade within months; if your ground ginger is more than about six months old, a fresh jar makes a noticeable difference.

@@ -1,0 +1,163 @@
+---
+title: Caprese Salad
+description: Thick slices of ripe beefsteak tomato and fresh mozzarella layered with basil leaves and finished with olive oil and black pepper.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2018/06/caprese-salad-on-marble-dish-on-white-wooden-board.jpg
+imageAlt: Caprese Salad
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/caprese-salad/
+  kcalPerServing: 170
+servings: 10
+prepTime: PT5M
+totalTime: PT5M
+cuisine: Italian
+course: Side Dish
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 910 g ripe beefsteak tomatoes
+    quantity: 910
+    unit: g
+    item: ripe beefsteak tomatoes
+    grams: 910
+    fdcId: 93000161
+    matchConfidence: high
+    cooking: raw
+  - raw: 455 g fresh mozzarella
+    quantity: 455
+    unit: g
+    item: fresh mozzarella
+    grams: 455
+    fdcId: 83120360
+    matchConfidence: medium
+    cooking: raw
+  - raw: 5 g basil leaves, fresh
+    quantity: 5
+    unit: g
+    item: basil leaves
+    note: fresh
+    grams: 5
+    fdcId: 172232
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp extra virgin olive oil
+    quantity: 2
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: black pepper, to taste
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 160
+    energyKj: 669
+    protein_g: 9.2
+    fat_g: 11.9
+    satFat_g: 6.6
+    carbs_g: 4.7
+    fiber_g: 2.1
+    sugar_g: 0
+    sodium_mg: 185
+    availableCarb_g: 2.6
+  glycemic:
+    gi: 10
+    gl: 0
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: B
+    points: 2
+    category: general
+    version: "2023"
+    coverage: 0.35
+  inflammation:
+    score: -0.1
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.01
+  balance:
+    score: 3
+    band: low
+    nrf: 23.4
+    nr: 49.2
+    lim: 25.8
+    penalties:
+      satFat: 20.7
+      freeSugar: 0
+      sodium: 5
+    coverage: 0.35
+    energySources:
+      - name: "fresh mozzarella"
+        pct: 73
+      - name: "extra virgin olive oil"
+        pct: 15
+      - name: "ripe beefsteak tomatoes"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB12: 32
+    vitA: 14
+    riboflavin: 14
+    vitC: 13
+    calcium: 13
+    zinc: 11
+    phosphorus: 10
+  processing:
+    minimallyProcessedPct: 26.8
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.601
+    ratios:
+      oligos: 0.029
+      fructose: 0.586
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.006
+      gos_g: 0
+      excessFructose_g: 0.235
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Cut the tomatoes across into rounds about 6 mm thick, and cut the mozzarella into slices of the same thickness.
+2. Lay the tomato, mozzarella and basil on a large platter so they overlap in rows or a ring.
+3. Drizzle the olive oil over the top, grind over a little pepper and serve right away.
+4. With so few ingredients, everything rests on their quality: make it when tomatoes are fully ripe and the basil is very fresh.

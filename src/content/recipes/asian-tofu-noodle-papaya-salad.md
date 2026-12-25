@@ -1,0 +1,345 @@
+---
+title: Asian Tofu Noodle Papaya Salad
+description: A main-course noodle salad of crisp fried tofu, spaghetti, ripe papaya, cabbage, carrot, leafy greens and plenty of fresh herbs in a lime, fish sauce and chili dressing.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2019/05/overhead-image-of-Low-FODMAP-Asian-Tofu-Noodle-Papaya-Salad-on-a-gray-plate.jpg
+imageAlt: Asian Tofu Noodle Papaya Salad
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-asian-tofu-noodle-papaya-salad/
+  kcalPerServing: 521
+servings: 4
+prepTime: PT15M
+cookTime: PT20M
+totalTime: PT35M
+cuisine: Asian
+course: Main Course
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 4 tbsp garlic-infused olive oil
+    group: Dressing
+    quantity: 4
+    unit: tbsp
+    item: garlic-infused olive oil
+    grams: 54
+    milliliters: 59.1472
+    fdcId: 171413
+    matchConfidence: medium
+    eatenFraction: 0.75
+    cooking: raw
+  - raw: 60 ml lime juice
+    group: Dressing
+    quantity: 60
+    unit: ml
+    item: lime juice
+    grams: 61.4
+    milliliters: 60
+    fdcId: 168156
+    matchConfidence: high
+    eatenFraction: 0.75
+    cooking: raw
+  - raw: 1½ tbsp honey
+    group: Dressing
+    quantity: 1.5
+    unit: tbsp
+    item: honey
+    grams: 28
+    milliliters: 22.1802
+    fdcId: 169640
+    matchConfidence: high
+    eatenFraction: 0.75
+    cooking: raw
+  - raw: 2 tbsp fish sauce
+    group: Dressing
+    quantity: 2
+    unit: tbsp
+    item: fish sauce
+    grams: 36
+    milliliters: 29.5736
+    fdcId: 174531
+    matchConfidence: high
+    eatenFraction: 0.75
+    cooking: raw
+  - raw: 1 tbsp sambal oelek
+    group: Dressing
+    quantity: 1
+    unit: tbsp
+    item: sambal oelek
+    grams: 15
+    milliliters: 14.7868
+    fdcId: 94553401
+    matchConfidence: medium
+    eatenFraction: 0.75
+    cooking: raw
+  - raw: 1 tbsp toasted sesame oil
+    group: Dressing
+    quantity: 1
+    unit: tbsp
+    item: toasted sesame oil
+    grams: 13.6
+    milliliters: 14.7868
+    fdcId: 171016
+    matchConfidence: high
+    eatenFraction: 0.75
+    cooking: raw
+  - raw: 1 tbsp low-sodium soy sauce
+    group: Dressing
+    quantity: 1
+    unit: tbsp
+    item: low-sodium soy sauce
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 172473
+    matchConfidence: medium
+    eatenFraction: 0.75
+    cooking: raw
+  - raw: 6 g fresh ginger, minced
+    group: Dressing
+    quantity: 6
+    unit: g
+    item: fresh ginger
+    note: minced
+    grams: 6
+    fdcId: 169231
+    matchConfidence: high
+    eatenFraction: 0.75
+    cooking: raw
+  - raw: 400 g extra-firm tofu
+    group: Salad
+    quantity: 400
+    unit: g
+    item: extra-firm tofu
+    grams: 400
+    fdcId: 172475
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tbsp garlic-infused olive oil
+    group: Salad
+    quantity: 1
+    unit: tbsp
+    item: garlic-infused olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: medium
+    cooking: fried
+  - raw: 320 g whole-wheat spaghetti
+    group: Salad
+    quantity: 320
+    unit: g
+    item: whole-wheat spaghetti
+    grams: 320
+    fdcId: 169738
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 170 g ripe papaya, diced
+    group: Salad
+    quantity: 170
+    unit: g
+    item: ripe papaya
+    note: diced
+    grams: 170
+    fdcId: 169926
+    matchConfidence: high
+    cooking: raw
+  - raw: 160 g savoy cabbage, shredded
+    group: Salad
+    quantity: 160
+    unit: g
+    item: savoy cabbage
+    note: shredded
+    grams: 160
+    fdcId: 170388
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 medium carrot, julienned
+    group: Salad
+    quantity: 1
+    unit: medium
+    item: carrot
+    note: julienned
+    grams: 61
+    fdcId: 170393
+    matchConfidence: high
+    cooking: raw
+  - raw: 32 g spring onion greens, chopped
+    group: Salad
+    quantity: 32
+    unit: g
+    item: spring onion greens
+    note: chopped
+    grams: 32
+    fdcId: 170005
+    matchConfidence: medium
+    cooking: raw
+  - raw: 12 g basil leaves, fresh, torn
+    group: Salad
+    quantity: 12
+    unit: g
+    item: basil leaves
+    note: fresh, torn
+    grams: 12
+    fdcId: 172232
+    matchConfidence: high
+    cooking: raw
+  - raw: 10 g coriander leaves, fresh, torn
+    group: Salad
+    quantity: 10
+    unit: g
+    item: coriander leaves
+    note: fresh, torn
+    grams: 10
+    fdcId: 169997
+    matchConfidence: high
+    cooking: raw
+  - raw: 5 g mint leaves, fresh, torn
+    group: Salad
+    quantity: 5
+    unit: g
+    item: mint leaves
+    note: fresh, torn
+    grams: 5
+    fdcId: 173475
+    matchConfidence: medium
+    cooking: raw
+  - raw: 30 g baby arugula
+    group: Salad
+    quantity: 30
+    unit: g
+    item: baby arugula
+    grams: 30
+    fdcId: 169387
+    matchConfidence: medium
+    cooking: raw
+  - raw: 30 g watercress
+    group: Salad
+    quantity: 30
+    unit: g
+    item: watercress
+    grams: 30
+    fdcId: 170068
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 635
+    energyKj: 2657
+    protein_g: 30.9
+    fat_g: 27.5
+    satFat_g: 3.9
+    carbs_g: 77.4
+    fiber_g: 12.7
+    sugar_g: 13.8
+    sodium_mg: 733
+    availableCarb_g: 64.6
+  glycemic:
+    gi: 49
+    gl: 31
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 88
+  nutriScore:
+    grade: A
+    points: -1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.7
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.05
+  balance:
+    score: 7
+    band: high
+    nrf: 47.9
+    nr: 57.5
+    lim: 9.6
+    penalties:
+      satFat: 3.1
+      freeSugar: 1.5
+      sodium: 5
+    coverage: 1
+    energySources:
+      - name: "whole-wheat spaghetti"
+        pct: 44
+      - name: "extra-firm tofu"
+        pct: 23
+      - name: "garlic-infused olive oil"
+        pct: 19
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 167
+    selenium: 147
+    copper: 94
+    vitK: 87
+    vitC: 60
+    calcium: 60
+    magnesium: 46
+    zinc: 39
+    phosphorus: 38
+    thiamin: 37
+    niacin: 36
+    folate: 36
+    iron: 33
+    vitB6: 27
+    vitA: 24
+    riboflavin: 24
+    pantothenicAcid: 22
+    vitE: 20
+    potassium: 15
+  processing:
+    minimallyProcessedPct: 76.5
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 4.803
+    ratios:
+      oligos: 3.592
+      fructose: 2.215
+      polyols: 0.206
+      lactose: 0
+    perServing:
+      fructan_g: 0.628
+      gos_g: 0.22
+      excessFructose_g: 0.332
+      lactose_g: 0
+      sorbitol_g: 0.052
+      mannitol_g: 0.031
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. For the dressing, whisk all of its ingredients together in a bowl and set aside.
+2. Slice the tofu block in half horizontally into two slabs. Sandwich them between thick layers of kitchen paper on a board, weigh them down with a second board and a heavy pan, and leave for about 10 minutes so the excess water is pressed out and the tofu fries crisp. Unwrap and cut into cubes.
+3. Warm the oil in a large, deep frying pan over medium heat until it shimmers. Add the tofu, turn the heat up to medium-high and leave it alone for a few minutes until the undersides brown, then toss and keep cooking until most sides are golden and crisp. Lift it out and set aside.
+4. Cook the spaghetti in a large pot of boiling water until al dente, then drain it well and let it cool.
+5. In a large bowl, toss the noodles with a little dressing so they turn glossy and separate. Add the tofu with a little more dressing and toss again. Add the papaya, cabbage, carrot, spring onion greens, herbs, arugula and watercress, and toss gently with just enough dressing to coat; there will probably be some left for another day. Serve straight away.
+6. Pick a papaya that gives slightly when pressed, without soft spots, and smells faintly sweet at the stem end.

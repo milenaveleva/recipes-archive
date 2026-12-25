@@ -1,0 +1,209 @@
+---
+title: Peanut Butter Banana Muffins
+description: Tender peanut butter muffins packed with banana slices and topped with more banana and chopped roasted peanuts.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2019/04/low-FODMAP-Peanut-Butter-Banana-Muffins-on-a-gray-plate.jpg
+imageAlt: Peanut Butter Banana Muffins
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/fodmap-it-peanut-butter-banana-muffins/
+  kcalPerServing: 274
+servings: 12
+prepTime: PT10M
+cookTime: PT25M
+totalTime: PT35M
+cuisine: American
+course: Snack
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 326 g brown rice flour
+    quantity: 326
+    unit: g
+    item: brown rice flour
+    grams: 326
+    fdcId: 81001157
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 1/2 tsp baking soda
+    quantity: 1.5
+    unit: tsp
+    item: baking soda
+    grams: 6.9
+    milliliters: 7.39338
+    fdcId: 175040
+    matchConfidence: medium
+    cooking: baked
+  - raw: 134 g natural peanut butter
+    quantity: 134
+    unit: g
+    item: natural peanut butter
+    grams: 134
+    fdcId: 172470
+    matchConfidence: medium
+    cooking: baked
+  - raw: 120 g honey
+    quantity: 120
+    unit: g
+    item: honey
+    grams: 120
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 1/2 tsp vanilla extract
+    quantity: 1.5
+    unit: tsp
+    item: vanilla extract
+    grams: 6.3
+    milliliters: 7.39338
+    fdcId: 173471
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 eggs, at room temperature
+    quantity: 2
+    item: eggs
+    note: at room temperature
+    grams: 100
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 360 ml buttermilk
+    quantity: 360
+    unit: ml
+    item: buttermilk
+    grams: 372.8
+    milliliters: 360
+    fdcId: 170874
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 medium bananas, firm but ripe
+    quantity: 2
+    unit: medium
+    item: bananas
+    note: firm but ripe
+    grams: 236
+    fdcId: 173944
+    matchConfidence: high
+    cooking: baked
+  - raw: 40 g roasted peanuts, chopped
+    quantity: 40
+    unit: g
+    item: roasted peanuts
+    note: chopped
+    grams: 40
+    fdcId: 172430
+    matchConfidence: high
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 259
+    energyKj: 1085
+    protein_g: 7.6
+    fat_g: 9.3
+    satFat_g: 2
+    carbs_g: 39.2
+    fiber_g: 2.5
+    sugar_g: 13.7
+    sodium_mg: 220
+    availableCarb_g: 36.7
+  glycemic:
+    gi: 62
+    gl: 23
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 90
+  nutriScore:
+    grade: C
+    points: 6
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.3
+    band: neutral
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 13.5
+    nr: 27.4
+    lim: 13.9
+    penalties:
+      satFat: 3.9
+      freeSugar: 6.3
+      sodium: 3.7
+    coverage: 1
+    energySources:
+      - name: "brown rice flour"
+        pct: 38
+      - name: "natural peanut butter"
+        pct: 26
+      - name: "honey"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 61
+    niacin: 22
+    vitB6: 20
+    copper: 19
+    pantothenicAcid: 15
+    magnesium: 15
+    phosphorus: 14
+    vitE: 12
+    thiamin: 12
+    zinc: 12
+    riboflavin: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 4.665
+    ratios:
+      oligos: 0.746
+      fructose: 3.46
+      polyols: 0
+      lactose: 1.665
+    perServing:
+      fructan_g: 0.158
+      gos_g: 0.033
+      excessFructose_g: 0.519
+      lactose_g: 1.665
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Put a shelf in the centre of the oven and heat it to 200 °C. Spray the cups and top of a standard 12-hole muffin tin with nonstick spray.
+2. Use a whisk to mix the dry ingredients (flour and baking soda) in a bowl.
+3. In a large bowl, beat the peanut butter with the honey for about 2 minutes, until smooth and creamy. Beat in the vanilla, then the eggs one by one, scraping down the bowl as needed.
+4. Add the dry mixture and the buttermilk in turns, mixing gently and only until incorporated. Peel the bananas and slice one and a half of them, about 3 mm thick, straight into the bowl, then fold them through.
+5. Divide the batter between the cups (an ice-cream scoop makes this easy). Slice the remaining half banana, lay a slice or two on each muffin and sprinkle the chopped peanuts over them.
+6. Bake for 18–22 minutes, until a toothpick comes out clean and the tops spring back when pressed.
+7. Let them rest in the tin on a rack for 5 minutes, then turn them out to cool. They are good warm; once cold they keep 3 days in an airtight box or a month in the freezer.
+8. These freeze well: bag them once cool and take them out one at a time as needed.

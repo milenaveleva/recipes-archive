@@ -1,0 +1,147 @@
+---
+title: Grated Carrot Salad
+description: "The French bistro classic carottes râpées: finely shredded carrots dressed simply with lemon juice, olive oil and black pepper."
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2020/02/Low-FODMAP-Grated-Carrot-Salad-on-white-plate-green-napkin-underneath-white-plates-alongside-2.jpg
+imageAlt: Grated Carrot Salad
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-grated-carrot-salad/
+  kcalPerServing: 73
+servings: 6
+prepTime: PT10M
+totalTime: PT10M
+cuisine: French
+course: Side Dish
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 455 g carrots, peeled and shredded
+    quantity: 455
+    unit: g
+    item: carrots
+    note: peeled and shredded
+    grams: 455
+    fdcId: 170393
+    matchConfidence: high
+    cooking: raw
+  - raw: 45 ml fresh lemon juice
+    quantity: 45
+    unit: ml
+    item: fresh lemon juice
+    grams: 46.4
+    milliliters: 45
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp extra-virgin olive oil
+    quantity: 2
+    unit: tbsp
+    item: extra-virgin olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: black pepper, to taste
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 73
+    energyKj: 305
+    protein_g: 0.7
+    fat_g: 4.7
+    satFat_g: 0.6
+    carbs_g: 7.9
+    fiber_g: 2.2
+    sugar_g: 3.8
+    sodium_mg: 53
+    availableCarb_g: 5.7
+  glycemic:
+    gi: 37
+    gl: 2
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 91
+  nutriScore:
+    grade: A
+    points: -3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.01
+  balance:
+    score: 9
+    band: excellent
+    nrf: 138.5
+    nr: 146.7
+    lim: 8.1
+    penalties:
+      satFat: 4.5
+      freeSugar: 0.5
+      sodium: 3.1
+    coverage: 1
+    energySources:
+      - name: "extra-virgin olive oil"
+        pct: 55
+      - name: "carrots"
+        pct: 43
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitA: 70
+    vitK: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 4
+    band: moderate
+    lowFodmap: false
+    load: 1.338
+    ratios:
+      oligos: 0.93
+      fructose: 0.057
+      polyols: 0.758
+      lactose: 0
+    perServing:
+      fructan_g: 0.18
+      gos_g: 0.006
+      excessFructose_g: 0.009
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0.152
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Put the shredded carrots in a bowl, squeeze over the juice of half the lemon and add about 1 tablespoon of the oil.
+2. Toss well, season with pepper, then taste and add more lemon or oil until it is as bright and glossy as you like.
+3. Serve at room temperature or lightly chilled. It keeps in a sealed container in the fridge for up to 3 days.
+4. Try a splash of vinegar in place of some of the lemon, a little chopped parsley, chives or spring onion greens, or a pinch of ground cumin, which suits carrots well.

@@ -1,0 +1,170 @@
+---
+title: Blue Cheese & Cheddar Cheese Ball
+description: Sharp cheddar, cream cheese and blue cheese beaten together with spring onion greens and cayenne, chilled into a ball and rolled in toasted pecans.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2018/11/Blue-Cheese-Cheddar-Cheese-Ball-on-a-platter-with-rice-crackers.jpg
+imageAlt: Blue Cheese & Cheddar Cheese Ball
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/easy-low-fodmap-blue-cheese-cheddar-cheese-ball/
+  kcalPerServing: 128
+servings: 20
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Appetizer
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 225 g sharp cheddar cheese, finely shredded
+    quantity: 225
+    unit: g
+    item: sharp cheddar cheese
+    note: finely shredded
+    grams: 225
+    fdcId: 173414
+    matchConfidence: high
+    cooking: raw
+  - raw: 225 g cream cheese
+    quantity: 225
+    unit: g
+    item: cream cheese
+    grams: 225
+    fdcId: 173418
+    matchConfidence: high
+    cooking: raw
+  - raw: 115 g blue cheese, crumbled
+    quantity: 115
+    unit: g
+    item: blue cheese
+    note: crumbled
+    grams: 115
+    fdcId: 83120354
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp spring onion greens, finely chopped
+    quantity: 2
+    unit: tbsp
+    item: spring onion greens
+    note: finely chopped
+    grams: 12
+    milliliters: 29.5736
+    fdcId: 170005
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1/4 tsp cayenne pepper
+    quantity: 0.25
+    unit: tsp
+    item: cayenne pepper
+    grams: 0.4
+    milliliters: 1.23223
+    fdcId: 170932
+    matchConfidence: medium
+    cooking: raw
+  - raw: 50 g pecans, toasted and chopped
+    quantity: 50
+    unit: g
+    item: pecans
+    note: toasted and chopped
+    grams: 50
+    fdcId: 170182
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 122
+    energyKj: 509
+    protein_g: 4.9
+    fat_g: 10.9
+    satFat_g: 5.6
+    carbs_g: 1.4
+    fiber_g: 0.3
+    sugar_g: 0.6
+    sodium_mg: 178
+    availableCarb_g: 1.1
+  glycemic:
+    gi: 10
+    gl: 0
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: E
+    points: 21
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0
+    band: neutral
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -0.5
+    nr: 28.9
+    lim: 29.4
+    penalties:
+      satFat: 23
+      freeSugar: 0
+      sodium: 6.4
+    coverage: 1
+    energySources:
+      - name: "sharp cheddar cheese"
+        pct: 37
+      - name: "cream cheese"
+        pct: 32
+      - name: "blue cheese"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitA: 10
+  processing:
+    minimallyProcessedPct: 14.4
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.522
+    ratios:
+      oligos: 0.209
+      fructose: 0.005
+      polyols: 0
+      lactose: 0.414
+    perServing:
+      fructan_g: 0.044
+      gos_g: 0.004
+      excessFructose_g: 0.001
+      lactose_g: 0.414
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Combine all three cheeses in a bowl with the spring onion greens and a few pinches of cayenne. Using either a strong wooden spoon or a stand mixer fitted with the paddle, beat until the mixture is completely uniform.
+2. Tip the mixture onto a large sheet of cling film, gather the film around it and shape it into a ball, rolling it on the counter or between your palms until round. Chill for at least 2 hours, preferably overnight, until very firm; it keeps wrapped in the fridge for up to 4 days.
+3. Just before serving, unwrap the ball and roll it in the chopped pecans, pressing lightly so they stick. Serve with crackers, bread or raw vegetable sticks such as carrot.
+4. Toast the pecans lightly before chopping: it deepens their flavour and keeps them crunchy.

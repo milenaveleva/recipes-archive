@@ -1,0 +1,162 @@
+---
+title: Do-Ahead Mashed Potatoes for a Crowd
+description: A big batch of buttery mashed russet potatoes, kept loose and held warm in a slow cooker for up to four hours, so they are ready whenever the meal is.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2017/12/do-ahead-mashed-potatoes-in-slow-cooker-lid-askew.jpg
+imageAlt: Do-Ahead Mashed Potatoes for a Crowd
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/do-ahead-mashed-potatoes-for-a-crowd/
+  kcalPerServing: 193
+servings: 25
+prepTime: PT20M
+cookTime: PT4H30M
+totalTime: PT4H50M
+cuisine: American
+course: Side Dish
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 4.5 kg russet potatoes
+    quantity: 4.5
+    unit: kg
+    item: russet potatoes
+    grams: 4500
+    fdcId: 170027
+    matchConfidence: high
+    cooking: boiled
+  - raw: 720 ml oat milk, unsweetened
+    quantity: 720
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 742
+    milliliters: 720
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: boiled
+  - raw: 8½ tbsp extra virgin olive oil
+    quantity: 8.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 114.8
+    milliliters: 125.6878
+    fdcId: 171413
+    matchConfidence: high
+    cooking: boiled
+  - raw: black pepper, to taste
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 196
+    energyKj: 820
+    protein_g: 4.1
+    fat_g: 5.1
+    satFat_g: 0.7
+    carbs_g: 34.8
+    fiber_g: 2.3
+    sugar_g: 2.2
+    sodium_mg: 19
+    availableCarb_g: 32.5
+  glycemic:
+    gi: 73
+    gl: 24
+    giBand: high
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 100
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0
+    band: neutral
+    method: fii v5
+  balance:
+    score: 4
+    band: low
+    nrf: 30.8
+    nr: 33.1
+    lim: 2.3
+    penalties:
+      satFat: 1.9
+      freeSugar: 0
+      sodium: 0.4
+    coverage: 1
+    energySources:
+      - name: "russet potatoes"
+        pct: 73
+      - name: "extra virgin olive oil"
+        pct: 21
+      - name: "oat milk"
+        pct: 7
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB6: 35
+    copper: 20
+    potassium: 15
+    manganese: 13
+    thiamin: 11
+    niacin: 11
+    magnesium: 10
+  processing:
+    minimallyProcessedPct: 93.3
+    ultraProcessedPct: 6.7
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.067
+    ratios:
+      oligos: 0.067
+      fructose: 0
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.011
+      gos_g: 0.009
+      excessFructose_g: 0
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Scrub the potatoes (peeling is optional), cut them into large chunks and put them in a very large pot. Cover with water plus a few extra centimetres and bring to a boil over high heat, then keep it at a lively simmer for about 20 minutes, until a knife slides in easily.
+2. While they cook, warm 720 ml of the milk with 113 g of the olive oil, and grease the inside of the slow cooker.
+3. Drain the potatoes well, return them to the empty pot over low heat and toss briefly to steam off the surface moisture.
+4. With a hand masher: mash in the pot, working in the warm milk and olive oil, and add more milk until the texture is slightly softer than usual, since the potatoes firm up as they wait. Season well, then move them into the slow cooker.
+5. With a ricer or food mill: set it over the slow cooker and press the potatoes straight in, clearing out the skins as you go. Add the warm milk and olive oil and whisk everything together, loosening with extra milk as needed. Season to taste.
+6. Either way, dot the top with the remaining olive oil, put the lid on and keep the slow cooker on its warm setting for up to 4 hours.
+7. Floury russet potatoes give the lightest, fluffiest mash.

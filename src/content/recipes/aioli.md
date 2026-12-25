@@ -1,0 +1,149 @@
+---
+title: Aioli
+description: A hand-whisked garlic emulsion of egg yolk, lemon juice and two oils, one of them garlic-infused.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2018/08/creamy-aioli-garlicky-mayonnaise-in-small-glass-bowl-with-spoon.jpg
+imageAlt: Aioli
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/aioli-garlic-mayonnaise/
+  kcalPerServing: 127
+servings: 8
+prepTime: PT5M
+totalTime: PT5M
+cuisine: French
+course: Sauce
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 4 tbsp garlic-infused olive oil
+    quantity: 4
+    unit: tbsp
+    item: garlic-infused olive oil
+    grams: 54
+    milliliters: 59.1472
+    fdcId: 171413
+    matchConfidence: medium
+    cooking: raw
+  - raw: 60 ml canola oil
+    quantity: 60
+    unit: ml
+    item: canola oil
+    grams: 56.8
+    milliliters: 60
+    fdcId: 84006159
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 egg yolk
+    quantity: 1
+    item: egg yolk
+    grams: 17
+    fdcId: 172184
+    matchConfidence: high
+    cooking: raw
+  - raw: 5 ml lemon juice
+    quantity: 5
+    unit: ml
+    item: lemon juice
+    grams: 5.2
+    milliliters: 5
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 131
+    energyKj: 546
+    protein_g: 0.3
+    fat_g: 14.4
+    satFat_g: 1.7
+    carbs_g: 0.1
+    fiber_g: 0
+    sugar_g: 0
+    sodium_mg: 1
+    availableCarb_g: 0.1
+  glycemic:
+    gi: 10
+    gl: 0
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: D
+    points: 18
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.6
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: 7.3
+    nr: 13.7
+    lim: 6.4
+    penalties:
+      satFat: 6.3
+      freeSugar: 0
+      sodium: 0
+    coverage: 1
+    energySources:
+      - name: "canola oil"
+        pct: 49
+      - name: "garlic-infused olive oil"
+        pct: 46
+      - name: "egg yolk"
+        pct: 5
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitE: 15
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.003
+    ratios:
+      oligos: 0.001
+      fructose: 0.002
+      polyols: 0
+      lactose: 0.001
+    perServing:
+      fructan_g: 0
+      gos_g: 0
+      excessFructose_g: 0.001
+      lactose_g: 0.001
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Combine both oils in a single jug with a spout so they are ready to pour.
+2. In a small bowl, whisk the egg yolk with the lemon juice.
+3. Whisking hard and without stopping, add the oil a drop at a time at first, then in a very thin trickle once the mixture starts to thicken, until all of it has been absorbed into a thick, glossy sauce.
+4. Serve right away; it is especially good spread on fish burgers.
+5. The flavour depends almost entirely on the garlic oil you use, so if it comes out too strong or too mild, try a different oil next time.

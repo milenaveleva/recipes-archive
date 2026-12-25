@@ -1,0 +1,185 @@
+---
+title: Farfalle with Roasted Red Peppers & Parsley
+description: Bow-tie pasta tossed with strips of roasted red pepper, capers, plenty of parsley and garlic-infused oil, ready in about 20 minutes.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2017/12/farfalle-overhead-copy.jpg
+imageAlt: Farfalle with Roasted Red Peppers & Parsley
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/farfalle-with-roasted-red-peppers-parsley/
+  kcalPerServing: 436
+servings: 4
+prepTime: PT10M
+cookTime: PT10M
+totalTime: PT20M
+cuisine: Italian
+course: Main Course
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 320 g whole-wheat farfalle pasta
+    quantity: 320
+    unit: g
+    item: whole-wheat farfalle pasta
+    grams: 320
+    fdcId: 169738
+    matchConfidence: high
+    cooking: boiled
+  - raw: 225 g jarred roasted red peppers, drained
+    quantity: 225
+    unit: g
+    item: jarred roasted red peppers
+    note: drained
+    grams: 225
+    fdcId: 168559
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+  - raw: 4 tbsp garlic-infused olive oil
+    quantity: 4
+    unit: tbsp
+    item: garlic-infused olive oil
+    grams: 54
+    milliliters: 59.1472
+    fdcId: 171413
+    matchConfidence: medium
+    cooking: raw
+  - raw: 24 g flat-leaf parsley, roughly chopped
+    quantity: 24
+    unit: g
+    item: flat-leaf parsley
+    note: roughly chopped
+    grams: 24
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+  - raw: 34 g small capers, drained
+    quantity: 34
+    unit: g
+    item: small capers
+    note: drained
+    grams: 34
+    fdcId: 172238
+    matchConfidence: high
+    cooking: raw
+  - raw: black pepper, to taste
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 418
+    energyKj: 1750
+    protein_g: 12.1
+    fat_g: 16.1
+    satFat_g: 2.3
+    carbs_g: 62.4
+    fiber_g: 8.9
+    sugar_g: 3.8
+    sodium_mg: 214
+    availableCarb_g: 53.5
+  glycemic:
+    gi: 49
+    gl: 26
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 96
+  nutriScore:
+    grade: A
+    points: -1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.7
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.02
+  balance:
+    score: 6
+    band: moderate
+    nrf: 42.9
+    nr: 47.8
+    lim: 4.9
+    penalties:
+      satFat: 2.7
+      freeSugar: 0
+      sodium: 2.2
+    coverage: 1
+    energySources:
+      - name: "whole-wheat farfalle pasta"
+        pct: 67
+      - name: "garlic-infused olive oil"
+        pct: 29
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 113
+    manganese: 107
+    vitK: 96
+    vitC: 62
+    copper: 48
+    niacin: 31
+    magnesium: 23
+    zinc: 23
+    iron: 21
+    phosphorus: 20
+    vitE: 19
+    thiamin: 19
+    vitB6: 18
+    riboflavin: 14
+    pantothenicAcid: 13
+    folate: 13
+    vitA: 11
+  processing:
+    minimallyProcessedPct: 96.4
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.726
+    ratios:
+      oligos: 0.565
+      fructose: 0.32
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.14
+      gos_g: 0.029
+      excessFructose_g: 0.048
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Bring a large pot of water (about 4.7 litres) to a boil and add the pasta, stirring often as it cooks.
+2. Meanwhile, cut the drained peppers into strips about 12 mm wide, scraping off any stray seeds with the knife.
+3. Cook the pasta until al dente, still with a little bite, and drain it well.
+4. Tip the pasta back into the pot, add the oil, parsley, capers and pepper strips, and toss gently until everything is coated, seasoning generously with coarsely ground pepper. Serve straight away.
+5. Chopped olives, crumbled feta, grated Parmigiano Reggiano, fresh tomatoes or basil all make good additions.

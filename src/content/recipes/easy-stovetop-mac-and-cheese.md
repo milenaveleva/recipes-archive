@@ -1,0 +1,195 @@
+---
+title: Easy Stovetop Mac and Cheese
+description: Elbow pasta folded into a silky cheddar sauce built on a lightly toasted roux, made on the hob in about 20 minutes.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2020/01/creamy-mac-anc-cheese-on-a-white-plate-with-salald-on-white-counter-1.jpg
+imageAlt: Easy Stovetop Mac and Cheese
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/easy-stovetop-low-fodmap-mac-and-cheese-2/
+  kcalPerServing: 601
+servings: 6
+prepTime: PT10M
+cookTime: PT15M
+totalTime: PT25M
+cuisine: American
+course: Main Course
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 480 g whole-wheat elbow macaroni
+    quantity: 480
+    unit: g
+    item: whole-wheat elbow macaroni
+    grams: 480
+    fdcId: 89000119
+    matchConfidence: high
+    cooking: boiled
+  - raw: 6½ tbsp extra virgin olive oil
+    quantity: 6.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 87.8
+    milliliters: 96.1142
+    fdcId: 171413
+    matchConfidence: high
+    cooking: boiled
+  - raw: 73 g brown rice flour
+    quantity: 73
+    unit: g
+    item: brown rice flour
+    grams: 73
+    fdcId: 81001157
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 1/4 tsp mustard powder
+    quantity: 1.25
+    unit: tsp
+    item: mustard powder
+    grams: 2.5
+    milliliters: 6.161149999999999
+    fdcId: 84005972
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1/2 tsp white pepper
+    quantity: 0.5
+    unit: tsp
+    item: white pepper
+    grams: 1.2
+    milliliters: 2.46446
+    fdcId: 170933
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 720 ml oat milk, unsweetened
+    quantity: 720
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 742
+    milliliters: 720
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: boiled
+  - raw: 225 g sharp cheddar cheese, shredded
+    quantity: 225
+    unit: g
+    item: sharp cheddar cheese
+    note: shredded
+    grams: 225
+    fdcId: 173414
+    matchConfidence: high
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 667
+    energyKj: 2790
+    protein_g: 21.4
+    fat_g: 31
+    satFat_g: 9.6
+    carbs_g: 78.2
+    fiber_g: 5.3
+    sugar_g: 5.1
+    sodium_mg: 290
+    availableCarb_g: 72.9
+  glycemic:
+    gi: 52
+    gl: 38
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 98
+  nutriScore:
+    grade: B
+    points: 2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.1
+    band: neutral
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 15.7
+    nr: 24.8
+    lim: 9.1
+    penalties:
+      satFat: 7.2
+      freeSugar: 0
+      sodium: 1.9
+    coverage: 1
+    energySources:
+      - name: "whole-wheat elbow macaroni"
+        pct: 43
+      - name: "sharp cheddar cheese"
+        pct: 23
+      - name: "extra virgin olive oil"
+        pct: 19
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 29
+    vitE: 25
+    calcium: 22
+    magnesium: 22
+    selenium: 21
+    phosphorus: 20
+    iron: 16
+    zinc: 16
+    vitA: 14
+    riboflavin: 14
+  processing:
+    minimallyProcessedPct: 69.2
+    ultraProcessedPct: 8.2
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.863
+    ratios:
+      oligos: 0.84
+      fructose: 0
+      polyols: 0
+      lactose: 0.045
+    perServing:
+      fructan_g: 0.179
+      gos_g: 0.073
+      excessFructose_g: 0
+      lactose_g: 0.045
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Cook the pasta in a large pot of boiling water until just al dente, taking care not to let it go soft, then drain and keep aside.
+2. Meanwhile, in another large saucepan set over medium heat, heat the olive oil. Add the flour along with the mustard powder and pepper, whisking, and cook it for 1–2 minutes with frequent whisking until it gives off a toasted smell and only just begins to colour.
+3. Pour in the milk gradually, whisking so no lumps form. Keep it at a gentle simmer over medium heat, whisking all the time, for 3–5 minutes, until thick and silky.
+4. Turn off the heat, leave the pan where it is and whisk in the cheese until it has melted into a smooth sauce. Fold in the drained pasta and serve at once.

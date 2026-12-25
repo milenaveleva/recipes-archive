@@ -1,0 +1,186 @@
+---
+title: Caviar Dip
+description: A creamy party dip of cream cheese and sour cream with fresh dill and lemon, folded with glistening salmon roe and topped with more.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2017/12/caviar-dip.jpg
+imageAlt: Caviar Dip
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/caviar-dip/
+  kcalPerServing: 115
+servings: 12
+prepTime: PT10M
+totalTime: PT10M
+cuisine: French
+course: Appetizer
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 225 g cream cheese
+    quantity: 225
+    unit: g
+    item: cream cheese
+    grams: 225
+    fdcId: 173418
+    matchConfidence: high
+    cooking: raw
+  - raw: 120 g plant-based sour cream
+    quantity: 120
+    unit: g
+    item: plant-based sour cream
+    grams: 120
+    fdcId: 82019693
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tbsp dill, fresh, minced, plus sprigs to garnish
+    quantity: 2
+    unit: tbsp
+    item: dill
+    note: fresh, minced, plus sprigs to garnish
+    grams: 1.1
+    milliliters: 29.5736
+    fdcId: 172233
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp spring onion greens, minced
+    quantity: 1
+    unit: tbsp
+    item: spring onion greens
+    note: minced
+    grams: 6
+    milliliters: 14.7868
+    fdcId: 170005
+    matchConfidence: medium
+    cooking: raw
+  - raw: 5 ml lemon juice
+    quantity: 5
+    unit: ml
+    item: lemon juice
+    grams: 5.2
+    milliliters: 5
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: black pepper, to taste
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+  - raw: 100 g salmon roe
+    quantity: 100
+    unit: g
+    item: salmon roe
+    grams: 100
+    fdcId: 81010140
+    matchConfidence: medium
+    cooking: raw
+  - raw: rice crackers, to serve
+    item: rice crackers
+    note: to serve
+    grams: 100
+    fdcId: 84001152
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 91
+    energyKj: 381
+    protein_g: 4.6
+    fat_g: 7.6
+    satFat_g: 3.9
+    carbs_g: 1.4
+    fiber_g: 0.1
+    sugar_g: 0.8
+    sodium_mg: 137
+    availableCarb_g: 1.3
+  glycemic:
+    gi: 10
+    gl: 0
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: D
+    points: 16
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.3
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.01
+  balance:
+    score: 2
+    band: poor
+    nrf: 9.8
+    nr: 38
+    lim: 28.2
+    penalties:
+      satFat: 21.6
+      freeSugar: 0
+      sodium: 6.5
+    coverage: 1
+    energySources:
+      - name: "cream cheese"
+        pct: 72
+      - name: "salmon roe"
+        pct: 23
+      - name: "plant-based sour cream"
+        pct: 5
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  processing:
+    minimallyProcessedPct: 23.5
+    ultraProcessedPct: 4.9
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.798
+    ratios:
+      oligos: 0.216
+      fructose: 0.007
+      polyols: 0
+      lactose: 0.686
+    perServing:
+      fructan_g: 0.026
+      gos_g: 0.027
+      excessFructose_g: 0.001
+      lactose_g: 0.686
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Put the cream cheese in a bowl large enough to hold everything and press it gently with a spatula in a few spots to soften it. Do not beat it, or it turns runny and loses its body.
+2. In another bowl, mix the sour cream with the minced dill, spring onion greens and lemon juice, and season with pepper. Hold off on salt for now, as the roe is salty.
+3. Fold in roughly three quarters of the roe, taste, and only if it needs it.
+4. Spread the sour cream mixture over the cream cheese and fold the two together very lightly. You can cover and chill it at this stage for up to 6 hours.
+5. Spoon the dip into a serving bowl, top with the rest of the roe and a few dill sprigs, and serve with rice crackers or cucumber slices.
+6. Serve it with a glass, wooden or bamboo spoon rather than metal, which can give the roe an off taste.

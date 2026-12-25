@@ -1,0 +1,227 @@
+---
+title: Banana Carrot Chia Corn Muffins
+description: Moist cornmeal muffins packed with ripe banana, grated carrot and chia seeds, scented with vanilla.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2019/01/Low-FODMAP-Banana-Carrot-Chia-Corn-Muffins-on-cooling-rack-in-sunlight.jpg
+imageAlt: Banana Carrot Chia Corn Muffins
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-banana-carrot-chia-corn-muffins/
+  kcalPerServing: 269
+servings: 18
+prepTime: PT10M
+cookTime: PT25M
+totalTime: PT35M
+cuisine: American
+course: Snack
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 290 g brown rice flour
+    quantity: 290
+    unit: g
+    item: brown rice flour
+    grams: 290
+    fdcId: 81001157
+    matchConfidence: medium
+    cooking: baked
+  - raw: 138 g fine cornmeal
+    quantity: 138
+    unit: g
+    item: fine cornmeal
+    grams: 138
+    fdcId: 93000043
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tsp baking soda
+    quantity: 2
+    unit: tsp
+    item: baking soda
+    grams: 9.2
+    milliliters: 9.85784
+    fdcId: 175040
+    matchConfidence: medium
+    cooking: baked
+  - raw: 165 ml canola oil
+    quantity: 165
+    unit: ml
+    item: canola oil
+    grams: 156.2
+    milliliters: 165
+    fdcId: 84006159
+    matchConfidence: high
+    cooking: baked
+  - raw: 74 g honey
+    quantity: 74
+    unit: g
+    item: honey
+    grams: 74
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 80 g honey
+    quantity: 80
+    unit: g
+    item: honey
+    grams: 80
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 4 eggs, at room temperature
+    quantity: 4
+    item: eggs
+    note: at room temperature
+    grams: 200
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 300 g very ripe bananas, mashed
+    quantity: 300
+    unit: g
+    item: very ripe bananas
+    note: mashed
+    grams: 300
+    fdcId: 173944
+    matchConfidence: medium
+    cooking: baked
+    prep: blended
+  - raw: 2 medium carrots, grated
+    quantity: 2
+    unit: medium
+    item: carrots
+    note: grated
+    grams: 122
+    fdcId: 170393
+    matchConfidence: high
+    cooking: baked
+  - raw: 3 tbsp chia seeds
+    quantity: 3
+    unit: tbsp
+    item: chia seeds
+    grams: 32
+    milliliters: 44.3604
+    fdcId: 84008209
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tsp vanilla extract
+    quantity: 2
+    unit: tsp
+    item: vanilla extract
+    grams: 8.4
+    milliliters: 9.85784
+    fdcId: 173471
+    matchConfidence: high
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 233
+    energyKj: 977
+    protein_g: 3.7
+    fat_g: 11
+    satFat_g: 1.2
+    carbs_g: 31.3
+    fiber_g: 2.3
+    sugar_g: 9.5
+    sodium_mg: 162
+    availableCarb_g: 29
+  glycemic:
+    gi: 61
+    gl: 18
+    giBand: medium
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 80
+  nutriScore:
+    grade: C
+    points: 6
+    category: general
+    version: "2023"
+    coverage: 0.9
+  inflammation:
+    score: -0.2
+    band: neutral
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 11
+    nr: 23.8
+    lim: 12.8
+    penalties:
+      satFat: 2.5
+      freeSugar: 7.2
+      sodium: 3
+    coverage: 0.9
+    energySources:
+      - name: "canola oil"
+        pct: 33
+      - name: "brown rice flour"
+        pct: 25
+      - name: "fine cornmeal"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 34
+    vitE: 13
+    vitB6: 12
+    copper: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 3.282
+    ratios:
+      oligos: 0.508
+      fructose: 2.96
+      polyols: 0.068
+      lactose: 0
+    perServing:
+      fructan_g: 0.088
+      gos_g: 0.028
+      excessFructose_g: 0.444
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0.014
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Set a shelf in the centre of the oven and heat it to 180°C (350°F). Spray 18 standard muffin cups, and the surface around them, with oil.
+2. In a large bowl, whisk the flour, cornmeal and baking soda together.
+3. In a medium bowl, whisk the oil with both sugars until well blended, then whisk in the eggs one by one. Stir in the banana, carrot, chia seeds and vanilla.
+4. Tip the wet mixture onto the dry and fold gently, finishing with a spatula, just until no dry flour shows.
+5. Divide the batter between the cups with an ice-cream scoop and bake for 18 to 22 minutes, until a toothpick comes out clean and the tops spring back when pressed.
+6. Let the tins sit on a rack for 5 minutes, then turn the muffins out to cool. Eat warm, or store airtight at room temperature for up to 3 days.
+7. Cornmeal keeps longest in a sealed freezer bag in the freezer, so there is always some ready.

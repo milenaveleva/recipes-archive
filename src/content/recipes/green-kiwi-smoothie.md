@@ -1,0 +1,179 @@
+---
+title: Green Kiwi Smoothie
+description: A bright green smoothie of grapes, kiwi, cucumber and baby spinach, blended frosty with ice.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2017/05/kiwi-kale-smoothie-copy.jpg
+imageAlt: Green Kiwi Smoothie
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/fodmap-everyday-green-kiwi-smoothie/
+  kcalPerServing: 132
+servings: 2
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Drink
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 170 g seedless green grapes
+    quantity: 170
+    unit: g
+    item: seedless green grapes
+    grams: 170
+    fdcId: 174683
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 1 kiwi, peeled and cut into chunks
+    quantity: 1
+    item: kiwi
+    note: peeled and cut into chunks
+    grams: 69
+    fdcId: 168153
+    matchConfidence: medium
+    cooking: raw
+    prep: blended
+  - raw: 2 tbsp water
+    quantity: 2
+    unit: tbsp
+    item: water
+    grams: 30
+    milliliters: 29.5736
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+  - raw: 200 g cucumber, unpeeled, cut into chunks
+    quantity: 200
+    unit: g
+    item: cucumber
+    note: unpeeled, cut into chunks
+    grams: 200
+    fdcId: 168409
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 40 g baby spinach
+    quantity: 40
+    unit: g
+    item: baby spinach
+    grams: 40
+    fdcId: 168462
+    matchConfidence: medium
+    cooking: raw
+    prep: blended
+  - raw: 200 g ice cubes
+    quantity: 200
+    unit: g
+    item: ice cubes
+    grams: 200
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 99
+    energyKj: 415
+    protein_g: 2.2
+    fat_g: 0.5
+    satFat_g: 0.1
+    carbs_g: 24.8
+    fiber_g: 2.7
+    sugar_g: 18
+    sodium_mg: 23
+    availableCarb_g: 22
+  glycemic:
+    gi: 49
+    gl: 11
+    giBand: low
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 66
+  nutriScore:
+    grade: B
+    points: 2
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.3
+    band: anti-inflammatory
+    method: fii v5
+  balance:
+    score: 9
+    band: excellent
+    nrf: 104.6
+    nr: 115.2
+    lim: 10.6
+    penalties:
+      satFat: 0.5
+      freeSugar: 9.1
+      sodium: 1
+    coverage: 1
+    energySources:
+      - name: "seedless green grapes"
+        pct: 59
+      - name: "kiwi"
+        pct: 21
+      - name: "cucumber"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 116
+    vitC: 48
+    copper: 26
+    manganese: 15
+    folate: 14
+    vitA: 11
+    riboflavin: 11
+    potassium: 11
+    thiamin: 10
+    vitB6: 10
+    magnesium: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 7.213
+    ratios:
+      oligos: 0.208
+      fructose: 6.609
+      polyols: 0.5
+      lactose: 0
+    perServing:
+      fructan_g: 0.042
+      gos_g: 0
+      excessFructose_g: 0.991
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0.1
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Put the grapes, kiwi, water, cucumber and spinach into the blender in that order, keeping the ice aside.
+2. Pulse a few times to break everything up, then blend on high until completely smooth.
+3. Add most of the ice and blend again, pulsing, until thick and frosty; add the rest if you want it colder. Drink straight away, as it separates on standing.
+4. For a drink on the go, blend it without ice, pour it into a jar, and add ice and shake just before drinking.

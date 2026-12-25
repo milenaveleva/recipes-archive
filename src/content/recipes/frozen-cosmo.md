@@ -1,0 +1,155 @@
+---
+title: Frozen Cosmo
+description: An alcohol-free slushy cosmo of cranberry juice, fresh orange and lime juice and orange seltzer, half-frozen and spooned into glasses.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2021/05/Frozen-Cosmos.jpg
+imageAlt: Frozen Cosmo
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-frozen-cosmo/
+  kcalPerServing: 43
+servings: 2
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Drink
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 150 ml sparkling water
+    quantity: 150
+    unit: ml
+    item: sparkling water
+    grams: 150
+    milliliters: 150
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+  - raw: 125 ml cranberry juice
+    quantity: 125
+    unit: ml
+    item: cranberry juice
+    grams: 128
+    milliliters: 125
+    fdcId: 2003594
+    matchConfidence: medium
+    cooking: raw
+  - raw: 60 ml orange juice, freshly squeezed
+    quantity: 60
+    unit: ml
+    item: orange juice
+    note: freshly squeezed
+    grams: 62.9
+    milliliters: 60
+    fdcId: 169098
+    matchConfidence: high
+    cooking: raw
+  - raw: 60 ml lime juice
+    quantity: 60
+    unit: ml
+    item: lime juice
+    grams: 61.4
+    milliliters: 60
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 lime wedges
+    quantity: 2
+    item: lime wedges
+    matchConfidence: none
+    excludeFromNutrition: true
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 42
+    energyKj: 175
+    protein_g: 0.3
+    fat_g: 0.3
+    satFat_g: 0
+    carbs_g: 10.5
+    fiber_g: 0.2
+    sugar_g: 5.3
+    sodium_mg: 6
+    availableCarb_g: 10.3
+  glycemic:
+    gi: 25
+    gl: 3
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 31
+  nutriScore:
+    grade: B
+    points: -1
+    category: beverage
+    version: "2023"
+    coverage: 0.68
+  inflammation:
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 7
+    band: high
+    nrf: 64.3
+    nr: 90.7
+    lim: 26.4
+    penalties:
+      satFat: 0.2
+      freeSugar: 25.5
+      sodium: 0.7
+    coverage: 0.68
+    energySources:
+      - name: "cranberry juice"
+        pct: 48
+      - name: "orange juice"
+        pct: 34
+      - name: "lime juice"
+        pct: 18
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 28
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.933
+    ratios:
+      oligos: 0.148
+      fructose: 0.859
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.03
+      gos_g: 0
+      excessFructose_g: 0.129
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Stir the seltzer, cranberry juice, orange juice and lime juice together in a freezer-proof container and freeze for about an hour, until slushy but not solid.
+2. Break it up and fluff it with a fork, which keeps the texture loose enough to sip.
+3. Spoon the slush into glasses. Cut a small notch in each lime wedge and hook one over the edge of each glass.
+4. If it freezes solid, leave it on the counter for 20 to 30 minutes and fork it up again. Martini glasses show it off well.

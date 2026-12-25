@@ -1,0 +1,187 @@
+---
+title: Citrus Herb Mojo
+description: A bright, blended green sauce of parsley, dill, tarragon and spring onion greens with citrus juice, cider vinegar and olive oil, for marinating or spooning over cooked food.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2018/02/Citrus-Herb-Mojo.jpg
+imageAlt: Citrus Herb Mojo
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/citrus-herb-mojo/
+  kcalPerServing: 86
+servings: 12
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Sauce
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 120 ml apple cider vinegar
+    quantity: 120
+    unit: ml
+    item: apple cider vinegar
+    grams: 121.7
+    milliliters: 120
+    fdcId: 173469
+    matchConfidence: medium
+    cooking: raw
+  - raw: 8 tbsp extra virgin olive oil
+    quantity: 8
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 108
+    milliliters: 118.2944
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 25 g flat-leaf parsley, fresh, roughly chopped
+    quantity: 25
+    unit: g
+    item: flat-leaf parsley
+    note: fresh, roughly chopped
+    grams: 25
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+  - raw: 15 g dill, fresh, roughly chopped
+    quantity: 15
+    unit: g
+    item: dill
+    note: fresh, roughly chopped
+    grams: 15
+    fdcId: 172233
+    matchConfidence: high
+    cooking: raw
+  - raw: 15 g tarragon, fresh, roughly chopped
+    quantity: 15
+    unit: g
+    item: tarragon
+    note: fresh, roughly chopped
+    grams: 15
+    fdcId: 83130857
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 g spring onion greens, roughly chopped
+    quantity: 30
+    unit: g
+    item: spring onion greens
+    note: roughly chopped
+    grams: 30
+    fdcId: 170005
+    matchConfidence: medium
+    cooking: raw
+  - raw: 45 ml lemon juice (1 lemon)
+    quantity: 45
+    unit: ml
+    item: lemon juice
+    note: 1 lemon
+    grams: 46.4
+    milliliters: 45
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 80 ml orange juice (1 orange)
+    quantity: 80
+    unit: ml
+    item: orange juice
+    note: 1 orange
+    grams: 83.9
+    milliliters: 80
+    fdcId: 169098
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 88
+    energyKj: 370
+    protein_g: 0.3
+    fat_g: 9.1
+    satFat_g: 1.3
+    carbs_g: 1.6
+    fiber_g: 0.2
+    sugar_g: 0.9
+    sodium_mg: 3
+    availableCarb_g: 1.3
+  glycemic:
+    gi: 33
+    gl: 0
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 55
+  nutriScore:
+    grade: C
+    points: 4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.7
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 3
+    band: low
+    nrf: 24.6
+    nr: 33.4
+    lim: 8.8
+    penalties:
+      satFat: 7.1
+      freeSugar: 1.5
+      sodium: 0.2
+    coverage: 1
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 90
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 37
+    vitC: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.828
+    ratios:
+      oligos: 0.643
+      fructose: 0.37
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.126
+      gos_g: 0.003
+      excessFructose_g: 0.055
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Put the vinegar and olive oil in a blender jar with the parsley, dill, tarragon and spring onion greens.
+2. Squeeze the lemon and the orange straight into the jar, then blend until completely smooth.
+3. Use it as a marinade for fish or tofu before cooking, or spoon it over cooked dishes as a finishing sauce. It keeps in a sealed container in the fridge for up to 3 days, after which its fresh flavour fades.
+4. The sauce depends on fresh herbs; dried ones will not give the same result.
