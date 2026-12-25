@@ -71,7 +71,9 @@ const lab = labDataFor({ ...data, ingredients: data.ingredients as unknown as Re
 
 <BaseLayout title={data.title} description={data.description} ogImage={ogImage} hideAddFab>
   <JsonLd slot="head" recipe={recipe} steps={steps} />
-  <RecipeActions id={recipe.id} slug={slug} title={data.title} />
+  <RecipeActions id={recipe.id} slug={slug} title={data.title}>
+    <KifliBasket slug={slug} title={data.title} servings={servings} lines={basketLines} terms={kifliTerms} client:load />
+  </RecipeActions>
 
   {/* No-flash: if this page predates a still-pending edit of this recipe, hide
       the stale static content before paint; the island below renders the preview. */}
@@ -220,7 +222,6 @@ const lab = labDataFor({ ...data, ingredients: data.ingredients as unknown as Re
           <aside class="lg:col-span-5 lg:sticky lg:top-24 lg:self-start">
             <h2 class="font-display text-2xl text-ink mb-4">Ingredients</h2>
             <IngredientPanel ingredients={panelIngredients} servings={servings} lab={lab} client:load />
-            <KifliBasket slug={slug} title={data.title} servings={servings} lines={basketLines} terms={kifliTerms} client:load />
           </aside>
 
           <section class="lg:col-span-7">

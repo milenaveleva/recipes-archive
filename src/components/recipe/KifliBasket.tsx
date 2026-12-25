@@ -128,95 +128,108 @@ export default function KifliBasket({ slug, title, servings, lines, terms }: Pro
     'rounded-full border border-line bg-card px-3 py-1 font-ui text-xs font-semibold text-ink transition-colors hover:border-spice hover:text-spice disabled:opacity-40';
 
   const claudeUrl = () => `https://claude.ai/new?q=${encodeURIComponent(claudeBasketPrompt(title, current, lines, factor, terms, s.off))}`;
-  const viaClaude = (
-    <div className="mt-2 text-ink-soft">
-      <a href="#" onClick={(e) => { e.preventDefault(); window.open(claudeUrl(), '_blank', 'noopener'); }} className={btn + ' inline-block'}>
-        Add to kifli basket with Claude ({current} {current === 1 ? 'serving' : 'servings'})
-      </a>
-    </div>
-  );
+  const servingsText = `${current} ${current === 1 ? 'serving' : 'servings'}`;
+  // Local: kifli sign-in works here, so the button plans and fills the basket in place.
+  const label = !local
+    ? `Add to kifli basket with Claude (${servingsText})`
+    : connected
+      ? `Add to kifli basket (${servingsText})`
+      : 'Connect kifli';
+  const onFab = () => {
+    if (!local) window.open(claudeUrl(), '_blank', 'noopener');
+    else if (!connected) connect(location.pathname);
+    else if (phase.kind !== 'busy') plan();
+  };
+  const panelOpen = local && phase.kind !== 'idle';
 
-  if (!local) {
-    return (
-      <div className="mt-5 font-ui text-xs">
-        {viaClaude}
-      </div>
-    );
-  }
-
+  // Same look as the page's Edit / Delete floating buttons (Fab.astro, default tone).
   return (
-    <div className="mt-5 font-ui text-xs">
-      <div className="flex flex-wrap items-center gap-2">
-        {!connected ? (
-          <button type="button" className={btn} onClick={() => connect(location.pathname)}>
-            Connect kifli
-          </button>
-        ) : (
-          <>
-            <button type="button" className={btn} disabled={phase.kind === 'busy'} onClick={plan}>
-              Add to kifli basket ({current} {current === 1 ? 'serving' : 'servings'})
-            </button>
-            <button
-              type="button"
-              className="text-ink-faint underline decoration-line-strong underline-offset-2 hover:text-spice"
-              onClick={() => {
-                disconnect();
-                setConnected(false);
-                setPhase({ kind: 'idle' });
-              }}
-            >
-              Disconnect
-            </button>
-          </>
-        )}
-      </div>
+    <div className="relative">
+      <button
+        type="button"
+        aria-label={label}
+        onClick={onFab}
+        className="group relative flex h-14 w-14 items-center justify-center rounded-full bg-ink text-paper no-underline shadow-xl shadow-ink/25 ring-1 ring-ink/10 transition-[transform,background-color] duration-200 hover:scale-110 hover:bg-spice active:scale-95"
+      >
+        <span className="pointer-events-none absolute right-full mr-3 hidden whitespace-nowrap rounded-full bg-ink px-3 py-1.5 font-ui text-xs text-paper opacity-0 shadow-md transition-opacity duration-200 group-hover:opacity-100 group-focus-within:opacity-100 sm:block">
+          {label}
+        </span>
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+          <path d="M5 10h14l-1.5 9.5a1 1 0 0 1-1 .5h-9a1 1 0 0 1-1-.5z" />
+          <path d="M9 10l3-6 3 6" />
+          <line x1="10" y1="14" x2="10" y2="17" />
+          <line x1="14" y1="14" x2="14" y2="17" />
+        </svg>
+      </button>
 
-      {phase.kind === 'busy' && <p className="mt-2 text-ink-soft">{phase.label}</p>}
-      {phase.kind === 'error' && <p className="mt-2 text-band-bad">{phase.message}</p>}
-
-      {phase.kind === 'review' && (
-        <div className="mt-3 rounded-md border border-line bg-card p-3">
-          {phase.plan.items.length ? (
-            <ul className="flex flex-col gap-1 text-ink">
-              {phase.plan.items.map((it) => (
-                <li key={it.productId}>
-                  <strong className="tabular-nums">{it.quantity} ×</strong> {it.productName}
-                  <span className="text-ink-faint">
-                    {' '}
-                    — {it.lines.join(', ')}
-                    {it.needGrams != null && ` · needs ${fmt(it.needGrams)}`}
-                    {it.packGrams != null && ` · pack ${fmt(it.packGrams)}`}
-                  </span>
-                </li>
-              ))}
-            </ul>
-          ) : (
-            <p className="text-ink-soft">None of the ingredients matched a favourite in stock.</p>
+      {panelOpen && (
+        <div className="absolute bottom-0 right-full mr-3 w-80 max-w-[80vw] rounded-xl border border-line bg-card p-3 font-ui text-xs text-ink shadow-2xl">
+          {phase.kind === 'busy' && <p className="text-ink-soft">{phase.label}</p>}
+          {phase.kind === 'error' && <p className="text-band-bad">{phase.message}</p>}
+          {phase.kind === 'review' && (
+            <>
+              {phase.plan.items.length ? (
+                <ul className="flex max-h-64 flex-col gap-1 overflow-y-auto">
+                  {phase.plan.items.map((it) => (
+                    <li key={it.productId}>
+                      <strong className="tabular-nums">{it.quantity} ×</strong> {it.productName}
+                      <span className="text-ink-faint">
+                        {' '}
+                        — {it.lines.join(', ')}
+                        {it.needGrams != null && ` · needs ${fmt(it.needGrams)}`}
+                        {it.packGrams != null && ` · pack ${fmt(it.packGrams)}`}
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+              ) : (
+                <p className="text-ink-soft">None of the ingredients matched a favourite in stock.</p>
+              )}
+              <Warnings plan={phase.plan} />
+              <div className="mt-3 flex items-center gap-2">
+                {phase.plan.items.length > 0 && (
+                  <button type="button" className={btn} onClick={() => add(phase.plan)}>
+                    Add {phase.plan.items.length} {phase.plan.items.length === 1 ? 'product' : 'products'}
+                  </button>
+                )}
+                <button type="button" className="text-ink-faint underline underline-offset-2 hover:text-spice" onClick={() => setPhase({ kind: 'idle' })}>
+                  Cancel
+                </button>
+              </div>
+            </>
           )}
-          <Warnings plan={phase.plan} />
-          <div className="mt-3 flex gap-2">
-            {phase.plan.items.length > 0 && (
-              <button type="button" className={btn} onClick={() => add(phase.plan)}>
-                Add {phase.plan.items.length} {phase.plan.items.length === 1 ? 'product' : 'products'}
+          {phase.kind === 'done' && (
+            <>
+              <p>
+                Added {phase.added} {phase.added === 1 ? 'product' : 'products'} to your{' '}
+                <a href="https://www.kifli.hu/" target="_blank" rel="noopener" className="underline underline-offset-2 hover:text-spice">
+                  kifli basket
+                </a>
+                .
+              </p>
+              <Warnings plan={phase.plan} />
+            </>
+          )}
+          {phase.kind !== 'busy' && (
+            <div className="mt-3 flex justify-between gap-2 text-ink-faint">
+              <button
+                type="button"
+                className="underline underline-offset-2 hover:text-spice"
+                onClick={() => {
+                  disconnect();
+                  setConnected(false);
+                  setPhase({ kind: 'idle' });
+                }}
+              >
+                Disconnect kifli
               </button>
-            )}
-            <button type="button" className="text-ink-faint underline underline-offset-2 hover:text-spice" onClick={() => setPhase({ kind: 'idle' })}>
-              Cancel
-            </button>
-          </div>
-        </div>
-      )}
-
-      {phase.kind === 'done' && (
-        <div className="mt-2">
-          <p className="text-ink">
-            Added {phase.added} {phase.added === 1 ? 'product' : 'products'} to your{' '}
-            <a href="https://www.kifli.hu/" target="_blank" rel="noopener" className="underline underline-offset-2 hover:text-spice">
-              kifli basket
-            </a>
-            .
-          </p>
-          <Warnings plan={phase.plan} />
+              {phase.kind !== 'review' && (
+                <button type="button" className="underline underline-offset-2 hover:text-spice" onClick={() => setPhase({ kind: 'idle' })}>
+                  Close
+                </button>
+              )}
+            </div>
+          )}
         </div>
       )}
     </div>

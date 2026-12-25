@@ -39,14 +39,6 @@ export default function LiveScores({ nutrition, course, showScores, showPanel }:
 
   return (
     <div className="flex flex-col gap-5">
-      {live && (
-        <div className="rounded-lg border border-spice/40 bg-spice/10 px-3 py-2 font-ui text-xs text-ink">
-          Scores without {offCount} switched-off {offCount === 1 ? 'ingredient' : 'ingredients'}.{' '}
-          <button type="button" onClick={resetLab} className="underline decoration-line-strong underline-offset-2 hover:text-spice">
-            Reset
-          </button>
-        </div>
-      )}
       {showScores && (
         <div>
           <div className="flex flex-col gap-4">
@@ -64,6 +56,17 @@ export default function LiveScores({ nutrition, course, showScores, showPanel }:
             ))}
           </div>
           <p className="mt-3 font-ui text-[0.64rem] leading-snug text-ink-faint">Estimates for comparison — not medical or dietary advice.</p>
+          {/* Under the dials, and its space is always kept, so switching a line on or off never
+              shifts the layout. */}
+          <div
+            aria-hidden={!live}
+            className={`mt-3 rounded-lg border border-spice/40 bg-spice/10 px-3 py-2 font-ui text-xs text-ink ${live ? '' : 'invisible'}`}
+          >
+            Scores without {Math.max(offCount, 1)} switched-off {offCount > 1 ? 'ingredients' : 'ingredient'}.{' '}
+            <button type="button" onClick={resetLab} tabIndex={live ? 0 : -1} className="underline decoration-line-strong underline-offset-2 hover:text-spice">
+              Reset
+            </button>
+          </div>
         </div>
       )}
       {showPanel && <NutritionFacts nutrition={live ?? nutrition} />}
