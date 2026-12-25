@@ -526,11 +526,16 @@ describe('every record a house rule names is bundled', () => {
   });
 });
 
+describe('black salt stays', () => {
+  it('keeps a kala namak line (an egg-free flavouring)', () => {
+    expect(normalizeIngredient({ raw: '1 tsp black salt (kala namak)', fdcId: 9000159, grams: 5 }, { foodById }).value.drop).toBeFalsy();
+  });
+});
+
 describe('the plain record over a same-name variant', () => {
   it.each([
     ['1 tsp salt', 89035555],
     ['1 tsp salt', 9000159],
-    ['1 tsp black salt (kala namak)', 9000159],
   ])('%s on %i is dropped (no added salt)', (raw, from) => {
     expect(normalizeIngredient({ raw, fdcId: from, grams: 10 }, { foodById }).value.drop).toBe(true);
   });

@@ -113,6 +113,17 @@ ingredients:
     fdcId: 169994
     matchConfidence: high
     cooking: raw
+  - raw: 1 tsp black salt (optional)
+    group: Topping
+    quantity: 1
+    unit: tsp
+    item: black salt
+    note: optional
+    grams: 5
+    milliliters: 4.92892
+    fdcId: 9000159
+    matchConfidence: high
+    cooking: raw
 nutrition:
   perServing:
     energyKcal: 38
@@ -123,7 +134,7 @@ nutrition:
     carbs_g: 7.1
     fiber_g: 1
     sugar_g: 0.6
-    sodium_mg: 4
+    sodium_mg: 99
     availableCarb_g: 6.1
   glycemic:
     gi: 74
@@ -134,27 +145,27 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 93
   nutriScore:
-    grade: A
-    points: -1
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
-    score: 7
-    band: high
-    nrf: 55.6
+    score: 6
+    band: moderate
+    nrf: 44.7
     nr: 59.2
-    lim: 3.6
+    lim: 14.5
     penalties:
       satFat: 1.5
       freeSugar: 1.6
-      sodium: 0.5
-    coverage: 1
+      sodium: 11.3
+    coverage: 0.99
     energySources:
       - name: "potatoes"
         pct: 71
@@ -221,4 +232,4 @@ updatedAt: "2026-12-22"
 2. Halve the potatoes, lay them cut side up on the sheet, season with pepper and roast for 45–50 minutes until cooked through.
 3. Cool for 10–15 minutes, then scoop out most of the flesh with a teaspoon or melon baller, leaving a sturdy shell.
 4. Mash the scooped potato with the lemon juice, garlic, tahini, turmeric, paprika, honey and pepper until smooth, loosening with almond milk as needed.
-5. Pipe the filling back into the shells through a star nozzle, then sprinkle with paprika and chives. Serve straight away.
+5. Pipe the filling back into the shells through a star nozzle, then sprinkle with paprika, chives and black salt. Serve straight away.

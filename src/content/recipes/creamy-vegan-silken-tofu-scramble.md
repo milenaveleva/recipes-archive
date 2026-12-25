@@ -54,6 +54,17 @@ ingredients:
     fdcId: 172231
     matchConfidence: medium
     cooking: fried
+  - raw: 1 tsp black salt (kala namak)
+    group: Main ingredients
+    quantity: 1
+    unit: tsp
+    item: black salt
+    note: kala namak
+    grams: 5
+    milliliters: 4.92892
+    fdcId: 9000159
+    matchConfidence: high
+    cooking: raw
   - raw: ¼ tsp ground black pepper
     group: Main ingredients
     quantity: 0.25
@@ -84,7 +95,7 @@ nutrition:
     carbs_g: 12.8
     fiber_g: 3.7
     sugar_g: 4.8
-    sodium_mg: 10
+    sodium_mg: 965
     availableCarb_g: 9.1
   glycemic:
     gi: 16
@@ -96,26 +107,26 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -6
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 7
-    band: high
-    nrf: 65
+    score: 6
+    band: moderate
+    nrf: 40.9
     nr: 68.9
-    lim: 3.9
+    lim: 27.9
     penalties:
       satFat: 3.6
       freeSugar: 0
-      sodium: 0.2
-    coverage: 1
+      sodium: 24.3
+    coverage: 0.99
     energySources:
       - name: "silken tofu"
         pct: 63
@@ -184,5 +195,6 @@ createdAt: "2026-12-22"
 1. Finely dice the onion. Heat the oil in a frying pan and soften the onion over a medium heat until translucent.
 2. Mash the silken tofu with a fork and add it to the onion in the pan. Sprinkle over the nutritional yeast and the turmeric.
 3. Cook the mixture for a few minutes until the excess moisture evaporates and it reaches the creamy texture you want. If it seems too dry, add a little plant milk or plant-based cream.
-4. Just before serving, stir in the ground black pepper.
+4. Just before serving, stir in the ground black pepper and the black salt (kala namak). Add the black salt only at the end so it keeps its characteristic eggy aroma.
 5. Serve with fresh vegetables and crusty whole-wheat bread.
+6. The sulphurous aroma of black salt (kala namak) gives the scramble its real eggy flavour, so don't leave it out.

@@ -7,7 +7,6 @@ describe('salt lines', () => {
     ['1 tsp salt', 'salt', 94402918],
     ['sea salt, to taste (optional)', 'sea salt, to taste', 94402918],
     ['1 pinch flaky sea salt', 'flaky sea salt', 94402918],
-    ['½ tsp kala namak black salt (optional)', 'kala namak black salt', 9000159],
     ['1 tsp celery salt', 'celery salt', null],
     ['salt and black pepper, to taste', 'salt and black pepper', 94402918],
   ])('drops %s', (raw, item, fdcId) => expect(isSaltLine({ raw, item, fdcId })).toBe(true));
@@ -20,7 +19,15 @@ describe('salt lines', () => {
     ['1 tsp baking soda', 'baking soda', null],
     ['2 tbsp dried ground saltbush leaves', 'dried ground saltbush leaves', null],
     ['croutons', 'croutons', 94730274],
+    ['½ tsp kala namak black salt (optional)', 'kala namak black salt', 9000159],
+    ['1 tsp black salt (kala namak)', 'black salt', 9000159],
   ])('keeps %s', (raw, item, fdcId) => expect(isSaltLine({ raw, item, fdcId })).toBe(false));
+
+  it('keeps black salt in a step while salt leaves it', () => {
+    expect(saltFreeStep('Season with salt and black salt (kala namak) to taste.')).toContain('black salt (kala namak)');
+    expect(saltFreeStep('Add the potato flakes, turmeric, salt and black salt and stir.')).toBe('Add the potato flakes, turmeric and black salt and stir.');
+    expect(saltFreeStep('Stir in the black salt (kala namak) just before serving.')).toBe('Stir in the black salt (kala namak) just before serving.');
+  });
 
   it('keeps the pepper of a combined line', () => {
     expect(pepperOfSaltLine('salt and black pepper, to taste')).toBe('black pepper, to taste');

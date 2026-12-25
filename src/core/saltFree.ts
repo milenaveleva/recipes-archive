@@ -2,8 +2,9 @@
  * The house cooks without added salt: no ingredient line is salt and no method step tells the
  * cook to salt. Salty ingredients that are foods in their own right (soy sauce, miso, capers,
  * olives, cheese, broth, salted nuts) stay; salt itself, in any form (table, sea, kosher, flaky,
- * rock, Himalayan, black salt / kala namak and the seasoned salts such as celery or garlic salt),
- * goes.
+ * rock, Himalayan and the seasoned salts such as celery or garlic salt), goes. Black salt (kala
+ * namak) stays: its sulphur aroma is what gives egg-free scrambles their eggy taste, so it is a
+ * flavouring there, not seasoning.
  *
  * `saltFreeLine` reads one ingredient line: a salt line is dropped, a combined "salt and pepper"
  * line keeps its pepper. `saltFreeStep` rewrites one method step with the fewest words changed:
@@ -17,7 +18,6 @@
 /** The table-salt record every salt line is matched to, and the house black-pepper record. */
 export const SALT_RECORDS: ReadonlySet<number> = new Set([
   94402918, // Common salt/table salt
-  9000159, // Salt, black (kala namak)
   89035555, 89000036, 81017013, 92012024, 85014088, 82011082, 81017146, 81017147, 81017089, 81017014, 86001007, 92012026,
   85014087, 82011083, 85014086, 86000556, 84007878, 86000417, 84007879, 82011058, 82011017, 82011044, 91001976, 91001977,
   91001975, 85000634, 94730274, 93000519, 89011196,
@@ -198,7 +198,21 @@ function saltFreeSentence(sentence: string): string {
 }
 
 /** A method step without salt: '' when the step only salted. */
+/** Black salt (kala namak) and its spellings, kept out of every salt rule. */
+const BLACK_SALT = /\b(?:kala\s+namak\s+black\s+salt|black\s+salt(?:\s*\(kala\s+namak\))?|kala\s+namak)\b/gi;
+
 export function saltFreeStep(step: string): string {
+  // Black salt is set aside before the rewrite and put back after it.
+  const kept: string[] = [];
+  const masked = step.replace(BLACK_SALT, (m) => `\u0000${kept.push(m) - 1}\u0000`);
+  if (!kept.length) return saltFreeStepUnmasked(step);
+  const out = saltFreeStepUnmasked(masked);
+  // A rewrite that would cut the black salt out with the plain salt leaves the step as written.
+  if (kept.some((_k, i) => !out.includes(`\u0000${i}\u0000`))) return step;
+  return out.replace(/\u0000(\d+)\u0000/g, (_m, i) => kept[Number(i)]);
+}
+
+function saltFreeStepUnmasked(step: string): string {
   if (!SALT_WORD.test(step) && !/\bwell-salted\b/i.test(step)) return step;
   const lead = /^\s*(?:\*\*[^*]+\*\*:?\s*)?/.exec(step)![0];
   const sentences = splitSentences(step.slice(lead.length)).map(saltFreeSentence).filter(Boolean);
@@ -229,6 +243,7 @@ const foldText = (t: string | null | undefined) => (t ?? '').normalize('NFD').re
 /** The line's food is salt itself: a salt record, or an item that names salt and no other food. */
 export function isSaltLine(line: SaltCheckLine): boolean {
   const item = foldText(line.item ?? line.raw);
+  if (/\bblack salt\b|\bkala namak\b/.test(`${item} ${foldText(line.raw)}`)) return false;
   if (line.fdcId != null && SALT_RECORDS.has(line.fdcId) && /\bsalt\b|\bfleur de sel\b|\bkala namak\b/.test(item)) return true;
   const core = item
     .replace(/\([^)]*\)/g, ' ')
@@ -236,8 +251,7 @@ export function isSaltLine(line: SaltCheckLine): boolean {
     .replace(/\b(?:for|to)\b.*$/, ' ')
     .replace(/^[\s\d.,/½¼¾⅓⅔⅛+-]*(?:(?:tsp|tbsp|teaspoons?|tablespoons?|g|grams?|pinch(?:es)?|dash(?:es)?|a|an|of|and|some|little|more|extra)\s+)*/g, '')
     .trim();
-  return /^(?:(?:fine|coarse|flaky|flaked|sea|kosher|table|rock|himalayan|pink|celtic|grey|gray|iodi[sz]ed|non-iodi[sz]ed|black|kala namak|celery|garlic|onion|herb|herbal|seasoned|smoked|maldon|cooking|mineral|pure)\s+)*(?:salt(?:\s+(?:flakes|crystals))?|fleur de sel)(?:\s+(?:and|&)\s+(?:[\d.,/½¼¾⅓⅔⅛]+(?:\s*[-–]\s*[\d.,/½¼¾⅓⅔⅛]+)?\s*(?:tsp|tbsp|teaspoons?|tablespoons?|g|grams?|pinch(?:es)?|dash(?:es)?)?\.?\s+(?:of\s+)?)?(?:freshly\s+)?(?:ground\s+|cracked\s+)?(?:black\s+|white\s+)?pepper)?$/.test(core)
-    || /^kala namak$/.test(core);
+  return /^(?:(?:fine|coarse|flaky|flaked|sea|kosher|table|rock|himalayan|pink|celtic|grey|gray|iodi[sz]ed|non-iodi[sz]ed|black|kala namak|celery|garlic|onion|herb|herbal|seasoned|smoked|maldon|cooking|mineral|pure)\s+)*(?:salt(?:\s+(?:flakes|crystals))?|fleur de sel)(?:\s+(?:and|&)\s+(?:[\d.,/½¼¾⅓⅔⅛]+(?:\s*[-–]\s*[\d.,/½¼¾⅓⅔⅛]+)?\s*(?:tsp|tbsp|teaspoons?|tablespoons?|g|grams?|pinch(?:es)?|dash(?:es)?)?\.?\s+(?:of\s+)?)?(?:freshly\s+)?(?:ground\s+|cracked\s+)?(?:black\s+|white\s+)?pepper)?$/.test(core);
 }
 
 /**
