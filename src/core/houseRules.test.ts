@@ -444,6 +444,12 @@ describe('generic lines get the record they mean', () => {
     expect(to('125 g peanut butter', 84001971)).toBe(172470);
     expect(to('170 g smooth peanut butter, unsalted', 174294)).toBe(172470);
     expect(to('5 g dried red chilies', 170053)).toBe(168570);
+    expect(to('30 g unsalted roasted peanuts', 88078982)).toBe(172430);
+    expect(to('200 g fresh peanuts in shell', 88078982)).toBe(88078982);
+    expect(to('50 g yam', 88754614)).toBe(170071);
+    expect(to('20 g dried Chinese yam (huai shan)', 88754614)).toBe(88754614);
+    expect(to('230 g maize flour', 169698)).toBe(170290);
+    expect(to('2 tbsp cornflour', 169698)).toBe(169698);
   });
 });
 

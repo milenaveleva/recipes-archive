@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: maize flour
     grams: 230
-    fdcId: 83111045
+    fdcId: 170290
     matchConfidence: high
     cooking: baked
   - raw: 14 g baking powder
@@ -141,19 +141,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 238
-    energyKj: 996
-    protein_g: 6.3
-    fat_g: 8.4
-    satFat_g: 3.1
-    carbs_g: 36.8
-    fiber_g: 1.5
-    sugar_g: 1.6
-    sodium_mg: 357
-    availableCarb_g: 35.2
+    energyKcal: 241
+    energyKj: 1010
+    protein_g: 7.5
+    fat_g: 9
+    satFat_g: 3.2
+    carbs_g: 35.5
+    fiber_g: 2.9
+    sugar_g: 1.7
+    sodium_mg: 356
+    availableCarb_g: 32.5
   glycemic:
     gi: 63
-    gl: 22
+    gl: 20
     giBand: medium
     glBand: high
     glBasis: portion
@@ -161,45 +161,51 @@ nutrition:
     measuredGiPct: 4
   nutriScore:
     grade: C
-    points: 6
+    points: 5
     category: general
     version: "2023"
-    coverage: 0.83
+    coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 21.5
-    nr: 34.5
+    nrf: 27.7
+    nr: 40.7
     lim: 13
     penalties:
-      satFat: 6.5
+      satFat: 6.6
       freeSugar: 0
-      sodium: 6.5
-    coverage: 0.83
+      sodium: 6.4
+    coverage: 1
     energySources:
       - name: "maize flour"
-        pct: 28
+        pct: 29
       - name: "tapioca flour"
-        pct: 23
+        pct: 22
       - name: "feta"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    phosphorus: 21
-    manganese: 20
+    phosphorus: 25
+    manganese: 24
+    selenium: 23
     vitC: 17
-    selenium: 17
-    riboflavin: 15
+    riboflavin: 16
     calcium: 14
+    copper: 13
+    thiamin: 11
+    vitB6: 11
+    magnesium: 11
+    zinc: 11
     vitE: 10
+    pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 68.6
-    ultraProcessedPct: 13.1
+    minimallyProcessedPct: 69
+    ultraProcessedPct: 12.9
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:

@@ -115,7 +115,7 @@ ingredients:
     unit: g
     item: unsalted peanuts
     grams: 30
-    fdcId: 88078982
+    fdcId: 172430
     matchConfidence: high
     cooking: raw
   - raw: 1 lime, cut into wedges
@@ -147,16 +147,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 793
-    energyKj: 3319
-    protein_g: 36.6
-    fat_g: 32.1
+    energyKcal: 825
+    energyKj: 3451
+    protein_g: 38.2
+    fat_g: 35.6
     satFat_g: 5.5
-    carbs_g: 95.5
-    fiber_g: 6.1
-    sugar_g: 25.1
+    carbs_g: 95
+    fiber_g: 6.4
+    sugar_g: 25.5
     sodium_mg: 1926
-    availableCarb_g: 89.4
+    availableCarb_g: 88.5
   glycemic:
     gi: 48
     gl: 43
@@ -164,7 +164,7 @@ nutrition:
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 19
+    measuredGiPct: 20
   nutriScore:
     grade: C
     points: 6
@@ -179,17 +179,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.2
-    nr: 38.5
-    lim: 19.3
+    nrf: 20.2
+    nr: 38.8
+    lim: 18.6
     penalties:
-      satFat: 3.5
-      freeSugar: 5.3
-      sodium: 10.6
+      satFat: 3.3
+      freeSugar: 5.1
+      sodium: 10.2
     coverage: 1
     energySources:
       - name: "brown rice noodles"
-        pct: 36
+        pct: 35
       - name: "sunflower oil"
         pct: 15
       - name: "shrimp"
@@ -197,27 +197,29 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    vitE: 70
     vitK: 66
-    vitE: 64
-    magnesium: 49
-    selenium: 33
-    iron: 32
-    riboflavin: 26
-    choline: 25
-    copper: 21
+    magnesium: 51
+    copper: 40
+    iron: 35
+    selenium: 35
+    riboflavin: 28
+    manganese: 28
+    choline: 27
+    folate: 25
+    pantothenicAcid: 24
     vitC: 19
-    pantothenicAcid: 19
+    vitB6: 19
     vitB12: 19
+    niacin: 18
     calcium: 17
-    vitB6: 16
-    folate: 16
-    potassium: 16
-    manganese: 15
+    phosphorus: 17
+    potassium: 17
+    thiamin: 15
+    zinc: 15
     vitA: 13
-    phosphorus: 13
-    zinc: 10
   processing:
-    minimallyProcessedPct: 98.7
+    minimallyProcessedPct: 98.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -225,16 +227,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.096
+    load: 13.237
     ratios:
-      oligos: 8.797
-      fructose: 8.433
+      oligos: 8.911
+      fructose: 8.485
       polyols: 0.165
       lactose: 0
     perServing:
-      fructan_g: 1.706
-      gos_g: 0.101
-      excessFructose_g: 1.265
+      fructan_g: 1.736
+      gos_g: 0.106
+      excessFructose_g: 1.273
       lactose_g: 0
       sorbitol_g: 0.033
       mannitol_g: 0

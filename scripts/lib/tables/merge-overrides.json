@@ -300,6 +300,486 @@
     "TW-FDA:E4000101": {
       "into": "US-FDC:169997",
       "reason": "coriander (cilantro) leaves, fresh"
+    },
+    "DK-FRIDA:1866": {
+      "into": "US-FDC:173933",
+      "reason": "apple juice, 100 % (not from concentrate, no added vitamin C)"
+    },
+    "TW-FDA:O0101301": {
+      "into": "US-FDC:173933",
+      "reason": "apple juice, 100 % (not from concentrate, no added vitamin C)"
+    },
+    "FR-CIQUAL:2074": {
+      "into": "US-FDC:173933",
+      "reason": "apple juice, 100 % (not from concentrate, no added vitamin C)"
+    },
+    "SE-SLV:659": {
+      "into": "US-FDC:173933",
+      "reason": "apple juice, 100 % (not from concentrate, no added vitamin C)"
+    },
+    "UK-COFID:14-331": {
+      "into": "US-FDC:173933",
+      "reason": "apple juice, 100 % (not from concentrate, no added vitamin C)"
+    },
+    "DE-BLS:F310600": {
+      "into": "US-FDC:173042",
+      "reason": "grape juice, 100 %"
+    },
+    "FR-CIQUAL:2016": {
+      "into": "US-FDC:173042",
+      "reason": "grape juice, 100 %"
+    },
+    "SE-SLV:658": {
+      "into": "US-FDC:173042",
+      "reason": "grape juice, 100 %"
+    },
+    "IT-CREA:007420": {
+      "into": "US-FDC:173042",
+      "reason": "grape juice, 100 %"
+    },
+    "JP-MEXT:07118": {
+      "into": "US-FDC:173042",
+      "reason": "grape juice, 100 %"
+    },
+    "JP-MEXT:07119": {
+      "into": "US-FDC:173042",
+      "reason": "grape juice, 100 %"
+    },
+    "DK-FRIDA:1862": {
+      "into": "US-FDC:169947",
+      "reason": "pineapple juice, 100 %"
+    },
+    "PT-INSA:736": {
+      "into": "US-FDC:169947",
+      "reason": "pineapple juice, 100 %"
+    },
+    "FR-CIQUAL:2073": {
+      "into": "US-FDC:169947",
+      "reason": "pineapple juice, 100 %"
+    },
+    "SE-SLV:660": {
+      "into": "US-FDC:169947",
+      "reason": "pineapple juice, 100 %"
+    },
+    "UK-COFID:14-369": {
+      "into": "US-FDC:169098",
+      "reason": "orange juice, 100 % (freshly squeezed and pure juice)"
+    },
+    "FR-CIQUAL:2070": {
+      "into": "US-FDC:169098",
+      "reason": "orange juice, 100 % (freshly squeezed and pure juice)"
+    },
+    "TW-FDA:O0100401": {
+      "into": "US-FDC:169098",
+      "reason": "orange juice, 100 % (freshly squeezed and pure juice)"
+    },
+    "SE-SLV:643": {
+      "into": "US-FDC:169098",
+      "reason": "orange juice, 100 % (freshly squeezed and pure juice)"
+    },
+    "UK-COFID:14-329": {
+      "into": "US-FDC:169098",
+      "reason": "orange juice, 100 % (freshly squeezed and pure juice)"
+    },
+    "DE-BLS:G620600": {
+      "into": "US-FDC:170491",
+      "reason": "carrot juice"
+    },
+    "FR-CIQUAL:2006": {
+      "into": "US-FDC:170491",
+      "reason": "carrot juice"
+    },
+    "DE-BLS:F604600": {
+      "into": "US-FDC:173039",
+      "reason": "grapefruit juice"
+    },
+    "FR-CIQUAL:2027": {
+      "into": "US-FDC:173039",
+      "reason": "grapefruit juice"
+    },
+    "PT-INSA:617": {
+      "into": "US-FDC:170458",
+      "reason": "tomato juice with added salt (220-253 mg sodium)"
+    },
+    "FR-CIQUAL:2032": {
+      "into": "US-FDC:170458",
+      "reason": "tomato juice with added salt (220-253 mg sodium)"
+    },
+    "JP-MEXT:06185": {
+      "into": "FR-CIQUAL:2026",
+      "reason": "tomato juice, lightly salted (about 120 mg sodium)"
+    },
+    "FR-CIQUAL:2034": {
+      "into": "US-FDC:169925",
+      "reason": "mandarin (tangerine, clementine, satsuma) juice"
+    },
+    "DE-BLS:F607600": {
+      "into": "US-FDC:169925",
+      "reason": "mandarin (tangerine, clementine, satsuma) juice"
+    },
+    "DE-BLS:F608600": {
+      "into": "US-FDC:169925",
+      "reason": "mandarin (tangerine, clementine, satsuma) juice"
+    },
+    "FR-CIQUAL:2039": {
+      "into": "US-FDC:167787",
+      "reason": "pomegranate juice"
+    },
+    "FR-CIQUAL:2018": {
+      "into": "US-FDC:167753",
+      "reason": "prune juice"
+    },
+    "SE-SLV:645": {
+      "into": "US-FDC:167747",
+      "reason": "lemon juice, freshly squeezed"
+    },
+    "DE-BLS:G613600": {
+      "into": "CUSTOM:9000138",
+      "reason": "beetroot juice, 100 % (the record the recipes use)"
+    },
+    "DE-BLS:F304600": {
+      "into": "CUSTOM:9000152",
+      "reason": "blueberry juice, 100 % (the record the recipes use)"
+    },
+    "TW-FDA:D4130101": {
+      "into": "US-FDC:170174",
+      "reason": "coconut water from mature coconuts"
+    },
+    "AU-AFCD:F002984": {
+      "into": "US-FDC:170174",
+      "reason": "coconut water from mature coconuts"
+    },
+    "US-FDC:174155": {
+      "into": "US-FDC:173227",
+      "reason": "black tea, brewed (the record the recipes use)"
+    },
+    "NO-MVT:13.010": {
+      "into": "US-FDC:173227",
+      "reason": "black tea, brewed (the record the recipes use)"
+    },
+    "BR-TACO:477": {
+      "into": "US-FDC:173227",
+      "reason": "black tea, brewed (the record the recipes use)"
+    },
+    "FR-CIQUAL:18154": {
+      "into": "US-FDC:173227",
+      "reason": "black tea, brewed (the record the recipes use)"
+    },
+    "AU-AFCD:F009125": {
+      "into": "US-FDC:173227",
+      "reason": "black tea, brewed (the record the recipes use)"
+    },
+    "DE-BLS:N630000": {
+      "into": "US-FDC:173227",
+      "reason": "black tea, brewed (the record the recipes use)"
+    },
+    "SE-SLV:1962": {
+      "into": "US-FDC:173227",
+      "reason": "black tea, brewed (the record the recipes use)"
+    },
+    "DE-BLS:N670100": {
+      "into": "AU-AFCD:F009115",
+      "reason": "black tea, brewed, decaffeinated"
+    },
+    "NO-MVT:13.042": {
+      "into": "US-FDC:171917",
+      "reason": "green tea, brewed"
+    },
+    "DE-BLS:N610100": {
+      "into": "US-FDC:171917",
+      "reason": "green tea, brewed"
+    },
+    "FR-CIQUAL:18155": {
+      "into": "US-FDC:171917",
+      "reason": "green tea, brewed"
+    },
+    "JP-MEXT:16042": {
+      "into": "US-FDC:174120",
+      "reason": "oolong tea, brewed"
+    },
+    "TW-FDA:O0700901": {
+      "into": "US-FDC:174120",
+      "reason": "oolong tea, brewed"
+    },
+    "DE-BLS:N720100": {
+      "into": "US-FDC:173232",
+      "reason": "herbal tea, brewed (the record the recipes use)"
+    },
+    "PT-INSA:964": {
+      "into": "US-FDC:173232",
+      "reason": "herbal tea, brewed (the record the recipes use)"
+    },
+    "DE-BLS:N611000": {
+      "into": "BR-TACO:476",
+      "reason": "mate tea, brewed"
+    },
+    "JP-MEXT:06080": {
+      "into": "US-FDC:168421",
+      "reason": "kale, raw (Japan's \"leaves\" names the part eaten; curly kale is the kale USDA measures)"
+    },
+    "UK-COFID:13-234": {
+      "into": "US-FDC:168421",
+      "reason": "kale, raw (Japan's \"leaves\" names the part eaten; curly kale is the kale USDA measures)"
+    },
+    "JP-MEXT:06319": {
+      "into": "US-FDC:169387",
+      "reason": "arugula, raw (Japan's \"leaves\" names the part eaten)"
+    },
+    "JP-MEXT:06187": {
+      "into": "US-FDC:168564",
+      "reason": "radicchio, raw (Treviso is a radicchio; \"leaves\" names the part eaten)"
+    },
+    "JP-MEXT:06018": {
+      "into": "US-FDC:168412",
+      "reason": "curly endive, raw (\"leaves\" names the part eaten)"
+    },
+    "IT-CREA:005400": {
+      "into": "US-FDC:168412",
+      "reason": "curly endive, raw (\"leaves\" names the part eaten)"
+    },
+    "JP-MEXT:06313": {
+      "into": "US-FDC:168429",
+      "reason": "butterhead lettuce, raw (\"leaves\" names the part eaten)"
+    },
+    "JP-MEXT:06314": {
+      "into": "US-FDC:169249",
+      "reason": "green leaf lettuce, raw (\"leaves\" names the part eaten)"
+    },
+    "JP-MEXT:06315": {
+      "into": "US-FDC:168431",
+      "reason": "red leaf lettuce, raw (\"leaves\" names the part eaten)"
+    },
+    "JP-MEXT:06316": {
+      "into": "US-FDC:169247",
+      "reason": "cos (romaine) lettuce, raw (\"leaves\" names the part eaten)"
+    },
+    "JP-MEXT:06312": {
+      "into": "US-FDC:169248",
+      "reason": "iceberg lettuce, raw"
+    },
+    "JP-MEXT:06052": {
+      "into": "US-FDC:169256",
+      "reason": "mustard greens, raw (\"leaves\" names the part eaten)"
+    },
+    "JP-MEXT:06261": {
+      "into": "US-FDC:169991",
+      "reason": "Swiss chard, raw (\"leaves\" names the part eaten)"
+    },
+    "JP-MEXT:06227": {
+      "into": "US-FDC:170007",
+      "reason": "Welsh onion (green onion), raw"
+    },
+    "JP-MEXT:06034": {
+      "into": "US-FDC:170061",
+      "reason": "turnip greens, raw (\"leaves\" names the part eaten)"
+    },
+    "JP-MEXT:06077": {
+      "into": "US-FDC:170068",
+      "reason": "watercress, raw"
+    },
+    "TW-FDA:E3600101": {
+      "into": "JP-MEXT:06005",
+      "reason": "ashitaba, raw"
+    },
+    "TW-FDA:E9800101": {
+      "into": "CUSTOM:9000178",
+      "reason": "aloe vera gel, raw (the record the recipes use)"
+    },
+    "JP-MEXT:06328": {
+      "into": "CUSTOM:9000178",
+      "reason": "aloe vera gel, raw (the record the recipes use)"
+    },
+    "FI-FINELI:34236": {
+      "into": "JP-MEXT:06019",
+      "reason": "pea shoots, raw (the record the recipes use)"
+    },
+    "TW-FDA:E3201601": {
+      "into": "JP-MEXT:06254",
+      "reason": "Hiroshimana (Hiroshima greens), raw"
+    },
+    "TW-FDA:E2900101": {
+      "into": "JP-MEXT:06072",
+      "reason": "mizuna, raw"
+    },
+    "JP-MEXT:06298": {
+      "into": "TW-FDA:E5600102",
+      "reason": "water spinach (kangkong), raw"
+    },
+    "AU-AFCD:F008763": {
+      "into": "TW-FDA:E5600102",
+      "reason": "water spinach (kangkong), raw"
+    },
+    "TW-FDA:E5600401": {
+      "into": "TW-FDA:E5600102",
+      "reason": "water spinach (kangkong), raw"
+    },
+    "TW-FDA:E9900101": {
+      "into": "TW-FDA:E5600102",
+      "reason": "water spinach (kangkong), raw"
+    },
+    "NO-MVT:06.758": {
+      "into": "US-FDC:171688",
+      "reason": "apple, raw, with skin"
+    },
+    "SE-SLV:588": {
+      "into": "US-FDC:171688",
+      "reason": "apple, raw, with skin"
+    },
+    "NO-MVT:06.760": {
+      "into": "US-FDC:169118",
+      "reason": "pear, raw"
+    },
+    "NO-MVT:06.748": {
+      "into": "US-FDC:170379",
+      "reason": "broccoli, raw"
+    },
+    "UK-COFID:13-502": {
+      "into": "US-FDC:170379",
+      "reason": "broccoli, raw"
+    },
+    "NO-MVT:06.754": {
+      "into": "US-FDC:170457",
+      "reason": "tomato, raw"
+    },
+    "DK-FRIDA:614": {
+      "into": "US-FDC:170487",
+      "reason": "summer squash, raw"
+    },
+    "AU-AFCD:F002522": {
+      "into": "US-FDC:171719",
+      "reason": "sweet cherries, raw"
+    },
+    "JP-MEXT:07071": {
+      "into": "US-FDC:171719",
+      "reason": "sweet cherries, raw"
+    },
+    "FR-CIQUAL:13008": {
+      "into": "US-FDC:171719",
+      "reason": "sweet cherries, raw"
+    },
+    "SE-SLV:570": {
+      "into": "US-FDC:173954",
+      "reason": "sour cherries, raw"
+    },
+    "DK-FRIDA:1061": {
+      "into": "US-FDC:170010",
+      "reason": "snow peas (edible-podded peas), raw"
+    },
+    "AU-AFCD:F008373": {
+      "into": "US-FDC:170010",
+      "reason": "snow peas (edible-podded peas), raw"
+    },
+    "JP-MEXT:06020": {
+      "into": "US-FDC:170010",
+      "reason": "snow peas (edible-podded peas), raw"
+    },
+    "TW-FDA:H1200201": {
+      "into": "US-FDC:170010",
+      "reason": "snow peas (edible-podded peas), raw"
+    },
+    "JP-MEXT:06023": {
+      "into": "US-FDC:170419",
+      "reason": "green peas, raw"
+    },
+    "DK-FRIDA:54": {
+      "into": "US-FDC:174683",
+      "reason": "grapes, raw (table grapes, green or red)"
+    },
+    "FI-FINELI:423": {
+      "into": "US-FDC:174683",
+      "reason": "grapes, raw (table grapes, green or red)"
+    },
+    "PT-INSA:40200041": {
+      "into": "US-FDC:174683",
+      "reason": "grapes, raw (table grapes, green or red)"
+    },
+    "AU-AFCD:F005293": {
+      "into": "US-FDC:169105",
+      "reason": "mandarin, raw"
+    },
+    "TW-FDA:D0400101": {
+      "into": "US-FDC:169108",
+      "reason": "passion fruit, raw"
+    },
+    "AU-AFCD:F006333": {
+      "into": "US-FDC:169108",
+      "reason": "passion fruit, raw"
+    },
+    "TW-FDA:R4100201": {
+      "into": "US-FDC:169717",
+      "reason": "tapioca pearls, dry"
+    },
+    "UK-COFID:11-027": {
+      "into": "US-FDC:169717",
+      "reason": "tapioca pearls, dry"
+    },
+    "AU-AFCD:F009090": {
+      "into": "US-FDC:169717",
+      "reason": "tapioca pearls, dry"
+    },
+    "TW-FDA:K0200101": {
+      "into": "US-FDC:172189",
+      "reason": "duck egg, raw"
+    },
+    "TW-FDA:K0500102": {
+      "into": "US-FDC:172190",
+      "reason": "goose egg, raw"
+    },
+    "TW-FDA:K0300101": {
+      "into": "US-FDC:172191",
+      "reason": "quail egg, raw"
+    },
+    "JP-MEXT:16048": {
+      "into": "AU-AFCD:F002980",
+      "reason": "cocoa powder, natural (about 21 g fat)"
+    },
+    "TW-FDA:M1600101": {
+      "into": "US-FDC:171410",
+      "reason": "peanut oil"
+    },
+    "AU-AFCD:F006183": {
+      "into": "US-FDC:171410",
+      "reason": "peanut oil"
+    },
+    "CH-SWISS:14238": {
+      "into": "US-FDC:173806",
+      "reason": "peanuts, dry-roasted, unsalted"
+    },
+    "IT-CREA:008500": {
+      "into": "US-FDC:173806",
+      "reason": "peanuts, dry-roasted, unsalted"
+    },
+    "UK-COFID:11-001": {
+      "into": "AU-AFCD:F003983",
+      "reason": "arrowroot starch (flour)"
+    },
+    "UK-COFID:11-1045": {
+      "into": "US-FDC:169698",
+      "reason": "cornstarch (the UK and Finnish \"cornflour\", Japan's corn starch)"
+    },
+    "FI-FINELI:27": {
+      "into": "US-FDC:169698",
+      "reason": "cornstarch (the UK and Finnish \"cornflour\", Japan's corn starch)"
+    },
+    "JP-MEXT:02035": {
+      "into": "US-FDC:169698",
+      "reason": "cornstarch (the UK and Finnish \"cornflour\", Japan's corn starch)"
+    },
+    "AU-AFCD:F003988": {
+      "into": "US-FDC:169698",
+      "reason": "cornstarch (the UK and Finnish \"cornflour\", Japan's corn starch)"
+    },
+    "US-FDC:173190": {
+      "into": "AU-AFCD:F009571",
+      "reason": "red wine"
+    },
+    "NO-MVT:13.060": {
+      "into": "AU-AFCD:F009571",
+      "reason": "red wine"
+    },
+    "NO-MVT:13.017": {
+      "into": "AU-AFCD:F009571",
+      "reason": "red wine"
     }
   }
 }

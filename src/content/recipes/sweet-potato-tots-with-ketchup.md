@@ -127,13 +127,13 @@ nutrition:
     sodium_mg: 98
     availableCarb_g: 49.2
   glycemic:
-    gi: 54
+    gi: 52
     gl: 26
     giBand: low
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 62
+    measuredGiPct: 72
   nutriScore:
     grade: B
     points: 2

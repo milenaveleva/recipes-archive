@@ -176,16 +176,16 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.338
+    load: 4.349
     ratios:
-      oligos: 2.593
-      fructose: 2.22
+      oligos: 2.594
+      fructose: 2.23
       polyols: 0.822
       lactose: 0
     perServing:
       fructan_g: 0.504
       gos_g: 0.031
-      excessFructose_g: 0.333
+      excessFructose_g: 0.335
       lactose_g: 0
       sorbitol_g: 0.164
       mannitol_g: 0
@@ -197,7 +197,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables

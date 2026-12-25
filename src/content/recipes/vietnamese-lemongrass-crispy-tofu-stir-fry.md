@@ -72,7 +72,7 @@ ingredients:
     unit: g
     item: cornflour
     grams: 15
-    fdcId: 89000027
+    fdcId: 169698
     matchConfidence: medium
     cooking: fried
   - raw: 30 ml low-sodium soy sauce
@@ -125,16 +125,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 863
-    energyKj: 3611
+    energyKcal: 865
+    energyKj: 3619
     protein_g: 43.6
-    fat_g: 41
+    fat_g: 40.9
     satFat_g: 5.6
-    carbs_g: 89.1
-    fiber_g: 9.7
+    carbs_g: 89.5
+    fiber_g: 9.8
     sugar_g: 9.3
     sodium_mg: 535
-    availableCarb_g: 79.4
+    availableCarb_g: 79.7
   glycemic:
     gi: 63
     gl: 50
@@ -157,8 +157,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.4
-    nr: 50
+    nrf: 43.3
+    nr: 49.9
     lim: 6.6
     penalties:
       satFat: 3.2
@@ -166,9 +166,9 @@ nutrition:
       sodium: 2.7
     coverage: 1
     energySources:
-      - name: "brown jasmine rice"
-        pct: 34
       - name: "firm tofu"
+        pct: 33
+      - name: "brown jasmine rice"
         pct: 33
       - name: "sunflower oil"
         pct: 14
@@ -176,7 +176,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 293
-    copper: 122
+    copper: 123
     calcium: 111
     selenium: 66
     magnesium: 63
@@ -193,7 +193,7 @@ nutrition:
     riboflavin: 25
     potassium: 23
   processing:
-    minimallyProcessedPct: 65.7
+    minimallyProcessedPct: 65.8
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -201,16 +201,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 24.247
+    load: 24.432
     ratios:
-      oligos: 23.222
-      fructose: 1.886
+      oligos: 23.325
+      fructose: 2.048
       polyols: 0.165
       lactose: 0
     perServing:
-      fructan_g: 4.328
-      gos_g: 0.493
-      excessFructose_g: 0.283
+      fructan_g: 4.354
+      gos_g: 0.498
+      excessFructose_g: 0.307
       lactose_g: 0
       sorbitol_g: 0.033
       mannitol_g: 0
@@ -225,6 +225,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

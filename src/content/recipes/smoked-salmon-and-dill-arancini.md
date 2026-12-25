@@ -194,7 +194,7 @@ nutrition:
     lim: 14.5
     penalties:
       satFat: 5.9
-      freeSugar: 0.3
+      freeSugar: 0.2
       sodium: 8.3
     coverage: 0.97
     energySources:
@@ -235,16 +235,16 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.826
+    load: 2.841
     ratios:
       oligos: 2.797
-      fructose: 0.059
+      fructose: 0.087
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.514
       gos_g: 0.075
-      excessFructose_g: 0.009
+      excessFructose_g: 0.013
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

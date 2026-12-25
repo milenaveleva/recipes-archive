@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: seedless red grapes
     grams: 350
-    fdcId: 89000423
+    fdcId: 174683
     matchConfidence: high
     cooking: fried
   - raw: 3 sprigs rosemary, fresh
@@ -114,24 +114,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 635
-    energyKj: 2657
-    protein_g: 17.1
-    fat_g: 31.2
+    energyKcal: 631
+    energyKj: 2640
+    protein_g: 17.2
+    fat_g: 31
     satFat_g: 6.1
-    carbs_g: 76.5
-    fiber_g: 9.4
-    sugar_g: 17
-    sodium_mg: 377
-    availableCarb_g: 67.1
+    carbs_g: 77.8
+    fiber_g: 9.2
+    sugar_g: 16.9
+    sodium_mg: 374
+    availableCarb_g: 68.6
   glycemic:
-    gi: 53
-    gl: 36
+    gi: 51
+    gl: 35
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 97
   nutriScore:
     grade: C
     points: 3
@@ -146,8 +146,8 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.6
-    nr: 26
+    nrf: 17.6
+    nr: 25
     lim: 7.4
     penalties:
       satFat: 4.8
@@ -156,7 +156,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 44
+        pct: 45
       - name: "extra virgin olive oil"
         pct: 21
       - name: "walnuts"
@@ -164,40 +164,41 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 125
+    manganese: 127
     selenium: 115
-    copper: 63
-    niacin: 29
+    copper: 75
+    niacin: 30
     magnesium: 28
-    zinc: 25
-    phosphorus: 23
-    vitE: 22
-    thiamin: 22
-    vitB6: 20
-    iron: 20
-    pantothenicAcid: 14
+    thiamin: 26
+    zinc: 26
+    vitB6: 24
+    phosphorus: 24
+    vitK: 20
+    vitE: 19
+    iron: 17
+    riboflavin: 16
+    pantothenicAcid: 15
     calcium: 14
     folate: 13
-    riboflavin: 12
   processing:
     minimallyProcessedPct: 90.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 10
     band: high
     lowFodmap: false
-    load: 3.811
+    load: 7.496
     ratios:
-      oligos: 2.921
-      fructose: 1.779
+      oligos: 2.916
+      fructose: 6.037
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.609
+      fructan_g: 0.608
       gos_g: 0.052
-      excessFructose_g: 0.267
+      excessFructose_g: 0.906
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

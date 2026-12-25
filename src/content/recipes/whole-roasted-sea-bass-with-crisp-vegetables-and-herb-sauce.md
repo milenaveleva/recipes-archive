@@ -67,7 +67,7 @@ ingredients:
     unit: g
     item: snow peas
     grams: 50
-    fdcId: 86001061
+    fdcId: 170010
     matchConfidence: high
     cooking: blanched
   - raw: 200 g new potatoes (or baby potatoes)
@@ -181,16 +181,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 720
-    energyKj: 3013
-    protein_g: 46.2
+    energyKcal: 719
+    energyKj: 3010
+    protein_g: 46.1
     fat_g: 49.4
     satFat_g: 7.4
-    carbs_g: 25.4
-    fiber_g: 5.9
-    sugar_g: 6.5
-    sodium_mg: 502
-    availableCarb_g: 18.8
+    carbs_g: 25.2
+    fiber_g: 6
+    sugar_g: 6.7
+    sodium_mg: 503
+    availableCarb_g: 18.6
   glycemic:
     gi: 37
     gl: 7
@@ -198,7 +198,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 34
+    measuredGiPct: 35
   nutriScore:
     grade: A
     points: 0
@@ -213,14 +213,14 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.3
-    nr: 45.5
+    nrf: 37.4
+    nr: 45.6
     lim: 8.2
     penalties:
       satFat: 5.1
       freeSugar: 0.1
       sodium: 3
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 54
@@ -229,26 +229,26 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 147
-    vitK: 96
-    vitB6: 74
+    selenium: 148
+    vitK: 98
+    vitB6: 75
     vitE: 59
     vitD: 55
-    vitC: 51
+    vitC: 50
     phosphorus: 41
     magnesium: 34
-    pantothenicAcid: 32
+    pantothenicAcid: 33
     niacin: 30
-    riboflavin: 28
+    thiamin: 29
+    riboflavin: 29
     potassium: 28
-    thiamin: 27
     choline: 27
     vitB12: 25
-    manganese: 20
-    iron: 19
-    copper: 18
-    vitA: 17
-    folate: 16
+    manganese: 21
+    iron: 20
+    copper: 19
+    vitA: 18
+    folate: 17
     zinc: 13
   processing:
     minimallyProcessedPct: 99.7
@@ -259,19 +259,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.441
+    load: 21.349
     ratios:
-      oligos: 18.202
-      fructose: 2.939
-      polyols: 1.539
+      oligos: 18.341
+      fructose: 3.042
+      polyols: 2.975
       lactose: 0
     perServing:
-      fructan_g: 3.517
-      gos_g: 0.123
-      excessFructose_g: 0.441
+      fructan_g: 3.542
+      gos_g: 0.127
+      excessFructose_g: 0.456
       lactose_g: 0
-      sorbitol_g: 0.032
-      mannitol_g: 0.583
+      sorbitol_g: 0.02
+      mannitol_g: 0.575
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -282,7 +282,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

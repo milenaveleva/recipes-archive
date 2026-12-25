@@ -142,7 +142,7 @@ ingredients:
     unit: g
     item: passion fruit pulp
     grams: 30
-    fdcId: 88023229
+    fdcId: 169108
     matchConfidence: medium
     cooking: boiled
   - raw: 20 ml lemon juice
@@ -227,12 +227,12 @@ nutrition:
   perServing:
     energyKcal: 452
     energyKj: 1893
-    protein_g: 7.6
+    protein_g: 7.5
     fat_g: 28
     satFat_g: 8
     carbs_g: 45.1
-    fiber_g: 3.8
-    sugar_g: 30.8
+    fiber_g: 3.9
+    sugar_g: 30.9
     sodium_mg: 190
     availableCarb_g: 41.3
   glycemic:
@@ -256,8 +256,8 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 4
-    nr: 27.2
+    nrf: 4.1
+    nr: 27.3
     lim: 23.2
     penalties:
       satFat: 8.8
@@ -274,9 +274,9 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 43
     manganese: 43
     vitE: 42
+    copper: 42
     phosphorus: 17
     selenium: 17
     magnesium: 16
@@ -285,24 +285,24 @@ nutrition:
     zinc: 13
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 60.4
-    ultraProcessedPct: 39.6
+    minimallyProcessedPct: 60.5
+    ultraProcessedPct: 39.5
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.05
+    load: 8.033
     ratios:
-      oligos: 1.317
-      fructose: 7.317
+      oligos: 1.318
+      fructose: 7.301
       polyols: 0
       lactose: 0.148
     perServing:
       fructan_g: 0.195
       gos_g: 0.143
-      excessFructose_g: 1.098
+      excessFructose_g: 1.095
       lactose_g: 0.148
       sorbitol_g: 0
       mannitol_g: 0
@@ -319,8 +319,6 @@ nutrition:
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
-    - Taiwan FDA Food Nutrition Database
-    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

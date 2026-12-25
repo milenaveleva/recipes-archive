@@ -133,7 +133,7 @@ ingredients:
     unit: g
     item: unsalted peanuts
     grams: 30
-    fdcId: 88078982
+    fdcId: 172430
     matchConfidence: high
     cooking: baked
   - raw: 1 red chilli
@@ -167,27 +167,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 885
-    energyKj: 3703
-    protein_g: 55.8
-    fat_g: 35.9
+    energyKcal: 916
+    energyKj: 3834
+    protein_g: 57.4
+    fat_g: 39.4
     satFat_g: 5
-    carbs_g: 88
-    fiber_g: 6.5
-    sugar_g: 13.9
+    carbs_g: 87.4
+    fiber_g: 6.8
+    sugar_g: 14.3
     sodium_mg: 1672
-    availableCarb_g: 81.5
+    availableCarb_g: 80.6
   glycemic:
     gi: 60
-    gl: 49
+    gl: 48
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 83
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -199,17 +199,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.3
-    nr: 40.4
-    lim: 13.1
+    nrf: 28
+    nr: 40.6
+    lim: 12.6
     penalties:
-      satFat: 2.8
+      satFat: 2.7
       freeSugar: 2
-      sodium: 8.2
+      sodium: 7.9
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 33
+        pct: 32
       - name: "cod fillet"
         pct: 21
       - name: "sunflower oil"
@@ -217,23 +217,23 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 147
-    vitE: 80
+    manganese: 159
+    vitE: 85
+    copper: 61
     vitK: 60
-    magnesium: 56
-    copper: 42
-    niacin: 38
-    vitB6: 38
-    thiamin: 34
-    potassium: 33
-    selenium: 31
-    iron: 24
-    phosphorus: 24
-    zinc: 22
-    pantothenicAcid: 17
-    vitC: 15
-    folate: 14
-    riboflavin: 12
+    magnesium: 58
+    niacin: 49
+    thiamin: 41
+    vitB6: 41
+    potassium: 35
+    selenium: 32
+    iron: 27
+    phosphorus: 27
+    zinc: 27
+    pantothenicAcid: 23
+    folate: 21
+    vitC: 14
+    riboflavin: 13
   processing:
     minimallyProcessedPct: 99.3
     ultraProcessedPct: 0
@@ -243,16 +243,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 26.634
+    load: 26.775
     ratios:
-      oligos: 24.289
-      fructose: 4.526
+      oligos: 24.403
+      fructose: 4.578
       polyols: 0.165
       lactose: 0
     perServing:
-      fructan_g: 4.734
-      gos_g: 0.163
-      excessFructose_g: 0.679
+      fructan_g: 4.764
+      gos_g: 0.167
+      excessFructose_g: 0.687
       lactose_g: 0
       sorbitol_g: 0.033
       mannitol_g: 0

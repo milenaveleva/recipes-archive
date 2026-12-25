@@ -78,7 +78,7 @@ nutrition:
     fiber_g: 17.8
     sugar_g: 75.1
     sodium_mg: 24
-    availableCarb_g: 86.6
+    availableCarb_g: 86.5
   glycemic:
     gi: 53
     gl: 46
@@ -162,6 +162,8 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

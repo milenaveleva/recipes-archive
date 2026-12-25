@@ -157,14 +157,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.733
+    load: 9.736
     ratios:
-      oligos: 6.782
-      fructose: 4.157
+      oligos: 6.783
+      fructose: 4.162
       polyols: 1.744
       lactose: 0
     perServing:
-      fructan_g: 1.356
+      fructan_g: 1.357
       gos_g: 0
       excessFructose_g: 0.624
       lactose_g: 0
@@ -174,6 +174,7 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

@@ -21,50 +21,50 @@ ingredients:
     note: about 520 g seeds
     grams: 310
     milliliters: 300
-    fdcId: 82002039
+    fdcId: 167787
     matchConfidence: high
     cooking: raw
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 146
-    energyKj: 612
-    protein_g: 0.6
-    fat_g: 0
-    satFat_g: 0
-    carbs_g: 36
-    fiber_g: 0
-    sugar_g: 36
-    sodium_mg: 3
-    availableCarb_g: 36
+    energyKcal: 167
+    energyKj: 700
+    protein_g: 0.5
+    fat_g: 0.9
+    satFat_g: 0.2
+    carbs_g: 40.7
+    fiber_g: 0.3
+    sugar_g: 39.2
+    sodium_mg: 28
+    availableCarb_g: 40.4
   glycemic:
     gi: 53
-    gl: 19
+    gl: 21
     giBand: low
-    glBand: medium
+    glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 100
   nutriScore:
     grade: D
-    points: 7
+    points: 8
     category: beverage
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
-    band: neutral
+    score: 0.4
+    band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -5.8
-    nr: 43.5
-    lim: 49.2
+    nrf: -28.1
+    nr: 20.2
+    lim: 48.3
     penalties:
-      satFat: 0
-      freeSugar: 49.2
-      sodium: 0.1
+      satFat: 0.7
+      freeSugar: 46.9
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "fresh pomegranate juice, pressed from 2 medium pomegranates"
@@ -72,10 +72,11 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitB6: 57
-    vitC: 28
-    potassium: 13
-    vitE: 11
+    vitK: 27
+    folate: 19
+    pantothenicAcid: 17
+    potassium: 14
+    manganese: 13
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -85,14 +86,14 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.039
+    load: 2.032
     ratios:
-      oligos: 0.358
+      oligos: 0.344
       fructose: 1.86
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.072
+      fructan_g: 0.069
       gos_g: 0
       excessFructose_g: 0.279
       lactose_g: 0
@@ -102,8 +103,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

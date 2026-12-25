@@ -163,7 +163,7 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.24
+    load: 0.239
     ratios:
       oligos: 0.003
       fructose: 0.238
@@ -181,6 +181,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

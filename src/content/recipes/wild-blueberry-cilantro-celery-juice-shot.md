@@ -90,7 +90,7 @@ nutrition:
     satFat_g: 0.1
     carbs_g: 11
     fiber_g: 0.5
-    sugar_g: 9.3
+    sugar_g: 8.3
     sodium_mg: 41
     availableCarb_g: 10.2
   glycemic:
@@ -114,12 +114,12 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 94.1
+    nrf: 97.5
     nr: 130.9
-    lim: 36.8
+    lim: 33.4
     penalties:
       satFat: 0.6
-      freeSugar: 33
+      freeSugar: 29.6
       sodium: 3.2
     coverage: 1
     energySources:
@@ -148,7 +148,7 @@ nutrition:
     lowFodmap: false
     load: 3.858
     ratios:
-      oligos: 0.166
+      oligos: 0.167
       fructose: 2.401
       polyols: 1.374
       lactose: 0
@@ -165,6 +165,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Fineli Finnish food composition database Release 20 (THL)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

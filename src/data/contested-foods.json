@@ -296,7 +296,7 @@
  {
   "fdcId": 84002980,
   "name": "Cocoa powder",
-  "tables": 4,
+  "tables": 5,
   "nutrients": [
    {
     "field": "sodium_mg",
@@ -525,14 +525,14 @@
   ]
  },
  {
-  "fdcId": 88202068,
-  "name": "Goji berries, dried",
-  "tables": 6,
+  "fdcId": 84004244,
+  "name": "Goji berry, dried",
+  "tables": 8,
   "nutrients": [
    {
     "field": "fat_g",
-    "cv": 0.58,
-    "value": 2.4,
+    "cv": 0.48,
+    "value": 2.9,
     "lo": 0.4,
     "hi": 4.1
    }
@@ -611,7 +611,7 @@
  {
   "fdcId": 168421,
   "name": "Kale, raw",
-  "tables": 10,
+  "tables": 13,
   "nutrients": [
    {
     "field": "sugar_g",
@@ -889,27 +889,6 @@
   ]
  },
  {
-  "fdcId": 88023229,
-  "name": "Passion fruit",
-  "tables": 9,
-  "nutrients": [
-   {
-    "field": "fat_g",
-    "cv": 0.69,
-    "value": 1.9,
-    "lo": 0.3,
-    "hi": 3.2
-   },
-   {
-    "field": "fiber_g",
-    "cv": 0.56,
-    "value": 6.8,
-    "lo": 1.8,
-    "hi": 14.3
-   }
-  ]
- },
- {
   "fdcId": 81001149,
   "name": "Pasta, fresh, raw",
   "tables": 2,
@@ -948,27 +927,6 @@
     "value": 7,
     "lo": 6.6,
     "hi": 40
-   }
-  ]
- },
- {
-  "fdcId": 88078982,
-  "name": "Peanut",
-  "tables": 1,
-  "nutrients": [
-   {
-    "field": "carbs_g",
-    "cv": 0.33,
-    "value": 19.9,
-    "lo": 13.4,
-    "hi": 26.5
-   },
-   {
-    "field": "fiber_g",
-    "cv": 0.4,
-    "value": 6.3,
-    "lo": 3.8,
-    "hi": 8.9
    }
   ]
  },

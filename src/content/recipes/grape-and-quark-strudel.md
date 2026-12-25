@@ -40,7 +40,7 @@ ingredients:
     unit: g
     item: seedless grapes
     grams: 300
-    fdcId: 89000423
+    fdcId: 174683
     matchConfidence: high
     cooking: baked
   - raw: 150 g plant-based sour cream
@@ -130,24 +130,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 677
-    energyKj: 2831
-    protein_g: 26.3
-    fat_g: 32.6
-    satFat_g: 11.4
-    carbs_g: 71.5
-    fiber_g: 3.2
+    energyKcal: 673
+    energyKj: 2816
+    protein_g: 26.4
+    fat_g: 32.4
+    satFat_g: 11.5
+    carbs_g: 72.7
+    fiber_g: 3.1
     sugar_g: 41.3
-    sodium_mg: 357
-    availableCarb_g: 68.3
+    sodium_mg: 355
+    availableCarb_g: 69.6
   glycemic:
-    gi: 57
-    gl: 39
-    giBand: medium
+    gi: 55
+    gl: 38
+    giBand: low
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 45
+    measuredGiPct: 63
   nutriScore:
     grade: C
     points: 6
@@ -161,9 +161,9 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 3.9
-    nr: 22
-    lim: 18.2
+    nrf: 2.9
+    nr: 21.2
+    lim: 18.3
     penalties:
       satFat: 8.5
       freeSugar: 7.4
@@ -179,16 +179,18 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 37
-    selenium: 23
-    vitE: 21
-    copper: 20
-    iron: 14
+    manganese: 39
+    copper: 29
+    selenium: 24
+    vitE: 18
+    vitK: 18
+    riboflavin: 15
     calcium: 13
+    phosphorus: 13
+    thiamin: 12
+    choline: 12
     magnesium: 12
-    phosphorus: 12
-    riboflavin: 11
-    choline: 11
+    iron: 11
     potassium: 11
   processing:
     minimallyProcessedPct: 97.5
@@ -199,16 +201,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.22
+    load: 17.868
     ratios:
-      oligos: 1.654
-      fructose: 11.484
+      oligos: 1.65
+      fructose: 15.134
       polyols: 0
       lactose: 3.818
     perServing:
-      fructan_g: 0.26
+      fructan_g: 0.259
       gos_g: 0.224
-      excessFructose_g: 1.723
+      excessFructose_g: 2.27
       lactose_g: 3.818
       sorbitol_g: 0
       mannitol_g: 0

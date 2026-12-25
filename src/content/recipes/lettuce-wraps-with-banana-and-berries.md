@@ -138,15 +138,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.725
+    load: 17.729
     ratios:
-      oligos: 7.915
+      oligos: 7.924
       fructose: 11.042
       polyols: 2.725
       lactose: 0
     perServing:
       fructan_g: 1.534
-      gos_g: 0.049
+      gos_g: 0.051
       excessFructose_g: 1.656
       lactose_g: 0
       sorbitol_g: 0
@@ -157,9 +157,9 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

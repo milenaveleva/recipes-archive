@@ -101,7 +101,7 @@ nutrition:
     energyKj: 813
     protein_g: 5.1
     fat_g: 8.1
-    satFat_g: 1.5
+    satFat_g: 1.4
     carbs_g: 26.8
     fiber_g: 2
     sugar_g: 19.4
@@ -128,11 +128,11 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 9.2
-    nr: 29.8
-    lim: 20.6
+    nrf: 9.8
+    nr: 30.3
+    lim: 20.5
     penalties:
-      satFat: 3.9
+      satFat: 3.7
       freeSugar: 15.8
       sodium: 0.9
     coverage: 0.78
@@ -160,16 +160,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.685
+    load: 7.709
     ratios:
       oligos: 1.027
-      fructose: 7.17
+      fructose: 7.194
       polyols: 0
       lactose: 0.003
     perServing:
       fructan_g: 0.104
       gos_g: 0.138
-      excessFructose_g: 1.075
+      excessFructose_g: 1.079
       lactose_g: 0.003
       sorbitol_g: 0
       mannitol_g: 0
@@ -179,6 +179,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

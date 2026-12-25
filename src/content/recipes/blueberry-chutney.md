@@ -102,7 +102,7 @@ nutrition:
     fiber_g: 1.6
     sugar_g: 6.2
     sodium_mg: 9
-    availableCarb_g: 8
+    availableCarb_g: 7.9
   glycemic:
     gi: 51
     gl: 4
@@ -169,6 +169,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

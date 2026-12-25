@@ -96,7 +96,7 @@ nutrition:
     satFat_g: 0
     carbs_g: 14.9
     fiber_g: 1.7
-    sugar_g: 12.1
+    sugar_g: 11.6
     sodium_mg: 15
     availableCarb_g: 13.2
   glycemic:
@@ -168,6 +168,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

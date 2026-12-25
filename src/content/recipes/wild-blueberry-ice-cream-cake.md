@@ -170,7 +170,7 @@ nutrition:
     satFat_g: 5.3
     carbs_g: 113.1
     fiber_g: 11.1
-    sugar_g: 86.1
+    sugar_g: 85.5
     sodium_mg: 19
     availableCarb_g: 102
   glycemic:
@@ -232,16 +232,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.316
+    load: 16.321
     ratios:
-      oligos: 3.057
-      fructose: 14.083
+      oligos: 3.058
+      fructose: 14.088
       polyols: 0.704
       lactose: 0
     perServing:
       fructan_g: 0.602
       gos_g: 0.03
-      excessFructose_g: 2.112
+      excessFructose_g: 2.113
       lactose_g: 0
       sorbitol_g: 0.141
       mannitol_g: 0
@@ -250,6 +250,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables

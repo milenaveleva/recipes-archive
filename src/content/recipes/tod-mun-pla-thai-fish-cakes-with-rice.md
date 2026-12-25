@@ -136,7 +136,7 @@ ingredients:
     unit: g
     item: unsalted peanuts
     grams: 30
-    fdcId: 88078982
+    fdcId: 172430
     matchConfidence: high
     cooking: raw
   - raw: 20 g coriander, fresh
@@ -151,19 +151,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 815
-    energyKj: 3410
-    protein_g: 58.9
-    fat_g: 20.3
+    energyKcal: 846
+    energyKj: 3542
+    protein_g: 60.6
+    fat_g: 23.8
     satFat_g: 3.5
-    carbs_g: 101.4
-    fiber_g: 6.7
-    sugar_g: 23.4
+    carbs_g: 100.9
+    fiber_g: 7
+    sugar_g: 23.8
     sodium_mg: 1762
-    availableCarb_g: 94.7
+    availableCarb_g: 93.8
   glycemic:
     gi: 57
-    gl: 54
+    gl: 53
     giBand: medium
     glBand: high
     glBasis: meal
@@ -182,64 +182,64 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.5
-    nr: 43.6
-    lim: 14.1
+    nrf: 30.1
+    nr: 43.7
+    lim: 13.6
     penalties:
-      satFat: 2.1
-      freeSugar: 2.6
-      sodium: 9.4
+      satFat: 2
+      freeSugar: 2.5
+      sodium: 9.1
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 36
+        pct: 35
       - name: "cod fillet"
-        pct: 23
+        pct: 22
       - name: "sunflower oil"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 113
+    manganese: 125
     vitK: 65
-    magnesium: 58
-    vitE: 47
-    selenium: 42
-    copper: 42
-    niacin: 38
-    thiamin: 37
-    vitB6: 34
-    potassium: 34
-    pantothenicAcid: 30
-    phosphorus: 28
+    copper: 61
+    magnesium: 60
+    vitE: 53
+    niacin: 49
+    thiamin: 45
+    selenium: 44
+    vitB6: 38
+    pantothenicAcid: 36
+    potassium: 36
+    phosphorus: 32
+    zinc: 28
+    iron: 26
     vitC: 25
-    riboflavin: 23
-    iron: 23
-    zinc: 23
-    choline: 18
+    riboflavin: 25
+    folate: 23
+    choline: 19
     vitA: 15
-    folate: 14
     vitB12: 10
     calcium: 10
   processing:
-    minimallyProcessedPct: 88.9
-    ultraProcessedPct: 10.7
+    minimallyProcessedPct: 89.3
+    ultraProcessedPct: 10.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.824
+    load: 5.884
     ratios:
-      oligos: 4.253
-      fructose: 2.448
+      oligos: 4.368
+      fructose: 2.338
       polyols: 0.694
       lactose: 0
     perServing:
-      fructan_g: 0.806
-      gos_g: 0.089
-      excessFructose_g: 0.367
+      fructan_g: 0.836
+      gos_g: 0.094
+      excessFructose_g: 0.351
       lactose_g: 0
       sorbitol_g: 0.076
       mannitol_g: 0.201
@@ -251,9 +251,9 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

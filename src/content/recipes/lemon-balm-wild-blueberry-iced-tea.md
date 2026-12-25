@@ -74,7 +74,7 @@ nutrition:
     satFat_g: 0
     carbs_g: 41.1
     fiber_g: 1.7
-    sugar_g: 38.3
+    sugar_g: 37.7
     sodium_mg: 7
     availableCarb_g: 39.5
   glycemic:
@@ -142,6 +142,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

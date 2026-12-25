@@ -82,7 +82,7 @@ nutrition:
     satFat_g: 0.1
     carbs_g: 31.1
     fiber_g: 4.5
-    sugar_g: 25.2
+    sugar_g: 23.7
     sodium_mg: 94
     availableCarb_g: 26.5
   glycemic:
@@ -94,8 +94,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 66
   nutriScore:
-    grade: D
-    points: 7
+    grade: C
+    points: 6
     category: beverage
     version: "2023"
     coverage: 1
@@ -106,12 +106,12 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -0.8
+    nrf: -0.3
     nr: 31.7
-    lim: 32.6
+    lim: 32
     penalties:
       satFat: 0.5
-      freeSugar: 29
+      freeSugar: 28.4
       sodium: 3.1
     coverage: 1
     energySources:
@@ -153,6 +153,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

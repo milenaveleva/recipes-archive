@@ -152,10 +152,10 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.289
+    load: 5.286
     ratios:
       oligos: 1.872
-      fructose: 3.603
+      fructose: 3.601
       polyols: 0
       lactose: 1.5
     perServing:
@@ -171,6 +171,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

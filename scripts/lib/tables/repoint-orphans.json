@@ -1,5 +1,6 @@
 {
   "_doc": "Recipe foods with no merged record (cooked forms, Frida records, fortified or sweetened variants): old fdcId → the merged food a recipe line on it re-points to, with the reason. `override: true` re-points a record the merge folded into a different food.",
+  "88494786": { "to": 174262, "why": "Taiwan salted crisp-fried peanut kernels (36 g fat; filtered out as a fried product) → Peanuts, all types, dry-roasted, with salt (the lines say salted roasted peanuts)" },
   "167749": { "to": 169103, "override": true, "why": "lemon peel → Orange peel, raw (the merge folds the peel into the whole lemon; orange peel is the nearest peel record)" },
   "170390": { "to": 2685572, "override": true, "why": "pak-choi → Cabbage, bok choy, raw (the merge folds it into napa cabbage under the shared name 'Cabbage, chinese')" },
   "86000043": { "to": 169145, "why": "Frida beets → Beets, raw" },

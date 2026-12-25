@@ -46,7 +46,7 @@ ingredients:
     unit: g
     item: unsalted peanuts
     grams: 50
-    fdcId: 88078982
+    fdcId: 172430
     matchConfidence: high
     cooking: fried
   - raw: 3 cloves garlic
@@ -148,16 +148,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 667
-    energyKj: 2790
-    protein_g: 41.6
-    fat_g: 42.6
+    energyKcal: 719
+    energyKj: 3010
+    protein_g: 44.3
+    fat_g: 48.5
     satFat_g: 6.2
-    carbs_g: 39.6
-    fiber_g: 8.5
-    sugar_g: 13.2
+    carbs_g: 38.6
+    fiber_g: 9
+    sugar_g: 13.9
     sodium_mg: 697
-    availableCarb_g: 30.3
+    availableCarb_g: 28.8
   glycemic:
     gi: 33
     gl: 10
@@ -165,10 +165,10 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 20
+    measuredGiPct: 21
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -180,45 +180,45 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 63.6
-    nr: 74.7
-    lim: 11.1
+    nrf: 62.4
+    nr: 72.6
+    lim: 10.3
     penalties:
-      satFat: 4.7
-      freeSugar: 1.8
-      sodium: 4.5
+      satFat: 4.3
+      freeSugar: 1.7
+      sodium: 4.2
     coverage: 1
     energySources:
       - name: "firm tofu"
-        pct: 43
-      - name: "sunflower oil"
-        pct: 18
+        pct: 40
       - name: "unsalted peanuts"
-        pct: 13
+        pct: 20
+      - name: "sunflower oil"
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 122
-    calcium: 108
-    vitC: 107
-    copper: 96
-    selenium: 66
-    vitE: 55
+    manganese: 143
+    copper: 127
+    calcium: 109
+    vitC: 106
+    selenium: 69
+    vitE: 64
+    magnesium: 45
     vitK: 44
-    magnesium: 43
-    iron: 38
-    phosphorus: 36
-    thiamin: 33
-    zinc: 33
-    vitB6: 30
-    riboflavin: 29
-    folate: 26
-    potassium: 19
+    thiamin: 44
+    iron: 42
+    phosphorus: 42
+    zinc: 41
+    folate: 38
+    vitB6: 35
+    riboflavin: 32
+    niacin: 30
+    potassium: 22
+    pantothenicAcid: 21
     vitA: 14
-    niacin: 12
-    pantothenicAcid: 12
   processing:
-    minimallyProcessedPct: 55.3
+    minimallyProcessedPct: 58.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -226,16 +226,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.448
+    load: 13.629
     ratios:
-      oligos: 11.793
-      fructose: 3.159
+      oligos: 11.985
+      fructose: 3.137
       polyols: 0.151
       lactose: 0
     perServing:
-      fructan_g: 2.16
-      gos_g: 0.419
-      excessFructose_g: 0.474
+      fructan_g: 2.209
+      gos_g: 0.427
+      excessFructose_g: 0.471
       lactose_g: 0
       sorbitol_g: 0.03
       mannitol_g: 0

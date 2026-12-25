@@ -74,10 +74,10 @@ nutrition:
     fiber_g: 6
     sugar_g: 31
     sodium_mg: 3
-    availableCarb_g: 42.6
+    availableCarb_g: 41.3
   glycemic:
     gi: 49
-    gl: 21
+    gl: 20
     giBand: low
     glBand: high
     glBasis: portion
@@ -132,24 +132,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.049
+    load: 11.861
     ratios:
       oligos: 3.267
-      fructose: 2.085
-      polyols: 6.33
+      fructose: 2.09
+      polyols: 8.138
       lactose: 0
     perServing:
       fructan_g: 0.653
       gos_g: 0
-      excessFructose_g: 0.313
+      excessFructose_g: 0.314
       lactose_g: 0
-      sorbitol_g: 1.266
+      sorbitol_g: 1.628
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

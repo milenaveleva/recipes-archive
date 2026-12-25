@@ -843,6 +843,10 @@ export const VARIANT_RECORDS: Readonly<Record<number, readonly { to: number; whe
   92010100: [{ to: 82011041, when: /\bvegetable\b/i }], // Bouillon powder → dehydrated vegetable broth
   95497299: [{ to: 82013131, when: /\bkalamata\b/i }], // Olives → black Greek olives in oil (kalamata)
   82001028: [{ to: 9000003, when: /\bfeta\b/i }], // cashew cheese → plant-based feta
+  // A form of the food the line does not name: fresh peanuts, dried yam, cornstarch.
+  88078982: [{ to: 172430, unless: /\b(fresh|green|boiled|in[- ]shell)\b/i }], // fresh in-shell peanuts → Peanuts, all types, raw
+  88754614: [{ to: 170071, unless: /\bdried\b|\bhuai shan\b/i }], // dried Chinese yam → Yam, raw
+  169698: [{ to: 170290, when: /\bmaize flour\b|\bcorn ?meal\b|\bwhole[- ]?grain corn flour\b/i }], // Cornstarch (the UK's "cornflour") → whole-grain corn flour
 };
 
 /**
@@ -884,7 +888,6 @@ export const SAME_FOOD_RECORDS: Readonly<Record<number, number>> = {
   82015044: 170184, // Pistachios, roasted → Nuts, pistachio nuts, raw
   82015054: 170162, // Cashews, roasted, unsalted → Nuts, cashew nuts, raw
   81006119: 169988, // Celery, stalk, raw → Celery, raw
-  83130234: 168421, // Kale, curly, raw → Kale, raw
   82025948: 171583, // Broth, vegetable, from dehydrated, reconstitu → Soup, vegetable broth, ready to serve
   88291462: 169279, // Sauerkraut, drained → Sauerkraut, canned, solids and liquids
   81006116: 169291, // Courgette, raw → Squash, summer, zucchini, includes skin, raw
@@ -909,7 +912,6 @@ export const SAME_FOOD_RECORDS: Readonly<Record<number, number>> = {
   81009020: 82020990, // Kombu, shredded → Kombu
   83110899: 87006184, // Flour, gari → Cassava (manioc), flour
   95579158: 169410, // Tahini (no density) → Seeds, sesame butter, tahini
-  89034236: 81006019, // Pea shoot → Pea shoots
   89000433: 173933, // Apple juice, unsweetened, vitamin c (no density) → Apple juice, canned or bottled, unsweetened
   86001692: 9000101, // Almond drink, unfortified → Milk, almond, unsweetened, unfortified
   88553650: 170567, // Almond Slices (Raw) → Nuts, almonds
@@ -918,7 +920,6 @@ export const SAME_FOOD_RECORDS: Readonly<Record<number, number>> = {
   84008029: 86001958, // Sauce, pasta, basil pesto → Pesto, basil (alla genovese)
   82020066: 169214, // Corn, sweet, canned, drained → Corn, sweet, yellow, canned, whole kernel, drained solids
   168397: 169214, // Corn, sweet, canned, rinsed → Corn, sweet, yellow, canned, whole kernel, drained solids
-  82002006: 170491, // Carrot juice, pure juice → Carrot juice, canned
   96122100: 175165, // Catfish, raw → Fish, catfish, channel, raw
   81006183: 84009190, // Tomato, cherry, red → Tomato, cherry, raw
   84002982: 170580, // Coconut, cream, regular fat → Nuts, coconut cream, raw
@@ -930,7 +931,6 @@ export const SAME_FOOD_RECORDS: Readonly<Record<number, number>> = {
   81017082: 175042, // Yeast, baker's, fresh (JP) → Leavening agents, yeast, compressed
   96162410: 82012123, // Cheese, Grana Padano (IT) → Grana Padano cheese
   88152656: 173033, // Grapefruit → Grapefruit, raw
-  86000054: 174683, // Grapes, raw → Grapes, red or green
   86001764: 171304, // Yogurt, Greek style, 10 % fat → Yogurt, Greek, plain, whole milk
   81006010: 169961, // Green beans (JP) → Beans, snap, green, raw
   88084189: 170392, // Kimchi, Korean → Cabbage, kimchi
@@ -981,8 +981,8 @@ export const SAME_FOOD_RECORDS: Readonly<Record<number, number>> = {
   2758989: 172470, // Peanut butter, Creamy → Peanut butter, smooth style, without salt
   1105314: 173944, // Bananas, ripe and slightly ripe → Bananas, raw
   91006998: 82011009, // Nutritional yeast → Yeast, flakes
-  83140178: 88023229, // Passion fruit, flesh and pips → Passion fruit
-  93000233: 88023229, // Passion fruit pulp, frozen → Passion fruit
+  83140178: 169108, // Passion fruit, flesh and pips → Passion-fruit, purple, raw
+  93000233: 169108, // Passion fruit pulp, frozen → Passion-fruit, purple, raw
   88571982: 84000155, // Asparagus, green, short spears → Asparagus, green, raw
   84003331: 171724, // Currant, dried → Currants, zante, dried
   81017018: 173469, // Vinegar, apple (cider vinegar) → Vinegar, cider

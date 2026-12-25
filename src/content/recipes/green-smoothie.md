@@ -162,7 +162,7 @@ nutrition:
       polyols: 0
       lactose: 1.921
     perServing:
-      fructan_g: 0.225
+      fructan_g: 0.226
       gos_g: 0.496
       excessFructose_g: 0.522
       lactose_g: 1.921

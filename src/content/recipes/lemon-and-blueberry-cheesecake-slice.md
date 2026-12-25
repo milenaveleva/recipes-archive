@@ -100,7 +100,7 @@ ingredients:
     item: cornflour
     note: cornstarch
     grams: 10
-    fdcId: 89000027
+    fdcId: 169698
     matchConfidence: medium
     cooking: baked
   - raw: 2 egg whites
@@ -122,16 +122,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 187
-    energyKj: 784
+    energyKcal: 188
+    energyKj: 785
     protein_g: 4
     fat_g: 10
     satFat_g: 4.1
     carbs_g: 21.3
     fiber_g: 1
     sugar_g: 11.1
-    sodium_mg: 177
-    availableCarb_g: 20.3
+    sodium_mg: 178
+    availableCarb_g: 20.4
   glycemic:
     gi: 58
     gl: 12
@@ -155,7 +155,7 @@ nutrition:
     band: poor
     nrf: -5.1
     nr: 18.6
-    lim: 23.7
+    lim: 23.6
     penalties:
       satFat: 10.8
       freeSugar: 8.7
@@ -179,15 +179,15 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.194
+    load: 3.199
     ratios:
-      oligos: 0.402
+      oligos: 0.413
       fructose: 2.401
       polyols: 0
       lactose: 1.184
     perServing:
-      fructan_g: 0.07
-      gos_g: 0.05
+      fructan_g: 0.073
+      gos_g: 0.051
       excessFructose_g: 0.36
       lactose_g: 1.184
       sorbitol_g: 0
@@ -201,7 +201,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

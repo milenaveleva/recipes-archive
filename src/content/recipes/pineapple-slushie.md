@@ -49,7 +49,7 @@ ingredients:
     item: fresh pineapple juice
     grams: 124
     milliliters: 120
-    fdcId: 82002073
+    fdcId: 169947
     matchConfidence: medium
     cooking: raw
     prep: blended
@@ -58,21 +58,21 @@ nutrition:
     energyKcal: 180
     energyKj: 752
     protein_g: 1.2
-    fat_g: 0.2
+    fat_g: 0.3
     satFat_g: 0
-    carbs_g: 46.8
+    carbs_g: 47.1
     fiber_g: 2.5
-    sugar_g: 41.2
-    sodium_mg: 7
-    availableCarb_g: 44.3
+    sugar_g: 39.8
+    sodium_mg: 5
+    availableCarb_g: 44.6
   glycemic:
-    gi: 60
-    gl: 27
+    gi: 57
+    gl: 25
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 100
   nutriScore:
     grade: E
     points: 10
@@ -86,14 +86,14 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 39.3
-    nr: 71.8
-    lim: 32.5
+    nrf: 39.4
+    nr: 70.4
+    lim: 30.9
     penalties:
       satFat: 0.1
-      freeSugar: 32.2
-      sodium: 0.2
-    coverage: 0.81
+      freeSugar: 30.8
+      sodium: 0.1
+    coverage: 1
     energySources:
       - name: "frozen pineapple chunks"
         pct: 46
@@ -104,14 +104,14 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 100
-    vitC: 97
-    copper: 25
+    vitC: 95
+    manganese: 81
+    copper: 27
     vitB6: 15
     thiamin: 14
-    folate: 11
+    folate: 10
   processing:
-    minimallyProcessedPct: 100
+    minimallyProcessedPct: 81.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -137,7 +137,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

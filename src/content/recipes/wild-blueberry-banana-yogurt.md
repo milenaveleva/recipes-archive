@@ -58,7 +58,7 @@ nutrition:
     satFat_g: 0.3
     carbs_g: 73.9
     fiber_g: 12.3
-    sugar_g: 41.8
+    sugar_g: 39.1
     sodium_mg: 7
     availableCarb_g: 61.6
   glycemic:
@@ -136,6 +136,7 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

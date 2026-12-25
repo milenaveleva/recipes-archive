@@ -56,7 +56,7 @@ ingredients:
     unit: g
     item: salted roasted peanuts
     grams: 73
-    fdcId: 88494786
+    fdcId: 174262
     matchConfidence: high
     cooking: raw
   - raw: 90 ml lime juice
@@ -110,16 +110,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 554
-    energyKj: 2318
-    protein_g: 18.5
-    fat_g: 22
+    energyKcal: 563
+    energyKj: 2356
+    protein_g: 17.7
+    fat_g: 24.5
     satFat_g: 3.6
-    carbs_g: 79.2
-    fiber_g: 3
-    sugar_g: 11.4
-    sodium_mg: 778
-    availableCarb_g: 76.2
+    carbs_g: 77.7
+    fiber_g: 2.7
+    sugar_g: 11
+    sodium_mg: 770
+    availableCarb_g: 75
   glycemic:
     gi: 50
     gl: 38
@@ -135,48 +135,48 @@ nutrition:
     version: "2023"
     coverage: 0.42
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
     score: 2
     band: poor
-    nrf: 13
-    nr: 29.7
-    lim: 16.7
+    nrf: 10.3
+    nr: 26.7
+    lim: 16.4
     penalties:
       satFat: 3.2
-      freeSugar: 7.4
-      sodium: 6.1
+      freeSugar: 7.3
+      sodium: 5.9
     coverage: 0.42
     energySources:
       - name: "soba noodles"
-        pct: 49
+        pct: 48
       - name: "toasted sesame oil"
-        pct: 22
+        pct: 21
       - name: "salted roasted peanuts"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 55
+    manganese: 70
     vitK: 33
     vitC: 32
-    magnesium: 31
-    thiamin: 24
-    copper: 24
-    iron: 18
-    pantothenicAcid: 17
-    phosphorus: 17
-    vitE: 16
-    vitB6: 16
-    zinc: 15
-    niacin: 13
-    folate: 13
-    riboflavin: 11
+    copper: 32
+    niacin: 29
+    magnesium: 27
+    thiamin: 26
+    phosphorus: 22
+    pantothenicAcid: 21
+    vitB6: 21
+    zinc: 19
+    folate: 17
+    riboflavin: 14
+    iron: 14
+    vitE: 13
   processing:
-    minimallyProcessedPct: 81.3
+    minimallyProcessedPct: 80
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -184,9 +184,9 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.395
+    load: 4.396
     ratios:
-      oligos: 1.125
+      oligos: 1.126
       fructose: 3.495
       polyols: 0.337
       lactose: 0
@@ -207,7 +207,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
-    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -146,7 +146,7 @@ nutrition:
     satFat_g: 0.4
     carbs_g: 92.5
     fiber_g: 10.4
-    sugar_g: 58
+    sugar_g: 55.5
     sodium_mg: 7
     availableCarb_g: 82.1
   glycemic:
@@ -170,12 +170,12 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 2.6
+    nrf: 2.9
     nr: 25.7
-    lim: 23.1
+    lim: 22.8
     penalties:
       satFat: 0.6
-      freeSugar: 22.5
+      freeSugar: 22.2
       sodium: 0.1
     coverage: 1
     energySources:
@@ -208,10 +208,10 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.45
+    load: 20.449
     ratios:
       oligos: 1.633
-      fructose: 19.634
+      fructose: 19.632
       polyols: 0
       lactose: 0
     perServing:
@@ -227,6 +227,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

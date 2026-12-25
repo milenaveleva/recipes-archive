@@ -152,16 +152,16 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.357
+    load: 2.359
     ratios:
       oligos: 1.144
-      fructose: 1.556
+      fructose: 1.558
       polyols: 0
       lactose: 0.456
     perServing:
       fructan_g: 0.229
       gos_g: 0
-      excessFructose_g: 0.233
+      excessFructose_g: 0.234
       lactose_g: 0.456
       sorbitol_g: 0
       mannitol_g: 0
@@ -170,6 +170,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

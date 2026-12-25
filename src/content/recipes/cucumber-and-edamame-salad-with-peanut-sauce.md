@@ -82,7 +82,7 @@ ingredients:
     item: salted roasted peanuts
     note: chopped
     grams: 48
-    fdcId: 88494786
+    fdcId: 174262
     matchConfidence: high
     cooking: raw
   - raw: ¾ cup natural peanut butter
@@ -148,24 +148,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 513
-    energyKj: 2144
-    protein_g: 26.2
-    fat_g: 33.4
+    energyKcal: 519
+    energyKj: 2169
+    protein_g: 25.7
+    fat_g: 35.1
     satFat_g: 6.5
-    carbs_g: 36.5
-    fiber_g: 9.4
-    sugar_g: 19.4
-    sodium_mg: 518
-    availableCarb_g: 27.1
+    carbs_g: 35.5
+    fiber_g: 9.2
+    sugar_g: 19.2
+    sodium_mg: 513
+    availableCarb_g: 26.3
   glycemic:
-    gi: 37
+    gi: 36
     gl: 10
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 32
+    measuredGiPct: 33
   nutriScore:
     grade: B
     points: 2
@@ -180,43 +180,43 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.4
-    nr: 49.5
-    lim: 14.2
+    nrf: 33.2
+    nr: 47.2
+    lim: 14
     penalties:
       satFat: 6.3
       freeSugar: 3.4
-      sodium: 4.4
+      sodium: 4.3
     coverage: 1
     energySources:
       - name: "natural peanut butter"
-        pct: 56
+        pct: 55
       - name: "shelled edamame"
         pct: 19
       - name: "salted roasted peanuts"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 76
-    folate: 58
+    manganese: 85
+    folate: 61
+    copper: 61
     vitK: 57
-    copper: 55
-    niacin: 45
-    magnesium: 44
-    vitE: 41
+    niacin: 56
+    magnesium: 42
+    vitE: 39
+    riboflavin: 30
+    phosphorus: 29
     vitC: 28
-    riboflavin: 28
-    phosphorus: 26
-    pantothenicAcid: 24
-    vitB6: 24
-    zinc: 23
-    iron: 22
+    vitB6: 27
+    pantothenicAcid: 26
+    zinc: 26
     potassium: 21
-    thiamin: 19
-    choline: 16
+    thiamin: 20
+    iron: 19
+    choline: 17
   processing:
-    minimallyProcessedPct: 86.3
+    minimallyProcessedPct: 85.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -226,7 +226,7 @@ nutrition:
     lowFodmap: false
     load: 7.268
     ratios:
-      oligos: 2.561
+      oligos: 2.562
       fructose: 5.517
       polyols: 0.471
       lactose: 0
@@ -246,7 +246,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
-    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

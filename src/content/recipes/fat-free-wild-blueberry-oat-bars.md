@@ -112,7 +112,7 @@ nutrition:
     satFat_g: 1.2
     carbs_g: 133.2
     fiber_g: 11.1
-    sugar_g: 56.3
+    sugar_g: 54.6
     sodium_mg: 16
     availableCarb_g: 122.1
   glycemic:
@@ -125,7 +125,7 @@ nutrition:
     measuredGiPct: 64
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1

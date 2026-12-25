@@ -40,7 +40,7 @@ nutrition:
     satFat_g: 0.1
     carbs_g: 42.6
     fiber_g: 2.4
-    sugar_g: 33.6
+    sugar_g: 32.9
     sodium_mg: 5
     availableCarb_g: 40.3
   glycemic:
@@ -116,6 +116,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Canadian Nutrient File 2026 (Health Canada)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

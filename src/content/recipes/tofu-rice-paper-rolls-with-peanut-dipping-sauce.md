@@ -53,7 +53,7 @@ ingredients:
     note: cornstarch
     grams: 16
     milliliters: 29.5736
-    fdcId: 89000027
+    fdcId: 169698
     matchConfidence: medium
     cooking: fried
   - raw: 120 g carrot, grated
@@ -166,16 +166,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 562
-    energyKj: 2353
-    protein_g: 19
-    fat_g: 31.3
+    energyKcal: 563
+    energyKj: 2357
+    protein_g: 18.9
+    fat_g: 31.2
     satFat_g: 5.5
-    carbs_g: 58
-    fiber_g: 4.7
+    carbs_g: 58.2
+    fiber_g: 4.8
     sugar_g: 11.3
     sodium_mg: 407
-    availableCarb_g: 53.3
+    availableCarb_g: 53.4
   glycemic:
     gi: 51
     gl: 27
@@ -185,8 +185,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 49
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -198,8 +198,8 @@ nutrition:
     score: 4
     band: low
     nrf: 27.8
-    nr: 37.4
-    lim: 9.6
+    nr: 37.3
+    lim: 9.5
     penalties:
       satFat: 4.9
       freeSugar: 1.5
@@ -215,7 +215,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 58
+    manganese: 59
     copper: 41
     vitA: 31
     niacin: 30
@@ -243,15 +243,15 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.31
+    load: 3.338
     ratios:
-      oligos: 1.568
+      oligos: 1.623
       fructose: 2.017
       polyols: 0.509
       lactose: 0
     perServing:
-      fructan_g: 0.305
-      gos_g: 0.128
+      fructan_g: 0.319
+      gos_g: 0.13
       excessFructose_g: 0.303
       lactose_g: 0
       sorbitol_g: 0.017
@@ -265,6 +265,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

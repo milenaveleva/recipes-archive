@@ -37,7 +37,7 @@ ingredients:
     unit: g
     item: salted roasted peanuts
     grams: 36
-    fdcId: 88494786
+    fdcId: 174262
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp cocoa powder
@@ -60,24 +60,24 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 610
-    energyKj: 2554
-    protein_g: 38.6
-    fat_g: 30.1
-    satFat_g: 6.1
-    carbs_g: 58.5
-    fiber_g: 13.1
-    sugar_g: 38.3
-    sodium_mg: 379
-    availableCarb_g: 45.4
+    energyKcal: 628
+    energyKj: 2629
+    protein_g: 37
+    fat_g: 35.1
+    satFat_g: 6.2
+    carbs_g: 55.5
+    fiber_g: 12.6
+    sugar_g: 37.6
+    sodium_mg: 363
+    availableCarb_g: 43
   glycemic:
     gi: 39
-    gl: 18
+    gl: 17
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 72
+    measuredGiPct: 76
   nutriScore:
     grade: B
     points: 1
@@ -85,64 +85,64 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
   balance:
-    score: 7
-    band: high
-    nrf: 49.5
-    nr: 59.8
-    lim: 10.3
+    score: 6
+    band: moderate
+    nrf: 43.8
+    nr: 53.7
+    lim: 9.9
     penalties:
-      satFat: 5
-      freeSugar: 2.6
-      sodium: 2.7
+      satFat: 4.9
+      freeSugar: 2.5
+      sodium: 2.5
     coverage: 1
     energySources:
-      - name: "firm tofu"
-        pct: 33
       - name: "salted roasted peanuts"
+        pct: 34
+      - name: "firm tofu"
         pct: 32
       - name: "Medjool dates"
-        pct: 22
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 130
-    manganese: 101
-    calcium: 80
-    magnesium: 64
-    selenium: 48
-    iron: 45
-    phosphorus: 32
-    zinc: 30
-    vitE: 27
-    potassium: 24
-    thiamin: 21
-    riboflavin: 17
-    vitB6: 15
-    folate: 13
-    pantothenicAcid: 12
-    niacin: 11
+    copper: 147
+    manganese: 129
+    calcium: 79
+    magnesium: 57
+    selenium: 54
+    niacin: 43
+    phosphorus: 42
+    zinc: 39
+    iron: 37
+    thiamin: 26
+    vitB6: 25
+    riboflavin: 23
+    potassium: 23
+    folate: 22
+    vitE: 21
+    pantothenicAcid: 20
   processing:
-    minimallyProcessedPct: 28.8
-    ultraProcessedPct: 6.5
+    minimallyProcessedPct: 27.9
+    ultraProcessedPct: 6.3
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.041
+    load: 3.044
     ratios:
-      oligos: 2.591
+      oligos: 2.593
       fructose: 0
       polyols: 0.901
       lactose: 0
     perServing:
       fructan_g: 0.4
-      gos_g: 0.335
+      gos_g: 0.336
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0.18
@@ -152,9 +152,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

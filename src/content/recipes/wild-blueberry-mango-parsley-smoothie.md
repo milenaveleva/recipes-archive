@@ -88,7 +88,7 @@ nutrition:
     satFat_g: 0.4
     carbs_g: 76.2
     fiber_g: 16.3
-    sugar_g: 56.2
+    sugar_g: 53.3
     sodium_mg: 53
     availableCarb_g: 58.5
   glycemic:
@@ -106,18 +106,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.8
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 9
     band: excellent
-    nrf: 109
+    nrf: 109.5
     nr: 119.2
-    lim: 10.2
+    lim: 9.7
     penalties:
       satFat: 0.6
-      freeSugar: 8.9
+      freeSugar: 8.4
       sodium: 0.7
     coverage: 1
     energySources:

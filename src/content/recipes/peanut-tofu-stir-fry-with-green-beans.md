@@ -107,24 +107,24 @@ ingredients:
     unit: g
     item: unsalted roasted peanuts
     grams: 30
-    fdcId: 88078982
+    fdcId: 172430
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 672
-    energyKj: 2813
-    protein_g: 47
-    fat_g: 47.6
+    energyKcal: 704
+    energyKj: 2945
+    protein_g: 48.6
+    fat_g: 51.2
     satFat_g: 7.4
-    carbs_g: 27.9
-    fiber_g: 11.1
-    sugar_g: 10.2
+    carbs_g: 27.3
+    fiber_g: 11.4
+    sugar_g: 10.7
     sodium_mg: 775
-    availableCarb_g: 16.8
+    availableCarb_g: 15.9
   glycemic:
     gi: 21
-    gl: 4
+    gl: 3
     giBand: low
     glBand: low
     glBasis: meal
@@ -132,7 +132,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -4
+    points: -5
     category: general
     version: "2023"
     coverage: 1
@@ -144,44 +144,44 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 57.4
-    nr: 68
-    lim: 10.6
+    nrf: 56.9
+    nr: 67
+    lim: 10.1
     penalties:
-      satFat: 5.5
+      satFat: 5.3
       freeSugar: 0.1
-      sodium: 5
+      sodium: 4.8
     coverage: 1
     energySources:
       - name: "firm tofu"
-        pct: 43
+        pct: 41
       - name: "smooth peanut butter"
-        pct: 21
+        pct: 20
       - name: "sunflower oil"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 146
-    calcium: 112
-    copper: 111
+    manganese: 158
+    copper: 130
+    calcium: 113
     vitK: 84
-    selenium: 68
-    vitE: 60
-    magnesium: 54
-    iron: 44
-    phosphorus: 43
-    zinc: 40
-    thiamin: 39
-    riboflavin: 33
-    vitB6: 32
-    niacin: 31
-    folate: 31
+    selenium: 70
+    vitE: 65
+    magnesium: 56
+    phosphorus: 48
+    thiamin: 47
+    iron: 47
+    zinc: 44
+    niacin: 42
+    folate: 40
+    riboflavin: 35
+    vitB6: 35
     vitC: 24
-    potassium: 23
-    pantothenicAcid: 19
+    pantothenicAcid: 24
+    potassium: 24
   processing:
-    minimallyProcessedPct: 55.4
+    minimallyProcessedPct: 57.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -189,16 +189,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.734
+    load: 12.875
     ratios:
-      oligos: 12.231
-      fructose: 0.208
+      oligos: 12.346
+      fructose: 0.26
       polyols: 0.796
       lactose: 0
     perServing:
-      fructan_g: 2.261
-      gos_g: 0.433
-      excessFructose_g: 0.031
+      fructan_g: 2.291
+      gos_g: 0.438
+      excessFructose_g: 0.039
       lactose_g: 0
       sorbitol_g: 0.191
       mannitol_g: 0.127
@@ -206,6 +206,7 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

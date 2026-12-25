@@ -49,7 +49,7 @@ ingredients:
     item: cornflour
     note: cornstarch
     grams: 250
-    fdcId: 89000027
+    fdcId: 169698
     matchConfidence: medium
     cooking: baked
   - raw: 125 g brown rice flour
@@ -143,7 +143,7 @@ ingredients:
     item: cornflour
     note: cornstarch
     grams: 10
-    fdcId: 89000027
+    fdcId: 169698
     matchConfidence: medium
     cooking: baked
   - raw: 50 g candied mixed peel
@@ -207,27 +207,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 363
-    energyKj: 1519
+    energyKcal: 368
+    energyKj: 1541
     protein_g: 3.2
-    fat_g: 6.9
+    fat_g: 6.8
     satFat_g: 1
-    carbs_g: 75.2
-    fiber_g: 2.9
+    carbs_g: 76.3
+    fiber_g: 3.1
     sugar_g: 33.3
-    sodium_mg: 219
-    availableCarb_g: 72.3
+    sodium_mg: 220
+    availableCarb_g: 73.2
   glycemic:
     gi: 62
-    gl: 45
+    gl: 46
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 55
+    measuredGiPct: 54
   nutriScore:
-    grade: D
-    points: 13
+    grade: C
+    points: 9
     category: general
     version: "2023"
     coverage: 1
@@ -239,32 +239,32 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -1.9
-    nr: 15.5
-    lim: 17.4
+    nrf: -1.8
+    nr: 15.4
+    lim: 17.2
     penalties:
       satFat: 1.4
-      freeSugar: 13.3
+      freeSugar: 13.1
       sodium: 2.6
     coverage: 1
     energySources:
       - name: "cornflour"
-        pct: 21
+        pct: 22
       - name: "honey"
         pct: 21
       - name: "extra virgin olive oil"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 34
+    manganese: 35
     thiamin: 16
-    copper: 14
+    copper: 15
     vitB6: 13
     folate: 13
     vitE: 10
   processing:
-    minimallyProcessedPct: 92.4
+    minimallyProcessedPct: 92.5
     ultraProcessedPct: 2.7
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -272,16 +272,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.249
+    load: 10.354
     ratios:
-      oligos: 0.167
-      fructose: 10.165
+      oligos: 0.467
+      fructose: 10.121
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.023
-      gos_g: 0.018
-      excessFructose_g: 1.525
+      fructan_g: 0.098
+      gos_g: 0.032
+      excessFructose_g: 1.518
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -297,7 +297,6 @@ nutrition:
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

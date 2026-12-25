@@ -229,15 +229,15 @@ nutrition:
     fiber_g: 23.3
     sugar_g: 44.2
     sodium_mg: 44
-    availableCarb_g: 106.1
+    availableCarb_g: 102.8
   glycemic:
-    gi: 50
-    gl: 53
+    gi: 49
+    gl: 50
     giBand: low
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 64
+    measuredGiPct: 66
   nutriScore:
     grade: A
     points: 0
@@ -252,8 +252,8 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 46.7
-    nr: 51.5
+    nrf: 47.7
+    nr: 52.4
     lim: 4.8
     penalties:
       satFat: 4.1
@@ -274,7 +274,7 @@ nutrition:
     vitK: 170
     manganese: 134
     vitC: 121
-    magnesium: 88
+    magnesium: 92
     vitB6: 64
     folate: 64
     zinc: 63
@@ -282,11 +282,11 @@ nutrition:
     thiamin: 58
     pantothenicAcid: 56
     iron: 53
-    vitE: 49
+    vitE: 47
+    potassium: 46
     riboflavin: 43
-    potassium: 40
     selenium: 39
-    vitA: 31
+    vitA: 32
     niacin: 31
     choline: 17
     calcium: 12
@@ -299,18 +299,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 24.625
+    load: 23.433
     ratios:
-      oligos: 18.497
+      oligos: 18.095
       fructose: 1.96
-      polyols: 10.296
+      polyols: 8.718
       lactose: 0
     perServing:
-      fructan_g: 2.644
+      fructan_g: 2.564
       gos_g: 1.735
       excessFructose_g: 0.294
       lactose_g: 0
-      sorbitol_g: 4.007
+      sorbitol_g: 3.376
       mannitol_g: 0.111
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
