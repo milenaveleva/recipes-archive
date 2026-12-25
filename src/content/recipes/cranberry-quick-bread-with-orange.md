@@ -12,7 +12,7 @@ prepTime: PT10M
 cookTime: PT1H
 totalTime: PT1H10M
 cuisine: American
-course: Bread
+course: Dessert
 lists:
   - FODMAP Everyday
 ingredients:

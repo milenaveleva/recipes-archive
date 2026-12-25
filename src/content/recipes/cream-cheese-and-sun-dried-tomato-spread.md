@@ -10,7 +10,7 @@ servings: 4
 prepTime: PT10M
 totalTime: PT10M
 cuisine: Mediterranean
-course: Appetizer
+course: Condiment
 lists:
   - Kifli favourites
 ingredients:

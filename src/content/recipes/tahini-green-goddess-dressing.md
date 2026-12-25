@@ -12,7 +12,7 @@ servings: 6
 prepTime: PT5M
 totalTime: PT5M
 cuisine: American
-course: Condiment
+course: Sauce
 lists:
   - Nisha Melvani
 ingredients:

@@ -12,7 +12,7 @@ prepTime: PT20M
 cookTime: PT40M
 totalTime: PT1H
 cuisine: American
-course: Main Course
+course: Soup
 lists:
   - FODMAP Everyday
 ingredients:

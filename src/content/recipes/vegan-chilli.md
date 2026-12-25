@@ -13,7 +13,7 @@ prepTime: PT15M
 cookTime: PT45M
 totalTime: PT1H
 cuisine: Mexican
-course: Main Course
+course: Soup
 ingredients:
   - raw: 3 tbsp extra virgin olive oil
     quantity: 3

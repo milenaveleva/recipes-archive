@@ -10,7 +10,7 @@ servings: 5
 cookTime: PT50M
 totalTime: PT50M
 cuisine: Brazilian
-course: Side Dish
+course: Bread
 lists:
   - Medical Medium
 ingredients:

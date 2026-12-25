@@ -13,7 +13,7 @@ prepTime: PT15M
 cookTime: PT40M
 totalTime: PT55M
 cuisine: West African
-course: Main Course
+course: Soup
 ingredients:
   - raw: 2 medium onions, diced
     quantity: 2

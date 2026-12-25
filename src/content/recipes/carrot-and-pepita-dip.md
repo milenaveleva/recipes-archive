@@ -12,7 +12,7 @@ prepTime: PT10M
 cookTime: PT40M
 totalTime: PT50M
 cuisine: Australian
-course: Appetizer
+course: Sauce
 lists:
   - Monash FODMAP
 ingredients:

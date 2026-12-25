@@ -11,7 +11,7 @@ servings: 12
 prepTime: PT10M
 totalTime: PT10M
 cuisine: French
-course: Appetizer
+course: Sauce
 lists:
   - FODMAP Everyday
 ingredients:

@@ -13,7 +13,7 @@ prepTime: PT5M
 cookTime: PT15M
 totalTime: PT20M
 cuisine: Japanese
-course: Snack
+course: Dessert
 ingredients:
   - raw: 240 ml oat milk, unsweetened
     quantity: 240

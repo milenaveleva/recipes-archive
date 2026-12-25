@@ -12,7 +12,7 @@ servings: 4
 prepTime: PT40M
 totalTime: PT40M
 cuisine: Vietnamese
-course: Main Course
+course: Appetizer
 ingredients:
   - raw: 10 rice paper rounds
     group: Rolls
@@ -194,8 +194,8 @@ nutrition:
     gi: 44
     gl: 16
     giBand: low
-    glBand: low
-    glBasis: meal
+    glBand: medium
+    glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 21
   nutriScore:

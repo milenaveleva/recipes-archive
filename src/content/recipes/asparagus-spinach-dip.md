@@ -10,7 +10,7 @@ servings: 1
 prepTime: PT15M
 totalTime: PT15M
 cuisine: American
-course: Snack
+course: Sauce
 lists:
   - Medical Medium
 ingredients:

@@ -14,7 +14,7 @@ prepTime: PT20M
 cookTime: PT15M
 totalTime: PT35M
 cuisine: Hungarian
-course: Main Course
+course: Soup
 lists:
   - Kifli favourites
 ingredients:

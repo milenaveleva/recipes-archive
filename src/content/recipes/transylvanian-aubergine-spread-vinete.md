@@ -11,7 +11,7 @@ prepTime: PT20M
 cookTime: PT40M
 totalTime: PT1H
 cuisine: Romanian
-course: Appetizer
+course: Sauce
 lists:
   - Kifli favourites
 ingredients:

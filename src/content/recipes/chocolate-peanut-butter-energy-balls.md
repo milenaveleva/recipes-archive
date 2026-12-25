@@ -11,7 +11,7 @@ servings: 10
 prepTime: PT10M
 totalTime: PT10M
 cuisine: American
-course: Snack
+course: Dessert
 lists:
   - FODMAP Everyday
 ingredients:

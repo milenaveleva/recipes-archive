@@ -11,7 +11,7 @@ prepTime: PT5M
 cookTime: PT10M
 totalTime: PT15M
 cuisine: British
-course: Sauce
+course: Dessert
 lists:
   - Desiree Nielsen
 ingredients:

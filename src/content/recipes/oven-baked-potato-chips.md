@@ -13,7 +13,7 @@ prepTime: PT35M
 cookTime: PT25M
 totalTime: PT1H
 cuisine: American
-course: Side Dish
+course: Snack
 lists:
   - Nisha Melvani
 ingredients:

@@ -10,7 +10,7 @@ servings: 2
 prepTime: PT15M
 totalTime: PT15M
 cuisine: Greek
-course: Appetizer
+course: Sauce
 lists:
   - Medical Medium
 ingredients:

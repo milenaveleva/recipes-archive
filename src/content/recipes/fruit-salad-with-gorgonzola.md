@@ -9,7 +9,7 @@ source:
 author: Kifli Kukták
 servings: 4
 cuisine: Italian
-course: Main Course
+course: Appetizer
 lists:
   - Kifli favourites
 ingredients:
@@ -131,8 +131,8 @@ nutrition:
     gi: 53
     gl: 13
     giBand: low
-    glBand: low
-    glBasis: meal
+    glBand: medium
+    glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 45
   nutriScore:

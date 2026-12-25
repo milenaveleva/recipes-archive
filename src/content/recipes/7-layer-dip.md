@@ -11,7 +11,7 @@ servings: 24
 prepTime: PT10M
 totalTime: PT10M
 cuisine: American
-course: Appetizer
+course: Sauce
 lists:
   - FODMAP Everyday
 ingredients:

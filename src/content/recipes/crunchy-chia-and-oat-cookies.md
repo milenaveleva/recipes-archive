@@ -8,7 +8,7 @@ source:
 author: Kifli Kukták
 servings: 12
 cuisine: International
-course: Snack
+course: Dessert
 lists:
   - Kifli favourites
 ingredients:

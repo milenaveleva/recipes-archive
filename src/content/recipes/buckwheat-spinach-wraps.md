@@ -13,7 +13,7 @@ prepTime: PT10M
 cookTime: PT20M
 totalTime: PT30M
 cuisine: American
-course: Side Dish
+course: Bread
 ingredients:
   - raw: 170 g raw hulled buckwheat groats
     quantity: 170

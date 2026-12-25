@@ -12,7 +12,7 @@ servings: 2
 prepTime: PT10M
 totalTime: PT10M
 cuisine: American
-course: Main Course
+course: Appetizer
 ingredients:
   - raw: 50 g curly kale, chopped
     group: Salad
@@ -147,8 +147,8 @@ nutrition:
     gi: 39
     gl: 12
     giBand: low
-    glBand: low
-    glBasis: meal
+    glBand: medium
+    glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 22
   nutriScore:

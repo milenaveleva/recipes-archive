@@ -11,7 +11,7 @@ servings: 2
 prepTime: PT15M
 totalTime: PT15M
 cuisine: Greek
-course: Side Dish
+course: Sauce
 lists:
   - Kifli favourites
 ingredients:

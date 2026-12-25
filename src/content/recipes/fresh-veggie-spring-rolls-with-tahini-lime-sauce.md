@@ -10,7 +10,7 @@ servings: 2
 prepTime: PT30M
 totalTime: PT30M
 cuisine: Vietnamese
-course: Main Course
+course: Appetizer
 lists:
   - Medical Medium
 ingredients:
@@ -209,8 +209,8 @@ nutrition:
     gi: 47
     gl: 33
     giBand: low
-    glBand: medium
-    glBasis: meal
+    glBand: high
+    glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 22
   nutriScore:

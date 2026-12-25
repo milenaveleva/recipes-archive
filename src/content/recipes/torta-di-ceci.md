@@ -11,7 +11,7 @@ prepTime: PT10M
 cookTime: PT30M
 totalTime: PT40M
 cuisine: Italian
-course: Side Dish
+course: Bread
 lists:
   - Medical Medium
 ingredients:

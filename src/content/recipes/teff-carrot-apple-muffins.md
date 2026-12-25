@@ -13,7 +13,7 @@ prepTime: PT20M
 cookTime: PT35M
 totalTime: PT55M
 cuisine: American
-course: Snack
+course: Dessert
 lists:
   - Nisha Melvani
 ingredients:

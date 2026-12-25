@@ -12,7 +12,7 @@ prepTime: PT5M
 cookTime: PT15M
 totalTime: PT20M
 cuisine: American
-course: Main Course
+course: Dessert
 lists:
   - FODMAP Everyday
 ingredients:
@@ -93,8 +93,8 @@ nutrition:
     gi: 65
     gl: 13
     giBand: medium
-    glBand: low
-    glBasis: meal
+    glBand: medium
+    glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 92
   nutriScore:

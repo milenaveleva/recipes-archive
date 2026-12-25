@@ -11,7 +11,7 @@ prepTime: PT30M
 cookTime: PT15M
 totalTime: PT45M
 cuisine: Hungarian
-course: Snack
+course: Dessert
 lists:
   - Kifli favourites
 ingredients:

@@ -12,7 +12,7 @@ servings: 1
 prepTime: PT5M
 totalTime: PT5M
 cuisine: Swiss
-course: Main Course
+course: Dessert
 lists:
   - Nisha Melvani
 ingredients:
@@ -132,8 +132,8 @@ nutrition:
     gi: 42
     gl: 18
     giBand: low
-    glBand: low
-    glBasis: meal
+    glBand: medium
+    glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 55
   nutriScore:

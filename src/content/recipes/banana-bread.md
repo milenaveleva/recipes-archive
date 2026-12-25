@@ -11,7 +11,7 @@ prepTime: PT10M
 cookTime: PT55M
 totalTime: PT1H5M
 cuisine: American
-course: Snack
+course: Dessert
 lists:
   - Kifli favourites
 ingredients:

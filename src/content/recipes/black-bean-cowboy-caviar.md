@@ -11,7 +11,7 @@ prepTime: PT15M
 cookTime: PT1H10M
 totalTime: PT1H25M
 cuisine: American
-course: Appetizer
+course: Sauce
 lists:
   - Medical Medium
 ingredients:

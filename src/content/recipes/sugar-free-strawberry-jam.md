@@ -13,7 +13,7 @@ prepTime: PT10M
 cookTime: PT20M
 totalTime: PT30M
 cuisine: International
-course: Sauce
+course: Condiment
 lists:
   - Kifli favourites
 ingredients:

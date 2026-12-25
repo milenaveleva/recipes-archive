@@ -12,7 +12,7 @@ prepTime: PT2H40M
 cookTime: PT17M
 totalTime: PT2H57M
 cuisine: Italian
-course: Side Dish
+course: Bread
 lists:
   - Kifli favourites
 ingredients:

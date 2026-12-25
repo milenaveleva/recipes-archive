@@ -11,7 +11,7 @@ prepTime: PT10M
 cookTime: PT25M
 totalTime: PT35M
 cuisine: American
-course: Appetizer
+course: Sauce
 lists:
   - Desiree Nielsen
 ingredients:

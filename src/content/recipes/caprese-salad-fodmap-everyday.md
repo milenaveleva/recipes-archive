@@ -11,7 +11,7 @@ servings: 10
 prepTime: PT5M
 totalTime: PT5M
 cuisine: Italian
-course: Side Dish
+course: Appetizer
 lists:
   - FODMAP Everyday
 ingredients:

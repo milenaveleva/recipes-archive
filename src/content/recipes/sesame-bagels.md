@@ -11,7 +11,7 @@ prepTime: PT25M
 cookTime: PT25M
 totalTime: PT50M
 cuisine: American
-course: Side Dish
+course: Bread
 lists:
   - Medical Medium
 ingredients:

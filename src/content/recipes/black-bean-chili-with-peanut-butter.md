@@ -13,7 +13,7 @@ prepTime: PT5M
 cookTime: PT20M
 totalTime: PT25M
 cuisine: Mexican
-course: Main Course
+course: Soup
 lists:
   - Nisha Melvani
 ingredients:

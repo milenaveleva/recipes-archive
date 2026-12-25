@@ -12,7 +12,7 @@ servings: 2
 prepTime: PT20M
 totalTime: PT20M
 cuisine: American
-course: Main Course
+course: Appetizer
 ingredients:
   - raw: 140 g red cabbage, thinly sliced
     quantity: 140
@@ -153,8 +153,8 @@ nutrition:
     gi: 40
     gl: 20
     giBand: low
-    glBand: medium
-    glBasis: meal
+    glBand: high
+    glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 81
   nutriScore:

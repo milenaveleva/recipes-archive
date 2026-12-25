@@ -11,7 +11,7 @@ prepTime: PT20M
 cookTime: PT10M
 totalTime: PT30M
 cuisine: Spanish
-course: Main Course
+course: Appetizer
 lists:
   - Kifli favourites
 ingredients:
@@ -68,8 +68,8 @@ nutrition:
     gi: 41
     gl: 13
     giBand: low
-    glBand: low
-    glBasis: meal
+    glBand: medium
+    glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 71
   nutriScore:

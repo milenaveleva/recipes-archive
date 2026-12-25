@@ -8,7 +8,7 @@ source:
   url: https://www.medicalmedium.com/blog/mango-salsa
 servings: 1
 cuisine: Mexican
-course: Appetizer
+course: Sauce
 lists:
   - Medical Medium
 ingredients:

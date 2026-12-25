@@ -13,7 +13,7 @@ prepTime: PT10M
 cookTime: PT10M
 totalTime: PT20M
 cuisine: Italian
-course: Main Course
+course: Dessert
 lists:
   - Nisha Melvani
 ingredients:
@@ -107,8 +107,8 @@ nutrition:
     gi: 55
     gl: 27
     giBand: low
-    glBand: medium
-    glBasis: meal
+    glBand: high
+    glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 81
   nutriScore:

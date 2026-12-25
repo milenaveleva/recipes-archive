@@ -11,7 +11,7 @@ prepTime: PT40M
 cookTime: PT20M
 totalTime: PT1H
 cuisine: Mexican
-course: Appetizer
+course: Sauce
 lists:
   - Medical Medium
 ingredients:

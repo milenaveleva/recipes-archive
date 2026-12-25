@@ -11,7 +11,7 @@ prepTime: PT15M
 cookTime: PT35M
 totalTime: PT50M
 cuisine: Japanese
-course: Main Course
+course: Soup
 lists:
   - Kifli favourites
 ingredients:

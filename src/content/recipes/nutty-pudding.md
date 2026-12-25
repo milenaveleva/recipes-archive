@@ -12,7 +12,7 @@ servings: 1
 prepTime: PT10M
 totalTime: PT10M
 cuisine: American
-course: Main Course
+course: Dessert
 ingredients:
   - raw: 70 g mixed berries
     quantity: 70
@@ -171,7 +171,7 @@ nutrition:
     gl: 8
     giBand: low
     glBand: low
-    glBasis: meal
+    glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 62
   nutriScore:

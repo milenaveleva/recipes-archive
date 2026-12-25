@@ -11,7 +11,7 @@ prepTime: PT15M
 cookTime: PT45M
 totalTime: PT1H
 cuisine: Mexican
-course: Side Dish
+course: Bread
 lists:
   - Medical Medium
 ingredients:

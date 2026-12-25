@@ -12,7 +12,7 @@ servings: 1
 prepTime: PT5M
 totalTime: PT5M
 cuisine: International
-course: Main Course
+course: Dessert
 ingredients:
   - raw: 250 ml macadamia nut milk, unsweetened
     quantity: 250
@@ -111,7 +111,7 @@ nutrition:
     gl: 2
     giBand: low
     glBand: low
-    glBasis: meal
+    glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:

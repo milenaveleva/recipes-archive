@@ -12,7 +12,7 @@ prepTime: PT10M
 cookTime: PT50M
 totalTime: PT1H
 cuisine: Italian
-course: Snack
+course: Dessert
 lists:
   - FODMAP Everyday
 ingredients:

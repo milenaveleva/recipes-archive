@@ -12,7 +12,7 @@ servings: 8
 prepTime: PT10M
 totalTime: PT10M
 cuisine: Middle Eastern
-course: Condiment
+course: Sauce
 lists:
   - Nisha Melvani
 ingredients:

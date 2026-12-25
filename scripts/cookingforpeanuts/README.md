@@ -44,7 +44,7 @@ The kifli ingredient rules apply unchanged (`scripts/kifli/README.md` § Ingredi
 
 - **Weights**: the cards give US cups, spoons and ounces only. Spices stay in tsp/tbsp/pinch, juices in ml, olive oil in tablespoons; liquids stay in ml or spoons and are weighed by the engine. A solid given in cups is written in grams (USDA household weights); ounces become grams (a 15 oz can is 425 g).
 - **Servings** are never changed from the source; a range takes the lower end.
-- **Course**: a salad is `Salad`; there is no Breakfast course, so a sweet breakfast (pancakes, waffles, sweet porridge) is `Dessert` and a savoury one `Main Course`; a small plate or tapa is `Appetizer`.
+- **Course**: a salad is `Main Course` (or `Side Dish` / `Appetizer` by size); there is no Salad or Breakfast course, so a sweet breakfast (pancakes, waffles, sweet porridge) is `Dessert` and a savoury one `Main Course`; a small plate or tapa is `Appetizer`; every dip is `Sauce`.
 - **Grain portions**: the 80 g dry pasta / grain per serving rule applies only when the grain or pasta is the base of the dish (the gate decides this with `grainIsBase`).
 - **Canned and cooked staples** ("1 can chickpeas", "2 cups cooked quinoa") are written as the source gives them; the build converts them to the dry record and prepends the soak / cook step, so the rewrite's method starts from the cooked staple.
 - **"Or" alternatives and "of your choice" lines** keep the first-named ingredient; a plant milk of choice is unsweetened soy milk when she names soy first, else unsweetened oat milk.

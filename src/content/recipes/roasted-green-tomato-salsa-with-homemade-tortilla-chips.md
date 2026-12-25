@@ -12,7 +12,7 @@ prepTime: PT20M
 cookTime: PT25M
 totalTime: PT45M
 cuisine: Mexican
-course: Appetizer
+course: Sauce
 lists:
   - Kifli favourites
 ingredients:

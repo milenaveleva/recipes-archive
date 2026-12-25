@@ -10,7 +10,7 @@ servings: 2
 prepTime: PT10M
 totalTime: PT10M
 cuisine: Brazilian
-course: Main Course
+course: Dessert
 lists:
   - Kifli favourites
 ingredients:
@@ -99,8 +99,8 @@ nutrition:
     gi: 52
     gl: 16
     giBand: low
-    glBand: low
-    glBasis: meal
+    glBand: medium
+    glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 68
   nutriScore:

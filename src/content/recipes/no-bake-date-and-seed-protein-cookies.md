@@ -12,7 +12,7 @@ servings: 12
 prepTime: PT10M
 totalTime: PT10M
 cuisine: American
-course: Snack
+course: Dessert
 lists:
   - Nisha Melvani
 ingredients:

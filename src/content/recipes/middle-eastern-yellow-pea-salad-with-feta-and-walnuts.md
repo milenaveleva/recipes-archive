@@ -11,7 +11,7 @@ prepTime: PT15M
 cookTime: PT25M
 totalTime: PT40M
 cuisine: Middle Eastern
-course: Main Course
+course: Appetizer
 lists:
   - Kifli favourites
 ingredients:
@@ -163,7 +163,7 @@ nutrition:
     gl: 57
     giBand: low
     glBand: high
-    glBasis: meal
+    glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 23
   nutriScore:

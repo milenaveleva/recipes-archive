@@ -11,7 +11,7 @@ servings: 2
 prepTime: PT10M
 totalTime: PT10M
 cuisine: Hungarian
-course: Main Course
+course: Condiment
 lists:
   - Kifli favourites
 ingredients:
@@ -93,7 +93,7 @@ nutrition:
     gl: 9
     giBand: low
     glBand: low
-    glBasis: meal
+    glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 90
   nutriScore:

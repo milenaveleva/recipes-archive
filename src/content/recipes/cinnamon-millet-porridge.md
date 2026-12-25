@@ -11,7 +11,7 @@ prepTime: PT3M
 cookTime: PT22M
 totalTime: PT25M
 cuisine: American
-course: Main Course
+course: Dessert
 lists:
   - Desiree Nielsen
 ingredients:
@@ -78,7 +78,7 @@ nutrition:
     gl: 44
     giBand: high
     glBand: high
-    glBasis: meal
+    glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 97
   nutriScore:

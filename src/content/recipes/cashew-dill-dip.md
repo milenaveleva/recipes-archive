@@ -10,7 +10,7 @@ servings: 8
 prepTime: PT5M
 totalTime: PT5M
 cuisine: American
-course: Appetizer
+course: Sauce
 lists:
   - Desiree Nielsen
 ingredients:

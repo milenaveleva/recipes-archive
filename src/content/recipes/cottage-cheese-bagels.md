@@ -11,7 +11,7 @@ prepTime: PT15M
 cookTime: PT30M
 totalTime: PT45M
 cuisine: International
-course: Snack
+course: Bread
 lists:
   - Kifli favourites
 ingredients:

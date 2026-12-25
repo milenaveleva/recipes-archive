@@ -10,7 +10,7 @@ servings: 6
 prepTime: PT10M
 totalTime: PT10M
 cuisine: American
-course: Snack
+course: Dessert
 lists:
   - Medical Medium
 ingredients:

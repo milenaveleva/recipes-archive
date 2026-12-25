@@ -12,7 +12,7 @@ prepTime: PT1H10M
 cookTime: PT20M
 totalTime: PT1H30M
 cuisine: Hungarian
-course: Side Dish
+course: Bread
 lists:
   - Kifli favourites
 ingredients:

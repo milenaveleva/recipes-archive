@@ -12,7 +12,7 @@ prepTime: PT10M
 cookTime: PT30M
 totalTime: PT40M
 cuisine: Thai
-course: Appetizer
+course: Soup
 lists:
   - Monash FODMAP
 ingredients:
@@ -124,7 +124,7 @@ nutrition:
     gl: 3
     giBand: low
     glBand: low
-    glBasis: portion
+    glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 40
   nutriScore:

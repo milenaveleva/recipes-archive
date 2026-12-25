@@ -12,7 +12,7 @@ servings: 4
 cookTime: PT20M
 totalTime: PT20M
 cuisine: Middle Eastern
-course: Condiment
+course: Sauce
 lists:
   - Nisha Melvani
 ingredients:

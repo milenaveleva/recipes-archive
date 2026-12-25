@@ -10,7 +10,7 @@ servings: 2
 cookTime: PT25M
 totalTime: PT25M
 cuisine: Estonian
-course: Main Course
+course: Soup
 lists:
   - Medical Medium
 ingredients:

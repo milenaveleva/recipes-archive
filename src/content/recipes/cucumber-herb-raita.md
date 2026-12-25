@@ -12,7 +12,7 @@ servings: 4
 prepTime: PT10M
 totalTime: PT10M
 cuisine: Indian
-course: Condiment
+course: Sauce
 lists:
   - Nisha Melvani
 ingredients:

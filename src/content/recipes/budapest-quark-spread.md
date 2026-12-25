@@ -9,7 +9,7 @@ source:
 author: Kifli Kukták
 servings: 4
 cuisine: Hungarian
-course: Main Course
+course: Condiment
 lists:
   - Kifli favourites
 ingredients:
@@ -82,7 +82,7 @@ nutrition:
     gl: 1
     giBand: low
     glBand: low
-    glBasis: meal
+    glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:

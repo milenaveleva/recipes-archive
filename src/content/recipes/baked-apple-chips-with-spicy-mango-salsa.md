@@ -11,7 +11,7 @@ prepTime: PT20M
 cookTime: PT2H
 totalTime: PT2H20M
 cuisine: Mexican
-course: Snack
+course: Dessert
 lists:
   - Medical Medium
 ingredients:

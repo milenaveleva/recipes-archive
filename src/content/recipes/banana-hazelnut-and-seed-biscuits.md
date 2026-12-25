@@ -12,7 +12,7 @@ prepTime: PT5M
 cookTime: PT12M
 totalTime: PT17M
 cuisine: Australian
-course: Snack
+course: Dessert
 lists:
   - Monash FODMAP
 ingredients:

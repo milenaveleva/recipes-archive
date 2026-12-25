@@ -12,7 +12,7 @@ prepTime: PT5M
 cookTime: PT10M
 totalTime: PT15M
 cuisine: Australian
-course: Main Course
+course: Dessert
 lists:
   - Monash FODMAP
 ingredients:
@@ -97,8 +97,8 @@ nutrition:
     gi: 57
     gl: 37
     giBand: medium
-    glBand: medium
-    glBasis: meal
+    glBand: high
+    glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 100
   nutriScore:

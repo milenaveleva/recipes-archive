@@ -8,7 +8,7 @@ source:
 author: Kifli Kukták
 servings: 2
 cuisine: International
-course: Main Course
+course: Dessert
 lists:
   - Kifli favourites
 ingredients:
@@ -92,8 +92,8 @@ nutrition:
     gi: 56
     gl: 26
     giBand: medium
-    glBand: medium
-    glBasis: meal
+    glBand: high
+    glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 79
   nutriScore:

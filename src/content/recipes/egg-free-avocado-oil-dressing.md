@@ -10,7 +10,7 @@ servings: 8
 prepTime: PT3M
 totalTime: PT3M
 cuisine: American
-course: Condiment
+course: Sauce
 lists:
   - Desiree Nielsen
 ingredients:

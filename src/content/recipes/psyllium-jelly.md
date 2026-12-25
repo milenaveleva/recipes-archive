@@ -12,7 +12,7 @@ servings: 3
 prepTime: PT5M
 totalTime: PT5M
 cuisine: International
-course: Snack
+course: Dessert
 lists:
   - Nisha Melvani
 ingredients:

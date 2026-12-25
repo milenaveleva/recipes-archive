@@ -10,7 +10,7 @@ servings: 6
 prepTime: PT20M
 totalTime: PT20M
 cuisine: International
-course: Snack
+course: Dessert
 lists:
   - Kifli favourites
 ingredients:

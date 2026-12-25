@@ -11,7 +11,7 @@ servings: 6
 prepTime: PT5M
 totalTime: PT5M
 cuisine: Middle Eastern
-course: Appetizer
+course: Sauce
 lists:
   - Monash FODMAP
 ingredients:

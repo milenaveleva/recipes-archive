@@ -10,7 +10,7 @@ servings: 1
 prepTime: PT5M
 totalTime: PT5M
 cuisine: American
-course: Main Course
+course: Dessert
 lists:
   - Medical Medium
 ingredients:
@@ -82,8 +82,8 @@ nutrition:
     gi: 45
     gl: 36
     giBand: low
-    glBand: medium
-    glBasis: meal
+    glBand: high
+    glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 100
   nutriScore:

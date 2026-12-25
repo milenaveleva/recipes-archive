@@ -10,7 +10,7 @@ servings: 2
 prepTime: PT15M
 totalTime: PT15M
 cuisine: French
-course: Main Course
+course: Appetizer
 lists:
   - Medical Medium
 ingredients:
@@ -159,8 +159,8 @@ nutrition:
     gi: 45
     gl: 21
     giBand: low
-    glBand: medium
-    glBasis: meal
+    glBand: high
+    glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 62
   nutriScore:

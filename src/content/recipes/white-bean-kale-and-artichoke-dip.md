@@ -13,7 +13,7 @@ prepTime: PT10M
 cookTime: PT5M
 totalTime: PT15M
 cuisine: American
-course: Appetizer
+course: Sauce
 lists:
   - Nisha Melvani
 ingredients:

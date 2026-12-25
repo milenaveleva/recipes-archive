@@ -11,7 +11,7 @@ prepTime: PT20M
 cookTime: PT2H45M
 totalTime: PT3H5M
 cuisine: Mexican
-course: Main Course
+course: Soup
 lists:
   - Medical Medium
 ingredients:

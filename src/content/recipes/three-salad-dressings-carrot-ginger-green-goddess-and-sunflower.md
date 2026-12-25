@@ -9,7 +9,7 @@ source:
 author: Nisha Melvani
 servings: 6
 cuisine: International
-course: Condiment
+course: Sauce
 lists:
   - Nisha Melvani
 ingredients:

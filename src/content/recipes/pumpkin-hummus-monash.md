@@ -12,7 +12,7 @@ prepTime: PT5M
 cookTime: PT30M
 totalTime: PT35M
 cuisine: Middle Eastern
-course: Appetizer
+course: Sauce
 lists:
   - Monash FODMAP
 ingredients:

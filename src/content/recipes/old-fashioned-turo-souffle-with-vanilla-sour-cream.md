@@ -11,7 +11,7 @@ prepTime: PT15M
 cookTime: PT40M
 totalTime: PT55M
 cuisine: Hungarian
-course: Main Course
+course: Dessert
 lists:
   - Kifli favourites
 ingredients:
@@ -130,8 +130,8 @@ nutrition:
     gi: 49
     gl: 21
     giBand: low
-    glBand: medium
-    glBasis: meal
+    glBand: high
+    glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 66
   nutriScore:

@@ -10,7 +10,7 @@ servings: 3
 cookTime: PT50M
 totalTime: PT50M
 cuisine: Mexican
-course: Main Course
+course: Soup
 lists:
   - Kifli favourites
 ingredients:

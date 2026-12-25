@@ -13,7 +13,7 @@ prepTime: PT10M
 cookTime: PT30M
 totalTime: PT40M
 cuisine: American
-course: Main Course
+course: Soup
 lists:
   - Nisha Melvani
 ingredients:

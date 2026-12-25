@@ -10,7 +10,7 @@ servings: 2
 prepTime: PT15M
 totalTime: PT15M
 cuisine: Mediterranean
-course: Main Course
+course: Appetizer
 lists:
   - Medical Medium
 ingredients:
@@ -113,7 +113,7 @@ nutrition:
     gl: 9
     giBand: low
     glBand: low
-    glBasis: meal
+    glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 30
   nutriScore:

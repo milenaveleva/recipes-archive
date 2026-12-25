@@ -9,7 +9,7 @@ source:
 author: Kifli Kukták
 servings: 4
 cuisine: International
-course: Appetizer
+course: Condiment
 lists:
   - Kifli favourites
 ingredients:

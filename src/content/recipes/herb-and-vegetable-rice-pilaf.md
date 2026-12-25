@@ -12,7 +12,7 @@ prepTime: PT20M
 cookTime: PT50M
 totalTime: PT1H10M
 cuisine: Indian
-course: Main Course
+course: Side Dish
 lists:
   - Monash FODMAP
 ingredients:
@@ -157,7 +157,7 @@ nutrition:
     gl: 41
     giBand: medium
     glBand: high
-    glBasis: meal
+    glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 89
   nutriScore:

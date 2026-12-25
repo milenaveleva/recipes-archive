@@ -11,7 +11,7 @@ prepTime: PT20M
 cookTime: PT30M
 totalTime: PT50M
 cuisine: Spanish
-course: Main Course
+course: Soup
 lists:
   - Kifli favourites
 ingredients:

@@ -11,7 +11,7 @@ prepTime: PT45M
 cookTime: PT15M
 totalTime: PT1H
 cuisine: German
-course: Snack
+course: Bread
 lists:
   - Kifli favourites
 ingredients:

@@ -13,7 +13,7 @@ prepTime: PT10M
 cookTime: PT15M
 totalTime: PT25M
 cuisine: International
-course: Side Dish
+course: Sauce
 lists:
   - Nisha Melvani
 ingredients:

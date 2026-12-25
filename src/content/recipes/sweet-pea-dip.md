@@ -10,7 +10,7 @@ servings: 2
 prepTime: PT10M
 totalTime: PT10M
 cuisine: American
-course: Appetizer
+course: Sauce
 lists:
   - Medical Medium
 ingredients:

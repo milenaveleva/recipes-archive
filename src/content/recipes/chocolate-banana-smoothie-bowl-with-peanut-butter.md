@@ -12,7 +12,7 @@ prepTime: PT5M
 cookTime: PT5M
 totalTime: PT10M
 cuisine: International
-course: Main Course
+course: Dessert
 lists:
   - Kifli favourites
 ingredients:
@@ -86,7 +86,7 @@ nutrition:
     gl: 48
     giBand: low
     glBand: high
-    glBasis: meal
+    glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 93
   nutriScore:

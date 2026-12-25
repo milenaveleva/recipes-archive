@@ -10,7 +10,7 @@ servings: 6
 cookTime: PT50M
 totalTime: PT50M
 cuisine: Hungarian
-course: Main Course
+course: Soup
 lists:
   - Medical Medium
 ingredients:

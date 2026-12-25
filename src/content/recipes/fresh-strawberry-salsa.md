@@ -11,7 +11,7 @@ servings: 8
 prepTime: PT5M
 totalTime: PT5M
 cuisine: Mexican
-course: Condiment
+course: Sauce
 lists:
   - FODMAP Everyday
 ingredients:

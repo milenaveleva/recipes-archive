@@ -10,7 +10,7 @@ servings: 16
 prepTime: PT15M
 totalTime: PT15M
 cuisine: International
-course: Snack
+course: Dessert
 lists:
   - Kifli favourites
 ingredients:

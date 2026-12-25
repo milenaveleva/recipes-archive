@@ -11,7 +11,7 @@ prepTime: PT25M
 cookTime: PT25M
 totalTime: PT50M
 cuisine: American
-course: Main Course
+course: Bread
 lists:
   - Medical Medium
 ingredients:
@@ -140,7 +140,7 @@ nutrition:
     gl: 57
     giBand: medium
     glBand: high
-    glBasis: meal
+    glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 37
   nutriScore:

@@ -11,7 +11,7 @@ prepTime: PT25M
 cookTime: PT30M
 totalTime: PT55M
 cuisine: Brazilian
-course: Side Dish
+course: Bread
 lists:
   - Medical Medium
 ingredients:

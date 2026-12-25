@@ -11,7 +11,7 @@ servings: 4
 prepTime: PT15M
 totalTime: PT15M
 cuisine: Mediterranean
-course: Main Course
+course: Appetizer
 lists:
   - Kifli favourites
 ingredients:
@@ -108,8 +108,8 @@ nutrition:
     gi: 53
     gl: 12
     giBand: low
-    glBand: low
-    glBasis: meal
+    glBand: medium
+    glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 95
   nutriScore:

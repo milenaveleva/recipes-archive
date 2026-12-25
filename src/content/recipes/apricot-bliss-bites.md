@@ -10,7 +10,7 @@ servings: 6
 prepTime: PT20M
 totalTime: PT20M
 cuisine: American
-course: Snack
+course: Dessert
 lists:
   - Medical Medium
 ingredients:

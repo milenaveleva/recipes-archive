@@ -12,7 +12,7 @@ servings: 8
 prepTime: PT5M
 totalTime: PT5M
 cuisine: International
-course: Condiment
+course: Sauce
 lists:
   - Nisha Melvani
 ingredients:

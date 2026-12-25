@@ -10,7 +10,7 @@ servings: 4
 prepTime: PT5M
 totalTime: PT5M
 cuisine: Italian
-course: Side Dish
+course: Condiment
 lists:
   - Desiree Nielsen
 ingredients:

@@ -12,7 +12,7 @@ prepTime: PT10M
 cookTime: PT2H
 totalTime: PT2H10M
 cuisine: International
-course: Snack
+course: Dessert
 lists:
   - Kifli favourites
 ingredients:

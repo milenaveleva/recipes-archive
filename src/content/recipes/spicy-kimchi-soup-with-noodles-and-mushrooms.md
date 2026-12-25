@@ -12,7 +12,7 @@ prepTime: PT25M
 cookTime: PT20M
 totalTime: PT45M
 cuisine: Korean
-course: Main Course
+course: Soup
 lists:
   - Kifli favourites
 ingredients:

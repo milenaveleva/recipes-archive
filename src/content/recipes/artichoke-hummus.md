@@ -12,7 +12,7 @@ servings: 4
 prepTime: PT5M
 totalTime: PT5M
 cuisine: Mediterranean
-course: Appetizer
+course: Sauce
 lists:
   - Nisha Melvani
 ingredients:

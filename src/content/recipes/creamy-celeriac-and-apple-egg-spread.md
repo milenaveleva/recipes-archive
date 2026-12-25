@@ -12,7 +12,7 @@ prepTime: PT15M
 cookTime: PT10M
 totalTime: PT25M
 cuisine: Hungarian
-course: Appetizer
+course: Condiment
 lists:
   - Kifli favourites
 ingredients:

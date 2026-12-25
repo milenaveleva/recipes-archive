@@ -12,7 +12,7 @@ prepTime: PT15M
 cookTime: PT45M
 totalTime: PT1H
 cuisine: French
-course: Main Course
+course: Soup
 lists:
   - FODMAP Everyday
 ingredients:

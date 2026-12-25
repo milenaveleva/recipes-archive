@@ -7,7 +7,7 @@ source:
 author: Tímea Ďurovičová - @receptekamultbol
 servings: 20
 cuisine: International
-course: Snack
+course: Dessert
 lists:
   - Kifli favourites
 ingredients:

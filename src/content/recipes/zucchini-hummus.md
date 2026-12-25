@@ -12,7 +12,7 @@ prepTime: PT10M
 cookTime: PT40M
 totalTime: PT50M
 cuisine: Middle Eastern
-course: Appetizer
+course: Sauce
 lists:
   - Kifli favourites
 ingredients:

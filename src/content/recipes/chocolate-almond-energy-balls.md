@@ -10,7 +10,7 @@ servings: 15
 prepTime: PT10M
 totalTime: PT10M
 cuisine: American
-course: Snack
+course: Dessert
 lists:
   - Desiree Nielsen
 ingredients:

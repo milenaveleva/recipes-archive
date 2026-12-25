@@ -11,7 +11,7 @@ servings: 20
 prepTime: PT10M
 totalTime: PT10M
 cuisine: International
-course: Sauce
+course: Condiment
 lists:
   - Kifli favourites
 ingredients:

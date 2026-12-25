@@ -8,7 +8,7 @@ source:
   url: https://www.medicalmedium.com/blog/arugula-nectarine-salad
 servings: 2
 cuisine: American
-course: Main Course
+course: Appetizer
 lists:
   - Medical Medium
 ingredients:
@@ -95,7 +95,7 @@ nutrition:
     gl: 8
     giBand: low
     glBand: low
-    glBasis: meal
+    glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 72
   nutriScore:

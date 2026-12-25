@@ -11,7 +11,7 @@ prepTime: PT10M
 cookTime: PT20M
 totalTime: PT30M
 cuisine: Greek
-course: Appetizer
+course: Sauce
 lists:
   - Kifli favourites
 ingredients:

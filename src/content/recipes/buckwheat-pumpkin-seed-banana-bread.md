@@ -13,7 +13,7 @@ prepTime: PT10M
 cookTime: PT50M
 totalTime: PT1H
 cuisine: American
-course: Bread
+course: Dessert
 lists:
   - Nisha Melvani
 ingredients:

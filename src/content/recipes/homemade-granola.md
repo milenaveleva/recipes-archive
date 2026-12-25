@@ -13,7 +13,7 @@ prepTime: PT10M
 cookTime: PT25M
 totalTime: PT35M
 cuisine: American
-course: Snack
+course: Dessert
 ingredients:
   - raw: 180 g rolled oats
     quantity: 180

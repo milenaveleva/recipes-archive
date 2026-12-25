@@ -11,7 +11,7 @@ prepTime: PT10M
 cookTime: PT40M
 totalTime: PT50M
 cuisine: American
-course: Snack
+course: Dessert
 lists:
   - Desiree Nielsen
 ingredients:

@@ -12,7 +12,7 @@ prepTime: PT10M
 cookTime: PT1H
 totalTime: PT1H10M
 cuisine: Middle Eastern
-course: Appetizer
+course: Sauce
 lists:
   - FODMAP Everyday
 ingredients:

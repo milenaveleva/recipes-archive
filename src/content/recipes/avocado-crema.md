@@ -12,7 +12,7 @@ servings: 6
 prepTime: PT3M
 totalTime: PT3M
 cuisine: Mexican
-course: Condiment
+course: Sauce
 lists:
   - Nisha Melvani
 ingredients:

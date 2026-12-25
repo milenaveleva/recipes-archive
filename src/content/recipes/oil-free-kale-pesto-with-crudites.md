@@ -10,7 +10,7 @@ servings: 4
 prepTime: PT15M
 totalTime: PT15M
 cuisine: Italian
-course: Appetizer
+course: Sauce
 lists:
   - Medical Medium
 ingredients:

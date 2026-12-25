@@ -11,7 +11,7 @@ prepTime: PT10M
 cookTime: PT3H
 totalTime: PT3H10M
 cuisine: American
-course: Snack
+course: Dessert
 lists:
   - Medical Medium
 ingredients:

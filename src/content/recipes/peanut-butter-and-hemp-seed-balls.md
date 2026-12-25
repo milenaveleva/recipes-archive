@@ -11,7 +11,7 @@ servings: 12
 prepTime: PT10M
 totalTime: PT10M
 cuisine: Australian
-course: Snack
+course: Dessert
 lists:
   - Monash FODMAP
 ingredients:

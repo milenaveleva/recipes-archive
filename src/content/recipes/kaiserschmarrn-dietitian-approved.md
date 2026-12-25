@@ -12,7 +12,7 @@ prepTime: PT10M
 cookTime: PT10M
 totalTime: PT20M
 cuisine: Austrian
-course: Main Course
+course: Dessert
 lists:
   - Kifli favourites
 ingredients:
@@ -100,8 +100,8 @@ nutrition:
     gi: 63
     gl: 20
     giBand: medium
-    glBand: medium
-    glBasis: meal
+    glBand: high
+    glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 94
   nutriScore:

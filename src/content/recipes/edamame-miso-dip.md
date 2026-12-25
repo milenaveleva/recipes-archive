@@ -11,7 +11,7 @@ prepTime: PT5M
 cookTime: PT5M
 totalTime: PT10M
 cuisine: Japanese
-course: Appetizer
+course: Sauce
 lists:
   - Desiree Nielsen
 ingredients:

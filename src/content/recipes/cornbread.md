@@ -12,7 +12,7 @@ prepTime: PT15M
 cookTime: PT30M
 totalTime: PT45M
 cuisine: American
-course: Side Dish
+course: Bread
 lists:
   - Monash FODMAP
 ingredients:

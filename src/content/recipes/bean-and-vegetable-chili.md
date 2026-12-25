@@ -10,7 +10,7 @@ servings: 3
 cookTime: PT1H30M
 totalTime: PT1H30M
 cuisine: Mexican
-course: Main Course
+course: Soup
 lists:
   - Medical Medium
 ingredients:

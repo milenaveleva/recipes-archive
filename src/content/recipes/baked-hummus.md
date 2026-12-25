@@ -11,7 +11,7 @@ prepTime: PT10M
 cookTime: PT20M
 totalTime: PT30M
 cuisine: Middle Eastern
-course: Appetizer
+course: Sauce
 lists:
   - Medical Medium
 ingredients:

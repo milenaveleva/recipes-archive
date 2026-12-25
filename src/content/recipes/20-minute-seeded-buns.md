@@ -11,7 +11,7 @@ prepTime: PT15M
 cookTime: PT20M
 totalTime: PT35M
 cuisine: International
-course: Side Dish
+course: Bread
 lists:
   - Kifli favourites
 ingredients:

@@ -9,7 +9,7 @@ source:
 author: Kifli Kukták
 servings: 4
 cuisine: Mediterranean
-course: Appetizer
+course: Sauce
 lists:
   - Kifli favourites
 ingredients:

@@ -12,7 +12,7 @@ servings: 1
 prepTime: PT10M
 totalTime: PT10M
 cuisine: American
-course: Main Course
+course: Dessert
 lists:
   - Nisha Melvani
 ingredients:
@@ -114,8 +114,8 @@ nutrition:
     gi: 51
     gl: 32
     giBand: low
-    glBand: medium
-    glBasis: meal
+    glBand: high
+    glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 41
   nutriScore:

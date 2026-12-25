@@ -11,7 +11,7 @@ prepTime: PT15M
 cookTime: PT25M
 totalTime: PT40M
 cuisine: Indian
-course: Main Course
+course: Soup
 lists:
   - Medical Medium
 ingredients:

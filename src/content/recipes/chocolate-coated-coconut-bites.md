@@ -11,7 +11,7 @@ prepTime: PT35M
 cookTime: PT5M
 totalTime: PT40M
 cuisine: International
-course: Snack
+course: Dessert
 lists:
   - Kifli favourites
 ingredients:

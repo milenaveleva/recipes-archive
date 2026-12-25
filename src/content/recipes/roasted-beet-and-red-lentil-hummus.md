@@ -13,7 +13,7 @@ prepTime: PT10M
 cookTime: PT35M
 totalTime: PT45M
 cuisine: Middle Eastern
-course: Appetizer
+course: Sauce
 lists:
   - Nisha Melvani
 ingredients:

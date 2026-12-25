@@ -11,7 +11,7 @@ servings: 12
 prepTime: PT10M
 totalTime: PT10M
 cuisine: Middle Eastern
-course: Side Dish
+course: Condiment
 lists:
   - FODMAP Everyday
 ingredients:

@@ -11,7 +11,7 @@ servings: 6
 prepTime: PT15M
 totalTime: PT15M
 cuisine: International
-course: Appetizer
+course: Condiment
 lists:
   - Kifli favourites
 ingredients:

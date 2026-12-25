@@ -11,7 +11,7 @@ servings: 4
 prepTime: PT15M
 totalTime: PT15M
 cuisine: Mexican
-course: Side Dish
+course: Sauce
 lists:
   - Kifli favourites
 ingredients:
