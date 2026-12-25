@@ -48,7 +48,7 @@ ingredients:
     item: coriander
     note: fresh, chopped
     grams: 32
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 73 g salted roasted peanuts
@@ -110,16 +110,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 555
-    energyKj: 2321
-    protein_g: 18.6
+    energyKcal: 554
+    energyKj: 2318
+    protein_g: 18.5
     fat_g: 22
     satFat_g: 3.6
-    carbs_g: 79.4
+    carbs_g: 79.2
     fiber_g: 3
     sugar_g: 11.4
     sodium_mg: 778
-    availableCarb_g: 76.3
+    availableCarb_g: 76.2
   glycemic:
     gi: 50
     gl: 38
@@ -135,15 +135,15 @@ nutrition:
     version: "2023"
     coverage: 0.42
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
     score: 2
     band: poor
-    nrf: 13.1
-    nr: 29.8
+    nrf: 13
+    nr: 29.7
     lim: 16.7
     penalties:
       satFat: 3.2
@@ -152,7 +152,7 @@ nutrition:
     coverage: 0.42
     energySources:
       - name: "soba noodles"
-        pct: 48
+        pct: 49
       - name: "toasted sesame oil"
         pct: 22
       - name: "salted roasted peanuts"
@@ -161,20 +161,20 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 55
-    vitC: 33
     vitK: 33
+    vitC: 32
     magnesium: 31
     thiamin: 24
-    copper: 23
-    iron: 20
+    copper: 24
+    iron: 18
     pantothenicAcid: 17
     phosphorus: 17
     vitE: 16
     vitB6: 16
     zinc: 15
-    folate: 14
     niacin: 13
-    riboflavin: 12
+    folate: 13
+    riboflavin: 11
   processing:
     minimallyProcessedPct: 81.3
     ultraProcessedPct: 0

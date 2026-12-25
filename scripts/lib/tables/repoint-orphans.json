@@ -93,5 +93,21 @@
   "82007353": { "to": 2779248, "why": "Ciqual puffed multigrain cakes → Brown rice, puffed, organic" },
   "82004022": { "to": 89000209, "why": "Ciqual dehydrated potato flakes → Potatoflake" },
   "173947": { "to": 94632815, "why": "canned blackberry juice → Blackberry juice" },
-  "84002414": { "to": 173414, "why": "AFCD cheddar → Cheese, cheddar (Includes foods for USDA's Food Distribution Program)" }
+  "84002414": { "to": 173414, "why": "AFCD cheddar → Cheese, cheddar (Includes foods for USDA's Food Distribution Program)" },
+  "84001973": { "to": 84001971, "why": "Butter, plain, salted → its unsalted twin (salted butter is filtered out)" },
+  "173410": { "to": 84001971, "why": "Butter, salted → its unsalted twin (salted butter is filtered out)" },
+  "173411": { "to": 84001971, "why": "Butter, whipped, with salt → its unsalted twin (salted butter is filtered out)" },
+  "81014019": { "to": 84001971, "why": "Butter, cultured, salted → its unsalted twin (salted butter is filtered out)" },
+  "84001972": { "to": 84001971, "why": "Butter, plain, reduced salt → its unsalted twin (salted butter is filtered out)" },
+  "89000585": { "to": 84001971, "why": "Butter, high-sodium → its unsalted twin (salted butter is filtered out)" },
+  "89030610": { "to": 84001971, "why": "Butter, low-sodium → its unsalted twin (salted butter is filtered out)" },
+  "89031530": { "to": 84001971, "why": "Butter lactose-free (salted) → its unsalted twin (salted butter is filtered out)" },
+  "91000029": { "to": 84001971, "why": "Butter 80% fat (salted) → its unsalted twin (salted butter is filtered out)" },
+  "91000030": { "to": 84001971, "why": "Butter extra salted 80% fat → its unsalted twin (salted butter is filtered out)" },
+  "173581": { "to": 172344, "why": "Butter, light, stick, with salt → its unsalted twin (salted butter is filtered out)" },
+  "82016402": { "to": 82016400, "why": "Butter, 80% fat, half-salted → its unsalted twin (salted butter is filtered out)" },
+  "82016403": { "to": 82016400, "why": "Butter, 80% fat, salted → its unsalted twin (salted butter is filtered out)" },
+  "82016411": { "to": 82016410, "why": "Butter, 60-62% fat, light, half-salted → its unsalted twin (salted butter is filtered out)" },
+  "91005132": { "to": 82016410, "why": "Butter 60% fat (salted) → its unsalted twin (salted butter is filtered out)" },
+  "82016416": { "to": 82016415, "why": "Butter, light, 39-41% fat, half-salted → its unsalted twin (salted butter is filtered out)" }
 }

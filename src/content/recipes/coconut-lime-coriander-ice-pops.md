@@ -38,7 +38,7 @@ ingredients:
     item: coriander
     note: fresh
     grams: 4
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 65 g honey
@@ -103,7 +103,7 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -23.9
+    nrf: -24
     nr: 24.3
     lim: 48.3
     penalties:
@@ -129,27 +129,24 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.098
+    load: 2.91
     ratios:
       oligos: 0.17
       fructose: 2.825
-      polyols: 0.188
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.041
       gos_g: 0.007
       excessFructose_g: 0.424
       lactose_g: 0
-      sorbitol_g: 0.038
+      sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Atkinson 2021 GI tables

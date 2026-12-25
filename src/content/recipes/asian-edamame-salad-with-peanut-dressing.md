@@ -62,7 +62,7 @@ ingredients:
     item: coriander leaves
     note: fresh
     grams: 10
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 43 g peanut butter
@@ -110,16 +110,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 375
-    energyKj: 1569
+    energyKcal: 374
+    energyKj: 1567
     protein_g: 18.8
     fat_g: 24.3
     satFat_g: 4.5
-    carbs_g: 27.5
+    carbs_g: 27.4
     fiber_g: 8.1
     sugar_g: 12.8
     sodium_mg: 213
-    availableCarb_g: 19.3
+    availableCarb_g: 19.2
   glycemic:
     gi: 29
     gl: 5
@@ -141,8 +141,8 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 49.2
-    nr: 59.9
+    nrf: 49.1
+    nr: 59.8
     lim: 10.7
     penalties:
       satFat: 6
@@ -161,18 +161,18 @@ nutrition:
   micronutrients:
     vitK: 61
     manganese: 58
-    folate: 51
+    folate: 50
     vitC: 47
-    copper: 42
+    copper: 43
     magnesium: 32
     riboflavin: 25
-    niacin: 24
-    vitE: 22
+    niacin: 25
+    vitE: 23
     vitB6: 21
     pantothenicAcid: 19
-    iron: 19
     phosphorus: 19
     potassium: 19
+    iron: 18
     thiamin: 17
     zinc: 17
     choline: 13
@@ -188,7 +188,7 @@ nutrition:
     lowFodmap: false
     load: 5.075
     ratios:
-      oligos: 1.84
+      oligos: 1.839
       fructose: 3.797
       polyols: 0.359
       lactose: 0
@@ -205,7 +205,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)

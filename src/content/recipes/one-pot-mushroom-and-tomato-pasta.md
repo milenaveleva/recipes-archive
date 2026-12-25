@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: tomato purée
     grams: 100
-    fdcId: 92006080
+    fdcId: 82020170
     matchConfidence: high
     cooking: boiled
   - raw: 320 g whole-wheat pasta, dry
@@ -121,24 +121,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 408
-    energyKj: 1708
-    protein_g: 15.8
+    energyKcal: 399
+    energyKj: 1670
+    protein_g: 15
     fat_g: 9.8
     satFat_g: 1.4
-    carbs_g: 71.7
-    fiber_g: 11.1
-    sugar_g: 10.4
-    sodium_mg: 710
-    availableCarb_g: 60.6
+    carbs_g: 70.1
+    fiber_g: 11
+    sugar_g: 7.6
+    sodium_mg: 652
+    availableCarb_g: 59.1
   glycemic:
-    gi: 48
-    gl: 29
+    gi: 46
+    gl: 27
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 87
   nutriScore:
     grade: A
     points: 0
@@ -153,44 +153,42 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 50
-    nr: 59.7
-    lim: 9.7
+    nrf: 46.9
+    nr: 55.9
+    lim: 9
     penalties:
-      satFat: 1.7
-      freeSugar: 0.4
-      sodium: 7.6
-    coverage: 0.95
+      satFat: 1.8
+      freeSugar: 0.1
+      sodium: 7.1
+    coverage: 1
     energySources:
       - name: "whole-wheat pasta"
-        pct: 69
+        pct: 71
       - name: "extra virgin olive oil"
         pct: 15
-      - name: "tomato purée"
-        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 137
-    manganese: 127
+    vitK: 138
+    manganese: 129
     selenium: 123
-    copper: 65
-    vitC: 42
-    niacin: 40
-    magnesium: 36
-    riboflavin: 29
+    copper: 69
+    niacin: 42
+    magnesium: 34
+    vitC: 32
+    riboflavin: 30
+    vitB6: 30
+    thiamin: 29
     zinc: 28
-    thiamin: 27
-    vitB6: 27
-    folate: 26
-    iron: 26
+    folate: 27
     phosphorus: 26
-    vitA: 23
-    pantothenicAcid: 22
-    potassium: 22
-    vitE: 16
+    pantothenicAcid: 23
+    iron: 21
+    vitA: 20
+    vitE: 20
+    potassium: 20
   processing:
-    minimallyProcessedPct: 100
+    minimallyProcessedPct: 97
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -198,16 +196,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.096
+    load: 7.742
     ratios:
-      oligos: 5.606
-      fructose: 4.579
+      oligos: 5.591
+      fructose: 2.59
       polyols: 1.714
       lactose: 0
     perServing:
-      fructan_g: 1.115
+      fructan_g: 1.112
       gos_g: 0.062
-      excessFructose_g: 0.687
+      excessFructose_g: 0.388
       lactose_g: 0
       sorbitol_g: 0.018
       mannitol_g: 0.325
@@ -220,7 +218,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

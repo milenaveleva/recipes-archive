@@ -62,7 +62,7 @@ ingredients:
     item: coriander
     note: fresh
     grams: 10
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 50 ml sunflower oil, for frying
@@ -135,11 +135,11 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 535
-    energyKj: 2238
+    energyKj: 2237
     protein_g: 13.2
     fat_g: 35.8
     satFat_g: 5.4
-    carbs_g: 47.3
+    carbs_g: 47.2
     fiber_g: 8.3
     sugar_g: 15.6
     sodium_mg: 70
@@ -186,7 +186,7 @@ nutrition:
   micronutrients:
     vitA: 142
     vitC: 68
-    copper: 61
+    copper: 62
     vitE: 53
     vitB6: 51
     manganese: 42
@@ -199,9 +199,9 @@ nutrition:
     phosphorus: 22
     folate: 20
     riboflavin: 19
-    iron: 17
     vitB12: 16
     calcium: 16
+    iron: 16
     selenium: 16
     zinc: 13
   processing:
@@ -213,16 +213,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 24.358
+    load: 24.374
     ratios:
       oligos: 11.207
-      fructose: 1.968
+      fructose: 1.985
       polyols: 16.134
       lactose: 1.304
     perServing:
       fructan_g: 1.461
       gos_g: 1.206
-      excessFructose_g: 0.295
+      excessFructose_g: 0.298
       lactose_g: 1.304
       sorbitol_g: 0.008
       mannitol_g: 3.219
@@ -231,7 +231,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

@@ -52,7 +52,7 @@ ingredients:
     item: coriander
     note: fresh
     grams: 10
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 3 cloves garlic
@@ -96,16 +96,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 326
-    energyKj: 1362
-    protein_g: 5.9
+    energyKcal: 325
+    energyKj: 1360
+    protein_g: 5.8
     fat_g: 14
     satFat_g: 1.5
-    carbs_g: 46.6
+    carbs_g: 46.5
     fiber_g: 6
     sugar_g: 2.5
     sodium_mg: 97
-    availableCarb_g: 40.6
+    availableCarb_g: 40.5
   glycemic:
     gi: 77
     gl: 31
@@ -121,7 +121,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
@@ -148,16 +148,16 @@ nutrition:
     vitC: 58
     vitB6: 47
     vitE: 40
-    copper: 34
+    copper: 35
     potassium: 25
     manganese: 22
     niacin: 17
     thiamin: 16
     pantothenicAcid: 15
-    iron: 15
     magnesium: 15
-    folate: 13
+    iron: 14
     phosphorus: 13
+    folate: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -167,16 +167,16 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.136
+    load: 4.145
     ratios:
       oligos: 4.051
-      fructose: 0.154
+      fructose: 0.173
       polyols: 0.015
       lactose: 0
     perServing:
       fructan_g: 0.794
       gos_g: 0.016
-      excessFructose_g: 0.023
+      excessFructose_g: 0.026
       lactose_g: 0
       sorbitol_g: 0.003
       mannitol_g: 0

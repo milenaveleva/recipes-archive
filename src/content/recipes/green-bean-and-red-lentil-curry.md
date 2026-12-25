@@ -147,7 +147,7 @@ ingredients:
     item: coriander leaves
     note: fresh
     grams: 10
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 30 ml lime juice (from 1 lime)
@@ -163,13 +163,13 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 678
-    energyKj: 2836
+    energyKcal: 677
+    energyKj: 2835
     protein_g: 23.5
     fat_g: 19.7
     satFat_g: 9.4
     carbs_g: 109.1
-    fiber_g: 12.8
+    fiber_g: 12.7
     sugar_g: 10.1
     sodium_mg: 776
     availableCarb_g: 96.3
@@ -222,10 +222,10 @@ nutrition:
     vitK: 39
     phosphorus: 38
     zinc: 35
-    vitB6: 31
+    vitB6: 32
     selenium: 28
     pantothenicAcid: 26
-    folate: 26
+    folate: 25
     vitC: 24
     vitE: 22
     potassium: 22
@@ -239,18 +239,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.103
+    load: 11.007
     ratios:
-      oligos: 9.608
+      oligos: 9.607
       fructose: 2.402
-      polyols: 0.59
+      polyols: 0.398
       lactose: 0
     perServing:
       fructan_g: 1.625
       gos_g: 0.57
       excessFructose_g: 0.36
       lactose_g: 0
-      sorbitol_g: 0.172
+      sorbitol_g: 0.096
       mannitol_g: 0.064
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

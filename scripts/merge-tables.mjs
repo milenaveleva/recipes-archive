@@ -26,6 +26,11 @@
  * uncertain by the naming review, and same-name foods of a different form, stay separate foods and
  * are written to conflicts.json.
  *
+ * Reviewed same-food folds (scripts/lib/tables/merge-overrides.json) then join foods that are one
+ * food in one form but that the identity key or the values test keeps apart (another wording,
+ * another sample): the food holding a listed record folds into the food holding its `into` record,
+ * which keeps its own values and gains the folded fdcIds as aliases.
+ *
  *   node scripts/merge-tables.mjs --out <dir>   # writes <dir>/merged.json, conflicts.json, contested.json
  *
  * Progress and the summary go to stderr.
@@ -262,6 +267,28 @@ for (const [k, group] of byKey) {
   }
 }
 log(`→ ${resolvedFoods.length} same-name foods with different values resolved into one food each`);
+// Reviewed same-food folds (scripts/lib/tables/merge-overrides.json): one food in one form that the
+// identity key or the values test keeps apart, another wording or another sample of it. The food
+// holding a listed record folds into the food holding its `into` record, which keeps its own values
+// (the reviewed choice of the one record) and gains the folded fdcIds as aliases.
+const OVERRIDES = JSON.parse(readFileSync(`${HERE}lib/tables/merge-overrides.json`, 'utf8'));
+const foldedInto = new Map();
+const liveFood = (m) => (foldedInto.has(m) ? liveFood(foldedInto.get(m)) : m);
+let overrideFolds = 0;
+for (const [from, { into }] of Object.entries(OVERRIDES.fold)) {
+  const holder = (t) => merged.find((m) => m.members.includes(t));
+  const a = holder(from);
+  const b = holder(into);
+  if (!a || !b) throw new Error(`merge-overrides.json: ${a ? into : from} is no kept food`);
+  if (a === b) continue;
+  if (a.source === 'CUSTOM') throw new Error(`merge-overrides.json: ${from} sits in custom record ${a.fdcId}, which always leads its group`);
+  b.aliases.push(a.fdcId, ...a.aliases);
+  b.members.push(...a.members);
+  merged.splice(merged.indexOf(a), 1);
+  foldedInto.set(a, b);
+  overrideFolds++;
+}
+log(`→ ${overrideFolds} same-food folds from merge-overrides.json`);
 // A food whose lead is a copy from another table is folded into the measured food carrying the
 // same core values (the copy keeps the original's numbers under its own wording) when the two names
 // share an identity word beyond the generic ones: every refined oil or fat reads 900 kcal and 100 g
@@ -279,7 +306,7 @@ const addMeasured = (values, record, food) => {
 for (const m of merged) if (!notMeasured(leadOf.get(`${m.source}:${m.code}`)) && m.per100g.protein_g != null) addMeasured(m.per100g, m, m);
 // A resolved food also stands for each of its same-name clusters' published values.
 for (const { food, clusters } of resolvedFoods) {
-  for (const c of clusters) if (!notMeasured(leadOf.get(`${c.source}:${c.code}`)) && c.per100g.protein_g != null) addMeasured(c.per100g, c, food);
+  for (const c of clusters) if (!notMeasured(leadOf.get(`${c.source}:${c.code}`)) && c.per100g.protein_g != null) addMeasured(c.per100g, c, liveFood(food));
 }
 const shared = (a, b) => [...a].filter((w) => b.has(w)).length;
 // Among originals with the same core values, the copy's sodium, sugars, fibre and saturated fat
@@ -334,6 +361,14 @@ log(`→ ${contested.length} resolved foods still contested (a core nutrient's C
 log(`→ ${offProximates.length} resolved foods whose water + protein + fat + carbs is off 100 g by more than 5 g:`);
 for (const m of offProximates) log(`    ${m.name} (${m.fdcId}): ${m.proximates_g} g`);
 
+// A conflict lists the separate foods a same-name group became; options folded into one food since
+// (a reviewed fold, a copy) are one option.
+const homeOf = new Map(merged.flatMap((m) => m.members.map((t) => [t, m.fdcId])));
+for (let i = conflicts.length - 1; i >= 0; i--) {
+  const seenHome = new Set();
+  conflicts[i].options = conflicts[i].options.filter((o) => { const h = homeOf.get(o.lead) ?? o.lead; return !seenHome.has(h) && seenHome.add(h); });
+  if (conflicts[i].options.length < 2) conflicts.splice(i, 1);
+}
 for (const m of merged.filter((x) => x.uncertainName)) conflicts.push({ key: key(m.name, m.category), kind: 'uncertain name', options: [{ lead: `${m.source}:${m.code}`, name: m.name, members: m.members, per100g: m.per100g, note: m.uncertainName }] });
 
 mkdirSync(outDir, { recursive: true });

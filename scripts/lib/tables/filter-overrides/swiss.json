@@ -170,5 +170,9 @@
   "CH-SWISS:99": {
     "keep": false,
     "reason": "flavoured yogurt"
+  },
+  "CH-SWISS:14297": {
+    "keep": false,
+    "reason": "salted butter: the recipes use unsalted butter only"
   }
 }

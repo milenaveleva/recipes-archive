@@ -137,13 +137,13 @@ ingredients:
     item: coriander leaves
     note: fresh, to garnish
     grams: 10
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 344
-    energyKj: 1438
+    energyKcal: 343
+    energyKj: 1437
     protein_g: 8.5
     fat_g: 8.4
     satFat_g: 1.5
@@ -174,13 +174,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 5.3
-    nr: 19.4
+    nrf: 5.2
+    nr: 19.3
     lim: 14.1
     penalties:
       satFat: 2.2
       freeSugar: 1.8
-      sodium: 10.1
+      sodium: 10.2
     coverage: 1
     energySources:
       - name: "brown-rice cakes"
@@ -196,7 +196,8 @@ nutrition:
     riboflavin: 17
     selenium: 14
     vitB12: 13
-    iron: 11
+    pantothenicAcid: 10
+    iron: 10
   processing:
     minimallyProcessedPct: 92.9
     ultraProcessedPct: 0
@@ -206,15 +207,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.74
+    load: 9.766
     ratios:
-      oligos: 9.103
+      oligos: 9.129
       fructose: 1.27
       polyols: 0.005
       lactose: 0
     perServing:
-      fructan_g: 1.755
-      gos_g: 0.084
+      fructan_g: 1.758
+      gos_g: 0.086
       excessFructose_g: 0.19
       lactose_g: 0
       sorbitol_g: 0.001
@@ -226,7 +227,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

@@ -201,7 +201,7 @@ nutrition:
     perServing:
       fructan_g: 0.867
       gos_g: 0.038
-      excessFructose_g: 0.07
+      excessFructose_g: 0.071
       lactose_g: 0.014
       sorbitol_g: 0.159
       mannitol_g: 0

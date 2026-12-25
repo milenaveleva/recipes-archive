@@ -76,7 +76,7 @@ ingredients:
     item: coriander
     note: fresh, chopped
     grams: 25
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 55 ml lemon juice
@@ -125,16 +125,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 366
-    energyKj: 1531
-    protein_g: 13.3
+    energyKcal: 365
+    energyKj: 1529
+    protein_g: 13.2
     fat_g: 7.5
     satFat_g: 1
-    carbs_g: 66
+    carbs_g: 65.9
     fiber_g: 8.5
     sugar_g: 9.9
     sodium_mg: 637
-    availableCarb_g: 56.9
+    availableCarb_g: 56.8
   glycemic:
     gi: 48
     gl: 27
@@ -168,26 +168,26 @@ nutrition:
     energySources:
       - name: "tri-colour quinoa"
         pct: 78
-      - name: "carrot"
-        pct: 5
       - name: "sesame oil"
+        pct: 6
+      - name: "carrot"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 105
     manganese: 84
-    copper: 61
-    vitA: 56
+    copper: 62
+    vitA: 57
     magnesium: 46
     vitB6: 41
-    folate: 41
+    folate: 40
     vitK: 32
     phosphorus: 32
     riboflavin: 30
-    thiamin: 28
+    thiamin: 27
     zinc: 27
-    iron: 26
+    iron: 25
     vitE: 23
     potassium: 21
     pantothenicAcid: 20
@@ -203,16 +203,16 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.639
+    load: 3.837
     ratios:
-      oligos: 2.988
-      fructose: 0.61
+      oligos: 3.122
+      fructose: 0.737
       polyols: 0.694
       lactose: 0
     perServing:
-      fructan_g: 0.472
-      gos_g: 0.237
-      excessFructose_g: 0.091
+      fructan_g: 0.475
+      gos_g: 0.261
+      excessFructose_g: 0.11
       lactose_g: 0
       sorbitol_g: 0.049
       mannitol_g: 0.228
@@ -222,7 +222,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database

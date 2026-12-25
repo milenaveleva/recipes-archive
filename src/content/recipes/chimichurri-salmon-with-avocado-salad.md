@@ -29,7 +29,7 @@ ingredients:
     item: coriander
     note: fresh
     grams: 15
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 2 cloves garlic, crushed
@@ -137,15 +137,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 898
-    energyKj: 3759
-    protein_g: 45.5
+    energyKj: 3756
+    protein_g: 45.4
     fat_g: 73.3
     satFat_g: 13.3
-    carbs_g: 15.8
+    carbs_g: 15.7
     fiber_g: 7.1
     sugar_g: 5.5
     sodium_mg: 1298
-    availableCarb_g: 8.7
+    availableCarb_g: 8.6
   glycemic:
     gi: 15
     gl: 1
@@ -161,14 +161,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
     score: 5
     band: moderate
-    nrf: 32.2
+    nrf: 32.1
     nr: 45.9
     lim: 13.7
     penalties:
@@ -195,17 +195,17 @@ nutrition:
     vitE: 83
     vitC: 82
     pantothenicAcid: 82
-    folate: 54
+    folate: 52
     phosphorus: 48
-    copper: 44
+    copper: 45
     thiamin: 43
     riboflavin: 40
     potassium: 37
     choline: 33
-    vitA: 30
+    vitA: 31
     magnesium: 30
     manganese: 29
-    iron: 23
+    iron: 21
     zinc: 17
     calcium: 12
   processing:
@@ -221,7 +221,7 @@ nutrition:
     ratios:
       oligos: 2.988
       fructose: 2.059
-      polyols: 0.166
+      polyols: 0.165
       lactose: 0
     perServing:
       fructan_g: 0.541

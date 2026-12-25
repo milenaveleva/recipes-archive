@@ -88,7 +88,7 @@ ingredients:
     item: coriander
     note: fresh, roughly chopped
     grams: 5
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
 nutrition:
@@ -154,10 +154,10 @@ nutrition:
     rating: 2
     band: low
     lowFodmap: true
-    load: 0.614
+    load: 0.615
     ratios:
       oligos: 0.227
-      fructose: 0.017
+      fructose: 0.019
       polyols: 0.483
       lactose: 0
     perServing:
@@ -172,7 +172,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database

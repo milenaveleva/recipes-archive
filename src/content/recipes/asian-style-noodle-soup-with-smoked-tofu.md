@@ -56,7 +56,7 @@ ingredients:
     unit: g
     item: dried mushrooms
     grams: 10
-    fdcId: 81008013
+    fdcId: 168436
     matchConfidence: high
     cooking: boiled
   - raw: 500 ml vegetable broth
@@ -86,7 +86,7 @@ ingredients:
     item: coriander
     note: fresh
     grams: 5
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp extra virgin olive oil
@@ -101,19 +101,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 509
-    energyKj: 2129
-    protein_g: 20.7
-    fat_g: 23.6
+    energyKcal: 511
+    energyKj: 2136
+    protein_g: 20.1
+    fat_g: 23.5
     satFat_g: 3.4
-    carbs_g: 57.4
-    fiber_g: 5.8
-    sugar_g: 4.4
+    carbs_g: 58
+    fiber_g: 4
+    sugar_g: 3.9
     sodium_mg: 982
-    availableCarb_g: 51.6
+    availableCarb_g: 53.7
   glycemic:
-    gi: 49
-    gl: 25
+    gi: 50
+    gl: 27
     giBand: low
     glBand: medium
     glBasis: meal
@@ -132,8 +132,8 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.4
-    nr: 40.3
+    nrf: 26.5
+    nr: 38.4
     lim: 11.9
     penalties:
       satFat: 3.3
@@ -150,17 +150,17 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    magnesium: 47
-    manganese: 46
+    copper: 58
+    manganese: 49
+    magnesium: 48
     vitA: 32
-    copper: 31
     vitK: 28
+    pantothenicAcid: 24
     vitE: 20
-    iron: 18
-    phosphorus: 15
-    zinc: 13
-    vitC: 10
-    potassium: 10
+    iron: 17
+    phosphorus: 16
+    zinc: 16
+    riboflavin: 10
   processing:
     minimallyProcessedPct: 71.4
     ultraProcessedPct: 0
@@ -170,15 +170,15 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.331
+    load: 3.374
     ratios:
-      oligos: 2.852
+      oligos: 2.897
       fructose: 0
-      polyols: 0.957
+      polyols: 0.954
       lactose: 0
     perServing:
-      fructan_g: 0.453
-      gos_g: 0.183
+      fructan_g: 0.461
+      gos_g: 0.184
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0.017
@@ -189,11 +189,9 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

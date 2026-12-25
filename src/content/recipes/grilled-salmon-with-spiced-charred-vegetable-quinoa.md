@@ -138,7 +138,7 @@ ingredients:
     item: coriander
     note: fresh, chopped
     grams: 16
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 16 g chives, fresh, chopped
@@ -184,16 +184,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 873
-    energyKj: 3651
-    protein_g: 44.5
+    energyKcal: 872
+    energyKj: 3648
+    protein_g: 44.4
     fat_g: 47
     satFat_g: 8.1
-    carbs_g: 74.1
+    carbs_g: 74
     fiber_g: 11.9
     sugar_g: 9.2
     sodium_mg: 642
-    availableCarb_g: 62.1
+    availableCarb_g: 62
   glycemic:
     gi: 42
     gl: 26
@@ -234,28 +234,27 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 156
+    manganese: 155
     vitB12: 151
     vitC: 144
     niacin: 97
     vitB6: 87
-    copper: 75
+    copper: 77
+    vitE: 69
     selenium: 69
-    vitE: 68
     vitD: 66
     pantothenicAcid: 65
-    folate: 62
     phosphorus: 62
     vitK: 61
+    folate: 60
     magnesium: 58
-    thiamin: 57
     riboflavin: 57
-    iron: 39
+    thiamin: 56
     potassium: 38
+    iron: 37
     zinc: 33
-    choline: 24
-    vitA: 16
-    calcium: 10
+    choline: 25
+    vitA: 17
   processing:
     minimallyProcessedPct: 99.3
     ultraProcessedPct: 0
@@ -265,16 +264,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.618
+    load: 6.72
     ratios:
-      oligos: 5.344
-      fructose: 2.005
-      polyols: 0.544
+      oligos: 5.367
+      fructose: 2.164
+      polyols: 0.543
       lactose: 0
     perServing:
-      fructan_g: 1.062
-      gos_g: 0.074
-      excessFructose_g: 0.301
+      fructan_g: 1.065
+      gos_g: 0.075
+      excessFructose_g: 0.325
       lactose_g: 0
       sorbitol_g: 0.109
       mannitol_g: 0

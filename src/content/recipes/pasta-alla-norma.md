@@ -184,7 +184,7 @@ nutrition:
     load: 7.054
     ratios:
       oligos: 3.35
-      fructose: 4.502
+      fructose: 4.503
       polyols: 0.826
       lactose: 0.101
     perServing:

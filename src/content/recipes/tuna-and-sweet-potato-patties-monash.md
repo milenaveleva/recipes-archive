@@ -124,13 +124,13 @@ nutrition:
     sodium_mg: 616
     availableCarb_g: 45.3
   glycemic:
-    gi: 55
-    gl: 25
+    gi: 52
+    gl: 23
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 99
   nutriScore:
     grade: A
     points: 0
@@ -138,7 +138,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
@@ -192,14 +192,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.942
+    load: 8.966
     ratios:
-      oligos: 3.234
+      oligos: 3.284
       fructose: 0.08
       polyols: 7.233
       lactose: 0.023
     perServing:
-      fructan_g: 0.555
+      fructan_g: 0.565
       gos_g: 0.222
       excessFructose_g: 0.012
       lactose_g: 0.023

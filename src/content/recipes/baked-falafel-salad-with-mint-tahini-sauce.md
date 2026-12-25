@@ -241,7 +241,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
@@ -303,7 +303,7 @@ nutrition:
       gos_g: 1.578
       excessFructose_g: 0.494
       lactose_g: 0
-      sorbitol_g: 0.035
+      sorbitol_g: 0.034
       mannitol_g: 0.13
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

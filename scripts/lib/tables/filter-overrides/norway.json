@@ -394,5 +394,9 @@
   "NO-MVT:12.119": {
     "keep": false,
     "reason": "water by difference (100 g) and 0 kcal leave out the acetic acid; the USDA, CNF and Ciqual red wine vinegar records carry it"
+  },
+  "NO-MVT:08.005": {
+    "keep": false,
+    "reason": "salted butter: the recipes use unsalted butter only"
   }
 }

@@ -93,7 +93,7 @@ ingredients:
     item: coriander leaves
     note: fresh
     grams: 15
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 8 rice paper wrappers
@@ -166,12 +166,12 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 563
-    energyKj: 2354
+    energyKcal: 562
+    energyKj: 2353
     protein_g: 19
     fat_g: 31.3
     satFat_g: 5.5
-    carbs_g: 58.1
+    carbs_g: 58
     fiber_g: 4.7
     sugar_g: 11.3
     sodium_mg: 407
@@ -197,7 +197,7 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.9
+    nrf: 27.8
     nr: 37.4
     lim: 9.6
     penalties:
@@ -215,7 +215,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 59
+    manganese: 58
     copper: 41
     vitA: 31
     niacin: 30
@@ -228,12 +228,12 @@ nutrition:
     zinc: 20
     selenium: 19
     vitB6: 18
-    folate: 16
-    iron: 16
     thiamin: 15
+    folate: 15
+    iron: 15
     riboflavin: 14
     pantothenicAcid: 14
-    potassium: 12
+    potassium: 11
   processing:
     minimallyProcessedPct: 86.5
     ultraProcessedPct: 0
@@ -243,9 +243,9 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.311
+    load: 3.31
     ratios:
-      oligos: 1.569
+      oligos: 1.568
       fructose: 2.017
       polyols: 0.509
       lactose: 0
@@ -262,7 +262,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)

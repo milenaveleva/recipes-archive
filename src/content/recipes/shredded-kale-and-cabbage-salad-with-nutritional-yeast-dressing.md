@@ -49,7 +49,7 @@ ingredients:
     unit: g
     item: corn nuts
     grams: 60
-    fdcId: 96000060
+    fdcId: 88632539
     matchConfidence: medium
     cooking: raw
     proxyOk: true
@@ -122,27 +122,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 324
-    energyKj: 1355
-    protein_g: 9.1
+    energyKcal: 322
+    energyKj: 1349
+    protein_g: 9.4
     fat_g: 23.2
     satFat_g: 3
-    carbs_g: 22.8
-    fiber_g: 5
-    sugar_g: 6.2
-    sodium_mg: 366
-    availableCarb_g: 17.8
+    carbs_g: 23
+    fiber_g: 6.6
+    sugar_g: 5.9
+    sodium_mg: 361
+    availableCarb_g: 16.4
   glycemic:
-    gi: 48
-    gl: 9
+    gi: 47
+    gl: 8
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 16
+    measuredGiPct: 18
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -154,11 +154,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.9
-    nr: 53.3
+    nrf: 43.7
+    nr: 55.1
     lim: 11.3
     penalties:
-      satFat: 4.6
+      satFat: 4.7
       freeSugar: 1.8
       sodium: 4.9
     coverage: 1
@@ -168,7 +168,7 @@ nutrition:
       - name: "hemp hearts"
         pct: 17
       - name: "corn nuts"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -176,11 +176,11 @@ nutrition:
     thiamin: 65
     manganese: 56
     vitC: 48
-    magnesium: 28
+    magnesium: 29
     folate: 24
     copper: 24
     phosphorus: 22
-    vitE: 21
+    vitE: 20
     riboflavin: 16
     zinc: 16
     niacin: 15
@@ -197,16 +197,16 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.429
+    load: 2.467
     ratios:
-      oligos: 0.718
-      fructose: 1.772
+      oligos: 0.727
+      fructose: 1.805
       polyols: 0.295
       lactose: 0.007
     perServing:
       fructan_g: 0.1
-      gos_g: 0.108
-      excessFructose_g: 0.266
+      gos_g: 0.11
+      excessFructose_g: 0.271
       lactose_g: 0.007
       sorbitol_g: 0.059
       mannitol_g: 0
@@ -225,7 +225,6 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

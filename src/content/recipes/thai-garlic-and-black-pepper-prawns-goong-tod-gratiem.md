@@ -59,7 +59,7 @@ ingredients:
     item: coriander leaves
     note: fresh
     grams: 15
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 2 tsp black peppercorns
@@ -124,12 +124,12 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 689
-    energyKj: 2881
+    energyKcal: 688
+    energyKj: 2879
     protein_g: 43.5
     fat_g: 24.3
     satFat_g: 2.8
-    carbs_g: 76.6
+    carbs_g: 76.5
     fiber_g: 5.2
     sugar_g: 6.4
     sodium_mg: 939
@@ -156,11 +156,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.9
-    nr: 41.8
+    nrf: 32.8
+    nr: 41.7
     lim: 8.8
     penalties:
-      satFat: 2
+      satFat: 2.1
       freeSugar: 0.8
       sodium: 5.9
     coverage: 1
@@ -175,8 +175,8 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 135
-    copper: 117
-    vitE: 72
+    copper: 118
+    vitE: 73
     phosphorus: 54
     magnesium: 46
     vitK: 45
@@ -187,10 +187,9 @@ nutrition:
     selenium: 31
     pantothenicAcid: 24
     potassium: 22
-    iron: 18
+    iron: 16
     riboflavin: 14
     calcium: 13
-    folate: 10
   processing:
     minimallyProcessedPct: 98.6
     ultraProcessedPct: 0.7
@@ -200,15 +199,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.37
+    load: 15.374
     ratios:
-      oligos: 13.709
+      oligos: 13.713
       fructose: 2.571
       polyols: 0.75
       lactose: 0
     perServing:
       fructan_g: 2.658
-      gos_g: 0.109
+      gos_g: 0.11
       excessFructose_g: 0.386
       lactose_g: 0
       sorbitol_g: 0

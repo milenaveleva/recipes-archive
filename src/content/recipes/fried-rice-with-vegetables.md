@@ -102,7 +102,7 @@ ingredients:
     item: coriander
     note: fresh
     grams: 10
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp sesame seeds
@@ -142,13 +142,13 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 457
-    energyKj: 1912
+    energyKj: 1911
     protein_g: 13.5
     fat_g: 13.7
     satFat_g: 2.7
     carbs_g: 70.6
-    fiber_g: 5.5
-    sugar_g: 4.7
+    fiber_g: 5.4
+    sugar_g: 4.6
     sodium_mg: 1077
     availableCarb_g: 65.1
   glycemic:
@@ -219,15 +219,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.819
+    load: 13.768
     ratios:
-      oligos: 13.47
+      oligos: 13.42
       fructose: 0.326
       polyols: 0.372
       lactose: 0
     perServing:
-      fructan_g: 2.601
-      gos_g: 0.123
+      fructan_g: 2.59
+      gos_g: 0.124
       excessFructose_g: 0.049
       lactose_g: 0
       sorbitol_g: 0.014

@@ -68,7 +68,7 @@ ingredients:
     unit: g
     item: dried shiitake mushrooms
     grams: 80
-    fdcId: 81008013
+    fdcId: 168436
     matchConfidence: high
     cooking: fried
   - raw: 1 spring onion
@@ -153,75 +153,77 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 379
-    energyKj: 1587
-    protein_g: 19.6
-    fat_g: 16.4
-    satFat_g: 1.9
-    carbs_g: 45.6
-    fiber_g: 15.4
-    sugar_g: 4.3
+    energyKcal: 387
+    energyKj: 1619
+    protein_g: 17.3
+    fat_g: 16.1
+    satFat_g: 1.8
+    carbs_g: 48.2
+    fiber_g: 8.4
+    sugar_g: 2.5
     sodium_mg: 305
-    availableCarb_g: 30.2
+    availableCarb_g: 38.6
   glycemic:
-    gi: 62
-    gl: 19
+    gi: 68
+    gl: 26
     giBand: medium
-    glBand: medium
+    glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 62
   nutriScore:
     grade: A
-    points: -6
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
-    score: 7
-    band: high
-    nrf: 52
-    nr: 58
-    lim: 6
+    score: 6
+    band: moderate
+    nrf: 41.8
+    nr: 47.6
+    lim: 5.8
     penalties:
-      satFat: 2.5
+      satFat: 2.4
       freeSugar: 0
-      sodium: 3.5
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 37
+        pct: 36
       - name: "plain firm tofu"
         pct: 19
       - name: "rapeseed oil"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 90
-    copper: 42
-    selenium: 33
+    copper: 157
+    manganese: 100
+    pantothenicAcid: 86
+    selenium: 49
+    zinc: 33
+    niacin: 30
     calcium: 29
-    magnesium: 26
+    riboflavin: 28
+    magnesium: 27
+    thiamin: 25
+    phosphorus: 25
+    vitB6: 22
     vitK: 21
-    iron: 21
-    thiamin: 20
-    phosphorus: 20
-    zinc: 20
-    potassium: 17
-    niacin: 15
+    iron: 19
+    folate: 15
+    potassium: 14
     vitA: 12
-    vitB6: 12
     vitE: 11
-    vitC: 10
-    riboflavin: 10
+    choline: 10
   processing:
-    minimallyProcessedPct: 80
+    minimallyProcessedPct: 80.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -229,23 +231,24 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.431
+    load: 5.417
     ratios:
-      oligos: 4.715
+      oligos: 4.703
       fructose: 0.027
-      polyols: 1.406
+      polyols: 1.4
       lactose: 0
     perServing:
-      fructan_g: 0.931
+      fructan_g: 0.929
       gos_g: 0.236
       excessFructose_g: 0.004
       lactose_g: 0
       sorbitol_g: 0.076
-      mannitol_g: 0.487
+      mannitol_g: 0.485
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

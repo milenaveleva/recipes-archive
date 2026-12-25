@@ -94,7 +94,7 @@ ingredients:
     item: coriander
     note: fresh, minced
     grams: 15
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 140 g green beans
@@ -194,16 +194,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 479
-    energyKj: 2003
-    protein_g: 21.9
+    energyKcal: 478
+    energyKj: 2002
+    protein_g: 21.8
     fat_g: 26.5
     satFat_g: 3.4
-    carbs_g: 46.6
+    carbs_g: 46.5
     fiber_g: 11
     sugar_g: 9.7
     sodium_mg: 544
-    availableCarb_g: 35.4
+    availableCarb_g: 35.3
   glycemic:
     gi: 43
     gl: 15
@@ -226,7 +226,7 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 54.9
+    nrf: 54.8
     nr: 64
     lim: 9.1
     penalties:
@@ -244,14 +244,14 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 104
-    copper: 89
+    manganese: 103
+    copper: 90
     vitC: 54
-    folate: 52
+    folate: 51
     magnesium: 42
     niacin: 40
+    vitE: 39
     thiamin: 39
-    vitE: 38
     vitA: 34
     vitK: 31
     phosphorus: 31
@@ -272,16 +272,16 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.485
+    load: 4.501
     ratios:
       oligos: 3.485
-      fructose: 1.286
+      fructose: 1.318
       polyols: 0.714
       lactose: 0
     perServing:
       fructan_g: 0.609
       gos_g: 0.375
-      excessFructose_g: 0.193
+      excessFructose_g: 0.198
       lactose_g: 0
       sorbitol_g: 0.159
       mannitol_g: 0.127

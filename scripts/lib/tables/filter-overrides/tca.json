@@ -354,5 +354,9 @@
   "PT-INSA:2122000014": {
     "keep": false,
     "reason": "margarine-type vegetable fat blend"
+  },
+  "PT-INSA:385": {
+    "keep": false,
+    "reason": "salted butter: the recipes use unsalted butter only"
   }
 }

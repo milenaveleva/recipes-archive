@@ -50,7 +50,7 @@ ingredients:
     item: chopped fresh coriander
     grams: 4
     milliliters: 14.7868
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 20 g fresh ginger
@@ -210,7 +210,7 @@ nutrition:
     band: moderate
     nrf: 32.8
     nr: 94.1
-    lim: 61.3
+    lim: 61.4
     penalties:
       satFat: 0.2
       freeSugar: 21.1
@@ -249,16 +249,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.275
+    load: 12.372
     ratios:
-      oligos: 1.736
-      fructose: 10.44
+      oligos: 1.764
+      fructose: 10.522
       polyols: 0.967
       lactose: 0
     perServing:
-      fructan_g: 0.332
-      gos_g: 0.015
-      excessFructose_g: 1.566
+      fructan_g: 0.334
+      gos_g: 0.018
+      excessFructose_g: 1.578
       lactose_g: 0
       sorbitol_g: 0.013
       mannitol_g: 0.18
@@ -268,7 +268,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)

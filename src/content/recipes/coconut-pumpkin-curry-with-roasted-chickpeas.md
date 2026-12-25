@@ -49,7 +49,7 @@ ingredients:
     item: coriander
     note: fresh
     grams: 8
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp olive oil
@@ -241,23 +241,23 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 392
-    energyKj: 1640
+    energyKj: 1639
     protein_g: 7.9
     fat_g: 18.4
     satFat_g: 5.8
     carbs_g: 54.1
-    fiber_g: 8.5
+    fiber_g: 8.4
     sugar_g: 14
     sodium_mg: 351
     availableCarb_g: 45.6
   glycemic:
-    gi: 58
-    gl: 26
-    giBand: medium
+    gi: 54
+    gl: 25
+    giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 63
+    measuredGiPct: 86
   nutriScore:
     grade: C
     points: 3
@@ -273,7 +273,7 @@ nutrition:
     score: 7
     band: high
     nrf: 50.2
-    nr: 62.6
+    nr: 62.5
     lim: 12.3
     penalties:
       satFat: 7.4
@@ -302,7 +302,7 @@ nutrition:
     thiamin: 18
     iron: 18
     potassium: 18
-    folate: 15
+    folate: 14
     phosphorus: 14
     pantothenicAcid: 12
     zinc: 12
@@ -316,18 +316,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.777
+    load: 6.714
     ratios:
-      oligos: 4.024
-      fructose: 0.873
-      polyols: 3.893
+      oligos: 4.083
+      fructose: 0.875
+      polyols: 3.797
       lactose: 0
     perServing:
-      fructan_g: 0.721
+      fructan_g: 0.732
       gos_g: 0.197
       excessFructose_g: 0.131
       lactose_g: 0
-      sorbitol_g: 0.084
+      sorbitol_g: 0.046
       mannitol_g: 1.473
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

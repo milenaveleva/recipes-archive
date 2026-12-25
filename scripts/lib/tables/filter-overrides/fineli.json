@@ -618,5 +618,25 @@
   "FI-FINELI:930": {
     "keep": true,
     "reason": "plain coffee"
+  },
+  "FI-FINELI:500": {
+    "keep": false,
+    "reason": "salted butter: the recipes use unsalted butter only"
+  },
+  "FI-FINELI:585": {
+    "keep": false,
+    "reason": "salted butter: the recipes use unsalted butter only"
+  },
+  "FI-FINELI:30610": {
+    "keep": false,
+    "reason": "salted butter: the recipes use unsalted butter only"
+  },
+  "FI-FINELI:35001": {
+    "keep": false,
+    "reason": "salted butter: the recipes use unsalted butter only"
+  },
+  "FI-FINELI:31530": {
+    "keep": false,
+    "reason": "salted butter: the recipes use unsalted butter only"
   }
 }

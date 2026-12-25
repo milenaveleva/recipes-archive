@@ -49,7 +49,7 @@ ingredients:
     item: coriander
     note: fresh, leaves and stems, chopped
     grams: 32
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 15 ml lime juice
@@ -82,7 +82,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 33
-    energyKj: 138
+    energyKj: 137
     protein_g: 0.8
     fat_g: 1.7
     satFat_g: 0.2
@@ -106,23 +106,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 8
     band: high
-    nrf: 84.6
+    nrf: 84.3
     nr: 119.1
-    lim: 34.5
+    lim: 34.8
     penalties:
       satFat: 3.7
       freeSugar: 0.2
-      sodium: 30.7
+      sodium: 30.9
     coverage: 1
     energySources:
       - name: "tomatillos"
-        pct: 60
+        pct: 61
       - name: "garlic-infused olive oil"
         pct: 27
       - name: "spring onion greens"
@@ -158,9 +158,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

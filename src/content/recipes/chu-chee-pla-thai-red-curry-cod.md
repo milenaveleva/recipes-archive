@@ -99,7 +99,7 @@ ingredients:
     item: coriander
     note: fresh
     grams: 10
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 1 lime (about 30 ml juice)
@@ -113,16 +113,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 740
-    energyKj: 3095
-    protein_g: 43.7
+    energyKcal: 739
+    energyKj: 3093
+    protein_g: 43.6
     fat_g: 33.3
     satFat_g: 12.4
     carbs_g: 68.6
     fiber_g: 3.3
     sugar_g: 4.1
     sodium_mg: 1342
-    availableCarb_g: 65.4
+    availableCarb_g: 65.3
   glycemic:
     gi: 61
     gl: 40
@@ -144,7 +144,7 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 20.2
+    nrf: 20.1
     nr: 36.9
     lim: 16.7
     penalties:
@@ -166,11 +166,11 @@ nutrition:
     vitE: 57
     magnesium: 50
     copper: 38
-    vitB6: 26
+    vitB6: 27
     niacin: 25
-    iron: 25
-    thiamin: 24
+    iron: 24
     potassium: 24
+    thiamin: 23
     pantothenicAcid: 21
     phosphorus: 20
     zinc: 18
@@ -184,26 +184,24 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.069
+    load: 2.914
     ratios:
-      oligos: 2.502
+      oligos: 2.586
       fructose: 0.546
-      polyols: 0.588
+      polyols: 0.11
       lactose: 0
     perServing:
-      fructan_g: 0.475
-      gos_g: 0.076
+      fructan_g: 0.489
+      gos_g: 0.08
       excessFructose_g: 0.082
       lactose_g: 0
-      sorbitol_g: 0.118
+      sorbitol_g: 0.022
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

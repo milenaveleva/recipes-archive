@@ -80,7 +80,7 @@ ingredients:
     note: fresh
     grams: 4
     milliliters: 29.5736
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 50 ml reduced-fat coconut milk
@@ -114,11 +114,11 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 620
-    energyKj: 2595
-    protein_g: 28.8
+    energyKj: 2594
+    protein_g: 28.7
     fat_g: 45.8
     satFat_g: 10.7
-    carbs_g: 24.4
+    carbs_g: 24.3
     fiber_g: 5
     sugar_g: 10.3
     sodium_mg: 914
@@ -149,7 +149,7 @@ nutrition:
     nr: 50.5
     lim: 15.1
     penalties:
-      satFat: 8.6
+      satFat: 8.7
       freeSugar: 0
       sodium: 6.4
     coverage: 1
@@ -194,18 +194,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.42
+    load: 23.484
     ratios:
-      oligos: 22.894
+      oligos: 23.005
       fructose: 0.956
-      polyols: 0.096
+      polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 4.36
-      gos_g: 0.225
+      fructan_g: 4.377
+      gos_g: 0.231
       excessFructose_g: 0.143
       lactose_g: 0
-      sorbitol_g: 0.019
+      sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -214,7 +214,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

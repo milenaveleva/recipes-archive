@@ -80,15 +80,15 @@ const PHRASES = [
 ];
 
 /**
- * A name's identity key: its words as a sorted set (lower-cased, singular, parentheses and
- * filler words removed, state words such as raw/cooked/dried kept), the name half of the
- * twin test of scripts/merge-tables.mjs.
+ * A name's identity key: its words as a sorted set (lower-cased, accents folded so "Gruyère"
+ * and "Gruyere" are one word, singular, parentheses and filler words removed, state words such
+ * as raw/cooked/dried kept), the name half of the twin test of scripts/merge-tables.mjs.
  */
 export function nameKey(description) {
   // A bracket usually holds a synonym ("(ramsons)", "(capsicum)") and is dropped, but a
   // sweetened/salted qualifier inside one is kept; percentages ("70% cocoa", "3.5% fat")
   // and "without X" stay distinct words.
-  let s = description.toLowerCase().replace(/\(([^)]*)\)/g, (_, inner) => ` ${(inner.match(/\b(un)?(sweetened|salted)\b/g) ?? []).join(' ')} `);
+  let s = description.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/\(([^)]*)\)/g, (_, inner) => ` ${(inner.match(/\b(un)?(sweetened|salted)\b/g) ?? []).join(' ')} `);
   for (const [re, to] of PHRASES) s = s.replace(re, to);
   s = s.replace(/(\d+(?:[.,]\d+)?)\s*%/g, (_, num) => ` pct${num.replace(/[.,]/, 'p')} `).replace(/\bwithout\s+([a-z]+)/g, ' no$1 ');
   const words = s

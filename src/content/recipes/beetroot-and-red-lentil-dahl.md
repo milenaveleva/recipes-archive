@@ -137,7 +137,7 @@ ingredients:
     item: coriander
     note: fresh
     grams: 10
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp lemon juice
@@ -174,11 +174,11 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 717
-    energyKj: 3001
+    energyKj: 3000
     protein_g: 25.5
     fat_g: 19.9
     satFat_g: 9.4
-    carbs_g: 115.1
+    carbs_g: 115
     fiber_g: 13.5
     sugar_g: 10
     sodium_mg: 989
@@ -225,13 +225,13 @@ nutrition:
   micronutrients:
     manganese: 142
     copper: 117
-    iron: 52
+    iron: 51
+    niacin: 44
     thiamin: 43
-    niacin: 43
     magnesium: 41
     phosphorus: 39
     zinc: 38
-    folate: 37
+    folate: 36
     selenium: 28
     vitB6: 25
     pantothenicAcid: 22
@@ -249,18 +249,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.424
+    load: 16.256
     ratios:
-      oligos: 15.505
+      oligos: 15.528
       fructose: 1.455
-      polyols: 0.384
+      polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 2.67
-      gos_g: 0.761
+      fructan_g: 2.674
+      gos_g: 0.762
       excessFructose_g: 0.218
       lactose_g: 0
-      sorbitol_g: 0.077
+      sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

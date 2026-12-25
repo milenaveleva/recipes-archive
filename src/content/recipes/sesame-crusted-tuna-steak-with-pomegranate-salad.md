@@ -119,7 +119,7 @@ ingredients:
     item: coriander
     note: fresh
     grams: 15
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 30 ml rice vinegar
@@ -184,16 +184,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 430
-    energyKj: 1798
-    protein_g: 53.6
+    energyKcal: 429
+    energyKj: 1796
+    protein_g: 53.5
     fat_g: 16
     satFat_g: 2.5
-    carbs_g: 17.9
+    carbs_g: 17.8
     fiber_g: 3.5
     sugar_g: 12.2
     sodium_mg: 396
-    availableCarb_g: 14.4
+    availableCarb_g: 14.3
   glycemic:
     gi: 38
     gl: 5
@@ -216,7 +216,7 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.6
+    nrf: 45.5
     nr: 56.5
     lim: 10.9
     penalties:
@@ -245,8 +245,8 @@ nutrition:
     choline: 25
     potassium: 25
     riboflavin: 22
-    iron: 18
     vitK: 17
+    iron: 17
     zinc: 17
     vitC: 16
     manganese: 16

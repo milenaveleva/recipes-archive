@@ -163,7 +163,7 @@ ingredients:
     item: coriander
     note: fresh
     grams: 15
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 30 ml lime juice (1 lime, in wedges)
@@ -180,13 +180,13 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 730
-    energyKj: 3054
-    protein_g: 27.3
+    energyKj: 3052
+    protein_g: 27.2
     fat_g: 19.4
     satFat_g: 9.3
     carbs_g: 119.6
     fiber_g: 14.8
-    sugar_g: 11.9
+    sugar_g: 11.8
     sodium_mg: 811
     availableCarb_g: 104.4
   glycemic:
@@ -211,9 +211,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.1
+    nrf: 43
     nr: 54.3
-    lim: 11.2
+    lim: 11.3
     penalties:
       satFat: 6.4
       freeSugar: 0
@@ -231,24 +231,23 @@ nutrition:
   micronutrients:
     manganese: 142
     vitK: 127
-    copper: 110
+    copper: 111
     vitC: 72
     thiamin: 61
-    folate: 57
     niacin: 56
-    iron: 56
+    folate: 56
+    iron: 55
     vitA: 46
     magnesium: 46
     vitB6: 43
     phosphorus: 41
     pantothenicAcid: 40
     zinc: 39
-    vitE: 32
-    selenium: 28
+    vitE: 33
+    selenium: 29
     potassium: 27
     riboflavin: 21
     choline: 17
-    calcium: 10
   processing:
     minimallyProcessedPct: 84.7
     ultraProcessedPct: 0
@@ -258,18 +257,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.414
+    load: 12.451
     ratios:
       oligos: 10.546
-      fructose: 3.361
-      polyols: 0.375
+      fructose: 3.443
+      polyols: 0.367
       lactose: 0
     perServing:
       fructan_g: 1.763
       gos_g: 0.675
-      excessFructose_g: 0.504
+      excessFructose_g: 0.516
       lactose_g: 0
-      sorbitol_g: 0.09
+      sorbitol_g: 0.013
       mannitol_g: 0.06
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

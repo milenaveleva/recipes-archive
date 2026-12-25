@@ -63,7 +63,7 @@ ingredients:
     item: coriander
     note: fresh
     grams: 15
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 1 lime (about 30 ml juice), plus wedges to serve
@@ -115,18 +115,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 905
-    energyKj: 3785
-    protein_g: 30.4
+    energyKcal: 904
+    energyKj: 3782
+    protein_g: 30.3
     fat_g: 62.7
     satFat_g: 25
-    carbs_g: 61
+    carbs_g: 60.9
     fiber_g: 10.9
     sugar_g: 18.6
     sodium_mg: 1357
-    availableCarb_g: 50.1
+    availableCarb_g: 50
   glycemic:
-    gi: 41
+    gi: 42
     gl: 21
     giBand: low
     glBand: medium
@@ -140,14 +140,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
     score: 2
     band: poor
-    nrf: 19.1
+    nrf: 19
     nr: 39.5
     lim: 20.4
     penalties:
@@ -168,25 +168,25 @@ nutrition:
     phosphorus: 73
     calcium: 68
     vitC: 60
-    selenium: 53
-    copper: 49
+    selenium: 54
+    copper: 50
     vitK: 43
     zinc: 42
     vitE: 36
     riboflavin: 36
+    vitA: 34
     vitB6: 34
-    vitA: 33
-    folate: 32
     pantothenicAcid: 31
+    folate: 31
     magnesium: 30
     manganese: 24
     vitB12: 21
     niacin: 20
     potassium: 19
     thiamin: 16
-    iron: 12
+    iron: 11
   processing:
-    minimallyProcessedPct: 43.7
+    minimallyProcessedPct: 43.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -211,7 +211,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

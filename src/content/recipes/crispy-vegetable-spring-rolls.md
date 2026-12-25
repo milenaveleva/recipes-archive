@@ -47,7 +47,7 @@ ingredients:
     item: chopped fresh coriander
     grams: 16
     milliliters: 59.1472
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 1 red chilli
@@ -195,8 +195,8 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 588
-    energyKj: 2462
-    protein_g: 3.6
+    energyKj: 2461
+    protein_g: 3.5
     fat_g: 23.7
     satFat_g: 3.1
     carbs_g: 93.2
@@ -231,7 +231,7 @@ nutrition:
     lim: 23.3
     penalties:
       satFat: 2.6
-      freeSugar: 6.1
+      freeSugar: 6
       sodium: 14.6
     coverage: 1
     energySources:
@@ -249,17 +249,17 @@ nutrition:
     vitA: 38
     vitE: 37
     manganese: 26
+    copper: 20
     vitB6: 19
-    copper: 19
-    folate: 17
+    folate: 16
     riboflavin: 15
     potassium: 15
     magnesium: 13
-    thiamin: 11
     niacin: 11
     pantothenicAcid: 11
     vitB12: 11
     iron: 11
+    thiamin: 10
   processing:
     minimallyProcessedPct: 92.2
     ultraProcessedPct: 1.6
@@ -269,15 +269,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.667
+    load: 10.676
     ratios:
-      oligos: 4.552
+      oligos: 4.571
       fructose: 7.996
       polyols: 0.395
       lactose: 0
     perServing:
-      fructan_g: 0.869
-      gos_g: 0.049
+      fructan_g: 0.866
+      gos_g: 0.056
       excessFructose_g: 1.199
       lactose_g: 0
       sorbitol_g: 0.068
@@ -288,7 +288,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

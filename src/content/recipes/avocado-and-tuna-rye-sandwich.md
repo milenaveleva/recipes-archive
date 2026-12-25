@@ -77,7 +77,7 @@ ingredients:
     item: coriander leaves
     note: fresh
     grams: 10
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 1 jalapeño
@@ -121,15 +121,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 412
-    energyKj: 1726
-    protein_g: 21.1
-    fat_g: 11.9
+    energyKj: 1722
+    protein_g: 21
+    fat_g: 11.8
     satFat_g: 2.3
-    carbs_g: 59.9
+    carbs_g: 59.8
     fiber_g: 9.1
     sugar_g: 6.7
     sodium_mg: 821
-    availableCarb_g: 50.8
+    availableCarb_g: 50.7
   glycemic:
     gi: 55
     gl: 28
@@ -145,15 +145,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
     score: 5
     band: moderate
-    nrf: 34.7
-    nr: 47.4
+    nrf: 34.5
+    nr: 47.2
     lim: 12.7
     penalties:
       satFat: 2.7
@@ -170,26 +170,26 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 124
-    niacin: 63
-    folate: 55
+    selenium: 125
+    niacin: 64
+    folate: 53
     vitB12: 53
-    manganese: 49
+    manganese: 48
     thiamin: 46
-    copper: 45
+    copper: 46
     vitK: 37
     riboflavin: 37
     vitC: 32
-    vitB6: 29
-    iron: 26
+    vitB6: 30
     pantothenicAcid: 25
+    iron: 24
     magnesium: 22
     phosphorus: 22
     zinc: 20
+    vitE: 14
     potassium: 14
-    vitE: 13
   processing:
-    minimallyProcessedPct: 30.6
+    minimallyProcessedPct: 30.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -197,9 +197,9 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.297
+    load: 16.296
     ratios:
-      oligos: 15.157
+      oligos: 15.156
       fructose: 2.037
       polyols: 0.027
       lactose: 0.216
@@ -215,7 +215,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

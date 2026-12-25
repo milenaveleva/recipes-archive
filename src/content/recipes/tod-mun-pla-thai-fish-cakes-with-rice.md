@@ -146,21 +146,21 @@ ingredients:
     item: coriander
     note: fresh
     grams: 20
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 816
-    energyKj: 3414
-    protein_g: 59
+    energyKcal: 815
+    energyKj: 3410
+    protein_g: 58.9
     fat_g: 20.3
     satFat_g: 3.5
-    carbs_g: 101.6
+    carbs_g: 101.4
     fiber_g: 6.7
     sugar_g: 23.4
     sodium_mg: 1762
-    availableCarb_g: 94.8
+    availableCarb_g: 94.7
   glycemic:
     gi: 57
     gl: 54
@@ -176,14 +176,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 4
     band: low
-    nrf: 29.6
-    nr: 43.7
+    nrf: 29.5
+    nr: 43.6
     lim: 14.1
     penalties:
       satFat: 2.1
@@ -205,20 +205,20 @@ nutrition:
     magnesium: 58
     vitE: 47
     selenium: 42
-    copper: 40
+    copper: 42
+    niacin: 38
     thiamin: 37
-    niacin: 37
     vitB6: 34
     potassium: 34
     pantothenicAcid: 30
     phosphorus: 28
-    vitC: 26
-    iron: 25
+    vitC: 25
     riboflavin: 23
+    iron: 23
     zinc: 23
     choline: 18
-    folate: 16
-    vitA: 14
+    vitA: 15
+    folate: 14
     vitB12: 10
     calcium: 10
   processing:
@@ -230,15 +230,15 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.616
+    load: 5.824
     ratios:
-      oligos: 4.045
+      oligos: 4.253
       fructose: 2.448
       polyols: 0.694
       lactose: 0
     perServing:
-      fructan_g: 0.776
-      gos_g: 0.078
+      fructan_g: 0.806
+      gos_g: 0.089
       excessFructose_g: 0.367
       lactose_g: 0
       sorbitol_g: 0.076
@@ -249,7 +249,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

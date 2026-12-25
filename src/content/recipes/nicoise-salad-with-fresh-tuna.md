@@ -213,26 +213,26 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    selenium: 258
+    vitB12: 244
     vitC: 181
+    vitB6: 137
+    niacin: 110
     vitA: 79
     vitK: 61
-    vitB6: 58
+    riboflavin: 49
+    pantothenicAcid: 49
     iron: 48
+    phosphorus: 48
     copper: 46
     vitE: 45
+    thiamin: 42
     potassium: 41
-    selenium: 41
-    riboflavin: 40
     magnesium: 34
-    pantothenicAcid: 33
-    niacin: 31
-    manganese: 31
+    manganese: 33
+    folate: 31
     choline: 30
-    folate: 26
-    thiamin: 24
-    phosphorus: 24
-    vitB12: 19
-    zinc: 18
+    zinc: 19
     calcium: 17
   processing:
     minimallyProcessedPct: 92.6
@@ -243,16 +243,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.177
+    load: 6.263
     ratios:
       oligos: 4.901
-      fructose: 1.657
-      polyols: 0.895
+      fructose: 1.829
+      polyols: 0.894
       lactose: 0
     perServing:
       fructan_g: 0.922
       gos_g: 0.058
-      excessFructose_g: 0.249
+      excessFructose_g: 0.274
       lactose_g: 0
       sorbitol_g: 0.181
       mannitol_g: 0.177

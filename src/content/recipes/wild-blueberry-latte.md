@@ -100,7 +100,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
+    score: 0.6
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
@@ -134,11 +134,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.323
+    load: 9.322
     ratios:
       oligos: 0.148
       fructose: 9.248
-      polyols: 0.001
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.026

@@ -126,5 +126,17 @@
   "CA-CNF:7917": {
     "keep": false,
     "reason": "flavoured: apple cinnamon pita"
+  },
+  "CA-CNF:16": {
+    "keep": false,
+    "reason": "salted butter: the recipes use unsalted butter only"
+  },
+  "CA-CNF:118": {
+    "keep": false,
+    "reason": "salted butter: the recipes use unsalted butter only"
+  },
+  "CA-CNF:5307": {
+    "keep": false,
+    "reason": "salted butter: the recipes use unsalted butter only"
   }
 }

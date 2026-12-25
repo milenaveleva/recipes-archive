@@ -140,7 +140,7 @@ ingredients:
     item: coriander
     note: fresh
     grams: 5
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch sea salt
@@ -156,11 +156,11 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 922
-    energyKj: 3860
+    energyKj: 3859
     protein_g: 34.8
     fat_g: 51.8
     satFat_g: 9
-    carbs_g: 86
+    carbs_g: 85.9
     fiber_g: 11.8
     sugar_g: 7.4
     sodium_mg: 231
@@ -212,8 +212,8 @@ nutrition:
     vitB6: 60
     pantothenicAcid: 56
     selenium: 52
+    vitE: 47
     magnesium: 47
-    vitE: 46
     vitD: 44
     folate: 44
     vitK: 43

@@ -74,7 +74,7 @@ ingredients:
     item: coriander
     note: fresh
     grams: 10
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 150 g cheddar
@@ -149,16 +149,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 595
-    energyKj: 2488
-    protein_g: 28.6
+    energyKcal: 594
+    energyKj: 2487
+    protein_g: 28.5
     fat_g: 34
     satFat_g: 12.3
     carbs_g: 47.8
     fiber_g: 8.9
     sugar_g: 7.8
     sodium_mg: 867
-    availableCarb_g: 38.9
+    availableCarb_g: 38.8
   glycemic:
     gi: 44
     gl: 17
@@ -181,7 +181,7 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.4
+    nrf: 29.3
     nr: 46.8
     lim: 17.4
     penalties:
@@ -209,7 +209,7 @@ nutrition:
     vitB12: 38
     vitC: 37
     zinc: 37
-    folate: 36
+    folate: 35
     vitB6: 34
     vitA: 31
     calcium: 31
@@ -229,16 +229,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.596
+    load: 5.604
     ratios:
-      oligos: 3.744
-      fructose: 3.252
+      oligos: 3.749
+      fructose: 3.26
       polyols: 0.006
       lactose: 0.444
     perServing:
       fructan_g: 0.692
-      gos_g: 0.16
-      excessFructose_g: 0.488
+      gos_g: 0.161
+      excessFructose_g: 0.489
       lactose_g: 0.444
       sorbitol_g: 0.001
       mannitol_g: 0

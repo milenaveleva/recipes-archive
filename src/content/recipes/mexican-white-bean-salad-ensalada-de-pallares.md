@@ -77,7 +77,7 @@ ingredients:
     item: coriander
     note: fresh
     grams: 15
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp oregano, fresh
@@ -103,16 +103,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 353
-    energyKj: 1476
-    protein_g: 21.5
+    energyKcal: 352
+    energyKj: 1471
+    protein_g: 21.4
     fat_g: 1.5
     satFat_g: 0.3
-    carbs_g: 72.3
+    carbs_g: 72.1
     fiber_g: 18
-    sugar_g: 14.9
+    sugar_g: 14.8
     sodium_mg: 26
-    availableCarb_g: 54.2
+    availableCarb_g: 54.1
   glycemic:
     gi: 27
     gl: 14
@@ -128,15 +128,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
     score: 9
     band: excellent
-    nrf: 99
-    nr: 99.9
+    nrf: 98.9
+    nr: 99.8
     lim: 0.9
     penalties:
       satFat: 0.4
@@ -146,33 +146,33 @@ nutrition:
     energySources:
       - name: "white beans"
         pct: 70
+      - name: "red onion"
+        pct: 13
       - name: "tomatoes"
         pct: 13
-      - name: "red onion"
-        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 98
+    vitC: 97
     manganese: 87
-    copper: 84
+    copper: 86
     vitK: 61
-    folate: 56
+    folate: 53
     potassium: 37
     magnesium: 35
+    vitB6: 34
     thiamin: 33
-    vitB6: 33
-    iron: 32
     zinc: 30
+    iron: 29
     phosphorus: 25
     selenium: 20
-    vitA: 17
+    vitA: 18
     riboflavin: 16
     pantothenicAcid: 16
-    choline: 14
+    choline: 15
+    vitE: 14
+    niacin: 14
     calcium: 14
-    vitE: 13
-    niacin: 13
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -182,16 +182,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 26.195
+    load: 26.22
     ratios:
       oligos: 25.178
-      fructose: 1.993
+      fructose: 2.043
       polyols: 0.041
       lactose: 0
     perServing:
       fructan_g: 4.552
       gos_g: 1.108
-      excessFructose_g: 0.299
+      excessFructose_g: 0.306
       lactose_g: 0
       sorbitol_g: 0.008
       mannitol_g: 0
@@ -200,7 +200,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database

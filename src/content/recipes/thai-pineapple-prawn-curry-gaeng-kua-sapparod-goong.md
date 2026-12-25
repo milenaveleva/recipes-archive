@@ -116,21 +116,21 @@ ingredients:
     item: coriander
     note: fresh
     grams: 15
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 813
-    energyKj: 3400
-    protein_g: 30.6
+    energyKcal: 812
+    energyKj: 3397
+    protein_g: 30.5
     fat_g: 36.4
     satFat_g: 18.2
-    carbs_g: 96.3
+    carbs_g: 96.2
     fiber_g: 5.5
     sugar_g: 25.3
     sodium_mg: 2460
-    availableCarb_g: 90.8
+    availableCarb_g: 90.7
   glycemic:
     gi: 61
     gl: 56
@@ -170,15 +170,15 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 181
-    copper: 61
+    manganese: 180
+    copper: 63
     vitC: 59
     magnesium: 56
     vitE: 45
-    iron: 43
-    niacin: 42
+    niacin: 43
+    iron: 42
     thiamin: 38
-    vitB6: 35
+    vitB6: 36
     selenium: 28
     phosphorus: 27
     zinc: 22
@@ -186,7 +186,7 @@ nutrition:
     pantothenicAcid: 21
     potassium: 19
     calcium: 17
-    folate: 14
+    folate: 13
     riboflavin: 10
   processing:
     minimallyProcessedPct: 75.5
@@ -197,27 +197,24 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.154
+    load: 7.461
     ratios:
-      oligos: 4.019
+      oligos: 4.162
       fructose: 5.215
-      polyols: 0.93
+      polyols: 0.165
       lactose: 0
     perServing:
-      fructan_g: 0.783
-      gos_g: 0.093
+      fructan_g: 0.805
+      gos_g: 0.1
       excessFructose_g: 0.782
       lactose_g: 0
-      sorbitol_g: 0.186
+      sorbitol_g: 0.033
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

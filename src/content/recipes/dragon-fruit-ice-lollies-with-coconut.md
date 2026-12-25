@@ -71,20 +71,20 @@ ingredients:
     unit: g
     item: coconut chips
     grams: 15
-    fdcId: 85000742
+    fdcId: 170170
     matchConfidence: medium
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 157
-    energyKj: 658
+    energyKcal: 158
+    energyKj: 659
     protein_g: 2.2
-    fat_g: 2.7
-    satFat_g: 2.1
-    carbs_g: 33.8
-    fiber_g: 4.2
-    sugar_g: 26.8
-    sodium_mg: 28
+    fat_g: 2.8
+    satFat_g: 2.2
+    carbs_g: 33.6
+    fiber_g: 3.9
+    sugar_g: 26.9
+    sodium_mg: 29
     availableCarb_g: 29.5
   glycemic:
     gi: 58
@@ -107,12 +107,12 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 7.2
-    nr: 40.2
-    lim: 33
+    nrf: 6
+    nr: 39.4
+    lim: 33.4
     penalties:
-      satFat: 6.5
-      freeSugar: 25.7
+      satFat: 7
+      freeSugar: 25.6
       sodium: 0.8
     coverage: 0.97
     energySources:
@@ -140,18 +140,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.026
+    load: 10.969
     ratios:
       oligos: 0.231
-      fructose: 10.741
-      polyols: 0.17
+      fructose: 10.854
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.052
       gos_g: 0.006
-      excessFructose_g: 1.611
+      excessFructose_g: 1.628
       lactose_g: 0
-      sorbitol_g: 0.034
+      sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -161,7 +161,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Swiss Food Composition Database (FSVO)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

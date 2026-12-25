@@ -72,7 +72,7 @@ ingredients:
     item: coriander
     note: fresh
     grams: 10
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp chilli flakes
@@ -105,11 +105,11 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 219
-    energyKj: 917
+    energyKj: 916
     protein_g: 8.8
     fat_g: 13.3
     satFat_g: 4.6
-    carbs_g: 20.2
+    carbs_g: 20.1
     fiber_g: 3.4
     sugar_g: 9.8
     sodium_mg: 506
@@ -129,18 +129,18 @@ nutrition:
     version: "2023"
     coverage: 0.37
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
     score: 1
     band: poor
-    nrf: -3.2
-    nr: 34.9
+    nrf: -3.3
+    nr: 34.8
     lim: 38.1
     penalties:
-      satFat: 27.9
+      satFat: 28
       freeSugar: 0.1
       sodium: 10
     coverage: 0.37
@@ -165,7 +165,7 @@ nutrition:
     copper: 11
     vitK: 10
   processing:
-    minimallyProcessedPct: 67.7
+    minimallyProcessedPct: 67.6
     ultraProcessedPct: 1.5
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -173,16 +173,16 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.966
+    load: 2.977
     ratios:
       oligos: 0.908
-      fructose: 0.02
+      fructose: 0.032
       polyols: 2.383
       lactose: 0.217
     perServing:
       fructan_g: 0.136
-      gos_g: 0.053
-      excessFructose_g: 0.003
+      gos_g: 0.052
+      excessFructose_g: 0.005
       lactose_g: 0.217
       sorbitol_g: 0.477
       mannitol_g: 0

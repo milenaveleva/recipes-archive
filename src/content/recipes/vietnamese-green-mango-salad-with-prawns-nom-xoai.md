@@ -70,7 +70,7 @@ ingredients:
     item: coriander
     note: fresh
     grams: 10
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 50 g mung bean sprouts
@@ -170,11 +170,11 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 247
-    energyKj: 1036
+    energyKj: 1035
     protein_g: 16.5
     fat_g: 7.9
     satFat_g: 1.8
-    carbs_g: 31
+    carbs_g: 30.9
     fiber_g: 3.3
     sugar_g: 24.4
     sodium_mg: 1072
@@ -194,19 +194,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
     score: 6
     band: moderate
-    nrf: 46
+    nrf: 45.9
     nr: 77.6
     lim: 31.7
     penalties:
       satFat: 3.6
-      freeSugar: 9.2
+      freeSugar: 9.3
       sodium: 18.8
     coverage: 1
     energySources:
@@ -221,10 +221,10 @@ nutrition:
   micronutrients:
     vitC: 41
     vitK: 28
-    vitA: 23
+    vitA: 24
     magnesium: 22
     vitE: 20
-    copper: 18
+    copper: 19
     iron: 16
     folate: 15
     vitB6: 13
@@ -240,15 +240,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.987
+    load: 18.99
     ratios:
-      oligos: 1.775
+      oligos: 1.78
       fructose: 17.655
       polyols: 0.445
       lactose: 0
     perServing:
       fructan_g: 0.359
-      gos_g: 0.014
+      gos_g: 0.015
       excessFructose_g: 2.648
       lactose_g: 0
       sorbitol_g: 0.017

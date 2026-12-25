@@ -66,7 +66,7 @@ ingredients:
     unit: g
     item: dried mushrooms
     grams: 35
-    fdcId: 81008013
+    fdcId: 168436
     matchConfidence: high
     cooking: boiled
     proxyOk: true
@@ -171,45 +171,45 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 517
-    energyKj: 2164
-    protein_g: 22.7
-    fat_g: 8.1
+    energyKcal: 522
+    energyKj: 2183
+    protein_g: 21.4
+    fat_g: 7.9
     satFat_g: 1.1
-    carbs_g: 97.3
-    fiber_g: 19.9
-    sugar_g: 12.7
+    carbs_g: 98.8
+    fiber_g: 15.8
+    sugar_g: 11.7
     sodium_mg: 316
-    availableCarb_g: 75.9
+    availableCarb_g: 80.8
   glycemic:
-    gi: 44
-    gl: 33
+    gi: 45
+    gl: 37
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 38
+    measuredGiPct: 36
   nutriScore:
     grade: A
-    points: -8
+    points: -6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.38
   balance:
     score: 7
     band: high
-    nrf: 57.7
-    nr: 61.7
-    lim: 4.1
+    nrf: 53.2
+    nr: 57.2
+    lim: 4
     penalties:
       satFat: 1.1
       freeSugar: 0.3
-      sodium: 2.7
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "brown lentils"
@@ -221,25 +221,25 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 63
-    copper: 61
-    thiamin: 46
+    copper: 124
+    manganese: 68
+    pantothenicAcid: 61
+    thiamin: 48
+    vitB6: 45
     vitK: 43
+    folate: 40
     vitA: 39
-    vitB6: 39
-    folate: 37
-    iron: 36
-    vitC: 34
-    phosphorus: 31
-    potassium: 31
-    magnesium: 30
-    zinc: 28
-    niacin: 27
+    niacin: 37
+    iron: 35
+    zinc: 35
+    phosphorus: 34
+    riboflavin: 33
+    vitC: 32
+    magnesium: 31
+    potassium: 29
     vitE: 26
-    pantothenicAcid: 25
-    riboflavin: 22
-    selenium: 17
-    choline: 15
+    selenium: 26
+    choline: 19
   processing:
     minimallyProcessedPct: 93.2
     ultraProcessedPct: 0
@@ -249,19 +249,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.759
+    load: 15.762
     ratios:
-      oligos: 11.935
+      oligos: 11.94
       fructose: 2.648
-      polyols: 5
+      polyols: 4.997
       lactose: 0
     perServing:
-      fructan_g: 2.079
-      gos_g: 0.539
+      fructan_g: 2.08
+      gos_g: 0.54
       excessFructose_g: 0.397
       lactose_g: 0
       sorbitol_g: 0.187
-      mannitol_g: 1.813
+      mannitol_g: 1.812
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

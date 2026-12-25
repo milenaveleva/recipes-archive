@@ -145,7 +145,7 @@ ingredients:
     item: coriander
     note: fresh
     grams: 20
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp sunflower oil
@@ -160,16 +160,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 810
-    energyKj: 3389
-    protein_g: 50.9
+    energyKcal: 809
+    energyKj: 3385
+    protein_g: 50.8
     fat_g: 33.8
     satFat_g: 4.1
-    carbs_g: 82.1
+    carbs_g: 82
     fiber_g: 7
     sugar_g: 9.8
-    sodium_mg: 1571
-    availableCarb_g: 75.1
+    sodium_mg: 1572
+    availableCarb_g: 75
   glycemic:
     gi: 46
     gl: 34
@@ -193,7 +193,7 @@ nutrition:
     score: 5
     band: moderate
     nrf: 32.1
-    nr: 44.7
+    nr: 44.6
     lim: 12.6
     penalties:
       satFat: 2.6
@@ -213,13 +213,13 @@ nutrition:
     vitK: 79
     vitE: 68
     manganese: 60
-    magnesium: 54
-    copper: 41
-    iron: 36
+    magnesium: 53
+    copper: 42
+    iron: 34
     vitC: 28
     potassium: 28
-    folate: 27
-    niacin: 21
+    folate: 26
+    niacin: 22
     thiamin: 15
     vitB6: 15
     vitA: 13
@@ -237,15 +237,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.31
+    load: 12.236
     ratios:
-      oligos: 10.857
+      oligos: 10.783
       fructose: 2.738
-      polyols: 0.167
+      polyols: 0.166
       lactose: 0
     perServing:
-      fructan_g: 2.123
-      gos_g: 0.11
+      fructan_g: 2.106
+      gos_g: 0.112
       excessFructose_g: 0.411
       lactose_g: 0
       sorbitol_g: 0.033

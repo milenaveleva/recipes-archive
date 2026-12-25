@@ -128,17 +128,17 @@ ingredients:
     item: coriander leaves
     note: fresh
     grams: 10
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 865
-    energyKj: 3618
-    protein_g: 44.7
+    energyKcal: 864
+    energyKj: 3616
+    protein_g: 44.6
     fat_g: 42.8
     satFat_g: 18.6
-    carbs_g: 79.4
+    carbs_g: 79.3
     fiber_g: 3.8
     sugar_g: 12.3
     sodium_mg: 1368
@@ -166,7 +166,7 @@ nutrition:
     score: 2
     band: poor
     nrf: 12.5
-    nr: 32.3
+    nr: 32.2
     lim: 19.8
     penalties:
       satFat: 10.8
@@ -185,19 +185,18 @@ nutrition:
   micronutrients:
     manganese: 132
     vitE: 56
-    copper: 50
+    copper: 51
     magnesium: 48
     niacin: 38
-    thiamin: 32
-    iron: 29
-    vitB6: 28
+    thiamin: 31
+    vitB6: 29
+    iron: 28
     selenium: 27
     phosphorus: 26
     potassium: 23
     zinc: 21
     pantothenicAcid: 17
     vitK: 14
-    vitC: 10
   processing:
     minimallyProcessedPct: 78.7
     ultraProcessedPct: 2.4
@@ -207,18 +206,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.885
+    load: 7.593
     ratios:
-      oligos: 5.532
+      oligos: 5.622
       fructose: 3.776
-      polyols: 0.93
+      polyols: 0.165
       lactose: 0
     perServing:
-      fructan_g: 1.08
-      gos_g: 0.099
+      fructan_g: 1.094
+      gos_g: 0.103
       excessFructose_g: 0.566
       lactose_g: 0
-      sorbitol_g: 0.186
+      sorbitol_g: 0.033
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -227,7 +226,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

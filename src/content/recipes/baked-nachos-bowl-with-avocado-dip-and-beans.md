@@ -64,7 +64,7 @@ ingredients:
     item: coriander leaves
     note: fresh
     grams: 5
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 80 g cheddar
@@ -117,7 +117,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 599
-    energyKj: 2507
+    energyKj: 2506
     protein_g: 24.1
     fat_g: 29.5
     satFat_g: 13.3
@@ -149,8 +149,8 @@ nutrition:
     score: 2
     band: poor
     nrf: 19.6
-    nr: 42.2
-    lim: 22.5
+    nr: 42.1
+    lim: 22.6
     penalties:
       satFat: 11.1
       freeSugar: 0.5
@@ -172,8 +172,8 @@ nutrition:
     copper: 52
     riboflavin: 51
     phosphorus: 47
-    calcium: 38
     niacin: 37
+    calcium: 37
     zinc: 37
     vitB6: 36
     magnesium: 31
@@ -187,7 +187,7 @@ nutrition:
     vitA: 13
     vitC: 12
   processing:
-    minimallyProcessedPct: 27.8
+    minimallyProcessedPct: 27.7
     ultraProcessedPct: 0.3
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -195,16 +195,16 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.5
+    load: 3.523
     ratios:
       oligos: 3.142
-      fructose: 0.016
+      fructose: 0.061
       polyols: 0.662
       lactose: 0.038
     perServing:
       fructan_g: 0.509
       gos_g: 0.429
-      excessFructose_g: 0.002
+      excessFructose_g: 0.009
       lactose_g: 0.038
       sorbitol_g: 0.132
       mannitol_g: 0
@@ -214,7 +214,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

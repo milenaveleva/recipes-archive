@@ -157,7 +157,7 @@ ingredients:
     item: coriander
     note: fresh
     grams: 20
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 30 ml lime juice (1 lime), plus wedges to serve
@@ -174,15 +174,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 797
-    energyKj: 3336
+    energyKj: 3334
     protein_g: 27.1
     fat_g: 20.1
     satFat_g: 9.4
     carbs_g: 134.8
-    fiber_g: 14.9
-    sugar_g: 12.9
+    fiber_g: 14.8
+    sugar_g: 12.8
     sodium_mg: 809
-    availableCarb_g: 120
+    availableCarb_g: 119.9
   glycemic:
     gi: 51
     gl: 62
@@ -205,7 +205,7 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.4
+    nrf: 33.3
     nr: 43.7
     lim: 10.4
     penalties:
@@ -225,23 +225,22 @@ nutrition:
   micronutrients:
     manganese: 156
     copper: 146
-    iron: 63
+    iron: 62
     thiamin: 52
     niacin: 52
     magnesium: 46
     phosphorus: 43
     vitB6: 41
     zinc: 41
-    vitA: 38
+    vitA: 39
     pantothenicAcid: 36
     vitC: 34
     vitK: 28
-    folate: 28
     potassium: 28
     selenium: 28
+    folate: 27
     vitE: 23
     riboflavin: 14
-    calcium: 10
   processing:
     minimallyProcessedPct: 86
     ultraProcessedPct: 0
@@ -251,18 +250,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.125
+    load: 11.933
     ratios:
       oligos: 10.694
       fructose: 2.478
-      polyols: 0.384
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 1.789
       gos_g: 0.68
       excessFructose_g: 0.372
       lactose_g: 0
-      sorbitol_g: 0.077
+      sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

@@ -70,7 +70,7 @@ ingredients:
     unit: g
     item: dried wild mushrooms
     grams: 30
-    fdcId: 81008013
+    fdcId: 168436
     matchConfidence: high
     cooking: boiled
     proxyOk: true
@@ -138,27 +138,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 368
-    energyKj: 1542
-    protein_g: 7.5
-    fat_g: 19.8
+    energyKcal: 371
+    energyKj: 1553
+    protein_g: 6.6
+    fat_g: 19.7
     satFat_g: 2.8
-    carbs_g: 44.5
-    fiber_g: 9.8
-    sugar_g: 7
+    carbs_g: 45.5
+    fiber_g: 7.2
+    sugar_g: 6.4
     sodium_mg: 629
-    availableCarb_g: 33.9
+    availableCarb_g: 37.1
   glycemic:
-    gi: 62
-    gl: 21
+    gi: 63
+    gl: 23
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 69
+    measuredGiPct: 63
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -168,13 +168,13 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 41.4
-    nr: 52.5
-    lim: 11.2
+    nrf: 37.5
+    nr: 48.6
+    lim: 11.1
     penalties:
-      satFat: 3.8
+      satFat: 3.7
       freeSugar: 0
       sodium: 7.4
     coverage: 1
@@ -189,18 +189,23 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 75
-    vitC: 40
-    manganese: 31
-    vitB6: 29
-    copper: 25
+    copper: 66
+    vitC: 38
+    manganese: 34
+    vitB6: 33
+    pantothenicAcid: 32
     vitA: 23
     vitE: 23
-    potassium: 21
+    potassium: 20
+    niacin: 19
     magnesium: 17
-    iron: 15
-    thiamin: 14
-    niacin: 13
-    phosphorus: 12
+    thiamin: 15
+    riboflavin: 14
+    iron: 14
+    phosphorus: 14
+    zinc: 14
+    selenium: 12
+    folate: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -210,11 +215,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.151
+    load: 16.15
     ratios:
       oligos: 14.638
       fructose: 0.382
-      polyols: 2.643
+      polyols: 2.641
       lactose: 0
     perServing:
       fructan_g: 2.79
@@ -222,7 +227,7 @@ nutrition:
       excessFructose_g: 0.057
       lactose_g: 0
       sorbitol_g: 0.081
-      mannitol_g: 0.976
+      mannitol_g: 0.975
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

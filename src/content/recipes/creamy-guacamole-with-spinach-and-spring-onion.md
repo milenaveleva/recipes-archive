@@ -56,7 +56,7 @@ ingredients:
     item: coriander
     note: fresh, finely chopped
     grams: 10
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 53 g green bell pepper, finely chopped
@@ -156,8 +156,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.9
-    nr: 56.1
+    nrf: 36.8
+    nr: 56
     lim: 19.2
     penalties:
       satFat: 10.6
@@ -185,16 +185,16 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.506
+    load: 0.509
     ratios:
       oligos: 0.361
-      fructose: 0.145
+      fructose: 0.152
       polyols: 0.006
       lactose: 0.137
     perServing:
       fructan_g: 0.068
       gos_g: 0.004
-      excessFructose_g: 0.022
+      excessFructose_g: 0.023
       lactose_g: 0.137
       sorbitol_g: 0.001
       mannitol_g: 0
@@ -202,8 +202,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

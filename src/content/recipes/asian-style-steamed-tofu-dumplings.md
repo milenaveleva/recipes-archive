@@ -105,7 +105,7 @@ ingredients:
     item: coriander
     note: fresh
     grams: 15
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp sunflower oil
@@ -170,16 +170,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 712
-    energyKj: 2979
-    protein_g: 35.1
+    energyKcal: 711
+    energyKj: 2976
+    protein_g: 35
     fat_g: 20.8
     satFat_g: 2.8
-    carbs_g: 101.4
-    fiber_g: 15
+    carbs_g: 101.3
+    fiber_g: 14.9
     sugar_g: 13.2
     sodium_mg: 1169
-    availableCarb_g: 86.4
+    availableCarb_g: 86.3
   glycemic:
     gi: 64
     gl: 55
@@ -202,7 +202,7 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35
+    nrf: 34.9
     nr: 46.5
     lim: 11.5
     penalties:
@@ -221,7 +221,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 224
-    copper: 99
+    copper: 100
     selenium: 75
     magnesium: 54
     calcium: 53
@@ -229,12 +229,12 @@ nutrition:
     phosphorus: 49
     vitK: 48
     zinc: 48
-    iron: 42
-    niacin: 37
-    vitB6: 29
+    iron: 41
+    niacin: 38
+    vitB6: 30
     vitE: 27
     riboflavin: 25
-    folate: 24
+    folate: 23
     pantothenicAcid: 19
     potassium: 19
   processing:
@@ -246,15 +246,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.714
+    load: 23.673
     ratios:
-      oligos: 21.84
-      fructose: 3.745
+      oligos: 21.796
+      fructose: 3.75
       polyols: 0.004
       lactose: 0
     perServing:
-      fructan_g: 4.277
-      gos_g: 0.69
+      fructan_g: 4.269
+      gos_g: 0.689
       excessFructose_g: 0.562
       lactose_g: 0
       sorbitol_g: 0.001

@@ -149,7 +149,7 @@ nutrition:
       gos_g: 0.012
       excessFructose_g: 1.04
       lactose_g: 0
-      sorbitol_g: 0.063
+      sorbitol_g: 0
       mannitol_g: 0.063
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-26"

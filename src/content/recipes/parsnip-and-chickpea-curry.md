@@ -146,7 +146,7 @@ ingredients:
     item: coriander
     note: fresh
     grams: 20
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 30 ml lime juice (1 lime)
@@ -163,7 +163,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 633
-    energyKj: 2649
+    energyKj: 2647
     protein_g: 18.8
     fat_g: 17.7
     satFat_g: 6.5
@@ -187,15 +187,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 4
     band: low
-    nrf: 28.9
-    nr: 39.5
+    nrf: 28.8
+    nr: 39.4
     lim: 10.6
     penalties:
       satFat: 5.1
@@ -206,7 +206,7 @@ nutrition:
       - name: "brown basmati rice"
         pct: 45
       - name: "chickpeas"
-        pct: 21
+        pct: 22
       - name: "extra virgin olive oil"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -218,7 +218,7 @@ nutrition:
     magnesium: 43
     thiamin: 42
     folate: 42
-    iron: 41
+    iron: 40
     vitK: 38
     phosphorus: 34
     pantothenicAcid: 31
@@ -231,7 +231,7 @@ nutrition:
     riboflavin: 14
     choline: 10
   processing:
-    minimallyProcessedPct: 87.1
+    minimallyProcessedPct: 87
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -239,18 +239,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.226
+    load: 12.106
     ratios:
       oligos: 11.033
       fructose: 2.145
-      polyols: 0.24
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 1.993
       gos_g: 0.534
       excessFructose_g: 0.322
       lactose_g: 0
-      sorbitol_g: 0.048
+      sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

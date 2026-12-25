@@ -754,5 +754,21 @@
   "FR-CIQUAL:9691": {
     "keep": false,
     "reason": "cooked grain"
+  },
+  "FR-CIQUAL:16402": {
+    "keep": false,
+    "reason": "salted butter: the recipes use unsalted butter only"
+  },
+  "FR-CIQUAL:16403": {
+    "keep": false,
+    "reason": "salted butter: the recipes use unsalted butter only"
+  },
+  "FR-CIQUAL:16411": {
+    "keep": false,
+    "reason": "salted butter: the recipes use unsalted butter only"
+  },
+  "FR-CIQUAL:16416": {
+    "keep": false,
+    "reason": "salted butter: the recipes use unsalted butter only"
   }
 }

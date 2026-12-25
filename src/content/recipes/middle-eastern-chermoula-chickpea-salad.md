@@ -76,7 +76,7 @@ ingredients:
     item: coriander
     note: fresh
     grams: 15
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 15 g parsley, fresh
@@ -160,11 +160,11 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 884
-    energyKj: 3700
-    protein_g: 33.6
+    energyKj: 3697
+    protein_g: 33.5
     fat_g: 58.2
     satFat_g: 16.1
-    carbs_g: 62.6
+    carbs_g: 62.5
     fiber_g: 12.7
     sugar_g: 14.1
     sodium_mg: 1790
@@ -191,7 +191,7 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 39.1
+    nrf: 39
     nr: 57.1
     lim: 18.1
     penalties:
@@ -212,13 +212,13 @@ nutrition:
     manganese: 158
     vitC: 150
     vitK: 145
+    copper: 79
     riboflavin: 78
-    copper: 78
     vitE: 70
-    folate: 70
+    folate: 68
     vitB6: 57
     vitB12: 53
-    iron: 50
+    iron: 49
     phosphorus: 45
     zinc: 45
     thiamin: 38
@@ -227,8 +227,8 @@ nutrition:
     calcium: 36
     magnesium: 30
     selenium: 23
+    niacin: 21
     potassium: 21
-    niacin: 20
     choline: 18
   processing:
     minimallyProcessedPct: 72
@@ -239,16 +239,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.914
+    load: 17.024
     ratios:
-      oligos: 16.647
-      fructose: 0.334
+      oligos: 16.646
+      fructose: 0.553
       polyols: 0.179
       lactose: 0.023
     perServing:
       fructan_g: 3.01
       gos_g: 0.928
-      excessFructose_g: 0.05
+      excessFructose_g: 0.083
       lactose_g: 0.023
       sorbitol_g: 0.036
       mannitol_g: 0

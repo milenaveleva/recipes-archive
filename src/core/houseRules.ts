@@ -907,16 +907,13 @@ export const SAME_FOOD_RECORDS: Readonly<Record<number, number>> = {
   89000399: 172420, // Lentils, green/brown, dried → Lentils, raw
   82013997: 9000167, // Red berries → Berries, mixed, frozen
   81009020: 82020990, // Kombu, shredded → Kombu
-  83130853: 82011069, // Sage, fresh → Sage, fresh
   83110899: 87006184, // Flour, gari → Cassava (manioc), flour
-  92012022: 94402918, // Salt, table → Common salt/table salt
   95579158: 169410, // Tahini (no density) → Seeds, sesame butter, tahini
   89034236: 81006019, // Pea shoot → Pea shoots
   89000433: 173933, // Apple juice, unsweetened, vitamin c (no density) → Apple juice, canned or bottled, unsweetened
   86001692: 9000101, // Almond drink, unfortified → Milk, almond, unsweetened, unfortified
   88553650: 170567, // Almond Slices (Raw) → Nuts, almonds
   84000091: 171688, // Apple, fuji, unpeeled → Apples, raw, with skin
-  83170355: 172804, // Baking powder → Leavening agents, baking powder, straight phosphate
   172803: 172804, // Baking powder, sodium aluminum sulfate → straight phosphate
   84008029: 86001958, // Sauce, pasta, basil pesto → Pesto, basil (alla genovese)
   82020066: 169214, // Corn, sweet, canned, drained → Corn, sweet, yellow, canned, whole kernel, drained solids
@@ -927,9 +924,6 @@ export const SAME_FOOD_RECORDS: Readonly<Record<number, number>> = {
   84002982: 170580, // Coconut, cream, regular fat → Nuts, coconut cream, raw
   171955: 95401253, // Fish, cod, Atlantic, raw → Cod, fresh, raw
   2758997: 175036, // Tortilla, corn, shelf stable → Tortillas, corn
-  86000704: 170170, // Coconut, desiccated → Nuts, coconut meat, dried (desiccated)
-  94458793: 170170, // Coconut meat, grated, dried → Nuts, coconut meat, dried (desiccated)
-  94118662: 173941, // Apricot dried → Apricots, dried
   92013069: 82018071, // Espresso, single → Espresso coffee
   172885: 171606, // Soup, stock, fish → Fish broth
   93000514: 175042, // Yeast, baker's, compressed (BR) → Leavening agents, yeast, compressed
@@ -948,9 +942,6 @@ export const SAME_FOOD_RECORDS: Readonly<Record<number, number>> = {
   84008026: 174529, // Sauce, oyster, commercial → Sauce, oyster
   84001301: 2685572, // Bok choy, raw → Cabbage, bok choy, raw
   88699855: 2685572, // Pak-choi → Cabbage, bok choy, raw
-  83130531: 82020170, // Tomato puree (UK) → Tomato puree, canned
-  96006670: 82020170, // Tomato passata → Tomato puree, canned
-  170460: 82020170, // Tomato products, canned, puree, without salt → Tomato puree, canned
   82013195: 169928, // Peach, yellow-flesh, without skin → Peaches, yellow, raw
   88004037: 169928, // Peach → Peaches, yellow, raw
   86001730: 84000379, // Barley, pearled → Barley, pearl, uncooked
@@ -989,7 +980,6 @@ export const SAME_FOOD_RECORDS: Readonly<Record<number, number>> = {
   81006228: 170006, // Welsh onion, small green, leaves → Onions, young green, tops only
   2758989: 172470, // Peanut butter, Creamy → Peanut butter, smooth style, without salt
   1105314: 173944, // Bananas, ripe and slightly ripe → Bananas, raw
-  93000065: 81006048, // Squash, kabocha (cabotiá) → Squash, kabocha (seiyo kabocha)
   91006998: 82011009, // Nutritional yeast → Yeast, flakes
   83140178: 88023229, // Passion fruit, flesh and pips → Passion fruit
   93000233: 88023229, // Passion fruit pulp, frozen → Passion fruit

@@ -145,7 +145,7 @@ ingredients:
     item: coriander leaves
     note: fresh
     grams: 10
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 1 red chilli
@@ -167,7 +167,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 625
-    energyKj: 2615
+    energyKj: 2614
     protein_g: 31.6
     fat_g: 20.7
     satFat_g: 2.8
@@ -233,8 +233,8 @@ nutrition:
     vitA: 18
     choline: 18
     iron: 18
-    folate: 17
     potassium: 17
+    folate: 16
     vitB12: 12
   processing:
     minimallyProcessedPct: 97.4
@@ -245,15 +245,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.162
+    load: 15.14
     ratios:
-      oligos: 13.925
+      oligos: 13.904
       fructose: 2.266
       polyols: 0.207
       lactose: 0
     perServing:
-      fructan_g: 2.662
-      gos_g: 0.154
+      fructan_g: 2.656
+      gos_g: 0.156
       excessFructose_g: 0.34
       lactose_g: 0
       sorbitol_g: 0.016

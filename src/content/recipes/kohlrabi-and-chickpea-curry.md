@@ -146,7 +146,7 @@ ingredients:
     item: coriander
     note: fresh
     grams: 15
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 30 ml lime juice
@@ -162,8 +162,8 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 655
-    energyKj: 2741
-    protein_g: 19.5
+    energyKj: 2739
+    protein_g: 19.4
     fat_g: 19.3
     satFat_g: 9.2
     carbs_g: 106.6
@@ -199,7 +199,7 @@ nutrition:
     penalties:
       satFat: 7
       freeSugar: 0
-      sodium: 5.3
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "brown basmati rice"
@@ -212,15 +212,15 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 216
-    copper: 97
+    copper: 98
     vitC: 76
     vitB6: 54
     thiamin: 52
     niacin: 48
     magnesium: 46
     iron: 40
-    folate: 37
     phosphorus: 37
+    folate: 36
     pantothenicAcid: 31
     zinc: 30
     selenium: 29
@@ -238,18 +238,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.986
+    load: 11.794
     ratios:
       oligos: 10.19
       fructose: 2.27
-      polyols: 1.321
+      polyols: 0.938
       lactose: 0
     perServing:
       fructan_g: 1.825
       gos_g: 0.545
       excessFructose_g: 0.341
       lactose_g: 0
-      sorbitol_g: 0.264
+      sorbitol_g: 0.188
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

@@ -105,21 +105,21 @@ ingredients:
     item: coriander
     note: fresh
     grams: 20
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
     energyKcal: 488
-    energyKj: 2043
-    protein_g: 42.8
+    energyKj: 2040
+    protein_g: 42.7
     fat_g: 3.2
     satFat_g: 0.6
-    carbs_g: 73.3
-    fiber_g: 3.8
+    carbs_g: 73.2
+    fiber_g: 3.7
     sugar_g: 8.1
     sodium_mg: 2502
-    availableCarb_g: 69.5
+    availableCarb_g: 69.4
   glycemic:
     gi: 61
     gl: 42
@@ -135,15 +135,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 4
     band: low
-    nrf: 29.6
-    nr: 54.6
+    nrf: 29.4
+    nr: 54.5
     lim: 25.1
     penalties:
       satFat: 0.6
@@ -159,7 +159,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 143
-    copper: 95
+    copper: 97
     magnesium: 55
     vitB6: 40
     phosphorus: 40
@@ -171,9 +171,9 @@ nutrition:
     pantothenicAcid: 22
     vitE: 20
     potassium: 18
-    iron: 17
+    iron: 16
     calcium: 13
-    folate: 11
+    folate: 10
   processing:
     minimallyProcessedPct: 97.6
     ultraProcessedPct: 0
@@ -183,16 +183,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.077
+    load: 7.125
     ratios:
-      oligos: 6.014
-      fructose: 2.087
+      oligos: 6.037
+      fructose: 2.135
       polyols: 0.04
       lactose: 0
     perServing:
-      fructan_g: 1.145
-      gos_g: 0.074
-      excessFructose_g: 0.313
+      fructan_g: 1.147
+      gos_g: 0.078
+      excessFructose_g: 0.32
       lactose_g: 0
       sorbitol_g: 0.008
       mannitol_g: 0

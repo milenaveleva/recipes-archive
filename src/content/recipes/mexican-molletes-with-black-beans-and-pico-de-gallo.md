@@ -82,7 +82,7 @@ ingredients:
     item: coriander
     note: fresh
     grams: 10
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 1 lime (about 30 ml juice)
@@ -126,9 +126,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 590
-    energyKj: 2467
-    protein_g: 24
+    energyKcal: 589
+    energyKj: 2466
+    protein_g: 23.9
     fat_g: 21
     satFat_g: 9.2
     carbs_g: 77.9
@@ -145,8 +145,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 82
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -159,8 +159,8 @@ nutrition:
     score: 3
     band: low
     nrf: 22.2
-    nr: 36
-    lim: 13.7
+    nr: 35.9
+    lim: 13.8
     penalties:
       satFat: 7.8
       freeSugar: 0
@@ -190,9 +190,9 @@ nutrition:
     vitC: 19
     iron: 18
     vitK: 17
+    vitE: 14
     potassium: 14
     manganese: 14
-    vitE: 13
     vitB12: 13
     vitA: 11
   processing:

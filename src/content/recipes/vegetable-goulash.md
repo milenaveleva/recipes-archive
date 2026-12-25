@@ -182,7 +182,7 @@ nutrition:
     band: excellent
     nrf: 140.4
     nr: 171.9
-    lim: 31.6
+    lim: 31.5
     penalties:
       satFat: 7
       freeSugar: 5.3
@@ -221,18 +221,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.363
+    load: 10.425
     ratios:
-      oligos: 8.438
-      fructose: 2.503
-      polyols: 1.347
+      oligos: 8.458
+      fructose: 2.612
+      polyols: 1.322
       lactose: 0
     perServing:
-      fructan_g: 1.613
-      gos_g: 0.078
-      excessFructose_g: 0.375
+      fructan_g: 1.616
+      gos_g: 0.079
+      excessFructose_g: 0.392
       lactose_g: 0
-      sorbitol_g: 0.065
+      sorbitol_g: 0.055
       mannitol_g: 0.474
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

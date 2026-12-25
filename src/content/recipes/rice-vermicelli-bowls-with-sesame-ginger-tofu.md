@@ -131,18 +131,18 @@ ingredients:
     item: coriander
     note: fresh, leaves and tender stems
     grams: 16
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
     energyKcal: 608
-    energyKj: 2545
+    energyKj: 2544
     protein_g: 25.6
     fat_g: 22.8
     satFat_g: 3.1
     carbs_g: 84
-    fiber_g: 7.2
+    fiber_g: 7.1
     sugar_g: 13.6
     sodium_mg: 396
     availableCarb_g: 76.8
@@ -169,7 +169,7 @@ nutrition:
     score: 5
     band: moderate
     nrf: 32.5
-    nr: 40.9
+    nr: 40.8
     lim: 8.4
     penalties:
       satFat: 2.5
@@ -188,7 +188,7 @@ nutrition:
   micronutrients:
     vitK: 67
     manganese: 62
-    copper: 54
+    copper: 55
     calcium: 48
     magnesium: 40
     iron: 30
@@ -196,10 +196,10 @@ nutrition:
     folate: 22
     vitC: 21
     thiamin: 19
-    riboflavin: 19
     phosphorus: 19
+    riboflavin: 18
     zinc: 18
-    vitA: 14
+    vitA: 15
     pantothenicAcid: 13
     vitB6: 13
     potassium: 12
@@ -212,9 +212,9 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.084
+    load: 6.083
     ratios:
-      oligos: 1.021
+      oligos: 1.019
       fructose: 5.273
       polyols: 0.3
       lactose: 0
@@ -231,7 +231,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

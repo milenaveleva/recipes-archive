@@ -146,7 +146,7 @@ ingredients:
     item: coriander
     note: fresh
     grams: 15
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 30 ml lime juice (from 1 lime)
@@ -173,13 +173,13 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 769
-    energyKj: 3217
+    energyKj: 3216
     protein_g: 26.8
     fat_g: 25.4
     satFat_g: 9.6
-    carbs_g: 114.2
-    fiber_g: 12.7
-    sugar_g: 8.4
+    carbs_g: 114.1
+    fiber_g: 12.6
+    sugar_g: 8.3
     sodium_mg: 934
     availableCarb_g: 101.5
   glycemic:
@@ -204,7 +204,7 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.2
+    nrf: 33.1
     nr: 44.8
     lim: 11.6
     penalties:
@@ -223,9 +223,9 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 141
-    copper: 123
-    vitA: 65
-    iron: 51
+    copper: 124
+    vitA: 66
+    iron: 50
     niacin: 48
     thiamin: 46
     magnesium: 45
@@ -233,15 +233,15 @@ nutrition:
     phosphorus: 42
     zinc: 40
     vitB6: 27
-    folate: 26
     selenium: 26
+    folate: 25
     vitK: 24
     pantothenicAcid: 23
     potassium: 21
     riboflavin: 16
     vitC: 11
   processing:
-    minimallyProcessedPct: 89
+    minimallyProcessedPct: 88.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -249,18 +249,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.456
+    load: 12.568
     ratios:
-      oligos: 11.972
+      oligos: 11.992
       fructose: 0.401
-      polyols: 0.567
+      polyols: 0.75
       lactose: 0
     perServing:
-      fructan_g: 2.046
-      gos_g: 0.702
+      fructan_g: 2.049
+      gos_g: 0.703
       excessFructose_g: 0.06
       lactose_g: 0
-      sorbitol_g: 0.077
+      sorbitol_g: 0
       mannitol_g: 0.15
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

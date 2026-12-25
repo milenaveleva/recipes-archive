@@ -108,7 +108,7 @@ ingredients:
     item: herbs
     note: fresh, coriander, mint or basil
     grams: 10
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: medium
     cooking: raw
     proxyOk: true
@@ -124,8 +124,8 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 148
-    energyKj: 618
-    protein_g: 15.8
+    energyKj: 617
+    protein_g: 15.7
     fat_g: 7.4
     satFat_g: 1.6
     carbs_g: 5.5
@@ -154,8 +154,8 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 50.6
-    nr: 64.3
+    nrf: 50.5
+    nr: 64.2
     lim: 13.7
     penalties:
       satFat: 5.4
@@ -168,18 +168,18 @@ nutrition:
       - name: "peeled raw prawns"
         pct: 36
       - name: "Greek yogurt"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 33
     vitK: 18
-    pantothenicAcid: 12
+    pantothenicAcid: 13
     phosphorus: 12
     vitC: 11
+    vitE: 11
     folate: 11
     zinc: 11
-    vitE: 10
     riboflavin: 10
   processing:
     minimallyProcessedPct: 95.4
@@ -190,15 +190,15 @@ nutrition:
     rating: 2
     band: low
     lowFodmap: true
-    load: 0.561
+    load: 0.563
     ratios:
-      oligos: 0.108
+      oligos: 0.113
       fructose: 0.085
       polyols: 0.015
       lactose: 0.456
     perServing:
       fructan_g: 0.02
-      gos_g: 0.001
+      gos_g: 0.002
       excessFructose_g: 0.013
       lactose_g: 0.456
       sorbitol_g: 0.003
@@ -208,8 +208,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

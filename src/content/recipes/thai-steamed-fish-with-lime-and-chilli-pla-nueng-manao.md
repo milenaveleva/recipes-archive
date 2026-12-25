@@ -85,7 +85,7 @@ ingredients:
     item: coriander
     note: fresh
     grams: 15
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 160 g brown jasmine rice
@@ -99,16 +99,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 531
-    energyKj: 2220
-    protein_g: 53
+    energyKcal: 530
+    energyKj: 2217
+    protein_g: 52.9
     fat_g: 3.6
     satFat_g: 0.7
-    carbs_g: 72.8
-    fiber_g: 3.7
+    carbs_g: 72.7
+    fiber_g: 3.6
     sugar_g: 7.2
-    sodium_mg: 2275
-    availableCarb_g: 69.2
+    sodium_mg: 2276
+    availableCarb_g: 69.1
   glycemic:
     gi: 58
     gl: 40
@@ -131,13 +131,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.3
-    nr: 54.4
-    lim: 21
+    nrf: 33.2
+    nr: 54.3
+    lim: 21.1
     penalties:
       satFat: 0.7
       freeSugar: 1.7
-      sodium: 18.6
+      sodium: 18.7
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
@@ -150,18 +150,17 @@ nutrition:
     manganese: 140
     magnesium: 55
     vitC: 42
-    vitB6: 39
-    copper: 32
-    niacin: 27
+    vitB6: 40
+    copper: 33
+    niacin: 28
     thiamin: 26
     potassium: 26
     vitK: 23
     pantothenicAcid: 22
-    vitE: 18
+    vitE: 19
     phosphorus: 18
     zinc: 17
-    iron: 16
-    folate: 11
+    iron: 15
   processing:
     minimallyProcessedPct: 98.2
     ultraProcessedPct: 0
@@ -171,16 +170,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.581
+    load: 6.619
     ratios:
-      oligos: 5.677
-      fructose: 1.768
+      oligos: 5.691
+      fructose: 1.817
       polyols: 0.04
       lactose: 0
     perServing:
       fructan_g: 1.081
-      gos_g: 0.071
-      excessFructose_g: 0.265
+      gos_g: 0.074
+      excessFructose_g: 0.272
       lactose_g: 0
       sorbitol_g: 0.008
       mannitol_g: 0

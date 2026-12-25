@@ -130,7 +130,7 @@ ingredients:
     item: coriander
     note: fresh, roughly chopped
     grams: 30
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 90 ml lemon juice
@@ -191,24 +191,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 584
-    energyKj: 2442
-    protein_g: 19.2
+    energyKcal: 583
+    energyKj: 2439
+    protein_g: 19.1
     fat_g: 27.7
     satFat_g: 9
-    carbs_g: 76.6
+    carbs_g: 76.5
     fiber_g: 12.4
     sugar_g: 22.5
     sodium_mg: 524
-    availableCarb_g: 64.2
+    availableCarb_g: 64.1
   glycemic:
-    gi: 63
-    gl: 40
-    giBand: medium
-    glBand: high
+    gi: 51
+    gl: 32
+    giBand: low
+    glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 24
+    measuredGiPct: 92
   nutriScore:
     grade: A
     points: -1
@@ -216,15 +216,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
-    score: 8
+    score: 7
     band: high
-    nrf: 67.3
-    nr: 79.1
+    nrf: 67.2
+    nr: 79
     lim: 11.8
     penalties:
       satFat: 7.7
@@ -242,19 +242,19 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 118
-    vitE: 84
+    vitE: 85
     vitA: 70
     vitK: 46
     manganese: 31
-    calcium: 30
     potassium: 30
+    calcium: 29
     magnesium: 27
-    copper: 26
+    copper: 27
     phosphorus: 24
-    iron: 21
-    folate: 19
+    iron: 20
+    folate: 18
     zinc: 18
-    selenium: 17
+    selenium: 18
     thiamin: 12
     riboflavin: 12
   processing:
@@ -266,14 +266,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 32.361
+    load: 32.46
     ratios:
-      oligos: 5.34
+      oligos: 5.539
       fructose: 1.308
-      polyols: 28.196
+      polyols: 28.195
       lactose: 0.375
     perServing:
-      fructan_g: 0.892
+      fructan_g: 0.932
       gos_g: 0.275
       excessFructose_g: 0.196
       lactose_g: 0.375

@@ -126,7 +126,7 @@ ingredients:
     item: coriander
     note: fresh
     grams: 20
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 30 ml lime juice
@@ -142,15 +142,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 490
-    energyKj: 2051
+    energyKj: 2049
     protein_g: 16.9
     fat_g: 16.2
     satFat_g: 4.7
     carbs_g: 72.5
-    fiber_g: 10.4
-    sugar_g: 3.8
+    fiber_g: 10.3
+    sugar_g: 3.7
     sodium_mg: 1054
-    availableCarb_g: 62.2
+    availableCarb_g: 62.1
   glycemic:
     gi: 51
     gl: 32
@@ -166,20 +166,20 @@ nutrition:
     version: "2023"
     coverage: 0.78
   inflammation:
-    score: 0
+    score: -0.2
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 3
     band: low
-    nrf: 23.3
+    nrf: 23.2
     nr: 38.9
     lim: 15.6
     penalties:
       satFat: 6.2
       freeSugar: 0.1
-      sodium: 9.3
+      sodium: 9.4
     coverage: 0.78
     energySources:
       - name: "masa harina"
@@ -191,22 +191,22 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 39
-    manganese: 34
+    copper: 40
+    manganese: 33
     phosphorus: 30
-    thiamin: 29
+    thiamin: 28
     magnesium: 27
-    iron: 24
     vitK: 23
     vitB6: 23
+    iron: 23
     zinc: 23
     riboflavin: 22
-    folate: 22
+    folate: 21
     vitB12: 18
     calcium: 18
     vitC: 17
     potassium: 16
-    niacin: 12
+    niacin: 13
     vitE: 11
     pantothenicAcid: 10
     selenium: 10
@@ -219,7 +219,7 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.741
+    load: 8.74
     ratios:
       oligos: 8.459
       fructose: 0.509

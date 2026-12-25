@@ -139,21 +139,21 @@ ingredients:
     item: coriander
     note: fresh
     grams: 20
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 564
-    energyKj: 2360
-    protein_g: 23.4
+    energyKcal: 563
+    energyKj: 2356
+    protein_g: 23.3
     fat_g: 14.9
     satFat_g: 2.2
-    carbs_g: 85.1
+    carbs_g: 85
     fiber_g: 2.2
     sugar_g: 8.2
     sodium_mg: 1215
-    availableCarb_g: 82.9
+    availableCarb_g: 82.8
   glycemic:
     gi: 37
     gl: 30
@@ -176,8 +176,8 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.5
-    nr: 33.4
+    nrf: 19.3
+    nr: 33.2
     lim: 13.9
     penalties:
       satFat: 2
@@ -195,18 +195,18 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 67
-    vitE: 37
-    iron: 30
+    vitE: 38
+    iron: 29
     manganese: 25
+    copper: 22
     magnesium: 20
-    copper: 20
     calcium: 17
-    choline: 15
+    choline: 16
     selenium: 15
-    thiamin: 14
+    thiamin: 13
     potassium: 13
+    vitB6: 11
     vitC: 10
-    vitB6: 10
   processing:
     minimallyProcessedPct: 97
     ultraProcessedPct: 1.6
@@ -216,15 +216,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.814
+    load: 15.758
     ratios:
-      oligos: 15.111
+      oligos: 15.055
       fructose: 1.407
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 2.273
-      gos_g: 1.159
+      fructan_g: 2.26
+      gos_g: 1.16
       excessFructose_g: 0.211
       lactose_g: 0
       sorbitol_g: 0
@@ -236,7 +236,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

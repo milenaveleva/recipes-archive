@@ -99,7 +99,7 @@ ingredients:
     item: coriander
     note: fresh
     grams: 20
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 2 limes (about 60 ml juice)
@@ -141,15 +141,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 845
-    energyKj: 3537
-    protein_g: 54.8
+    energyKj: 3534
+    protein_g: 54.7
     fat_g: 46.9
     satFat_g: 13.1
-    carbs_g: 51.2
-    fiber_g: 10.1
-    sugar_g: 8.9
+    carbs_g: 51.1
+    fiber_g: 10
+    sugar_g: 8.8
     sodium_mg: 778
-    availableCarb_g: 41.1
+    availableCarb_g: 41
   glycemic:
     gi: 39
     gl: 16
@@ -165,15 +165,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.18
   balance:
     score: 4
     band: low
-    nrf: 31.9
-    nr: 44.1
+    nrf: 31.8
+    nr: 44
     lim: 12.2
     penalties:
       satFat: 7.7
@@ -192,25 +192,25 @@ nutrition:
   micronutrients:
     vitB12: 212
     selenium: 150
-    niacin: 129
-    vitB6: 90
+    niacin: 130
+    vitB6: 91
     thiamin: 89
     vitD: 81
     phosphorus: 70
     riboflavin: 65
     pantothenicAcid: 56
     vitC: 52
-    vitE: 49
-    folate: 48
+    vitE: 50
     vitK: 47
-    copper: 41
-    choline: 34
+    folate: 47
+    copper: 43
+    choline: 35
     magnesium: 34
     potassium: 27
     zinc: 27
     calcium: 25
-    iron: 21
-    vitA: 18
+    iron: 20
+    vitA: 19
     manganese: 11
   processing:
     minimallyProcessedPct: 68.7
@@ -221,16 +221,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.599
+    load: 5.604
     ratios:
       oligos: 4.134
-      fructose: 0.056
+      fructose: 0.066
       polyols: 0.788
       lactose: 2.086
     perServing:
       fructan_g: 0.769
       gos_g: 0.195
-      excessFructose_g: 0.008
+      excessFructose_g: 0.01
       lactose_g: 2.086
       sorbitol_g: 0.158
       mannitol_g: 0

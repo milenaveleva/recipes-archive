@@ -66,7 +66,7 @@ ingredients:
     note: fresh
     grams: 4
     milliliters: 29.5736
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 2 pinches ground black pepper
@@ -91,13 +91,13 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 462
+    energyKcal: 461
     energyKj: 1931
     protein_g: 18
     fat_g: 26.3
     satFat_g: 7.2
     carbs_g: 43.4
-    fiber_g: 7.1
+    fiber_g: 7
     sugar_g: 8.2
     sodium_mg: 330
     availableCarb_g: 36.4
@@ -141,8 +141,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitA: 113
-    manganese: 76
+    vitA: 114
+    manganese: 75
     vitE: 41
     copper: 41
     vitC: 40
@@ -185,9 +185,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -101,7 +101,7 @@ ingredients:
     item: coriander
     note: fresh
     grams: 15
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 60 ml fish sauce
@@ -161,15 +161,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 753
-    energyKj: 3151
-    protein_g: 27.4
+    energyKj: 3150
+    protein_g: 27.3
     fat_g: 24
     satFat_g: 3
-    carbs_g: 113.6
+    carbs_g: 113.5
     fiber_g: 7.2
     sugar_g: 13.1
     sodium_mg: 1835
-    availableCarb_g: 106.4
+    availableCarb_g: 106.3
   glycemic:
     gi: 49
     gl: 52
@@ -193,7 +193,7 @@ nutrition:
     score: 4
     band: low
     nrf: 28.1
-    nr: 42.8
+    nr: 42.7
     lim: 14.7
     penalties:
       satFat: 2
@@ -214,14 +214,14 @@ nutrition:
     vitE: 56
     vitA: 50
     magnesium: 49
-    iron: 33
-    manganese: 30
+    iron: 32
     copper: 29
+    manganese: 29
     folate: 28
     potassium: 20
     vitC: 18
+    niacin: 18
     vitB6: 18
-    niacin: 17
     thiamin: 16
     calcium: 16
     pantothenicAcid: 14
@@ -235,15 +235,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.813
+    load: 7.791
     ratios:
-      oligos: 5.934
+      oligos: 5.912
       fructose: 2.927
       polyols: 0.833
       lactose: 0
     perServing:
-      fructan_g: 1.118
-      gos_g: 0.114
+      fructan_g: 1.112
+      gos_g: 0.116
       excessFructose_g: 0.439
       lactose_g: 0
       sorbitol_g: 0.017

@@ -9,8 +9,9 @@
  *   node scripts/rekey-side-tables.mjs --merged <dir>/merged.json [--write]
  *
  * Without --write it only reports. Tables:
- *   - src/data/food-scoring.json — a clash keeps the GI of higher confidence (high > medium >
- *     predicted > low > none; the merged food's own entry on a tie) and an `fvl` flag from
+ *   - src/data/food-scoring.json — a clash keeps a published GI (high or medium confidence) over
+ *     an estimate, the higher-confidence one of two published GIs, and between estimates the
+ *     merged food's own entry (else the higher confidence: predicted > low > none), and an `fvl` flag from
  *     either entry;
  *   - src/data/flavonoid-crosswalk.json, food-nova-overrides.json, juice-yields.json (keys and
  *     `juice` targets), nutrient-gap-fills.json, fii-aromatics.json (`foods` of each aromatic),
@@ -43,8 +44,9 @@ const isId = (k) => /^\d+$/.test(k);
 const read = (rel) => JSON.parse(readFileSync(ROOT + rel, 'utf8'));
 
 /**
- * Re-key one id-keyed object. `better(a, b)` (optional) returns true when entry a beats entry b;
- * otherwise the merged food's own entry wins, then the first. Non-id keys are kept as they are.
+ * Re-key one id-keyed object. `better(a, b, aOwn, bOwn)` (optional) returns true when entry a
+ * beats entry b (aOwn / bOwn: the entry is the merged food's own); otherwise the merged food's own
+ * entry wins, then the first. Non-id keys are kept as they are.
  */
 function rekey(obj, tag, better) {
   const out = {};
@@ -58,7 +60,7 @@ function rekey(obj, tag, better) {
     const key = String(to);
     if (!(key in out)) { out[key] = v; from[key] = k; continue; }
     const own = (id) => Number(id) === to;
-    const takeNew = better ? better(v, out[key]) : own(k) && !own(from[key]);
+    const takeNew = better ? better(v, out[key], own(k), own(from[key])) : own(k) && !own(from[key]);
     report.clashes.push(`${label(takeNew ? k : from[key])} kept over ${label(takeNew ? from[key] : k)} → ${key}`);
     if (takeNew) { out[key] = v; from[key] = k; }
   }
@@ -81,7 +83,15 @@ const save = (rel, text) => { if (WRITE) writeFileSync(ROOT + rel, text); };
   const rank = (e) => (e.gi == null ? CONF.length : CONF.indexOf(e.giConfidence ?? 'none'));
   const scoring = read('src/data/food-scoring.json');
   const lostFvl = Object.entries(scoring).filter(([k, v]) => v.fvl != null && home.get(Number(k)) == null).map(([k]) => k);
-  const { out } = rekey(scoring, 'food-scoring.json', (a, b) => rank(a) < rank(b));
+  // A published GI of the food (high or medium confidence) beats an estimate; between estimates
+  // the merged food's own entry wins, being derived from the values the merged food keeps.
+  const measured = (e) => e.gi != null && (e.giConfidence === 'high' || e.giConfidence === 'medium');
+  const better = (a, b, aOwn, bOwn) => {
+    if (measured(a) !== measured(b)) return measured(a);
+    if (!measured(a) && aOwn !== bOwn) return aOwn;
+    return rank(a) < rank(b);
+  };
+  const { out } = rekey(scoring, 'food-scoring.json', better);
   // An fvl flag survives a clash from whichever entry carries it.
   for (const [k, v] of Object.entries(scoring)) {
     const to = home.get(Number(k));

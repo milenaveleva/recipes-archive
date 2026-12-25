@@ -64,7 +64,7 @@ ingredients:
     item: coriander leaves
     note: fresh, chopped
     grams: 5
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp extra virgin olive oil
@@ -166,7 +166,7 @@ nutrition:
   micronutrients:
     manganese: 114
     vitC: 63
-    copper: 46
+    copper: 47
     thiamin: 43
     niacin: 37
     vitB6: 33
@@ -176,7 +176,7 @@ nutrition:
     folate: 21
     zinc: 21
     pantothenicAcid: 18
-    iron: 17
+    iron: 16
     riboflavin: 13
     potassium: 12
     vitE: 11
@@ -189,16 +189,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.259
+    load: 5.3
     ratios:
       oligos: 5.139
-      fructose: 0.171
+      fructose: 0.253
       polyols: 0.07
       lactose: 0
     perServing:
       fructan_g: 0.881
       gos_g: 0.358
-      excessFructose_g: 0.026
+      excessFructose_g: 0.038
       lactose_g: 0
       sorbitol_g: 0.014
       mannitol_g: 0
@@ -208,7 +208,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
