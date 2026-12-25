@@ -97,8 +97,9 @@ export default function KifliBasket({ slug, title, servings, lines, terms }: Pro
       </a>
       <p className="mt-2 leading-snug text-ink-faint">
         Opens Claude with this recipe&rsquo;s ingredients (scaled, metric) ready to send; Claude picks from your kifli favourites,
-        warns about anything missing and adds only after you confirm. One-time setup in Claude: Settings → Connectors → add the
-        kifli connector (<code>https://mcp.kifli.hu/mcp</code>).
+        warns about anything missing and adds only after you confirm. One-time setup: on claude.ai open Customize → Connectors, choose
+        + Add → Add custom connector, enter <code className="select-all">https://mcp.kifli.hu/mcp</code> and sign in to kifli;
+        in the chat, switch kifli on under + → Connectors.
       </p>
     </div>
   );
