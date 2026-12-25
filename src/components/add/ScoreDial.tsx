@@ -6,7 +6,16 @@
  */
 import { toneText, tipAlignClass, type ScoreDial as ScoreDialData, type TooltipAlign } from '../../lib/recipe';
 
-export default function ScoreDial({ dial, align = 'center' }: { dial: ScoreDialData; align?: TooltipAlign }) {
+export default function ScoreDial({
+  dial,
+  align = 'center',
+  caption = true,
+}: {
+  dial: ScoreDialData;
+  align?: TooltipAlign;
+  /** Show the short reading under the label ("Grade A"); off on the recipe page's dial row. */
+  caption?: boolean;
+}) {
   // r = 15.9155 → circumference ≈ 100, so the arc length is the fill percentage.
   const dash = `${Math.round(dial.fill * 100)} 100`;
   const tipAlign = tipAlignClass(align);
@@ -45,7 +54,7 @@ export default function ScoreDial({ dial, align = 'center' }: { dial: ScoreDialD
       </div>
 
       <div className="eyebrow !text-[0.62rem] !tracking-[0.14em] leading-tight text-ink-soft">{dial.label}</div>
-      {dial.caption && <div className="font-ui text-[0.64rem] leading-snug text-ink-faint">{dial.caption}</div>}
+      {caption && dial.caption && <div className="font-ui text-[0.64rem] leading-snug text-ink-faint">{dial.caption}</div>}
 
       <div
         aria-hidden="true"

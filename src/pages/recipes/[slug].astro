@@ -188,13 +188,6 @@ const lab = labDataFor({ ...data, ingredients: data.ingredients as unknown as Re
         you scroll past the picture (`xl:sticky`). The rail spans every row so
         its inner card travels the full height of the recipe. Below xl it
         collapses into the single-column flow, right under the image. */}
-    {
-      hasScores && (
-        <section class="mt-8" aria-label="Nutrition scores">
-          <LiveScores nutrition={data.nutrition!} course={data.course} part="dials" client:load />
-        </section>
-      )
-    }
     <div
       class:list={[
         'mt-8',
@@ -225,6 +218,13 @@ const lab = labDataFor({ ...data, ingredients: data.ingredients as unknown as Re
       }
 
       <div class="mt-8 min-w-0 xl:col-start-1 xl:row-start-2">
+        {
+          hasScores && (
+            <section class="mb-10" aria-label="Nutrition scores">
+              <LiveScores nutrition={data.nutrition!} course={data.course} part="dials" client:load />
+            </section>
+          )
+        }
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12">
           <aside class="lg:col-span-5 lg:sticky lg:top-24 lg:self-start">
             <h2 class="font-display text-2xl text-ink mb-4">Ingredients</h2>
