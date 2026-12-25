@@ -15,10 +15,10 @@ interface Props {
 const { href, label, tone = 'default', id, class: extra = '' } = Astro.props;
 
 const base =
-  'group relative flex h-14 w-14 items-center justify-center rounded-full no-underline shadow-xl ring-1 transition-[transform,background-color] duration-200 hover:scale-110 active:scale-95';
+  'group relative flex h-14 w-14 items-center justify-center rounded-full no-underline shadow-xl ring-1 transition-[transform,background-color] duration-200 hover:scale-110 active:scale-95 hover:bg-card hover:text-ink active:bg-card active:text-ink focus-visible:bg-card focus-visible:text-ink';
 const tones = {
-  default: 'bg-ink text-paper shadow-ink/25 ring-ink/10 hover:bg-spice',
-  danger: 'bg-spice text-paper shadow-spice/25 ring-spice/20 hover:bg-ink',
+  default: 'bg-ink text-paper shadow-ink/25 ring-ink/10',
+  danger: 'bg-spice text-paper shadow-spice/25 ring-spice/20',
 };
 const Tag = href ? 'a' : 'button';
 ---
