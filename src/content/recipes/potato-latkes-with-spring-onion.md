@@ -12,7 +12,7 @@ prepTime: PT15M
 cookTime: PT20M
 totalTime: PT35M
 cuisine: Jewish
-course: Main Course
+course: Appetizer
 lists:
   - Monash FODMAP
 ingredients:
@@ -82,8 +82,8 @@ nutrition:
     gi: 76
     gl: 24
     giBand: high
-    glBand: medium
-    glBasis: meal
+    glBand: high
+    glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 98
   nutriScore:
