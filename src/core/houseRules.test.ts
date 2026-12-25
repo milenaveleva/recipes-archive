@@ -82,6 +82,17 @@ describe('house rules: each mistake the owner caught is flagged and auto-fixed',
     expect(fixed.value.ingredients.some((l) => /butter/i.test(l.raw))).toBe(false);
   });
 
+  it('vegan butter → olive oil, and the method drops the qualifier with the butter', () => {
+    const fixed = flagsAndFixes(
+      main([{ raw: '30 g vegan butter' }, { raw: '400 g potatoes' }], {
+        steps: ['Melt the vegan butter in a pot.', 'Brush with the plant-based butter.'],
+      }),
+      'FORBIDDEN_INGREDIENT',
+    );
+    expect(fixed.value.ingredients[0].fdcId).toBe(HOUSE_FOODS.oliveOil);
+    expect(fixed.value.steps).toEqual(['Heat the olive oil in a pot.', 'Brush with the olive oil.']);
+  });
+
   it("cow's milk → unsweetened oat milk at the same volume", () => {
     const fixed = flagsAndFixes(main([{ raw: '250 ml whole milk' }]), 'FORBIDDEN_INGREDIENT');
     expect(fixed.value.ingredients[0]).toMatchObject({ raw: '250 ml oat milk, unsweetened', fdcId: HOUSE_FOODS.oatMilk });
@@ -240,7 +251,7 @@ describe('forbiddenReason allowlist (the documented exceptions)', () => {
   for (const t of ok) it(`allows ${t}`, () => expect(forbiddenReason(t)).toBeNull());
 
   const bad = [
-    'chicken breast', 'prosciutto', 'whole milk', 'butter', 'ghee', 'double cream', 'sour cream', 'crème fraîche',
+    'chicken breast', 'prosciutto', 'whole milk', 'butter', 'vegan butter', 'plant-based butter', 'ghee', 'double cream', 'sour cream', 'crème fraîche',
     'mayonnaise', 'dry white wine', 'beer', 'rum', 'hard cider', 'white rice', 'arborio rice', 'spaghetti', 'egg noodles',
     'udon', 'plain flour', 'all-purpose flour', 'breadcrumbs', 'white bread', 'sugar', 'maple syrup', 'agave syrup',
     'erythritol', 'stevia', 'molasses', 'condensed milk', 'jaggery',

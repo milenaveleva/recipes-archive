@@ -6,7 +6,7 @@
  *
  * Gate codes (severity in brackets):
  *   - FORBIDDEN_INGREDIENT [error]: meat as a dish component (fish and seafood are fine; a
- *     meat broth, stock, fat or gelatin is allowed), cow's milk, butter/ghee, coconut oil, dairy cream /
+ *     meat broth, stock, fat or gelatin is allowed), cow's milk, butter/ghee (dairy or vegan), coconut oil, dairy cream /
  *     sour cream / crème fraîche, mayonnaise, any alcohol (wine vinegar, mirin, sake and
  *     rice vinegar are not), refined grains (white rice, white pasta and noodles, white
  *     flour, white bread and breadcrumbs; plain couscous, gnocchi, starches and corn products
@@ -123,7 +123,7 @@ const MILK_ALLOWED = /\bmilk (bread|loaf|loaves|rolls?|buns?)\b|\bbutter ?milk\b
 const MILK_PRODUCT =
   /\b(yogh?urts?|kefir|skyr|labneh|quark|cheeses?|feta|mozzarella|ricotta|burrata|halloumi|paneer|cottage|mascarpone|parmesan|pecorino|manchego|brie|camembert|gouda|cheddar|haloumi|tvarog|curd)\b/;
 const NUT_BUTTER =
-  /\b(peanut|almond|cashew|hazelnut|nut|seed|sesame|sunflower|pistachio|pumpkin seed|cocoa|cacao|shea|apple|coconut|soy|plant[- ]based|vegan|macadamia|walnut|pecan|plum|apricot|pear|pumpkin|prune|quince|peach|fig|cherry|damson|fruit|berry|mango|date)\s+butter\b|\bbutter ?beans?\b|\bbutter ?nut\b|\bbutterhead\b|\bbutter lettuce\b|\bbutterbur\b/g;
+  /\b(peanut|almond|cashew|hazelnut|nut|seed|sesame|sunflower|pistachio|pumpkin seed|cocoa|cacao|shea|apple|coconut|soy|macadamia|walnut|pecan|plum|apricot|pear|pumpkin|prune|quince|peach|fig|cherry|damson|fruit|berry|mango|date)\s+butter\b|\bbutter ?beans?\b|\bbutter ?nut\b|\bbutterhead\b|\bbutter lettuce\b|\bbutterbur\b/g;
 const CREAM_ALLOWED =
   /\bice ?cream\b|\bcream cheese\b|\bcoconut cream\b|\bcream of\b|\bcashew cream\b|\b(plant[- ]based|vegan|soy|soya|oat|rice|almond|coconut|cashew)\s+([\w-]+\s+)?(cream|creme fraiche|sour cream)\b|\bcream crackers?\b|\bsalad cream\b|\bsour cream and onion\b/g;
 const ALCOHOL =
@@ -1623,8 +1623,8 @@ const STEP_SWAPS: [RegExp, StepTo, RegExp, string][] = [
   [/\b(?:icing|powdered|confectioners'?)\s+sugar\b/gi, 'honey', /$^/, 'dusting'],
   [/\bmelt the coconut oil\b/gi, 'heat the olive oil', /$^/, 'coconut oil'],
   [/\b(melted )?coconut oil\b/gi, 'olive oil', /$^/, 'coconut oil'],
-  [/\bmelt the butter\b/gi, 'heat the olive oil', /$^/, 'butter'],
-  [/\b(melted )?butter\b/gi, 'olive oil', NUT_BUTTER, 'butter'],
+  [/\bmelt the (?:(?:vegan|plant[- ]based|dairy[- ]free) )?butter\b/gi, 'heat the olive oil', /$^/, 'butter'],
+  [/\b(melted )?(?:(?:vegan|plant[- ]based|dairy[- ]free) )?butter\b/gi, 'olive oil', NUT_BUTTER, 'butter'],
   [/\bghee\b/gi, 'olive oil', /$^/, 'butter'],
   [/\bmayonnaise\b|\bmayo\b/gi, 'Greek yogurt', /$^/, 'mayonnaise'],
   [STEP_ALCOHOL, 'broth', ALCOHOL_ALLOWED, 'alcohol'],
