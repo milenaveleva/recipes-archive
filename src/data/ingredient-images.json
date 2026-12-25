@@ -510,11 +510,11 @@
   "168577": {
     "item": "chipotle peppers in adobo sauce",
     "image": "168577.webp",
-    "file": "File:Man turns drying chili peppers, Turkey.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Man_turns_drying_chili_peppers,_Turkey.jpg",
-    "author": "Rotadefterim",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    "file": "File:Chipotlesenadobo.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Chipotlesenadobo.jpg",
+    "author": "Badagnani",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
   },
   "168578": {
     "item": "Hungarian wax peppers",
@@ -3535,12 +3535,11 @@
   "174208": {
     "item": "lobster tails",
     "image": "174208.webp",
-    "file": "File:Lobster dished.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Lobster_dished.jpg",
-    "author": "Nowforever",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "query": "lobster dish"
+    "file": "File:Lobster tails.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lobster_tails.jpg",
+    "author": "Jeremy Keith from Brighton &amp; Hove, United Kingdom",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
   },
   "174214": {
     "item": "razor clams in the shell",
@@ -8317,12 +8316,11 @@
   "96127100": {
     "item": "squid",
     "image": "96127100.webp",
-    "file": "File:Iwami squid drying DSC01868.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Iwami_squid_drying_DSC01868.jpg",
-    "author": "David Monniaux",
+    "file": "File:Calmar.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Calmar.jpg",
+    "author": "Tiia Monto",
     "licence": "CC BY-SA 3.0",
-    "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-    "query": "calamari"
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
   },
   "96127150": {
     "item": "octopus",
